@@ -2,7 +2,7 @@
 
 ## Reporting
 
-Please report vulnerabilities privately through [GitHub security advisories](https://github.com/emmynshuti1/NEXUS/security/advisories/new), not in a public issue. Only the latest release is supported.
+If the repository's [Security tab](https://github.com/emmynshuti1/NEXUS/security) shows a **Report a vulnerability** button, please use it: the report stays private. If it does not, open an issue that only asks for a private contact, without describing the problem. Only the latest release is supported.
 
 ## How NEXUS protects you
 

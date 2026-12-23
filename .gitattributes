@@ -1,0 +1,6 @@
+public/licenses.txt linguist-generated
+src/assets/landmask.ts linguist-generated
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.bmp binary

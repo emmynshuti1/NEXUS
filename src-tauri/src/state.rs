@@ -1,0 +1,82 @@
+use crate::{db::Db, monitor::Snapshot, settings::Settings};
+use std::{
+    collections::HashMap,
+    path::PathBuf,
+    sync::{
+        atomic::{AtomicBool, AtomicU64, Ordering},
+        Mutex, RwLock,
+    },
+};
+use tokio::sync::oneshot;
+use tokio_util::sync::CancellationToken;
+
+pub struct AppState {
+    pub db: Db,
+    pub data_dir: PathBuf,
+    pub settings: RwLock<Settings>,
+    pub snapshot: RwLock<Option<Snapshot>>,
+    pub recent: RwLock<std::collections::VecDeque<Snapshot>>,
+    pub http: reqwest::Client,
+    pub jobs: Mutex<HashMap<String, CancellationToken>>,
+    pub approvals: Mutex<HashMap<u64, oneshot::Sender<bool>>>,
+    pub next_id: AtomicU64,
+    /// Sampling slows down while no window can show the result.
+    pub visible: AtomicBool,
+    pub runtime: Mutex<Option<crate::local::OwnedRuntime>>,
+    pub model_cache: Mutex<HashMap<String, crate::providers::Caps>>,
+}
+
+impl AppState {
+    pub fn new(db: Db, data_dir: PathBuf) -> Self {
+        let settings = Settings::load(&db);
+        let http = reqwest::Client::builder()
+            .user_agent(concat!("NEXUS/", env!("CARGO_PKG_VERSION")))
+            .connect_timeout(std::time::Duration::from_secs(10))
+            .read_timeout(std::time::Duration::from_secs(180))
+            .build()
+            .expect("HTTP client configuration is static");
+        Self {
+            db,
+            data_dir,
+            settings: RwLock::new(settings),
+            snapshot: RwLock::new(None),
+            recent: RwLock::new(Default::default()),
+            http,
+            jobs: Default::default(),
+            approvals: Default::default(),
+            next_id: AtomicU64::new(1),
+            visible: AtomicBool::new(true),
+            runtime: Mutex::new(None),
+            model_cache: Default::default(),
+        }
+    }
+    pub fn cfg(&self) -> Settings {
+        self.settings.read().unwrap_or_else(|p| p.into_inner()).clone()
+    }
+    pub fn id(&self) -> u64 {
+        self.next_id.fetch_add(1, Ordering::Relaxed)
+    }
+    pub fn snap(&self) -> Option<Snapshot> {
+        self.snapshot.read().unwrap_or_else(|p| p.into_inner()).clone()
+    }
+    /// Registers a cancellable job. Starting a job under a live name cancels the earlier one.
+    pub fn begin_job(&self, name: &str) -> CancellationToken {
+        let t = CancellationToken::new();
+        if let Some(old) = self.jobs.lock().unwrap_or_else(|p| p.into_inner()).insert(name.to_string(), t.clone()) {
+            old.cancel();
+        }
+        t
+    }
+    pub fn end_job(&self, name: &str) {
+        self.jobs.lock().unwrap_or_else(|p| p.into_inner()).remove(name);
+    }
+    pub fn cancel_job(&self, name: &str) -> bool {
+        match self.jobs.lock().unwrap_or_else(|p| p.into_inner()).remove(name) {
+            Some(t) => {
+                t.cancel();
+                true
+            }
+            None => false,
+        }
+    }
+}

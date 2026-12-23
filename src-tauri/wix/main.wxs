@@ -1,0 +1,91 @@
+<!-- NEXUS per-user installer. Based on the Tauri WiX template (MIT/Apache-2.0).
+     Everything lives in the user's profile, so no administrator rights are needed and no other application is touched. -->
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="{{product_name}}" UpgradeCode="{{upgrade_code}}" Language="!(loc.TauriLanguage)" Codepage="1252" Manufacturer="{{manufacturer}}" Version="{{version}}">
+    <Package Id="*" Keywords="Installer" Description="NEXUS Digital Command Center" InstallerVersion="500" Languages="0" Compressed="yes" InstallScope="perUser" InstallPrivileges="limited" SummaryCodepage="!(loc.TauriCodepage)" />
+    <Property Id="REINSTALLMODE" Value="amus" />
+    <MajorUpgrade Schedule="afterInstallInitialize" DowngradeErrorMessage="!(loc.DowngradeErrorMessage)" AllowSameVersionUpgrades="yes" />
+    <Media Id="1" Cabinet="app.cab" EmbedCab="yes" />
+    {{#if banner_path}}<WixVariable Id="WixUIBannerBmp" Value="{{banner_path}}" />{{/if}}
+    {{#if dialog_image_path}}<WixVariable Id="WixUIDialogBmp" Value="{{dialog_image_path}}" />{{/if}}
+
+    <Icon Id="ProductIcon" SourceFile="{{icon_path}}" />
+    <Property Id="ARPPRODUCTICON" Value="ProductIcon" />
+    <Property Id="ARPCOMMENTS" Value="Digital Command Center" />
+    <Property Id="ARPURLINFOABOUT" Value="https://github.com/emmynshuti1/NEXUS" />
+    <Property Id="ARPHELPLINK" Value="https://github.com/emmynshuti1/NEXUS/issues" />
+    <Property Id="ARPURLUPDATEINFO" Value="https://github.com/emmynshuti1/NEXUS/releases" />
+    <SetProperty Id="ARPNOMODIFY" Value="1" After="InstallValidate" Sequence="execute" />
+    <SetProperty Id="ARPINSTALLLOCATION" Value="[INSTALLDIR]" After="CostFinalize" />
+
+    <Property Id="INSTALLDIR"><RegistrySearch Id="PrevInstallDir" Root="HKCU" Key="Software\emmynshuti1\NEXUS Command Center" Name="InstallDir" Type="raw" /></Property>
+    <!-- An upgrade brings the desktop shortcut back only if the user kept it. The name ends in a no-break space:
+         it reads "NEXUS", but it cannot overwrite the shortcut of another application called NEXUS. -->
+    <Property Id="DESKTOPSHORTCUTEXISTS" Secure="yes">
+      <DirectorySearch Id="DesktopShortcutSearch" Path="[DesktopFolder]" Depth="0"><FileSearch Id="DesktopShortcutFile" Name="NEXUS&#160;.lnk" /></DirectorySearch>
+    </Property>
+
+    <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT" Value="!(loc.LaunchApp)" />
+    <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOX" Value="1" />
+    <Property Id="WIXUI_INSTALLDIR" Value="INSTALLDIR" />
+    <CustomAction Id="LaunchApplication" Impersonate="yes" FileKey="Path" ExeCommand="" Return="asyncNoWait" />
+    <UI>
+      <Publish Dialog="ExitDialog" Control="Finish" Event="DoAction" Value="LaunchApplication">WIXUI_EXITDIALOGOPTIONALCHECKBOX = 1 and NOT Installed</Publish>
+      <Publish Dialog="WelcomeDlg" Control="Next" Event="NewDialog" Value="InstallDirDlg" Order="2">1</Publish>
+      <Publish Dialog="InstallDirDlg" Control="Back" Event="NewDialog" Value="WelcomeDlg" Order="2">1</Publish>
+    </UI>
+    <UIRef Id="WixUI_InstallDir" />
+
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="DesktopFolder" Name="Desktop" />
+      <Directory Id="LocalAppDataFolder"><Directory Id="UserPrograms" Name="Programs"><Directory Id="INSTALLDIR" Name="NEXUS Command Center" /></Directory></Directory>
+      <Directory Id="ProgramMenuFolder"><Directory Id="AppMenu" Name="NEXUS Command Center" /></Directory>
+    </Directory>
+
+    <!-- Per-user components need a registry key path (ICE38) and an explicit folder removal (ICE64). -->
+    <DirectoryRef Id="INSTALLDIR">
+      <Component Id="Main" Guid="7D7C3A0E-5D0C-4E0B-9C33-6B1D0F6B8A11" Win64="yes">
+        <File Id="Path" Name="NEXUS.exe" Source="{{main_binary_path}}" Checksum="yes" />
+        <RemoveFolder Id="RemoveInstallDir" On="uninstall" />
+        <!-- Required by ICE64. Windows removes this shared folder only if it is empty. -->
+        <RemoveFolder Id="RemoveUserPrograms" Directory="UserPrograms" On="uninstall" />
+        <RegistryKey Root="HKCU" Key="Software\emmynshuti1\NEXUS Command Center">
+          <RegistryValue Name="InstallDir" Type="string" Value="[INSTALLDIR]" KeyPath="yes" />
+          <RegistryValue Name="Version" Type="string" Value="{{version}}" />
+        </RegistryKey>
+        <!-- Set by the application, removed with it. -->
+        <RemoveRegistryValue Id="RemoveAutostart" Root="HKCU" Key="Software\Microsoft\Windows\CurrentVersion\Run" Name="NEXUS Command Center" />
+      </Component>
+    </DirectoryRef>
+    <DirectoryRef Id="AppMenu">
+      <Component Id="StartMenu" Guid="2C6E3F4B-8A53-4C36-8F0B-1C9A7F0E5D22" Win64="yes">
+        <Shortcut Id="StartMenuShortcut" Name="NEXUS" Description="Digital Command Center" Target="[INSTALLDIR]NEXUS.exe" Icon="ProductIcon" WorkingDirectory="INSTALLDIR"><ShortcutProperty Key="System.AppUserModel.ID" Value="{{bundle_id}}" /></Shortcut>
+        <RemoveFolder Id="RemoveAppMenu" On="uninstall" />
+        <RegistryValue Root="HKCU" Key="Software\emmynshuti1\NEXUS Command Center" Name="StartMenu" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+    </DirectoryRef>
+    <DirectoryRef Id="DesktopFolder">
+      <Component Id="DesktopIcon" Guid="E1B7C6D5-3F42-4B0A-A5E8-9D3C2B1A4F33" Win64="yes">
+        <Condition>NOT WIX_UPGRADE_DETECTED OR DESKTOPSHORTCUTEXISTS</Condition>
+        <Shortcut Id="DesktopShortcut" Name="NEXUS&#160;" Description="Digital Command Center" Target="[INSTALLDIR]NEXUS.exe" Icon="ProductIcon" WorkingDirectory="INSTALLDIR"><ShortcutProperty Key="System.AppUserModel.ID" Value="{{bundle_id}}" /></Shortcut>
+        <RegistryValue Root="HKCU" Key="Software\emmynshuti1\NEXUS Command Center" Name="Desktop" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+    </DirectoryRef>
+
+    <Feature Id="MainProgram" Title="NEXUS" Level="1" ConfigurableDirectory="INSTALLDIR" AllowAdvertise="no" Absent="disallow">
+      <ComponentRef Id="Main" /><ComponentRef Id="StartMenu" /><ComponentRef Id="DesktopIcon" />
+    </Feature>
+
+    {{#if webview2_bootstrapper_path}}
+    <!-- WebView2 is part of Windows 11. On computers without it Microsoft's own bootstrapper installs it for this user. -->
+    <Property Id="INSTALLED_WEBVIEW2_VERSION">
+      <RegistrySearch Id="Wv2X64" Root="HKLM" Key="SOFTWARE\WOW6432Node\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}" Name="pv" Type="raw" />
+      <RegistrySearch Id="Wv2X86" Root="HKLM" Key="SOFTWARE\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}" Name="pv" Type="raw" />
+      <RegistrySearch Id="Wv2User" Root="HKCU" Key="SOFTWARE\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}" Name="pv" Type="raw" />
+    </Property>
+    <Binary Id="MicrosoftEdgeWebview2Setup.exe" SourceFile="{{webview2_bootstrapper_path}}" />
+    <CustomAction Id="InvokeBootstrapper" BinaryKey="MicrosoftEdgeWebview2Setup.exe" Execute="deferred" ExeCommand="{{webview_installer_args}} /install" Return="check" />
+    <InstallExecuteSequence><Custom Action="InvokeBootstrapper" Before="InstallFinalize"><![CDATA[NOT(REMOVE OR INSTALLED_WEBVIEW2_VERSION)]]></Custom></InstallExecuteSequence>
+    {{/if}}
+  </Product>
+</Wix>

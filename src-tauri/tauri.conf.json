@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "NEXUS",
+  "version": "1.0.0",
+  "identifier": "com.emmynshuti.nexus.commandcenter",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:5317",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'",
+      "freezePrototype": true
+    }
+  },
+  "bundle": {
+    "active": true,
+    "publisher": "emmynshuti1",
+    "copyright": "Copyright (c) 2026 emmynshuti1",
+    "category": "Productivity",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/icon.ico"
+    ],
+    "targets": [
+      "msi"
+    ],
+    "homepage": "https://github.com/emmynshuti1/NEXUS",
+    "shortDescription": "Digital Command Center",
+    "longDescription": "A Windows desktop AI assistant with local and cloud AI, live system monitoring, voice and workflows.",
+    "windows": {
+      "webviewInstallMode": {
+        "type": "embedBootstrapper",
+        "silent": true
+      },
+      "wix": {
+        "template": "wix/main.wxs",
+        "upgradeCode": "6f0b9a5e-2f4c-4d7a-9e61-7b3c5a1d8e44",
+        "language": [
+          "en-US"
+        ],
+        "bannerPath": "wix/banner.bmp",
+        "dialogImagePath": "wix/dialog.bmp"
+      }
+    }
+  }
+}

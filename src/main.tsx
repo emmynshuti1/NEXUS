@@ -1,0 +1,23 @@
+import '@fontsource/dinish/latin-400.css'
+import '@fontsource/dinish/latin-500.css'
+import '@fontsource/dinish/latin-600.css'
+import '@fontsource/dinish-expanded/latin-600.css'
+import '@fontsource/iosevka/latin-400.css'
+import '@fontsource/jetbrains-mono/latin-400.css'
+import './styles/app.css'
+import { Component, StrictMode, type ReactNode } from 'react'
+import { createRoot } from 'react-dom/client'
+import { App } from './App'
+import { t } from './lib/i18n'
+
+/** A drawing error must leave a way back instead of an empty window. */
+class Guard extends Component<{ children: ReactNode }, { message: string | null }> {
+  state = { message: null }
+  static getDerivedStateFromError = (e: Error) => ({ message: e.message })
+  render() {
+    if (this.state.message == null) return this.props.children
+    return <div className="fatal" role="alert"><h1>{t('Something went wrong in the interface')}</h1><p>{this.state.message}</p><button type="button" className="btn primary" onClick={() => location.reload()}>{t('Reload')}</button></div>
+  }
+}
+
+createRoot(document.getElementById('root')!).render(<StrictMode><Guard><App quick={new URLSearchParams(location.search).get('view') === 'quick'} /></Guard></StrictMode>)

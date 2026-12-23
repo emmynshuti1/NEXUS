@@ -1,0 +1,169 @@
+import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type ButtonHTMLAttributes, type ReactNode, type RefObject } from 'react'
+import { t } from '../lib/i18n'
+import { Icon } from './Icon'
+
+export const cx = (...c: (string | false | null | undefined)[]) => c.filter(Boolean).join(' ')
+
+export function useSize<T extends Element>(): [RefObject<T | null>, { w: number; h: number }] {
+  const ref = useRef<T | null>(null)
+  const [s, set] = useState({ w: 0, h: 0 })
+  useLayoutEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const read = (w: number, h: number) => set((p) => (Math.abs(p.w - w) < 0.5 && Math.abs(p.h - h) < 0.5 ? p : { w, h }))
+    const b = el.getBoundingClientRect()
+    read(b.width, b.height)
+    const o = new ResizeObserver(([e]) => read(e.contentRect.width, e.contentRect.height))
+    o.observe(el)
+    return () => o.disconnect()
+  }, [])
+  return [ref, s]
+}
+
+export function Panel({ title, icon, right, className, children, frame = 'dash', headClass }: {
+  title?: string; icon?: ReactNode; right?: ReactNode; className?: string; children?: ReactNode; frame?: 'dash' | 'main' | 'cyan'; headClass?: string
+}) {
+  const id = useId()
+  return (
+    <section className={cx('panel', `f-${frame}`, className)} aria-labelledby={title ? id : undefined}>
+      {title && (
+        <header className={cx('panel-head', headClass)}>
+          {icon}
+          <h2 id={id}>{title}</h2>
+          {right && <div className="panel-right">{right}</div>}
+        </header>
+      )}
+      {children}
+    </section>
+  )
+}
+
+export function Tile({ icon, label, onClick, className, disabled }: { icon: string; label: string; onClick: () => void; className?: string; disabled?: boolean }) {
+  return (
+    <button type="button" className={cx('tile', className)} onClick={onClick} disabled={disabled}>
+      <span className="tile-ic"><Icon name={icon} size={22} stroke={1.85} /></span>
+      <span className="tile-tx">{label}</span>
+    </button>
+  )
+}
+
+export function IconButton({ icon, label, size = 20, className, ...p }: { icon: string; label: string; size?: number } & ButtonHTMLAttributes<HTMLButtonElement>) {
+  return (
+    <button type="button" className={cx('icon-btn', className)} aria-label={label} title={label} {...p}>
+      <Icon name={icon} size={size} />
+    </button>
+  )
+}
+
+export function Button({ children, tone, icon, className, busy, ...p }: { tone?: 'primary' | 'danger' | 'quiet'; icon?: string; busy?: boolean } & ButtonHTMLAttributes<HTMLButtonElement>) {
+  return (
+    <button type="button" className={cx('btn', tone, className)} {...p} disabled={p.disabled || busy} aria-busy={busy || undefined}>
+      {busy ? <span className="spinner" /> : icon && <Icon name={icon} size={16} />}
+      {children}
+    </button>
+  )
+}
+
+export function Switch({ checked, onChange, label, disabled }: { checked: boolean; onChange: (v: boolean) => void; label: string; disabled?: boolean }) {
+  return (
+    <button type="button" role="switch" aria-checked={checked} aria-label={label} className="switch" disabled={disabled} onClick={() => onChange(!checked)}>
+      <span />
+    </button>
+  )
+}
+
+/** Native select, so keyboard, screen reader and touch behaviour come from the platform. */
+export function Select<T extends string>({ value, onChange, options, label, className }: { value: T; onChange: (v: T) => void; options: [T, string][]; label: string; className?: string }) {
+  return (
+    <span className={cx('select', className)}>
+      <select value={value} aria-label={label} onChange={(e) => onChange(e.target.value as T)}>
+        {options.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
+      </select>
+      <Icon name="chevronDown" size={12} stroke={2} />
+    </span>
+  )
+}
+
+export function Dialog({ title, onClose, children, wide, footer }: { title: string; onClose: () => void; children: ReactNode; wide?: boolean; footer?: ReactNode }) {
+  const ref = useRef<HTMLDialogElement>(null)
+  const id = useId()
+  useEffect(() => {
+    const d = ref.current!
+    const back = document.activeElement as HTMLElement | null
+    if (!d.open) d.showModal()
+    // showModal focuses the first control, which is the close button. The dialog knows better.
+    d.querySelector<HTMLElement>('[data-autofocus]')?.focus()
+    return () => {
+      d.close()
+      back?.focus?.()
+    }
+  }, [])
+  return (
+    <dialog ref={ref} className={cx('dialog', wide && 'wide')} aria-labelledby={id} onCancel={(e) => { e.preventDefault(); onClose() }} onMouseDown={(e) => e.target === ref.current && onClose()}>
+      <div className="panel f-main dialog-in">
+        <header className="dialog-head">
+          <h2 id={id}>{title}</h2>
+          <IconButton icon="close" label={t('Close')} size={16} onClick={onClose} />
+        </header>
+        <div className="dialog-body">{children}</div>
+        {footer && <footer className="dialog-foot">{footer}</footer>}
+      </div>
+    </dialog>
+  )
+}
+
+export interface MenuItem { label: string; icon?: string; danger?: boolean; run: () => void }
+/** Button with a pop-up menu: arrow keys, Home, End, Escape, and focus returns to the button. */
+export function MenuButton({ items, label, className, children }: { items: MenuItem[]; label: string; className?: string; children: ReactNode }) {
+  const [pos, setPos] = useState<{ x: number; y: number } | null>(null)
+  const btn = useRef<HTMLButtonElement>(null)
+  const menu = useRef<HTMLDivElement>(null)
+  const shut = useCallback((focus = true) => { setPos(null); if (focus) btn.current?.focus() }, [])
+  useEffect(() => {
+    if (!pos) return
+    // The top layer puts the menu above every panel and every open dialog.
+    menu.current?.showPopover?.()
+    menu.current?.querySelector('button')?.focus()
+    const away = (e: MouseEvent) => !menu.current?.contains(e.target as Node) && !btn.current?.contains(e.target as Node) && shut(false)
+    const gone = () => shut(false)
+    document.addEventListener('mousedown', away)
+    window.addEventListener('blur', gone)
+    return () => { document.removeEventListener('mousedown', away); window.removeEventListener('blur', gone) }
+  }, [pos, shut])
+  const key = (e: React.KeyboardEvent) => {
+    const all = [...menu.current!.querySelectorAll('button')]
+    const i = all.indexOf(document.activeElement as HTMLButtonElement)
+    const to = { ArrowDown: (i + 1) % all.length, ArrowUp: (i - 1 + all.length) % all.length, Home: 0, End: all.length - 1 }[e.key]
+    if (to != null) { e.preventDefault(); all[to].focus() }
+    if (e.key === 'Escape' || e.key === 'Tab') { e.preventDefault(); e.stopPropagation(); shut() }
+  }
+  return (
+    <>
+      <button ref={btn} type="button" className={className} aria-label={label} title={label} aria-haspopup="menu" aria-expanded={!!pos}
+        onClick={(e) => {
+          e.stopPropagation()
+          const b = e.currentTarget.getBoundingClientRect()
+          setPos(pos ? null : { x: Math.min(b.left, innerWidth - 220), y: Math.min(b.bottom + 4, innerHeight - items.length * 36 - 20) })
+        }}>
+        {children}
+      </button>
+      {pos && (
+        <div ref={menu} role="menu" popover="manual" className="menu" style={{ left: pos.x, top: pos.y }} onKeyDown={key}>
+          {items.map((m) => (
+            <button key={m.label} type="button" role="menuitem" className={cx(m.danger && 'danger')} onClick={(e) => { e.stopPropagation(); shut(); m.run() }}>
+              {m.icon && <Icon name={m.icon} size={16} />} {m.label}
+            </button>
+          ))}
+        </div>
+      )}
+    </>
+  )
+}
+
+export const Empty = ({ icon, title, children }: { icon: string; title: string; children?: ReactNode }) => (
+  <div className="empty"><Icon name={icon} size={30} stroke={1.2} /><strong>{title}</strong>{children && <div>{children}</div>}</div>
+)
+
+export function Bar({ value, tone }: { value: number | null; tone: string }) {
+  return <div className={cx('bar', tone)} aria-hidden="true"><i style={{ width: `${Math.max(0, Math.min(100, value ?? 0))}%` }} /></div>
+}

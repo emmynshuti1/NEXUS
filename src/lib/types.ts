@@ -1,0 +1,80 @@
+export type Screen = 'dashboard' | 'assistant' | 'system' | 'activity' | 'settings'
+export interface Settings {
+  language: 'en' | 'fr'; userName: string; startScreen: Screen; autostart: boolean; startMinimized: boolean; closeToTray: boolean; hour12: boolean
+  notifications: boolean; notifyReplies: boolean; firstRunDone: boolean
+  uiScale: number; textScale: number; glow: number; globeQuality: 'high' | 'balanced' | 'static' | 'off'; animations: boolean
+  reducedMotion: 'system' | 'on' | 'off'; highContrast: boolean; hardwareAcceleration: boolean
+  defaultProvider: string | null; defaultModel: string | null; temperature: number | null; topP: number | null; maxTokens: number; contextTokens: number
+  effort: 'default' | 'low' | 'medium' | 'high'; persona: string; memoryEnabled: boolean; toolsEnabled: boolean; knowledgeEnabled: boolean
+  toolPermissions: Record<string, Permission>
+  autoStartRuntime: boolean; keepAlive: string; gpuLayers: number | null; modelDirs: string[]
+  micId: string; sttEngine: 'local' | 'openai'; sttModel: 'tiny' | 'base' | 'small'; sttLanguage: string; speakReplies: boolean; ttsVoice: string; ttsRate: number
+  voiceMode: 'toggle' | 'hold'; voiceActivation: boolean
+  localOnly: boolean; saveConversations: boolean; retentionDays: number; diagnostics: boolean
+  pollMs: number; historyDays: number; tempUnit: 'C' | 'F'; alerts: boolean; cpuAlert: number; memAlert: number; diskAlert: number; batteryAlert: number
+  updateCheck: boolean; updatePrereleases: boolean; shortcuts: Record<string, string>
+}
+export type Permission = 'allow' | 'ask' | 'deny'
+export interface Battery { percent: number; charging: boolean; plugged: boolean; secondsLeft: number | null }
+export interface Snapshot {
+  ts: number; cpu: number; cpuMhz: number | null; mem: number; memUsed: number; memTotal: number; disk: number; diskUsed: number; diskTotal: number
+  diskActive: number | null; netDown: number; netUp: number; battery: Battery | null; gpu: number | null; temp: number | null; uptime: number
+}
+export interface Point { ts: number; cpu: number; mem: number; disk: number; diskActive: number | null; net: number }
+export interface Hardware {
+  os: string; osBuild: string; cpu: string; arch: string; cores: number; threads: number; ramTotal: number; ramAvailable: number; ramType: string | null
+  gpus: { name: string; vram: number; shared: number }[]; storageTotal: number; storageFree: number; storageType: string | null; hostname: string; ip: string | null
+}
+export interface ActivityEvent { id: number; ts: number; source: string; category: string; level: string; icon: string; title: string; detail: string }
+export interface Conversation {
+  id: number; title: string; folder: string; pinned: boolean; provider: string | null; model: string | null; parentId: number | null
+  createdAt: number; updatedAt: number; messages: number
+}
+export interface Attachment { id?: number; name: string; kind: string; size: number; truncated?: boolean; error?: string; image?: { mime: string; data: string } }
+export interface ToolRecord { id: string; name: string; title: string; detail: string; status: 'running' | 'waiting' | 'ok' | 'error' | 'denied'; result: string }
+export interface Message {
+  id: number; conversationId: number; role: 'user' | 'assistant'; content: string; reasoning: string; status: 'ok' | 'streaming' | 'error' | 'cancelled'
+  error: string | null; provider: string | null; model: string | null; tokensIn: number | null; tokensOut: number | null; latencyMs: number | null
+  firstTokenMs: number | null; attachments: Attachment[]; tools: ToolRecord[]; createdAt: number
+}
+export interface Day { conversations: number; messages: number; avgMs: number | null; success: number | null }
+export interface Stats {
+  conversations: number; messages: number; responses: number; avgResponseMs: number | null; successRate: number | null; tokensOut: number
+  tokensPerSecond: number | null; uptime: number | null; trend: Day[]; uptimeTrend: (number | null)[]
+}
+export interface Caps {
+  streaming: boolean; vision: boolean; tools: boolean; reasoning: boolean; structured: boolean; sampling: boolean
+  context: number | null; maxOutput: number | null; inferred: boolean
+}
+export interface ModelInfo {
+  id: string; name: string; size: number | null; params: string | null; quant: string | null; family: string | null; loaded: boolean; local: boolean; caps: Caps
+}
+export interface Provider { id: string; kind: string; name: string; baseUrl: string; local: boolean; needsKey: boolean; key: string | null }
+export interface AiStatus {
+  state: 'none' | 'online' | 'offline' | 'unknown' | 'blocked'; provider?: string; providerName?: string; kind?: string; model?: string; local?: boolean
+  caps?: Caps | null; contextTokens?: number
+}
+export type TaskStatus = 'pending' | 'running' | 'completed' | 'failed' | 'cancelled'
+export interface Task { id: number; title: string; detail: string; status: TaskStatus; source: string; dueAt: number | null; createdAt: number; finishedAt: number | null }
+export interface Reminder { id: number; text: string; dueAt: number; repeat: string; done: boolean }
+export interface Item { id: number; title: string; body: string; updatedAt: number }
+export type Step =
+  | { type: 'systemCheck' } | { type: 'openApp'; value: string } | { type: 'openUrl'; value: string } | { type: 'notify'; value: string }
+  | { type: 'note'; value: string } | { type: 'task'; value: string } | { type: 'wait'; seconds: number } | { type: 'ask'; value: string }
+export interface Workflow { id: number; name: string; description: string; steps: Step[]; lastRun: number | null }
+export interface Approval { id: number; conversationId: number; tool: string; title: string; risk: string; preview: string; reason: string }
+export interface Runtime { kind: string; name: string; installed: boolean; running: boolean; version: string | null; baseUrl: string; models: ModelInfo[] }
+export interface Discovery { runtimes: Runtime[]; files: { name: string; path: string; size: number }[] }
+export interface Recommendation {
+  id: string; name: string; maker: string; params: string; size: number; memory: number; vision: boolean; tools: boolean; license: string; note: string
+  tier: 'lightweight' | 'balanced' | 'quality'; fit: 'great' | 'good' | 'slow' | 'no'; placement: string; tokensPerSecond: number; recommended: boolean
+}
+export interface InstallProgress { model: string; phase: string; done?: number; total?: number; speed?: number; eta?: number | null; error?: string | null }
+export interface ToolInfo { name: string; title: string; description: string; risk: string; permission: Permission }
+export interface Release { version: string; name: string; notes: string; date: string; url: string; prerelease: boolean; installable: boolean }
+export interface Updates { current: string; available: Release | null; releases: Release[] }
+export interface VoiceStatus { engine: boolean; models: string[]; downloadSize: number; ready: boolean }
+export interface Folder { id: number; path: string; docs: number }
+export interface Hit { path: string; name: string; snippet: string }
+export interface Proc { name: string; count: number; cpu: number; mem: number }
+export interface Volume { name: string; mount: string; fs: string; kind: string; used: number; total: number; removable: boolean }

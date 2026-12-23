@@ -1,0 +1,37 @@
+import { invoke } from '@tauri-apps/api/core'
+import { listen, type UnlistenFn } from '@tauri-apps/api/event'
+
+export interface AppError { code: string; message: string }
+
+export function toError(e: unknown): AppError {
+  if (e && typeof e === 'object' && 'message' in e) return { code: String((e as AppError).code ?? 'error'), message: String((e as AppError).message) }
+  return { code: 'error', message: String(e) }
+}
+
+/** Calls a core command. Failures always arrive as { code, message }. */
+export async function call<T = void>(command: string, args?: Record<string, unknown>): Promise<T> {
+  try {
+    return await invoke<T>(command, args)
+  } catch (e) {
+    throw toError(e)
+  }
+}
+
+export async function sendAudio(pcm: Int16Array): Promise<string> {
+  try {
+    return await invoke<string>('voice_transcribe', new Uint8Array(pcm.buffer, pcm.byteOffset, pcm.byteLength))
+  } catch (e) {
+    throw toError(e)
+  }
+}
+
+/** Subscribes for the lifetime of an effect. Safe if the effect is torn down before the subscription exists. */
+export function on<T>(event: string, handler: (payload: T) => void): () => void {
+  let off: UnlistenFn | null = null
+  let gone = false
+  void listen<T>(event, (e) => handler(e.payload)).then((f) => (gone ? f() : (off = f)))
+  return () => {
+    gone = true
+    off?.()
+  }
+}

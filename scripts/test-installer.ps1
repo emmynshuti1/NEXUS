@@ -14,6 +14,8 @@ function Launch { $p = Start-Process $exe -PassThru; for ($i = 0; $i -lt 60 -and
 # another application called NEXUS, with the names it would really use
 New-Item -ItemType Directory -Force "$env:LOCALAPPDATA\Programs\NEXUS", "$env:LOCALAPPDATA\NEXUS" | Out-Null
 'other' | Set-Content "$env:LOCALAPPDATA\Programs\NEXUS\NEXUS.exe"; 'other' | Set-Content "$env:LOCALAPPDATA\NEXUS\nexus.db"; 'other' | Set-Content "$desk\NEXUS.lnk"
+$run = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Run'
+if (-not (Test-Path $run)) { New-Item $run -Force | Out-Null }
 Set-ItemProperty HKCU:\Software\Microsoft\Windows\CurrentVersion\Run NEXUS 'other'
 
 Check 'installs silently' ((Msiexec "/i `"$Msi`" /qn") -eq 0)

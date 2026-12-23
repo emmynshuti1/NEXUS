@@ -10,7 +10,7 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 |---|---|
 | Automated tests | 74 core tests, 15 unit tests, 130 interface checks: all pass, locally and in CI |
 | Build | Installer, executable and portable archive built and started |
-| Installation | Passed on the laptop. The full life cycle on a clean machine is still being tested |
+| Installation | Passed on the laptop and, for the full life cycle, on a clean CI machine |
 | Local AI (Ollama) | Verified live |
 | OpenAI, Claude, Gemini | Protocol verified with mocks. Live replies **not tested**: no keys were available |
 | Speech to text | Engine verified live with a recorded sentence. Real microphone capture **not tested** |
@@ -60,7 +60,7 @@ Not available on the test computer: a temperature sensor. NEXUS shows it as unav
 
 On the laptop: installed without administrator rights, upgraded in place with this release, started from the Start menu, four screens and ten settings pages opened without errors, saved data kept. Another application that is also called NEXUS stayed unchanged.
 
-On the clean CI machine (`scripts/test-installer.ps1`): in progress, not passed yet.
+On the clean CI machine (`scripts/test-installer.ps1`): 19 of 19 checks passed against the exact released installer. They cover silent installation, start, upgrade in place, kept data, a removed desktop shortcut that stays removed, removal, reinstallation, and another application called NEXUS left untouched. This test found one defect, fixed before release: an upgrade switched off *Start with Windows*, and removal left its entry behind.
 
 Removal was tested only on the CI machine, because the laptop holds real user data.
 

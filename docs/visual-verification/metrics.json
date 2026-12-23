@@ -1,0 +1,322 @@
+{
+ "dashboard": {
+  "whole": {
+   "ssim": 0.722,
+   "meanColourDifference": [
+    -0.9,
+    -1.1,
+    -0.5
+   ]
+  },
+  "header": {
+   "ssim": 0.812,
+   "meanColourDifference": [
+    -1.4,
+    -3.4,
+    -5.4
+   ]
+  },
+  "sidebar": {
+   "ssim": 0.801,
+   "meanColourDifference": [
+    -0.3,
+    -2.3,
+    -3.1
+   ]
+  },
+  "hero": {
+   "ssim": 0.66,
+   "meanColourDifference": [
+    -0.4,
+    4.6,
+    7.4
+   ]
+  },
+  "feed": {
+   "ssim": 0.594,
+   "meanColourDifference": [
+    -0.9,
+    -0.5,
+    0.2
+   ]
+  },
+  "cards": {
+   "ssim": 0.68,
+   "meanColourDifference": [
+    -2.3,
+    -2.9,
+    -0.9
+   ]
+  },
+  "timeline": {
+   "ssim": 0.753,
+   "meanColourDifference": [
+    -0.6,
+    -3.5,
+    -5.4
+   ]
+  },
+  "monitor": {
+   "ssim": 0.71,
+   "meanColourDifference": [
+    -1.3,
+    -3.2,
+    -1.4
+   ]
+  },
+  "quick": {
+   "ssim": 0.724,
+   "meanColourDifference": [
+    -1.2,
+    -0.4,
+    2.6
+   ]
+  },
+  "recent": {
+   "ssim": 0.707,
+   "meanColourDifference": [
+    -2.0,
+    -1.9,
+    -1.5
+   ]
+  },
+  "command": {
+   "ssim": 0.624,
+   "meanColourDifference": [
+    -0.2,
+    -3.0,
+    -3.5
+   ]
+  }
+ },
+ "assistant": {
+  "whole": {
+   "ssim": 0.758,
+   "meanColourDifference": [
+    -0.6,
+    -0.6,
+    1.4
+   ]
+  },
+  "header": {
+   "ssim": 0.824,
+   "meanColourDifference": [
+    -1.7,
+    -1.8,
+    -1.1
+   ]
+  },
+  "sidebar": {
+   "ssim": 0.771,
+   "meanColourDifference": [
+    -0.9,
+    -0.4,
+    2.0
+   ]
+  },
+  "chathead": {
+   "ssim": 0.651,
+   "meanColourDifference": [
+    -1.1,
+    0.9,
+    8.3
+   ]
+  },
+  "chat": {
+   "ssim": 0.779,
+   "meanColourDifference": [
+    -0.4,
+    -1.3,
+    -1.2
+   ]
+  },
+  "input": {
+   "ssim": 0.756,
+   "meanColourDifference": [
+    -0.1,
+    -1.4,
+    0.8
+   ]
+  },
+  "core": {
+   "ssim": 0.646,
+   "meanColourDifference": [
+    -0.0,
+    2.4,
+    7.2
+   ]
+  },
+  "stats": {
+   "ssim": 0.591,
+   "meanColourDifference": [
+    -0.3,
+    2.1,
+    6.7
+   ]
+  },
+  "actions": {
+   "ssim": 0.702,
+   "meanColourDifference": [
+    -1.0,
+    -0.8,
+    2.4
+   ]
+  }
+ },
+ "system": {
+  "whole": {
+   "ssim": 0.745,
+   "meanColourDifference": [
+    -0.6,
+    -0.4,
+    1.9
+   ]
+  },
+  "header": {
+   "ssim": 0.806,
+   "meanColourDifference": [
+    -0.7,
+    -0.3,
+    -0.3
+   ]
+  },
+  "sidebar": {
+   "ssim": 0.812,
+   "meanColourDifference": [
+    -0.7,
+    0.6,
+    1.3
+   ]
+  },
+  "gauges": {
+   "ssim": 0.687,
+   "meanColourDifference": [
+    -1.4,
+    -2.8,
+    -0.5
+   ]
+  },
+  "statistics": {
+   "ssim": 0.713,
+   "meanColourDifference": [
+    -0.0,
+    0.3,
+    3.3
+   ]
+  },
+  "activity": {
+   "ssim": 0.725,
+   "meanColourDifference": [
+    -1.1,
+    -1.3,
+    4.0
+   ]
+  },
+  "information": {
+   "ssim": 0.696,
+   "meanColourDifference": [
+    0.3,
+    1.0,
+    4.6
+   ]
+  },
+  "hardware": {
+   "ssim": 0.628,
+   "meanColourDifference": [
+    -0.4,
+    2.1,
+    4.3
+   ]
+  },
+  "logs": {
+   "ssim": 0.797,
+   "meanColourDifference": [
+    -0.4,
+    0.3,
+    2.3
+   ]
+  },
+  "quick": {
+   "ssim": 0.707,
+   "meanColourDifference": [
+    -1.3,
+    -0.8,
+    1.3
+   ]
+  }
+ },
+ "activity": {
+  "whole": {
+   "ssim": 0.721,
+   "meanColourDifference": [
+    0.1,
+    0.4,
+    0.9
+   ]
+  },
+  "header": {
+   "ssim": 0.798,
+   "meanColourDifference": [
+    -2.0,
+    3.2,
+    5.1
+   ]
+  },
+  "sidebar": {
+   "ssim": 0.786,
+   "meanColourDifference": [
+    -0.7,
+    3.6,
+    5.0
+   ]
+  },
+  "head": {
+   "ssim": 0.481,
+   "meanColourDifference": [
+    -0.4,
+    0.4,
+    6.9
+   ]
+  },
+  "stream": {
+   "ssim": 0.716,
+   "meanColourDifference": [
+    0.6,
+    -2.3,
+    -4.7
+   ]
+  },
+  "input": {
+   "ssim": 0.648,
+   "meanColourDifference": [
+    0.9,
+    -1.8,
+    -3.5
+   ]
+  },
+  "feed": {
+   "ssim": 0.643,
+   "meanColourDifference": [
+    1.4,
+    4.3,
+    6.9
+   ]
+  },
+  "logs": {
+   "ssim": 0.65,
+   "meanColourDifference": [
+    0.3,
+    3.0,
+    5.7
+   ]
+  },
+  "actions": {
+   "ssim": 0.688,
+   "meanColourDifference": [
+    -0.3,
+    0.6,
+    3.6
+   ]
+  }
+ }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06305c"/><stop offset=".55" stop-color="#021530"/><stop offset="1" stop-color="#010a1a"/></linearGradient>
+    <radialGradient id="gl"><stop offset="0" stop-color="#0a84ff" stop-opacity=".75"/><stop offset=".6" stop-color="#0066dd" stop-opacity=".28"/><stop offset="1" stop-color="#0050c0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ed" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fe6ff"/><stop offset=".5" stop-color="#1673c9"/><stop offset="1" stop-color="#35b8ff"/></linearGradient>
+    <filter id="b" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <path d="M150 40H874L984 150V874L874 984H150L40 874V150Z" fill="url(#bg)" stroke="url(#ed)" stroke-width="22"/>
+  <circle cx="512" cy="512" r="430" fill="url(#gl)"/>
+  <g fill="none" stroke-linecap="butt">
+    <g filter="url(#b)" opacity=".8" stroke="#1ea8ff"><circle cx="512" cy="512" r="318" stroke-width="54" stroke-dasharray="452 47.5" stroke-dashoffset="-24" /><circle cx="512" cy="512" r="112" stroke-width="44"/></g>
+    <circle cx="512" cy="512" r="318" stroke="#4fe3ff" stroke-width="50" stroke-dasharray="452 47.5" stroke-dashoffset="-24"/>
+    <circle cx="512" cy="512" r="222" stroke="#2b9fe8" stroke-width="20" stroke-dasharray="190 42.4" stroke-dashoffset="40" opacity=".85"/>
+    <circle cx="512" cy="512" r="112" stroke="#6ff0ff" stroke-width="44"/>
+  </g>
+  <circle cx="512" cy="512" r="36" fill="#d6fbff"/>
+</svg>

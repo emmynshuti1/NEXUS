@@ -6,6 +6,31 @@ Working notes for whoever continues this project. Results of testing are in [TES
 
 1.0.0 release.
 
+## Requirements checklist
+
+| Requirement | Status |
+|---|---|
+| Dashboard, Assistant, System, Activity and Settings | Implemented and verified |
+| Match with the four designs | Implemented and verified as a close match, not pixel-perfect |
+| Local AI with Ollama: discovery, chat, tools, recommendations | Implemented and verified |
+| LM Studio, llama.cpp, vLLM | Implemented, awaiting live verification |
+| OpenAI, Claude, Gemini | Implemented, awaiting live verification with valid keys |
+| Conversations, attachments, Markdown, branching, comparison | Implemented and verified |
+| Desktop actions with permissions | Implemented and verified |
+| Hardware monitoring | Implemented and verified. Temperature awaits a computer with a readable sensor |
+| Offline speech to text | Implemented. Engine verified, microphone awaiting live verification |
+| Hands-free conversation | Not implemented |
+| Speech output | Implemented and verified |
+| Tasks, reminders, calendar, notes, prompts, workflows | Implemented and verified |
+| Document search and memory | Implemented and verified |
+| Quick assistant, tray, notifications, command palette, shortcuts | Implemented and verified |
+| English and French | Implemented and verified |
+| Accessibility | Automated checks pass. A real screen reader awaits verification |
+| Installer, executable, portable edition | Implemented and verified on Windows 11 |
+| Code signing | Blocked: no certificate |
+| Windows 10 | Implemented, awaiting live verification |
+| ARM64, plugins, deep links | Not implemented |
+
 ## Decisions
 
 | Decision | Reason |

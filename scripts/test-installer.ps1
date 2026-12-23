@@ -8,7 +8,7 @@ $menu = "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\NEXUS Command Center
 $script:n = 0
 function Check($what, $ok) { if (-not $ok) { throw "FAILED: $what" }; $script:n++; "ok  $what" }
 function Msiexec($arguments) { $p = Start-Process msiexec -ArgumentList $arguments -Wait -PassThru; $p.ExitCode }
-function Listed { @(Get-ChildItem HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall, HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall | Get-ItemProperty | Where-Object { $_.DisplayName -eq 'NEXUS' -and $_.Publisher -eq 'emmynshuti1' }) }
+function Listed { @(Get-ChildItem HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall, HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall -ErrorAction SilentlyContinue | Get-ItemProperty | Where-Object { $_.DisplayName -eq 'NEXUS' -and $_.Publisher -eq 'emmynshuti1' }) }
 function Launch { $p = Start-Process $exe -PassThru; for ($i = 0; $i -lt 60 -and -not (Test-Path "$data\nexus.db"); $i++) { Start-Sleep 1 }; Start-Sleep 6; $p.Refresh(); $alive = -not $p.HasExited; if ($alive) { Stop-Process -Id $p.Id -Force; Start-Sleep 3 }; $alive }
 
 # another application called NEXUS, with the names it would really use

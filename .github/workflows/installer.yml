@@ -1,0 +1,21 @@
+name: Installer test
+# Installs, upgrades, removes and reinstalls the installer attached to a release (a draft works too) on a clean machine.
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: Release tag, required: true, default: v1.0.0 }
+permissions: { contents: read }
+jobs:
+  lifecycle:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    permissions: { contents: write } # drafts are visible only with write access
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify
+        shell: bash
+        env: { GH_TOKEN: '${{ github.token }}', TAG: '${{ inputs.tag }}' }
+        run: gh release download "$TAG" --dir published && cd published && sha256sum -c SHA256SUMS.txt
+      - name: Install, upgrade, remove and reinstall
+        shell: powershell
+        run: ./scripts/test-installer.ps1 (Get-Item published/*.msi).FullName

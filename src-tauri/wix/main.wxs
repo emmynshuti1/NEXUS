@@ -53,8 +53,6 @@
           <RegistryValue Name="InstallDir" Type="string" Value="[INSTALLDIR]" KeyPath="yes" />
           <RegistryValue Name="Version" Type="string" Value="{{version}}" />
         </RegistryKey>
-        <!-- Set by the application, removed with it. -->
-        <RemoveRegistryValue Id="RemoveAutostart" Root="HKCU" Key="Software\Microsoft\Windows\CurrentVersion\Run" Name="NEXUS Command Center" />
       </Component>
     </DirectoryRef>
     <DirectoryRef Id="AppMenu">
@@ -75,6 +73,15 @@
     <Feature Id="MainProgram" Title="NEXUS" Level="1" ConfigurableDirectory="INSTALLDIR" AllowAdvertise="no" Absent="disallow">
       <ComponentRef Id="Main" /><ComponentRef Id="StartMenu" /><ComponentRef Id="DesktopIcon" />
     </Feature>
+
+    <!-- "Start with Windows" is an entry the application creates. It has to survive upgrades and go with the application,
+         which RemoveRegistryValue cannot do: it acts during installation. -->
+    <CustomAction Id="SetRemoveAutostart" Property="RemoveAutostart" Value="&quot;[System64Folder]reg.exe&quot; delete &quot;HKCU\Software\Microsoft\Windows\CurrentVersion\Run&quot; /v &quot;NEXUS Command Center&quot; /f" />
+    <CustomAction Id="RemoveAutostart" BinaryKey="WixCA" DllEntry="WixQuietExec64" Execute="deferred" Impersonate="yes" Return="ignore" />
+    <InstallExecuteSequence>
+      <Custom Action="SetRemoveAutostart" Before="RemoveAutostart"><![CDATA[REMOVE="ALL" AND NOT UPGRADINGPRODUCTCODE]]></Custom>
+      <Custom Action="RemoveAutostart" After="RemoveFiles"><![CDATA[REMOVE="ALL" AND NOT UPGRADINGPRODUCTCODE]]></Custom>
+    </InstallExecuteSequence>
 
     {{#if webview2_bootstrapper_path}}
     <!-- WebView2 is part of Windows 11. On computers without it Microsoft's own bootstrapper installs it for this user. -->

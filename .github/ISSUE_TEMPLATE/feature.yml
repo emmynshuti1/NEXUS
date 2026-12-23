@@ -1,0 +1,11 @@
+name: Suggest an improvement
+description: An idea that would make NEXUS more useful
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes: { label: "What are you trying to do?" }
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes: { label: "What should NEXUS do?" }

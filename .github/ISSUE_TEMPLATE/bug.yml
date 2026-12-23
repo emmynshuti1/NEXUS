@@ -1,0 +1,26 @@
+name: Report a problem
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes: { value: 'Please leave out API keys, private conversations and other personal information.' }
+  - type: input
+    id: version
+    attributes: { label: NEXUS version, description: "Settings, About", placeholder: 1.0.0 }
+    validations: { required: true }
+  - type: dropdown
+    id: edition
+    attributes: { label: Edition, options: [Installer (MSI), Portable, Single executable, Built from source] }
+  - type: input
+    id: windows
+    attributes: { label: Windows version, placeholder: Windows 11 24H2 }
+  - type: textarea
+    id: steps
+    attributes: { label: "What did you do, and what happened?" }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: "What did you expect?" }
+  - type: input
+    id: model
+    attributes: { label: "AI provider and model, if relevant", placeholder: 'Ollama, qwen3.5:4b' }

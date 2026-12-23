@@ -1,0 +1,31 @@
+name: Release build
+# Builds the installer, executable, portable archive and checksums for a version tag and attaches them to a draft release.
+on:
+  push: { tags: ['v*'] }
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - uses: Swatinem/rust-cache@v2
+        with: { workspaces: src-tauri }
+      - run: npm ci
+      - run: npm test
+      - run: cargo test --manifest-path src-tauri/Cargo.toml --lib
+      - run: npm run package
+      - name: Install, upgrade, remove and reinstall
+        shell: powershell
+        run: ./scripts/test-installer.ps1 (Get-Item release/*.msi).FullName
+      - uses: actions/upload-artifact@v4
+        with: { name: nexus-windows-x64, path: release/* }
+      - name: Create a draft release if the tag has none
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: bash
+        env: { GH_TOKEN: '${{ github.token }}', TAG: '${{ github.ref_name }}' }
+        run: gh release view "$TAG" > /dev/null 2>&1 || gh release create "$TAG" release/* --draft --title "NEXUS ${TAG#v}" --notes "See CHANGELOG.md."

@@ -28,6 +28,7 @@ copyFileSync(`${T}/nexus-command-center.exe`, `release/NEXUS-x64-${v}.exe`)
 const P = 'release/portable/NEXUS'
 copyFileSync(`${T}/nexus-command-center.exe`, `${P}/NEXUS.exe`)
 copyFileSync('public/licenses.txt', `${P}/THIRD_PARTY_LICENSES.txt`)
+copyFileSync('LICENSE', `${P}/LICENSE.txt`)
 writeFileSync(`${P}/portable.txt`, 'While this file is next to NEXUS.exe, NEXUS keeps its data in the "data" folder beside it.\r\nDelete this file to use the normal location in your user profile.\r\n')
 writeFileSync(`${P}/README.txt`, `NEXUS ${v} portable\r\n\r\nRun NEXUS.exe. Nothing is installed.\r\nRequires 64-bit Windows 10 (21H2 or later) or Windows 11 with the Microsoft Edge WebView2 Runtime, which Windows 11 includes.\r\nAPI keys are stored in Windows Credential Manager on each computer, not in this folder.\r\n`)
 execFileSync('powershell', ['-NoProfile', '-Command', `Compress-Archive -Path release/portable/NEXUS -DestinationPath release/NEXUS-Portable-x64-${v}.zip -CompressionLevel Optimal`], { stdio: 'inherit' })

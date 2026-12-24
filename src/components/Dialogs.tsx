@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { COMMANDS, QUICK } from '../lib/commands'
+import { COMMANDS, conversationItems, QUICK, QUICK_MAX } from '../lib/commands'
 import { body } from '../screens/Activity'
 import { shortCpu, shortOs, useHardware, useLogs } from '../screens/System'
 import { bytes, dayLabel, duration, pct, rate, size, startOfDay, temp, time, when } from '../lib/format'
@@ -14,7 +14,7 @@ import { look, LogLines } from './feeds'
 import { Icon } from './Icon'
 import { Markdown } from './Markdown'
 import { useModels } from './ModelPicker'
-import { useConversationMenu } from './Shell'
+import { CardsDialog, StatusDialog } from './Panels'
 import { Bar, Button, cx, Dialog, Empty, IconButton, MenuButton, Select } from './ui'
 
 const Rows = ({ rows }: { rows: [string, React.ReactNode][] }) => <dl className="kv">{rows.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
@@ -165,15 +165,15 @@ function SavedMessages() {
   return <ul className="rows">{list.map((x) => <li key={x.id}><Icon name="star" size={17} fill /><button type="button" className="grow plain" onClick={() => show(x)}><b>{x.excerpt}</b><small>{x.conversation} · {when(x.createdAt)}</small></button><IconButton icon="close" size={14} label={t('Remove from saved')} onClick={() => void call('message_star', { id: x.id, on: false }).catch(fail)} /></li>)}</ul>
 }
 
-/** Six places, filled in the order of choosing. */
+/** Places filled in the order of choosing. */
 function QuickEditor({ onClose }: { onClose: () => void }) {
   const { settings, save } = useApp()
   const [sel, set] = useState(settings.quickCommands.filter((x) => QUICK[x]))
-  const put = (id: string) => set(sel.includes(id) ? sel.filter((x) => x !== id) : [...sel, id].slice(0, 6))
+  const put = (id: string) => set(sel.includes(id) ? sel.filter((x) => x !== id) : [...sel, id].slice(0, QUICK_MAX))
   return (
     <Dialog title={t('Choose quick commands')} onClose={onClose} footer={<><Button onClick={() => set(['task', 'calendar', 'info', 'updates', 'clear', 'workflow'])}>{t('Restore defaults')}</Button><Button tone="primary" disabled={!sel.length} onClick={() => { void save({ quickCommands: sel }); onClose() }}>{t('Save')}</Button></>}>
-      <p className="hint">{t('{n} of 6 chosen. They appear on the dashboard in this order.', { n: sel.length })}</p>
-      <ul className="picker-grid">{Object.entries(QUICK).map(([id, q]) => { const n = sel.indexOf(id); return <li key={id}><button type="button" role="checkbox" aria-checked={n >= 0} disabled={n < 0 && sel.length >= 6} onClick={() => put(id)}><Icon name={q.icon} size={19} /><span>{t(q.label)}</span>{n >= 0 && <i>{n + 1}</i>}</button></li> })}</ul>
+      <p className="hint">{t('{n} of {max} chosen. They appear on the dashboard in this order.', { n: sel.length, max: QUICK_MAX })}</p>
+      <ul className="picker-grid">{Object.entries(QUICK).map(([id, q]) => { const n = sel.indexOf(id); return <li key={id}><button type="button" role="checkbox" aria-checked={n >= 0} disabled={n < 0 && sel.length >= QUICK_MAX} title={t(q.label)} data-tip={t(q.tip)} onClick={() => put(id)}><Icon name={q.icon} size={19} /><span>{t(q.label)}</span>{n >= 0 && <i>{n + 1}</i>}</button></li> })}</ul>
     </Dialog>
   )
 }
@@ -368,7 +368,7 @@ function EventView({ e, onClose }: { e: ActivityEvent; onClose: () => void }) {
 
 function Conversations({ onClose }: { onClose: () => void }) {
   const { select, go, fail, conversations } = useApp()
-  const menu = useConversationMenu()
+  const menu = conversationItems
   const [q, setQ] = useState(''), [list, set] = useState<Conversation[]>(conversations)
   useEffect(() => { const h = setTimeout(() => void call<Conversation[]>('conversations_list', { search: q || null }).then(set).catch(fail), q ? 150 : 0); return () => clearTimeout(h) }, [q, conversations, fail])
   return (
@@ -421,10 +421,8 @@ function Palette({ onClose, start }: { onClose: () => void; start?: string }) {
   const cmds = useMemo((): Cmd[] => {
     const m = (icon: string, label: string, x: Modal): Cmd => ({ icon, label: t(label), run: () => { onClose(); open(x) } })
     const g = (icon: string, label: string, s: Parameters<typeof go>[0], tab?: string): Cmd => ({ icon, label: t(label), run: () => go(s, tab) })
-    const all = Object.entries(COMMANDS).filter(([id]) => !['openApp', 'search'].includes(id)).map(([id, c]): Cmd => ({ icon: c.icon, label: t(c.label), hint: keys[id], run: () => { onClose(); c.run() } }))
-    return [...all, m('play', 'Start New Task', { kind: 'task' }), m('bell', 'Reminders', { kind: 'workspace', tab: 'reminders' }), m('document', 'Notes', { kind: 'workspace', tab: 'notes' }), m('chat', 'Saved prompts', { kind: 'workspace', tab: 'prompts' }), m('star', 'Saved messages', { kind: 'workspace', tab: 'saved' }), m('bolt', 'Run Workflow', { kind: 'workspace', tab: 'workflows' }), m('folder', 'Search documents', { kind: 'workspace', tab: 'documents' }),
-      m('branch', 'Compare models', { kind: 'compare' }), m('heart', 'Computer health', { kind: 'health' }), m('info', 'System Info', { kind: 'info' }), m('batteryV', 'Battery', { kind: 'battery' }), m('wifi', 'Network', { kind: 'network' }), m('process', 'Process List', { kind: 'processes' }), m('disk', 'Disk Usage', { kind: 'disks' }), m('thermometer', 'Temperature', { kind: 'temperature' }), m('list', 'System Logs', { kind: 'logs' }), m('download', 'Check Updates', { kind: 'updates' }), m('trash', 'Clear Data', { kind: 'clearData' }), m('grid', 'Choose quick commands', { kind: 'quickCommands' }),
-      g('cpu', 'Local models', 'settings', 'local'), g('key', 'AI providers', 'settings', 'providers'), g('palette', 'Appearance', 'settings', 'appearance'), g('person', 'Accessibility', 'settings', 'accessibility'), g('mic', 'Voice settings', 'settings', 'voice'), g('shield', 'Privacy and security', 'settings', 'privacy')]
+    const all = Object.entries(COMMANDS).filter(([id]) => !['openApp', 'search', 'quickNote', 'quickTask', 'briefingAnywhere', 'focusAnywhere', 'systemAnywhere', 'askScreen', 'askClipboard', 'talkAnywhere'].includes(id)).map(([id, c]): Cmd => ({ icon: c.icon, label: t(c.label), hint: keys[id], run: () => { onClose(); setTimeout(c.run, 0) } }))
+    return [...all, m('trash', 'Clear Data', { kind: 'clearData' }), m('grid', 'Choose quick commands', { kind: 'quickCommands' }), g('sliders', 'General settings', 'settings', 'general'), g('info', 'About NEXUS', 'settings', 'about')]
   }, [go, open, onClose, keys])
   useEffect(() => {
     setI(0)
@@ -487,6 +485,8 @@ function One({ m, onClose }: { m: Modal; onClose: () => void }) {
     case 'health': return <HealthView onClose={onClose} />
     case 'news': return <News onClose={onClose} />
     case 'picture': return <PictureDialog src={m.src} onClose={onClose} />
+    case 'cards': return <CardsDialog screen={m.screen} onClose={onClose} />
+    case 'status': return <StatusDialog onClose={onClose} />
     case 'quickCommands': return <QuickEditor onClose={onClose} />
     case 'logs': return <Logs onClose={onClose} />
     case 'event': return <EventView e={m.event} onClose={onClose} />
@@ -522,7 +522,7 @@ export function Dialogs() {
       <ApprovalDialog />
       <div className="toasts" aria-live="polite">
         {p && <div className="toast"><span className="spinner" /><span>{p.model === 'runtime' ? 'Ollama' : p.model === 'update' ? 'NEXUS' : p.model}: {p.total ? `${pct((p.done! / p.total) * 100)} · ${size(p.done!)} / ${size(p.total)}` : t(p.phase)}</span></div>}
-        {toasts.map((x) => <div key={x.id} className={cx('toast', x.tone)} role={x.tone === 'error' ? 'alert' : undefined}><Icon name={x.tone === 'error' ? 'alert' : x.tone === 'ok' ? 'check' : 'info'} size={17} /><span>{x.text}</span></div>)}
+        {toasts.map((x) => <div key={x.id} className={cx('toast', x.tone)} role={x.tone === 'error' ? 'alert' : undefined}><Icon name={x.tone === 'error' ? 'alert' : x.tone === 'ok' ? 'check' : 'info'} size={17} /><span>{x.text}</span>{x.action && <button type="button" className="link" onClick={() => { x.action!.run(); useApp.setState({ toasts: toasts.filter((o) => o !== x) }) }}>{x.action.label}</button>}</div>)}
       </div>
     </>
   )

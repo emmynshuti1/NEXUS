@@ -19,6 +19,10 @@ jobs:
       - run: npm test
       - run: cargo test --manifest-path src-tauri/Cargo.toml --lib
       - run: npm run package
+      # Before the installer test, which leaves another application called NEXUS behind.
+      - name: Run the actions of the assistant in the real program
+        timeout-minutes: 15
+        run: node scripts/test-actions.mjs (Get-Item release/NEXUS-x64-*.exe).FullName
       - name: Install, upgrade, remove and reinstall
         shell: powershell
         run: ./scripts/test-installer.ps1 (Get-Item release/*.msi).FullName

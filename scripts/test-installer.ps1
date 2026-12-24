@@ -38,6 +38,16 @@ Check 'starts and creates its data' (Launch)
 Check 'the shortcut helper starts with Windows' ((Get-ItemProperty $run).'NEXUS Command Center Shortcuts' -like '*NEXUS.exe" --shortcuts')
 Check 'the shortcut helper outlives the application' (@(Listener).Count -eq 1 -and @(App).Count -eq 0)
 "     helper memory: {0:N1} MB" -f ((Get-Process -Id @(Listener)[0].ProcessId).PrivateMemorySize64 / 1MB)
+$shots = Join-Path ([Environment]::GetFolderPath('MyPictures')) 'NEXUS'
+Press 0x11, 0x12, 0x53
+Check 'Ctrl+Alt+S saves a screenshot while NEXUS is closed' ((Wait 15 { @(Get-ChildItem $shots -Filter 'Screenshot*.png' -ErrorAction SilentlyContinue).Count -eq 1 }) -and @(App).Count -eq 0)
+Press 0x11, 0x12, 0x58
+Start-Sleep 3
+Check 'silencing the voice does not start NEXUS' (@(App).Count -eq 0)
+Press 0x11, 0x12, 0x4B
+Check 'Ctrl+Alt+K starts NEXUS for a note' (Wait 30 { @((App) | Where-Object { $_.CommandLine -like '*--do=quickNote*' }).Count -ge 1 })
+Start-Sleep 6; & $exe --stop | Out-Null; Start-Sleep 2
+Check 'starts after that' (Launch)
 Press 0x12, 0x4E
 Check 'Alt+N starts NEXUS' (Wait 30 { @(App).Count -ge 1 })
 Start-Sleep 6; & $exe --stop | Out-Null; Start-Sleep 2

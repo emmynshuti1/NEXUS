@@ -3,33 +3,38 @@
 use crate::error::{Error, Result};
 use std::path::PathBuf;
 use windows::{
-    core::{BOOL, HSTRING, PCWSTR, PWSTR},
+    core::{BOOL, GUID, HSTRING, PCWSTR, PWSTR},
     Win32::{
-        Foundation::{CloseHandle, GlobalFree, HANDLE, HGLOBAL, HWND, LPARAM, WPARAM},
+        Foundation::{CloseHandle, GlobalFree, LocalFree, HANDLE, HGLOBAL, HLOCAL, HWND, LPARAM, RECT, WPARAM},
         Graphics::Gdi::{
-            BitBlt, CreateCompatibleBitmap, CreateCompatibleDC, DeleteDC, DeleteObject, GetDC, GetDIBits, ReleaseDC, SelectObject, BITMAPINFO, BITMAPINFOHEADER, BI_RGB,
-            CAPTUREBLT, DIB_RGB_COLORS, SRCCOPY,
+            BitBlt, CreateCompatibleBitmap, CreateCompatibleDC, DeleteDC, DeleteObject, EnumDisplayMonitors, GetDC, GetDIBits, GetMonitorInfoW, MonitorFromWindow, ReleaseDC, SelectObject,
+            BITMAPINFO, BITMAPINFOHEADER, BI_RGB, CAPTUREBLT, DIB_RGB_COLORS, HDC, HMONITOR, MONITORINFO, MONITOR_DEFAULTTONEAREST, SRCCOPY,
         },
-        Media::Audio::{eConsole, eRender, Endpoints::IAudioEndpointVolume, IMMDeviceEnumerator, MMDeviceEnumerator},
+        Graphics::Dwm::{DwmGetWindowAttribute, DWMWA_EXTENDED_FRAME_BOUNDS},
+        Media::Audio::{eCapture, eConsole, eRender, EDataFlow, Endpoints::IAudioEndpointVolume, IMMDeviceEnumerator, MMDeviceEnumerator},
         Storage::FileSystem::{CreateFileW, FILE_ATTRIBUTE_NORMAL, FILE_SHARE_READ, FILE_SHARE_WRITE, OPEN_EXISTING},
         System::{
-            Com::{CoCreateInstance, CoInitializeEx, CoUninitialize, CLSCTX_ALL, COINIT_MULTITHREADED},
+            Com::{CoCreateInstance, CoInitializeEx, CoTaskMemFree, CoUninitialize, CLSCTX_ALL, COINIT_MULTITHREADED},
+            Diagnostics::Debug::MessageBeep,
             DataExchange::{CloseClipboard, EmptyClipboard, GetClipboardData, OpenClipboard, SetClipboardData},
             Memory::{GlobalAlloc, GlobalLock, GlobalSize, GlobalUnlock, GMEM_MOVEABLE},
-            Power::SetSuspendState,
+            Power::{PowerGetActiveScheme, PowerSetActiveScheme, SetSuspendState, SetThreadExecutionState, ES_CONTINUOUS, ES_DISPLAY_REQUIRED, ES_SYSTEM_REQUIRED},
             Shutdown::LockWorkStation,
-            Threading::{OpenProcess, QueryFullProcessImageNameW, PROCESS_NAME_WIN32, PROCESS_QUERY_LIMITED_INFORMATION},
+            Threading::{OpenProcess, QueryFullProcessImageNameW, TerminateProcess, PROCESS_NAME_WIN32, PROCESS_QUERY_LIMITED_INFORMATION, PROCESS_TERMINATE},
             IO::DeviceIoControl,
         },
         UI::{
             Input::KeyboardAndMouse::{
-                SendInput, INPUT, INPUT_0, INPUT_KEYBOARD, KEYBDINPUT, KEYEVENTF_KEYUP, VIRTUAL_KEY, VK_D, VK_LWIN, VK_MEDIA_NEXT_TRACK, VK_MEDIA_PLAY_PAUSE,
+                SendInput, INPUT, INPUT_0, INPUT_KEYBOARD, KEYBDINPUT, KEYEVENTF_KEYUP, VIRTUAL_KEY, VK_CONTROL, VK_D, VK_F4, VK_LEFT, VK_LWIN, VK_RIGHT, VK_SHIFT, VK_TAB, VK_MEDIA_NEXT_TRACK, VK_MEDIA_PLAY_PAUSE,
                 VK_MEDIA_PREV_TRACK, VK_MEDIA_STOP,
             },
-            Shell::{SHEmptyRecycleBinW, SHQueryRecycleBinW, SHERB_NOCONFIRMATION, SHERB_NOPROGRESSUI, SHERB_NOSOUND, SHQUERYRBINFO},
+            HiDpi::GetDpiForSystem,
+            Shell::{FOLDERID_Pictures, SHEmptyRecycleBinW, SHGetKnownFolderPath, SHQueryRecycleBinW, KF_FLAG_DEFAULT, SHERB_NOCONFIRMATION, SHERB_NOPROGRESSUI, SHERB_NOSOUND, SHQUERYRBINFO},
             WindowsAndMessaging::{
-                EnumWindows, GetSystemMetrics, GetWindow, GetWindowTextW, GetWindowThreadProcessId, IsIconic, IsWindowVisible, PostMessageW, SetForegroundWindow, ShowWindow,
-                GW_OWNER, SM_CXVIRTUALSCREEN, SM_CYVIRTUALSCREEN, SM_XVIRTUALSCREEN, SM_YVIRTUALSCREEN, SW_RESTORE, WM_CLOSE,
+                EnumWindows, GetForegroundWindow, GetSystemMetrics, GetWindow, GetWindowLongPtrW, GetWindowRect, GetWindowTextW, GetWindowThreadProcessId, IsIconic, IsWindowVisible, PostMessageW, SendMessageTimeoutW, SetForegroundWindow, SetWindowPos,
+                ShowWindow, SystemParametersInfoW, GWL_EXSTYLE, GW_OWNER, HWND_BROADCAST, HWND_NOTOPMOST, HWND_TOPMOST, MB_ICONHAND, MB_OK, SC_MONITORPOWER, SMTO_ABORTIFHUNG,
+                SPIF_SENDCHANGE, SPIF_UPDATEINIFILE, SPI_SETDESKWALLPAPER, SWP_NOACTIVATE, SWP_NOMOVE, SWP_NOSIZE, SWP_NOZORDER, SW_MAXIMIZE, SW_MINIMIZE, WM_SETTINGCHANGE,
+                WM_SYSCOMMAND, WS_EX_TOPMOST, SM_CXVIRTUALSCREEN, SM_CYVIRTUALSCREEN, SM_XVIRTUALSCREEN, SM_YVIRTUALSCREEN, SW_RESTORE, WM_CLOSE,
             },
         },
     },
@@ -50,8 +55,32 @@ fn com<T: Send + 'static>(f: impl FnOnce() -> windows::core::Result<T> + Send + 
     .map_err(Into::into)
 }
 unsafe fn endpoint() -> windows::core::Result<IAudioEndpointVolume> {
+    device(eRender)
+}
+unsafe fn device(flow: EDataFlow) -> windows::core::Result<IAudioEndpointVolume> {
     let e: IMMDeviceEnumerator = CoCreateInstance(&MMDeviceEnumerator, None, CLSCTX_ALL)?;
-    e.GetDefaultAudioEndpoint(eRender, eConsole)?.Activate(CLSCTX_ALL, None)
+    e.GetDefaultAudioEndpoint(flow, eConsole)?.Activate(CLSCTX_ALL, None)
+}
+/// Level and mute state of the microphone.
+pub fn microphone() -> Result<(u8, bool)> {
+    com(|| unsafe {
+        let v = device(eCapture)?;
+        Ok(((v.GetMasterVolumeLevelScalar()? * 100.0).round() as u8, v.GetMute()?.as_bool()))
+    })
+    .map_err(|_| Error::NotFound("No microphone was found.".into()))
+}
+pub fn set_microphone(percent: Option<i64>, muted: Option<bool>) -> Result<()> {
+    com(move || unsafe {
+        let v = device(eCapture)?;
+        if let Some(p) = percent {
+            v.SetMasterVolumeLevelScalar(p.clamp(0, 100) as f32 / 100.0, std::ptr::null())?;
+        }
+        if let Some(m) = muted {
+            v.SetMute(m, std::ptr::null())?;
+        }
+        Ok(())
+    })
+    .map_err(|_| Error::NotFound("No microphone was found.".into()))
 }
 /// Loudness in percent, and whether the sound is muted.
 pub fn volume() -> Result<(u8, bool)> {
@@ -181,6 +210,7 @@ pub struct Window {
     pub title: String,
     pub program: String,
     pub minimized: bool,
+    pid: u32,
 }
 unsafe extern "system" fn collect(h: HWND, l: LPARAM) -> BOOL {
     let out = &mut *(l.0 as *mut Vec<Window>);
@@ -191,7 +221,7 @@ unsafe extern "system" fn collect(h: HWND, l: LPARAM) -> BOOL {
         let mut pid = 0;
         GetWindowThreadProcessId(h, Some(&mut pid));
         if n > 0 && title != "Program Manager" {
-            out.push(Window { hwnd: h.0 as isize, title, program: program(pid), minimized: IsIconic(h).as_bool() });
+            out.push(Window { hwnd: h.0 as isize, title, program: program(pid), minimized: IsIconic(h).as_bool(), pid });
         }
     }
     true.into()
@@ -254,16 +284,19 @@ pub fn close(want: &str) -> Result<String> {
 pub fn lock() -> Result<()> {
     unsafe { LockWorkStation() }.map_err(Into::into)
 }
-pub fn sleep() -> Result<()> {
-    std::thread::spawn(|| {
+pub fn sleep(hibernate: bool) -> Result<()> {
+    std::thread::spawn(move || {
         std::thread::sleep(std::time::Duration::from_secs(3));
-        unsafe { SetSuspendState(0, 0, 0) };
+        unsafe { SetSuspendState(u8::from(hibernate), 0, 0) };
     });
     Ok(())
 }
 /// A minute's notice, so a mistake can be taken back.
 pub fn power_off(restart: bool) -> Result<()> {
     shutdown(&[if restart { "/r" } else { "/s" }, "/t", "60", "/c", "NEXUS"])
+}
+pub fn power_off_in(minutes: i64) -> Result<()> {
+    shutdown(&["/s", "/t", &(minutes.clamp(1, 1440) * 60).to_string(), "/c", "NEXUS"])
 }
 pub fn cancel_power_off() -> Result<()> {
     shutdown(&["/a"]).map_err(|_| Error::invalid("No shutdown is planned."))
@@ -325,11 +358,230 @@ fn png(rgb: &[u8], w: u32, h: u32) -> Result<Vec<u8>> {
     Ok(out)
 }
 
+// ---------------------------------------------------------------- arranging windows
+
+/// Finds a window that may be moved. NEXUS itself is included, because arranging it is harmless.
+fn handle(want: &str) -> Result<(HWND, Window)> {
+    let w = find(want)?;
+    Ok((HWND(w.hwnd as *mut _), w))
+}
+pub fn show(want: &str, how: &str) -> Result<String> {
+    let (h, w) = handle(want)?;
+    let c = match how { "minimize" => SW_MINIMIZE, "maximize" => SW_MAXIMIZE, _ => SW_RESTORE };
+    unsafe {
+        let _ = ShowWindow(h, c);
+        if how != "minimize" {
+            let _ = SetForegroundWindow(h);
+        }
+    }
+    Ok(w.title)
+}
+fn work_area(m: HMONITOR) -> Result<RECT> {
+    let mut i = MONITORINFO { cbSize: std::mem::size_of::<MONITORINFO>() as u32, ..Default::default() };
+    if unsafe { GetMonitorInfoW(m, &mut i) }.as_bool() { Ok(i.rcWork) } else { Err(Error::Other("The monitor could not be read.".into())) }
+}
+/// The part of a work area that a side stands for.
+pub fn region(r: RECT, side: &str) -> Option<RECT> {
+    let (w, h) = (r.right - r.left, r.bottom - r.top);
+    let (x, y) = (r.left + w / 2, r.top + h / 2);
+    Some(match side {
+        "left" => RECT { right: x, ..r },
+        "right" => RECT { left: x, ..r },
+        "top" => RECT { bottom: y, ..r },
+        "bottom" => RECT { top: y, ..r },
+        "top_left" => RECT { right: x, bottom: y, ..r },
+        "top_right" => RECT { left: x, bottom: y, ..r },
+        "bottom_left" => RECT { right: x, top: y, ..r },
+        "bottom_right" => RECT { left: x, top: y, ..r },
+        "center" => RECT { left: r.left + w / 6, top: r.top + h / 8, right: r.right - w / 6, bottom: r.bottom - h / 8 },
+        _ => return None,
+    })
+}
+fn put(h: HWND, r: RECT) -> Result<()> {
+    unsafe {
+        let _ = ShowWindow(h, SW_RESTORE);
+        // Windows draws an invisible border around a window. Without this, two halves would leave a gap.
+        let (mut out, mut seen) = (RECT::default(), RECT::default());
+        let _ = GetWindowRect(h, &mut out);
+        let shadow = DwmGetWindowAttribute(h, DWMWA_EXTENDED_FRAME_BOUNDS, (&mut seen as *mut RECT).cast(), std::mem::size_of::<RECT>() as u32).is_ok();
+        let e = if shadow { [seen.left - out.left, seen.top - out.top, out.right - seen.right, out.bottom - seen.bottom].map(|x| x.clamp(0, 20)) } else { [0; 4] };
+        SetWindowPos(h, None, r.left - e[0], r.top - e[1], r.right - r.left + e[0] + e[2], r.bottom - r.top + e[1] + e[3], SWP_NOZORDER)
+            .map_err(|_| Error::Denied("Windows does not allow this window to be moved. It may run as administrator.".into()))?;
+        let _ = SetForegroundWindow(h);
+    }
+    Ok(())
+}
+pub fn snap(want: &str, side: &str) -> Result<String> {
+    let (h, w) = handle(want)?;
+    let a = work_area(unsafe { MonitorFromWindow(h, MONITOR_DEFAULTTONEAREST) })?;
+    put(h, region(a, side).ok_or_else(|| Error::invalid("Unknown side."))?)?;
+    Ok(w.title)
+}
+pub fn resize(want: &str, width: i64, height: i64) -> Result<String> {
+    let (h, w) = handle(want)?;
+    let a = work_area(unsafe { MonitorFromWindow(h, MONITOR_DEFAULTTONEAREST) })?;
+    let (ww, hh) = ((width as i32).clamp(200, a.right - a.left), (height as i32).clamp(150, a.bottom - a.top));
+    let (x, y) = (a.left + (a.right - a.left - ww) / 2, a.top + (a.bottom - a.top - hh) / 2);
+    put(h, RECT { left: x, top: y, right: x + ww, bottom: y + hh })?;
+    Ok(w.title)
+}
+unsafe extern "system" fn add_monitor(m: HMONITOR, _: HDC, _: *mut RECT, l: LPARAM) -> BOOL {
+    (*(l.0 as *mut Vec<HMONITOR>)).push(m);
+    true.into()
+}
+fn monitors() -> Vec<HMONITOR> {
+    let mut v: Vec<HMONITOR> = vec![];
+    let _ = unsafe { EnumDisplayMonitors(None, None, Some(add_monitor), LPARAM(&mut v as *mut _ as isize)) };
+    v
+}
+pub fn next_monitor(want: &str) -> Result<String> {
+    let (h, w) = handle(want)?;
+    let all = monitors();
+    if all.len() < 2 {
+        return Err(Error::invalid("Only one screen is connected."));
+    }
+    let now = unsafe { MonitorFromWindow(h, MONITOR_DEFAULTTONEAREST) };
+    let i = all.iter().position(|m| *m == now).unwrap_or(0);
+    put(h, region(work_area(all[(i + 1) % all.len()])?, "center").unwrap_or_default())?;
+    Ok(w.title)
+}
+fn set_top(h: HWND, on: bool) -> Result<()> {
+    unsafe { SetWindowPos(h, Some(if on { HWND_TOPMOST } else { HWND_NOTOPMOST }), 0, 0, 0, 0, SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE) }.map_err(|_| Error::Denied("Windows does not allow this window to be changed.".into()))
+}
+pub fn keep_on_top(want: &str, on: bool) -> Result<String> {
+    let (h, w) = handle(want)?;
+    set_top(h, on)?;
+    Ok(w.title)
+}
+/// Turns "always on top" of the window in front on or off, and tells which.
+pub fn toggle_top() -> Result<bool> {
+    let h = unsafe { GetForegroundWindow() };
+    if h.is_invalid() {
+        return Err(Error::NotFound("No window is in front.".into()));
+    }
+    let on = unsafe { GetWindowLongPtrW(h, GWL_EXSTYLE) } & WS_EX_TOPMOST.0 as isize == 0;
+    set_top(h, on)?;
+    Ok(on)
+}
+pub fn screens() -> Vec<String> {
+    let dpi = f64::from(unsafe { GetDpiForSystem() }) / 96.0;
+    monitors().iter().enumerate().filter_map(|(i, m)| {
+        let mut x = MONITORINFO { cbSize: std::mem::size_of::<MONITORINFO>() as u32, ..Default::default() };
+        unsafe { GetMonitorInfoW(*m, &mut x) }.as_bool().then(|| { let r = x.rcMonitor; format!("Screen {}: {} x {}{}", i + 1, r.right - r.left, r.bottom - r.top, if x.dwFlags & 1 == 1 { format!(", main screen, scale {:.0}%", dpi * 100.0) } else { String::new() }) })
+    }).collect()
+}
+/// Key combinations of Windows itself, by name.
+pub fn windows_keys(what: &str) -> Result<()> {
+    let k = |c: u8| VIRTUAL_KEY(u16::from(c));
+    match what {
+        "task_view" => press(&[VK_LWIN, VK_TAB]),
+        "new_desktop" => press(&[VK_LWIN, VK_CONTROL, k(b'D')]),
+        "next_desktop" => press(&[VK_LWIN, VK_CONTROL, VK_RIGHT]),
+        "previous_desktop" => press(&[VK_LWIN, VK_CONTROL, VK_LEFT]),
+        "close_desktop" => press(&[VK_LWIN, VK_CONTROL, VK_F4]),
+        "quick_settings" => press(&[VK_LWIN, k(b'A')]),
+        "notifications" => press(&[VK_LWIN, k(b'N')]),
+        "clipboard_history" => press(&[VK_LWIN, k(b'V')]),
+        "snip" => press(&[VK_LWIN, VK_SHIFT, k(b'S')]),
+        "project" => press(&[VK_LWIN, k(b'P')]),
+        "minimize_all" => press(&[VK_LWIN, k(b'M')]),
+        _ => Err(Error::invalid("Unknown part of Windows.")),
+    }
+}
+/// Ends a program that has a window, for example one that no longer reacts. Unsaved work in it is lost.
+pub fn end_program(want: &str) -> Result<String> {
+    let w = find(want)?;
+    let p = w.program.to_lowercase();
+    if p.starts_with("nexus") || ["explorer", "applicationframehost", "shellexperiencehost", "searchhost", "startmenuexperiencehost", "systemsettings", ""].contains(&p.as_str()) {
+        return Err(Error::Denied("NEXUS does not end this program, because Windows needs it.".into()));
+    }
+    unsafe {
+        let h = OpenProcess(PROCESS_TERMINATE, false, w.pid).map_err(|_| Error::Denied("Windows does not allow this program to be ended.".into()))?;
+        let r = TerminateProcess(h, 1);
+        let _ = CloseHandle(h);
+        r?;
+    }
+    Ok(w.program)
+}
+
+// ---------------------------------------------------------------- power, look and sounds of Windows
+
+pub fn screen_off() -> Result<()> {
+    std::thread::spawn(|| {
+        // The click that allowed this would wake the screen at once.
+        std::thread::sleep(std::time::Duration::from_secs(2));
+        let _ = unsafe { PostMessageW(Some(HWND_BROADCAST), WM_SYSCOMMAND, WPARAM(SC_MONITORPOWER as usize), LPARAM(2)) };
+    });
+    Ok(())
+}
+static AWAKE: std::sync::Mutex<Option<std::sync::mpsc::Sender<()>>> = std::sync::Mutex::new(None);
+/// Windows ties this wish to a thread, so one is kept for as long as it lasts.
+pub fn keep_awake(on: bool) {
+    let mut a = AWAKE.lock().unwrap_or_else(|p| p.into_inner());
+    *a = None;
+    if on {
+        let (tx, rx) = std::sync::mpsc::channel::<()>();
+        std::thread::spawn(move || unsafe {
+            SetThreadExecutionState(ES_CONTINUOUS | ES_SYSTEM_REQUIRED | ES_DISPLAY_REQUIRED);
+            let _ = rx.recv();
+            SetThreadExecutionState(ES_CONTINUOUS);
+        });
+        *a = Some(tx);
+    }
+}
+const PLANS: [(&str, GUID); 3] = [("balanced", GUID::from_u128(0x381b4222_f694_41f0_9685_ff5bb260df2e)), ("high_performance", GUID::from_u128(0x8c5e7fda_e8bf_4a96_9a85_a6e23a8c635c)), ("power_saver", GUID::from_u128(0xa1841308_3541_4fab_bc81_f71556f20b4a))];
+pub fn power_plan() -> Result<String> {
+    unsafe {
+        let mut p: *mut GUID = std::ptr::null_mut();
+        PowerGetActiveScheme(None, &mut p).ok()?;
+        let g = *p;
+        let _ = LocalFree(Some(HLOCAL(p.cast())));
+        Ok(PLANS.iter().find(|x| x.1 == g).map_or("a plan of its own", |x| x.0).replace('_', " "))
+    }
+}
+pub fn set_power_plan(name: &str) -> Result<()> {
+    let g = PLANS.iter().find(|x| x.0 == name).ok_or_else(|| Error::invalid("Unknown power plan."))?.1;
+    unsafe { PowerSetActiveScheme(None, Some(&g)) }.ok().map_err(|_| Error::NotFound("This computer does not offer that power plan. Many laptops only have “balanced”.".into()))
+}
+const THEME: &str = r"Software\Microsoft\Windows\CurrentVersion\Themes\Personalize";
+pub fn set_windows_theme(light: bool) -> Result<()> {
+    let (k, _) = winreg::RegKey::predef(winreg::enums::HKEY_CURRENT_USER).create_subkey(THEME)?;
+    for v in ["AppsUseLightTheme", "SystemUsesLightTheme"] {
+        k.set_value(v, &u32::from(light))?;
+    }
+    let what = HSTRING::from("ImmersiveColorSet");
+    unsafe { SendMessageTimeoutW(HWND_BROADCAST, WM_SETTINGCHANGE, WPARAM(0), LPARAM(what.as_ptr() as isize), SMTO_ABORTIFHUNG, 200, None) };
+    Ok(())
+}
+pub fn set_wallpaper(path: &std::path::Path) -> Result<()> {
+    let p = HSTRING::from(crate::knowledge::plain(path));
+    unsafe { SystemParametersInfoW(SPI_SETDESKWALLPAPER, 0, Some(p.as_ptr() as *mut _), SPIF_UPDATEINIFILE | SPIF_SENDCHANGE) }.map_err(Into::into)
+}
+/// Names of what starts together with Windows, for this user and for everyone.
+pub fn startup_programs() -> Vec<String> {
+    use winreg::{enums::{HKEY_CURRENT_USER, HKEY_LOCAL_MACHINE}, RegKey};
+    const RUN: &str = r"Software\Microsoft\Windows\CurrentVersion\Run";
+    let read = |root, who: &str| RegKey::predef(root).open_subkey(RUN).map(|k| k.enum_values().flatten().map(|v| format!("{} ({who})", v.0)).collect::<Vec<_>>()).unwrap_or_default();
+    [read(HKEY_CURRENT_USER, "this user"), read(HKEY_LOCAL_MACHINE, "all users")].concat()
+}
+pub fn beep(good: bool) {
+    let _ = unsafe { MessageBeep(if good { MB_OK } else { MB_ICONHAND }) };
+}
+/// The user's Pictures folder, for the small background copy that has no application handle.
+pub fn pictures() -> Result<PathBuf> {
+    unsafe {
+        let p = SHGetKnownFolderPath(&FOLDERID_Pictures, KF_FLAG_DEFAULT, None)?;
+        let s = p.to_string().map_err(|_| Error::Other("The Pictures folder could not be found.".into()));
+        CoTaskMemFree(Some(p.0 as *const _));
+        Ok(PathBuf::from(s?))
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
     fn w(title: &str, program: &str) -> Window {
-        Window { hwnd: 1, title: title.into(), program: program.into(), minimized: false }
+        Window { hwnd: 1, title: title.into(), program: program.into(), minimized: false, pid: 0 }
     }
     #[test]
     fn the_program_wins_over_a_word_in_another_title() {
@@ -337,6 +589,14 @@ mod tests {
         assert_eq!(match_window(&all, "notepad").unwrap().program, "Notepad");
         assert_eq!(match_window(&all, "how to").unwrap().program, "msedge");
         assert!(match_window(&all, "x").is_none() && match_window(&all, "word").is_none());
+    }
+    #[test]
+    fn halves_and_quarters_meet_without_gaps() {
+        let r = RECT { left: 0, top: 0, right: 1921, bottom: 1040 };
+        let g = |s: &str| region(r, s).unwrap();
+        assert_eq!((g("left").right, g("left").right), (g("right").left, g("top_right").left));
+        assert_eq!((g("top").bottom, g("bottom").bottom), (g("bottom_left").top, 1040));
+        assert!(region(r, "middle").is_none());
     }
     #[test]
     fn pictures_are_valid_png() {

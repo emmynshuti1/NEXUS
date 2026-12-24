@@ -1,5 +1,6 @@
 import { create } from 'zustand'
 import { setHour12 } from '../lib/format'
+import { fit } from '../lib/fit'
 import { applyFrames } from '../lib/frames'
 import { look, SIGNAL } from '../lib/theme'
 import { cue } from '../lib/sound'
@@ -11,10 +12,10 @@ export type Modal =
   | { kind: 'info' } | { kind: 'battery' } | { kind: 'network' } | { kind: 'processes' } | { kind: 'disks' } | { kind: 'temperature' }
   | { kind: 'calendar' } | { kind: 'task' } | { kind: 'workspace'; tab: string } | { kind: 'updates' } | { kind: 'clearData' } | { kind: 'help' }
   | { kind: 'palette'; q?: string } | { kind: 'logs' } | { kind: 'event'; event: ActivityEvent } | { kind: 'conversations' } | { kind: 'compare' } | { kind: 'licenses' }
-  | { kind: 'briefing' } | { kind: 'focus' } | { kind: 'insights' } | { kind: 'cheatSheet' } | { kind: 'health' } | { kind: 'news' } | { kind: 'quickCommands' } | { kind: 'picture'; src: string }
+  | { kind: 'briefing' } | { kind: 'focus' } | { kind: 'insights' } | { kind: 'cheatSheet' } | { kind: 'health' } | { kind: 'news' } | { kind: 'quickCommands' } | { kind: 'cards'; screen?: Screen } | { kind: 'status' } | { kind: 'picture'; src: string }
   | { kind: 'confirm'; title: string; body: string; action: string; danger?: boolean; run: () => void | Promise<void> }
   | { kind: 'prompt'; title: string; label: string; value: string; action: string; run: (v: string) => void | Promise<void> }
-export interface Toast { id: number; text: string; tone: 'info' | 'ok' | 'error' }
+export interface Toast { id: number; text: string; tone: 'info' | 'ok' | 'error'; action?: { label: string; run: () => void } }
 
 interface State {
   ready: boolean
@@ -67,7 +68,7 @@ interface Actions {
   go(s: Screen, tab?: string): void
   open(m: Modal): void
   close(): void
-  toast(text: string, tone?: Toast['tone']): void
+  toast(text: string, tone?: Toast['tone'], action?: Toast['action']): void
   fail(e: unknown): void
   save(patch: Partial<Settings>): Promise<void>
   loadConversations(): Promise<void>
@@ -75,6 +76,8 @@ interface Actions {
   loadOlder(): Promise<void>
   send(text: string): Promise<boolean>
   refreshAi(): Promise<void>
+  /** Contacts the provider now and shows the result. */
+  checkAi(): Promise<void>
   pick(provider: string, model: string): Promise<void>
   loadTasks(): Promise<void>
   set(p: Partial<State>): void
@@ -84,6 +87,7 @@ export type App = State & Actions
 
 let toastId = 0
 let zoomSave = 0
+let recheck = 0
 /** A quick reply can be complete before the new conversation is open. It waits here until it is. */
 let sending = 0
 let early: Message | null = null
@@ -98,7 +102,7 @@ function applyAppearance(s: Settings) {
   const still = s.reducedMotion === 'on' || !s.animations || (s.reducedMotion === 'system' && matchMedia('(prefers-reduced-motion: reduce)').matches)
   const k = look(s.theme, s.accent, s.accentHue, systemDark())
   const glow = k.light ? s.glow * 0.25 : s.glow
-  const vars = { '--hue': String(k.hue), '--spin': String(k.spin), '--lb': String(k.lb), '--lk': String(k.lk), '--sb': String(SIGNAL[k.light ? 'light' : 'dark'][0]), '--sk': String(SIGNAL[k.light ? 'light' : 'dark'][1]), '--glow': String(glow), '--text-scale': String(s.textScale), '--lines': String(s.lineSpacing) }
+  const vars = { '--hue': String(k.hue), '--spin': String(k.spin), '--lb': String(k.lb), '--lk': String(k.lk), '--sb': String(SIGNAL[k.light ? 'light' : 'dark'][0]), '--sk': String(SIGNAL[k.light ? 'light' : 'dark'][1]), '--glow': String(glow), '--text-scale': String(s.textScale), '--icon-scale': String(s.iconScale ?? 1), '--lines': String(s.lineSpacing) }
   for (const [n, v] of Object.entries(vars)) r.style.setProperty(n, v)
   d.motion = still ? 'off' : 'on'
   d.contrast = s.highContrast ? 'high' : 'normal'
@@ -106,7 +110,10 @@ function applyAppearance(s: Settings) {
   d.font = s.font
   d.vision = s.colorVision
   d.width = s.messageWidth
+  if ((s.iconScale ?? 1) !== 1) d.icons = 'own'
+  else delete d.icons
   d.assist = [s.strongFocus && 'focus', s.underlineLinks && 'links', s.largeTargets && 'targets', s.solidPanels && 'solid'].filter(Boolean).join(' ')
+  fit({ text: s.textScale, icon: s.iconScale ?? 1, font: s.font })
   applyFrames(glow, s.highContrast, k)
   // The next start can show the right colours before the settings have been read.
   try { localStorage.setItem('nexus-look', JSON.stringify({ vars, theme: d.theme, motion: d.motion, font: s.font, splash: s.splash, lang: s.language })) } catch { /* private storage may be off */ }
@@ -178,10 +185,10 @@ export const useApp = create<App>((set, get) => ({
   },
   open: (m) => set({ modals: [...get().modals, m] }),
   close: () => set({ modals: get().modals.slice(0, -1) }),
-  toast(text, tone = 'info') {
+  toast(text, tone = 'info', action) {
     const id = ++toastId
-    set({ toasts: [...get().toasts.slice(-3), { id, text, tone }] })
-    setTimeout(() => set({ toasts: get().toasts.filter((x) => x.id !== id) }), tone === 'error' ? 9000 : 4500)
+    set({ toasts: [...get().toasts.slice(-3), { id, text, tone, action }] })
+    setTimeout(() => set({ toasts: get().toasts.filter((x) => x.id !== id) }), tone === 'error' ? 9000 : action ? 8000 : 4500)
   },
   fail(e) {
     const err = toError(e)
@@ -248,11 +255,19 @@ export const useApp = create<App>((set, get) => ({
     const own = c?.provider && c.provider !== 'nexus' && c.model !== 'command' ? c : null
     const p = get().picked
     try {
+      clearTimeout(recheck)
       const ai = await call<AiStatus>('ai_status', { provider: p?.provider ?? own?.provider ?? null, model: p?.model ?? own?.model ?? null })
       set({ ai, stats: await call<Stats>('chat_stats', { provider: ai.provider ?? null }) })
+      // A busy provider is asked again after a while, so that the display does not keep an old problem.
+      if (ai.state === 'busy') recheck = window.setTimeout(() => void get().checkAi(), 30_000)
     } catch (e) {
       get().fail(e)
     }
+  },
+  async checkAi() {
+    const { provider } = get().ai
+    if (provider) await call('provider_models', { id: provider }).catch(() => {})
+    await get().refreshAi()
   },
   async pick(provider, model) {
     set({ picked: { provider, model } })
@@ -271,7 +286,7 @@ export const useApp = create<App>((set, get) => ({
   },
 }))
 
-type ChatEvent =
+export type ChatEvent =
   | { type: 'start'; conversationId: number; user: Message | null; assistant: Message }
   | { type: 'delta'; conversationId: number; id: number; text: string; reasoning: string }
   | { type: 'tools'; conversationId: number; id: number; tools: ToolRecord[] }
@@ -296,6 +311,9 @@ export function applyChat(messages: Message[], e: ChatEvent): Message[] {
   }
 }
 
+/** Views the assistant can open by name. */
+const viewOf = (v: string): Modal => (['tasks', 'reminders', 'notes', 'prompts', 'workflows', 'documents', 'saved'].includes(v) ? { kind: 'workspace', tab: v } : ({ kind: v } as Modal))
+
 function subscribe(set: (p: Partial<State>) => void, get: () => App) {
   on<Snapshot>('metrics', (s) => set({ snap: s, recent: [...get().recent.slice(-179), s] }))
   on<ActivityEvent>('activity', (e) => {
@@ -312,6 +330,7 @@ function subscribe(set: (p: Partial<State>) => void, get: () => App) {
     void get().refreshAi()
   })
   on<ChatEvent>('chat', (e) => {
+    window.dispatchEvent(new CustomEvent('nexus-chat', { detail: e }))
     const busy = new Set(get().busy)
     if (e.type === 'start' && e.assistant.status === 'streaming') busy.add(e.conversationId)
     if (e.type === 'done') busy.delete(e.conversationId)
@@ -347,6 +366,8 @@ function subscribe(set: (p: Partial<State>) => void, get: () => App) {
       void get().select(null)
       get().go('assistant')
     } else if (to === 'calendar') get().open({ kind: 'calendar' })
+    else if (to.startsWith('settings/')) get().go('settings', to.slice(9))
+    else if (to.startsWith('view/')) get().open(viewOf(to.slice(5)))
     else if (['dashboard', 'assistant', 'system', 'activity', 'settings'].includes(to)) get().go(to as Screen)
   })
   on<string | null>('avatar', (avatar) => set({ avatar }))

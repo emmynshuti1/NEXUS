@@ -103,7 +103,7 @@ pub fn def(name: &str) -> Option<&'static Def> {
     all().find(|d| d.name == name)
 }
 pub fn all() -> impl Iterator<Item = &'static Def> {
-    TOOLS.iter().chain(crate::actions::MORE)
+    TOOLS.iter().chain(crate::actions::MORE).chain(crate::extra::EXTRA)
 }
 
 #[derive(Debug, Clone, Copy, PartialEq)]
@@ -129,13 +129,18 @@ pub fn permission(d: &Def, chosen: Option<&str>, cloud: bool) -> Permission {
 /// Actions a small model is always told about.
 const CORE: &[&str] = &["get_system_status", "open_application", "create_task", "create_reminder", "create_note", "calculate"];
 const LOCAL_MAX: usize = 16;
+/// Online models read quickly, but every description is sent with every message. Some services also refuse more than 128.
+const CLOUD_MAX: usize = 44;
+/// Two helpers with which an online model reaches every other action. They are resolved in `chat` and never run themselves.
+pub const FIND: &str = "find_actions";
+pub const USE: &str = "use_action";
 
 /// How well an action fits what the user wrote. Whole words count, and so do their beginnings.
-fn relevance(d: &Def, topic: &[String]) -> usize {
+pub fn relevance(d: &Def, topic: &[String]) -> usize {
     let own: Vec<String> = split(&format!("{} {} {}", d.name.replace('_', " "), d.title, d.words));
     topic.iter().map(|t| if own.contains(t) { 3 } else { usize::from(t.len() >= 5 && own.iter().any(|o| o.len() >= 4 && (o.starts_with(t.as_str()) || t.starts_with(o.as_str())))) }).sum()
 }
-fn split(s: &str) -> Vec<String> {
+pub fn split(s: &str) -> Vec<String> {
     const COMMON: &[&str] = &["the", "and", "for", "you", "can", "with", "this", "that", "what", "how", "please", "are", "from", "une", "des", "les", "est", "que", "pour"];
     let mut v: Vec<String> = s.to_lowercase().split(|c: char| !c.is_alphanumeric()).filter(|w| w.chars().count() > 1 && !COMMON.contains(w)).map(str::to_string).collect();
     v.sort();
@@ -143,28 +148,32 @@ fn split(s: &str) -> Vec<String> {
     v
 }
 
-/// Tools offered to the model. Denied tools are not even mentioned to it. A local model gets only those that fit the
-/// topic, because describing all of them would fill its context and slow every reply.
-pub fn offered(st: &AppState, topic: Option<&str>) -> Vec<ToolSpec> {
+/// Which actions can be used at all right now. Denied ones are not even mentioned to a model.
+pub fn usable(st: &AppState) -> impl Fn(&Def) -> bool {
     let c = st.cfg();
-    if !c.tools_enabled {
+    let has_folders = knowledge::folders(st).is_ok_and(|f| !f.is_empty());
+    move |d: &Def| {
+        permission(d, c.tool_permissions.get(d.name).map(String::as_str), false) != Permission::Deny
+            && (has_folders || d.group != "files" || matches!(d.name, "write_document" | "open_folder" | "add_to_document"))
+            && !(c.local_only && crate::extra::ONLINE.contains(&d.name))
+    }
+}
+/// Tools offered to the model: those that fit the topic. An online model can look up all others by itself. A small
+/// local model would only be confused by that, and describing everything would fill its context and slow every reply.
+pub fn offered(st: &AppState, topic: &str, cloud: bool) -> Vec<ToolSpec> {
+    if !st.cfg().tools_enabled {
         return vec![];
     }
-    let has_folders = knowledge::folders(st).is_ok_and(|f| !f.is_empty());
-    let usable = |d: &&Def| {
-        permission(d, c.tool_permissions.get(d.name).map(String::as_str), false) != Permission::Deny
-            && (has_folders || d.group != "files" || matches!(d.name, "write_document" | "open_folder"))
-            && !(c.local_only && matches!(d.name, "read_web_page" | "get_weather"))
-    };
-    let mut list: Vec<&Def> = all().filter(usable).collect();
-    if let Some(t) = topic {
-        let words = split(t);
-        let mut rank: Vec<(usize, &Def)> = list.into_iter().map(|d| (relevance(d, &words) * 10 + usize::from(CORE.contains(&d.name)) * 5, d)).filter(|x| x.0 > 0).collect();
-        rank.sort_by_key(|x| std::cmp::Reverse(x.0));
-        rank.truncate(LOCAL_MAX);
-        list = rank.into_iter().map(|x| x.1).collect();
+    let words = split(topic);
+    let mut rank: Vec<(usize, &Def)> = all().filter(|d| usable(st)(d)).map(|d| (relevance(d, &words) * 10 + usize::from(CORE.contains(&d.name)) * 5, d)).filter(|x| x.0 > 0).collect();
+    rank.sort_by_key(|x| std::cmp::Reverse(x.0));
+    rank.truncate(if cloud { CLOUD_MAX } else { LOCAL_MAX });
+    let mut v: Vec<ToolSpec> = rank.into_iter().map(|x| ToolSpec { name: x.1.name, description: x.1.description, schema: schema(x.1) }).collect();
+    if cloud {
+        v.push(ToolSpec { name: FIND, description: "Looks up further actions on this computer. There are more than 200, for windows, sound, files, text, dates, money, the internet, notes, tasks and NEXUS itself. Use it before you say that something is not possible.", schema: json!({"type":"object","properties":{"words":{"type":"string","description":"What should be done, in a few English words"}},"required":["words"],"additionalProperties":false}) });
+        v.push(ToolSpec { name: USE, description: "Runs an action that find_actions returned.", schema: json!({"type":"object","properties":{"action":{"type":"string"},"arguments":{"type":"string","description":"The arguments of the action as a JSON object, for example {\"name\":\"Notepad\"}"}},"required":["action"],"additionalProperties":false}) });
     }
-    list.into_iter().map(|d| ToolSpec { name: d.name, description: d.description, schema: schema(d) }).collect()
+    v
 }
 
 pub fn validate(d: &Def, args: &Value) -> Result<()> {
@@ -526,16 +535,17 @@ mod tests {
     fn local_models_hear_only_of_what_fits() {
         let d = tempfile::tempdir().unwrap();
         let st = AppState::new(crate::db::Db::open(&d.path().join("t.db")).unwrap().0, d.path().into());
-        let names = |t: &str| offered(&st, Some(t)).into_iter().map(|t| t.name).collect::<Vec<_>>();
+        let names = |t: &str| offered(&st, t, false).into_iter().map(|t| t.name).collect::<Vec<_>>();
         for (ask, want) in [("Make it a bit louder please, the sound is low", "set_volume"), ("What's the weather in Lisbon?", "get_weather"), ("convert 10 km to miles", "convert_units"), ("Mets le thème clair", "change_appearance"), ("turn on bluetooth", "open_windows_settings")] {
             let n = names(ask);
             assert!(n.contains(&want) && n.len() <= LOCAL_MAX, "{ask}: {n:?}");
         }
         assert_eq!(names("hello").len(), CORE.len());
-        assert!(offered(&st, None).len() > 50);
-        assert!(!offered(&st, None).iter().any(|t| t.name == "move_file"), "file actions need an authorised folder");
+        let cloud = offered(&st, "read page about the weather, move the file, sound louder window task note", true);
+        assert!(cloud.len() > 20 && cloud.len() <= CLOUD_MAX + 2 && cloud.iter().any(|t| t.name == FIND) && cloud.iter().any(|t| t.name == USE));
+        assert!(!cloud.iter().any(|t| t.name == "move_file") && !crate::extra::find("move file", |d| usable(&st)(d)).contains("move_file"), "file actions need an authorised folder");
         st.settings.write().unwrap().local_only = true;
-        assert!(!offered(&st, None).iter().any(|t| t.name == "read_web_page"));
+        assert!(!offered(&st, "read web page url", true).iter().any(|t| t.name == "read_web_page"));
     }
     #[test]
     fn permissions() {

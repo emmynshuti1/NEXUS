@@ -9,6 +9,7 @@
 [![Latest release](https://img.shields.io/github/v/release/emmynshuti1/NEXUS?color=0a84ff&label=release)](https://github.com/emmynshuti1/NEXUS/releases/latest)
 [![CI](https://github.com/emmynshuti1/NEXUS/actions/workflows/ci.yml/badge.svg)](https://github.com/emmynshuti1/NEXUS/actions/workflows/ci.yml)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0a84ff)
+[![MIT licence](https://img.shields.io/badge/licence-MIT-0a84ff)](LICENSE)
 
 </div>
 
@@ -21,6 +22,8 @@
 | ![Activity](docs/images/activity.png) | ![Local models](docs/images/local-models.png) |
 | **Light theme** | **Daily briefing, midnight theme** |
 | ![Light theme](docs/images/light.png) | ![Daily briefing](docs/images/briefing.png) |
+| **Zoomed out: more cards appear** | **Choose what each screen shows** |
+| ![Dashboard at 70 percent](docs/images/zoomed-out.png) | ![List of cards](docs/images/cards.png) |
 
 <sub>Screenshots of the application with demonstration data.</sub>
 
@@ -30,17 +33,17 @@
 
 **Runs AI on your own computer.** NEXUS finds models you already have in Ollama, LM Studio, llama.cpp or vLLM. If you have none, it looks at your memory and graphics card, recommends models that fit, installs the one you pick, and asks it a test question before you start.
 
-**Acts, with permission.** Models can request 78 actions in 12 groups: open and switch programs, change sound and brightness, find, move and read files in folders you allowed, read a web page, get the weather, draft an email, set timers, reminders and tasks, calculate, and more. They get no shell. Anything with consequences asks you first, and you decide per action or per group.
+**Acts, with permission.** Models can request 218 actions in 16 groups: open programs and arrange their windows, change sound and brightness, find, sort, compare and pack files in folders you allowed, read a web page, convert money and units, get the weather, draft an email, set timers, reminders and tasks, work on texts and dates, change NEXUS itself, and more. They get no shell. Anything with consequences asks you first, and you decide per action or per group.
 
 **Watches your system.** Processor, memory, storage, battery, graphics load, network and temperature where the computer offers it, with history, alerts and process and disk views. A sensor that does not exist is shown as unavailable, never guessed.
 
-**Listens and speaks.** Use the voice of a provider you have connected, such as Google Gemini, OpenAI or a compatible service, in more than a hundred languages. Or stay offline with Whisper and the voices of Windows. *Talk with NEXUS* is a spoken conversation without touching the keyboard.
+**Listens and speaks.** Use the voice of a provider you have connected, such as Google Gemini, OpenAI or a compatible service, in more than a hundred languages. Or stay offline with Whisper and the voices of Windows. The voice leads and the text is written along with it. *Talk with NEXUS* is a spoken conversation without touching the keyboard.
 
-**Looks and reads the way you need.** Dark, midnight and light themes, six accents or your own, your name and picture, zoom from 50 to 300%, fonts that are easier to read, colour vision palettes and more.
+**Looks and reads the way you need.** Dark, midnight and light themes, six accents or your own, your name and picture, and fonts that are easier to read. Hide, show or fold the cards of every screen. Zoom from 50 to 300%: zoomed out, more cards and columns appear, and larger text or icons get the room they need.
 
 **Keeps you organised.** Daily briefing, focus sessions, mission timeline, calendar, reminders with Windows notifications, notes, saved prompts, workflows, and search inside your documents.
 
-**Is one key away.** <kbd>Alt</kbd>+<kbd>N</kbd> opens NEXUS and <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> opens the quick assistant from any application, even while NEXUS is closed. English and French.
+**Is one key away.** <kbd>Alt</kbd>+<kbd>N</kbd> opens NEXUS and <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> opens the quick assistant from any application, even while NEXUS is closed. Thirteen more keys work everywhere, for example for a screenshot, a note or muting the sound. Point at anything to learn what it does. English and French.
 
 **Keeps itself up to date.** New versions are downloaded, checked and installed when NEXUS closes, or only when you say so.
 
@@ -102,13 +105,17 @@ No account, no telemetry. Conversations, notes and history stay in a database on
 | <kbd>Ctrl</kbd>+<kbd>M</kbd> | Speak |
 | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> | Talk with NEXUS |
 | <kbd>Ctrl</kbd>+wheel, <kbd>Ctrl</kbd>+<kbd>+</kbd>, <kbd>Ctrl</kbd>+<kbd>-</kbd>, <kbd>Ctrl</kbd>+<kbd>0</kbd> | Zoom |
-| <kbd>Ctrl</kbd>+<kbd>/</kbd> | All 38 shortcuts |
+| <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>S</kbd> | Save a screenshot, from any application |
+| <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd> | Start a spoken conversation, from any application |
+| <kbd>Alt</kbd>+<kbd>A</kbd> | Choose the cards of a screen |
+| <kbd>Alt</kbd>+<kbd>=</kbd>, <kbd>Alt</kbd>+<kbd>-</kbd> | Larger or smaller text |
+| <kbd>Ctrl</kbd>+<kbd>/</kbd> | All 116 shortcuts |
 
 All of them can be changed. Typing `/` in the message field shows commands and your saved prompts.
 
 ## Accessibility
 
-Full keyboard operation, screen reader names and announcements, visible focus, text size and zoom, two easy-to-read typefaces, line spacing, high contrast, palettes for colour vision, larger buttons, plain surfaces, visual alerts and reduced motion. Automated checks against WCAG 2.2 AA rules run on every change.
+Full keyboard operation, screen reader names and announcements, visible focus, text size, icon size and zoom, explanations at the pointer, two easy-to-read typefaces, line spacing, high contrast, palettes for colour vision, larger buttons, plain surfaces, visual alerts and reduced motion. Automated checks against WCAG 2.2 AA rules run on every change.
 
 ## Build from source
 
@@ -136,8 +143,8 @@ npx tauri dev
 
 ## Licence
 
-No open-source licence has been granted for this repository yet, so the usual copyright rules apply: you may use the published releases, but reuse of the source needs the owner's permission. Third-party components keep their own licences, listed in [Third-party notices](THIRD_PARTY_NOTICES.md).
+NEXUS is [MIT-licensed](LICENSE). Third-party components keep their own licences, listed in [Third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## Acknowledgements
 
-[Tauri](https://tauri.app), [React](https://react.dev), [SQLite](https://sqlite.org), [Ollama](https://ollama.com), [whisper.cpp](https://github.com/ggml-org/whisper.cpp), [DINish](https://github.com/playbeing/dinish), [Iosevka](https://typeof.net/Iosevka/), [JetBrains Mono](https://www.jetbrains.com/lp/mono/), [Atkinson Hyperlegible](https://www.brailleinstitute.org/freefont/), [OpenDyslexic](https://opendyslexic.org), [Natural Earth](https://www.naturalearthdata.com), [Open-Meteo](https://open-meteo.com), and every project in the notices.
+[Tauri](https://tauri.app), [React](https://react.dev), [SQLite](https://sqlite.org), [Ollama](https://ollama.com), [whisper.cpp](https://github.com/ggml-org/whisper.cpp), [DINish](https://github.com/playbeing/dinish), [Iosevka](https://typeof.net/Iosevka/), [JetBrains Mono](https://www.jetbrains.com/lp/mono/), [Atkinson Hyperlegible](https://www.brailleinstitute.org/freefont/), [OpenDyslexic](https://opendyslexic.org), [Natural Earth](https://www.naturalearthdata.com), [Open-Meteo](https://open-meteo.com), [Exchange Rate API](https://www.exchangerate-api.com), [Nager.Date](https://date.nager.at), [Free Dictionary API](https://dictionaryapi.dev), [Wikipedia](https://www.wikipedia.org), and every project in the notices.

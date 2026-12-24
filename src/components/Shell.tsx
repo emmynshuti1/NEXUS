@@ -5,12 +5,13 @@ import { t } from '../lib/i18n'
 import { call } from '../lib/ipc'
 import type { Conversation, Screen } from '../lib/types'
 import { useApp } from '../store/app'
-import { newChat, setRail } from '../lib/commands'
+import { conversationItems, newChat, setRail } from '../lib/commands'
 import { Person } from './Avatar'
 import { FocusPill } from './Extras'
 import { Emblem, Icon } from './Icon'
 import { cx, IconButton, MenuButton, useSize } from './ui'
 import { tint } from '../lib/theme'
+import { statusOf } from '../lib/status'
 
 function Clock() {
   const [now, set] = useState(() => new Date())
@@ -78,7 +79,8 @@ export function WindowControls() {
 }
 
 export function Header() {
-  const { go, open, online, unseen, settings, updateReady, updateAvailable, installed, avatar } = useApp()
+  const { go, open, online, ai, unseen, settings, updateReady, updateAvailable, installed, avatar } = useApp()
+  const st = statusOf(online, ai)
   return (
     <header className="head" data-tauri-drag-region>
       <HeaderFrame />
@@ -90,20 +92,20 @@ export function Header() {
       <div className="head-right">
         <FocusPill />
         {(updateReady || (updateAvailable && !installed)) && <button type="button" className="pill update-pill" title={updateReady ? t('Version {v} is ready to install', { v: updateReady }) : t('Version {v} is available.', { v: updateAvailable! })} onClick={() => open({ kind: 'updates' })}><Icon name="download" size={16} /><span>{t('Update')}</span></button>}
-        <form role="search" className="search" onSubmit={(e) => { e.preventDefault(); open({ kind: 'palette' }) }}>
+        <form role="search" className="search" title={t('Search everything')} data-cmd="search" data-tip={t('Finds conversations, tasks, notes, events, documents and every command of NEXUS.')} onSubmit={(e) => { e.preventDefault(); open({ kind: 'palette' }) }}>
           <Icon name="search" size={21} />
           <input id="global-search" value="" onChange={(e) => open({ kind: 'palette', q: e.target.value })}
             onClick={() => open({ kind: 'palette' })} placeholder={t('Search...')} aria-label={t('Search conversations, tasks, notes, activity and commands')} autoComplete="off" />
         </form>
         <span className="head-ic">
-          <IconButton icon="bell" size={24} label={unseen ? t('Notifications, {n} need attention', { n: unseen }) : t('Notifications')} onClick={() => go('activity')} />
+          <IconButton icon="bell" size={24} label={unseen ? t('Notifications, {n} need attention', { n: unseen }) : t('Notifications')} cmd="activity" tip={t('Opens the activity. The number counts warnings and errors you have not seen yet.')} onClick={() => go('activity')} />
           {unseen > 0 && <i className="badge" aria-hidden="true">{unseen > 9 ? '9+' : unseen}</i>}
         </span>
-        <IconButton icon="gear" size={24} label={t('Settings')} className="head-ic" onClick={() => go('settings')} />
-        <button type="button" className={cx('icon-btn head-ic head-me', avatar && 'pic')} aria-label={settings.userName ? t('Profile: {name}', { name: settings.userName }) : t('Profile')} title={settings.userName || t('Profile')} onClick={() => go('settings', 'general')}><Person size={32} icon={24} /></button>
-        <div className={cx('pill head-pill', !online && 'off')} role="status" title={online ? t('This computer has a network connection') : t('No network connection. Local models still work.')}>
-          <i className="dot" />{online ? t('Online') : t('Offline')}
-        </div>
+        <IconButton icon="gear" size={24} label={t('Settings')} className="head-ic" cmd="settings" tip={t('Models, voice, appearance, accessibility, privacy, shortcuts and updates.')} onClick={() => go('settings')} />
+        <button type="button" className={cx('icon-btn head-ic head-me', avatar && 'pic')} aria-label={settings.userName ? t('Profile: {name}', { name: settings.userName }) : t('Profile')} title={settings.userName || t('Profile')} data-tip={t('Your name and picture, as they are shown in conversations.')} onClick={() => go('settings', 'general')}><Person size={32} icon={24} /></button>
+        <button type="button" className={cx('pill head-pill', !st.ok && 'off')} title={t('Connection')} data-cmd="connection" data-tip={st.tip} onClick={() => open({ kind: 'status' })}>
+          <i className="dot" />{st.word}
+        </button>
       </div>
       <WindowControls />
     </header>
@@ -111,46 +113,31 @@ export function Header() {
 }
 
 const NAV: [Screen, string, string][] = [['dashboard', 'home', 'Dashboard'], ['assistant', 'chat', 'Assistant'], ['system', 'monitor', 'System'], ['activity', 'list', 'Activity']]
-
-export function useConversationMenu() {
-  const { open, select, go, fail } = useApp()
-  return (c: Conversation) => {
-    const patch = (p: object) => call('conversation_update', { id: c.id, patch: p }).catch(fail)
-    return [
-      { label: t('Open'), icon: 'chat', run: () => { void select(c.id); go('assistant') } },
-      { label: t('Rename'), icon: 'edit', run: () => open({ kind: 'prompt', title: t('Rename conversation'), label: t('Title'), value: c.title, action: t('Rename'), run: (v) => void patch({ title: v }) }) },
-      { label: c.pinned ? t('Unpin') : t('Pin'), icon: 'pin', run: () => void patch({ pinned: !c.pinned }) },
-      { label: t('Move to folder'), icon: 'folder', run: () => open({ kind: 'prompt', title: t('Move to folder'), label: t('Folder name (empty for none)'), value: c.folder, action: t('Move'), run: (v) => void patch({ folder: v }) }) },
-      { label: t('Export as Markdown'), icon: 'upload', run: () => void call('conversation_export', { id: c.id }).catch(fail) },
-      { label: t('Delete'), icon: 'trash', danger: true, run: () => open({ kind: 'confirm', title: t('Delete conversation?'), body: t('“{title}” and its {n} messages will be permanently deleted.', { title: c.title, n: c.messages }), action: t('Delete'), danger: true, run: () => call('conversation_delete', { id: c.id }).catch(fail) }) },
-    ]
-  }
-}
+const navTip = (s: Screen) => ({ dashboard: t('Everything at a glance. You choose which cards are here.'), assistant: t('Your conversations with NEXUS, typed or spoken.'), system: t('How this computer is doing, live and over time.'), activity: t('Everything NEXUS did, with time and details.'), settings: '' })[s]
 
 export function Sidebar() {
   const { screen, go, conversations, active, select, version, busy, open, ai, online, rail } = useApp()
-  const menu = useConversationMenu()
+  const st = statusOf(online, ai)
   const groups = useMemo(() => {
     const m = new Map<string, Conversation[]>()
     for (const c of conversations.slice(0, 200)) m.set(c.folder, [...(m.get(c.folder) ?? []), c])
     return [...m].sort(([a], [b]) => (a === '' ? -1 : b === '' ? 1 : a.localeCompare(b)))
   }, [conversations])
   const fresh = () => newChat()
-  const ok = ai.state === 'online' || ai.state === 'unknown' || (ai.state === 'none' && online)
   return (
     <aside className="side panel f-dash" aria-label={t('Navigation')}>
       <nav aria-label={t('Main')}>
         {NAV.map(([id, icon, label]) => (
-          <button key={id} type="button" className={cx('nav', screen === id && 'on')} aria-current={screen === id ? 'page' : undefined} onClick={() => go(id)} title={t(label)}>
+          <button key={id} type="button" className={cx('nav', screen === id && 'on')} aria-current={screen === id ? 'page' : undefined} onClick={() => go(id)} title={t(label)} data-cmd={id} data-tip={navTip(id)}>
             <Icon name={icon} size={28} stroke={1.5} /><span>{t(label)}</span>
           </button>
         ))}
       </nav>
       <div className="conv-head">
-        <button type="button" className="conv-label" onClick={() => open({ kind: 'conversations' })} title={t('Search and organise conversations')}>{t('CONVERSATIONS')}</button>
-        <IconButton icon="plusCircle" size={25} label={t('New conversation')} onClick={fresh} />
+        <button type="button" className="conv-label" onClick={() => open({ kind: 'conversations' })} title={t('All conversations')} data-cmd="allChats" data-tip={t('Search, rename, pin, sort into folders, export or delete.')}>{t('CONVERSATIONS')}</button>
+        <IconButton icon="plusCircle" size={25} label={t('New conversation')} cmd="newConversation" tip={t('Starts an empty conversation. The current one is kept.')} onClick={fresh} />
       </div>
-      <button type="button" className="new-conv" onClick={fresh} title={t('New Conversation')}><Icon name="plus" size={22} stroke={1.5} /><span>{t('New Conversation')}</span></button>
+      <button type="button" className="new-conv" onClick={fresh} title={t('New Conversation')} data-cmd="newConversation" data-tip={t('Starts an empty conversation. The current one is kept.')}><Icon name="plus" size={22} stroke={1.5} /><span>{t('New Conversation')}</span></button>
       <div className="conv-list">
         {groups.map(([folder, list]) => (
           <div key={folder} role="group" aria-label={folder || t('Conversations')}>
@@ -161,7 +148,7 @@ export function Sidebar() {
                   <span className="conv-ic">{busy.has(c.id) ? <span className="spinner" /> : <Icon name={c.temporary ? 'incognito' : c.pinned ? 'pin' : 'chat'} size={20} />}</span>
                   <span className="conv-tx"><b>{c.title}</b><small>{when(c.updatedAt)}</small></span>
                 </button>
-                <MenuButton items={menu(c)} label={t('Options for {title}', { title: c.title })} className="icon-btn conv-more"><Icon name="more" size={16} stroke={2.6} /></MenuButton>
+                <MenuButton items={conversationItems(c)} label={t('Options for {title}', { title: c.title })} className="icon-btn conv-more"><Icon name="more" size={16} stroke={2.6} /></MenuButton>
               </div>
             ))}
           </div>
@@ -169,9 +156,9 @@ export function Sidebar() {
         {!conversations.length && <p className="conv-empty">{t('Your conversations will appear here.')}</p>}
       </div>
       <footer className="side-foot">
-        <i className={cx('dot', !ok && 'warn')} aria-hidden="true" />{rail && <IconButton icon="chevronRight" size={13} label={t('Wide sidebar')} onClick={() => setRail(false)} />}
-        <button type="button" onClick={() => go('settings', 'about')} title={t('About NEXUS')}>NEXUS v{version}</button>
-        <span className="side-state">{ok ? t('ready') : ai.state === 'none' ? t('no AI') : ai.state === 'unknown' ? t('standby') : t(ai.state)}</span>
+        <i className={cx('dot', !st.ok && 'warn')} aria-hidden="true" />{rail && <IconButton icon="chevronRight" size={13} label={t('Wide sidebar')} onClick={() => setRail(false)} />}
+        <button type="button" onClick={() => go('settings', 'about')} title={t('About NEXUS')} data-tip={t('Version, licence, privacy and updates.')}>NEXUS v{version}</button>
+        <span className="side-state" title={t('State of the AI model')} data-tip={st.aiTip}>{st.ok && st.aiOk ? t('ready') : st.ai.toLowerCase()}</span>
       </footer>
     </aside>
   )

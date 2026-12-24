@@ -117,14 +117,14 @@ export function Tour({ done }: { done: () => void }) {
 }
 
 const NEWS: [string, string, string][] = [
-  ['mic', 'Voice from your provider', 'Gemini, OpenAI or a compatible service can listen and speak, in more than a hundred languages.'],
-  ['wave', 'Talk with NEXUS', 'A spoken conversation without touching the keyboard.'],
-  ['external', 'Open NEXUS from anywhere', 'Alt+N opens it and Ctrl+Alt+Space asks one question, even while it is closed.'],
-  ['user', 'Your picture and name', 'Choose a picture in Settings, General. It appears everywhere at once.'],
-  ['palette', 'Themes, colours and fonts', 'Light, midnight, six accents or your own, and fonts that are easier to read.'],
-  ['bolt', 'Many more actions', 'Sound, brightness, windows, files, weather, web pages, timers and more, always with your permission.'],
-  ['sun', 'Briefing, focus and insights', 'Your day in one view, a focus timer, and how you use NEXUS.'],
-  ['download', 'Updates that install themselves', 'NEXUS downloads new versions and installs them when it closes.'],
+  ['wave', 'The voice leads, the text follows', 'With reading aloud on, NEXUS speaks first and writes the reply along with its voice.'],
+  ['sidebar', 'Your own arrangement', 'Hide, show or fold cards with the three dots in their corner, or all at once under Choose cards.'],
+  ['zoomOut', 'Fits at every size', 'Zooming out shows more cards and columns. Larger text and icons get the room they need.'],
+  ['bolt', '200 actions', 'Window layout, text tools, files, dates, currencies, the clipboard and much more, always with your permission.'],
+  ['keyboard', 'More than 100 shortcuts', 'Fifteen of them work in every application, for example Ctrl+Alt+S for a screenshot.'],
+  ['wifi', 'One clear state', 'Online and offline now mean the same everywhere. Click the word to see the internet and the AI model separately.'],
+  ['chart', 'Whole curves', 'Times without readings are shaded and bridged, so a graph no longer falls into pieces.'],
+  ['info', 'Explanations', 'Point at a button, a card or a number to learn what it means, with its shortcut.'],
 ]
 export function News({ onClose }: { onClose: () => void }) {
   const { version, set, go } = useApp()

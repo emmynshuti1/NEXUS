@@ -164,7 +164,7 @@ async fn build_request(st: &AppState, cfg: &Config, p: &dyn Provider, model: &st
     let last_user = history.iter().rev().find(|m| m.role == "user").map(|m| m.content.clone()).unwrap_or_default();
     // The words of the last three questions decide which actions a small local model is told about.
     let topic: String = history.iter().rev().filter(|m| m.role == "user").take(3).map(|m| m.content.as_str()).collect::<Vec<_>>().join(" ");
-    let specs = if caps.tools { tools::offered(st, cfg.is_local().then_some(topic.as_str())) } else { vec![] };
+    let specs = if caps.tools { tools::offered(st, &topic, !cfg.is_local()) } else { vec![] };
     let mut system = system_prompt(st, cfg, !specs.is_empty());
     // Local excerpts are added automatically only for local models. A cloud model has to ask through the tool.
     if s.knowledge_enabled && cfg.is_local() {
@@ -389,7 +389,8 @@ async fn reply(app: AppHandle, mut m: Message, provider: String, model: String, 
     let st = app.state::<AppState>();
     let t0 = Instant::now();
     let r = converse(&app, &mut m, &provider, &model, &cancel, t0).await;
-    m.latency_ms = Some(t0.elapsed().as_millis() as i64);
+    let waited = st.waits.lock().unwrap_or_else(|p| p.into_inner()).remove(&m.id).unwrap_or(0);
+    m.latency_ms = Some((t0.elapsed().as_millis() as i64 - waited).max(0));
     let title = conv::get(&st, m.conversation_id).ok().filter(|c| !c.temporary).map(|c| c.title).unwrap_or_default();
     match r {
         Ok(()) => {
@@ -523,8 +524,28 @@ async fn converse(app: &AppHandle, m: &mut Message, provider: &str, model: &str,
     Ok(())
 }
 
-async fn call_tool(app: &AppHandle, m: &mut Message, cfg: &Config, c: providers::ToolCall, cancel: &CancellationToken) -> Result<ToolResult> {
+/// The action inside a call of `use_action`. Models write its arguments as text or directly as an object.
+fn unwrap_action(args: &std::result::Result<serde_json::Value, String>) -> (String, std::result::Result<serde_json::Value, String>) {
+    let Ok(a) = args else { return (tools::USE.into(), args.clone()) };
+    let inner = match &a["arguments"] {
+        serde_json::Value::String(s) => providers::parse_args(s),
+        serde_json::Value::Null => Ok(json!({})),
+        o => Ok(o.clone()),
+    };
+    (a["action"].as_str().unwrap_or("").to_string(), inner)
+}
+
+async fn call_tool(app: &AppHandle, m: &mut Message, cfg: &Config, mut c: providers::ToolCall, cancel: &CancellationToken) -> Result<ToolResult> {
     let st = app.state::<AppState>();
+    // The provider expects the answer under the name it called.
+    let called = c.name.clone();
+    if c.name == tools::FIND {
+        let words = c.args.as_ref().ok().and_then(|a| a["words"].as_str()).unwrap_or("").to_string();
+        return Ok(ToolResult { id: c.id, name: called, content: crate::extra::find(&words, |d| tools::usable(&st)(d)), is_error: false });
+    }
+    if c.name == tools::USE {
+        (c.name, c.args) = unwrap_action(&c.args);
+    }
     let show = |m: &Message| {
         let _ = app.emit("chat", json!({"type":"tools","conversationId":m.conversation_id,"id":m.id,"tools":m.tools}));
     };
@@ -550,7 +571,7 @@ async fn call_tool(app: &AppHandle, m: &mut Message, cfg: &Config, c: providers:
             m.tools[i].status = "error".into();
             m.tools[i].result = e.to_string();
             show(m);
-            return Ok(fail(&c.id, &c.name, e.to_string()));
+            return Ok(fail(&c.id, &called, e.to_string()));
         }
     };
     let cloud = !cfg.is_local();
@@ -561,14 +582,17 @@ async fn call_tool(app: &AppHandle, m: &mut Message, cfg: &Config, c: providers:
             m.tools[i].status = "waiting".into();
             show(m);
             let why = if cloud && d.risk == tools::Risk::Private { format!("The result will be sent to {}.", cfg.name) } else { String::new() };
-            tools::ask_user(app, m.conversation_id, d, &args, &why, cancel).await?
+            let t = Instant::now();
+            let yes = tools::ask_user(app, m.conversation_id, d, &args, &why, cancel).await;
+            *st.waits.lock().unwrap_or_else(|p| p.into_inner()).entry(m.id).or_default() += t.elapsed().as_millis() as i64;
+            yes?
         }
     };
     if !allowed {
         m.tools[i].status = "denied".into();
         show(m);
         activity::info(app, "user", "command", "stop", format!("Declined: {}", d.title), m.tools[i].detail.clone());
-        return Ok(fail(&c.id, &c.name, "The user declined this action.".into()));
+        return Ok(fail(&c.id, &called, "The user declined this action.".into()));
     }
     m.tools[i].status = "running".into();
     show(m);
@@ -580,12 +604,12 @@ async fn call_tool(app: &AppHandle, m: &mut Message, cfg: &Config, c: providers:
             if d.risk != tools::Risk::Read {
                 activity::info(app, "nexus", "command", "bolt", d.title, m.tools[i].detail.clone());
             }
-            ToolResult { id: c.id, name: c.name, content: t, is_error: false }
+            ToolResult { id: c.id, name: called, content: t, is_error: false }
         }
         Err(e) => {
             m.tools[i].status = "error".into();
             m.tools[i].result = e.to_string();
-            fail(&c.id, &c.name, e.to_string())
+            fail(&c.id, &called, e.to_string())
         }
     };
     show(m);

@@ -2,7 +2,7 @@
 
 Bug reports, ideas and pull requests are welcome. Please open an issue before starting something large.
 
-The repository has no open-source licence yet (see [README](README.md#licence)). By opening a pull request you agree that your contribution may be used in NEXUS.
+NEXUS is [MIT-licensed](LICENSE). By opening a pull request you agree that your contribution is published under the same licence.
 
 ## Set up
 
@@ -26,7 +26,8 @@ $env:NEXUS_DATA_DIR = "$PWD\.dev-data.local"
 | `npm run lint`, `npm run typecheck` | Interface code |
 | `npm test` | Interface units, including Markdown safety |
 | `npm run strings` | Every text has a French translation |
-| `npm run test:ui` | Interactions, WCAG checks (axe) and 14 window sizes. Needs `npm run dev` in another terminal |
+| `npm run test:ui` | Interactions, WCAG checks (axe), and the layout at many window sizes, zoom levels, text and icon sizes. Needs `npm run dev` in another terminal. `ONLY=use`, `ONLY=axe` or `ONLY=layout` runs one part |
+| `node scripts/test-actions.mjs <NEXUS.exe> --safe` | The actions of the assistant in the real program, with a stand-in model and data of its own |
 | `cargo clippy --all-targets -- -D warnings`, `cargo test --lib` | Core, run in `src-tauri` |
 | `npm run package` | Installer, executable, portable archive, checksums |
 

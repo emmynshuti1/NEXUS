@@ -2,6 +2,29 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
+## 1.2.0
+
+### New
+- **The voice leads.** With reading aloud on, NEXUS speaks first and writes the reply along with its voice, sentence by sentence while the model is still writing. *Show all* skips ahead, and a setting brings the old order back
+- **218 actions** instead of 78: window layout, text tools, dates and time zones, currencies, public holidays, Wikipedia, duplicate files, ZIP, clipboard, microphone, notes, tasks, conversations and NEXUS itself. Online models are told only about those that fit and can look up the rest
+- **116 shortcuts** instead of 38. Fifteen work in every application, even while NEXUS is closed
+- **Cards can be hidden, shown and folded**, on the card itself, in one list (Alt+A), or under Settings, Cards. The right column of Assistant and Activity has its own button
+- **More cards when there is room**: coming up, notes, computer health, saved messages, top programs, drives, kinds of events
+- **Explanations at the pointer** for buttons, cards and numbers, with their shortcut. They also show texts that are cut off
+- **Icon size**, beside zoom and text size
+- One state for the connection. The header and the assistant always agree, and a click explains the internet and the AI model separately
+- The source is now under the MIT licence
+
+### Fixed
+- Zoomed out, the content stayed small in the middle of large empty cards, and the settings used half of the width
+- Larger text ran into other text or out of its card. The layout now counts text and icon size like a smaller window
+- The title of the mission timeline pushed its choice of days out of the card
+- After one overloaded answer of an online provider, the assistant said OFFLINE until the next success, while the header said Online
+- Graphs fell into pieces when NEXUS had been closed. Those times are now shaded and bridged with a dashed line
+- The average response time included the time NEXUS waited for your permission
+- With the quick assistant and the main window on the same conversation, a reply could be spoken twice
+- Pressing the circle of a spoken conversation while the microphone was still opening ended the conversation
+
 ## 1.1.1
 
 ### Fixed

@@ -17,12 +17,15 @@ use tauri::{AppHandle, Emitter, Manager};
 use tokio_util::sync::CancellationToken;
 
 macro_rules! defs {
-    ($($name:literal $group:ident $risk:ident $title:literal $desc:literal [$($req:literal),*] $props:literal $words:literal;)*) => {
-        pub const MORE: &[Def] = &[$(Def { name: $name, title: $title, description: $desc, risk: Risk::$risk, group: stringify!($group), words: $words, props: $props, required: &[$($req),*] }),*];
+    ($list:ident: $($name:literal $group:ident $risk:ident $title:literal $desc:literal [$($req:literal),*] $props:literal $words:literal;)*) => {
+        pub const $list: &[Def] = &[$(Def { name: $name, title: $title, description: $desc, risk: Risk::$risk, group: stringify!($group), words: $words, props: $props, required: &[$($req),*] }),*];
     };
 }
 
+pub(crate) use defs;
+
 defs! {
+    MORE:
     // computer
     "get_hardware_info" computer Read "Read hardware details" "Processor, graphics, memory, storage and Windows version of this computer." [] "{}" "specs processor graphics gpu ram windows version model computer laptop ordinateur";
     "get_network_info" computer Private "Read network details" "Local IP address, computer name and current network speed." [] "{}" "ip address network wifi internet hostname speed réseau";
@@ -96,10 +99,10 @@ defs! {
     "date_difference" numbers Read "Count days between dates" "Days between two dates, and the weekday of the second. Without a start it counts from today." ["to"] r#"{"from":{"type":"string","description":"YYYY-MM-DD"},"to":{"type":"string","description":"YYYY-MM-DD"}}"# "days until weeks between date weekday jours";
 }
 
-fn int(a: &Value, k: &str) -> i64 {
+pub fn int(a: &Value, k: &str) -> i64 {
     a[k].as_i64().unwrap_or(0)
 }
-async fn blocking<T: Send + 'static>(f: impl FnOnce() -> Result<T> + Send + 'static) -> Result<T> {
+pub async fn blocking<T: Send + 'static>(f: impl FnOnce() -> Result<T> + Send + 'static) -> Result<T> {
     tauri::async_runtime::spawn_blocking(f).await?
 }
 
@@ -186,12 +189,12 @@ fn random(b: &mut [u8]) -> Result<()> {
 }
 
 /// An authorised folder, or a folder inside one.
-fn folder(st: &AppState, p: &str) -> Result<PathBuf> {
+pub fn folder(st: &AppState, p: &str) -> Result<PathBuf> {
     let d = knowledge::authorize(st, p)?;
     if d.is_dir() { Ok(d) } else { Err(Error::invalid("That is not a folder.")) }
 }
 /// Puts a file somewhere new. Existing files are kept and programs are refused.
-fn place(st: &AppState, from: &str, dir: &Path, name: &str, moved: bool) -> Result<String> {
+pub fn place(st: &AppState, from: &str, dir: &Path, name: &str, moved: bool) -> Result<String> {
     let src = knowledge::authorize(st, from)?;
     if !src.is_file() {
         return Err(Error::invalid("Only single files can be moved or copied."));
@@ -212,7 +215,7 @@ fn place(st: &AppState, from: &str, dir: &Path, name: &str, moved: bool) -> Resu
     Ok(format!("{} to {}", if moved { "Moved" } else { "Copied" }, to.display()))
 }
 /// A plain file or folder name: no path, no reserved device, nothing Windows would reject.
-fn plain_name(n: &str) -> Result<String> {
+pub fn plain_name(n: &str) -> Result<String> {
     let t = n.trim().trim_end_matches(['.', ' ']);
     let stem = t.split('.').next().unwrap_or("").to_uppercase();
     let reserved = matches!(stem.as_str(), "CON" | "PRN" | "AUX" | "NUL") || (stem.len() == 4 && (stem.starts_with("COM") || stem.starts_with("LPT")) && stem.ends_with(|c: char| c.is_ascii_digit()));
@@ -239,7 +242,10 @@ fn gather(roots: Vec<knowledge::Folder>, keep: impl Fn(&std::fs::Metadata) -> bo
 
 /// Where pictures of the screen are kept.
 pub fn save_screenshot(app: &AppHandle) -> Result<PathBuf> {
-    let dir = app.path().picture_dir()?.join("NEXUS");
+    save_screenshot_in(&app.path().picture_dir()?)
+}
+pub fn save_screenshot_in(pictures: &Path) -> Result<PathBuf> {
+    let dir = pictures.join("NEXUS");
     std::fs::create_dir_all(&dir)?;
     let p = dir.join(format!("Screenshot {}.png", chrono::Local::now().format("%Y-%m-%d %H-%M-%S")));
     std::fs::write(&p, desktop::capture()?)?;
@@ -315,7 +321,7 @@ pub async fn run(app: &AppHandle, name: &str, a: &Value) -> Result<String> {
             "The computer is locked.".into()
         }
         "sleep_computer" => {
-            desktop::sleep()?;
+            desktop::sleep(false)?;
             "The computer goes to sleep in three seconds.".into()
         }
         "shut_down_computer" | "restart_computer" => {
@@ -610,14 +616,14 @@ pub async fn run(app: &AppHandle, name: &str, a: &Value) -> Result<String> {
             format!("{v} {} = {} {}", s("from"), format!("{r:.8e}").parse::<f64>().unwrap_or(r), s("to"))
         }
         "date_difference" => days_between(a["from"].as_str(), &s("to"))?,
-        _ => return Err(Error::invalid(format!("Unknown tool: {name}."))),
+        _ => return crate::extra::run(app, name, a).await,
     })
 }
 
-fn note(st: &AppState, id: i64) -> Result<Item> {
+pub fn note(st: &AppState, id: i64) -> Result<Item> {
     automation::items(st, "notes")?.into_iter().find(|n| n.id == id).ok_or_else(|| Error::NotFound("That note no longer exists.".into()))
 }
-fn clip_long(s: &str) -> String {
+pub fn clip_long(s: &str) -> String {
     s.chars().take(30_000).collect()
 }
 /// Spaces must be %20 here. Mail applications show the + of ordinary form encoding literally.

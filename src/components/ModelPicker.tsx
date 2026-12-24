@@ -52,7 +52,7 @@ export function ModelPicker() {
   }
   return (
     <div ref={box} className="picker" onKeyDown={open ? key : undefined}>
-      <button type="button" className="pill big model" aria-haspopup="listbox" aria-expanded={open} title={t('Change model')} onClick={() => set(!open)}>
+      <button type="button" className="pill big model" aria-haspopup="listbox" aria-expanded={open} title={t('Change model')} data-cmd="models" data-tip={t('Shows all models of your providers and of this computer.')} onClick={() => set(!open)}>
         {ai.model ? modelLabel(ai.model) : t('CHOOSE MODEL')}
       </button>
       {open && (

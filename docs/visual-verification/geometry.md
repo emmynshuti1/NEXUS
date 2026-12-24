@@ -9,7 +9,7 @@ All values in pixels at 1678 x 937. Reference values were measured from the desi
 | dashboard | `.new-conv` | 33, 389, 268, 430 | 33, 388, 268, 430 | 1.0 px |
 | dashboard | `.conv.on` | 30, 444, 271, 498 | 30, 443, 272, 497 | 1.0 px |
 | dashboard | `.search` | 1168, 20, 1430, 58 | 1166, 20, 1429, 58 | 2.2 px |
-| dashboard | `.head-pill` | 1588, 21, 1661, 57 | 1586, 21, 1661, 57 | 2.2 px |
+| dashboard | `.head-pill` | 1588, 21, 1661, 57 | 1586, 22, 1661, 57 | 2.2 px |
 | dashboard | `.hero` | 303, 94, 1245, 385 | 303, 94, 1245, 385 | 0.0 px |
 | dashboard | `.feed` | 1260, 95, 1660, 440 | 1260, 94, 1660, 440 | 1.0 px |
 | dashboard | `.card.cpu` | 304, 402, 480, 617 | 304, 402, 480, 617 | 0.1 px |
@@ -34,10 +34,10 @@ All values in pixels at 1678 x 937. Reference values were measured from the desi
 | assistant | `.core` | 1286, 94, 1659, 441 | 1287, 94, 1660, 440 | 1.0 px |
 | assistant | `.stats` | 1286, 452, 1659, 694 | 1287, 451, 1660, 692 | 2.0 px |
 | assistant | `.actions` | 1286, 701, 1659, 886 | 1287, 702, 1660, 887 | 1.5 px |
-| system | `.sys-main` | 300, 94, 1126, 457 | 300, 94, 1126, 457 | 0.0 px |
+| system | `.sys-main` | 300, 94, 1126, 457 | 300, 94, 1127, 457 | 0.9 px |
 | system | `.sys-stats` | 1142, 94, 1659, 457 | 1142, 94, 1660, 457 | 1.0 px |
 | system | `.sys-act` | 301, 472, 905, 723 | 300, 473, 905, 724 | 1.0 px |
-| system | `.sys-info` | 921, 472, 1295, 723 | 921, 473, 1295, 724 | 0.5 px |
+| system | `.sys-info` | 921, 472, 1295, 723 | 920, 473, 1295, 724 | 0.6 px |
 | system | `.sys-hw` | 1310, 472, 1659, 723 | 1310, 473, 1660, 724 | 1.0 px |
 | system | `.sys-logs` | 301, 739, 1067, 911 | 300, 739, 1067, 911 | 1.0 px |
 | system | `.sys-quick` | 1083, 739, 1659, 910 | 1083, 739, 1660, 911 | 1.0 px |

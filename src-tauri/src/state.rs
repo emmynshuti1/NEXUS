@@ -19,6 +19,10 @@ pub struct AppState {
     pub http: reqwest::Client,
     pub jobs: Mutex<HashMap<String, CancellationToken>>,
     pub approvals: Mutex<HashMap<u64, oneshot::Sender<bool>>>,
+    /// Milliseconds a reply has waited for the user's permission. They say nothing about the speed of a model.
+    pub waits: Mutex<HashMap<i64, i64>>,
+    /// What a window should do once it has loaded, by window name.
+    pub pending: Mutex<HashMap<String, String>>,
     pub next_id: AtomicU64,
     /// Sampling slows down while no window can show the result.
     pub visible: AtomicBool,
@@ -52,6 +56,8 @@ impl AppState {
             http,
             jobs: Default::default(),
             approvals: Default::default(),
+            waits: Default::default(),
+            pending: Default::default(),
             next_id: AtomicU64::new(1),
             visible: AtomicBool::new(true),
             runtime: Mutex::new(None),

@@ -3,7 +3,7 @@
 **Windows says it protected my PC.** Releases are not code-signed. Check the file against `SHA256SUMS.txt`, then choose *More info*, *Run anyway*.
 
 ```powershell
-Get-FileHash .\NEXUS-Setup-x64-1.1.1.msi -Algorithm SHA256
+Get-FileHash .\NEXUS-Setup-x64-1.2.0.msi -Algorithm SHA256
 ```
 
 **NEXUS does not start, or the window stays empty.** Install the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Windows 11 includes it. If the window shows display faults, turn off *Settings, Appearance, Use the graphics card for drawing* and restart.

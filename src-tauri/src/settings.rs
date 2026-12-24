@@ -28,10 +28,14 @@ settings! {
     splash: bool = true,
     sounds: bool = false,
     weather_place: String = String::new(),
+    /// Cards the user has shown, hidden or folded, by name. The names belong to the interface, see src/lib/cards.ts.
+    cards: BTreeMap<String, String> = BTreeMap::new(),
     quick_commands: Vec<String> = ["task", "calendar", "info", "updates", "clear", "workflow"].map(String::from).to_vec(),
     // appearance
     ui_scale: f32 = 1.0,
     text_scale: f32 = 1.0,
+    icon_scale: f32 = 1.0,
+    tooltips: String = "full".into(),
     glow: f32 = 1.0,
     globe_quality: String = "high".into(),
     animations: bool = true,
@@ -79,6 +83,8 @@ settings! {
     stt_language: String = "auto".into(),
     auto_send: bool = false,
     speak_replies: bool = false,
+    /// The text of a spoken reply appears along with the voice.
+    write_with_voice: bool = true,
     tts_engine: String = "auto".into(),
     /// Chosen voice per provider id.
     cloud_voices: BTreeMap<String, String> = BTreeMap::new(),
@@ -150,6 +156,93 @@ pub fn default_shortcuts() -> BTreeMap<String, String> {
         ("zoomReset", "Ctrl+0"),
         ("cheatSheet", "Ctrl+/"),
         ("help", "F1"),
+        // Everywhere in Windows. Letters that few keyboards use together with AltGr.
+        ("talkAnywhere", "Ctrl+Alt+T"),
+        ("askScreen", "Ctrl+Alt+G"),
+        ("askClipboard", "Ctrl+Alt+V"),
+        ("quickNote", "Ctrl+Alt+K"),
+        ("quickTask", "Ctrl+Alt+J"),
+        ("briefingAnywhere", "Ctrl+Alt+B"),
+        ("focusAnywhere", "Ctrl+Alt+F"),
+        ("systemAnywhere", "Ctrl+Alt+Y"),
+        ("saveScreenshot", "Ctrl+Alt+S"),
+        ("muteSound", "Ctrl+Alt+D"),
+        ("playPause", "Ctrl+Alt+P"),
+        ("keepOnTop", "Ctrl+Alt+H"),
+        ("stopVoice", "Ctrl+Alt+X"),
+        // Conversation
+        ("pasteCopied", "Alt+V"),
+        ("stopReply", "Ctrl+Shift+X"),
+        ("firstMessage", "Alt+Home"),
+        ("lastMessage", "Alt+End"),
+        ("allChats", "Ctrl+H"),
+        ("renameChat", "F2"),
+        ("pinChat", "Ctrl+Shift+U"),
+        ("moveChat", "Alt+M"),
+        ("exportChat", "Ctrl+E"),
+        ("deleteChat", "Ctrl+Shift+Delete"),
+        ("compareModels", "Alt+C"),
+        // the last reply
+        ("editLast", "Ctrl+Shift+E"),
+        ("saveLast", "Ctrl+D"),
+        ("noteLast", "Ctrl+Shift+J"),
+        ("tasksLast", "Ctrl+Shift+T"),
+        ("branchLast", "Ctrl+Shift+B"),
+        ("shorter", "Alt+1"),
+        ("simpler", "Alt+2"),
+        ("deeper", "Alt+3"),
+        ("whatNext", "Alt+4"),
+        ("translateLast", "Alt+5"),
+        // voice
+        ("faster", "Alt+."),
+        ("slower", "Alt+,"),
+        ("writeAlong", "Alt+W"),
+        ("handsFree", "Alt+H"),
+        // screens
+        ("nextScreen", "Ctrl+Tab"),
+        ("previousScreen", "Ctrl+Shift+Tab"),
+        ("providerSettings", "Alt+Shift+P"),
+        ("localSettings", "Alt+Shift+M"),
+        ("voiceSettings", "Alt+Shift+V"),
+        ("lookSettings", "Alt+Shift+A"),
+        ("accessSettings", "Alt+Shift+E"),
+        ("privacySettings", "Alt+Shift+S"),
+        ("keySettings", "Alt+Shift+K"),
+        // tools
+        ("newNote", "Ctrl+Shift+A"),
+        ("notes", "Alt+J"),
+        ("reminders", "Alt+R"),
+        ("prompts", "Alt+P"),
+        ("savedMessages", "Alt+S"),
+        ("workflows", "Alt+L"),
+        ("documents", "Alt+D"),
+        // this computer
+        ("health", "Ctrl+Shift+H"),
+        ("systemCheck", "Alt+X"),
+        ("systemInfo", "Alt+Q"),
+        ("processList", "Alt+T"),
+        ("batteryInfo", "Alt+B"),
+        ("networkInfo", "Alt+K"),
+        ("diskInfo", "Alt+U"),
+        ("temperatureInfo", "Alt+E"),
+        ("systemLogs", "Alt+Y"),
+        ("connection", "Alt+O"),
+        ("filterActivity", "Alt+F"),
+        // view
+        ("textLarger", "Alt+="),
+        ("textSmaller", "Alt+-"),
+        ("textNormal", "Alt+0"),
+        ("iconsLarger", "Alt+PageUp"),
+        ("iconsSmaller", "Alt+PageDown"),
+        ("cards", "Alt+A"),
+        ("sideColumn", "Alt+\\"),
+        ("accent", "Alt+Shift+L"),
+        ("highContrast", "Alt+Shift+C"),
+        // help and window
+        ("tour", "Alt+Shift+T"),
+        ("news", "Alt+Shift+N"),
+        ("updates", "Alt+Shift+U"),
+        ("quit", "Ctrl+Q"),
     ]
     .into_iter()
     .map(|(a, b)| (a.to_string(), b.to_string()))
@@ -191,13 +284,16 @@ impl Settings {
         self.line_spacing = clamp_f(self.line_spacing, 1.0, 1.8, 1.0);
         self.assistant_name.truncate(floor_char(&self.assistant_name, 24));
         self.weather_place.truncate(floor_char(&self.weather_place, 80));
-        self.quick_commands.truncate(6);
+        self.quick_commands.truncate(12);
+        self.cards.retain(|k, v| k.len() <= 40 && matches!(v.as_str(), "on" | "off" | "fold"));
+        one_of(&mut self.tooltips, &["full", "short", "off"]);
         one_of(&mut self.stt_model, &["base", "tiny", "small"]);
         one_of(&mut self.voice_mode, &["toggle", "hold"]);
         one_of(&mut self.temp_unit, &["C", "F"]);
         one_of(&mut self.keep_alive, &["5m", "0", "30m", "2h", "-1"]);
         self.ui_scale = clamp_f(self.ui_scale, 0.5, 3.0, 1.0);
         self.text_scale = clamp_f(self.text_scale, 0.8, 2.0, 1.0);
+        self.icon_scale = clamp_f(self.icon_scale, 0.8, 1.6, 1.0);
         self.glow = clamp_f(self.glow, 0.0, 1.5, 1.0);
         self.tts_rate = clamp_f(self.tts_rate, 0.5, 2.0, 1.0);
         self.temperature = self.temperature.filter(|v| v.is_finite()).map(|v| v.clamp(0.0, 2.0));
@@ -261,7 +357,7 @@ mod tests {
     fn new_shortcuts_respect_the_users_own() {
         let s: Settings = serde_json::from_str(r#"{"shortcuts":{"search":"Alt+N"},"sttEngine":"../x","quickCommands":["a","b","c","d","e","f","g"]}"#).unwrap();
         let s = s.sanitize();
-        assert_eq!((s.shortcuts["search"].as_str(), s.shortcuts["openApp"].as_str(), s.stt_engine.as_str(), s.quick_commands.len()), ("Alt+N", "", "auto", 6));
+        assert_eq!((s.shortcuts["search"].as_str(), s.shortcuts["openApp"].as_str(), s.stt_engine.as_str(), s.quick_commands.len()), ("Alt+N", "", "auto", 7));
         let d = default_shortcuts();
         let mut all: Vec<_> = d.values().collect();
         all.sort();

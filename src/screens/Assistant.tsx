@@ -5,13 +5,16 @@ import { QuickActions } from '../components/feeds'
 import { Emblem, Icon } from '../components/Icon'
 import { Markdown } from '../components/Markdown'
 import { ModelPicker } from '../components/ModelPicker'
+import { SavedCard } from '../components/Cards'
+import { CARDS, setCard, useCards, visible } from '../lib/cards'
+import { statusOf } from '../lib/status'
 import { Button, cx, IconButton, MenuButton, Panel, useSize, type MenuItem } from '../components/ui'
 import { bytes, time, tokens } from '../lib/format'
 import { t } from '../lib/i18n'
 import { call } from '../lib/ipc'
 import type { Conversation, Day, Message, ToolRecord } from '../lib/types'
-import { copyText, followUps, newChat, regenerate, setRail } from '../lib/commands'
-import { speak, stopSpeaking } from '../lib/voice'
+import { branch, copyText, followUps, newChat, regenerate, saveAsNote, setRail } from '../lib/commands'
+import { speak, stopSpeaking, useVoiceState } from '../lib/voice'
 import { Person } from '../components/Avatar'
 import { botName, nameOf, useApp } from '../store/app'
 import { tint } from '../lib/theme'
@@ -31,14 +34,16 @@ function Tools({ list }: { list: ToolRecord[] }) {
 }
 
 function Bubble({ m, last }: { m: Message; last: boolean }) {
-  const { fail, toast, select, open, settings, busy } = useApp()
+  const { fail, open, settings, busy } = useApp()
+  const lead = useVoiceState((s) => (s.lead?.id === m.id ? s.lead : null))
+  const text = lead ? m.content.slice(0, lead.shown) : m.content
   const me = botName(settings)
   const star = () => void call('message_star', { id: m.id, on: !m.starred }).then(() => useApp.setState((s) => ({ messages: s.messages.map((x) => (x.id === m.id ? { ...x, starred: !m.starred } : x)) }))).catch(fail)
   const inner = useRef<HTMLDivElement>(null)
   const [tall, setTall] = useState(false)
   // Replies from earlier sessions open folded. A reply that arrives while you read stays open.
   const [shut, setShut] = useState(m.createdAt < opened)
-  const live = m.status === 'streaming'
+  const live = m.status === 'streaming' || !!lead
   const [clip, setClip] = useState(false)
   // Folding hides whole sections, so a folded reply still ends cleanly. Only a single huge block is cut and faded.
   useLayoutEffect(() => {
@@ -61,8 +66,8 @@ function Bubble({ m, last }: { m: Message; last: boolean }) {
     { label: t('Stop reading'), icon: 'stop', run: stopSpeaking },
     { label: m.starred ? t('Remove from saved') : t('Save message'), icon: 'star', run: star },
     { label: t('Regenerate'), icon: 'refresh', run: () => (last ? retry() : open({ kind: 'confirm', title: t('Regenerate this reply?'), body: t('This reply and all later messages will be replaced. Use a branch to keep them.'), action: t('Regenerate'), run: retry })) },
-    { label: t('Branch from here'), icon: 'branch', run: () => void call<{ id: number }>('conversation_branch', { message: m.id }).then((c) => select(c.id)).then(() => toast(t('You are now in the branch.'), 'ok')).catch(fail) },
-    { label: t('Save as note'), icon: 'document', run: () => void call('item_save', { kind: 'notes', item: { id: 0, title: m.content.split('\n')[0].replace(/[#*]/g, '').slice(0, 80) || 'NEXUS', body: m.content, updatedAt: 0 } }).then(() => toast(t('Saved to your notes.'), 'ok')).catch(fail) },
+    { label: t('Branch from here'), icon: 'branch', run: () => branch(m) },
+    { label: t('Save as note'), icon: 'document', run: () => saveAsNote(m) },
   ]
   const folded = clip && shut && !live
   const secs = m.latencyMs ? `${(m.latencyMs / 1000).toFixed(1)}s` : ''
@@ -73,9 +78,9 @@ function Bubble({ m, last }: { m: Message; last: boolean }) {
         <header><b>{me}</b><time>{time(m.createdAt)}</time>{m.starred && <Icon name="star" size={13} fill className="starred" />}</header>
         {!live && <MenuButton items={items} label={t('Message actions')} className="msg-menu"><Icon name="more" size={16} stroke={2.6} /></MenuButton>}
         <Tools list={m.tools} />
-        {m.reasoning && <details className="think"><summary>{live && !m.content ? t('Thinking...') : t('Reasoning')}</summary><p>{m.reasoning}</p></details>}
+        {m.reasoning && <details className="think"><summary>{live && !text ? t('Thinking...') : t('Reasoning')}</summary><p>{m.reasoning}</p></details>}
         <div ref={inner} className={cx('msg-body', folded && 'clip')} style={folded ? { maxHeight: COLLAPSED } : undefined}>
-          {m.content ? <Markdown text={m.content} /> : live && !m.tools.length && <span className="typing" role="status" aria-label={t('NEXUS is thinking')}><i /><i /><i /></span>}
+          {text ? <Markdown text={text} /> : live && (!m.tools.length || !!lead) && <span className="typing" role="status" aria-label={t('NEXUS is thinking')}><i /><i /><i />{lead && m.content && <small>{t('Preparing the voice…')}</small>}</span>}
         </div>
         {err && (
           <div className="msg-err" role="alert"><Icon name="alert" size={18} /><span>{err.message}</span>
@@ -83,8 +88,9 @@ function Bubble({ m, last }: { m: Message; last: boolean }) {
           </div>
         )}
         <footer>
-          <span className={cx('state', m.status)}><i aria-hidden="true" />{live ? t('GENERATING') : m.status === 'error' ? t('FAILED') : m.status === 'cancelled' ? t('STOPPED') : t('GENERATED')}</span>
+          <span className={cx('state', live ? 'streaming' : m.status)}><i aria-hidden="true" />{lead && !lead.waiting ? t('SPEAKING') : live ? t('GENERATING') : m.status === 'error' ? t('FAILED') : m.status === 'cancelled' ? t('STOPPED') : t('GENERATED')}</span>
           {!live && <small title={[m.model, secs, m.tokensOut ? t('{n} tokens', { n: m.tokensOut }) : ''].filter(Boolean).join(' · ')}>• {time(m.createdAt)}</small>}
+          {lead && <button type="button" className="more" title={t('Show all')} data-tip={t('Stops the voice and shows the whole reply at once.')} onClick={stopSpeaking}><Icon name="stop" size={11} />{t('Show all')}</button>}
           {tall && !live && <button type="button" className="more" aria-expanded={!shut} onClick={() => setShut(!shut)}>{shut ? t('Show More') : t('Show Less')}<Icon name="chevronDown" size={11} stroke={2} style={shut ? undefined : { transform: 'rotate(180deg)' }} /></button>}
         </footer>
         {last && !live && !err && m.content && m.provider !== 'nexus' && settings.suggestions && !busy.has(m.conversationId) && <div className="follow" role="group" aria-label={t('Ways to continue')}>{followUps(m).map((f) => <button key={f.label} type="button" onClick={() => (f.run ? f.run() : void useApp.getState().send(f.text!))}>{f.label}</button>)}</div>}
@@ -97,6 +103,7 @@ function Mine({ m }: { m: Message }) {
   const { fail, settings } = useApp()
   const who = nameOf(settings)
   const [edit, setEdit] = useState<string | null>(null)
+  useEffect(() => { const h = (e: Event) => { if ((e as CustomEvent<number>).detail === m.id) setEdit(m.content) }; window.addEventListener('nexus-edit', h); return () => window.removeEventListener('nexus-edit', h) }, [m])
   const items: MenuItem[] = [
     { label: t('Edit and resend'), icon: 'edit', run: () => setEdit(m.content) },
     { label: t('Copy'), icon: 'copy', run: () => copyText(m.content) },
@@ -215,28 +222,34 @@ function Well({ w, h }: { w: number; h: number }) {
     </svg>
   )
 }
-function HeadLine({ w }: { w: number }) {
+/** `end` is where the title ends. The short accent under it is left out when longer text would run into it. */
+function HeadLine({ w, end }: { w: number; end: number }) {
   const m = w / 2 + 38
   if (!w) return null
   return (
     <svg className="head-line" width={w} height="16" fill="none" aria-hidden="true">
-      <path d={`M1 12H${m - 103}l6-7H${m + 100}l7 6 5 1M${m + 102} 5l5 7H${w - 4}l3-4`} stroke={tint('#1d68a6')} strokeWidth="1.2" /><path d={`M1 12h30M${m - 98} 5H${m + 100}l7 7h12M${w - 46} 12h42l3-4`} stroke={tint('#48aef0')} strokeWidth="1.5" /><path d={`M${m - 185} 1h74l5-4`} stroke={tint('#1a5088')} strokeWidth="1.1" />
+      <path d={`M1 12H${m - 103}l6-7H${m + 100}l7 6 5 1M${m + 102} 5l5 7H${w - 4}l3-4`} stroke={tint('#1d68a6')} strokeWidth="1.2" /><path d={`M1 12h30M${m - 98} 5H${m + 100}l7 7h12M${w - 46} 12h42l3-4`} stroke={tint('#48aef0')} strokeWidth="1.5" />{end < m - 195 && <path d={`M${m - 185} 1h74l5-4`} stroke={tint('#1a5088')} strokeWidth="1.1" />}
     </svg>
   )
 }
 
-function Line({ icon, tone, label, value, extra }: { icon: string; tone: string; label: string; value: string; extra?: ReactNode }) {
-  return <li><span className={cx('ring', tone)}><Icon name={icon} size={24} stroke={1.9} /></span><span className="ln-tx"><small>{label}</small><b title={value}>{value}</b></span>{extra}</li>
+function Line({ icon, tone, label, value, extra, tip }: { icon: string; tone: string; label: string; value: string; extra?: ReactNode; tip: string }) {
+  return <li title={label} data-tip={`${value}. ${tip}`}><span className={cx('ring', tone)}><Icon name={icon} size={24} stroke={1.9} /></span><span className="ln-tx"><small>{label}</small><b>{value}</b></span>{extra}</li>
 }
 
+/** Heights of the cards in a side column. A folded card keeps the height of its title, the others share the rest. */
+export const sideRows = (cards: string[], get: (id: string) => string, fr: Record<string, number>) => cards.map((x) => (get(x) === 'fold' ? 'auto' : `minmax(0, ${fr[x]}fr)`)).join(' ')
+
 export function Assistant() {
-  const { ai, stats, go, active, conversations, secret, settings, rail } = useApp()
+  const { ai, stats, go, open, online: net, active, conversations, secret, settings, rail } = useApp()
+  const get = useCards(), side = get('assistantSide') !== 'off'
+  const cards = visible(get, ['core', 'stats', 'actionsA', 'saved'])
   const conv: Conversation | undefined = conversations.find((c) => c.id === active)
   const hidden = conv?.temporary || (active == null && secret)
   const [well, { w, h }] = useSize<HTMLDivElement>()
   const [head, { w: hw }] = useSize<HTMLElement>()
-  const online = ai.state === 'online'
-  const word = { online: t('ONLINE'), offline: t('OFFLINE'), unknown: t('STANDBY'), blocked: t('BLOCKED'), none: t('NO MODEL') }[ai.state]
+  const [title, { w: tw }] = useSize<HTMLDivElement>()
+  const st = statusOf(net, ai)
   const mode = ai.state === 'none' ? t('NO MODEL SELECTED') : ai.local ? t('LOCAL INTELLIGENCE INTERFACE') : t('CLOUD INTELLIGENCE INTERFACE')
   const ctx = ai.local ? Math.min(ai.contextTokens ?? 0, ai.caps?.context ?? Infinity) : (ai.caps?.context ?? null)
   const day = (f: (d: Day) => number | null) => stats?.trend.map(f) ?? []
@@ -247,39 +260,41 @@ export function Assistant() {
   }
   const upt = stats?.uptimeTrend.filter((x) => x != null) ?? []
   return (
-    <div className="ast">
+    <div className={cx('ast', (!side || !cards.length) && 'alone')}>
       <section className="ast-main panel f-main" aria-labelledby="as-h">
         <header ref={head} className="screen-head">
           <span className="avatar"><Emblem size={42} variant="avatar" /></span>
-          <div><h1 id="as-h">{t('{name} AI ASSISTANT', { name: botName(settings).toUpperCase() })}</h1><p>{hidden ? <><Icon name="incognito" size={14} /> {t('PRIVATE, DELETED ON CLOSING')}</> : mode}</p></div>
-          <IconButton icon="incognito" size={20} className={cx('head-tool', hidden && 'on')} label={t('New private conversation')} onClick={() => newChat(true)} /><IconButton icon="sidebar" size={19} className="head-tool" label={t('Narrow or wide sidebar')} aria-pressed={rail} onClick={() => setRail(!rail)} />
-          <span className={cx('pill big state-pill', !online && 'off')} role="status"><i className="dot" />{word}</span>
+          <div ref={title}><h1 id="as-h">{t('{name} AI ASSISTANT', { name: botName(settings).toUpperCase() })}</h1><p>{hidden ? <><Icon name="incognito" size={14} /> {t('PRIVATE, DELETED ON CLOSING')}</> : mode}</p></div>
+          <IconButton icon="incognito" size={20} className={cx('head-tool', hidden && 'on')} label={t('New private conversation')} cmd="privateChat" tip={t('A conversation that is not kept. It is deleted when NEXUS closes.')} onClick={() => newChat(true)} /><IconButton icon="sidebar" size={19} className="head-tool" label={t('Narrow or wide sidebar')} cmd="sidebar" tip={t('Shrinks the list of screens and conversations on the left to icons, or opens it again.')} aria-pressed={rail} onClick={() => setRail(!rail)} />
+          <IconButton icon="sidebar" size={19} className={cx('head-tool side-tool', !side && 'on')} label={side ? t('Hide the right column') : t('Show the right column')} cmd="sideColumn" tip={t(CARDS.assistantSide.tip)} aria-pressed={!side} onClick={() => setCard('assistantSide', side ? 'off' : 'on', true)} />
+          <button type="button" className={cx('pill big state-pill', !st.aiOk && 'off')} title={t('State of the AI model')} data-tip={st.aiTip} onClick={() => open({ kind: 'status' })}><i className="dot" />{st.ai}</button>
           <ModelPicker />
-          <HeadLine w={hw} />
+          <HeadLine w={hw} end={tw + 84} />
         </header>
         <div ref={well} className="chat-well"><Well w={w} h={h} /><Thread /></div>
         <Composer variant="assistant" />
       </section>
-      <div className="ast-side">
-        <Panel frame="main" className="core" title={t('AI CORE STATUS')} right={<svg width="34" height="10" viewBox="0 0 34 10" fill="none" stroke={tint('#2a6ca8')} aria-hidden="true"><path d="M1 8l5-5 4 1 3 4ZM18 8l5-6 3 4 3-4 4 6" /></svg>}>
-          <div className="core-id"><Emblem size={62} variant="core" /><div><b>NEXUS AI CORE</b><span>{ai.state === 'none' ? t('NOT CONFIGURED') : ai.local ? t('LOCAL LLM INTERFACE') : `${ai.providerName?.toUpperCase()}`}</span></div><span className={cx('pill big', online ? 'ok' : 'off')}><i className="dot" />{word}</span></div>
+      {side && cards.length > 0 && <div className="ast-side" style={{ '--rows': sideRows(cards, get, { core: 347, stats: 242, actionsA: 185, saved: 200 }) } as React.CSSProperties}>
+        {cards.includes('core') && <Panel frame="main" card="core" className="core" title={t('AI CORE STATUS')} right={<svg width="34" height="10" viewBox="0 0 34 10" fill="none" stroke={tint('#2a6ca8')} aria-hidden="true"><path d="M1 8l5-5 4 1 3 4ZM18 8l5-6 3 4 3-4 4 6" /></svg>}>
+          <div className="core-id"><Emblem size={62} variant="core" /><div><b>NEXUS AI CORE</b><span>{ai.state === 'none' ? t('NOT CONFIGURED') : ai.local ? t('LOCAL LLM INTERFACE') : `${ai.providerName?.toUpperCase()}`}</span></div><span className={cx('pill big', st.aiOk ? 'ok' : 'off')}><i className="dot" />{st.ai}</span></div>
           <ul className="well lines">
-            <Line icon="brain" tone="indigo" label={t('MODEL')} value={ai.model ?? t('None')} extra={ai.state === 'none' && <button type="button" className="link" onClick={() => go('settings', 'local')}>{t('Set up')}</button>} />
-            <Line icon="document" tone="teal" label={t('CONTEXT LENGTH')} value={ctx ? t('{n} tokens', { n: tokens(ctx) }) : t('Not published')} />
-            <Line icon="chat" tone="lime" label={t('RESPONSES')} value={String(stats?.responses ?? 0)} />
-            <Line icon="clock" tone="violet" label={t('UPTIME')} value={stats?.uptime != null ? `${+stats.uptime.toFixed(1)}%` : t('Not measured yet')} extra={upt.length > 1 && <div className="up-spark"><Spark values={stats!.uptimeTrend} color="#2f9fe8" dots height={34} fill={false} range={[Math.min(95, ...(upt as number[])), 100]} /></div>} />
+            <Line icon="brain" tone="indigo" label={t('MODEL')} tip={t('The model that answers your messages. Change it with the button beside the state.')} value={ai.model ?? t('None')} extra={ai.state === 'none' && <button type="button" className="link" onClick={() => go('settings', 'local')}>{t('Set up')}</button>} />
+            <Line icon="document" tone="teal" label={t('CONTEXT LENGTH')} tip={t('How much text the model can hold at once. A token is about three quarters of a word. Older messages are left out when a conversation grows beyond it.')} value={ctx ? t('{n} tokens', { n: tokens(ctx) }) : t('Not published')} />
+            <Line icon="chat" tone="lime" label={t('RESPONSES')} tip={t('Replies you have received in all conversations.')} value={String(stats?.responses ?? 0)} />
+            <Line icon="clock" tone="violet" label={t('UPTIME')} tip={t('How often this provider answered in the last seven days. Your own internet problems count as well.')} value={stats?.uptime != null ? `${+stats.uptime.toFixed(1)}%` : t('Not measured yet')} extra={upt.length > 1 && <div className="up-spark"><Spark values={stats!.uptimeTrend} color="#2f9fe8" dots height={34} fill={false} range={[Math.min(95, ...(upt as number[])), 100]} /></div>} />
           </ul>
-        </Panel>
-        <Panel frame="main" className="stats" title={t('CONVERSATION STATS')}>
+        </Panel>}
+        {cards.includes('stats') && <Panel frame="main" card="stats" className="stats" title={t('CONVERSATION STATS')}>
           <ul className="well lines">
-            <Line icon="chat" tone="flat" label={t('Total Conversations')} value={String(stats?.conversations ?? 0)} extra={trend(day((d) => d.conversations))} />
-            <Line icon="chat" tone="flat" label={t('Messages Exchanged')} value={String(stats?.messages ?? 0)} extra={trend(day((d) => d.messages))} />
-            <Line icon="bolt" tone="flat" label={t('Avg Response Time')} value={stats?.avgResponseMs != null ? `${(stats.avgResponseMs / 1000).toFixed(1)}s` : '—'} extra={trend(day((d) => d.avgMs))} />
-            <Line icon="check" tone="ok" label={t('Success Rate')} value={stats?.successRate != null ? `${Math.round(stats.successRate)}%` : '—'} extra={trend(day((d) => d.success))} />
+            <Line icon="chat" tone="flat" label={t('Total Conversations')} tip={t('Conversations stored on this computer.')} value={String(stats?.conversations ?? 0)} extra={trend(day((d) => d.conversations))} />
+            <Line icon="chat" tone="flat" label={t('Messages Exchanged')} tip={t('Your messages and the replies together.')} value={String(stats?.messages ?? 0)} extra={trend(day((d) => d.messages))} />
+            <Line icon="bolt" tone="flat" label={t('Avg Response Time')} tip={t('Time from sending to the complete reply. Local models on a slow computer raise it. Waiting for your permission is not counted.')} value={stats?.avgResponseMs != null ? `${(stats.avgResponseMs / 1000).toFixed(1)}s` : '—'} extra={trend(day((d) => d.avgMs))} />
+            <Line icon="check" tone="ok" label={t('Success Rate')} tip={t('Share of requests that ended with a reply.')} value={stats?.successRate != null ? `${Math.round(stats.successRate)}%` : '—'} extra={trend(day((d) => d.success))} />
           </ul>
-        </Panel>
-        <QuickActions frame="main" />
-      </div>
+        </Panel>}
+        {cards.includes('actionsA') && <QuickActions frame="main" />}
+        {cards.includes('saved') && <SavedCard />}
+      </div>}
     </div>
   )
 }

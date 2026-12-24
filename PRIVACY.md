@@ -17,12 +17,17 @@ Conversations, tasks, reminders, notes, workflows, settings, activity and perfor
 | When a conversation uses an online provider **you added** | That provider | The conversation, attached files, results of actions, your remembered facts, instructions and name |
 | When speech recognition uses an online provider | That provider | The recording |
 | When an online voice reads something aloud | That provider | The text |
-| When the weather is shown, if you named a town | `open-meteo.com` | The name and position of the town |
-| When you allow the action *Read a web page* | That website | An ordinary page request |
+| When the weather, sunrise or air quality is shown, if you named a town | `open-meteo.com` | The name and position of the town |
+| When you or the assistant convert money | `open.er-api.com` | The code of the currency |
+| When public holidays are looked up | `date.nager.at` | The country |
+| When a word is looked up | `dictionaryapi.dev` | The word |
+| When Wikipedia is read | `wikipedia.org` | The topic |
+| When the internet connection is tested | `cloudflare.com`, `google.com`, `msftconnecttest.com` | A plain request |
+| When you allow the actions *Read a web page*, *Check a website* or *Read a news feed* | That website | An ordinary page request |
 
 Local models receive the same information, but on your computer. Models that Ollama marks as cloud models are labelled ONLINE in NEXUS because they run elsewhere.
 
-**Local-only mode** (Settings, Privacy and Security) blocks all online AI, online speech, the weather and reading web pages in the core of the application.
+**Local-only mode** (Settings, Privacy and Security) blocks all online AI, online speech and every lookup in this table from the weather down, in the core of the application.
 
 ## Your controls
 
@@ -40,4 +45,4 @@ The name is stored with the settings and is told to the active model so that it 
 
 ## Shortcuts while NEXUS is closed
 
-If this setting is on, a small second copy of the program (`NEXUS.exe --shortcuts`) starts with Windows. It waits for the two global shortcuts, has no window, reads no other keys, and never uses the network. Settings, Keyboard Shortcuts turns it off and removes its start entry.
+If this setting is on, a small second copy of the program (`NEXUS.exe --shortcuts`) starts with Windows. It waits for the fifteen shortcuts of the group *Everywhere in Windows*, has no window, reads no other keys, and never uses the network. Four of them it carries out itself: saving a screenshot in your Pictures folder, muting the sound, playing or pausing music, and keeping a window on top. Settings, Keyboard Shortcuts turns it off and removes its start entry.

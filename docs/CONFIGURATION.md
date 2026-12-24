@@ -30,6 +30,7 @@ Plain `http` is accepted only for this computer and private network addresses.
 | `--minimized` | Starts in the system tray |
 | `--open` | Opens NEXUS or brings it to the front |
 | `--quick` | Opens only the quick assistant |
+| `--do=name` | Runs one of the shortcuts that work everywhere after starting, for example `--do=quickNote` |
 | `--shortcuts` | Waits for the global shortcuts without starting NEXUS. Used by the start entry |
 | `--stop` | Ends NEXUS and the shortcut helper. Used by the installer |
 
@@ -38,6 +39,14 @@ Plain `http` is accepted only for this computer and private network addresses.
 *Settings, Voice* offers every connected provider that can listen or speak. *Automatic* uses the online provider only while the active model is online too. For Kinyarwanda, Igbo, Luganda and Zulu, choose an online engine, because Whisper does not know them.
 
 For a compatible server, NEXUS looks for models with `whisper` or `transcribe` in their name for listening, and `tts`, `orpheus`, `kokoro` or `speech` for speaking.
+
+## Cards
+
+*Settings, Cards* lists the cards of every screen. Normal cards are on or off. Extra cards have a third choice, *When there is room*: they appear by themselves in a large or zoomed-out window. Cards of a side column can be folded to their title.
+
+## Shortcuts everywhere in Windows
+
+On keyboards where AltGr and a letter type a character, such as € on many European layouts, NEXUS leaves that combination alone and tells you, so that you can choose another key.
 
 ## Updates
 

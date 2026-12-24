@@ -1,8 +1,8 @@
 export type Screen = 'dashboard' | 'assistant' | 'system' | 'activity' | 'settings'
 export interface Settings {
   language: 'en' | 'fr'; userName: string; startScreen: Screen; autostart: boolean; startMinimized: boolean; closeToTray: boolean; hour12: boolean
-  notifications: boolean; notifyReplies: boolean; firstRunDone: boolean; seenVersion: string; splash: boolean; sounds: boolean; weatherPlace: string; quickCommands: string[]
-  uiScale: number; textScale: number; glow: number; globeQuality: 'high' | 'balanced' | 'static' | 'off'; animations: boolean
+  notifications: boolean; notifyReplies: boolean; firstRunDone: boolean; seenVersion: string; splash: boolean; sounds: boolean; weatherPlace: string; quickCommands: string[]; cards: Record<string, string>; tooltips: 'full' | 'short' | 'off'
+  uiScale: number; textScale: number; iconScale: number; glow: number; globeQuality: 'high' | 'balanced' | 'static' | 'off'; animations: boolean
   reducedMotion: 'system' | 'on' | 'off'; highContrast: boolean; hardwareAcceleration: boolean
   theme: 'dark' | 'midnight' | 'light' | 'system'; accent: string; accentHue: number; font: 'nexus' | 'system' | 'readable' | 'dyslexic'; colorVision: 'normal' | 'redgreen' | 'blueyellow' | 'mono'
   messageWidth: 'normal' | 'wide' | 'full'; lineSpacing: number; strongFocus: boolean; underlineLinks: boolean; largeTargets: boolean; solidPanels: boolean; announceReplies: boolean; visualAlerts: boolean; suggestions: boolean
@@ -10,7 +10,7 @@ export interface Settings {
   effort: 'default' | 'low' | 'medium' | 'high'; persona: string; assistantName: string; tone: string; memoryEnabled: boolean; toolsEnabled: boolean; knowledgeEnabled: boolean
   toolPermissions: Record<string, Permission>
   autoStartRuntime: boolean; keepAlive: string; gpuLayers: number | null; modelDirs: string[]
-  micId: string; sttEngine: string; sttModel: 'tiny' | 'base' | 'small'; sttLanguage: string; autoSend: boolean; speakReplies: boolean; ttsEngine: string; cloudVoices: Record<string, string>; ttsVoice: string; ttsRate: number
+  micId: string; sttEngine: string; sttModel: 'tiny' | 'base' | 'small'; sttLanguage: string; autoSend: boolean; speakReplies: boolean; writeWithVoice: boolean; ttsEngine: string; cloudVoices: Record<string, string>; ttsVoice: string; ttsRate: number
   voiceMode: 'toggle' | 'hold'; voiceActivation: boolean
   localOnly: boolean; saveConversations: boolean; retentionDays: number; diagnostics: boolean
   pollMs: number; historyDays: number; tempUnit: 'C' | 'F'; alerts: boolean; cpuAlert: number; memAlert: number; diskAlert: number; batteryAlert: number
@@ -53,7 +53,7 @@ export interface ModelInfo {
 }
 export interface Provider { id: string; kind: string; name: string; baseUrl: string; local: boolean; needsKey: boolean; key: string | null }
 export interface AiStatus {
-  state: 'none' | 'online' | 'offline' | 'unknown' | 'blocked'; provider?: string; providerName?: string; kind?: string; model?: string; local?: boolean
+  state: 'none' | 'online' | 'busy' | 'offline' | 'unknown' | 'blocked'; reason?: string | null; checkedAt?: number | null; provider?: string; providerName?: string; kind?: string; model?: string; local?: boolean
   caps?: Caps | null; contextTokens?: number
 }
 export type TaskStatus = 'pending' | 'running' | 'completed' | 'failed' | 'cancelled'

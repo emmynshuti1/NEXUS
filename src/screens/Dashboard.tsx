@@ -5,21 +5,27 @@ import { Feed } from '../components/feeds'
 import { Globe } from '../components/Globe'
 import { greeting } from '../components/Extras'
 import { Icon } from '../components/Icon'
-import { cx, Empty, IconButton, Panel, Select, Tile, useSize } from '../components/ui'
+import { HealthCard, NotesCard, RemindersCard, useRows } from '../components/Cards'
+import { Button, CardMenu, cx, Empty, IconButton, Panel, Select, Tile, useSize } from '../components/ui'
+import { CARDS, useCards, visible } from '../lib/cards'
+import { useFit } from '../lib/fit'
 import { hm, pct, rate, startOfDay, when } from '../lib/format'
 import { QUICK } from '../lib/commands'
 import { t } from '../lib/i18n'
 import { call } from '../lib/ipc'
 import type { Point, Task } from '../lib/types'
+import { statusOf } from '../lib/status'
 import { useApp } from '../store/app'
 import { tint } from '../lib/theme'
 
 function Hero() {
-  const { version, online, ai, go, settings } = useApp()
+  const { version, online, ai, go, open, settings } = useApp()
   const [ref, { w, h }] = useSize<HTMLDivElement>()
-  const ready = ai.state === 'online'
+  const ready = ai.state === 'online' || (ai.state === 'unknown' && !ai.local)
+  const st = statusOf(online, ai)
   const text = !online ? t('NEXUS is offline and monitoring your system. Local models still work.')
     : ai.state === 'none' ? t('NEXUS is monitoring your system. Set up an AI model to start talking.')
+    : ai.state === 'busy' ? t('NEXUS is monitoring your system. The AI provider is overloaded for a moment and is checked again automatically.')
     : ready ? t('NEXUS is online and monitoring your system. Ready to help, answer, and get things done.')
     : t('NEXUS is monitoring your system. The AI model will start when you ask something.')
   return (
@@ -37,24 +43,26 @@ function Hero() {
           <p>{text}</p>
           {ai.state === 'none' && <button type="button" className="hero-cta" onClick={() => go('settings', 'local')}>{t('Set up a model')}<Icon name="chevronRight" size={13} stroke={2} /></button>}
         </div>
-        <div className={cx('hero-state', !online && 'off')} role="status">
-          <i className="dot" />{online ? t('SYSTEM ONLINE') : t('SYSTEM OFFLINE')}
+        <button type="button" className={cx('hero-state', !st.ok && 'off')} title={t('Connection')} data-tip={st.tip} onClick={() => open({ kind: 'status' })}>
+          <i className="dot" /><span>{!online ? t('SYSTEM OFFLINE') : st.ok ? t('SYSTEM ONLINE') : st.word.toUpperCase()}</span>
           <svg className="signal" width="82" height="22" viewBox="0 0 82 22" aria-hidden="true"><path pathLength="100" d="M0 12H27L33 4.500 39 12l5-1.500 5 1.500 5 7 5-8.500 6-5 6 6.500H82" /></svg>
-        </div>
+        </button>
         <div className="hero-core" aria-hidden="true"><b>NEXUS</b><span>AI CORE</span><small>v{version}</small></div>
       </div>
+      <CardMenu id="hero" />
     </section>
   )
 }
 
-function Card({ tone, icon, title, value, sub, history }: { tone: keyof typeof TONES; icon: string; title: string; value: number | null; sub: string; history: (number | null)[] }) {
+function Card({ id, tone, icon, title, value, sub, history }: { id: string; tone: keyof typeof TONES; icon: string; title: string; value: number | null; sub: string; history: (number | null)[] }) {
   // Before the first reading arrives nothing is known, which is different from not available.
   const waiting = useApp((s) => !s.snap)
   return (
     <section className={cx('card panel f-dash', tone)} aria-label={title}>
-      <header><span className="card-ic"><Icon name={icon} size={26} /></span><h2>{title}</h2></header>
+      <header title={title} data-tip={t(CARDS[id].tip)}><span className="card-ic"><Icon name={icon} size={26} /></span><h2>{title}</h2></header>
       <Gauge value={value} tone={tone} label={title} sub={waiting ? t('Loading') : sub} waiting={waiting} />
       <Spark values={history} color={{ cpu: '#1a86e0', memory: '#1fc296', storage: '#7b4df0', battery: '#35c98a' }[tone]} dots={history.length < 30} height={36} />
+      <CardMenu id={id} />
     </section>
   )
 }
@@ -81,12 +89,12 @@ function Timeline({ feedW }: { feedW: number }) {
   const [from, to] = { today: [today, Infinity], yesterday: [today - day, today], week: [today - 6 * day, Infinity], all: [0, Infinity] }[range]
   const at = (x: Task) => x.finishedAt ?? x.dueAt ?? x.createdAt
   const list = tasks.filter((x) => (at(x) >= from && at(x) < to) || (range === 'today' && (x.status === 'pending' || x.status === 'running')))
-  const tab = feedW ? Math.max(200, w - feedW - 14) : w
+  const tab = feedW ? w - feedW - 14 : w
   return (
     <section ref={ref} className="timeline" aria-labelledby="tl-h">
       {w > 0 && <Notch w={w} h={h} tab={feedW ? tab : w - 0.7} drop={feedW ? 51 : 0.7} />}
       <header style={{ width: feedW ? tab : '100%' }}>
-        <h2 id="tl-h">{t('MISSION TIMELINE')}</h2>
+        <h2 id="tl-h" title={t('MISSION TIMELINE')} data-tip={t(CARDS.timeline.tip)}>{t('MISSION TIMELINE')}</h2>
         <Select className="ghost" value={range} onChange={setRange} label={t('Timeline range')} options={[['today', t('Today')], ['yesterday', t('Yesterday')], ['week', t('7 days')], ['all', t('All')]]} />
       </header>
       <ol>
@@ -101,13 +109,14 @@ function Timeline({ feedW }: { feedW: number }) {
         ))}
       </ol>
       {!list.length && <div className="tl-none">{t('Nothing planned.')} <button type="button" className="link" onClick={() => open({ kind: 'task' })}>{t('Start a task')}</button></div>}
+      <div className="tl-menu" style={{ left: feedW ? tab - 26 : undefined }}><CardMenu id="timeline" /></div>
     </section>
   )
 }
 
 const LEGEND = [
-  { key: 'cpu', label: 'CPU', icon: 'ringCpu', color: '#2a9df4' }, { key: 'mem', label: 'Memory', icon: 'ringMem', color: '#17d9a3' },
-  { key: 'disk', label: 'Disk', icon: 'ringDisk', color: '#2aa4ec' }, { key: 'net', label: 'Network', icon: 'ringNet', color: '#8b4dff' },
+  { key: 'cpu', label: 'CPU', icon: 'ringCpu', color: '#2a9df4', tip: 'How busy the processor is right now.' }, { key: 'mem', label: 'Memory', icon: 'ringMem', color: '#17d9a3', tip: 'How much working memory is in use right now.' },
+  { key: 'disk', label: 'Disk', icon: 'ringDisk', color: '#2aa4ec', tip: 'Space used on the drives. The line in the chart shows how busy the disk is, which is something else.' }, { key: 'net', label: 'Network', icon: 'ringNet', color: '#8b4dff', tip: 'Data sent and received per second. The line is drawn against the busiest moment in view.' },
 ] as const
 
 function Monitor() {
@@ -131,12 +140,12 @@ function Monitor() {
   ], [data, max])
   const val: Record<string, string> = { cpu: pct(snap?.cpu), mem: pct(snap?.mem), disk: pct(snap?.disk), net: snap ? rate(snap.netDown + snap.netUp) : '—' }
   return (
-    <Panel className="mon" title={t('SYSTEM MONITOR')} icon={<button type="button" className="mon-ic" aria-label={t('Open System')} onClick={() => go('system')}><Icon name="trefoil" size={22} /></button>}>
+    <Panel card="monitor" className="mon" title={t('SYSTEM MONITOR')} icon={<button type="button" className="mon-ic" aria-label={t('Open System')} onClick={() => go('system')}><Icon name="trefoil" size={22} /></button>}>
       <div className="mon-in">
         <TimeChart xs={data.map((p) => p.ts)} series={series} from={from} to={to} gap={Math.max(30 * 60_000, (to - from) / 10)} xTicks={timeTicks(from, to, settings.hour12)}
           summary={t('Resource history. CPU now {cpu}, memory {mem}, disk {disk}, network {net}.', val)} />
         <ul className="mon-key">
-          {LEGEND.map((l) => <li key={l.key} title={l.key === 'disk' ? t('Space used. The chart shows disk activity.') : undefined}><span style={{ color: l.color }}><Icon name={l.icon} size={19} /></span>{t(l.label)}<b>{val[l.key]}</b></li>)}
+          {LEGEND.map((l) => <li key={l.key} title={t(l.label)} data-tip={t(l.tip)}><span style={{ color: l.color }}><Icon name={l.icon} size={19} /></span>{t(l.label)}<b>{val[l.key]}</b></li>)}
         </ul>
       </div>
     </Panel>
@@ -148,18 +157,20 @@ function QuickCommands() {
   const right = <><IconButton icon="edit" size={14} className="mini" label={t('Choose quick commands')} onClick={() => open({ kind: 'quickCommands' })} /><button type="button" className="link" onClick={() => open({ kind: 'workspace', tab: 'tasks' })}>{t('View All')}</button></>
   const ids = settings.quickCommands.filter((x) => QUICK[x])
   return (
-    <Panel title={t('QUICK COMMANDS')} right={right} className="quick">
-      <div className="tiles two">{ids.map((x) => <Tile key={x} icon={QUICK[x].icon} label={t(QUICK[x].label)} onClick={QUICK[x].run} />)}</div>
+    <Panel card="quick" title={t('QUICK COMMANDS')} right={right} className={cx('quick', ids.length > 6 && 'many')}>
+      <div className="tiles two">{ids.map((x) => <Tile key={x} icon={QUICK[x].icon} label={t(QUICK[x].label)} tip={t(QUICK[x].tip)} onClick={QUICK[x].run} />)}</div>
     </Panel>
   )
 }
 
 function Recent() {
   const { conversations, active, select, go, open } = useApp()
+  const [ref, n] = useRows(40, 2, 12, 0, 35)
+  const list = conversations.slice(0, n)
   return (
-    <Panel title={t('RECENT CONVERSATIONS')} className="recent" right={<button type="button" className="link" onClick={() => open({ kind: 'conversations' })}>{t('View All')}</button>}>
-      {conversations.length > 0 && <ul>
-        {conversations.slice(0, 4).map((c) => (
+    <Panel card="recent" title={t('RECENT CONVERSATIONS')} className="recent" right={<button type="button" className="link" onClick={() => open({ kind: 'conversations' })}>{t('View All')}</button>}>
+      <div ref={ref} className="recent-in">{conversations.length > 0 && <ul style={{ '--n': Math.max(list.length, Math.min(4, n)) } as React.CSSProperties}>
+        {list.map((c) => (
           <li key={c.id} className={cx(c.id === active && 'on')}>
             <button type="button" onClick={() => { void select(c.id); go('assistant') }}>
               <span className="conv-ic"><Icon name="chat" size={20} /></span><span className="conv-tx"><b>{c.title}</b><small>{when(c.updatedAt)}</small></span><Icon name="chevronRight" size={17} stroke={1.8} />
@@ -167,33 +178,55 @@ function Recent() {
           </li>
         ))}
       </ul>}
-      {!conversations.length && <Empty icon="chat" title={t('No conversations yet')}>{t('Ask NEXUS anything below to start one.')}</Empty>}
+      {!conversations.length && <Empty icon="chat" title={t('No conversations yet')}>{t('Ask NEXUS anything below to start one.')}</Empty>}</div>
     </Panel>
   )
 }
 
+/** Widths of the second row. The timeline takes a little more than its share when its title needs it for larger text. */
+export function midRow(w: number, gauges: number, text: number, wanted: boolean): { notch: boolean; share: string } {
+  const feed = (w - 15) * 0.2981, free = w - 1 - gauges * 12.5
+  const own = gauges ? free * (627 / (627 + 176 + (gauges - 1) * 168)) : free
+  const need = feed + 14 + 205 * text
+  if (!wanted || !w) return { notch: false, share: '627fr' }
+  if (own >= need) return { notch: true, share: '627fr' }
+  // Below this width the title of a gauge no longer fits.
+  return gauges && (free - need) / gauges >= 150 * text ? { notch: true, share: `${Math.ceil(need)}px` } : { notch: false, share: '627fr' }
+}
+
 export function Dashboard() {
-  const { snap, recent } = useApp()
+  const { snap, recent, open } = useApp()
   const [row, { w }] = useSize<HTMLDivElement>()
-  const stacked = w > 0 && w < 1080
-  const feedW = stacked ? 0 : (w - 15) * 0.2981
+  const { grow, text: letters } = useFit(), icons = useApp((s) => s.settings.iconScale ?? 1), text = Math.max(letters, 1 + (icons - 1) * 0.3)
+  const get = useCards()
+  const stacked = w > 0 && w < 1080 * grow
+  const top = visible(get, ['hero', 'feed']), mid = visible(get, ['cpu', 'memory', 'storage', 'battery', 'timeline']), low = visible(get, ['monitor', 'quick', 'recent']), more = visible(get, ['reminders', 'notes', 'healthCard'])
+  const has = (x: string) => [...top, ...mid, ...low, ...more].includes(x)
+  const gauges = mid.filter((x) => x !== 'timeline')
+  // The feed reaches into the outline of the timeline, as long as the title of the timeline still fits beside it.
+  const { notch, share } = midRow(w, gauges.length, text, has('timeline') && top.length === 2 && !stacked)
+  const feedW = notch ? (w - 15) * 0.2981 : 0
+  const cols = (ids: string[], fr: Record<string, string>) => ids.map((x) => `${/px$/.test(fr[x] ?? '') ? fr[x] : `minmax(0, ${fr[x] ?? '1fr'})`}`).join(' ')
+  const min = (px: number, fr: number) => `minmax(${Math.round(px * grow)}px, ${fr}fr)`
+  const rows = [top.length && min(238, 291), mid.length && min(Math.max(224, 150 + 74 * icons), 232), low.length && min(Math.max(214, 82 + 132 * icons), 225), more.length && min(186, 215)].filter(Boolean).join(' ')
   const pick = (f: (s: (typeof recent)[number]) => number | null) => recent.slice(-24).map(f)
   const b = snap?.battery ?? null
   return (
     <div className="dash">
-      <div ref={row} className={cx('dash-grid', stacked && 'stacked')}>
-        <Hero />
-        <Feed />
-        <div className="cards">
-          <Card tone="cpu" icon="cpu" title="CPU" value={snap?.cpu ?? null} sub={t('Usage')} history={pick((s) => s.cpu)} />
-          <Card tone="memory" icon="memory" title={t('MEMORY')} value={snap?.mem ?? null} sub={t('Usage')} history={pick((s) => s.mem)} />
-          <Card tone="storage" icon="storage" title={t('STORAGE')} value={snap?.disk ?? null} sub={t('Usage')} history={pick((s) => s.disk)} />
-          <Card tone="battery" icon="battery" title={t('BATTERY')} value={b?.percent ?? null} sub={b ? (b.charging ? t('Charging') : b.plugged ? t('Plugged in') : t('On battery')) : t('No battery')} history={pick((s) => s.battery?.percent ?? null)} />
-          <Timeline feedW={feedW} />
-        </div>
-        <div className="low"><Monitor /><QuickCommands /><Recent /></div>
+      <div ref={row} className={cx('dash-grid', stacked && 'stacked', notch && 'notched')} style={stacked ? undefined : { gridTemplateRows: rows }}>
+        {top.length > 0 && <div className="top" style={{ '--cols': cols(top, { hero: '942fr', feed: '400fr' }) } as React.CSSProperties}>{has('hero') && <Hero />}{has('feed') && <Feed />}</div>}
+        {mid.length > 0 && <div className="cards" style={{ '--n': gauges.length, '--cols': cols(mid, { cpu: '176fr', memory: '168fr', storage: '168fr', battery: '168fr', timeline: share }) } as React.CSSProperties}>
+          {has('cpu') && <Card id="cpu" tone="cpu" icon="cpu" title="CPU" value={snap?.cpu ?? null} sub={t('Usage')} history={pick((s) => s.cpu)} />}
+          {has('memory') && <Card id="memory" tone="memory" icon="memory" title={t('MEMORY')} value={snap?.mem ?? null} sub={t('Usage')} history={pick((s) => s.mem)} />}
+          {has('storage') && <Card id="storage" tone="storage" icon="storage" title={t('STORAGE')} value={snap?.disk ?? null} sub={t('Usage')} history={pick((s) => s.disk)} />}
+          {has('battery') && <Card id="battery" tone="battery" icon="battery" title={t('BATTERY')} value={b?.percent ?? null} sub={b ? (b.charging ? t('Charging') : b.plugged ? t('Plugged in') : t('On battery')) : t('No battery')} history={pick((s) => s.battery?.percent ?? null)} />}
+          {has('timeline') && <Timeline feedW={feedW} />}
+        </div>}
+        {low.length > 0 && <div className="low" style={{ '--cols': cols(low, { monitor: '529fr', quick: '395fr', recent: '406fr' }) } as React.CSSProperties}>{has('monitor') && <Monitor />}{has('quick') && <QuickCommands />}{has('recent') && <Recent />}</div>}
+        {more.length > 0 && <div className="low more-row" style={{ '--cols': cols(more, {}) } as React.CSSProperties}>{has('reminders') && <RemindersCard />}{has('notes') && <NotesCard />}{has('healthCard') && <HealthCard />}</div>}
+        {!top.length && !mid.length && !low.length && !more.length && <Empty icon="eyeOff" title={t('All cards are hidden')}><Button onClick={() => open({ kind: 'cards', screen: 'dashboard' })}>{t('Choose cards…')}</Button></Empty>}
       </div>
-      <Composer variant="dashboard" />
+      {get('dashComposer') !== 'off' && <Composer variant="dashboard" />}
     </div>
   )
 }

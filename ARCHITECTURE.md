@@ -16,7 +16,7 @@ React/TypeScript interface rendered by the WebView2 runtime that ships with Wind
 
 ```
 src/                 interface (React)
-  lib/               typed IPC client, formatting, translations, frame generator
+  lib/               typed IPC client, formatting, translations, frame generator, layout (fit.ts), cards, commands, voice
   store/             application state
   components/        design system: frames, gauges, charts, globe, dialogs
   screens/           Dashboard, Assistant, System, Activity, Settings, Workspace, quick popup
@@ -29,8 +29,10 @@ src-tauri/src/       core (Rust)
   chat.rs            conversation engine: context window, streaming, tool loop
   tools.rs           tool registry, validation, permissions, approval, choice of tools for local models
   actions.rs         the wider set of desktop actions
+  extra.rs           text, numbers, dates, window layout, files, lookups and NEXUS itself as actions
+  texts.rs           the pure functions behind text, number and date actions
   desktop.rs         sound, brightness, clipboard, windows, power, screen capture (Win32)
-  web.rs             reading an approved page, weather
+  web.rs             reading an approved page, weather, and small public lookups
   daily.rs           briefing and computer health
   calc.rs            exact arithmetic
   local.rs           runtime discovery, model recommendations, installs
@@ -47,6 +49,18 @@ tests/visual/        reference fixtures and comparison tooling (never shipped)
 ## Themes
 
 Colours are written as the hex values of the original design. The build (`scripts/theme-plugin.mjs`) turns each into an OKLCH formula of a few variables, and `tint()` does the same for SVG. Changing the variables gives every theme and accent with equal contrast. The original look returns the original values exactly.
+
+## Layout
+
+Breakpoints are classes on the root element, set by `src/lib/fit.ts`, not media queries. They divide the window by how much larger than designed the text and icons are, so larger text gets the layout of a smaller window. `tall` and `wide` mark room to spare, for example after zooming out. Rows and columns of the screens are computed from the visible cards in `src/lib/cards.ts`, and contents grow with their card through container units. At 1678 x 937 with normal text all of this returns the original design.
+
+## Actions
+
+Every action is one line in a registry with its schema, risk and search words. A local model hears of at most 16 that fit the question. An online model hears of at most 44, plus `find_actions` and `use_action`, with which it reaches the rest. Both go through the same checks and permissions.
+
+## Voice and text
+
+`segment()` in `src/lib/voice.ts` cuts a growing reply where a sentence, line or code block ends. The first part is one sentence, so the voice starts early, and the next part is requested while one plays. The bubble shows the text only up to the position of the voice.
 
 ## Global shortcuts
 

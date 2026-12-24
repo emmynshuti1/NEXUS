@@ -9,13 +9,14 @@ import { Markdown } from './components/Markdown'
 import { Header, Sidebar } from './components/Shell'
 import { Splash } from './components/Splash'
 import { TalkView } from './components/Talk'
+import { Tips } from './components/Tips'
 import { cx, IconButton } from './components/ui'
 import { COMMANDS, pasteClipboard } from './lib/commands'
 import { t } from './lib/i18n'
 import { call, on } from './lib/ipc'
 import { shortcutFrom, sameShortcut } from './lib/shortcuts'
 import type { Message, Screen } from './lib/types'
-import { speakable, toggleVoice, useVoice, useVoiceServices } from './lib/voice'
+import { speakable, toggleVoice, useVoice, useVoiceServices, useVoiceState } from './lib/voice'
 import { Activity } from './screens/Activity'
 import { Assistant } from './screens/Assistant'
 import { Dashboard } from './screens/Dashboard'
@@ -72,7 +73,15 @@ function ZoomHint() {
   return <div className="zoom-hint" role="status"><Icon name={scale >= 1 ? 'zoomIn' : 'zoomOut'} size={18} />{Math.round(scale * 100)}%{scale !== 1 && <button type="button" onClick={() => useApp.getState().zoom(1)}>{t('Reset')}</button>}</div>
 }
 
-const DIALOG_SAFE = ['settings', 'zoomIn', 'zoomOut', 'zoomReset', 'fullscreen', 'theme', 'speakReplies', 'readLast']
+const DIALOG_SAFE = ['settings', 'zoomIn', 'zoomOut', 'zoomReset', 'textLarger', 'textSmaller', 'textNormal', 'iconsLarger', 'iconsSmaller', 'fullscreen', 'theme', 'accent', 'highContrast', 'speakReplies', 'readLast', 'faster', 'slower', 'quit']
+/** Runs what was asked for by a key pressed in another application, now or before this window existed. */
+function useOutsideKeys() {
+  useEffect(() => {
+    const go = (id: string | null) => { if (id && COMMANDS[id]) setTimeout(() => COMMANDS[id].run(), 60) }
+    void call<string | null>('pending_command').then(go).catch(() => {})
+    return on<string>('run-command', go)
+  }, [])
+}
 function useShortcuts() {
   useEffect(() => {
     const h = (e: KeyboardEvent) => {
@@ -124,6 +133,7 @@ function Main({ covered: splash }: { covered: boolean }) {
   useZoom()
   useShortcuts()
   useVoiceServices()
+  useOutsideKeys()
   const [guide, setGuide] = useState(!settings.firstRunDone)
   useEffect(() => {
     if (splash || guide || !settings.firstRunDone || settings.seenVersion === version) return
@@ -149,6 +159,7 @@ function Main({ covered: splash }: { covered: boolean }) {
       </div>
       <TalkView />
       <Announcer />
+      <Tips />
       {guide && !splash && <Guide done={finish} />}
       {tour && !splash && <Tour done={() => { set({ tour: false }); if (!useApp.getState().ai.model && settings.firstRunDone && useApp.getState().settingsTab !== 'general') go('settings', useApp.getState().settingsTab) }} />}
     </>
@@ -159,8 +170,9 @@ const showSplash = () => { try { return JSON.parse(localStorage.getItem('nexus-l
 
 function Quick() {
   const { messages, active, select, settings } = useApp()
-  const last = messages.slice(-6)
+  const last = messages.slice(-6), lead = useVoiceState((s) => s.lead)
   useVoiceServices()
+  useOutsideKeys()
   useEffect(() => { const h = (e: KeyboardEvent) => { const k = shortcutFrom(e); if (k && sameShortcut(settings.shortcuts.voice, k)) { e.preventDefault(); toggleVoice() } }; window.addEventListener('keydown', h); return () => window.removeEventListener('keydown', h) }, [settings.shortcuts.voice])
   useEffect(() => on('quick-shown', () => document.getElementById('composer')?.focus()), [])
   useEffect(() => { const h = (e: KeyboardEvent) => e.key === 'Escape' && void call('window_action', { action: 'hide' }); window.addEventListener('keydown', h); return () => window.removeEventListener('keydown', h) }, [])
@@ -168,8 +180,8 @@ function Quick() {
   return (
     <div className="quick-win panel f-main">
       <header data-tauri-drag-region><Emblem size={30} /><b data-tauri-drag-region>{botName(settings).toUpperCase()}</b><span className="grow" data-tauri-drag-region /><button type="button" className="q-clip" onClick={() => void pasteClipboard()}><Icon name="copy" size={14} />{t('Copied text')}</button>{active != null && <IconButton icon="plus" size={16} label={t('New conversation')} onClick={() => void select(null)} />}<IconButton icon="close" size={14} label={t('Close')} onClick={() => void call('window_action', { action: 'hide' })} /></header>
-      <div className="quick-log" role="log">{last.length ? last.map((m) => <div key={m.id} className={`q-${m.role}`}>{m.role === 'user' ? m.content : m.content ? <Markdown text={m.content} /> : m.error ? <p className="err">{(JSON.parse(m.error) as { message: string }).message}</p> : <span className="typing"><i /><i /><i /></span>}</div>) : <p className="hint">{t('Ask anything. Press Escape to hide this window.')}</p>}</div>
-      <Composer variant="quick" /><Dialogs />
+      <div className="quick-log" role="log">{last.length ? last.map((m) => <div key={m.id} className={`q-${m.role}`}>{m.role === 'user' ? m.content : m.content && !(lead?.id === m.id && !lead.shown) ? <Markdown text={lead?.id === m.id ? m.content.slice(0, lead.shown) : m.content} /> : m.error ? <p className="err">{(JSON.parse(m.error) as { message: string }).message}</p> : <span className="typing"><i /><i /><i /></span>}</div>) : <p className="hint">{t('Ask anything. Press Escape to hide this window.')}</p>}</div>
+      <Composer variant="quick" /><Dialogs /><Tips />
     </div>
   )
 }

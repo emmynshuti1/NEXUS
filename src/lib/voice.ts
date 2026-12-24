@@ -4,13 +4,17 @@ import { useApp } from '../store/app'
 import { t } from './i18n'
 import { call, on, sendAudio, speechAudio, toError } from './ipc'
 import { cue } from './sound'
-import type { Message, SpeechOptions, VoiceStatus } from './types'
+import type { SpeechOptions, VoiceStatus } from './types'
+import { askedHere } from './ipc'
+import type { ChatEvent } from '../store/app'
 
 type Phase = 'idle' | 'listening' | 'working'
 /** What a spoken conversation is doing. Off means there is none. */
 export type Talk = 'off' | 'listening' | 'thinking' | 'speaking'
-interface VoiceState { state: Phase; level: number; missing: boolean; hands: boolean; speaking: boolean; talk: Talk; heard: string }
-const store = create<VoiceState>(() => ({ state: 'idle', level: 0, missing: false, hands: false, speaking: false, talk: 'off', heard: '' }))
+/** The reply that is written while it is spoken: up to where it is shown, and whether the first sound is still awaited. */
+export interface Lead { id: number; shown: number; waiting: boolean }
+interface VoiceState { state: Phase; level: number; missing: boolean; hands: boolean; speaking: boolean; talk: Talk; heard: string; lead: Lead | null }
+const store = create<VoiceState>(() => ({ state: 'idle', level: 0, missing: false, hands: false, speaking: false, talk: 'off', heard: '', lead: null }))
 export const useVoiceState = store
 
 export const RATE = 16000
@@ -170,7 +174,6 @@ function drop() {
 }
 
 // ---------- spoken conversation: listen, think, answer aloud, listen again ----------
-let rounds = 0
 async function listenAgain() {
   store.setState({ talk: 'listening' })
   if (!(await begin()) && store.getState().state === 'idle') store.setState({ talk: 'off' })
@@ -178,7 +181,6 @@ async function listenAgain() {
 export function startTalk() {
   if (store.getState().talk !== 'off') return stopTalk()
   drop()
-  rounds = 0
   store.setState({ heard: '' })
   void listenAgain()
 }
@@ -190,23 +192,11 @@ export function stopTalk() {
   cue('stop')
   void syncHandsFree()
 }
-/** Interrupts the answer and listens at once. */
+/** Interrupts the answer and listens at once, or sends what was said. While the microphone still opens there is nothing to send. */
 export function interruptTalk() {
   const { talk } = store.getState()
-  if (talk === 'speaking') { stopSpeaking(); void listenAgain() } else if (talk === 'listening') void end()
+  if (talk === 'speaking') { stopSpeaking(); void listenAgain() } else if (talk === 'listening' && mic) void end()
 }
-async function answered(m: Message) {
-  const app = useApp.getState()
-  if (m.conversationId !== app.active) return
-  if (store.getState().talk !== 'off') {
-    if (m.status !== 'ok') return stopTalk()
-    store.setState({ talk: 'speaking' })
-    const mine = ++rounds
-    await speak(m.content)
-    if (mine === rounds && store.getState().talk === 'speaking') void listenAgain()
-  } else if (m.status === 'ok' && app.settings.speakReplies) void speak(m.content)
-}
-
 // Hands-free: only while the setting is on, always with a visible indicator, always recognised on this computer.
 let ear: Mic | null = null
 export function stopHandsFree() {
@@ -255,18 +245,39 @@ export function speakable(md: string): string {
   return md.replace(/```[\s\S]*?```/g, ` ${t('Code is shown on screen.')} `).replace(/`([^`]*)`/g, '$1').replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/https?:\/\/\S+/g, ' ')
     .replace(/^\s*\|?[\s:|-]+\|?\s*$/gm, '').replace(/^\s*[#>|-]+\s*/gm, '').replace(/[*_~|]/g, ' ').replace(/\s+/g, ' ').trim()
 }
-/** Pieces that end at a sentence. The first is short, so that speaking starts quickly. */
-export function pieces(text: string, first = 220, rest = 900): string[] {
-  const out: string[] = []
-  let cur = ''
-  for (const s of text.match(/[^.!?。！？؟।]+[.!?。！？؟।]*\s*/g) ?? (text ? [text] : [])) {
-    const max = out.length ? rest : first
-    if (cur && cur.length + s.length > max) { out.push(cur.trim()); cur = '' }
-    cur += s
-    while (cur.length > rest) { const at = cur.lastIndexOf(' ', rest); const n = at > 50 ? at : rest; out.push(cur.slice(0, n).trim()); cur = cur.slice(n) }
+/** The next part of a text to be spoken, cut where a sentence, a line or a code block ends. Null while the text that has
+    arrived so far does not contain a complete part. The first part is short, so that the voice starts early. */
+export function segment(raw: string, from: number, done: boolean, first = from === 0): { end: number; text: string } | null {
+  const rest = raw.slice(from)
+  if (!rest.trim()) return null
+  const max = first ? 220 : 900, enough = first ? 12 : 1
+  const code = /^\s*(`{3,}|~{3,})/.exec(rest)
+  if (code) {
+    const close = rest.indexOf(`\n${code[1]}`, code[0].length)
+    if (close < 0) return done ? { end: raw.length, text: speakable(rest) || t('Code is shown on screen.') } : null
+    const line = rest.indexOf('\n', close + 1)
+    if (line < 0 && !done) return null
+    const end = line < 0 ? rest.length : line + 1
+    return { end: from + end, text: speakable(rest.slice(0, end)) }
   }
-  if (cur.trim()) out.push(cur.trim())
-  return out
+  const fence = rest.search(/\n\s*(?:`{3}|~{3})/)
+  const whole = fence >= 0 || done, region = fence >= 0 ? rest.slice(0, fence + 1) : rest
+  let best = 0
+  for (const m of region.matchAll(/[.!?…]["”»)*_]*(?=\s)|[。！？؟।]|\n/g)) {
+    const end = m.index + m[0].length
+    // "2." at the start of a line is the number of a list item, not a sentence.
+    if (m[0] !== '\n' && /(?:^|\n)\s*\d+\.$/.test(region.slice(0, end))) continue
+    const n = speakable(region.slice(0, end)).length
+    if (best && n > max) break
+    if (n >= enough) { best = end; if (first) break }
+  }
+  if (!best) {
+    if (!whole) return null
+    best = region.length
+  } else if (whole && !first && speakable(region).length <= max) best = region.length
+  // A sentence longer than the limit is cut between two words.
+  if (best > max * 1.4) { const at = region.lastIndexOf(' ', max); best = at > 50 ? at + 1 : Math.round(max) }
+  return { end: from + best, text: speakable(region.slice(0, best)) }
 }
 /** A guess that is good enough to choose a Windows voice. Online voices recognise the language themselves. */
 export function guessLanguage(text: string, fallback: string): string {
@@ -284,71 +295,151 @@ let turn = 0
 let player: HTMLAudioElement | null = null
 let release: (() => void) | null = null
 let warned = false
+const pause = (ms: number) => new Promise<void>((ok) => setTimeout(ok, ms))
 
-/** Speaks and resolves when the voice has finished or was stopped. */
+/** A text that may still be growing while it is spoken. */
+interface Source { raw: string; done: boolean; /** Called when more of the text has arrived. */ more: () => void }
+interface Hooks { start?: () => void; shown?: (to: number) => void }
+const source = (raw: string, done: boolean): Source => ({ raw, done, more: () => {} })
+
+/** Speaks a source part by part and resolves when the voice has finished or was stopped. */
+async function run(src: Source, mine: number, hooks: Hooks = {}) {
+  let online = useApp.getState().settings.ttsEngine !== 'windows', at = 0, started = false
+  interface Part { end: number; text: string; wav: Promise<ArrayBuffer> | null }
+  const next = async (from: number): Promise<Part | null> => {
+    for (;;) {
+      if (mine !== turn) return null
+      const p = segment(src.raw, from, src.done)
+      // Rules and empty rows have nothing to say. They are shown together with what follows.
+      if (p) { const wav = online && p.text ? speechAudio(p.text) : null; wav?.catch(() => {}); return { ...p, wav } }
+      if (src.done) return null
+      await new Promise<void>((ok) => { src.more = ok; setTimeout(ok, 500) })
+    }
+  }
+  let coming = next(0)
+  for (;;) {
+    const p = await coming
+    if (!p || mine !== turn) break
+    const begin = () => { if (!started) { started = true; hooks.start?.() } }
+    const from = at, progress = (k: number) => hooks.shown?.(wordEnd(src.raw, from + (p.end - from) * k, p.end))
+    let spoken = !p.text
+    if (p.wav && online) {
+      try {
+        const wav = await Promise.race([p.wav, pause(started ? 25_000 : 15_000).then(() => { throw { code: 'timeout', message: t('The online voice takes too long at the moment.') } })])
+        if (mine !== turn) return
+        if (wav.byteLength) {
+          // The next part is requested while this one plays, so there is no gap between them.
+          coming = next(p.end)
+          await play(wav, useApp.getState().settings.ttsRate, begin, progress)
+          spoken = true
+        } else online = false
+      } catch (e) {
+        if (mine !== turn) return
+        online = false
+        if (!warned) { warned = true; useApp.getState().toast(`${toError(e).message} ${t('Using the Windows voice instead.')}`, 'error') }
+      }
+    }
+    if (!spoken) { if (mine !== turn) return; coming = next(p.end); await offline(p.text, mine, begin, progress) } else if (!p.text) coming = next(p.end)
+    if (mine !== turn) return
+    at = p.end
+    hooks.shown?.(at)
+  }
+}
+/** Never shows half a word. */
+export function wordEnd(raw: string, at: number, max: number): number {
+  const i = Math.round(at)
+  if (i >= max) return max
+  const m = /\s/.exec(raw.slice(i, max))
+  return m ? i + m.index : max
+}
+
+/** Reads a finished text aloud. */
 export async function speak(text: string): Promise<void> {
   stopSpeaking()
   const mine = ++turn
-  const list = pieces(speakable(text))
-  if (!list.length) return
+  if (!speakable(text)) return
   store.setState({ speaking: true })
-  const { settings, toast } = useApp.getState()
-  let at = 0
+  try { await run(source(text, true), mine) } finally { if (mine === turn) store.setState({ speaking: false }) }
+}
+
+// ---------- replies: the voice leads, the text is written along with it ----------
+let current: { id: number; src: Source } | null = null
+async function follow(id: number, src: Source) {
+  stopSpeaking()
+  const mine = ++turn, talking = () => store.getState().talk !== 'off'
+  current = { id, src }
+  const write = useApp.getState().settings.writeWithVoice || talking()
+  store.setState({ speaking: true, lead: write ? { id, shown: 0, waiting: true } : null })
   try {
-    if (settings.ttsEngine !== 'windows') {
-      try {
-        // The next piece is requested while the current one plays, so there is no gap between them.
-        let next: Promise<ArrayBuffer> | null = speechAudio(list[0])
-        for (; at < list.length && next; at++) {
-          const wav: ArrayBuffer = await next
-          if (mine !== turn) return
-          if (!wav.byteLength) break
-          next = at + 1 < list.length ? speechAudio(list[at + 1]) : null
-          next?.catch(() => {})
-          await play(wav, settings.ttsRate)
-          if (mine !== turn) return
-        }
-        if (at >= list.length) return
-      } catch (e) {
-        if (mine !== turn) return
-        if (!warned) { warned = true; toast(`${toError(e).message} ${t('Using the Windows voice instead.')}`, 'error') }
-      }
-    }
-    if (mine === turn) await offline(list.slice(at).join(' '), mine)
+    await run(src, mine, {
+      start: () => { const { lead, talk } = store.getState(); store.setState({ ...(lead ? { lead: { ...lead, waiting: false } } : {}), ...(talk === 'thinking' ? { talk: 'speaking' as const } : {}) }) },
+      shown: (to) => { const { lead } = store.getState(); if (lead?.id === id && to > lead.shown) store.setState({ lead: { ...lead, shown: to } }) },
+    })
   } finally {
-    if (mine === turn) store.setState({ speaking: false })
+    if (mine === turn) {
+      current = null
+      store.setState({ speaking: false, lead: null })
+      if (store.getState().talk === 'speaking' || store.getState().talk === 'thinking') void listenAgain()
+    }
   }
 }
-function play(wav: ArrayBuffer, rate: number): Promise<void> {
+/** Follows the messages of the core. Only the window in which the question was asked speaks the answer. */
+export function onChat(e: ChatEvent) {
+  const { settings } = useApp.getState(), talking = store.getState().talk !== 'off'
+  if (e.type === 'start') {
+    const mine = askedHere()
+    if (!mine) return
+    if (e.assistant.status === 'streaming') { if (talking || settings.speakReplies) void follow(e.assistant.id, source('', false)) }
+    // Answers that need no model, such as the system status, arrive complete.
+    else if (talking) void follow(e.assistant.id, source(e.assistant.content, true))
+    return
+  }
+  if (!current) return
+  if (e.type === 'delta' && e.id === current.id) { current.src.raw += e.text; current.src.more() }
+  if (e.type === 'done' && e.message.id === current.id) {
+    if (e.message.status !== 'ok') { if (talking) stopTalk(); else stopSpeaking(); return }
+    current.src.raw = e.message.content
+    current.src.done = true
+    current.src.more()
+  }
+}
+
+function play(wav: ArrayBuffer, rate: number, begin: () => void, progress: (k: number) => void): Promise<void> {
   return new Promise((ok, bad) => {
     const url = URL.createObjectURL(new Blob([wav], { type: 'audio/wav' }))
     const a = new Audio(url)
     a.preservesPitch = true
     a.playbackRate = rate
-    const done = (f: () => void) => () => { URL.revokeObjectURL(url); if (player === a) { player = null; release = null } f() }
+    // The text runs a moment ahead of the voice, like subtitles do.
+    const tick = setInterval(() => { if (a.duration > 0) progress(Math.min(1, (a.currentTime + 0.25) / a.duration)) }, 60)
+    const done = (f: () => void) => () => { clearInterval(tick); URL.revokeObjectURL(url); if (player === a) { player = null; release = null } f() }
     player = a
     release = done(ok)
     a.onended = done(ok)
     a.onerror = done(() => bad({ code: 'audio', message: t('The audio could not be played.') }))
-    void a.play().catch(done(() => bad({ code: 'audio', message: t('The audio could not be played.') })))
+    void Promise.resolve(a.play()).then(begin).catch(done(() => bad({ code: 'audio', message: t('The audio could not be played.') })))
   })
 }
-function offline(text: string, mine: number): Promise<void> {
+function offline(text: string, mine: number, begin: () => void, progress: (k: number) => void): Promise<void> {
   const { ttsVoice, ttsRate } = useApp.getState().settings
   const list = voices(), lang = guessLanguage(text, document.documentElement.lang)
   const v = list.find((x) => x.voiceURI === ttsVoice) ?? list.find((x) => x.lang.toLowerCase().startsWith(lang)) ?? list.find((x) => x.lang.startsWith(document.documentElement.lang)) ?? list[0]
-  if (!v) { useApp.getState().toast(t('Windows has no speech voice installed.'), 'error'); return Promise.resolve() }
+  if (!v) { begin(); if (!warned) { warned = true; useApp.getState().toast(t('Windows has no speech voice installed.'), 'error') } return Promise.resolve() }
   // Long utterances are cut off by some voices, so sentences are queued one by one.
   const parts = text.match(/[^.!?。！？؟]+[.!?。！？؟]*\s*/g) ?? []
   return new Promise((ok) => {
     release = ok
+    let before = 0
     parts.forEach((p, i) => {
-      const u = new SpeechSynthesisUtterance(p)
+      const u = new SpeechSynthesisUtterance(p), start = before
+      before += p.length
       u.voice = v
       u.lang = v.lang
       u.rate = ttsRate
-      if (i === parts.length - 1) u.onend = () => ok()
-      u.onerror = () => { if (mine === turn) ok() }
+      u.onstart = () => { if (mine === turn) begin() }
+      u.onboundary = (e) => { if (mine === turn) progress(Math.min(1, (start + e.charIndex + (e.charLength || 6)) / text.length)) }
+      u.onend = () => { if (mine !== turn) return; progress(Math.min(1, (start + p.length) / text.length)); if (i === parts.length - 1) ok() }
+      u.onerror = () => { if (mine === turn) { begin(); ok() } }
       speechSynthesis.speak(u)
     })
     if (!parts.length) ok()
@@ -361,7 +452,10 @@ export function stopSpeaking() {
   release?.()
   player = null
   release = null
-  if (store.getState().speaking) store.setState({ speaking: false })
+  current?.src.more()
+  current = null
+  // Whatever was still waiting for the voice is shown at once.
+  if (store.getState().speaking || store.getState().lead) store.setState({ speaking: false, lead: null })
 }
 
 export function useVoice() {
@@ -381,9 +475,10 @@ export function useVoiceServices() {
   useEffect(() => { void syncHandsFree(); return stopHandsFree }, [active, visible, engine])
   useEffect(() => { warned = false }, [out])
   useEffect(() => {
-    const h = (e: Event) => void answered((e as CustomEvent<Message>).detail)
-    window.addEventListener('nexus-reply', h)
-    const off = on<string>('speak', (text) => void speak(text))
-    return () => { window.removeEventListener('nexus-reply', h); off() }
+    const h = (e: Event) => onChat((e as CustomEvent<ChatEvent>).detail)
+    window.addEventListener('nexus-chat', h)
+    // Both windows hear this request. The one in front answers it.
+    const off = on<string>('speak', (text) => { if (document.visibilityState === 'visible' && (document.hasFocus() || !document.querySelector('.quick-win'))) void speak(text) })
+    return () => { window.removeEventListener('nexus-chat', h); off() }
   }, [])
 }

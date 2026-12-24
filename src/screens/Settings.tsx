@@ -4,6 +4,8 @@ import { UpdatesView } from '../components/Dialogs'
 import { LookPicker } from '../components/Guide'
 import { Emblem, Icon } from '../components/Icon'
 import { capText } from '../components/ModelPicker'
+import { CardList } from '../components/Panels'
+import { resetCards } from '../lib/cards'
 import { Button, cx, Empty, IconButton, Panel, Select, Switch } from '../components/ui'
 import { bytes, pct, size } from '../lib/format'
 import { t } from '../lib/i18n'
@@ -11,7 +13,7 @@ import { call, toError } from '../lib/ipc'
 import { COMMANDS, GROUPS } from '../lib/commands'
 import { LANGUAGES, OFFLINE_MISSING } from '../lib/languages'
 import { shortcutFrom, sameShortcut } from '../lib/shortcuts'
-import type { Discovery, Folder, Hardware, Item, ModelInfo, Permission, Provider, Recommendation, Settings as S, SpeechOptions, ToolInfo, VoiceStatus, Weather } from '../lib/types'
+import type { Screen, Discovery, Folder, Hardware, Item, ModelInfo, Permission, Provider, Recommendation, Settings as S, SpeechOptions, ToolInfo, VoiceStatus, Weather } from '../lib/types'
 import { speak, stopSpeaking, useVoiceState, voices } from '../lib/voice'
 import { onChanged, useApp } from '../store/app'
 
@@ -170,20 +172,27 @@ function Local() {
 
 function Appearance() {
   return <><H>{t('Colours')}</H><LookPicker />
-    <H>{t('Size')}</H><Range k="uiScale" label={t('Zoom')} hint={t('Also with Ctrl and the mouse wheel, Ctrl+Plus and Ctrl+Minus. Ctrl+0 returns to 100%.')} min={0.5} max={3} step={0.05} show={(v) => pct(v * 100)} /><Range k="textScale" label={t('Text size')} min={0.8} max={2} step={0.05} show={(v) => pct(v * 100)} />
+    <H>{t('Size')}</H><Range k="uiScale" label={t('Zoom')} hint={t('Also with Ctrl and the mouse wheel, Ctrl+Plus and Ctrl+Minus. Ctrl+0 returns to 100%.')} min={0.5} max={3} step={0.05} show={(v) => pct(v * 100)} /><Range k="textScale" label={t('Text size')} hint={t('Only the letters. The layout makes room for them.')} min={0.8} max={2} step={0.05} show={(v) => pct(v * 100)} /><Range k="iconScale" label={t('Icon size')} hint={t('Only the symbols, everywhere in NEXUS.')} min={0.8} max={1.6} step={0.05} show={(v) => pct(v * 100)} />
     <Choice k="messageWidth" label={t('Width of messages')} options={[['normal', t('Compact')], ['wide', t('Wide')], ['full', t('Full width')]]} />
     <H>{t('Light and motion')}</H><Range k="glow" label={t('Glow intensity')} min={0} max={1.5} step={0.1} show={(v) => pct(v * 100)} /><Toggle k="animations" label={t('Animations')} />
     <Choice k="globeQuality" label={t('Globe')} hint={t('A still globe uses almost no energy.')} options={[['high', t('High quality')], ['balanced', t('Balanced')], ['static', t('Still')], ['off', t('Off')]]} />
     <Toggle k="hardwareAcceleration" label={t('Use the graphics card for drawing')} hint={t('Takes effect after a restart. Turn it off only if you see display faults.')} />
-    <H>{t('Dashboard')}</H><div className="bar-row"><Button icon="grid" onClick={() => useApp.getState().open({ kind: 'quickCommands' })}>{t('Choose quick commands')}</Button></div></>
+    <Choice k="tooltips" label={t('Explanations at the pointer')} hint={t('What a button or a card does, shown after a moment.')} options={[['full', t('Name and explanation')], ['short', t('Only the name')], ['off', t('Off')]]} /></>
+}
+
+function Cards() {
+  const { open } = useApp()
+  return <><p className="hint">{t('Hide what you do not need. The other cards take the space. You can also use the three dots in the corner of a card.')}</p>
+    {([['dashboard', 'Dashboard'], ['assistant', 'Assistant'], ['system', 'System'], ['activity', 'Activity']] as [Screen, string][]).map(([id, l]) => <section key={id} aria-label={t(l)} className="card-sec"><H>{t(l)}</H><CardList screen={id} /></section>)}
+    <div className="bar-row wrap"><Button icon="grid" onClick={() => open({ kind: 'quickCommands' })}>{t('Choose quick commands')}</Button><Button icon="refresh" onClick={() => resetCards()}>{t('Show all cards as designed')}</Button></div></>
 }
 
 function Accessibility() {
   const { save } = useApp()
-  const reset = () => void save({ font: 'nexus', textScale: 1, lineSpacing: 1, highContrast: false, colorVision: 'normal', strongFocus: false, underlineLinks: false, largeTargets: false, solidPanels: false, visualAlerts: false, announceReplies: true, reducedMotion: 'system', uiScale: 1 })
+  const reset = () => void save({ font: 'nexus', textScale: 1, iconScale: 1, tooltips: 'full', lineSpacing: 1, highContrast: false, colorVision: 'normal', strongFocus: false, underlineLinks: false, largeTargets: false, solidPanels: false, visualAlerts: false, announceReplies: true, reducedMotion: 'system', uiScale: 1 })
   return <><H>{t('Reading')}</H><Choice k="font" label={t('Typeface')} hint={t('Atkinson Hyperlegible and OpenDyslexic are made to be easier to read.')} options={[['nexus', 'NEXUS'], ['system', 'Segoe UI'], ['readable', 'Atkinson Hyperlegible'], ['dyslexic', 'OpenDyslexic']]} />
     <p className="font-sample">{t('The quick brown fox jumps over the lazy dog. 0123456789 Il1 O0')}</p>
-    <Range k="textScale" label={t('Text size')} min={0.8} max={2} step={0.05} show={(v) => pct(v * 100)} /><Range k="lineSpacing" label={t('Line spacing in messages')} min={1} max={1.8} step={0.1} show={(v) => pct(v * 100)} />
+    <Range k="textScale" label={t('Text size')} min={0.8} max={2} step={0.05} show={(v) => pct(v * 100)} /><Range k="iconScale" label={t('Icon size')} min={0.8} max={1.6} step={0.05} show={(v) => pct(v * 100)} /><Range k="lineSpacing" label={t('Line spacing in messages')} min={1} max={1.8} step={0.1} show={(v) => pct(v * 100)} />
     <H>{t('Seeing')}</H><Toggle k="highContrast" label={t('High contrast')} hint={t('Stronger text and borders.')} /><Choice k="colorVision" label={t('Colour vision')} hint={t('Changes the colours that carry a meaning, such as fine, warning and error. An icon or word always says the same.')} options={[['normal', t('Standard')], ['redgreen', t('Red and green are hard to tell apart')], ['blueyellow', t('Blue and yellow are hard to tell apart')], ['mono', t('No colours')]]} />
     <Toggle k="solidPanels" label={t('Plain surfaces')} hint={t('Without gradients, patterns and glow.')} /><Toggle k="underlineLinks" label={t('Underline links')} /><Toggle k="strongFocus" label={t('Strong focus frame')} hint={t('A thick frame around the control the keyboard is on.')} />
     <H>{t('Moving and pressing')}</H><Choice k="reducedMotion" label={t('Reduce motion')} options={[['system', t('Like Windows')], ['on', t('Always')], ['off', t('Never')]]} /><Toggle k="largeTargets" label={t('Larger buttons')} hint={t('Easier to hit with a shaky hand or a finger.')} />
@@ -220,14 +229,14 @@ function Voice() {
     <Row label={t('Microphone')} hint={mics.some((m) => m.label) ? undefined : t('Allow access once to see device names.')}>{mics.some((m) => m.label) ? <Select value={settings.micId} label={t('Microphone')} options={[['', t('Windows default')], ...mics.map((m): [string, string] => [m.deviceId, m.label])]} onChange={(x) => void save({ micId: x })} /> : <Button icon="mic" onClick={ask}>{t('Allow microphone')}</Button>}</Row>
     <Choice k="voiceMode" label={t('Microphone button')} options={[['toggle', t('Press once, stops after a pause')], ['hold', t('Hold to talk')]]} /><Toggle k="autoSend" label={t('Send as soon as I stop speaking')} hint={t('Otherwise the text waits in the message field, so you can correct it.')} />
     <Row label={t('Listen for “Nexus”')} hint={t('Off by default. Needs the engine on this computer. While on, the microphone stays open whenever the window is visible, a banner says so, and speech is recognised only on this computer.')}><Switch checked={settings.voiceActivation} disabled={settings.sttEngine !== 'local' || !v?.ready} label={t('Listen for “Nexus”')} onChange={(x) => (x ? open({ kind: 'confirm', title: t('Keep the microphone open?'), body: t('NEXUS will listen continuously while its window is visible and act on phrases that begin with “Nexus”. Audio never leaves this computer.'), action: t('Turn on'), run: () => save({ voiceActivation: true }) }) : void save({ voiceActivation: false }))} /></Row>
-    <H>{t('Speech output')}</H><Toggle k="speakReplies" label={t('Read replies aloud')} />
+    <H>{t('Speech output')}</H><Toggle k="speakReplies" label={t('Read replies aloud')} /><Toggle k="writeWithVoice" label={t('Write along with the voice')} hint={t('The voice begins first and the text appears as it is spoken. When off, the text appears at once and the voice follows.')} />
     <Row label={t('Voice from')} hint={(settings.ttsEngine === 'auto' ? t('Now: {name}.', { name: o?.speaks ?? t('Windows') }) : said ? t('Replies are sent to {name} to be spoken.', { name: said.name }) : t('Voices installed in Windows. They work offline.')) + where(said)}><Select value={ttsValue} label={t('Voice from')} options={keep(ttsValue, [['auto', t('Automatic')], ...online, ['windows', t('Windows (offline)')]])} onChange={(x) => void save({ ttsEngine: x })} /></Row>
     {said ? <Row label={t('Voice')} hint={t('It speaks the language of the text by itself.')}><Select value={settings.cloudVoices[said.id] ?? said.voices[0]} label={t('Voice')} options={said.voices.map((x): [string, string] => [x, x[0].toUpperCase() + x.slice(1)])} onChange={(x) => void save({ cloudVoices: { ...settings.cloudVoices, [said.id]: x } })} /></Row>
       : <Row label={t('Voice')} hint={t('Automatic follows the language of the text.')}><Select value={settings.ttsVoice} label={t('Voice')} options={[['', t('Automatic')], ...tts.map((x): [string, string] => [x.voiceURI, x.name])]} onChange={(x) => void save({ ttsVoice: x })} /></Row>}
     <Range k="ttsRate" label={t('Speed')} min={0.5} max={2} step={0.1} show={(x) => `${x.toFixed(1)}×`} /><div className="bar-row"><Button icon={speaking ? 'stop' : 'speaker'} onClick={() => (speaking ? stopSpeaking() : void speak(t('Hello, I am NEXUS. This is how I sound.')))}>{speaking ? t('Stop') : t('Listen to a sample')}</Button></div></>
 }
 
-const TOOL_GROUPS: Record<string, [string, string]> = { computer: ['monitor', 'Computer'], sound: ['speaker', 'Sound and media'], screen: ['sun', 'Screen'], programs: ['process', 'Programs and windows'], web: ['globe', 'Internet'], clipboard: ['copy', 'Clipboard'], files: ['folder', 'Files'], notes: ['document', 'Notes'], tasks: ['checkbox', 'Tasks and time'], memory: ['brain', 'Memory and history'], nexus: ['hexNut', 'NEXUS'], numbers: ['chart', 'Numbers'] }
+const TOOL_GROUPS: Record<string, [string, string]> = { computer: ['monitor', 'Computer'], sound: ['speaker', 'Sound and media'], screen: ['sun', 'Screen'], programs: ['process', 'Programs and windows'], web: ['globe', 'Internet'], clipboard: ['copy', 'Clipboard'], files: ['folder', 'Files'], notes: ['document', 'Notes'], tasks: ['checkbox', 'Tasks and time'], memory: ['brain', 'Memory and history'], nexus: ['hexNut', 'NEXUS'], numbers: ['chart', 'Numbers'], text: ['edit', 'Text tools'], dates: ['calendar', 'Dates and times'], windows: ['layers', 'Window layout'], conversations: ['chat', 'Conversations'] }
 /** Every action in its group, with one choice for the whole group. */
 function Actions({ tools }: { tools: ToolInfo[] }) {
   const { settings, save } = useApp()
@@ -289,7 +298,7 @@ function Shortcuts() {
     void save({ shortcuts: { ...settings.shortcuts, [id]: keys } })
   }
   const low = q.trim().toLowerCase()
-  return <><H>{t('Everywhere in Windows')}</H><Toggle k="backgroundShortcuts" label={t('Also when NEXUS is closed')} hint={t('A tiny helper without a window starts with Windows and waits for the first two shortcuts. It uses a few megabytes and never goes online.')} />
+  return <><H>{t('Everywhere in Windows')}</H><Toggle k="backgroundShortcuts" label={t('Also when NEXUS is closed')} hint={t('A tiny helper without a window starts with Windows and waits for the shortcuts of the first group. It uses a few megabytes and never goes online.')} />
     <H>{t('Keyboard shortcuts')}</H><p className="hint">{t('Select a shortcut, then press the new keys. Escape cancels and Backspace removes it.')}</p>{err && <p className="warn-line" role="alert"><Icon name="alert" size={15} />{err}</p>}
     <div className="bar-row"><input className="grow" value={q} placeholder={t('Find a shortcut')} aria-label={t('Find a shortcut')} onChange={(e) => setQ(e.target.value)} /><Button icon="keyboard" onClick={() => open({ kind: 'cheatSheet' })}>{t('All shortcuts')}</Button><Button icon="refresh" onClick={() => { setErr(''); void save({ shortcuts: {} }) }}>{t('Restore defaults')}</Button></div>
     {GROUPS.map((g) => { const list = Object.entries(COMMANDS).filter(([id, c]) => c.group === g && `${t(c.label)} ${settings.shortcuts[id] ?? ''}`.toLowerCase().includes(low)); return list.length > 0 && <div key={g} role="group" aria-label={t(g)}><h3 className="set-h3">{t(g)}</h3>
@@ -302,10 +311,11 @@ function About() {
   const link = (path: string) => () => void call('link_open', { url: repo + path }).catch(useApp.getState().fail)
   return <div className="about"><Emblem size={96} /><div className="wordmark">NEXUS</div><div className="tagline">DIGITAL COMMAND CENTER</div><p>{t('Version {v}', { v: version })}</p>
     <div className="bar-row wrap"><Button icon="external" onClick={link('')}>GitHub</Button><Button icon="book" onClick={link('#readme')}>{t('Documentation')}</Button><Button icon="alert" onClick={link('/issues/new/choose')}>{t('Report an issue')}</Button><Button icon="document" onClick={() => open({ kind: 'licenses' })}>{t('Third-party notices')}</Button></div>
-    <p className="hint">{t('Built with Tauri, Rust, React and SQLite. Typefaces: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible and OpenDyslexic (SIL Open Font License). Land data: Natural Earth. Weather: Open-Meteo.')}</p></div>
+    <p>{t('Free software under the MIT licence.')}</p>
+    <p className="hint">{t('Built with Tauri, Rust, React and SQLite. Typefaces: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible and OpenDyslexic (SIL Open Font License). Land data: Natural Earth. Weather: Open-Meteo. Exchange rates: Exchange Rate API.')}</p></div>
 }
 
-const TABS: [string, string, string, () => ReactNode][] = [['general', 'sliders', 'General', General], ['providers', 'key', 'AI Providers', Providers], ['local', 'cpu', 'Local Models', Local], ['appearance', 'palette', 'Appearance', Appearance], ['accessibility', 'person', 'Accessibility', Accessibility], ['voice', 'mic', 'Voice', Voice], ['privacy', 'shield', 'Privacy and Security', Privacy], ['monitor', 'pulse', 'System Monitor', Monitoring], ['shortcuts', 'keyboard', 'Keyboard Shortcuts', Shortcuts], ['updates', 'download', 'Updates', () => <><H>{t('Updates')}</H><UpdatesView /></>], ['about', 'info', 'About', About]]
+const TABS: [string, string, string, () => ReactNode][] = [['general', 'sliders', 'General', General], ['providers', 'key', 'AI Providers', Providers], ['local', 'cpu', 'Local Models', Local], ['appearance', 'palette', 'Appearance', Appearance], ['cards', 'grid', 'Cards', Cards], ['accessibility', 'person', 'Accessibility', Accessibility], ['voice', 'mic', 'Voice', Voice], ['privacy', 'shield', 'Privacy and Security', Privacy], ['monitor', 'pulse', 'System Monitor', Monitoring], ['shortcuts', 'keyboard', 'Keyboard Shortcuts', Shortcuts], ['updates', 'download', 'Updates', () => <><H>{t('Updates')}</H><UpdatesView /></>], ['about', 'info', 'About', About]]
 export function Settings() {
   const { settingsTab, set } = useApp()
   const cur = TABS.find((x) => x[0] === settingsTab) ?? TABS[0]
@@ -315,8 +325,8 @@ export function Settings() {
     <Panel frame="main" className="settings">
       <header className="screen-head"><span className="pulse-orb"><Icon name="gear" size={32} /></span><div><h1>{t('SETTINGS')}</h1><p>{t('SYSTEM CONFIGURATION')}</p></div></header>
       <div className="set-in">
-        <div role="tablist" aria-orientation="vertical" aria-label={t('Settings')} className="set-tabs" onKeyDown={move}>{TABS.map(([id, icon, l]) => <button key={id} id={`st-${id}`} type="button" role="tab" aria-selected={cur[0] === id} aria-controls="set-panel" tabIndex={cur[0] === id ? 0 : -1} onClick={() => set({ settingsTab: id })}><Icon name={icon} size={19} /><span>{t(l)}</span></button>)}</div>
-        <div role="tabpanel" id="set-panel" aria-labelledby={`st-${cur[0]}`} className="set-body" key={cur[0]} tabIndex={0}><View /></div>
+        <div role="tablist" aria-orientation="vertical" aria-label={t('Settings')} className="set-tabs" onKeyDown={move}>{TABS.map(([id, icon, l]) => <button key={id} id={`st-${id}`} type="button" role="tab" title={t(l)} aria-selected={cur[0] === id} aria-controls="set-panel" tabIndex={cur[0] === id ? 0 : -1} onClick={() => set({ settingsTab: id })}><Icon name={icon} size={19} /><span>{t(l)}</span></button>)}</div>
+        <div role="tabpanel" id="set-panel" aria-labelledby={`st-${cur[0]}`} className="set-body" key={cur[0]} tabIndex={0}><div className="set-cols"><View /></div></div>
       </div>
     </Panel>
   )

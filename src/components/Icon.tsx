@@ -50,6 +50,7 @@ const P: Record<string, string> = {
   grid: 'M4.500 3.500H9A1 1 0 0 1 10 4.500V9A1 1 0 0 1 9 10H4.500A1 1 0 0 1 3.500 9V4.500A1 1 0 0 1 4.500 3.500ZM15 3.500h4.500a1 1 0 0 1 1 1V9a1 1 0 0 1-1 1H15a1 1 0 0 1-1-1V4.500a1 1 0 0 1 1-1ZM4.500 14H9a1 1 0 0 1 1 1v4.500a1 1 0 0 1-1 1H4.500a1 1 0 0 1-1-1V15a1 1 0 0 1 1-1ZM15 14h4.500a1 1 0 0 1 1 1v4.500a1 1 0 0 1-1 1H15a1 1 0 0 1-1-1V15a1 1 0 0 1 1-1Z',
   expand: 'M14.500 3.500h6v6M20.500 3.500l-7 7M9.500 20.500h-6v-6M3.500 20.500l7-7',
   eye: 'M2.500 12C5 7.500 8.200 5.500 12 5.500s7 2 9.500 6.500c-2.500 4.500-5.700 6.500-9.500 6.500S5 16.500 2.500 12ZM12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6Z',
+  eyeOff: 'M2.500 12C5 7.500 8.200 5.500 12 5.500s7 2 9.500 6.500c-2.500 4.500-5.700 6.500-9.500 6.500S5 16.500 2.500 12ZM12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6ZM4 3.500l16 17',
   copy: 'M9 8.5h10a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 1-1.5 1.5H9A1.5 1.5 0 0 1 7.5 20V10A1.5 1.5 0 0 1 9 8.5ZM5 15.5H4A1.5 1.5 0 0 1 2.5 14V4A1.5 1.5 0 0 1 4 2.5h10A1.5 1.5 0 0 1 15.5 4v1.5',
   refresh: 'M20 11a8 8 0 0 0-14.5-3.5L3 10M3 4v6h6M4 13a8 8 0 0 0 14.5 3.5L21 14M21 20v-6h-6',
   edit: 'M4 20h4.5L20 8.5 15.5 4 4 15.5ZM13 6.5 17.5 11',
@@ -98,11 +99,12 @@ Object.assign(P, {
 P.chip = P.cpu
 
 export type IconName = keyof typeof P
+/** Drawings available by name. */
 export const hasIcon = (n: string) => n in P
 
 export function Icon({ name, size = 24, stroke = 1.6, className, style, fill }: { name: string; size?: number; stroke?: number; className?: string; style?: CSSProperties; fill?: boolean }) {
   return (
-    <svg className={className} style={style} width={size} height={size} viewBox="0 0 24 24" fill={fill ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth={stroke} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+    <svg className={className ? `ic ${className}` : 'ic'} style={style} width={size} height={size} viewBox="0 0 24 24" fill={fill ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth={stroke} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
       <path d={P[name] ?? P.info} />
     </svg>
   )

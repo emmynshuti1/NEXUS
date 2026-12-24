@@ -1,5 +1,8 @@
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type ButtonHTMLAttributes, type ReactNode, type RefObject } from 'react'
+import { CARDS, resolve, setCard } from '../lib/cards'
+import { useFit } from '../lib/fit'
 import { t } from '../lib/i18n'
+import { useApp } from '../store/app'
 import { Icon } from './Icon'
 
 export const cx = (...c: (string | false | null | undefined)[]) => c.filter(Boolean).join(' ')
@@ -20,36 +23,57 @@ export function useSize<T extends Element>(): [RefObject<T | null>, { w: number;
   return [ref, s]
 }
 
-export function Panel({ title, icon, right, className, children, frame = 'dash', headClass }: {
+/** Corner button of a card: fold it, hide it, or choose all cards. It shows while the pointer or the keyboard is on the card. */
+export function CardMenu({ id }: { id: string }) {
+  const stored = useApp((s) => s.settings.cards), tall = useFit((s) => s.tall)
+  const d = CARDS[id], folded = resolve(id, stored, tall) === 'fold'
+  const items: MenuItem[] = [
+    ...(d.fold ? [{ label: folded ? t('Unfold') : t('Fold to its title'), icon: folded ? 'chevronDown' : 'chevronUp', run: () => setCard(id, folded ? 'on' : 'fold') }] : []),
+    { label: t('Hide this card'), icon: 'eyeOff', run: () => setCard(id, 'off') },
+    { label: t('Choose cards…'), icon: 'sliders', run: () => useApp.getState().open({ kind: 'cards', screen: d.screen }) },
+  ]
+  return <MenuButton items={items} label={t('Options for the card “{name}”', { name: t(d.title) })} className="card-menu"><Icon name="more" size={15} stroke={2.6} /></MenuButton>
+}
+/** One click folds a card to its title, or opens it again. */
+function FoldButton({ id, folded }: { id: string; folded: boolean }) {
+  return <IconButton icon="chevronDown" size={13} className={cx('fold-btn', folded && 'shut')} label={folded ? t('Unfold') : t('Fold to its title')} aria-expanded={!folded} onClick={() => setCard(id, folded ? 'on' : 'fold')} />
+}
+
+export function Panel({ title, icon, right, className, children, frame = 'dash', headClass, card }: {
   title?: string; icon?: ReactNode; right?: ReactNode; className?: string; children?: ReactNode; frame?: 'dash' | 'main' | 'cyan'; headClass?: string
+  /** Name of the card in lib/cards.ts, which gives it a menu, an explanation and the choice to be hidden. */ card?: string
 }) {
   const id = useId()
+  const stored = useApp((s) => s.settings.cards), tall = useFit((s) => s.tall)
+  const def = card ? CARDS[card] : undefined
+  const folded = !!card && resolve(card, stored, tall) === 'fold'
   return (
-    <section className={cx('panel', `f-${frame}`, className)} aria-labelledby={title ? id : undefined}>
+    <section className={cx('panel', `f-${frame}`, className, folded && 'folded')} aria-labelledby={title ? id : undefined}>
       {title && (
         <header className={cx('panel-head', headClass)}>
           {icon}
-          <h2 id={id}>{title}</h2>
-          {right && <div className="panel-right">{right}</div>}
+          <h2 id={id} title={def && title} data-tip={def && t(def.tip)}>{title}</h2>
+          {(right || def?.fold) && <div className="panel-right">{!folded && right}{def?.fold && <FoldButton id={card!} folded={folded} />}</div>}
         </header>
       )}
-      {children}
+      {!folded && children}
+      {card && <CardMenu id={card} />}
     </section>
   )
 }
 
-export function Tile({ icon, label, onClick, className, disabled }: { icon: string; label: string; onClick: () => void; className?: string; disabled?: boolean }) {
+export function Tile({ icon, label, onClick, className, disabled, tip, cmd }: { icon: string; label: string; onClick: () => void; className?: string; disabled?: boolean; tip?: string; cmd?: string }) {
   return (
-    <button type="button" className={cx('tile', className)} onClick={onClick} disabled={disabled}>
+    <button type="button" className={cx('tile', className)} onClick={onClick} disabled={disabled} title={tip && label} data-tip={tip} data-cmd={cmd}>
       <span className="tile-ic"><Icon name={icon} size={22} stroke={1.85} /></span>
       <span className="tile-tx">{label}</span>
     </button>
   )
 }
 
-export function IconButton({ icon, label, size = 20, className, ...p }: { icon: string; label: string; size?: number } & ButtonHTMLAttributes<HTMLButtonElement>) {
+export function IconButton({ icon, label, size = 20, className, tip, cmd, ...p }: { icon: string; label: string; size?: number; /** What it does, in a sentence. */ tip?: string; /** Command whose shortcut is shown. */ cmd?: string } & ButtonHTMLAttributes<HTMLButtonElement>) {
   return (
-    <button type="button" className={cx('icon-btn', className)} aria-label={label} title={label} {...p}>
+    <button type="button" className={cx('icon-btn', className)} aria-label={label} title={label} data-tip={tip} data-cmd={cmd} {...p}>
       <Icon name={icon} size={size} />
     </button>
   )
@@ -64,9 +88,9 @@ export function Button({ children, tone, icon, className, busy, ...p }: { tone?:
   )
 }
 
-export function Switch({ checked, onChange, label, disabled }: { checked: boolean; onChange: (v: boolean) => void; label: string; disabled?: boolean }) {
+export function Switch({ checked, onChange, label, disabled, tip, cmd }: { checked: boolean; onChange: (v: boolean) => void; label: string; disabled?: boolean; tip?: string; cmd?: string }) {
   return (
-    <button type="button" role="switch" aria-checked={checked} aria-label={label} className="switch" disabled={disabled} onClick={() => onChange(!checked)}>
+    <button type="button" role="switch" aria-checked={checked} aria-label={label} className="switch" disabled={disabled} title={tip && label} data-tip={tip} data-cmd={cmd} onClick={() => onChange(!checked)}>
       <span />
     </button>
   )

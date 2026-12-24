@@ -3,12 +3,18 @@ import { autoZoom } from '../../src/App'
 import { bytes, clock, dayLabel, duration, modelLabel, rate, setHour12, size, temp, tokens } from '../../src/lib/format'
 import { bubbleFrame, panelFrame } from '../../src/lib/frames'
 import { shortcutFrom, sameShortcut } from '../../src/lib/shortcuts'
-import { detector, guessLanguage, pieces, resample, speakable, wake } from '../../src/lib/voice'
+import { detector, guessLanguage, resample, segment, speakable, wake, wordEnd } from '../../src/lib/voice'
+import { CARDS, resolve } from '../../src/lib/cards'
+import { measure } from '../../src/lib/fit'
+import { statusOf } from '../../src/lib/status'
+import { midRow } from '../../src/screens/Dashboard'
+import type { AiStatus } from '../../src/lib/types'
+import { readFileSync } from 'node:fs'
 import { COMMANDS, followUps, listItems } from '../../src/lib/commands'
 import { follows, look, shift, tint } from '../../src/lib/theme'
 // @ts-expect-error a build script without types
 import { transformCss } from '../../scripts/theme-plugin.mjs'
-import { timeTicks } from '../../src/components/charts'
+import { findGaps, timeTicks } from '../../src/components/charts'
 import { applyChat } from '../../src/store/app'
 import type { Message } from '../../src/lib/types'
 
@@ -67,14 +73,32 @@ describe('voice', () => {
   })
 })
 describe('speech output', () => {
-  it('cuts long texts at sentences, the first piece short', () => {
-    const p = pieces('One sentence here. '.repeat(120))
-    expect(p[0].length).toBeLessThanOrEqual(220)
+  /** Every part of a text, as the voice would receive it when the text is already complete. */
+  const parts = (raw: string) => { const out: string[] = []; let at = 0; for (let p = segment(raw, 0, true); p; p = segment(raw, at, true)) { out.push(p.text); expect(p.end).toBeGreaterThan(at); at = p.end } return out }
+  it('cuts long texts at sentences, the first part short', () => {
+    const raw = 'One sentence here. '.repeat(120), p = parts(raw)
+    expect(p[0]).toBe('One sentence here.')
     expect(Math.max(...p.map((x) => x.length))).toBeLessThanOrEqual(900)
-    expect(p.join(' ')).toBe('One sentence here. '.repeat(120).trim())
-    expect(pieces('')).toEqual([])
-    expect(pieces('x'.repeat(2000)).join('')).toHaveLength(2000)
+    expect(p.join(' ')).toBe(raw.trim())
+    expect(parts('')).toEqual([])
+    expect(parts('x'.repeat(2000)).join('')).toHaveLength(2000)
   })
+  it('waits for the end of a sentence while the reply is still being written', () => {
+    expect(segment('Hello there, this is', 0, false)).toBeNull()
+    expect(segment('Version 3.5 of the', 0, false)).toBeNull()
+    expect(segment('Hello there, this is it. And', 0, false)).toEqual({ end: 24, text: 'Hello there, this is it.' })
+    expect(segment('Hi. ', 0, false)).toBeNull()
+    expect(segment('Hi.', 0, true)?.text).toBe('Hi.')
+    expect(segment('你好，我是助手，很高兴见到你。然后', 0, false)?.text).toBe('你好，我是助手，很高兴见到你。')
+  })
+  it('does not take the number of a list item for a sentence', () => { expect(segment('First we plan it\n2. Then', 5, false, false)?.text).toBe('we plan it') })
+  it('treats a block of code as one part', () => {
+    const code = '```js\na. b\n```\nThen this.'
+    expect(segment(code, 0, false)).toEqual({ end: 15, text: 'Code is shown on screen.' })
+    expect(segment('```js\na. b', 0, false)).toBeNull()
+    expect(segment('Look at this code:\n```js\nx', 0, false)?.text).toBe('Look at this code:')
+  })
+  it('never shows half a word', () => { expect([wordEnd('one two three', 5, 13), wordEnd('one two three', 11, 13), wordEnd('one', 9, 3)]).toEqual([7, 13, 3]) })
   it('leaves tables and addresses out', () => { expect(speakable('| a | b |\n|---|---|\n| 1 | 2 |\nsee https://a.b/c now')).toBe('a b 1 2 see now') })
   it('guesses the language for the offline voice', () => {
     expect([guessLanguage('Le chat est dans la maison et il dort', 'en'), guessLanguage('The cat is in the house', 'fr'), guessLanguage('こんにちは', 'en'), guessLanguage('مرحبا', 'en'), guessLanguage('OK', 'fr')]).toEqual(['fr', 'en', 'ja', 'ar', 'fr'])
@@ -108,9 +132,52 @@ describe('commands', () => {
     expect(f('- a\n- b\n- c')).toContain('Turn into tasks')
     expect(f('x'.repeat(900))).toContain('Make it shorter')
   })
+  it('has a default shortcut for every command and a command for every shortcut', () => {
+    const rs = readFileSync('src-tauri/src/settings.rs', 'utf8'), ids = [...rs.slice(rs.indexOf('fn default_shortcuts')).matchAll(/^ {8}\("(\w+)", "/gm)].map((m) => m[1])
+    expect(ids.length).toBeGreaterThanOrEqual(100)
+    expect([...ids].sort()).toEqual(Object.keys(COMMANDS).sort())
+    const keys = readFileSync('src-tauri/src/hotkeys.rs', 'utf8').match(/GLOBAL: &\[&str\] = &\[([^\]]+)\]/)![1].match(/\w+/g)
+    expect(Object.entries(COMMANDS).filter(([, c]) => c.global).map(([id]) => id)).toEqual(keys)
+  })
+  it('offers only cards the assistant can name', () => {
+    const rs = readFileSync('src-tauri/src/extra.rs', 'utf8').match(/"show_or_hide_card"[^\n]*"enum":\[([^\]]+)\]/)![1]
+    for (const id of rs.match(/\w+/g)!) expect(CARDS[id], id).toBeTruthy()
+  })
   it('knows every command by a unique name', () => { const l = Object.values(COMMANDS).map((c) => c.label); expect(new Set(l).size).toBe(l.length) })
 })
+describe('layout', () => {
+  const plain = { text: 1, icon: 1, font: 'nexus' }
+  it('is the design at the size of the design', () => { expect(measure(1678, 937, plain)).toMatchObject({ classes: '', grow: 1, tall: false }) })
+  it('gives larger text the layout of a smaller window', () => {
+    expect(measure(1678, 937, { ...plain, text: 1.5 }).classes).toContain('w1250')
+    expect(measure(1678, 937, { ...plain, icon: 1.6 }).grow).toBeGreaterThan(1.1)
+    expect(measure(1678, 937, { ...plain, text: 0.8 }).grow).toBe(1)
+  })
+  it('notices room to spare after zooming out', () => { expect(measure(3356, 1874, plain)).toMatchObject({ tall: true, wide: true }) })
+  it('keeps the notch of the timeline only while its title fits', () => {
+    expect(midRow(1357, 4, 1, true)).toEqual({ notch: true, share: '627fr' })
+    expect(midRow(1357, 4, 1.1, true)).toMatchObject({ notch: true, share: expect.stringMatching(/px$/) })
+    expect(midRow(1357, 4, 1.5, true).notch).toBe(false)
+    expect(midRow(1357, 4, 1, false).notch).toBe(false)
+  })
+  it('shows extra cards when there is room or when asked to', () => {
+    expect([resolve('notes', {}, false), resolve('notes', {}, true), resolve('notes', { notes: 'on' }, false), resolve('cpu', { cpu: 'off' }, true), resolve('core', { core: 'fold' }, false), resolve('cpu', { cpu: 'fold' }, false)]).toEqual(['off', 'on', 'on', 'off', 'fold', 'on'])
+  })
+})
+describe('connection', () => {
+  const ai = (state: AiStatus['state'], local = false): AiStatus => ({ state, local, providerName: 'X' })
+  it('never says online in one place and offline in another', () => {
+    for (const state of ['online', 'busy', 'offline', 'unknown', 'blocked', 'none'] as const) for (const local of [true, false]) for (const net of [true, false]) {
+      const s = statusOf(net, ai(state, local))
+      if (s.ok && state !== 'none' && state !== 'unknown') expect(s.aiOk, `${state} ${local} ${net}`).toBe(true)
+      if (!net && !local && state !== 'none' && state !== 'blocked') expect([s.word, s.ai]).toEqual(['Offline', 'OFFLINE'])
+    }
+    expect(statusOf(true, ai('busy'))).toMatchObject({ ok: false, word: 'AI busy', ai: 'BUSY' })
+    expect(statusOf(true, ai('unknown'))).toMatchObject({ ok: true, ai: 'READY' })
+  })
+})
 describe('charts and frames', () => {
+  it('finds stretches without readings', () => { expect(findGaps([0, 1, 2, 9, 10, 30], 5)).toEqual([[2, 9], [10, 30]]); expect(findGaps([0, 9], 5, 1)).toEqual([]) })
   it('puts ticks on round times', () => {
     const from = new Date(2025, 5, 16, 0, 7).getTime()
     expect(timeTicks(from, from + 20 * 3_600_000, true).map((t) => t.label)).toEqual(['4AM', '8AM', '12PM', '4PM', '8PM'])

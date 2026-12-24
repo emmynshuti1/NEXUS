@@ -1,4 +1,6 @@
 import { useMemo, useState } from 'react'
+import { useFit } from '../lib/fit'
+import { clock } from '../lib/format'
 import { t } from '../lib/i18n'
 import { cx, useSize } from './ui'
 
@@ -53,14 +55,21 @@ export function Spark({ values, color, dots, height = 40, fill = true, range }: 
 
 export interface Series { key: string; label: string; color: string; fill?: number; values: (number | null)[]; format: (v: number) => string; scale?: (v: number) => number }
 
-/** Time chart with a shared crosshair. Gaps in time (application closed, computer asleep) break the line. */
+/** Stretches of time without readings, longer than `gap`. */
+export function findGaps(xs: number[], gap: number, from = -Infinity): [number, number][] {
+  return xs.flatMap((x, i): [number, number][] => (i && x - xs[i - 1] > gap && xs[i - 1] >= from ? [[xs[i - 1], x]] : []))
+}
+
+/** Time chart with a shared crosshair. While the application was closed or the computer asleep there are no readings.
+    Those stretches are shaded and crossed by a dashed line, so the curve stays whole without inventing values. */
 export function TimeChart({ xs, series, from, to, xTicks, yTicks, grid = 'dash', summary, gap }: {
   xs: number[]; series: Series[]; from: number; to: number; xTicks: { at: number; label: string }[]; yTicks?: { at: number; label: string }[]
   grid?: 'dash' | 'axis'; summary: string; gap: number
 }) {
   const [ref, { w, h }] = useSize<HTMLDivElement>()
   const [hover, setHover] = useState<number | null>(null)
-  const left = yTicks ? 38 : 0, bottom = xTicks.length ? 24 : 4, top = 6, right = 2
+  const big = useFit((s) => s.text)
+  const left = yTicks ? Math.round(38 * big) : 0, bottom = xTicks.length ? Math.round(24 * big) : 4, top = 6, right = 2
   const W = Math.max(0, w - left - right), H = Math.max(0, h - bottom - top)
   const X = (x: number) => left + ((x - from) / (to - from || 1)) * W
   const Y = (v: number) => top + H - (Math.max(0, Math.min(100, v)) / 100) * H
@@ -80,16 +89,21 @@ export function TimeChart({ xs, series, from, to, xTicks, yTicks, grid = 'dash',
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [xs, series, W, H, from, to])
   const dots = xs.length <= 40
+  const gaps = findGaps(xs, gap, from)
+  const [closed, setClosed] = useState<[number, number] | null>(null)
   const move = (e: React.PointerEvent) => {
     if (!xs.length) return
     const x = e.clientX - ref.current!.getBoundingClientRect().left
+    const at = from + ((x - left) / (W || 1)) * (to - from)
+    setClosed(gaps.find(([a, b]) => at > a + (b - a) * 0.08 && at < b - (b - a) * 0.08) ?? null)
     let best = 0
     xs.forEach((v, i) => { if (Math.abs(X(v) - x) < Math.abs(X(xs[best]) - x)) best = i })
     setHover(best)
   }
-  const hx = hover != null && xs[hover] != null ? X(xs[hover]) : null
+  const hx = closed ? X((closed[0] + closed[1]) / 2) : hover != null && xs[hover] != null ? X(xs[hover]) : null
+  const hh = (ts: number) => clock(new Date(ts), false)
   return (
-    <div ref={ref} className="chart" role="img" aria-label={summary} onPointerMove={move} onPointerLeave={() => setHover(null)}>
+    <div ref={ref} className="chart" role="img" aria-label={summary} onPointerMove={move} onPointerLeave={() => { setHover(null); setClosed(null) }}>
       {W > 0 && H > 0 && (
         <svg width={w} height={h} aria-hidden="true">
           <defs>{series.map((s) => s.fill && <linearGradient key={s.key} id={`tc-${s.key}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={s.color} stopOpacity={s.fill} /><stop offset="1" stopColor={s.color} stopOpacity={s.fill * 0.12} /></linearGradient>)}</defs>
@@ -98,8 +112,10 @@ export function TimeChart({ xs, series, from, to, xTicks, yTicks, grid = 'dash',
             {xTicks.map((x) => <line key={x.at} x1={X(x.at)} x2={X(x.at)} y1={top} y2={top + H} />)}
             {grid === 'axis' && <line x1={left} x2={left} y1={top} y2={top + H} className="base" />}
           </g>
+          {gaps.map(([a, b]) => { const x = X(a), gw = X(b) - x; return <g key={a} className="ch-gap"><rect x={x} y={top} width={gw} height={H} />{gw > 96 * big && H > 60 && <text x={x + gw / 2} y={top + 14 * big} textAnchor="middle">{t('NEXUS was closed')}</text>}</g> })}
           {series.map((s, i) => (
             <g key={s.key}>
+              {paths[i]?.slice(1).map((run, j) => { const a = paths[i][j].at(-1)!, b = run[0]; return <path key={`g${j}`} d={`M${a[0]} ${a[1]}L${b[0]} ${b[1]}`} fill="none" stroke={s.color} strokeWidth="1.2" strokeDasharray="2 5" strokeLinecap="round" opacity=".6" /> })}
               {paths[i]?.map((run, j) => (
                 <g key={j}>
                   {s.fill && run.length > 1 && <path d={`${line(run)}V${top + H}H${run[0][0]}Z`} fill={`url(#tc-${s.key})`} />}
@@ -111,14 +127,15 @@ export function TimeChart({ xs, series, from, to, xTicks, yTicks, grid = 'dash',
           ))}
           <g className="ch-text">
             {yTicks?.map((y) => <text key={y.at} x={left - 8} y={Y(y.at) + 4} textAnchor="end">{y.label}</text>)}
-            {xTicks.map((x) => <text key={x.at} x={Math.min(Math.max(X(x.at), left + (yTicks ? 0 : 12)), left + W - 14)} y={h - 4} textAnchor="middle">{x.label}</text>)}
+            {xTicks.map((x) => { const p = X(x.at), half = 19 * big, end = p + half > left + W, start = !yTicks && p - half < 0; return <text key={x.at} x={end ? left + W : start ? 0 : p} y={h - 4} textAnchor={end ? 'end' : start ? 'start' : 'middle'}>{x.label}</text> })}
           </g>
-          {hx != null && <line x1={hx} x2={hx} y1={top} y2={top + H} className="ch-cross" />}
+          {hx != null && !closed && <line x1={hx} x2={hx} y1={top} y2={top + H} className="ch-cross" />}
         </svg>
       )}
-      {hx != null && hover != null && (
+      {closed && hx != null && <div className="ch-tip" style={hx > w / 2 ? { right: Math.max(0, w - hx) } : { left: hx }}><b>{hh(closed[0])} – {hh(closed[1])}</b><span>{t('No readings')}</span><span>{t('NEXUS was closed or the computer was asleep.')}</span></div>}
+      {!closed && hx != null && hover != null && (
         <div className="ch-tip" style={hx > w / 2 ? { right: w - hx + 10 } : { left: hx + 10 }}>
-          <b>{new Date(xs[hover]).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}</b>
+          <b>{hh(xs[hover])}</b>
           {series.map((s) => <span key={s.key}><i style={{ background: s.color }} />{s.label}<em>{s.values[hover] == null ? '—' : s.format(s.values[hover]!)}</em></span>)}
         </div>
       )}

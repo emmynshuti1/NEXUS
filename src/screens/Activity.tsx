@@ -4,6 +4,9 @@ import { Person } from '../components/Avatar'
 import { Composer } from '../components/Composer'
 import { Feed, LogLines, look, QuickActions } from '../components/feeds'
 import { Icon } from '../components/Icon'
+import { KindsCard, useRows } from '../components/Cards'
+import { CARDS, setCard, useCards, visible } from '../lib/cards'
+import { sideRows } from './Assistant'
 import { cx, Empty, IconButton, MenuButton, Panel, Select, useSize } from '../components/ui'
 import { dayLabel, stamp, startOfDay } from '../lib/format'
 import { t } from '../lib/i18n'
@@ -71,11 +74,20 @@ function Stream({ query }: { query: { category: string; text: string; from: numb
   )
 }
 
+function Logs() {
+  const open = useApp((s) => s.open)
+  const [ref, n] = useRows(22, 3, 18, 0)
+  const logs = useLogs(n)
+  return <Panel frame="cyan" card="logsL" className="act-logs" title={t('SYSTEM LOGS')} right={<button type="button" className="link pale" onClick={() => open({ kind: 'logs' })}>{t('View All')}</button>}><div ref={ref} className="well"><LogLines events={logs} limit={n} /></div></Panel>
+}
+
 export function Activity() {
   const { open, fail, toast } = useApp()
-  const logs = useLogs(6)
+  const get = useCards(), side = get('activitySide') !== 'off'
+  const cards = visible(get, ['feedL', 'logsL', 'actionsL', 'kinds'])
   const [head, { w }] = useSize<HTMLElement>()
   const [filter, setFilter] = useState(false)
+  useEffect(() => { const h = () => setFilter((v) => !v); window.addEventListener('nexus-filter', h); return () => window.removeEventListener('nexus-filter', h) }, [])
   const [category, setCategory] = useState('')
   const [text, setText] = useState('')
   const [range, setRange] = useState<'all' | 'today' | 'yesterday' | 'week'>('all')
@@ -85,17 +97,18 @@ export function Activity() {
   const exp = (format: string) => void call<boolean>('activity_export', { format, query }).then((ok) => ok && toast(t('Activity exported.'), 'ok')).catch(fail)
   const m = w / 2
   return (
-    <div className="act">
+    <div className={cx('act', (!side || !cards.length) && 'alone')}>
       <section className="act-main panel f-cyan" aria-labelledby="act-h">
         <header ref={head} className="screen-head">
           <span className="pulse-orb"><Icon name="pulse" size={34} stroke={1.7} /></span>
           <div><h1 id="act-h">{t('ACTIVITY')}</h1><p>{t('NEXUS OPERATIONAL EVENT STREAM')}</p></div>
           <div className="act-tools">
-            <IconButton icon="sliders" size={18} label={t('Search and filter')} aria-pressed={filter} className={cx(filter && 'on')} onClick={() => setFilter(!filter)} />
+            <IconButton icon="sliders" size={18} label={t('Search and filter')} cmd="filterActivity" tip={t('Find events by words, category or date.')} aria-pressed={filter} className={cx(filter && 'on')} onClick={() => setFilter(!filter)} />
             <MenuButton label={t('Export')} className="icon-btn" items={[{ label: t('Export as CSV'), icon: 'document', run: () => exp('csv') }, { label: t('Export as JSON'), icon: 'document', run: () => exp('json') }]}><Icon name="upload" size={18} /></MenuButton>
+            <IconButton icon="sidebar" size={18} className={cx('side-tool', !side && 'on')} label={side ? t('Hide the right column') : t('Show the right column')} cmd="sideColumn" tip={t(CARDS.activitySide.tip)} aria-pressed={!side} onClick={() => setCard('activitySide', side ? 'off' : 'on', true)} />
           </div>
-          <span className="pill big ok"><i className="dot" />{t('LIVE')}</span>
-          <button type="button" className="pill-btn" onClick={() => open({ kind: 'confirm', title: t('Clear all activity?'), body: t('Every recorded event will be permanently deleted. Conversations and tasks are not affected.'), action: t('Clear Activity'), danger: true, run: () => call('activity_clear').catch(fail) })}><Icon name="trash" size={21} />{t('Clear Activity')}</button>
+          <span className="pill big ok" title={t('LIVE')} data-tip={t('New events appear here the moment they happen.')}><i className="dot" />{t('LIVE')}</span>
+          <button type="button" className="pill-btn" title={t('Clear Activity')} data-tip={t('Deletes the list of events, after asking you. Conversations and tasks stay.')} onClick={() => open({ kind: 'confirm', title: t('Clear all activity?'), body: t('Every recorded event will be permanently deleted. Conversations and tasks are not affected.'), action: t('Clear Activity'), danger: true, run: () => call('activity_clear').catch(fail) })}><Icon name="trash" size={21} />{t('Clear Activity')}</button>
           {w > 0 && <svg className="head-line" width={w} height="16" fill="none" aria-hidden="true"><path d={`M2 6l6 7H${m - 58}l3-7h${Math.min(190, m - 80)}l5-5h${Math.max(10, m - Math.min(190, m - 80) - 60)}M${m + 60} 13H${w - 8}l6-6`} stroke={tint('#1f7db8')} strokeWidth="1.2" /><path d={`M2 6l6 7h22M${m - 55} 6h${Math.min(190, m - 80)}M${w - 40} 13h32l6-6`} stroke={tint('#38bdec')} strokeWidth="1.4" /></svg>}
         </header>
         {filter && (
@@ -106,13 +119,14 @@ export function Activity() {
           </div>
         )}
         <Stream query={query} />
-        <Composer variant="activity" />
+        {get('actComposer') !== 'off' && <Composer variant="activity" />}
       </section>
-      <div className="act-side">
-        <Feed upper />
-        <Panel frame="cyan" className="act-logs" title={t('SYSTEM LOGS')} right={<button type="button" className="link pale" onClick={() => open({ kind: 'logs' })}>{t('View All')}</button>}><div className="well"><LogLines events={logs} limit={6} /></div></Panel>
-        <QuickActions frame="cyan" />
-      </div>
+      {side && cards.length > 0 && <div className="act-side" style={{ '--rows': sideRows(cards, get, { feedL: 353, logsL: 208, actionsL: 204, kinds: 220 }) } as React.CSSProperties}>
+        {cards.includes('feedL') && <Feed upper />}
+        {cards.includes('logsL') && <Logs />}
+        {cards.includes('actionsL') && <QuickActions frame="cyan" />}
+        {cards.includes('kinds') && <KindsCard />}
+      </div>}
     </div>
   )
 }

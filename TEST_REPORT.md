@@ -1,6 +1,6 @@
-# Test report, NEXUS 1.1
+# Test report, NEXUS 1.2
 
-Written for 1.1.0. Version 1.1.1 changes only how provider limits are reported, with its own tests.
+Written for 1.2.0. Parts that did not change were checked with 1.1.0 and are marked so.
 
 This report says what was checked, how, and what was not. "Live" means the real application against the real service or device. "Mock" means a local stand-in server that speaks the provider's protocol.
 
@@ -10,44 +10,41 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 
 | Area | Result |
 |---|---|
-| Automated tests | 107 core tests, 26 unit tests, 245 interface checks: all pass |
+| Automated tests | 121 core tests, 39 unit tests, 590 interface checks: all pass |
+| Actions of the assistant | 146 of 218 run live on the laptop, more on the clean machine with every release build. Power actions were not run |
 | Build | Installer, executable and portable archive built and started |
-| Installation, upgrade from 1.0.0, removal | 31 of 31 checks passed on a clean machine. Upgraded on the laptop |
-| Self-update | Passed on a clean machine against the public release |
-| Local AI (Ollama) | Verified live, including one of the new actions |
-| Online voice | Whole path verified in the real application with recorded sound and a mock provider. Gemini and OpenAI: requests follow their documentation, both Gemini addresses answered live, but **no valid key was used** |
-| OpenAI, Claude, Gemini chat | Protocol verified with mocks. The owner reports that Gemini works with a real key |
+| Installation, upgrade, removal, keys pressed while NEXUS is closed | Checked on a clean machine with every release build |
+| Local AI (Ollama) | Verified live with 1.1.0 |
+| Online voice | Whole path verified in the real application with a stand-in provider and real sound. **No valid key was used** |
+| OpenAI, Claude, Gemini chat | Protocol verified with mocks. The owner uses Gemini with a real key |
 
 ## New in this version
 
 | Check | How | Result |
 |---|---|---|
-| Gemini, OpenAI and compatible speech: requests, fallback to another model, rejected key, local-only mode | Mock | Pass |
-| Gemini speech and recognition addresses | Live, invalid key | Both exist and report the key as invalid |
-| Spoken conversation | Live application, recorded sentence as microphone, mock provider | Recorded at 16 kHz, sent, answered, spoken for 4.7 s, listening again |
-| Automatic choice keeps conversations with a local model on the computer | Core test | Pass |
-| Alt+N and Ctrl+Alt+Space while NEXUS is closed | Live | The core of NEXUS runs after 0.8 s. The helper uses 1.8 MB |
-| Volume, brightness, clipboard, screen capture, list of windows, Recycle Bin | Live, values restored afterwards | Pass |
-| Weather | Live | Pass, an unknown place is reported |
-| Reading web pages: private networks, redirects, size | Core tests | Pass. Local addresses are refused before any request |
-| Moving, copying and renaming files | Core tests | Stays inside authorised folders, never overwrites, keeps the file type |
-| Calculator requested by a local model | Live, `lfm2.5-thinking:1.2b` | Correct call and answer, 103 s on this laptop |
-| Name and picture | Live and automated | Change everywhere at once, unsuitable files are refused |
-| Contrast of every theme and accent | axe, WCAG 2.2 AA | Pass for dark, midnight and light, and for six accents in dark and light |
-| Zoom | Live | 100 to 120% and back, exact |
+| The voice begins, the text follows | Live application, stand-in model that writes slowly and a voice that needs 1.2 s per part | First words after 1.9 s together with the sound, then written in 22 steps until the voice ended |
+| A stopped, failed or finished reply never hides text | Automated | Pass |
+| Actions: files, notes, tasks, reminders, conversations, texts, numbers, dates, NEXUS itself | Live, `scripts/test-actions.mjs`, data of its own | 146 actions, 158 checks, all pass |
+| A refused action is not carried out, also when it is asked for in a roundabout way | Live | Pass |
+| Lookups: currency, holidays, dictionary, Wikipedia, sun, air, feeds, website check | Live, the real services | Pass. A private address is refused |
+| Archives that try to write outside their folder | Core test | Refused |
+| Layout at 50 to 300% zoom, text from 80 to 200%, icons from 80 to 160%, two easier typefaces, French, and 12 combinations of hidden and folded cards | Automated, five screens each | 370 layouts: nothing overlaps, spills out or is cut off |
+| The original size is unchanged | Positions against the design | 46 of 48 within 2.2 px, as in 1.1 |
+| Every shortcut inside NEXUS | Automated, real key presses | 101 of 101 run their command |
+| Shortcuts everywhere in Windows | Clean machine, NEXUS closed | Alt+N, Ctrl+Alt+Space, Ctrl+Alt+S and Ctrl+Alt+K pressed for real |
+| Header and assistant show the same state | Unit test over every combination | Pass |
 
-**Not run**: shutting down, restarting, sleeping, locking and emptying the Recycle Bin. They were read through but not triggered on a computer in use.
+**Not run**: shutting down, restarting, sleeping, hibernating, locking, turning the screen off and emptying the Recycle Bin. They were read through but not triggered.
 
 ## Automated tests
 
 | Suite | Command | Result |
 |---|---|---|
-| Core | `cargo test --lib` | 107 passed, 1 left out because it touches the real desktop (run by hand, passed) |
+| Core | `cargo test --lib` | 121 passed, 2 left out: one touches the real desktop, one asks real services (run by hand, passed) |
 | Static checks | `cargo clippy -- -D warnings`, `eslint`, `tsc` | clean |
-| Interface units | `npm test` | 26 passed |
-| Interface: interactions, accessibility rules on 47 views, layout at 20 window sizes from 420 x 420 to 3840 x 2160 | `npm run test:ui` | 245 passed |
-| French coverage | `npm run strings` | 1277 strings, 0 untranslated |
-| Positions against the design | `node tests/visual/geometry.mjs` | 46 of 48 within 2.2 px, 2 changed on purpose (local only) |
+| Interface units | `npm test` | 39 passed |
+| Interface: 162 interactions, accessibility rules on 58 views, 370 layouts | `npm run test:ui` | 590 passed |
+| French coverage | `npm run strings` | 1825 strings, 0 untranslated |
 
 The interface suites use fixed demonstration data. They prove the interface, not the services behind it.
 
@@ -80,7 +77,7 @@ Not available on the test computer: a temperature sensor. NEXUS shows it as unav
 
 ## Installation
 
-On the clean CI machine (`scripts/test-installer.ps1`), 31 of 31 checks passed against the exact released installer: version 1.0.0 installed first, upgrade, kept data and start entries, the shortcut helper, real key presses of Alt+N and Ctrl+Alt+Space while NEXUS was closed, restart after an update, removal without leftovers, reinstallation, and another application called NEXUS left untouched.
+On the clean CI machine (`scripts/test-installer.ps1`), every check passes against the exact released installer: version 1.0.0 installed first, upgrade, kept data and start entries, the shortcut helper, real key presses of Alt+N and Ctrl+Alt+Space while NEXUS was closed, restart after an update, removal without leftovers, reinstallation, and another application called NEXUS left untouched.
 
 Self-update (`scripts/test-update.ps1`), also on a clean machine: a build numbered 1.0.9 found the public release, downloaded and verified it within 10 seconds without being asked, left the running program alone, installed the new version when NEXUS closed, started again, and removed the used installer.
 
@@ -88,7 +85,7 @@ On the laptop: 1.0.0 upgraded in place, data kept, both shortcuts active. Remova
 
 ## Performance
 
-Measured on the laptop with the release build, all processes of NEXUS together.
+Measured with 1.1.0 on the laptop with the release build, all processes of NEXUS together.
 
 | | |
 |---|---|

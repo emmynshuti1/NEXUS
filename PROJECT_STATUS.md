@@ -4,7 +4,7 @@ Working notes for whoever continues this project. Results of testing are in [TES
 
 ## Phase
 
-1.1.1 release.
+1.2.0 release.
 
 ## Requirements checklist
 
@@ -25,7 +25,11 @@ Working notes for whoever continues this project. Results of testing are in [TES
 | Global shortcuts while NEXUS is closed | Implemented and verified |
 | Updates that install themselves | Implemented and verified |
 | Themes, profile picture, guide, tour, opening screen | Implemented and verified |
-| 78 desktop actions | Implemented. Power actions and emptying the Recycle Bin were not triggered |
+| 218 desktop actions | Implemented and run in the real program. Power actions and emptying the Recycle Bin were not triggered |
+| Cards that can be hidden, folded and shown when there is room | Implemented and verified |
+| Layout at every zoom, text and icon size | Implemented and verified |
+| Voice first, text along with it | Implemented and verified with a stand-in voice, awaiting the owner's key |
+| Licence | MIT, chosen by the owner |
 | Tasks, reminders, calendar, notes, prompts, workflows | Implemented and verified |
 | Document search and memory | Implemented and verified |
 | Quick assistant, tray, notifications, command palette, shortcuts | Implemented and verified |
@@ -49,11 +53,13 @@ Working notes for whoever continues this project. Results of testing are in [TES
 | Per-user MSI with its own identity | No administrator rights, no conflict with other applications called NEXUS |
 | Paths are stripped from binaries | Compilers embed the name of the Windows account otherwise. `scripts/package.mjs` refuses to package if one remains |
 
-| Shortcut helper is the same program without a web view | Windows delivers global shortcuts only to a running process. This one needs under 2 MB |
+| Shortcut helper is the same program without a web view | Windows delivers global shortcuts only to a running process. This one needs about 2 MB |
 | Accents and light theme are formulas of the original colours | One source of colours, equal contrast in every theme |
 | Automatic voice stays offline with local models | Speaking to a private model must not send the voice to a provider |
 | OpenAI speech uses the speech endpoint while its models exist, then audio chat | OpenAI ends those models on 6 January 2027 |
-| Local models hear of at most 16 actions | 78 descriptions would fill their context |
+| Local models hear of at most 16 actions, online ones of 44 and a search | 218 descriptions would fill the context, cost money with every message, and exceed the limit of some services |
+| Breakpoints follow text and icon size, not only the window | Media queries cannot know that text is 1.5 times larger |
+| An overloaded online provider is "busy" for three minutes, never "offline" | One failed request says nothing about its state later |
 
 ## Problems found and fixed during development
 

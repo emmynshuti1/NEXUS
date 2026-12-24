@@ -8,8 +8,13 @@ export function toError(e: unknown): AppError {
   return { code: 'error', message: String(e) }
 }
 
+/** Every window hears every chat event. This one speaks only answers to questions that were asked in it. */
+let asked = 0
+export const askedHere = () => { const yes = Date.now() - asked < 20_000; asked = 0; return yes }
+
 /** Calls a core command. Failures always arrive as { code, message }. */
 export async function call<T = void>(command: string, args?: Record<string, unknown>): Promise<T> {
+  if (command === 'chat_send' || command === 'chat_regenerate' || command === 'chat_edit') asked = Date.now()
   try {
     return await invoke<T>(command, args)
   } catch (e) {

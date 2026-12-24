@@ -56,6 +56,17 @@ pub fn set_task(st: &AppState, id: i64, status: &str) -> Result<Task> {
     c.execute("UPDATE tasks SET status=?2, finished_at=?3 WHERE id=?1", params![id, status, done])?;
     c.query_row(&format!("SELECT {TASK} FROM tasks WHERE id=?1"), [id], task).optional()?.ok_or_else(|| Error::NotFound("That task no longer exists.".into()))
 }
+/// Changes the title, the time, or both. `Some(None)` removes the time.
+pub fn change_task(st: &AppState, id: i64, title: Option<String>, due: Option<Option<i64>>) -> Result<Task> {
+    let c = st.db.lock();
+    if let Some(t) = title {
+        c.execute("UPDATE tasks SET title=?2 WHERE id=?1", params![id, text(&t, 200, "A task title")?])?;
+    }
+    if let Some(d) = due {
+        c.execute("UPDATE tasks SET due_at=?2 WHERE id=?1", params![id, d])?;
+    }
+    c.query_row(&format!("SELECT {TASK} FROM tasks WHERE id=?1"), [id], task).optional()?.ok_or_else(|| Error::NotFound("That task no longer exists.".into()))
+}
 pub fn update_task(app: &AppHandle, id: i64, status: &str) -> Result<Task> {
     let t = set_task(&app.state::<AppState>(), id, status)?;
     if status == "completed" {

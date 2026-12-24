@@ -96,7 +96,7 @@ export function Composer({ variant }: { variant: 'dashboard' | 'assistant' | 'ac
   return (
     <div className={cx('composer', variant)}>
       {menu && <ul id="slash" className="slash" role="listbox" aria-label={t('Commands')}>{choices.map((c, n) => <li key={c.key + n} id={`sl-${n}`} role="option" aria-selected={n === at} className={cx(n === at && 'on')} onMouseMove={() => setAt(n)} onMouseDown={(e) => { e.preventDefault(); c.pick(); box.current?.focus() }}><Icon name={c.icon} size={17} /><b>{c.key}</b><span>{c.hint}</span></li>)}</ul>}
-      <button type="button" className={cx('orb', voice.state)} aria-label={micLabel} title={micLabel} aria-pressed={voice.state === 'listening'} style={{ '--level': voice.level } as React.CSSProperties} {...micProps}>
+      <button type="button" className={cx('orb', voice.state)} aria-label={micLabel} title={micLabel} data-cmd="voice" data-tip={hold ? t('Hold the button while you speak, and release it to send your words to the message field.') : t('Press once and speak. Your words appear in the message field after a short pause.')} aria-pressed={voice.state === 'listening'} style={{ '--level': voice.level } as React.CSSProperties} {...micProps}>
         {voice.state === 'working' ? <span className="spinner" /> : voice.state === 'listening' ? <Icon name="mic" size={26} /> : lead}
       </button>
       <div className="field">
@@ -114,25 +114,25 @@ export function Composer({ variant }: { variant: 'dashboard' | 'assistant' | 'ac
               if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); void submit() }
             }} />
           {running
-            ? <button type="button" className="send stop" aria-label={t('Stop generating')} title={t('Stop generating')} onClick={() => void call('chat_cancel', { conversation: active })}><Icon name="stop" size={22} /></button>
-            : <button type="button" className="send" aria-label={t('Send')} title={t('Send')} disabled={sending || (!draft.trim() && !attachments.length)} onClick={() => void submit()}><Icon name="send" size={27} stroke={1.8} /></button>}
+            ? <button type="button" className="send stop" aria-label={t('Stop generating')} title={t('Stop generating')} data-cmd="stopReply" data-tip={t('Ends the reply. What has been written stays.')} onClick={() => void call('chat_cancel', { conversation: active })}><Icon name="stop" size={22} /></button>
+            : <button type="button" className="send" aria-label={t('Send')} title={t('Send')} data-tip={t('Enter sends, Shift and Enter start a new line. Type a slash for commands.')} disabled={sending || (!draft.trim() && !attachments.length)} onClick={() => void submit()}><Icon name="send" size={27} stroke={1.8} /></button>}
         </div>
       </div>
       {variant === 'dashboard' && (
         <div className="voice-box">
           <VoiceSwitch />
-          <IconButton icon="gear" size={18} label={t('Voice settings')} onClick={() => go('settings', 'voice')} />
-          <IconButton icon="hexNut" size={18} label={t('Assistant settings')} onClick={() => go('settings', 'providers')} />
+          <IconButton icon="gear" size={18} label={t('Voice settings')} cmd="voiceSettings" tip={t('Microphone, language, voice and speed.')} onClick={() => go('settings', 'voice')} />
+          <IconButton icon="hexNut" size={18} label={t('Assistant settings')} cmd="providerSettings" tip={t('AI providers, keys, and how NEXUS answers.')} onClick={() => go('settings', 'providers')} />
         </div>
       )}
       {variant === 'assistant' && (
         <div className="keys-box">
-          <div className="voice-box in"><VoiceSwitch /><IconButton icon="gear" size={18} label={t('Voice settings')} onClick={() => go('settings', 'voice')} /></div>
+          <div className="voice-box in"><VoiceSwitch /><IconButton icon="gear" size={18} label={t('Voice settings')} cmd="voiceSettings" tip={t('Microphone, language, voice and speed.')} onClick={() => go('settings', 'voice')} /></div>
           <div className="keys-row">
-            <button type="button" className="key-act" title={settings.shortcuts.newConversation} onClick={() => void useApp.getState().select(null)}><Icon name="plus" size={15} />{t('New')}</button>
-            <button type="button" className="key-act" title={settings.shortcuts.clearChat} onClick={() => confirmClear()}><Icon name="trash" size={15} />{t('Clear')}</button>
-            <IconButton icon="camera" size={19} label={t('Ask about my screen')} onClick={() => void grabScreen()} />
-            <IconButton icon="clip" size={19} label={t('Attach files')} onClick={() => void pickFiles()} />
+            <button type="button" className="key-act" title={t('New Conversation')} data-cmd="newConversation" data-tip={t('Starts an empty conversation. The current one is kept.')} onClick={() => void useApp.getState().select(null)}><Icon name="plus" size={15} />{t('New')}</button>
+            <button type="button" className="key-act" title={t('Clear Chat')} data-cmd="clearChat" data-tip={t('Deletes all messages of the open conversation, after asking you.')} onClick={() => confirmClear()}><Icon name="trash" size={15} />{t('Clear')}</button>
+            <IconButton icon="camera" size={19} label={t('Ask about my screen')} cmd="screenshot" tip={t('Takes a picture of the screen without NEXUS and attaches it to your question.')} onClick={() => void grabScreen()} />
+            <IconButton icon="clip" size={19} label={t('Attach files')} cmd="attach" tip={t('Text, PDF, Word, code and pictures. You can also drop files on the window.')} onClick={() => void pickFiles()} />
           </div>
         </div>
       )}
@@ -155,7 +155,7 @@ export function confirmClear() {
 /** Reading aloud on or off, and the way into a spoken conversation. The same on the dashboard and in the assistant. */
 function VoiceSwitch() {
   const { settings, save } = useApp()
-  return <><Icon name="speaker" size={18} /><span>{t('Voice')}</span><Switch checked={settings.speakReplies} onChange={(v) => { if (!v) stopSpeaking(); void save({ speakReplies: v }) }} label={t('Read replies aloud')} /><IconButton icon="wave" size={18} className="talk-btn" label={t('Talk with NEXUS')} onClick={startTalk} /></>
+  return <><Icon name="speaker" size={18} /><span>{t('Voice')}</span><Switch checked={settings.speakReplies} onChange={(v) => { if (!v) stopSpeaking(); void save({ speakReplies: v }) }} label={t('Read replies aloud')} cmd="speakReplies" tip={t('NEXUS speaks its replies and writes them along with the voice.')} /><IconButton icon="wave" size={18} className="talk-btn" label={t('Talk with NEXUS')} cmd="conversationMode" tip={t('A spoken conversation: NEXUS listens, answers aloud and listens again.')} onClick={startTalk} /></>
 }
 
 const Diamond = () => (

@@ -10,6 +10,8 @@ for (const screen of ['dashboard', 'assistant', 'system', 'activity']) { const p
 { const p = await open({}); await p.keyboard.press('Control+,'); await p.locator('#st-local').click(); await p.waitForTimeout(400); await p.screenshot({ path: `${out}/local-models.png` }); await p.close() }
 { const p = await open({ settings: { userName: 'Alex', theme: 'light' } }); await p.screenshot({ path: `${out}/light.png` }); await p.close() }
 { const p = await open({ settings: { userName: 'Alex', theme: 'midnight', accent: 'violet' } }); await p.keyboard.press('Control+b'); await p.waitForTimeout(400); await p.screenshot({ path: `${out}/briefing.png` }); await p.close() }
+{ const p = await open({ screen: 'dashboard' }, 2397, 1339); await p.screenshot({ path: `${out}/zoomed-out.png` }); await p.close() }
+{ const p = await open({}); await p.keyboard.press('Alt+a'); await p.waitForTimeout(300); await p.screenshot({ path: `${out}/cards.png` }); await p.close() }
 const hero = await open({ screen: 'dashboard' }, 1678, 937, 2)
 await hero.addStyleTag({ content: '.hero-tx,.hero-state,.hero-core,.hero-frame{display:none!important}.hero::after{display:none}' })
 const globe = (await hero.locator('.hero-in').screenshot()).toString('base64')

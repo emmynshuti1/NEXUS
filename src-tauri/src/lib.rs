@@ -11,6 +11,7 @@ mod desktop;
 mod documents;
 mod download;
 mod error;
+mod extra;
 mod hardware;
 mod hotkeys;
 mod knowledge;
@@ -21,6 +22,7 @@ mod providers;
 mod settings;
 mod speech;
 mod state;
+mod texts;
 mod tools;
 mod updates;
 mod voice;
@@ -94,15 +96,14 @@ fn set_autostart(on: bool, minimized: bool) -> Result<()> {
     Ok(())
 }
 
-fn global_keys(c: &Settings) -> (String, String, bool) {
-    let k = |n: &str| c.shortcuts.get(n).cloned().unwrap_or_default();
-    (k("openApp"), k("quickAssistant"), c.background_shortcuts)
+fn global_keys(c: &Settings) -> (Vec<String>, bool) {
+    (hotkeys::GLOBAL.iter().map(|n| c.shortcuts.get(*n).cloned().unwrap_or_default()).collect(), c.background_shortcuts)
 }
 fn apply_global_keys(c: &Settings) -> Result<()> {
-    let (open, quick, background) = global_keys(c);
+    let (keys, background) = global_keys(c);
     // The portable edition leaves nothing behind in Windows. Tests ask for the listener explicitly.
     let may_stay = separate_dir().is_none() || std::env::var_os("NEXUS_TEST_LISTENER").is_some();
-    hotkeys::sync(&open, &quick, background && may_stay)
+    hotkeys::sync(&keys, background && may_stay)
 }
 
 fn browser_args(gpu: bool) -> String {
@@ -147,6 +148,42 @@ fn toggle_quick(app: &AppHandle) {
             tracing::error!("quick window: {e}");
         }
     });
+}
+
+/// Carries out a shortcut that was pressed in another application, once the right window is there.
+fn outside(app: &AppHandle, id: &str) {
+    match id {
+        "openApp" => show_main(app),
+        "quickAssistant" => toggle_quick(app),
+        "stopVoice" => { let _ = app.emit("run-command", id); }
+        "askScreen" | "askClipboard" => {
+            match app.get_webview_window("quick") {
+                Some(w) => {
+                    if !w.is_visible().unwrap_or(false) { toggle_quick(app) }
+                    let _ = app.emit_to("quick", "run-command", id);
+                }
+                None => { later(app, "quick", id); toggle_quick(app) }
+            }
+        }
+        _ => {
+            show_main(app);
+            let _ = app.emit_to("main", "run-command", id);
+        }
+    }
+}
+fn later(app: &AppHandle, window: &str, id: &str) {
+    app.state::<AppState>().pending.lock().unwrap_or_else(|p| p.into_inner()).insert(window.into(), id.into());
+}
+/// What this window was opened for. Asked once, after it has loaded.
+#[tauri::command]
+fn pending_command(window: WebviewWindow) -> Option<String> {
+    window.app_handle().state::<AppState>().pending.lock().unwrap_or_else(|p| p.into_inner()).remove(window.label())
+}
+/// The shortcuts without a window, started from inside NEXUS.
+#[tauri::command]
+async fn desktop_shortcut(id: String) -> R<()> {
+    tauri::async_runtime::spawn_blocking(move || hotkeys::native(&id)).await??;
+    Ok(())
 }
 
 fn show_main(app: &AppHandle) {
@@ -576,6 +613,16 @@ async fn provider_models(app: AppHandle, id: String) -> R<Vec<providers::ModelIn
     chat::record_health(&st, &cfg.id, true);
     Ok(m)
 }
+/// What the last contact says about a provider. A local program that did not answer is off. An online service that
+/// failed is overloaded for a moment, which says nothing about it a few minutes later.
+fn ai_state(local: bool, last: Option<(bool, i64)>) -> &'static str {
+    match last {
+        Some((true, _)) => "online",
+        Some((false, _)) if local => "offline",
+        Some((false, age)) if age < 180_000 => "busy",
+        _ => "unknown",
+    }
+}
 #[tauri::command]
 async fn ai_status(app: AppHandle, provider: Option<String>, model: Option<String>) -> R<Value> {
     let st = app.state::<AppState>();
@@ -583,13 +630,13 @@ async fn ai_status(app: AppHandle, provider: Option<String>, model: Option<Strin
     let (Some(p), Some(m)) = (provider.or(s.default_provider), model.or(s.default_model)) else { return Ok(json!({"state": "none"})) };
     let Ok(cfg) = chat::provider_config(&st, &p) else { return Ok(json!({"state": "none"})) };
     let caps = st.model_cache.lock().unwrap_or_else(|p| p.into_inner()).get(&format!("{p}/{m}")).cloned();
-    let last: Option<bool> = {
+    let last: Option<(bool, i64)> = {
         use rusqlite::OptionalExtension;
-        st.db.lock().query_row("SELECT ok FROM health WHERE provider=?1 ORDER BY ts DESC LIMIT 1", [&p], |r| r.get(0)).optional()?
+        st.db.lock().query_row("SELECT ok,ts FROM health WHERE provider=?1 ORDER BY ts DESC LIMIT 1", [&p], |r| Ok((r.get(0)?, r.get(1)?))).optional()?
     };
     let blocked = s.local_only && !cfg.is_local();
-    let state = if blocked { "blocked" } else { match last { Some(true) => "online", Some(false) => "offline", None => "unknown" } };
-    Ok(json!({"state": state, "provider": p, "providerName": cfg.name, "kind": cfg.kind, "model": m, "local": cfg.is_local(), "caps": caps, "contextTokens": s.context_tokens}))
+    let state = if blocked { "blocked" } else { ai_state(cfg.is_local(), last.map(|l| (l.0, db::now() - l.1))) };
+    Ok(json!({"state": state, "checkedAt": last.map(|l| l.1), "provider": p, "providerName": cfg.name, "kind": cfg.kind, "model": m, "local": cfg.is_local(), "caps": caps, "contextTokens": s.context_tokens}))
 }
 
 // local models
@@ -983,6 +1030,12 @@ fn separate_dir() -> Option<PathBuf> {
     exe.parent().filter(|d| d.join("portable.txt").is_file()).map(|d| d.join("data"))
 }
 
+/// The command in `--do=name`, if it is one of the known ones.
+fn asked_for(args: impl IntoIterator<Item = String>) -> Option<&'static str> {
+    let a = args.into_iter().find_map(|a| a.strip_prefix("--do=").map(str::to_string))?;
+    hotkeys::GLOBAL.iter().find(|g| **g == a).copied()
+}
+
 /// Two copies must never write to one data folder. The lock ends with the process, however that ends.
 struct FolderLock(#[allow(dead_code)] std::fs::File);
 fn lock_folder(dir: &std::path::Path) -> Result<FolderLock> {
@@ -1014,6 +1067,12 @@ fn build(app: &mut tauri::App) -> Result<()> {
         st.db.set_setting("since", env!("CARGO_PKG_VERSION"))?;
     }
     updates::tidy(&st);
+    if let Some(id) = asked_for(std::env::args()) {
+        if !matches!(id, "openApp" | "quickAssistant") {
+            let window = if matches!(id, "askScreen" | "askClipboard") { "quick" } else { "main" };
+            st.pending.lock().unwrap_or_else(|p| p.into_inner()).insert(window.into(), id.into());
+        }
+    }
     app.manage(st);
     app.manage(Stash::default());
 
@@ -1059,8 +1118,11 @@ fn build(app: &mut tauri::App) -> Result<()> {
         let app = to.clone();
         // Windows are touched only from the thread that owns them.
         let _ = to.run_on_main_thread(move || match d {
-            hotkeys::Do::Open => show_main(&app),
-            hotkeys::Do::Quick => toggle_quick(&app),
+            hotkeys::Do::Command(i) => match hotkeys::native(hotkeys::GLOBAL[i]) {
+                Ok(false) => outside(&app, hotkeys::GLOBAL[i]),
+                Ok(true) => {}
+                Err(_) => desktop::beep(false),
+            },
             hotkeys::Do::Quit => app.exit(0),
         });
     });
@@ -1127,7 +1189,9 @@ pub fn run() {
     // (portable, tests) run independently of it.
     if separate_dir().is_none() {
         builder = builder.plugin(tauri_plugin_single_instance::init(|app, args, _| {
-            if args.iter().any(|a| a == "--quick") {
+            if let Some(id) = asked_for(args.iter().cloned()) {
+                outside(app, id);
+            } else if args.iter().any(|a| a == "--quick") {
                 toggle_quick(app);
             } else if !args.iter().any(|a| a == "--minimized") {
                 show_main(app);
@@ -1171,7 +1235,7 @@ pub fn run() {
             }
         })
         .invoke_handler(tauri::generate_handler![
-            ready, window_action, app_info, settings_get, settings_set, metrics_now, metrics_history, hardware_info, processes, volumes, system_check,
+            pending_command, desktop_shortcut, ready, window_action, app_info, settings_get, settings_set, metrics_now, metrics_history, hardware_info, processes, volumes, system_check,
             activity_list, activity_clear, activity_export, conversations_list, conversation_update, conversation_delete, conversation_clear,
             conversation_branch, conversation_export, messages_list, chat_stats, attachments_pick, attachment_drop, chat_send, chat_cancel,
             chat_regenerate, chat_edit, chat_compare, approval_answer, tools_list, providers_list, provider_kinds, provider_save, provider_delete,
@@ -1215,6 +1279,11 @@ mod tests {
         assert!(super::lock_folder(d.path()).is_err());
         drop(first);
         assert!(super::lock_folder(d.path()).is_ok());
+    }
+    #[test]
+    fn a_busy_service_is_not_offline() {
+        use super::ai_state as s;
+        assert_eq!([s(false, Some((true, 9_999_999))), s(false, Some((false, 5_000))), s(false, Some((false, 200_000))), s(true, Some((false, 5_000))), s(true, None)], ["online", "busy", "unknown", "offline", "unknown"]);
     }
     #[test]
     fn only_real_pictures_become_a_profile_picture() {

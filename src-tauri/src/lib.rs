@@ -112,6 +112,10 @@ fn browser_args(gpu: bool) -> String {
     if !gpu {
         a += " --disable-gpu";
     }
+    // Automated tests, which always use a data folder of their own, look into the interface through this port.
+    if let (Some(_), Some(p)) = (std::env::var_os("NEXUS_DATA_DIR"), std::env::var("NEXUS_TEST_PORT").ok().and_then(|p| p.parse::<u16>().ok())) {
+        a += &format!(" --remote-debugging-port={p}");
+    }
     a
 }
 

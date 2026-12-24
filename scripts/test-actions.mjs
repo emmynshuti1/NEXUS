@@ -41,13 +41,13 @@ await new Promise((ok) => server.listen(0, '127.0.0.1', ok))
 const base = `http://127.0.0.1:${server.address().port}/v1`
 
 // ---------- the application
-const port = 9333, env = { ...process.env, NEXUS_DATA_DIR: join(dir, 'data'), WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS: `--remote-debugging-port=${port}` }
+const port = 9333, env = { ...process.env, NEXUS_DATA_DIR: join(dir, 'data'), NEXUS_TEST_PORT: String(port) }
 let app
 async function start() {
-  app = spawn(exe, [], { env, stdio: 'ignore' })
+  app = spawn(exe, [], { env, stdio: 'ignore' }); let why = '', code = 'running'; app.once('exit', (c) => { code = `ended with ${c}` })
   for (let i = 0; ; i++) {
-    try { const b = await chromium.connectOverCDP(`http://127.0.0.1:${port}`), p = b.contexts()[0].pages().find((x) => !x.url().includes('quick')); if (p) { await p.waitForFunction(() => document.querySelector('.app main') || document.querySelector('.guide'), null, { timeout: 60_000 }); return p } } catch { /* not there yet */ }
-    if (i > 80) throw new Error('NEXUS did not start')
+    try { const b = await chromium.connectOverCDP(`http://127.0.0.1:${port}`), p = b.contexts()[0].pages().find((x) => !x.url().includes('quick')); if (p) { await p.waitForFunction(() => document.querySelector('.app main') || document.querySelector('.guide'), null, { timeout: 60_000 }); return p } } catch (e) { why = String(e.message).slice(0, 300) }
+    if (i > 160 || code !== 'running') { const log = join(dir, 'data', 'nexus.log'); throw new Error(`NEXUS did not start, ${code}. ${why}\n${existsSync(log) ? readFileSync(log, 'utf8') : 'no log'}\n${execFileSync('tasklist', { encoding: 'utf8' }).split('\n').filter((l) => /nexus|webview/i.test(l)).join('\n')}`) }
     await new Promise((r) => setTimeout(r, 750))
   }
 }

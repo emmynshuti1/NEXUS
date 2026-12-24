@@ -21,6 +21,7 @@ Plain `http` is accepted only for this computer and private network addresses.
 | Variable | Effect |
 |---|---|
 | `NEXUS_DATA_DIR` | Uses another data folder. Meant for development and testing |
+| `NEXUS_TEST_PORT` | Together with `NEXUS_DATA_DIR`: opens the interface to automated tests on this port of the computer itself |
 | `OLLAMA_MODELS` | Respected when checking free disk space |
 
 ## Command line

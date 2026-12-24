@@ -36,12 +36,12 @@ Check 'listed once in Installed apps' (@(Listed).Count -eq 1)
 Check 'starts and creates its data' (Launch)
 # the global shortcuts work while NEXUS is closed
 Check 'the shortcut helper starts with Windows' ((Get-ItemProperty $run).'NEXUS Command Center Shortcuts' -like '*NEXUS.exe" --shortcuts')
-Check 'the shortcut helper outlives the application' ((Listener).Count -eq 1 -and (App).Count -eq 0)
-"     helper memory: {0:N1} MB" -f ((Get-Process -Id (Listener)[0].ProcessId).PrivateMemorySize64 / 1MB)
+Check 'the shortcut helper outlives the application' (@(Listener).Count -eq 1 -and @(App).Count -eq 0)
+"     helper memory: {0:N1} MB" -f ((Get-Process -Id @(Listener)[0].ProcessId).PrivateMemorySize64 / 1MB)
 Press 0x12, 0x4E
-Check 'Alt+N starts NEXUS' (Wait 30 { (App).Count -ge 1 })
+Check 'Alt+N starts NEXUS' (Wait 30 { @(App).Count -ge 1 })
 Start-Sleep 6; & $exe --stop | Out-Null; Start-Sleep 2
-Check 'a request to stop ends both' ((App).Count -eq 0 -and (Listener).Count -eq 0)
+Check 'a request to stop ends both' (@(App).Count -eq 0 -and @(Listener).Count -eq 0)
 Check 'starts again' (Launch)
 Press 0x11, 0x12, 0x20
 Check 'Ctrl+Alt+Space starts the quick assistant' (Wait 30 { @((App) | Where-Object { $_.CommandLine -like '*--quick*' }).Count -ge 1 })
@@ -50,19 +50,19 @@ Set-ItemProperty HKCU:\Software\Microsoft\Windows\CurrentVersion\Run 'NEXUS Comm
 $before = (Get-Item "$data\nexus.db").CreationTimeUtc
 Get-ChildItem $desk -Filter "NEXUS$([char]0xA0).lnk" | Remove-Item
 Check 'upgrades in place' ((Msiexec "/i `"$Msi`" /qn") -eq 0)
-Check 'the helper runs again after the upgrade' (Wait 20 { (Listener).Count -eq 1 })
+Check 'the helper runs again after the upgrade' (Wait 20 { @(Listener).Count -eq 1 })
 Check 'still listed once' (@(Listed).Count -eq 1)
 Check 'a removed desktop shortcut stays removed' (@(Get-ChildItem $desk -Filter 'NEXUS*.lnk').Count -eq 1)
 Check 'data survives the upgrade' ((Get-Item "$data\nexus.db").CreationTimeUtc -eq $before)
 Check 'the start entry survives the upgrade' ((Get-ItemProperty $run).'NEXUS Command Center' -eq 'x')
 Check 'starts after the upgrade' (Launch)
-Check 'an update restarts NEXUS by itself' ((Msiexec "/i `"$Msi`" /passive REBOOT=ReallySuppress AUTOLAUNCH=1") -eq 0 -and (Wait 30 { (App).Count -ge 1 }))
+Check 'an update restarts NEXUS by itself' ((Msiexec "/i `"$Msi`" /passive REBOOT=ReallySuppress AUTOLAUNCH=1") -eq 0 -and (Wait 30 { @(App).Count -ge 1 }))
 Start-Sleep 5
 Check 'uninstalls' ((Msiexec "/x $(@(Listed)[0].PSChildName) /qn") -eq 0)
 Check 'program and shortcuts are gone' (-not (Test-Path $dir) -and -not (Test-Path (Split-Path $menu)) -and @(Listed).Count -eq 0)
 $left = Get-ItemProperty HKCU:\Software\Microsoft\Windows\CurrentVersion\Run
 Check 'start entries of NEXUS are gone' (-not $left.'NEXUS Command Center' -and -not $left.'NEXUS Command Center Shortcuts')
-Check 'nothing keeps running' ((App).Count -eq 0 -and (Listener).Count -eq 0)
+Check 'nothing keeps running' (@(App).Count -eq 0 -and @(Listener).Count -eq 0)
 Check 'data is kept' (Test-Path "$data\nexus.db")
 Check 'reinstalls and starts' ((Msiexec "/i `"$Msi`" /qn") -eq 0 -and (Launch))
 Check 'uninstalls again' ((Msiexec "/x $(@(Listed)[0].PSChildName) /qn") -eq 0)

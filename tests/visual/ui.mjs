@@ -15,6 +15,8 @@ const open = async (o = {}, viewport = { width: 1678, height: 937 }, deviceScale
   await p.addInitScript(installFixture, o)
   await p.goto(url)
   await p.waitForSelector('.app main')
+  // Clicks and keys wait behind the opening screen, for a person as well.
+  await p.waitForFunction(() => !document.querySelector('.splash'))
   return p
 }
 const calls = (p, n) => p.evaluate((n) => window.__calls.filter((c) => c[0] === n).map((c) => c[1]), n)

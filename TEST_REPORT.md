@@ -1,4 +1,6 @@
-# Test report, NEXUS 1.1.0
+# Test report, NEXUS 1.1
+
+Written for 1.1.0. Version 1.1.1 changes only how provider limits are reported, with its own tests.
 
 This report says what was checked, how, and what was not. "Live" means the real application against the real service or device. "Mock" means a local stand-in server that speaks the provider's protocol.
 
@@ -8,10 +10,10 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 
 | Area | Result |
 |---|---|
-| Automated tests | 106 core tests, 26 unit tests, 245 interface checks: all pass |
+| Automated tests | 107 core tests, 26 unit tests, 245 interface checks: all pass |
 | Build | Installer, executable and portable archive built and started |
-| Installation, upgrade from 1.0.0, removal | See [Installation](#installation) |
-| Self-update | See [Installation](#installation) |
+| Installation, upgrade from 1.0.0, removal | 31 of 31 checks passed on a clean machine. Upgraded on the laptop |
+| Self-update | Passed on a clean machine against the public release |
 | Local AI (Ollama) | Verified live, including one of the new actions |
 | Online voice | Whole path verified in the real application with recorded sound and a mock provider. Gemini and OpenAI: requests follow their documentation, both Gemini addresses answered live, but **no valid key was used** |
 | OpenAI, Claude, Gemini chat | Protocol verified with mocks. The owner reports that Gemini works with a real key |
@@ -40,7 +42,7 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 
 | Suite | Command | Result |
 |---|---|---|
-| Core | `cargo test --lib` | 106 passed, 1 left out because it touches the real desktop (run by hand, passed) |
+| Core | `cargo test --lib` | 107 passed, 1 left out because it touches the real desktop (run by hand, passed) |
 | Static checks | `cargo clippy -- -D warnings`, `eslint`, `tsc` | clean |
 | Interface units | `npm test` | 26 passed |
 | Interface: interactions, accessibility rules on 47 views, layout at 20 window sizes from 420 x 420 to 3840 x 2160 | `npm run test:ui` | 245 passed |
@@ -78,7 +80,11 @@ Not available on the test computer: a temperature sensor. NEXUS shows it as unav
 
 ## Installation
 
-Being verified on a clean machine before this version is released.
+On the clean CI machine (`scripts/test-installer.ps1`), 31 of 31 checks passed against the exact released installer: version 1.0.0 installed first, upgrade, kept data and start entries, the shortcut helper, real key presses of Alt+N and Ctrl+Alt+Space while NEXUS was closed, restart after an update, removal without leftovers, reinstallation, and another application called NEXUS left untouched.
+
+Self-update (`scripts/test-update.ps1`), also on a clean machine: a build numbered 1.0.9 found the public release, downloaded and verified it within 10 seconds without being asked, left the running program alone, installed the new version when NEXUS closed, started again, and removed the used installer.
+
+On the laptop: 1.0.0 upgraded in place, data kept, both shortcuts active. Removal was tested only on the CI machine, because the laptop holds real user data.
 
 ## Performance
 

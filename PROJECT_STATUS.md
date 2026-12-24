@@ -4,7 +4,7 @@ Working notes for whoever continues this project. Results of testing are in [TES
 
 ## Phase
 
-1.1.0 release.
+1.1.1 release.
 
 ## Requirements checklist
 
@@ -23,7 +23,7 @@ Working notes for whoever continues this project. Results of testing are in [TES
 | Online speech to text and speech output | Implemented and verified with a mock provider and recorded sound, awaiting live verification with a valid key |
 | Spoken conversation | Implemented and verified the same way |
 | Global shortcuts while NEXUS is closed | Implemented and verified |
-| Updates that install themselves | Implemented, see the test report |
+| Updates that install themselves | Implemented and verified |
 | Themes, profile picture, guide, tour, opening screen | Implemented and verified |
 | 78 desktop actions | Implemented. Power actions and emptying the Recycle Bin were not triggered |
 | Tasks, reminders, calendar, notes, prompts, workflows | Implemented and verified |

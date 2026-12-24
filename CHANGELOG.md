@@ -2,6 +2,11 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
+## 1.1.1
+
+### Fixed
+- A temporary limit of a free Gemini key was reported as "quota used up". NEXUS now says how many seconds to wait, waits by itself when it is short, and says when a model is not part of the free tier
+
 ## 1.1.0
 
 ### New

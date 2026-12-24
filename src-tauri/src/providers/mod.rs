@@ -206,15 +206,16 @@ pub fn build(cfg: &Config, key: Option<String>, http: reqwest::Client) -> Result
 
 /// Turns an HTTP failure into a stable code and a message a person can act on.
 pub fn http_error(status: u16, body: &str) -> Error {
-    let detail = serde_json::from_str::<Value>(body)
+    let full = serde_json::from_str::<Value>(body)
         .ok()
         .and_then(|v| {
             let e = if v.is_array() { v[0]["error"].clone() } else { v["error"].clone() };
             e["message"].as_str().or(e.as_str()).or(v["message"].as_str()).map(str::to_string)
         })
         .unwrap_or_default();
-    let detail = redact(&crate::activity::clip(&detail, 400));
-    let low = detail.to_lowercase();
+    let detail = redact(&crate::activity::clip(&full, 400));
+    // Google puts the waiting time at the end of a long text, so the whole text decides.
+    let low = full.to_lowercase();
     let with = |m: &str| if detail.is_empty() { m.to_string() } else { format!("{m} ({detail})") };
     match status {
         401 | 403 => Error::provider("auth", with("The API key was rejected. Check it in Settings.")),
@@ -223,6 +224,12 @@ pub fn http_error(status: u16, body: &str) -> Error {
         404 => Error::provider("model_not_found", with("The model or endpoint was not found.")),
         408 | 504 => Error::provider("timeout", with("The service took too long to respond.")),
         413 => Error::provider("context_length", with("The request is too large for this model.")),
+        // Google calls every limit a quota. A zero limit means the model is not free, a waiting time means it soon works again.
+        429 if low.contains("limit: 0") => Error::provider("billing", with("This model is not part of the free tier of your key. Choose another model.")),
+        429 if retry_hint(&full).is_some() => Error::provider(
+            "rate_limited",
+            format!("The limit of your key for this model is reached for now. Try again in {} seconds, or choose another model.", retry_hint(&full).unwrap_or(60)),
+        ),
         429 if low.contains("quota") || low.contains("billing") => Error::provider("billing", with("The provider quota is used up.")),
         429 => Error::provider("rate_limited", with("The provider is limiting requests. Wait a moment and try again.")),
         400 if low.contains("context") && (low.contains("length") || low.contains("window") || low.contains("exceed")) => {
@@ -231,6 +238,15 @@ pub fn http_error(status: u16, body: &str) -> Error {
         500..=599 => Error::provider("unavailable", with("The provider is having trouble right now. Try again shortly.")),
         _ => Error::provider("rejected", with(&format!("The provider rejected the request (HTTP {status})."))),
     }
+}
+
+/// Seconds from texts such as "Please retry in 23.4s."
+fn retry_hint(text: &str) -> Option<u64> {
+    let rest = text.split("retry in ").nth(1)?;
+    let n: f64 = rest.split(|c: char| !c.is_ascii_digit() && c != '.').next()?.trim_end_matches('.').parse().ok()?;
+    let unit = rest.trim_start_matches(|c: char| c.is_ascii_digit() || c == '.');
+    let secs = if unit.starts_with("ms") { n / 1000.0 } else if unit.starts_with('s') { n } else { return None };
+    Some(secs.ceil().max(1.0) as u64)
 }
 
 /// Some providers echo part of the key in their error text.
@@ -259,7 +275,7 @@ pub async fn send(make: impl Fn() -> reqwest::RequestBuilder) -> Result<reqwest:
         let after = r.headers().get("retry-after").and_then(|v| v.to_str().ok()).and_then(|v| v.parse::<u64>().ok());
         let body = r.text().await.unwrap_or_default();
         let err = http_error(s, &body);
-        let wait = after.unwrap_or(1 << tries);
+        let wait = after.or_else(|| retry_hint(&body)).unwrap_or(1 << tries);
         if tries < 2 && matches!(err.code(), "rate_limited" | "unavailable") && matches!(s, 429 | 503 | 529) && wait <= 15 {
             tries += 1;
             tokio::time::sleep(std::time::Duration::from_secs(wait)).await;
@@ -315,10 +331,18 @@ mod tests {
             (429, "{}", "rate_limited"),
             (429, r#"{"error":{"message":"You exceeded your current quota"}}"#, "billing"),
             (400, r#"{"error":{"message":"maximum context length is 8192"}}"#, "context_length"),
+            (429, r#"{"error":{"message":"You exceeded your current quota, please check your plan and billing details. Quota exceeded for metric: x, limit: 10\nPlease retry in 23.4s."}}"#, "rate_limited"),
+            (429, r#"{"error":{"message":"You exceeded your current quota. Quota exceeded for metric: x, limit: 0, model: pro\nPlease retry in 9s."}}"#, "billing"),
             (503, "<html>", "unavailable"),
         ] {
             assert_eq!(http_error(s, b).code(), code, "{s} {b}");
         }
+    }
+    #[test]
+    fn waiting_times() {
+        assert_eq!((retry_hint("Please retry in 23.4s."), retry_hint("retry in 350.2ms"), retry_hint("retry in a while"), retry_hint("no")), (Some(24), Some(1), None, None));
+        let long = format!(r#"{{"error":{{"message":"You exceeded your current quota. {} Please retry in 23.4s."}}}}"#, "* Quota exceeded for metric: x, limit: 10 ".repeat(30));
+        assert!(http_error(429, &long).to_string().contains("in 24 seconds"));
     }
     #[test]
     fn keys_never_reach_messages() {

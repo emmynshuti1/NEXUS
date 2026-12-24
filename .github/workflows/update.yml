@@ -1,7 +1,11 @@
 name: Update test
-# Builds the current source under a lower version number, installs it on a clean machine, and lets it update itself to
-# the latest published release: check, download, checksum, silent installation when NEXUS closes, and start.
-on: { workflow_dispatch: {} }
+# Installs an older NEXUS on a clean machine and lets it update itself to the latest published release: check, download,
+# checksum, silent installation when NEXUS closes, and start. The older one is a published release, or the current source
+# built under a lower version number.
+on:
+  workflow_dispatch:
+    inputs:
+      from: { description: 'Published release to start from, such as v1.1.1. Empty builds the current source as 1.0.9', required: false, default: '' }
 permissions: { contents: read }
 jobs:
   update:
@@ -9,12 +13,24 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+      - name: Published release to published release
+        if: inputs.from != ''
+        shell: powershell
+        env: { GH_TOKEN: '${{ github.token }}', FROM: '${{ inputs.from }}' }
+        run: |
+          gh release download $env:FROM --dir older --pattern '*.msi'
+          $latest = gh release view --json tagName --jq .tagName
+          ./scripts/test-update.ps1 (Get-Item older/*.msi).FullName -From $env:FROM.TrimStart('v') -To $latest.TrimStart('v')
       - uses: actions/setup-node@v4
+        if: inputs.from == ''
         with: { node-version: 24, cache: npm }
       - uses: Swatinem/rust-cache@v2
+        if: inputs.from == ''
         with: { workspaces: src-tauri }
-      - run: npm ci
+      - if: inputs.from == ''
+        run: npm ci
       - name: Build as version 1.0.9
+        if: inputs.from == ''
         shell: bash
         run: |
           V=$(node -p "require('./package.json').version")
@@ -22,5 +38,6 @@ jobs:
           sed -i "0,/^version = \"$V\"/s//version = \"1.0.9\"/" src-tauri/Cargo.toml
           npm run package
       - name: Let it update itself
+        if: inputs.from == ''
         shell: powershell
         run: ./scripts/test-update.ps1 (Get-Item release/*.msi).FullName

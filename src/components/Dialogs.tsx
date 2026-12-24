@@ -1,12 +1,15 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { body, } from '../screens/Activity'
+import { COMMANDS, QUICK } from '../lib/commands'
+import { body } from '../screens/Activity'
 import { shortCpu, shortOs, useHardware, useLogs } from '../screens/System'
 import { bytes, dayLabel, duration, pct, rate, size, startOfDay, temp, time, when } from '../lib/format'
 import { t, locale } from '../lib/i18n'
 import { call, on } from '../lib/ipc'
-import type { ActivityEvent, Conversation, Hit, Item, Proc, Step, Task, TaskStatus, Updates, Volume, Workflow } from '../lib/types'
+import type { ActivityEvent, Conversation, Hit, Item, Proc, Starred, Step, Task, TaskStatus, Updates, Volume, Workflow } from '../lib/types'
 import { onChanged, useApp, type Modal } from '../store/app'
-import { pickFiles } from './Composer'
+import { PictureDialog } from './Avatar'
+import { BriefingView, CheatSheet, FocusView, HealthView, InsightsView } from './Extras'
+import { News } from './Guide'
 import { look, LogLines } from './feeds'
 import { Icon } from './Icon'
 import { Markdown } from './Markdown'
@@ -142,11 +145,11 @@ function Calendar({ onClose }: { onClose: () => void }) {
   )
 }
 
-const TABS = [['tasks', 'checkbox', 'Tasks'], ['reminders', 'bell', 'Reminders'], ['notes', 'document', 'Notes'], ['prompts', 'chat', 'Saved prompts'], ['workflows', 'bolt', 'Workflows'], ['documents', 'folder', 'Documents']] as const
+const TABS = [['tasks', 'checkbox', 'Tasks'], ['reminders', 'bell', 'Reminders'], ['notes', 'document', 'Notes'], ['prompts', 'chat', 'Saved prompts'], ['workflows', 'bolt', 'Workflows'], ['documents', 'folder', 'Documents'], ['saved', 'star', 'Saved messages']] as const
 
 function Workspace({ tab, onClose }: { tab: string; onClose: () => void }) {
   const [cur, set] = useState(tab)
-  const View = { tasks: Tasks, reminders: Reminders, notes: () => <Items kind="notes" />, prompts: () => <Items kind="prompts" />, workflows: Workflows, documents: Documents }[cur] ?? Tasks
+  const View = { tasks: Tasks, reminders: Reminders, notes: () => <Items kind="notes" />, prompts: () => <Items kind="prompts" />, workflows: Workflows, documents: Documents, saved: SavedMessages }[cur] ?? Tasks
   return (
     <Dialog wide title={t('Workspace')} onClose={onClose}>
       <div className="tabs" role="tablist">{TABS.map(([id, icon, l]) => <button key={id} type="button" role="tab" aria-selected={cur === id} onClick={() => set(id)}><Icon name={icon} size={15} />{t(l)}</button>)}</div>
@@ -154,6 +157,27 @@ function Workspace({ tab, onClose }: { tab: string; onClose: () => void }) {
     </Dialog>
   )
 }
+function SavedMessages() {
+  const { select, go, fail } = useApp()
+  const list = useLoad<Starred[]>('starred_list', {}, ['starred', 'conversations'])
+  const show = (x: Starred) => { void select(x.conversationId).then(() => setTimeout(() => document.querySelector(`[data-id="${x.id}"]`)?.scrollIntoView({ block: 'center' }), 120)); go('assistant') }
+  if (!list?.length) return <Empty icon="star" title={t('No saved messages')}>{t('Choose “Save message” in the menu of a reply to find it here.')}</Empty>
+  return <ul className="rows">{list.map((x) => <li key={x.id}><Icon name="star" size={17} fill /><button type="button" className="grow plain" onClick={() => show(x)}><b>{x.excerpt}</b><small>{x.conversation} · {when(x.createdAt)}</small></button><IconButton icon="close" size={14} label={t('Remove from saved')} onClick={() => void call('message_star', { id: x.id, on: false }).catch(fail)} /></li>)}</ul>
+}
+
+/** Six places, filled in the order of choosing. */
+function QuickEditor({ onClose }: { onClose: () => void }) {
+  const { settings, save } = useApp()
+  const [sel, set] = useState(settings.quickCommands.filter((x) => QUICK[x]))
+  const put = (id: string) => set(sel.includes(id) ? sel.filter((x) => x !== id) : [...sel, id].slice(0, 6))
+  return (
+    <Dialog title={t('Choose quick commands')} onClose={onClose} footer={<><Button onClick={() => set(['task', 'calendar', 'info', 'updates', 'clear', 'workflow'])}>{t('Restore defaults')}</Button><Button tone="primary" disabled={!sel.length} onClick={() => { void save({ quickCommands: sel }); onClose() }}>{t('Save')}</Button></>}>
+      <p className="hint">{t('{n} of 6 chosen. They appear on the dashboard in this order.', { n: sel.length })}</p>
+      <ul className="picker-grid">{Object.entries(QUICK).map(([id, q]) => { const n = sel.indexOf(id); return <li key={id}><button type="button" role="checkbox" aria-checked={n >= 0} disabled={n < 0 && sel.length >= 6} onClick={() => put(id)}><Icon name={q.icon} size={19} /><span>{t(q.label)}</span>{n >= 0 && <i>{n + 1}</i>}</button></li> })}</ul>
+    </Dialog>
+  )
+}
+
 function useLoad<T>(cmd: string, args: object, kinds: string[]) {
   const [v, set] = useState<T | null>(null)
   const a = JSON.stringify(args)
@@ -269,18 +293,29 @@ function Documents() {
 }
 
 export function UpdatesView() {
-  const { fail, version, settings, save, installs } = useApp()
+  const { fail, version, settings, save, installs, updateReady, installed } = useApp()
   const [u, set] = useState<Updates | null>(null), [busy, setBusy] = useState(false), [err, setErr] = useState('')
   const check = useCallback(() => { setBusy(true); setErr(''); void call<Updates>('updates_check').then(set).catch((e) => setErr(e.message)).finally(() => setBusy(false)) }, [])
   useEffect(check, [check])
-  const p = installs.update
+  const p = installs.update, a = u?.available
+  const own = a?.installable && installed
+  const state = busy ? t('Checking GitHub releases...') : updateReady ? t('Version {v} is ready to install', { v: updateReady }) : err || (a ? t('Version {v} is available.', { v: a.version }) : t('This is the latest version.'))
   return (
     <>
-      <div className="bar-row"><span className="grow"><b>NEXUS {version}</b><small className="hint">{busy ? t('Checking GitHub releases...') : err || (u?.available ? t('Version {v} is available.', { v: u.available.version }) : t('This is the latest version.'))}</small></span><Button icon="refresh" busy={busy} onClick={check}>{t('Check now')}</Button>
-        {u?.available && (u.available.installable ? <Button tone="primary" icon="download" busy={!!p} onClick={() => void call('update_install').catch(fail)}>{p?.total ? pct((p.done! / p.total) * 100) : t('Download and install')}</Button> : <Button tone="primary" onClick={() => void call('link_open', { url: u.available!.url })}>{t('Open release page')}</Button>)}</div>
-      <label className="check"><input type="checkbox" checked={settings.updateCheck} onChange={(e) => void save({ updateCheck: e.target.checked })} />{t('Check when NEXUS starts')}</label>
+      <div className={cx('upd', (a || updateReady) && 'new')}>
+        <Icon name={a || updateReady ? 'download' : 'check'} size={26} /><span className="grow"><b>NEXUS {version}</b><small className="hint" role="status">{state}</small></span>
+        <Button icon="refresh" busy={busy} onClick={check}>{t('Check now')}</Button>
+        {updateReady ? <Button tone="primary" icon="refresh" onClick={() => void call('update_install').catch(fail)}>{t('Restart and install')}</Button>
+          : own ? <Button tone="primary" icon="download" busy={!!p} onClick={() => void call('update_install').catch(fail)}>{p?.total ? pct((p.done! / p.total) * 100) : t('Download and install')}</Button>
+          : a && <Button tone="primary" onClick={() => void call('link_open', { url: a.url })}>{t('Open release page')}</Button>}
+      </div>
+      {p?.total ? <Bar value={(p.done! / p.total) * 100} tone="cpu" /> : null}
+      {!installed && <p className="hint">{t('This copy of NEXUS is not installed, so it cannot replace itself. New versions are on the release page.')}</p>}
+      <div className="set-row"><div><b>{t('New versions')}</b><small>{{ auto: t('Downloaded in the background and installed when NEXUS closes. Your data stays.'), download: t('You are told, and one click downloads and installs.'), notify: t('Only a mark at the top. Nothing is downloaded.') }[settings.updateMode]}</small></div><Select value={settings.updateMode} label={t('New versions')} options={[['auto', t('Install automatically')], ['download', t('Ask me first')], ['notify', t('Only tell me')]]} onChange={(updateMode) => void save({ updateMode })} /></div>
+      <label className="check"><input type="checkbox" checked={settings.updateCheck} onChange={(e) => void save({ updateCheck: e.target.checked })} />{t('Look for new versions regularly')}</label>
       <label className="check"><input type="checkbox" checked={settings.updatePrereleases} onChange={(e) => void save({ updatePrereleases: e.target.checked })} />{t('Include preview releases')}</label>
-      {u?.releases.map((r) => <details key={r.version} className="release" open={r.version === (u.available?.version ?? u.current)}><summary><b>{r.name || r.version}</b>{r.prerelease && <i className="tag orange">{t('PREVIEW')}</i>}<small>{r.date && dayLabel(Date.parse(r.date))}</small></summary><Markdown text={r.notes || t('No notes.')} /></details>)}
+      <p className="hint">{t('Every download is compared with the checksum GitHub publishes before it is installed.')}</p>
+      {u?.releases.map((r) => <details key={r.version} className="release" open={r.version === (a?.version ?? u.current)}><summary><b>{r.name || r.version}</b>{r.prerelease && <i className="tag orange">{t('PREVIEW')}</i>}<small>{r.date && dayLabel(Date.parse(r.date))}</small></summary><Markdown text={r.notes || t('No notes.')} /></details>)}
     </>
   )
 }
@@ -301,13 +336,15 @@ function ClearData({ onClose }: { onClose: () => void }) {
 }
 
 function Help({ onClose }: { onClose: () => void }) {
-  const { settings, go, repo } = useApp()
+  const { settings, go, repo, open, set } = useApp()
   const s = settings.shortcuts
+  const card = (icon: string, title: string, text: string, run: () => void) => <button type="button" onClick={run}><Icon name={icon} size={24} /><b>{title}</b><small>{text}</small></button>
   return (
-    <Dialog wide title={t('Help')} onClose={onClose} footer={<><Button icon="external" onClick={() => void call('link_open', { url: `${repo}#readme` })}>{t('Documentation')}</Button><Button icon="keyboard" onClick={() => go('settings', 'shortcuts')}>{t('Change shortcuts')}</Button></>}>
+    <Dialog wide title={t('Help')} onClose={onClose} footer={<><Button icon="external" onClick={() => void call('link_open', { url: `${repo}#readme` })}>{t('Documentation')}</Button><Button icon="alert" onClick={() => void call('link_open', { url: `${repo}/issues/new/choose` })}>{t('Report an issue')}</Button></>}>
       <div className="help">
-        <section><h3>{t('Start')}</h3><p>{t('Type in the bar at the bottom of any screen. Shift+Enter makes a new line. Drop files anywhere to attach them.')}</p><p>{t('Type /help for commands that work without an AI model.')}</p></section>
-        <section><h3>{t('Keyboard')}</h3><Rows rows={[[t('Search everything'), s.search], [t('New Conversation'), s.newConversation], [t('Clear Chat'), s.clearChat], [t('Dashboard, Assistant, System, Activity'), [s.dashboard, s.assistant, s.system, s.activity].join('  ')], [t('Settings'), s.settings], [t('Speak'), s.voice], [t('Quick assistant, from any application'), s.quickAssistant]]} /></section>
+        <div className="help-cards">{card('play', t('Take the tour'), t('Shows where everything is.'), () => { onClose(); go('dashboard'); set({ tour: true }) })}{card('keyboard', t('All shortcuts'), s.cheatSheet, () => { onClose(); open({ kind: 'cheatSheet' }) })}{card('star', t('What is new'), t('The latest version at a glance.'), () => { onClose(); open({ kind: 'news' }) })}{card('mic', t('Voice settings'), t('Listening and speaking, online or offline.'), () => go('settings', 'voice'))}</div>
+        <section><h3>{t('Start')}</h3><p>{t('Type in the bar at the bottom of any screen. Shift+Enter makes a new line. Drop files anywhere to attach them.')}</p><p>{t('Type / for commands and your saved prompts. Most of them work without an AI model.')}</p></section>
+        <section><h3>{t('Keyboard')}</h3><Rows rows={[[t('Open NEXUS'), s.openApp], [t('Quick assistant'), s.quickAssistant], [t('Search everything'), s.search], [t('New Conversation'), s.newConversation], [t('Talk with NEXUS'), s.conversationMode], [t('Speak'), s.voice]].map(([a, b]): [string, string] => [a, b || t('None')])} /></section>
         <section><h3>{t('Privacy')}</h3><p>{t('Local models answer on this computer and nothing leaves it. Online providers are used only after you add one and choose its model.')}</p></section>
       </div>
     </Dialog>
@@ -375,21 +412,20 @@ function Licenses({ onClose }: { onClose: () => void }) {
 
 interface Cmd { icon: string; label: string; hint?: string; run: () => void }
 /** Global search: commands, conversations, tasks, notes, events and documents in one list. */
-function Palette({ onClose }: { onClose: () => void }) {
+function Palette({ onClose, start }: { onClose: () => void; start?: string }) {
   const { go, open, select, tasks } = useApp()
-  const [q, setQ] = useState(''), [i, setI] = useState(0)
+  const keys = useApp((s) => s.settings.shortcuts)
+  const [q, setQ] = useState(start ?? ''), [i, setI] = useState(0)
   const [found, set] = useState<Cmd[]>([])
   const box = useRef<HTMLUListElement>(null)
-  useEffect(() => { const h = (e: Event) => setQ((v) => v + (e as CustomEvent<string>).detail); window.addEventListener('nexus-search', h); return () => window.removeEventListener('nexus-search', h) }, [])
   const cmds = useMemo((): Cmd[] => {
     const m = (icon: string, label: string, x: Modal): Cmd => ({ icon, label: t(label), run: () => { onClose(); open(x) } })
     const g = (icon: string, label: string, s: Parameters<typeof go>[0], tab?: string): Cmd => ({ icon, label: t(label), run: () => go(s, tab) })
-    return [{ icon: 'plus', label: t('New Conversation'), run: () => { void select(null); go('assistant') } }, g('home', 'Dashboard', 'dashboard'), g('chat', 'Assistant', 'assistant'), g('monitor', 'System', 'system'), g('list', 'Activity', 'activity'), g('gear', 'Settings', 'settings'),
-      m('play', 'Start New Task', { kind: 'task' }), m('calendar', 'Open Calendar', { kind: 'calendar' }), m('checkbox', 'Tasks', { kind: 'workspace', tab: 'tasks' }), m('bell', 'Reminders', { kind: 'workspace', tab: 'reminders' }), m('document', 'Notes', { kind: 'workspace', tab: 'notes' }), m('chat', 'Saved prompts', { kind: 'workspace', tab: 'prompts' }), m('bolt', 'Run Workflow', { kind: 'workspace', tab: 'workflows' }), m('folder', 'Search documents', { kind: 'workspace', tab: 'documents' }),
-      { icon: 'clip', label: t('Attach files'), run: () => { go('assistant'); void pickFiles() } }, m('branch', 'Compare models', { kind: 'compare' }), m('info', 'System Info', { kind: 'info' }), m('battery', 'Battery', { kind: 'battery' }), m('wifi', 'Network', { kind: 'network' }), m('gear', 'Process List', { kind: 'processes' }), m('disk', 'Disk Usage', { kind: 'disks' }), m('thermometer', 'Temperature', { kind: 'temperature' }), m('list', 'System Logs', { kind: 'logs' }), m('download', 'Check Updates', { kind: 'updates' }), m('trash', 'Clear Data', { kind: 'clearData' }), m('book', 'Help', { kind: 'help' }),
-      g('cpu', 'Local models', 'settings', 'local'), g('key', 'AI providers', 'settings', 'providers'), g('palette', 'Appearance', 'settings', 'appearance'), g('mic', 'Voice settings', 'settings', 'voice'), g('shield', 'Privacy and security', 'settings', 'privacy'),
-      { icon: 'external', label: t('Quick assistant'), run: () => { onClose(); void call('window_action', { action: 'quick' }) } }]
-  }, [go, open, select, onClose])
+    const all = Object.entries(COMMANDS).filter(([id]) => !['openApp', 'search'].includes(id)).map(([id, c]): Cmd => ({ icon: c.icon, label: t(c.label), hint: keys[id], run: () => { onClose(); c.run() } }))
+    return [...all, m('play', 'Start New Task', { kind: 'task' }), m('bell', 'Reminders', { kind: 'workspace', tab: 'reminders' }), m('document', 'Notes', { kind: 'workspace', tab: 'notes' }), m('chat', 'Saved prompts', { kind: 'workspace', tab: 'prompts' }), m('star', 'Saved messages', { kind: 'workspace', tab: 'saved' }), m('bolt', 'Run Workflow', { kind: 'workspace', tab: 'workflows' }), m('folder', 'Search documents', { kind: 'workspace', tab: 'documents' }),
+      m('branch', 'Compare models', { kind: 'compare' }), m('heart', 'Computer health', { kind: 'health' }), m('info', 'System Info', { kind: 'info' }), m('batteryV', 'Battery', { kind: 'battery' }), m('wifi', 'Network', { kind: 'network' }), m('process', 'Process List', { kind: 'processes' }), m('disk', 'Disk Usage', { kind: 'disks' }), m('thermometer', 'Temperature', { kind: 'temperature' }), m('list', 'System Logs', { kind: 'logs' }), m('download', 'Check Updates', { kind: 'updates' }), m('trash', 'Clear Data', { kind: 'clearData' }), m('grid', 'Choose quick commands', { kind: 'quickCommands' }),
+      g('cpu', 'Local models', 'settings', 'local'), g('key', 'AI providers', 'settings', 'providers'), g('palette', 'Appearance', 'settings', 'appearance'), g('person', 'Accessibility', 'settings', 'accessibility'), g('mic', 'Voice settings', 'settings', 'voice'), g('shield', 'Privacy and security', 'settings', 'privacy')]
+  }, [go, open, onClose, keys])
   useEffect(() => {
     setI(0)
     const s = q.trim()
@@ -443,14 +479,22 @@ function One({ m, onClose }: { m: Modal; onClose: () => void }) {
     case 'updates': return <Dialog title={t('Updates')} onClose={onClose}><UpdatesView /></Dialog>
     case 'clearData': return <ClearData onClose={onClose} />
     case 'help': return <Help onClose={onClose} />
-    case 'palette': return <Palette onClose={onClose} />
+    case 'palette': return <Palette onClose={onClose} start={m.q} />
+    case 'briefing': return <BriefingView onClose={onClose} />
+    case 'focus': return <FocusView onClose={onClose} />
+    case 'insights': return <InsightsView onClose={onClose} />
+    case 'cheatSheet': return <CheatSheet onClose={onClose} />
+    case 'health': return <HealthView onClose={onClose} />
+    case 'news': return <News onClose={onClose} />
+    case 'picture': return <PictureDialog src={m.src} onClose={onClose} />
+    case 'quickCommands': return <QuickEditor onClose={onClose} />
     case 'logs': return <Logs onClose={onClose} />
     case 'event': return <EventView e={m.event} onClose={onClose} />
     case 'conversations': return <Conversations onClose={onClose} />
     case 'compare': return <Compare onClose={onClose} />
     case 'licenses': return <Licenses onClose={onClose} />
     case 'prompt': return <Prompt m={m} onClose={onClose} />
-    case 'confirm': return <Dialog title={m.title} onClose={onClose} footer={<><Button autoFocus data-autofocus="" onClick={onClose}>{t('Cancel')}</Button><Button tone={m.danger ? 'danger' : 'primary'} onClick={() => { onClose(); void m.run() }}>{m.action}</Button></>}><p>{m.body}</p></Dialog>
+    case 'confirm': return <Dialog title={m.title} onClose={onClose} footer={<><Button autoFocus data-autofocus="" onClick={onClose}>{t('Cancel')}</Button><Button tone={m.danger ? 'danger' : 'primary'} onClick={() => { onClose(); void m.run() }}>{m.action}</Button></>}><p className="confirm-body">{m.body}</p></Dialog>
   }
 }
 
@@ -469,14 +513,15 @@ function ApprovalDialog() {
 }
 
 export function Dialogs() {
-  const { modals, close, toasts, installs } = useApp()
-  const p = Object.values(installs)[0]
+  const { modals, close, toasts, installs, settings } = useApp()
+  // An automatic update works quietly. Everything the user started is shown.
+  const p = Object.values(installs).find((x) => x.model !== 'voice' && !(x.model === 'update' && settings.updateMode === 'auto'))
   return (
     <>
       {modals.map((m, i) => <One key={i} m={m} onClose={close} />)}
       <ApprovalDialog />
       <div className="toasts" aria-live="polite">
-        {p && p.model !== 'voice' && <div className="toast"><span className="spinner" /><span>{p.model === 'runtime' ? 'Ollama' : p.model === 'update' ? 'NEXUS' : p.model}: {p.total ? `${pct((p.done! / p.total) * 100)} · ${size(p.done!)} / ${size(p.total)}` : t(p.phase)}</span></div>}
+        {p && <div className="toast"><span className="spinner" /><span>{p.model === 'runtime' ? 'Ollama' : p.model === 'update' ? 'NEXUS' : p.model}: {p.total ? `${pct((p.done! / p.total) * 100)} · ${size(p.done!)} / ${size(p.total)}` : t(p.phase)}</span></div>}
         {toasts.map((x) => <div key={x.id} className={cx('toast', x.tone)} role={x.tone === 'error' ? 'alert' : undefined}><Icon name={x.tone === 'error' ? 'alert' : x.tone === 'ok' ? 'check' : 'info'} size={17} /><span>{x.text}</span></div>)}
       </div>
     </>

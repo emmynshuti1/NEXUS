@@ -1,7 +1,7 @@
 {
   "name": "nexus-command-center",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "description": "NEXUS - a Windows desktop AI assistant and digital command center",
   "scripts": {
@@ -29,10 +29,12 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
+    "@fontsource/atkinson-hyperlegible": "^5.3.1",
     "@fontsource/dinish": "^5.2.1",
     "@fontsource/dinish-expanded": "^5.2.1",
     "@fontsource/iosevka": "^5.3.1",
     "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/opendyslexic": "^5.3.1",
     "@tauri-apps/cli": "^2.13.1",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.12",

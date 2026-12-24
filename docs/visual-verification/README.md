@@ -23,6 +23,10 @@ SSIM is far below 1 although the screens look alike. It punishes sub-pixel diffe
 
 The folders hold the captures of each screen. `application.png` comes from the desktop executable, whose colours pass through the display profile of the test computer. `reference-size.png` is the same interface in a neutral browser.
 
+## Since version 1.1
+
+The captures and SSIM figures are from version 1.0. Version 1.1 changed three things on purpose: the Assistant has a voice switch, so its message field is 28 px narrower and the box beside it 28 px wider; icons that did not show their meaning were redrawn; and the greeting uses the name once one is set. The other 46 positions still lie within 2.2 px.
+
 ## Differences that remain
 
 **All screens.** Minimise, maximise and close were added above the status pill, since the designs show no window controls. The typeface is DINish, the closest free match. The profile icon is a plain figure.

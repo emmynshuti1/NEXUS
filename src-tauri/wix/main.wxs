@@ -74,13 +74,27 @@
       <ComponentRef Id="Main" /><ComponentRef Id="StartMenu" /><ComponentRef Id="DesktopIcon" />
     </Feature>
 
-    <!-- "Start with Windows" is an entry the application creates. It has to survive upgrades and go with the application,
-         which RemoveRegistryValue cannot do: it acts during installation. -->
-    <CustomAction Id="SetRemoveAutostart" Property="RemoveAutostart" Value="&quot;[System64Folder]reg.exe&quot; delete &quot;HKCU\Software\Microsoft\Windows\CurrentVersion\Run&quot; /v &quot;NEXUS Command Center&quot; /f" />
-    <CustomAction Id="RemoveAutostart" BinaryKey="WixCA" DllEntry="WixQuietExec64" Execute="deferred" Impersonate="yes" Return="ignore" />
+    <!-- NEXUS 1.1 and later can keep a small listener running for the global shortcuts. It uses the program file, so it has to
+         end before the file is replaced or removed. The flag says that the installed version knows this command. -->
+    <Property Id="SHORTCUTLISTENER"><RegistrySearch Id="ListenerFlag" Root="HKCU" Key="Software\emmynshuti1\NEXUS Command Center" Name="ShortcutListener" Type="raw" /></Property>
+    <Property Id="PREVDIR"><RegistrySearch Id="PrevDirSearch" Root="HKCU" Key="Software\emmynshuti1\NEXUS Command Center" Name="InstallDir" Type="raw" /></Property>
+    <Property Id="AUTOLAUNCH" Secure="yes" />
+    <CustomAction Id="SetStopRunning" Property="WixQuietExec64CmdLine" Value="&quot;[PREVDIR]NEXUS.exe&quot; --stop" />
+    <CustomAction Id="StopRunning" BinaryKey="WixCA" DllEntry="WixQuietExec64" Execute="immediate" Return="ignore" />
+    <CustomAction Id="LaunchAfterUpdate" Impersonate="yes" FileKey="Path" ExeCommand="--open" Return="asyncNoWait" />
+    <CustomAction Id="RestartListener" Impersonate="yes" FileKey="Path" ExeCommand="--shortcuts" Return="asyncNoWait" />
+
+    <!-- "Start with Windows" and the listener are entries the application creates. They have to survive upgrades and go with the
+         application, which RemoveRegistryValue cannot do: it acts during installation. -->
+    <CustomAction Id="SetRemoveEntries" Property="RemoveEntries" Value="&quot;[INSTALLDIR]NEXUS.exe&quot; --uninstall" />
+    <CustomAction Id="RemoveEntries" BinaryKey="WixCA" DllEntry="WixQuietExec64" Execute="deferred" Impersonate="yes" Return="ignore" />
     <InstallExecuteSequence>
-      <Custom Action="SetRemoveAutostart" Before="RemoveAutostart"><![CDATA[REMOVE="ALL" AND NOT UPGRADINGPRODUCTCODE]]></Custom>
-      <Custom Action="RemoveAutostart" After="RemoveFiles"><![CDATA[REMOVE="ALL" AND NOT UPGRADINGPRODUCTCODE]]></Custom>
+      <Custom Action="SetStopRunning" Before="StopRunning"><![CDATA[SHORTCUTLISTENER AND PREVDIR AND NOT UPGRADINGPRODUCTCODE]]></Custom>
+      <Custom Action="StopRunning" Before="InstallValidate"><![CDATA[SHORTCUTLISTENER AND PREVDIR AND NOT UPGRADINGPRODUCTCODE]]></Custom>
+      <Custom Action="SetRemoveEntries" Before="RemoveEntries"><![CDATA[REMOVE="ALL" AND NOT UPGRADINGPRODUCTCODE]]></Custom>
+      <Custom Action="RemoveEntries" Before="RemoveFiles"><![CDATA[REMOVE="ALL" AND NOT UPGRADINGPRODUCTCODE]]></Custom>
+      <Custom Action="LaunchAfterUpdate" After="InstallFinalize"><![CDATA[AUTOLAUNCH AND NOT REMOVE]]></Custom>
+      <Custom Action="RestartListener" After="LaunchAfterUpdate"><![CDATA[SHORTCUTLISTENER AND NOT AUTOLAUNCH AND NOT REMOVE]]></Custom>
     </InstallExecuteSequence>
 
     {{#if webview2_bootstrapper_path}}

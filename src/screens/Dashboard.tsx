@@ -3,16 +3,19 @@ import { Gauge, Spark, TimeChart, timeTicks, TONES } from '../components/charts'
 import { Composer } from '../components/Composer'
 import { Feed } from '../components/feeds'
 import { Globe } from '../components/Globe'
+import { greeting } from '../components/Extras'
 import { Icon } from '../components/Icon'
-import { cx, Empty, Panel, Select, Tile, useSize } from '../components/ui'
+import { cx, Empty, IconButton, Panel, Select, Tile, useSize } from '../components/ui'
 import { hm, pct, rate, startOfDay, when } from '../lib/format'
+import { QUICK } from '../lib/commands'
 import { t } from '../lib/i18n'
 import { call } from '../lib/ipc'
 import type { Point, Task } from '../lib/types'
 import { useApp } from '../store/app'
+import { tint } from '../lib/theme'
 
 function Hero() {
-  const { version, online, ai, go } = useApp()
+  const { version, online, ai, go, settings } = useApp()
   const [ref, { w, h }] = useSize<HTMLDivElement>()
   const ready = ai.state === 'online'
   const text = !online ? t('NEXUS is offline and monitoring your system. Local models still work.')
@@ -20,17 +23,17 @@ function Hero() {
     : ready ? t('NEXUS is online and monitoring your system. Ready to help, answer, and get things done.')
     : t('NEXUS is monitoring your system. The AI model will start when you ask something.')
   return (
-    <section className="hero panel f-dash" aria-labelledby="hero-h">
+    <section className="hero panel f-dash dark" aria-labelledby="hero-h">
       <div ref={ref} className="hero-in">
         <Globe cx={0.634} cy={0.5636} r={0.476} />
         {w > 0 && (
           <svg className="hero-frame" width={w} height={h} fill="none" aria-hidden="true">
-            <path d={`M10 ${h * 0.71}V37L17 27.500H${w - 25}l8 7.500V${h - 23}l-8 8H17l-7-8V${h * 0.71}`} stroke="#154a7c" strokeWidth="1" opacity=".55" />
-            <path d={`M10 50V37L17 27.500H31M${w - 38} 27.500h13l8 7.500v13M${w - 17} ${h - 42}V${h - 23}l-8 8h-24M10 ${h - 36}v13l7 8h20M8 ${h * 0.715}v44`} stroke="#4db4f5" strokeWidth="1.6" />
+            <path d={`M10 ${h * 0.71}V37L17 27.500H${w - 25}l8 7.500V${h - 23}l-8 8H17l-7-8V${h * 0.71}`} stroke={tint('#154a7c')} strokeWidth="1" opacity=".55" />
+            <path d={`M10 50V37L17 27.500H31M${w - 38} 27.500h13l8 7.500v13M${w - 17} ${h - 42}V${h - 23}l-8 8h-24M10 ${h - 36}v13l7 8h20M8 ${h * 0.715}v44`} stroke={tint('#4db4f5')} strokeWidth="1.6" />
           </svg>
         )}
         <div className="hero-tx">
-          <h1 id="hero-h">{t('YOUR AI COMMAND CENTER')}</h1>
+          <h1 id="hero-h">{settings.userName ? `${greeting()}, ${settings.userName}` : t('YOUR AI COMMAND CENTER')}</h1>
           <p>{text}</p>
           {ai.state === 'none' && <button type="button" className="hero-cta" onClick={() => go('settings', 'local')}>{t('Set up a model')}<Icon name="chevronRight" size={13} stroke={2} /></button>}
         </div>
@@ -62,8 +65,8 @@ function Notch({ w, h, tab, drop }: { w: number; h: number; tab: number; drop: n
   const d = `M${a} ${c + a}L${c + a} ${a}H${tab - c}L${tab} ${c + a}V${drop - 5}l5 5H${R - c}L${R} ${drop + c}V${B - c}L${R - c} ${B}H${c + a}L${a} ${B - c}Z`
   return (
     <svg className="notch" width={w} height={h} aria-hidden="true">
-      <path d={d} fill="#000f21" fillOpacity=".93" stroke="#2470b0" strokeWidth="1.3" className="glow-path" />
-      <path d={`M${a} 19V${c + a}L${c + a} ${a}H18M${tab - 17} ${a}H${tab - c}L${tab} ${c + a}V${drop - 16}M${R - 17} ${drop}h${17 - c}L${R} ${drop + c}V${drop + 18}M${R} ${B - 18}V${B - c}L${R - c} ${B}H${R - 17}M${a} ${B - 18}V${B - c}L${c + a} ${B}H18`} fill="none" stroke="#4a9fdc" strokeWidth="1.5" />
+      <path d={d} fill={tint('#000f21')} fillOpacity=".93" stroke={tint('#2470b0')} strokeWidth="1.3" className="glow-path" />
+      <path d={`M${a} 19V${c + a}L${c + a} ${a}H18M${tab - 17} ${a}H${tab - c}L${tab} ${c + a}V${drop - 16}M${R - 17} ${drop}h${17 - c}L${R} ${drop + c}V${drop + 18}M${R} ${B - 18}V${B - c}L${R - c} ${B}H${R - 17}M${a} ${B - 18}V${B - c}L${c + a} ${B}H18`} fill="none" stroke={tint('#4a9fdc')} strokeWidth="1.5" />
     </svg>
   )
 }
@@ -141,18 +144,12 @@ function Monitor() {
 }
 
 function QuickCommands() {
-  const { open } = useApp()
-  const all = <button type="button" className="link" onClick={() => open({ kind: 'workspace', tab: 'tasks' })}>{t('View All')}</button>
+  const { open, settings } = useApp()
+  const right = <><IconButton icon="edit" size={14} className="mini" label={t('Choose quick commands')} onClick={() => open({ kind: 'quickCommands' })} /><button type="button" className="link" onClick={() => open({ kind: 'workspace', tab: 'tasks' })}>{t('View All')}</button></>
+  const ids = settings.quickCommands.filter((x) => QUICK[x])
   return (
-    <Panel title={t('QUICK COMMANDS')} right={all} className="quick">
-      <div className="tiles two">
-        <Tile icon="play" label={t('Start New Task')} onClick={() => open({ kind: 'task' })} />
-        <Tile icon="calendar" label={t('Open Calendar')} onClick={() => open({ kind: 'calendar' })} />
-        <Tile icon="monitor" label={t('System Info')} onClick={() => open({ kind: 'info' })} />
-        <Tile icon="download" label={t('Check Updates')} onClick={() => open({ kind: 'updates' })} />
-        <Tile icon="trash" label={t('Clear Data')} onClick={() => open({ kind: 'clearData' })} />
-        <Tile icon="bolt" label={t('Run Workflow')} onClick={() => open({ kind: 'workspace', tab: 'workflows' })} />
-      </div>
+    <Panel title={t('QUICK COMMANDS')} right={right} className="quick">
+      <div className="tiles two">{ids.map((x) => <Tile key={x} icon={QUICK[x].icon} label={t(QUICK[x].label)} onClick={QUICK[x].run} />)}</div>
     </Panel>
   )
 }

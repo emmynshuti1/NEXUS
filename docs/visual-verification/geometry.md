@@ -26,11 +26,11 @@ All values in pixels at 1678 x 937. Reference values were measured from the desi
 | assistant | `.ast-main` | 300, 94, 1270, 905 | 300, 94, 1270, 905 | 0.2 px |
 | assistant | `.chat-well` | 324, 172, 1245, 794 | 324, 172, 1246, 794 | 1.2 px |
 | assistant | `.composer` | 316, 811, 1254, 891 | 316, 811, 1254, 891 | 0.2 px |
-| assistant | `.composer .field` | 399, 823, 1041, 879 | 399, 823, 1041, 880 | 0.5 px |
-| assistant | `.keys-box` | 1051, 823, 1245, 879 | 1051, 823, 1245, 880 | 0.5 px |
+| assistant | `.composer .field` | 399, 823, 1041, 879 | 399, 823, 1013, 880 | 27.8 px |
+| assistant | `.keys-box` | 1051, 823, 1245, 879 | 1023, 823, 1245, 880 | 27.8 px |
 | assistant | `.msg.hello .bubble` | 406, 191, 891, 338 | 406, 191, 892, 338 | 1.0 px |
 | assistant | `.msg.me` | 723, 358, 1212, 429 | 721, 358, 1213, 429 | 1.6 px |
-| assistant | `.msg.bot:last-child .bubble` | 406, 440, 891, 779 | 406, 440, 892, 780 | 1.0 px |
+| assistant | `.msg.bot:last-child .bubble` | 406, 440, 891, 779 | 406, 440, 892, 777 | 2.3 px |
 | assistant | `.core` | 1286, 94, 1659, 441 | 1287, 94, 1660, 440 | 1.0 px |
 | assistant | `.stats` | 1286, 452, 1659, 694 | 1287, 451, 1660, 692 | 2.0 px |
 | assistant | `.actions` | 1286, 701, 1659, 886 | 1287, 702, 1660, 887 | 1.5 px |

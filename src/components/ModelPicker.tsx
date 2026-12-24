@@ -41,6 +41,7 @@ export function ModelPicker() {
     document.addEventListener('mousedown', away)
     return () => document.removeEventListener('mousedown', away)
   }, [open])
+  useEffect(() => { const h = () => set(true); window.addEventListener('nexus-models', h); return () => window.removeEventListener('nexus-models', h) }, [])
   const key = (e: React.KeyboardEvent) => {
     if (e.key === 'Escape') { set(false); box.current?.querySelector('button')?.focus() }
     if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return

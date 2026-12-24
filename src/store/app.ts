@@ -1,6 +1,8 @@
 import { create } from 'zustand'
 import { setHour12 } from '../lib/format'
 import { applyFrames } from '../lib/frames'
+import { look, SIGNAL } from '../lib/theme'
+import { cue } from '../lib/sound'
 import { setLanguage, t } from '../lib/i18n'
 import { call, on, toError } from '../lib/ipc'
 import type { ActivityEvent, AiStatus, Approval, Attachment, Conversation, InstallProgress, Message, Reminder, Screen, Settings, Snapshot, Stats, Task, ToolRecord } from '../lib/types'
@@ -8,7 +10,8 @@ import type { ActivityEvent, AiStatus, Approval, Attachment, Conversation, Insta
 export type Modal =
   | { kind: 'info' } | { kind: 'battery' } | { kind: 'network' } | { kind: 'processes' } | { kind: 'disks' } | { kind: 'temperature' }
   | { kind: 'calendar' } | { kind: 'task' } | { kind: 'workspace'; tab: string } | { kind: 'updates' } | { kind: 'clearData' } | { kind: 'help' }
-  | { kind: 'palette' } | { kind: 'logs' } | { kind: 'event'; event: ActivityEvent } | { kind: 'conversations' } | { kind: 'compare' } | { kind: 'licenses' }
+  | { kind: 'palette'; q?: string } | { kind: 'logs' } | { kind: 'event'; event: ActivityEvent } | { kind: 'conversations' } | { kind: 'compare' } | { kind: 'licenses' }
+  | { kind: 'briefing' } | { kind: 'focus' } | { kind: 'insights' } | { kind: 'cheatSheet' } | { kind: 'health' } | { kind: 'news' } | { kind: 'quickCommands' } | { kind: 'picture'; src: string }
   | { kind: 'confirm'; title: string; body: string; action: string; danger?: boolean; run: () => void | Promise<void> }
   | { kind: 'prompt'; title: string; label: string; value: string; action: string; run: (v: string) => void | Promise<void> }
 export interface Toast { id: number; text: string; tone: 'info' | 'ok' | 'error' }
@@ -43,6 +46,21 @@ interface State {
   draft: string
   /** Model chosen for the open conversation but not used in it yet. */
   picked: { provider: string; model: string } | null
+  /** The user's picture as a data address. Shown wherever a person is shown. */
+  avatar: string | null
+  /** How far starting has come, for the opening screen. */
+  stage: number
+  installed: boolean
+  updateReady: string | null
+  updateAvailable: string | null
+  focus: { until: number; minutes: number; label: string } | null
+  /** The next new conversation is deleted when NEXUS closes. */
+  secret: boolean
+  /** Text searched inside the open conversation, or null while the search bar is closed. */
+  find: string | null
+  rail: boolean
+  tour: boolean
+  zoomAt: number
 }
 interface Actions {
   boot(fresh?: boolean): Promise<void>
@@ -60,23 +78,41 @@ interface Actions {
   pick(provider: string, model: string): Promise<void>
   loadTasks(): Promise<void>
   set(p: Partial<State>): void
+  zoom(to: number): void
 }
 export type App = State & Actions
 
 let toastId = 0
+let zoomSave = 0
+/** A quick reply can be complete before the new conversation is open. It waits here until it is. */
+let sending = 0
+let early: Message | null = null
+const replied = (m: Message) => window.dispatchEvent(new CustomEvent('nexus-reply', { detail: m }))
 let listening = false
 
+const systemDark = () => matchMedia('(prefers-color-scheme: dark)').matches
 function applyAppearance(s: Settings) {
   setLanguage(s.language)
   setHour12(s.hour12)
-  const r = document.documentElement
+  const r = document.documentElement, d = r.dataset
   const still = s.reducedMotion === 'on' || !s.animations || (s.reducedMotion === 'system' && matchMedia('(prefers-reduced-motion: reduce)').matches)
-  r.dataset.motion = still ? 'off' : 'on'
-  r.dataset.contrast = s.highContrast ? 'high' : 'normal'
-  r.style.setProperty('--glow', String(s.glow))
-  r.style.setProperty('--text-scale', String(s.textScale))
-  applyFrames(s.glow, s.highContrast)
+  const k = look(s.theme, s.accent, s.accentHue, systemDark())
+  const glow = k.light ? s.glow * 0.25 : s.glow
+  const vars = { '--hue': String(k.hue), '--spin': String(k.spin), '--lb': String(k.lb), '--lk': String(k.lk), '--sb': String(SIGNAL[k.light ? 'light' : 'dark'][0]), '--sk': String(SIGNAL[k.light ? 'light' : 'dark'][1]), '--glow': String(glow), '--text-scale': String(s.textScale), '--lines': String(s.lineSpacing) }
+  for (const [n, v] of Object.entries(vars)) r.style.setProperty(n, v)
+  d.motion = still ? 'off' : 'on'
+  d.contrast = s.highContrast ? 'high' : 'normal'
+  d.theme = k.light ? 'light' : 'dark'
+  d.font = s.font
+  d.vision = s.colorVision
+  d.width = s.messageWidth
+  d.assist = [s.strongFocus && 'focus', s.underlineLinks && 'links', s.largeTargets && 'targets', s.solidPanels && 'solid'].filter(Boolean).join(' ')
+  applyFrames(glow, s.highContrast, k)
+  // The next start can show the right colours before the settings have been read.
+  try { localStorage.setItem('nexus-look', JSON.stringify({ vars, theme: d.theme, motion: d.motion, font: s.font, splash: s.splash, lang: s.language })) } catch { /* private storage may be off */ }
 }
+export const nameOf = (s: Settings) => s.userName?.trim() || t('YOU')
+export const botName = (s: Settings) => s.assistantName?.trim() || 'NEXUS'
 
 export const useApp = create<App>((set, get) => ({
   ready: false,
@@ -107,21 +143,35 @@ export const useApp = create<App>((set, get) => ({
   attachments: [],
   draft: '',
   picked: null,
+  avatar: null,
+  stage: 0,
+  installed: false,
+  updateReady: null,
+  updateAvailable: null,
+  focus: null,
+  secret: false,
+  find: null,
+  rail: localStorage.getItem('nexus-rail') === '1',
+  tour: false,
+  zoomAt: 0,
 
   set: (p) => set(p),
   async boot(fresh) {
-    const [settings, info] = await Promise.all([call<Settings>('settings_get'), call<{ version: string; repo: string }>('app_info')])
+    const [settings, info] = await Promise.all([call<Settings>('settings_get'), call<{ version: string; repo: string; installed: boolean }>('app_info')])
     applyAppearance(settings)
-    set({ settings, version: info.version, repo: info.repo, screen: settings.startScreen })
+    set({ settings, version: info.version, repo: info.repo, installed: !!info.installed, screen: settings.startScreen, stage: 1 })
+    void call<string | null>('avatar_get').then((avatar) => set({ avatar })).catch(() => {})
+    void call<string | null>('update_ready').then((updateReady) => set({ updateReady })).catch(() => {})
     if (!listening) {
       listening = true
       subscribe(set, get)
     }
     const [recent, events] = await Promise.all([call<Snapshot[]>('metrics_now'), call<ActivityEvent[]>('activity_list', { query: { limit: 100 } })])
-    set({ recent, snap: recent.at(-1) ?? null, events, ready: true })
+    set({ recent, snap: recent.at(-1) ?? null, events, ready: true, stage: 2 })
     await Promise.all([get().loadConversations(), get().refreshAi(), get().loadTasks()])
     const first = get().conversations[0]
     if (first && !fresh) await get().select(first.id)
+    set({ stage: 3 })
   },
   go(screen, tab) {
     set({ screen, modals: [], ...(tab ? { settingsTab: tab } : {}), ...(screen === 'activity' ? { unseen: 0 } : {}) })
@@ -135,6 +185,7 @@ export const useApp = create<App>((set, get) => ({
   },
   fail(e) {
     const err = toError(e)
+    cue('error')
     if (err.code !== 'cancelled') get().toast(err.message, 'error')
   },
   async save(patch) {
@@ -154,10 +205,10 @@ export const useApp = create<App>((set, get) => ({
   },
   async select(id) {
     if (id == null) {
-      set({ active: null, messages: [], hasMore: false, picked: null })
+      set({ active: null, messages: [], hasMore: false, picked: null, find: null, secret: false })
       return get().refreshAi()
     }
-    set({ active: id, ...(id === get().active ? {} : { picked: null }) })
+    set({ active: id, ...(id === get().active ? {} : { picked: null, find: null, secret: false }) })
     const m = await call<Message[]>('messages_list', { conversation: id, before: null, limit: 60 })
     if (get().active === id) set({ messages: m, hasMore: m.length === 60 })
     void get().refreshAi()
@@ -172,10 +223,13 @@ export const useApp = create<App>((set, get) => ({
     const s = get()
     const files = s.attachments.filter((a) => a.id != null).map((a) => a.id)
     if (!text.trim() && !files.length) return false
+    sending++
     try {
-      const r = await call<{ conversationId: number }>('chat_send', { args: { conversationId: s.active, text, attachments: files, provider: s.picked?.provider ?? null, model: s.picked?.model ?? null } })
+      const r = await call<{ conversationId: number }>('chat_send', { args: { conversationId: s.active, text, attachments: files, provider: s.picked?.provider ?? null, model: s.picked?.model ?? null, private: s.secret && s.active == null } })
+      cue('send')
       set({ attachments: [], draft: '' })
       if (s.active !== r.conversationId) await get().select(r.conversationId)
+      if (early?.conversationId === r.conversationId) replied(early)
       return true
     } catch (e) {
       const err = toError(e)
@@ -184,6 +238,9 @@ export const useApp = create<App>((set, get) => ({
         get().go('settings', 'local')
       } else get().fail(err)
       return false
+    } finally {
+      sending--
+      early = null
     }
   },
   async refreshAi() {
@@ -205,6 +262,12 @@ export const useApp = create<App>((set, get) => ({
   async loadTasks() {
     const [tasks, reminders] = await Promise.all([call<Task[]>('tasks_list', { from: null, to: null }), call<Reminder[]>('reminders_list')])
     set({ tasks, reminders })
+  },
+  zoom(to) {
+    const uiScale = Math.round(Math.min(3, Math.max(0.5, to)) * 20) / 20
+    set({ settings: { ...get().settings, uiScale }, zoomAt: Date.now() })
+    clearTimeout(zoomSave)
+    zoomSave = window.setTimeout(() => void get().save({ uiScale }), 500)
   },
 }))
 
@@ -255,7 +318,9 @@ function subscribe(set: (p: Partial<State>) => void, get: () => App) {
     set(e.conversationId === get().active ? { messages: applyChat(get().messages, e), busy } : { busy })
     if (e.type === 'done') {
       void get().refreshAi()
-      if (e.message.status === 'ok') window.dispatchEvent(new CustomEvent('nexus-reply', { detail: e.message }))
+      if (e.message.status === 'ok') cue('reply')
+      if (sending && e.conversationId !== get().active) early = e.message
+      else replied(e.message)
     }
   })
   on<Approval>('approval', (a) => set({ approvals: [...get().approvals, a] }))
@@ -268,7 +333,7 @@ function subscribe(set: (p: Partial<State>) => void, get: () => App) {
     } else installs[p.model] = p
     set({ installs })
   })
-  on<Reminder>('reminder', (r) => get().toast(`${t('Reminder')}: ${r.text}`))
+  on<Reminder>('reminder', (r) => { cue('done'); get().toast(`${t('Reminder')}: ${r.text}`) })
   on<Attachment[]>('dropped', (list) => {
     list.filter((a) => a.error).forEach((a) => get().toast(a.error!, 'error'))
     const ok = list.filter((a) => !a.error)
@@ -282,7 +347,13 @@ function subscribe(set: (p: Partial<State>) => void, get: () => App) {
       void get().select(null)
       get().go('assistant')
     } else if (to === 'calendar') get().open({ kind: 'calendar' })
+    else if (['dashboard', 'assistant', 'system', 'activity', 'settings'].includes(to)) get().go(to as Screen)
   })
+  on<string | null>('avatar', (avatar) => set({ avatar }))
+  on<string>('update-ready', (updateReady) => set({ updateReady }))
+  on<{ version: string }>('update-available', (u) => set({ updateAvailable: u.version }))
+  on<State['focus']>('focus', (focus) => set({ focus }))
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (get().settings.theme === 'system') applyAppearance(get().settings) })
   on<string>('changed', (what) => {
     if (what === 'conversations') void get().loadConversations()
     if (what === 'tasks' || what === 'reminders') void get().loadTasks()

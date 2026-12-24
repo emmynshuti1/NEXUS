@@ -5,13 +5,16 @@ import { QuickActions } from '../components/feeds'
 import { Emblem, Icon } from '../components/Icon'
 import { Markdown } from '../components/Markdown'
 import { ModelPicker } from '../components/ModelPicker'
-import { Button, cx, MenuButton, Panel, useSize, type MenuItem } from '../components/ui'
+import { Button, cx, IconButton, MenuButton, Panel, useSize, type MenuItem } from '../components/ui'
 import { bytes, time, tokens } from '../lib/format'
 import { t } from '../lib/i18n'
 import { call } from '../lib/ipc'
-import type { Day, Message, ToolRecord } from '../lib/types'
-import { speak } from '../lib/voice'
-import { useApp } from '../store/app'
+import type { Conversation, Day, Message, ToolRecord } from '../lib/types'
+import { copyText, followUps, newChat, regenerate, setRail } from '../lib/commands'
+import { speak, stopSpeaking } from '../lib/voice'
+import { Person } from '../components/Avatar'
+import { botName, nameOf, useApp } from '../store/app'
+import { tint } from '../lib/theme'
 
 const opened = Date.now()
 const COLLAPSED = 285
@@ -28,7 +31,9 @@ function Tools({ list }: { list: ToolRecord[] }) {
 }
 
 function Bubble({ m, last }: { m: Message; last: boolean }) {
-  const { fail, toast, select, open } = useApp()
+  const { fail, toast, select, open, settings, busy } = useApp()
+  const me = botName(settings)
+  const star = () => void call('message_star', { id: m.id, on: !m.starred }).then(() => useApp.setState((s) => ({ messages: s.messages.map((x) => (x.id === m.id ? { ...x, starred: !m.starred } : x)) }))).catch(fail)
   const inner = useRef<HTMLDivElement>(null)
   const [tall, setTall] = useState(false)
   // Replies from earlier sessions open folded. A reply that arrives while you read stays open.
@@ -49,10 +54,12 @@ function Bubble({ m, last }: { m: Message; last: boolean }) {
     setClip(cut === 0)
   }, [m.content, live, shut])
   const err = m.error ? (JSON.parse(m.error) as { code: string; message: string }) : null
-  const retry = () => void call('chat_regenerate', { message: m.id, provider: useApp.getState().picked?.provider ?? null, model: useApp.getState().picked?.model ?? null }).catch(fail)
+  const retry = () => regenerate(m)
   const items: MenuItem[] = [
-    { label: t('Copy'), icon: 'copy', run: () => void navigator.clipboard.writeText(m.content).then(() => toast(t('Copied to the clipboard.'), 'ok')) },
-    { label: t('Read aloud'), icon: 'speaker', run: () => speak(m.content) },
+    { label: t('Copy'), icon: 'copy', run: () => copyText(m.content) },
+    { label: t('Read aloud'), icon: 'speaker', run: () => void speak(m.content) },
+    { label: t('Stop reading'), icon: 'stop', run: stopSpeaking },
+    { label: m.starred ? t('Remove from saved') : t('Save message'), icon: 'star', run: star },
     { label: t('Regenerate'), icon: 'refresh', run: () => (last ? retry() : open({ kind: 'confirm', title: t('Regenerate this reply?'), body: t('This reply and all later messages will be replaced. Use a branch to keep them.'), action: t('Regenerate'), run: retry })) },
     { label: t('Branch from here'), icon: 'branch', run: () => void call<{ id: number }>('conversation_branch', { message: m.id }).then((c) => select(c.id)).then(() => toast(t('You are now in the branch.'), 'ok')).catch(fail) },
     { label: t('Save as note'), icon: 'document', run: () => void call('item_save', { kind: 'notes', item: { id: 0, title: m.content.split('\n')[0].replace(/[#*]/g, '').slice(0, 80) || 'NEXUS', body: m.content, updatedAt: 0 } }).then(() => toast(t('Saved to your notes.'), 'ok')).catch(fail) },
@@ -60,11 +67,11 @@ function Bubble({ m, last }: { m: Message; last: boolean }) {
   const folded = clip && shut && !live
   const secs = m.latencyMs ? `${(m.latencyMs / 1000).toFixed(1)}s` : ''
   return (
-    <article className={cx('msg bot', m.status)} aria-label={t('NEXUS at {time}', { time: time(m.createdAt) })}>
+    <article className={cx('msg bot', m.status)} aria-label={t('{name} at {time}', { name: me, time: time(m.createdAt) })}>
       <span className="avatar"><Emblem size={42} variant="avatar" /></span>
       <div className="bubble">
-        <header><b>NEXUS</b><time>{time(m.createdAt)}</time></header>
-        {!live && <MenuButton items={items} label={t('Message actions')} className="msg-menu"><Icon name="expand" size={12} stroke={2} /></MenuButton>}
+        <header><b>{me}</b><time>{time(m.createdAt)}</time>{m.starred && <Icon name="star" size={13} fill className="starred" />}</header>
+        {!live && <MenuButton items={items} label={t('Message actions')} className="msg-menu"><Icon name="more" size={16} stroke={2.6} /></MenuButton>}
         <Tools list={m.tools} />
         {m.reasoning && <details className="think"><summary>{live && !m.content ? t('Thinking...') : t('Reasoning')}</summary><p>{m.reasoning}</p></details>}
         <div ref={inner} className={cx('msg-body', folded && 'clip')} style={folded ? { maxHeight: COLLAPSED } : undefined}>
@@ -80,24 +87,26 @@ function Bubble({ m, last }: { m: Message; last: boolean }) {
           {!live && <small title={[m.model, secs, m.tokensOut ? t('{n} tokens', { n: m.tokensOut }) : ''].filter(Boolean).join(' · ')}>• {time(m.createdAt)}</small>}
           {tall && !live && <button type="button" className="more" aria-expanded={!shut} onClick={() => setShut(!shut)}>{shut ? t('Show More') : t('Show Less')}<Icon name="chevronDown" size={11} stroke={2} style={shut ? undefined : { transform: 'rotate(180deg)' }} /></button>}
         </footer>
+        {last && !live && !err && m.content && m.provider !== 'nexus' && settings.suggestions && !busy.has(m.conversationId) && <div className="follow" role="group" aria-label={t('Ways to continue')}>{followUps(m).map((f) => <button key={f.label} type="button" onClick={() => (f.run ? f.run() : void useApp.getState().send(f.text!))}>{f.label}</button>)}</div>}
       </div>
     </article>
   )
 }
 
 function Mine({ m }: { m: Message }) {
-  const { fail, toast } = useApp()
+  const { fail, settings } = useApp()
+  const who = nameOf(settings)
   const [edit, setEdit] = useState<string | null>(null)
   const items: MenuItem[] = [
     { label: t('Edit and resend'), icon: 'edit', run: () => setEdit(m.content) },
-    { label: t('Copy'), icon: 'copy', run: () => void navigator.clipboard.writeText(m.content).then(() => toast(t('Copied to the clipboard.'), 'ok')) },
+    { label: t('Copy'), icon: 'copy', run: () => copyText(m.content) },
   ]
   const go = () => { if (edit?.trim()) void call('chat_edit', { message: m.id, text: edit }).then(() => setEdit(null)).catch(fail) }
   return (
-    <article className={cx('msg me', edit != null && 'editing')} aria-label={t('You at {time}', { time: time(m.createdAt) })}>
-      <span className="me-ic"><Icon name="user" size={24} /></span>
+    <article className={cx('msg me', edit != null && 'editing')} aria-label={t('{name} at {time}', { name: who, time: time(m.createdAt) })}>
+      <span className="me-ic"><Person size={34} icon={24} /></span>
       <div className="me-tx">
-        <header><b>{t('YOU')}</b><time>{time(m.createdAt)}</time></header>
+        <header><b>{who}</b><time>{time(m.createdAt)}</time></header>
         {edit != null ? (
           <div className="me-edit">
             <textarea autoFocus value={edit} rows={3} aria-label={t('Edit message')} onChange={(e) => setEdit(e.target.value)} onKeyDown={(e) => { if (e.key === 'Escape') setEdit(null); if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); go() } }} />
@@ -107,7 +116,7 @@ function Mine({ m }: { m: Message }) {
         ) : <p>{m.content}</p>}
         {m.attachments.length > 0 && <ul className="attached in">{m.attachments.map((a, i) => <li key={i}>{a.image ? <img src={`data:${a.image.mime};base64,${a.image.data}`} alt={a.name} /> : <Icon name="document" size={14} />}<span>{a.name}</span><small>{bytes(a.size, 0)}</small></li>)}</ul>}
       </div>
-      <MenuButton items={items} label={t('Message actions')} className="msg-menu round"><Icon name="eye" size={17} /></MenuButton>
+      <MenuButton items={items} label={t('Message actions')} className="msg-menu round"><Icon name="more" size={16} stroke={2.6} /></MenuButton>
     </article>
   )
 }
@@ -120,15 +129,42 @@ function Greeting({ at }: { at: number }) {
     <article className="msg bot hello">
       <span className="avatar"><Emblem size={42} variant="avatar" /></span>
       <div className="bubble">
-        <header><b>NEXUS</b><time>{time(at)}</time></header>
-        <span className="msg-menu deco" aria-hidden="true"><Icon name="expand" size={12} stroke={2} /></span>
+        <header><b>{botName(settings)}</b><time>{time(at)}</time></header>
         <div className="msg-body"><div className="md">
-          <p>{settings.userName ? t('Hello {name}! I\'m NEXUS, your AI assistant. I\'m here to help you with questions, analysis, planning, coding, and more.', { name: settings.userName }) : t('Hello! I\'m NEXUS, your AI assistant. I\'m here to help you with questions, analysis, planning, coding, and more.')}</p>
+          <p>{settings.userName ? t('Hello {name}! I\'m {bot}, your AI assistant. I\'m here to help you with questions, analysis, planning, coding, and more.', { name: settings.userName, bot: botName(settings) }) : t('Hello! I\'m {bot}, your AI assistant. I\'m here to help you with questions, analysis, planning, coding, and more.', { bot: botName(settings) })}</p>
           {none ? <p>{t('Set up an AI model to begin. Commands such as /help already work.')} <button type="button" className="link" onClick={() => go('settings', 'local')}>{t('Set up a model')}</button></p> : <p>{t('What would you like to work on today?')}</p>}
         </div></div>
         <footer><span className={cx('state', none ? 'cancelled' : 'ok')}><i aria-hidden="true" />{none ? t('NO MODEL') : t('READY')}</span></footer>
       </div>
     </article>
+  )
+}
+
+/** Searches inside the open conversation and walks through the matching messages. */
+function FindBar({ box }: { box: React.RefObject<HTMLDivElement | null> }) {
+  const { find, set, messages } = useApp()
+  const [at, setAt] = useState(0)
+  const q = (find ?? '').trim().toLowerCase()
+  const hits = q.length < 2 ? [] : messages.filter((m) => m.content.toLowerCase().includes(q)).map((m) => m.id)
+  const n = hits.length ? Math.min(at, hits.length - 1) : 0
+  const cur = hits[n]
+  useEffect(() => {
+    const el = box.current
+    if (!el || find == null) return
+    el.querySelectorAll('.found').forEach((x) => x.classList.remove('found'))
+    const m = cur != null ? el.querySelector(`[data-id="${cur}"]`) : null
+    m?.classList.add('found')
+    m?.scrollIntoView({ block: 'center' })
+    return () => m?.classList.remove('found')
+  }, [cur, find, box])
+  if (find == null) return null
+  const go = (d: number) => hits.length && setAt((n + d + hits.length) % hits.length)
+  return (
+    <div className="find" role="search">
+      <Icon name="search" size={16} /><input id="find" autoFocus value={find} placeholder={t('Find in this conversation')} aria-label={t('Find in this conversation')} onChange={(e) => { setAt(0); set({ find: e.target.value }) }} onKeyDown={(e) => { if (e.key === 'Escape') { e.stopPropagation(); set({ find: null }) } if (e.key === 'Enter') { e.preventDefault(); go(e.shiftKey ? -1 : 1) } }} />
+      <small role="status">{q.length > 1 ? (hits.length ? `${n + 1} / ${hits.length}` : t('No match')) : ''}</small>
+      <IconButton icon="chevronUp" size={14} label={t('Previous match')} disabled={!hits.length} onClick={() => go(-1)} /><IconButton icon="chevronDown" size={14} label={t('Next match')} disabled={!hits.length} onClick={() => go(1)} /><IconButton icon="close" size={13} label={t('Close')} onClick={() => set({ find: null })} />
+    </div>
   )
 }
 
@@ -153,10 +189,11 @@ function Thread() {
   const c = conversations.find((x) => x.id === active)
   return (
     <>
+      <FindBar box={box} />
       <div ref={box} className="thread" onScroll={scroll} role="log" aria-label={t('Conversation')} tabIndex={0}>
         <div className="thread-in">
           {hasMore ? <Button className="older" onClick={() => { height.current = box.current!.scrollHeight; stick.current = false; void loadOlder() }}>{t('Load earlier messages')}</Button> : <Greeting at={c?.createdAt ?? Date.now()} />}
-          {messages.map((m, i) => <Row key={m.id} m={m} last={i === messages.length - 1} />)}
+          {messages.map((m, i) => <div key={m.id} data-id={m.id} className={cx('row', m.role === 'user' ? 'row-me' : 'row-bot')}><Row m={m} last={i === messages.length - 1} /></div>)}
         </div>
       </div>
       {away && <button type="button" className="to-end" aria-label={t('Scroll to the latest message')} onClick={() => { const b = box.current!; stick.current = true; b.scrollTo({ top: b.scrollHeight, behavior: document.documentElement.dataset.motion === 'off' ? 'auto' : 'smooth' }) }}><Icon name="chevronDown" size={18} stroke={2} /></button>}
@@ -170,11 +207,11 @@ function Well({ w, h }: { w: number; h: number }) {
   if (!w) return null
   return (
     <svg className="well-frame" width={w} height={h} fill="none" aria-hidden="true">
-      <defs><pattern id="gr" width="49" height="40" patternUnits="userSpaceOnUse"><path d="M49 0H0V40" stroke="#0b3a68" strokeOpacity=".2" strokeWidth="1" /><circle cx="0" cy="0" r="1" fill="#1b6fb0" fillOpacity=".4" /></pattern></defs>
+      <defs><pattern id="gr" width="49" height="40" patternUnits="userSpaceOnUse"><path d="M49 0H0V40" stroke={tint('#0b3a68')} strokeOpacity=".2" strokeWidth="1" /><circle cx="0" cy="0" r="1" fill={tint('#1b6fb0')} fillOpacity=".4" /></pattern></defs>
       <path d={`M1 ${c}L${c} 1H${w - c}L${w - 1} ${c}V${h - c}L${w - c} ${h - 1}H${c}L1 ${h - c}Z`} fill="url(#gr)" />
-      <path d={`M1 60V${c}L${c} 1H${m - 75}M${m + 140} 1H${w - c}L${w - 1} ${c}V${h - c}L${w - c} ${h - 1}H${c}L1 ${h - c}V60`} stroke="#1d5c96" strokeWidth="1.2" />
-      <path d={`M1 70V${c}L${c} 1h42M${w - 56} 1h${43}L${w - 1} ${c}V70M${w - 1} ${h - 60}V${h - c}L${w - c} ${h - 1}h-30M1 ${h - 60}V${h - c}L${c} ${h - 1}h30M${m - 160} ${h - 1}h230`} stroke="#46a6e8" strokeWidth="1.5" />
-      <path d={`M9 72V22l9-10h6M${w - 9} 72V22l-9-10h-12M9 ${h - 66}V${h - 28}l18 18h26M${w - 9} ${h - 66}V${h - 28}l-18 18h-26`} stroke="#174a7c" strokeWidth="1.1" />
+      <path d={`M1 60V${c}L${c} 1H${m - 75}M${m + 140} 1H${w - c}L${w - 1} ${c}V${h - c}L${w - c} ${h - 1}H${c}L1 ${h - c}V60`} stroke={tint('#1d5c96')} strokeWidth="1.2" />
+      <path d={`M1 70V${c}L${c} 1h42M${w - 56} 1h${43}L${w - 1} ${c}V70M${w - 1} ${h - 60}V${h - c}L${w - c} ${h - 1}h-30M1 ${h - 60}V${h - c}L${c} ${h - 1}h30M${m - 160} ${h - 1}h230`} stroke={tint('#46a6e8')} strokeWidth="1.5" />
+      <path d={`M9 72V22l9-10h6M${w - 9} 72V22l-9-10h-12M9 ${h - 66}V${h - 28}l18 18h26M${w - 9} ${h - 66}V${h - 28}l-18 18h-26`} stroke={tint('#174a7c')} strokeWidth="1.1" />
     </svg>
   )
 }
@@ -183,7 +220,7 @@ function HeadLine({ w }: { w: number }) {
   if (!w) return null
   return (
     <svg className="head-line" width={w} height="16" fill="none" aria-hidden="true">
-      <path d={`M1 12H${m - 103}l6-7H${m + 100}l7 6 5 1M${m + 102} 5l5 7H${w - 4}l3-4`} stroke="#1d68a6" strokeWidth="1.2" /><path d={`M1 12h30M${m - 98} 5H${m + 100}l7 7h12M${w - 46} 12h42l3-4`} stroke="#48aef0" strokeWidth="1.5" /><path d={`M${m - 185} 1h74l5-4`} stroke="#1a5088" strokeWidth="1.1" />
+      <path d={`M1 12H${m - 103}l6-7H${m + 100}l7 6 5 1M${m + 102} 5l5 7H${w - 4}l3-4`} stroke={tint('#1d68a6')} strokeWidth="1.2" /><path d={`M1 12h30M${m - 98} 5H${m + 100}l7 7h12M${w - 46} 12h42l3-4`} stroke={tint('#48aef0')} strokeWidth="1.5" /><path d={`M${m - 185} 1h74l5-4`} stroke={tint('#1a5088')} strokeWidth="1.1" />
     </svg>
   )
 }
@@ -193,7 +230,9 @@ function Line({ icon, tone, label, value, extra }: { icon: string; tone: string;
 }
 
 export function Assistant() {
-  const { ai, stats, go } = useApp()
+  const { ai, stats, go, active, conversations, secret, settings, rail } = useApp()
+  const conv: Conversation | undefined = conversations.find((c) => c.id === active)
+  const hidden = conv?.temporary || (active == null && secret)
   const [well, { w, h }] = useSize<HTMLDivElement>()
   const [head, { w: hw }] = useSize<HTMLElement>()
   const online = ai.state === 'online'
@@ -212,7 +251,8 @@ export function Assistant() {
       <section className="ast-main panel f-main" aria-labelledby="as-h">
         <header ref={head} className="screen-head">
           <span className="avatar"><Emblem size={42} variant="avatar" /></span>
-          <div><h1 id="as-h">{t('NEXUS AI ASSISTANT')}</h1><p>{mode}</p></div>
+          <div><h1 id="as-h">{t('{name} AI ASSISTANT', { name: botName(settings).toUpperCase() })}</h1><p>{hidden ? <><Icon name="incognito" size={14} /> {t('PRIVATE, DELETED ON CLOSING')}</> : mode}</p></div>
+          <IconButton icon="incognito" size={20} className={cx('head-tool', hidden && 'on')} label={t('New private conversation')} onClick={() => newChat(true)} /><IconButton icon="sidebar" size={19} className="head-tool" label={t('Narrow or wide sidebar')} aria-pressed={rail} onClick={() => setRail(!rail)} />
           <span className={cx('pill big state-pill', !online && 'off')} role="status"><i className="dot" />{word}</span>
           <ModelPicker />
           <HeadLine w={hw} />
@@ -221,7 +261,7 @@ export function Assistant() {
         <Composer variant="assistant" />
       </section>
       <div className="ast-side">
-        <Panel frame="main" className="core" title={t('AI CORE STATUS')} right={<svg width="34" height="10" viewBox="0 0 34 10" fill="none" stroke="#2a6ca8" aria-hidden="true"><path d="M1 8l5-5 4 1 3 4ZM18 8l5-6 3 4 3-4 4 6" /></svg>}>
+        <Panel frame="main" className="core" title={t('AI CORE STATUS')} right={<svg width="34" height="10" viewBox="0 0 34 10" fill="none" stroke={tint('#2a6ca8')} aria-hidden="true"><path d="M1 8l5-5 4 1 3 4ZM18 8l5-6 3 4 3-4 4 6" /></svg>}>
           <div className="core-id"><Emblem size={62} variant="core" /><div><b>NEXUS AI CORE</b><span>{ai.state === 'none' ? t('NOT CONFIGURED') : ai.local ? t('LOCAL LLM INTERFACE') : `${ai.providerName?.toUpperCase()}`}</span></div><span className={cx('pill big', online ? 'ok' : 'off')}><i className="dot" />{word}</span></div>
           <ul className="well lines">
             <Line icon="brain" tone="indigo" label={t('MODEL')} value={ai.model ?? t('None')} extra={ai.state === 'none' && <button type="button" className="link" onClick={() => go('settings', 'local')}>{t('Set up')}</button>} />

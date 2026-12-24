@@ -24,6 +24,14 @@ pub struct AppState {
     pub visible: AtomicBool,
     pub runtime: Mutex<Option<crate::local::OwnedRuntime>>,
     pub model_cache: Mutex<HashMap<String, crate::providers::Caps>>,
+    /// Model ids per provider, asked for once per session by the speech module.
+    pub speech_models: Mutex<HashMap<String, Vec<String>>>,
+    /// A verified installer that waits for the application to close.
+    pub update: Mutex<Option<crate::updates::Ready>>,
+    /// Started only for the quick assistant, with the main window never shown.
+    pub quick_only: AtomicBool,
+    /// End of the running focus session in milliseconds, or 0.
+    pub focus_until: std::sync::atomic::AtomicI64,
 }
 
 impl AppState {
@@ -48,6 +56,10 @@ impl AppState {
             visible: AtomicBool::new(true),
             runtime: Mutex::new(None),
             model_cache: Default::default(),
+            speech_models: Default::default(),
+            update: Default::default(),
+            quick_only: AtomicBool::new(false),
+            focus_until: Default::default(),
         }
     }
     pub fn cfg(&self) -> Settings {

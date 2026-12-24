@@ -3,7 +3,7 @@ name: Installer test
 on:
   workflow_dispatch:
     inputs:
-      tag: { description: Release tag, required: true, default: v1.0.0 }
+      tag: { description: Release tag, required: true, default: v1.1.0 }
 permissions: { contents: read }
 jobs:
   lifecycle:
@@ -15,7 +15,9 @@ jobs:
       - name: Download and verify
         shell: bash
         env: { GH_TOKEN: '${{ github.token }}', TAG: '${{ inputs.tag }}' }
-        run: gh release download "$TAG" --dir published && cd published && sha256sum -c SHA256SUMS.txt
+        run: |
+          gh release download "$TAG" --dir published && (cd published && sha256sum -c SHA256SUMS.txt)
+          gh release download v1.0.0 --dir older --pattern '*.msi'
       - name: Install, upgrade, remove and reinstall
         shell: powershell
-        run: ./scripts/test-installer.ps1 (Get-Item published/*.msi).FullName
+        run: ./scripts/test-installer.ps1 (Get-Item published/*.msi).FullName -Older (Get-Item older/*.msi).FullName

@@ -2,11 +2,13 @@ import { useEffect, useRef, useState } from 'react'
 import { bytes } from '../lib/format'
 import { t } from '../lib/i18n'
 import { call } from '../lib/ipc'
-import { useVoice } from '../lib/voice'
-import type { Attachment } from '../lib/types'
-import { useApp } from '../store/app'
-import { Emblem, Icon } from './Icon'
+import { slash } from '../lib/commands'
+import { startTalk, stopSpeaking, useVoice } from '../lib/voice'
+import type { Attachment, Item } from '../lib/types'
+import { botName, onChanged, useApp } from '../store/app'
+import { Icon } from './Icon'
 import { cx, IconButton, Switch } from './ui'
+import { tint } from '../lib/theme'
 
 export async function pickFiles() {
   const { set, toast, fail } = useApp.getState()
@@ -17,6 +19,29 @@ export async function pickFiles() {
   } catch (e) {
     fail(e)
   }
+}
+
+/** A picture of the screen without NEXUS on it, attached to the next message. */
+export async function grabScreen() {
+  const { set, fail, go, screen } = useApp.getState()
+  try {
+    const list = await call<Attachment[]>('screen_attach')
+    set({ attachments: [...useApp.getState().attachments, ...list.filter((a) => !a.error)].slice(0, 10) })
+    if (screen !== 'assistant' && !document.querySelector('.quick-win')) go('assistant')
+    setTimeout(() => document.getElementById('composer')?.focus(), 60)
+  } catch (e) { fail(e) }
+}
+
+interface Choice { key: string; hint: string; icon: string; pick: () => void }
+/** Commands and saved prompts while the message begins with a slash. */
+function useSlash(draft: string): Choice[] {
+  const [prompts, set] = useState<Item[]>([])
+  const active = /^\/\S*$/.test(draft)
+  useEffect(() => { if (!active) return; const load = () => void call<Item[]>('items_list', { kind: 'prompts' }).then((l) => set(l ?? [])).catch(() => {}); load(); return onChanged(['prompts'], load) }, [active])
+  if (!active) return []
+  const q = draft.toLowerCase(), put = (text: string) => useApp.getState().set({ draft: text })
+  const own = prompts.map((p): Choice => ({ key: `/${p.title.toLowerCase().replace(/\s+/g, '-')}`, hint: p.body.slice(0, 70), icon: 'chat', pick: () => put(p.body) }))
+  return [...slash().map((c): Choice => ({ key: c.key, hint: c.hint, icon: c.icon, pick: () => { if (c.insert) put(c.insert); else { put(''); c.run?.() } } })), ...own].filter((c) => c.key.startsWith(q)).slice(0, 9)
 }
 
 export function AttachmentList() {
@@ -36,11 +61,15 @@ export function AttachmentList() {
 
 /** One input for the whole application. The three variants differ only in what surrounds the field. */
 export function Composer({ variant }: { variant: 'dashboard' | 'assistant' | 'activity' | 'quick' }) {
-  const { draft, set, send, busy, active, go, settings, save, attachments, open } = useApp()
+  const { draft, set, send, busy, active, go, settings, attachments } = useApp()
   const [sending, setSending] = useState(false)
   const box = useRef<HTMLTextAreaElement>(null)
   const voice = useVoice()
   const running = active != null && busy.has(active)
+  const choices = useSlash(draft)
+  const [at, setAt] = useState(0), [shut, setShut] = useState('')
+  const menu = choices.length > 0 && shut !== draft
+  useEffect(() => setAt(0), [draft])
   const submit = async () => {
     if (running || sending || (!draft.trim() && !attachments.length)) return
     setSending(true)
@@ -66,15 +95,24 @@ export function Composer({ variant }: { variant: 'dashboard' | 'assistant' | 'ac
   const lead = variant === 'activity' ? <Icon name="chat" size={32} stroke={1.7} /> : variant === 'assistant' ? <Diamond /> : <Icon name="mic" size={26} />
   return (
     <div className={cx('composer', variant)}>
+      {menu && <ul id="slash" className="slash" role="listbox" aria-label={t('Commands')}>{choices.map((c, n) => <li key={c.key + n} id={`sl-${n}`} role="option" aria-selected={n === at} className={cx(n === at && 'on')} onMouseMove={() => setAt(n)} onMouseDown={(e) => { e.preventDefault(); c.pick(); box.current?.focus() }}><Icon name={c.icon} size={17} /><b>{c.key}</b><span>{c.hint}</span></li>)}</ul>}
       <button type="button" className={cx('orb', voice.state)} aria-label={micLabel} title={micLabel} aria-pressed={voice.state === 'listening'} style={{ '--level': voice.level } as React.CSSProperties} {...micProps}>
         {voice.state === 'working' ? <span className="spinner" /> : voice.state === 'listening' ? <Icon name="mic" size={26} /> : lead}
       </button>
       <div className="field">
         <AttachmentList />
         <div className="field-row">
-          <textarea id="composer" ref={box} rows={1} value={draft} spellCheck placeholder={voice.state === 'listening' ? t('Listening...') : t('Ask NEXUS anything...')} aria-label={t('Message to NEXUS')}
+          <textarea id="composer" ref={box} rows={1} value={draft} spellCheck placeholder={voice.state === 'listening' ? t('Listening...') : t('Ask {name} anything...', { name: botName(settings) })} aria-label={t('Message to NEXUS')}
             onChange={(e) => set({ draft: e.target.value })}
-            onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); void submit() } }} />
+            role={menu ? 'combobox' : undefined} aria-expanded={menu || undefined} aria-controls={menu ? 'slash' : undefined} aria-activedescendant={menu ? `sl-${at}` : undefined}
+            onKeyDown={(e) => {
+              if (menu) {
+                if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); return setAt((at + (e.key === 'ArrowDown' ? 1 : -1) + choices.length) % choices.length) }
+                if (e.key === 'Tab' || (e.key === 'Enter' && !e.shiftKey)) { e.preventDefault(); return choices[at]?.pick() }
+                if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); return setShut(draft) }
+              }
+              if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); void submit() }
+            }} />
           {running
             ? <button type="button" className="send stop" aria-label={t('Stop generating')} title={t('Stop generating')} onClick={() => void call('chat_cancel', { conversation: active })}><Icon name="stop" size={22} /></button>
             : <button type="button" className="send" aria-label={t('Send')} title={t('Send')} disabled={sending || (!draft.trim() && !attachments.length)} onClick={() => void submit()}><Icon name="send" size={27} stroke={1.8} /></button>}
@@ -82,22 +120,25 @@ export function Composer({ variant }: { variant: 'dashboard' | 'assistant' | 'ac
       </div>
       {variant === 'dashboard' && (
         <div className="voice-box">
-          <Icon name="wave" size={19} /><span>{t('Voice')}</span>
-          <Switch checked={settings.speakReplies} onChange={(v) => void save({ speakReplies: v })} label={t('Read replies aloud')} />
+          <VoiceSwitch />
           <IconButton icon="gear" size={18} label={t('Voice settings')} onClick={() => go('settings', 'voice')} />
           <IconButton icon="hexNut" size={18} label={t('Assistant settings')} onClick={() => go('settings', 'providers')} />
         </div>
       )}
       {variant === 'assistant' && (
         <div className="keys-box">
-          <button type="button" onClick={() => void useApp.getState().select(null)}><b>{settings.shortcuts.newConversation}</b><small>{t('New Conv')}</small></button>
-          <button type="button" onClick={() => confirmClear()}><b>{settings.shortcuts.clearChat}</b><small>{t('Clear')}</small></button>
-          <IconButton icon="clip" size={24} label={t('Attach files')} onClick={() => void pickFiles()} />
+          <div className="voice-box in"><VoiceSwitch /><IconButton icon="gear" size={18} label={t('Voice settings')} onClick={() => go('settings', 'voice')} /></div>
+          <div className="keys-row">
+            <button type="button" className="key-act" title={settings.shortcuts.newConversation} onClick={() => void useApp.getState().select(null)}><Icon name="plus" size={15} />{t('New')}</button>
+            <button type="button" className="key-act" title={settings.shortcuts.clearChat} onClick={() => confirmClear()}><Icon name="trash" size={15} />{t('Clear')}</button>
+            <IconButton icon="camera" size={19} label={t('Ask about my screen')} onClick={() => void grabScreen()} />
+            <IconButton icon="clip" size={19} label={t('Attach files')} onClick={() => void pickFiles()} />
+          </div>
         </div>
       )}
       {voice.missing && variant !== 'quick' && <button type="button" className="voice-hint" onClick={() => { voice.dismiss(); go('settings', 'voice') }}>{t('Set up speech recognition')}</button>}
       <span className="sr" role="status">{voice.state === 'listening' ? t('Listening') : voice.state === 'working' ? t('Recognising speech') : ''}</span>
-      {variant === 'quick' && <IconButton icon="external" size={18} label={t('Open in NEXUS')} onClick={() => { void call('window_action', { action: 'main' }); void call('window_action', { action: 'hide' }); open }} />}
+      {variant === 'quick' && <><IconButton icon="camera" size={18} label={t('Ask about my screen')} onClick={() => void grabScreen()} /><IconButton icon="external" size={18} label={t('Open in NEXUS')} onClick={() => { void call('window_action', { action: 'main' }); void call('window_action', { action: 'hide' }) }} /></>}
     </div>
   )
 }
@@ -111,10 +152,15 @@ export function confirmClear() {
   })
 }
 
+/** Reading aloud on or off, and the way into a spoken conversation. The same on the dashboard and in the assistant. */
+function VoiceSwitch() {
+  const { settings, save } = useApp()
+  return <><Icon name="speaker" size={18} /><span>{t('Voice')}</span><Switch checked={settings.speakReplies} onChange={(v) => { if (!v) stopSpeaking(); void save({ speakReplies: v }) }} label={t('Read replies aloud')} /><IconButton icon="wave" size={18} className="talk-btn" label={t('Talk with NEXUS')} onClick={startTalk} /></>
+}
+
 const Diamond = () => (
   <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
-    <defs><linearGradient id="dm" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stopColor="#bff6ff" /><stop offset="1" stopColor="#1c8cf0" /></linearGradient></defs>
-    <path d="M19 4 31 19 19 34 7 19Z" fill="url(#dm)" /><path d="M19 12.500 24 19l-5 6.500L14 19Z" fill="#0a5cc4" /><circle cx="19" cy="19" r="2" fill="#bff6ff" />
+    <defs><linearGradient id="dm" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stopColor={tint('#bff6ff')} /><stop offset="1" stopColor={tint('#1c8cf0')} /></linearGradient></defs>
+    <path d="M19 4 31 19 19 34 7 19Z" fill="url(#dm)" /><path d="M19 12.500 24 19l-5 6.500L14 19Z" fill={tint('#0a5cc4')} /><circle cx="19" cy="19" r="2" fill={tint('#bff6ff')} />
   </svg>
 )
-export { Emblem }

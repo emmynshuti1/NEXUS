@@ -113,8 +113,9 @@ fn user_text(m: &Message) -> String {
 
 fn system_prompt(st: &AppState, cfg: &Config, with_tools: bool) -> String {
     let s = st.cfg();
+    let name = if s.assistant_name.trim().is_empty() { "NEXUS" } else { s.assistant_name.trim() };
     let mut p = format!(
-        "You are NEXUS, a desktop assistant on the user's Windows computer. Be accurate, direct and helpful. Use Markdown when structure helps. \
+        "You are {name}, a desktop assistant on the user's Windows computer. Be accurate, direct and helpful. Use Markdown when structure helps. \
          If you do not know something, say so.\nCurrent local date and time: {}.",
         chrono::Local::now().format("%A, %d %B %Y, %H:%M")
     );
@@ -136,6 +137,17 @@ fn system_prompt(st: &AppState, cfg: &Config, with_tools: bool) -> String {
             }
         }
     }
+    let tone = match s.tone.as_str() {
+        "concise" => "Answer as briefly as the question allows. Lead with the answer and leave out what was not asked.",
+        "friendly" => "Be warm and conversational, like a helpful friend. Keep it natural, without flattery.",
+        "professional" => "Write in a professional, neutral tone suited to work documents.",
+        "teacher" => "Explain like a patient teacher: start simple, build up step by step, and use a short example.",
+        "creative" => "Be imaginative. Offer unexpected ideas and vivid wording when the task allows it.",
+        _ => "",
+    };
+    if !tone.is_empty() {
+        p += &format!("\n\n{tone}");
+    }
     if !s.persona.trim().is_empty() {
         p += &format!("\n\nThe user's preferences for how you respond:\n{}", s.persona.trim());
     }
@@ -148,10 +160,12 @@ fn system_prompt(st: &AppState, cfg: &Config, with_tools: bool) -> String {
 async fn build_request(st: &AppState, cfg: &Config, p: &dyn Provider, model: &str, conversation: i64) -> Result<(Request, usize)> {
     let s = st.cfg();
     let caps = caps_for(st, cfg, p, model).await;
-    let specs = if caps.tools { tools::offered(st) } else { vec![] };
-    let mut system = system_prompt(st, cfg, !specs.is_empty());
     let history = conv::messages(st, conversation, None, 400)?;
     let last_user = history.iter().rev().find(|m| m.role == "user").map(|m| m.content.clone()).unwrap_or_default();
+    // The words of the last three questions decide which actions a small local model is told about.
+    let topic: String = history.iter().rev().filter(|m| m.role == "user").take(3).map(|m| m.content.as_str()).collect::<Vec<_>>().join(" ");
+    let specs = if caps.tools { tools::offered(st, cfg.is_local().then_some(topic.as_str())) } else { vec![] };
+    let mut system = system_prompt(st, cfg, !specs.is_empty());
     // Local excerpts are added automatically only for local models. A cloud model has to ask through the tool.
     if s.knowledge_enabled && cfg.is_local() {
         let hits = knowledge::search(st, &last_user, 4)?;
@@ -220,6 +234,8 @@ pub struct Send {
     pub attachments: Vec<u64>,
     pub provider: Option<String>,
     pub model: Option<String>,
+    /// Starts a conversation that is deleted when NEXUS closes.
+    pub private: bool,
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -297,7 +313,7 @@ pub fn send(app: &AppHandle, a: Send, files: Vec<Attachment>) -> Result<Started>
     let fresh = a.conversation_id.is_none();
     let id = match a.conversation_id {
         Some(id) => conv::get(&st, id)?.id,
-        None => conv::create(&st, if text.is_empty() { &files[0].name } else { &text })?,
+        None => conv::create(&st, if text.is_empty() { &files[0].name } else { &text }, a.private)?,
     };
     if st.jobs.lock().unwrap_or_else(|p| p.into_inner()).contains_key(&format!("chat-{id}")) {
         return Err(Error::invalid("Wait for the current reply to finish, or stop it first."));
@@ -307,10 +323,11 @@ pub fn send(app: &AppHandle, a: Send, files: Vec<Attachment>) -> Result<Started>
     if !fresh && empty_before {
         conv::update(&st, id, &conv::Patch { title: Some(conv::title_from(&text)), ..Default::default() })?;
     }
+    let hidden = conv::get(&st, id)?.temporary;
     if fresh {
-        activity::info(app, "nexus", "info", "chat", "New conversation started", conv::get(&st, id)?.title);
+        activity::info(app, "nexus", "info", "chat", "New conversation started", if hidden { String::new() } else { conv::get(&st, id)?.title });
     }
-    let shown = if st.cfg().save_conversations { text.clone() } else { "Message sent (conversation is not being saved)".into() };
+    let shown = if !hidden { text.clone() } else { "Message sent (conversation is not being saved)".into() };
     activity::info(app, "user", "command", if cmd.is_some() { "terminal" } else { "chat" }, if cmd.is_some() { "User command executed" } else { "Message sent" }, shown);
 
     if let Some(r) = cmd {
@@ -373,7 +390,7 @@ async fn reply(app: AppHandle, mut m: Message, provider: String, model: String, 
     let t0 = Instant::now();
     let r = converse(&app, &mut m, &provider, &model, &cancel, t0).await;
     m.latency_ms = Some(t0.elapsed().as_millis() as i64);
-    let title = conv::get(&st, m.conversation_id).map(|c| c.title).unwrap_or_default();
+    let title = conv::get(&st, m.conversation_id).ok().filter(|c| !c.temporary).map(|c| c.title).unwrap_or_default();
     match r {
         Ok(()) => {
             m.status = "ok".into();
@@ -661,7 +678,7 @@ mod tests {
     #[test]
     fn attachments_are_delimited() {
         let m = Message { id: 1, conversation_id: 1, role: "user".into(), content: "Summarise".into(), reasoning: "".into(), status: "ok".into(), error: None, provider: None, model: None, tokens_in: None, tokens_out: None, latency_ms: None, first_token_ms: None,
-            attachments: vec![Attachment { name: "a\".txt".into(), text: Some("body".into()), ..Default::default() }], tools: vec![], created_at: 0 };
+            attachments: vec![Attachment { name: "a\".txt".into(), text: Some("body".into()), ..Default::default() }], tools: vec![], created_at: 0, starred: false };
         assert_eq!(user_text(&m), "<attached_file name=\"a'.txt\">\nbody\n</attached_file>\n\nSummarise");
     }
 }

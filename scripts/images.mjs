@@ -8,6 +8,8 @@ const b = await chromium.launch({ channel: 'msedge', args: ['--ignore-gpu-blockl
 const open = async (o, w = 1678, h = 937, s = 1) => { const p = await b.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: s }); await p.addInitScript(installFixture, { version, ...o }); await p.goto(url); await p.waitForSelector('.app main'); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(700); return p }
 for (const screen of ['dashboard', 'assistant', 'system', 'activity']) { const p = await open({ screen }); await p.screenshot({ path: `${out}/${screen}.png` }); await p.close() }
 { const p = await open({}); await p.keyboard.press('Control+,'); await p.locator('#st-local').click(); await p.waitForTimeout(400); await p.screenshot({ path: `${out}/local-models.png` }); await p.close() }
+{ const p = await open({ settings: { userName: 'Alex', theme: 'light' } }); await p.screenshot({ path: `${out}/light.png` }); await p.close() }
+{ const p = await open({ settings: { userName: 'Alex', theme: 'midnight', accent: 'violet' } }); await p.keyboard.press('Control+b'); await p.waitForTimeout(400); await p.screenshot({ path: `${out}/briefing.png` }); await p.close() }
 const hero = await open({ screen: 'dashboard' }, 1678, 937, 2)
 await hero.addStyleTag({ content: '.hero-tx,.hero-state,.hero-core,.hero-frame{display:none!important}.hero::after{display:none}' })
 const globe = (await hero.locator('.hero-in').screenshot()).toString('base64')

@@ -1,14 +1,18 @@
 import { useCallback, useEffect, useState, type ReactNode } from 'react'
+import { ProfileEditor } from '../components/Avatar'
 import { UpdatesView } from '../components/Dialogs'
+import { LookPicker } from '../components/Guide'
 import { Emblem, Icon } from '../components/Icon'
 import { capText } from '../components/ModelPicker'
 import { Button, cx, Empty, IconButton, Panel, Select, Switch } from '../components/ui'
 import { bytes, pct, size } from '../lib/format'
 import { t } from '../lib/i18n'
 import { call, toError } from '../lib/ipc'
+import { COMMANDS, GROUPS } from '../lib/commands'
+import { LANGUAGES, OFFLINE_MISSING } from '../lib/languages'
 import { shortcutFrom, sameShortcut } from '../lib/shortcuts'
-import type { Discovery, Folder, Hardware, Item, ModelInfo, Permission, Provider, Recommendation, Settings as S, ToolInfo, VoiceStatus } from '../lib/types'
-import { speak, stopSpeaking, voices } from '../lib/voice'
+import type { Discovery, Folder, Hardware, Item, ModelInfo, Permission, Provider, Recommendation, Settings as S, SpeechOptions, ToolInfo, VoiceStatus, Weather } from '../lib/types'
+import { speak, stopSpeaking, useVoiceState, voices } from '../lib/voice'
 import { onChanged, useApp } from '../store/app'
 
 const Row = ({ label, hint, children }: { label: string; hint?: ReactNode; children: ReactNode }) => (
@@ -42,12 +46,29 @@ function Text({ k, label, hint, placeholder, area }: { k: keyof S; label: string
 }
 const H = ({ children }: { children: ReactNode }) => <h2 className="set-h">{children}</h2>
 
+function WeatherPlace() {
+  const { settings, save } = useApp()
+  const [v, set] = useState(settings.weatherPlace), [note, setNote] = useState<{ ok: boolean; text: string } | null>(null), [busy, setBusy] = useState(false)
+  const check = async () => {
+    const place = v.trim()
+    if (!place) { setNote(null); return save({ weatherPlace: '' }) }
+    setBusy(true)
+    try { const w = await call<Weather>('weather', { place }); await save({ weatherPlace: w.place.split(',')[0] }); set(w.place.split(',')[0]); setNote({ ok: true, text: `${w.place}: ${Math.round(w.temp)} °C, ${t(w.text)}` }) } catch (e) { setNote({ ok: false, text: toError(e).message }) }
+    setBusy(false)
+  }
+  return <Row label={t('Town for the weather')} hint={note ? <span className={note.ok ? 'ok-tx' : 'err'} role="status">{note.text}</span> : t('For the daily briefing. The name is sent to Open-Meteo when the weather is shown.')}><input value={v} placeholder={t('For example Lisbon')} aria-label={t('Town for the weather')} disabled={settings.localOnly} onChange={(e) => set(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && void check()} /><Button busy={busy} disabled={settings.localOnly || v.trim() === settings.weatherPlace} onClick={() => void check()}>{t('Save')}</Button></Row>
+}
 function General() {
-  return <><H>{t('Profile')}</H><Text k="userName" label={t('Your name')} hint={t('Used only to address you. It is included in prompts to the active model.')} placeholder={t('Optional')} />
-    <Choice k="language" label={t('Language')} options={[['en', 'English'], ['fr', 'Français']]} /><Choice k="hour12" label={t('Time format')} options={[['true', '11:18 AM'], ['false', '11:18']]} />
-    <H>{t('Startup')}</H><Choice k="startScreen" label={t('Opening screen')} options={[['dashboard', t('Dashboard')], ['assistant', t('Assistant')], ['system', t('System')], ['activity', t('Activity')]]} />
-    <Toggle k="autostart" label={t('Start with Windows')} /><Toggle k="startMinimized" label={t('Start hidden in the system tray')} hint={t('Applies when NEXUS starts with Windows.')} /><Toggle k="closeToTray" label={t('Keep running when the window is closed')} hint={t('NEXUS stays in the system tray, so reminders and the quick assistant keep working.')} />
-    <H>{t('Notifications')}</H><Toggle k="notifications" label={t('Windows notifications')} /><Toggle k="notifyReplies" label={t('Tell me when a reply finishes in the background')} /></>
+  const { set, go } = useApp()
+  return <><H>{t('Profile')}</H><ProfileEditor />
+    <H>{t('Language and place')}</H><Choice k="language" label={t('Language')} options={[['en', 'English'], ['fr', 'Français']]} /><Choice k="hour12" label={t('Time format')} options={[['true', '11:18 AM'], ['false', '11:18']]} /><WeatherPlace />
+    <H>{t('Your assistant')}</H><Text k="assistantName" label={t('Name of the assistant')} hint={t('Shown in conversations. The spoken wake word stays “Nexus”.')} placeholder="NEXUS" />
+    <Choice k="tone" label={t('Style of the answers')} options={[['balanced', t('Balanced')], ['concise', t('Short and direct')], ['friendly', t('Friendly')], ['professional', t('Professional')], ['teacher', t('Patient teacher')], ['creative', t('Creative')]]} />
+    <Toggle k="suggestions" label={t('Suggest ways to continue')} hint={t('Small buttons under the latest reply.')} />
+    <H>{t('Startup')}</H><Choice k="startScreen" label={t('First screen')} options={[['dashboard', t('Dashboard')], ['assistant', t('Assistant')], ['system', t('System')], ['activity', t('Activity')]]} /><Toggle k="splash" label={t('Opening animation')} />
+    <Toggle k="autostart" label={t('Start with Windows')} /><Toggle k="startMinimized" label={t('Start hidden in the system tray')} hint={t('Applies when NEXUS starts with Windows.')} /><Toggle k="closeToTray" label={t('Keep running when the window is closed')} hint={t('NEXUS stays in the system tray, so reminders keep working.')} />
+    <H>{t('Notifications')}</H><Toggle k="notifications" label={t('Windows notifications')} /><Toggle k="notifyReplies" label={t('Tell me when a reply finishes in the background')} /><Toggle k="sounds" label={t('Sounds')} hint={t('Quiet tones for messages, listening and timers.')} />
+    <H>{t('Guide')}</H><div className="bar-row"><Button icon="play" onClick={() => { go('dashboard'); set({ tour: true }) }}>{t('Take the tour')}</Button><Button icon="star" onClick={() => useApp.getState().open({ kind: 'news' })}>{t('What is new')}</Button></div></>
 }
 
 function ProviderCard({ p, reload }: { p: Provider; reload: () => void }) {
@@ -148,31 +169,84 @@ function Local() {
 }
 
 function Appearance() {
-  return <><H>{t('Size')}</H><Range k="uiScale" label={t('Interface scale')} min={0.8} max={1.6} step={0.05} show={(v) => pct(v * 100)} /><Range k="textScale" label={t('Text size')} min={0.9} max={1.5} step={0.05} show={(v) => pct(v * 100)} />
-    <H>{t('Light and motion')}</H><Range k="glow" label={t('Glow intensity')} min={0} max={1.5} step={0.1} show={(v) => pct(v * 100)} /><Toggle k="animations" label={t('Animations')} /><Choice k="reducedMotion" label={t('Reduce motion')} options={[['system', t('Follow Windows')], ['on', t('Always')], ['off', t('Never')]]} />
+  return <><H>{t('Colours')}</H><LookPicker />
+    <H>{t('Size')}</H><Range k="uiScale" label={t('Zoom')} hint={t('Also with Ctrl and the mouse wheel, Ctrl+Plus and Ctrl+Minus. Ctrl+0 returns to 100%.')} min={0.5} max={3} step={0.05} show={(v) => pct(v * 100)} /><Range k="textScale" label={t('Text size')} min={0.8} max={2} step={0.05} show={(v) => pct(v * 100)} />
+    <Choice k="messageWidth" label={t('Width of messages')} options={[['normal', t('Compact')], ['wide', t('Wide')], ['full', t('Full width')]]} />
+    <H>{t('Light and motion')}</H><Range k="glow" label={t('Glow intensity')} min={0} max={1.5} step={0.1} show={(v) => pct(v * 100)} /><Toggle k="animations" label={t('Animations')} />
     <Choice k="globeQuality" label={t('Globe')} hint={t('A still globe uses almost no energy.')} options={[['high', t('High quality')], ['balanced', t('Balanced')], ['static', t('Still')], ['off', t('Off')]]} />
-    <H>{t('Accessibility')}</H><Toggle k="highContrast" label={t('High contrast')} hint={t('Brighter text and borders on a darker background.')} /><Toggle k="hardwareAcceleration" label={t('Use the graphics card for drawing')} hint={t('Takes effect after a restart. Turn it off only if you see display faults.')} /></>
+    <Toggle k="hardwareAcceleration" label={t('Use the graphics card for drawing')} hint={t('Takes effect after a restart. Turn it off only if you see display faults.')} />
+    <H>{t('Dashboard')}</H><div className="bar-row"><Button icon="grid" onClick={() => useApp.getState().open({ kind: 'quickCommands' })}>{t('Choose quick commands')}</Button></div></>
+}
+
+function Accessibility() {
+  const { save } = useApp()
+  const reset = () => void save({ font: 'nexus', textScale: 1, lineSpacing: 1, highContrast: false, colorVision: 'normal', strongFocus: false, underlineLinks: false, largeTargets: false, solidPanels: false, visualAlerts: false, announceReplies: true, reducedMotion: 'system', uiScale: 1 })
+  return <><H>{t('Reading')}</H><Choice k="font" label={t('Typeface')} hint={t('Atkinson Hyperlegible and OpenDyslexic are made to be easier to read.')} options={[['nexus', 'NEXUS'], ['system', 'Segoe UI'], ['readable', 'Atkinson Hyperlegible'], ['dyslexic', 'OpenDyslexic']]} />
+    <p className="font-sample">{t('The quick brown fox jumps over the lazy dog. 0123456789 Il1 O0')}</p>
+    <Range k="textScale" label={t('Text size')} min={0.8} max={2} step={0.05} show={(v) => pct(v * 100)} /><Range k="lineSpacing" label={t('Line spacing in messages')} min={1} max={1.8} step={0.1} show={(v) => pct(v * 100)} />
+    <H>{t('Seeing')}</H><Toggle k="highContrast" label={t('High contrast')} hint={t('Stronger text and borders.')} /><Choice k="colorVision" label={t('Colour vision')} hint={t('Changes the colours that carry a meaning, such as fine, warning and error. An icon or word always says the same.')} options={[['normal', t('Standard')], ['redgreen', t('Red and green are hard to tell apart')], ['blueyellow', t('Blue and yellow are hard to tell apart')], ['mono', t('No colours')]]} />
+    <Toggle k="solidPanels" label={t('Plain surfaces')} hint={t('Without gradients, patterns and glow.')} /><Toggle k="underlineLinks" label={t('Underline links')} /><Toggle k="strongFocus" label={t('Strong focus frame')} hint={t('A thick frame around the control the keyboard is on.')} />
+    <H>{t('Moving and pressing')}</H><Choice k="reducedMotion" label={t('Reduce motion')} options={[['system', t('Like Windows')], ['on', t('Always')], ['off', t('Never')]]} /><Toggle k="largeTargets" label={t('Larger buttons')} hint={t('Easier to hit with a shaky hand or a finger.')} />
+    <Choice k="voiceMode" label={t('Microphone button')} options={[['toggle', t('Press once, stops after a pause')], ['hold', t('Hold to talk')]]} />
+    <H>{t('Hearing and screen readers')}</H><Toggle k="speakReplies" label={t('Read replies aloud')} /><Toggle k="announceReplies" label={t('Announce replies to screen readers')} /><Toggle k="visualAlerts" label={t('Flash the window for replies and reminders')} hint={t('One soft flash instead of a sound.')} />
+    <div className="bar-row"><Button icon="refresh" onClick={reset}>{t('Reset this page')}</Button><Button icon="external" onClick={() => void call('windows_settings', { page: 'accessibility' }).catch(useApp.getState().fail)}>{t('Windows accessibility settings')}</Button></div></>
 }
 
 function Voice() {
-  const { settings, save, fail, installs, open } = useApp()
-  const [v, setV] = useState<VoiceStatus | null>(null), [mics, setMics] = useState<MediaDeviceInfo[]>([]), [tts, setTts] = useState<SpeechSynthesisVoice[]>([])
-  const load = useCallback(() => void call<VoiceStatus>('voice_status').then(setV).catch(fail), [fail])
-  useEffect(load, [load, settings.sttModel])
-  useEffect(() => { window.addEventListener('nexus-install', load); return () => window.removeEventListener('nexus-install', load) }, [load])
+  const { settings, save, fail, installs, open, go } = useApp()
+  const speaking = useVoiceState((x) => x.speaking)
+  const [v, setV] = useState<VoiceStatus | null>(null), [o, setO] = useState<SpeechOptions | null>(null), [mics, setMics] = useState<MediaDeviceInfo[]>([]), [tts, setTts] = useState<SpeechSynthesisVoice[]>([])
+  const load = useCallback(() => { void call<VoiceStatus>('voice_status').then(setV).catch(fail); void call<SpeechOptions>('speech_options').then(setO).catch(fail) }, [fail])
+  useEffect(load, [load, settings.sttModel, settings.defaultProvider, settings.localOnly])
+  useEffect(() => { window.addEventListener('nexus-install', load); const off = onChanged(['models'], load); return () => { window.removeEventListener('nexus-install', load); off() } }, [load])
   const devices = useCallback(() => void navigator.mediaDevices?.enumerateDevices().then((d) => setMics(d.filter((x) => x.kind === 'audioinput' && x.deviceId))), [])
   useEffect(() => { devices(); const f = () => setTts(voices()); f(); speechSynthesis?.addEventListener('voiceschanged', f); return () => { speechSynthesis?.removeEventListener('voiceschanged', f); stopSpeaking() } }, [devices])
   const ask = () => void navigator.mediaDevices.getUserMedia({ audio: true }).then((s) => { s.getTracks().forEach((x) => x.stop()); devices() }).catch(() => fail({ code: 'x', message: t('Microphone access is blocked. Allow it in Windows Settings, Privacy and security, Microphone.') }))
-  const p = installs.voice, local = settings.sttEngine === 'local'
-  return <><H>{t('Speech recognition')}</H><Choice k="sttEngine" label={t('Engine')} hint={local ? t('Your voice is recognised on this computer and the recording is deleted immediately.') : t('Recordings are sent to OpenAI with your API key.')} options={[['local', t('On this computer (Whisper)')], ['openai', t('Online (OpenAI)')]]} />
-    {local && <><Choice k="sttModel" label={t('Recognition quality')} options={[['tiny', t('Fast (32 MB)')], ['base', t('Balanced (60 MB)')], ['small', t('Accurate (190 MB)')]]} />
-      <Row label={t('Offline speech engine')} hint={v?.ready ? t('Installed and ready.') : v ? t('One-time download of {s} from the whisper.cpp project, verified by checksum.', { s: size(v.downloadSize) }) : undefined}>{p ? <><small>{p.total ? pct((p.done! / p.total) * 100) : '…'}</small><Button onClick={() => void call('job_cancel', { name: 'install-voice' })}>{t('Cancel')}</Button></> : v?.ready ? <span className="ok-tx"><Icon name="check" size={14} stroke={2.4} /> {t('Ready')}</span> : <Button tone="primary" icon="download" onClick={() => void call('voice_install').catch(fail)}>{t('Download')}</Button>}</Row>
-      <Choice k="sttLanguage" label={t('Spoken language')} options={[['auto', t('Detect automatically')], ['en', 'English'], ['fr', 'Français'], ['es', 'Español'], ['de', 'Deutsch'], ['pt', 'Português'], ['it', 'Italiano'], ['sw', 'Kiswahili'], ['ar', 'العربية'], ['zh', '中文']]} /></>}
+  const p = installs.voice, eng = o?.engines ?? []
+  const pick = (value: string) => eng.find((e) => e.id === value || e.kind === value)
+  const online = eng.map((e): [string, string] => [e.id, e.local ? e.name : t('{name} (online)', { name: e.name })])
+  // A provider that lost its key stays visible as the current choice instead of silently showing another one.
+  const keep = (value: string, l: [string, string][]): [string, string][] => (l.some((x) => x[0] === value) || !o ? l : [...l, [value, t('{name}, not connected', { name: value })]])
+  const heard = settings.sttEngine === 'auto' ? eng.find((e) => e.name === o?.hears) : pick(settings.sttEngine), said = settings.ttsEngine === 'auto' ? eng.find((e) => e.name === o?.speaks) : pick(settings.ttsEngine)
+  const offline = !heard, sttValue = pick(settings.sttEngine)?.id ?? settings.sttEngine, ttsValue = pick(settings.ttsEngine)?.id ?? settings.ttsEngine
+  const where = (e: typeof heard) => (e?.kind === 'gemini' ? ` ${t('With a free Gemini key, Google may use the recordings and texts to improve its products.')}` : '')
+  return <>
+    {o && !eng.length && <div className="note"><Icon name="info" size={20} /><span>{t('Connect Gemini, OpenAI or a compatible service to use online voices in many languages. Gemini has a free tier.')}</span><Button onClick={() => go('settings', 'providers')}>{t('Connect')}</Button></div>}
+    {o && o.silent.length > 0 && <p className="hint">{t('Claude has no service for hearing or speaking. It can still answer: another provider or this computer then does the listening and reading.')}</p>}
+    <H>{t('Speech recognition')}</H><Row label={t('Engine')} hint={(settings.sttEngine === 'auto' ? `${t('Now: {name}.', { name: o?.hears ?? t('this computer') })} ${t('Automatic uses your online provider when your model is online, and this computer when your model is local.')}` : offline ? t('Your voice is recognised on this computer and the recording is deleted immediately.') : t('Recordings are sent to {name} with your API key.', { name: heard.name })) + where(heard)}><Select value={sttValue} label={t('Speech recognition')} options={keep(sttValue, [['auto', t('Automatic')], ...online, ['local', t('On this computer (Whisper)')]])} onChange={(x) => void save({ sttEngine: x })} /></Row>
+    <Choice k="sttLanguage" label={t('Spoken language')} hint={offline && OFFLINE_MISSING.includes(settings.sttLanguage) ? <span className="err">{t('The offline engine does not know this language. Choose an online engine for it.')}</span> : t('A hint for difficult recordings. Automatic is usually right.')} options={[['auto', t('Detect automatically')], ...LANGUAGES]} />
+    {offline && <><Choice k="sttModel" label={t('Recognition quality')} options={[['tiny', t('Fast (32 MB)')], ['base', t('Balanced (60 MB)')], ['small', t('Accurate (190 MB)')]]} />
+      <Row label={t('Offline speech engine')} hint={v?.ready ? t('Installed and ready.') : v ? t('One-time download of {s} from the whisper.cpp project, verified by checksum.', { s: size(v.downloadSize) }) : undefined}>{p ? <><small>{p.total ? pct((p.done! / p.total) * 100) : '…'}</small><Button onClick={() => void call('job_cancel', { name: 'install-voice' })}>{t('Cancel')}</Button></> : v?.ready ? <span className="ok-tx"><Icon name="check" size={14} stroke={2.4} /> {t('Ready')}</span> : <Button tone="primary" icon="download" onClick={() => void call('voice_install').catch(fail)}>{t('Download')}</Button>}</Row></>}
     <Row label={t('Microphone')} hint={mics.some((m) => m.label) ? undefined : t('Allow access once to see device names.')}>{mics.some((m) => m.label) ? <Select value={settings.micId} label={t('Microphone')} options={[['', t('Windows default')], ...mics.map((m): [string, string] => [m.deviceId, m.label])]} onChange={(x) => void save({ micId: x })} /> : <Button icon="mic" onClick={ask}>{t('Allow microphone')}</Button>}</Row>
-    <Choice k="voiceMode" label={t('Microphone button')} options={[['toggle', t('Press once, stops after a pause')], ['hold', t('Hold to talk')]]} />
-    <Row label={t('Listen for “Nexus”')} hint={t('Off by default. While on, the microphone stays open whenever the window is visible, a banner says so, and speech is recognised only on this computer.')}><Switch checked={settings.voiceActivation} disabled={!local || !v?.ready} label={t('Listen for “Nexus”')} onChange={(x) => (x ? open({ kind: 'confirm', title: t('Keep the microphone open?'), body: t('NEXUS will listen continuously while its window is visible and act on phrases that begin with “Nexus”. Audio never leaves this computer.'), action: t('Turn on'), run: () => save({ voiceActivation: true }) }) : void save({ voiceActivation: false }))} /></Row>
-    <H>{t('Speech output')}</H><Toggle k="speakReplies" label={t('Read replies aloud')} /><Row label={t('Voice')} hint={t('Voices installed in Windows. They work offline.')}><Select value={settings.ttsVoice} label={t('Voice')} options={[['', t('Automatic')], ...tts.map((x): [string, string] => [x.voiceURI, x.name])]} onChange={(x) => void save({ ttsVoice: x })} /></Row>
-    <Range k="ttsRate" label={t('Speed')} min={0.5} max={2} step={0.1} show={(x) => `${x.toFixed(1)}×`} /><div className="bar-row"><Button icon="speaker" onClick={() => speak(t('Hello, I am NEXUS. This is how I sound.'))}>{t('Listen to a sample')}</Button><Button icon="stop" onClick={stopSpeaking}>{t('Stop')}</Button></div></>
+    <Choice k="voiceMode" label={t('Microphone button')} options={[['toggle', t('Press once, stops after a pause')], ['hold', t('Hold to talk')]]} /><Toggle k="autoSend" label={t('Send as soon as I stop speaking')} hint={t('Otherwise the text waits in the message field, so you can correct it.')} />
+    <Row label={t('Listen for “Nexus”')} hint={t('Off by default. Needs the engine on this computer. While on, the microphone stays open whenever the window is visible, a banner says so, and speech is recognised only on this computer.')}><Switch checked={settings.voiceActivation} disabled={settings.sttEngine !== 'local' || !v?.ready} label={t('Listen for “Nexus”')} onChange={(x) => (x ? open({ kind: 'confirm', title: t('Keep the microphone open?'), body: t('NEXUS will listen continuously while its window is visible and act on phrases that begin with “Nexus”. Audio never leaves this computer.'), action: t('Turn on'), run: () => save({ voiceActivation: true }) }) : void save({ voiceActivation: false }))} /></Row>
+    <H>{t('Speech output')}</H><Toggle k="speakReplies" label={t('Read replies aloud')} />
+    <Row label={t('Voice from')} hint={(settings.ttsEngine === 'auto' ? t('Now: {name}.', { name: o?.speaks ?? t('Windows') }) : said ? t('Replies are sent to {name} to be spoken.', { name: said.name }) : t('Voices installed in Windows. They work offline.')) + where(said)}><Select value={ttsValue} label={t('Voice from')} options={keep(ttsValue, [['auto', t('Automatic')], ...online, ['windows', t('Windows (offline)')]])} onChange={(x) => void save({ ttsEngine: x })} /></Row>
+    {said ? <Row label={t('Voice')} hint={t('It speaks the language of the text by itself.')}><Select value={settings.cloudVoices[said.id] ?? said.voices[0]} label={t('Voice')} options={said.voices.map((x): [string, string] => [x, x[0].toUpperCase() + x.slice(1)])} onChange={(x) => void save({ cloudVoices: { ...settings.cloudVoices, [said.id]: x } })} /></Row>
+      : <Row label={t('Voice')} hint={t('Automatic follows the language of the text.')}><Select value={settings.ttsVoice} label={t('Voice')} options={[['', t('Automatic')], ...tts.map((x): [string, string] => [x.voiceURI, x.name])]} onChange={(x) => void save({ ttsVoice: x })} /></Row>}
+    <Range k="ttsRate" label={t('Speed')} min={0.5} max={2} step={0.1} show={(x) => `${x.toFixed(1)}×`} /><div className="bar-row"><Button icon={speaking ? 'stop' : 'speaker'} onClick={() => (speaking ? stopSpeaking() : void speak(t('Hello, I am NEXUS. This is how I sound.')))}>{speaking ? t('Stop') : t('Listen to a sample')}</Button></div></>
+}
+
+const TOOL_GROUPS: Record<string, [string, string]> = { computer: ['monitor', 'Computer'], sound: ['speaker', 'Sound and media'], screen: ['sun', 'Screen'], programs: ['process', 'Programs and windows'], web: ['globe', 'Internet'], clipboard: ['copy', 'Clipboard'], files: ['folder', 'Files'], notes: ['document', 'Notes'], tasks: ['checkbox', 'Tasks and time'], memory: ['brain', 'Memory and history'], nexus: ['hexNut', 'NEXUS'], numbers: ['chart', 'Numbers'] }
+/** Every action in its group, with one choice for the whole group. */
+function Actions({ tools }: { tools: ToolInfo[] }) {
+  const { settings, save } = useApp()
+  const [q, setQ] = useState('')
+  const low = q.trim().toLowerCase()
+  const put = (list: ToolInfo[], v: Permission) => void save({ toolPermissions: { ...settings.toolPermissions, ...Object.fromEntries(list.map((x) => [x.name, x.risk === 'danger' && v === 'allow' ? 'ask' : v])) } })
+  const opt = (x: ToolInfo) => (x.risk === 'danger' ? [['ask', t('Always ask')], ['deny', t('Never')]] : [['allow', t('Allow')], ['ask', t('Ask first')], ['deny', t('Never')]]) as [Permission, string][]
+  return <>
+    <div className="bar-row"><input className="grow" value={q} placeholder={t('Find an action')} aria-label={t('Find an action')} onChange={(e) => setQ(e.target.value)} /><Button icon="refresh" onClick={() => void save({ toolPermissions: {} })}>{t('Restore defaults')}</Button></div>
+    {Object.entries(TOOL_GROUPS).map(([id, [icon, label]]) => {
+      const all = tools.filter((x) => x.group === id), list = all.filter((x) => !low || `${t(x.title)} ${t(x.description)}`.toLowerCase().includes(low))
+      if (!list.length) return null
+      const same = all.every((x) => x.permission === all[0].permission || (x.risk === 'danger' && all[0].permission === 'allow')) ? all[0].permission : 'mixed'
+      return <details key={id} className="act-group" open={!!low || undefined}><summary><Icon name={icon} size={18} /><b>{t(label)}</b><small>{t('{n} actions', { n: list.length })}</small><Icon name="chevronDown" size={13} stroke={2} /></summary>
+        <div className="bar-row"><span className="grow hint">{t('The whole group')}</span><Select value={same as string} label={t('The whole group')} options={[...(same === 'mixed' ? [['mixed', t('Mixed')] as [string, string]] : []), ['allow', t('Allow')], ['ask', t('Ask first')], ['deny', t('Never')]]} onChange={(v) => v !== 'mixed' && put(all, v as Permission)} /></div>
+        <ul className="rows perms">{list.map((x) => <li key={x.name}><span className="grow"><b>{t(x.title)}</b><small>{t(x.description)}</small></span><Select value={x.permission} label={t(x.title)} options={opt(x)} onChange={(v) => put([x], v)} /></li>)}</ul></details>
+    })}
+    {low && !tools.some((x) => `${t(x.title)} ${t(x.description)}`.toLowerCase().includes(low)) && <p className="hint">{t('No action matches.')}</p>}
+  </>
 }
 
 function Privacy() {
@@ -181,12 +255,12 @@ function Privacy() {
   const load = useCallback(() => { void call<ToolInfo[]>('tools_list').then(setTools); void call<Folder[]>('folders_list').then(setFolders); void call<Item[]>('items_list', { kind: 'memories' }).then(setMem) }, [])
   useEffect(() => { load(); return onChanged(['folders', 'memories'], load) }, [load, settings.toolPermissions])
   const done = (ok: boolean, m: string) => ok && toast(m, 'ok')
-  return <><H>{t('Where your data goes')}</H><p className="hint">{t('Conversations, tasks, notes and history stay in a database on this computer. NEXUS has no telemetry and no account. It connects to the internet only to check GitHub for updates, to download what you ask for, and to reach online AI providers you add.')}</p>
-    <Toggle k="localOnly" label={t('Local-only mode')} hint={t('Blocks every online AI provider and online speech recognition.')} /><Toggle k="saveConversations" label={t('Save conversations')} hint={t('When off, new conversations are deleted as soon as NEXUS closes.')} />
+  return <><H>{t('Where your data goes')}</H><p className="hint">{t('Conversations, tasks, notes and history stay in a database on this computer. NEXUS has no telemetry and no account. It connects to the internet only for updates from GitHub, downloads you ask for, the weather if you name a town, web pages you approve, and online AI providers you add.')}</p>
+    <Toggle k="localOnly" label={t('Local-only mode')} hint={t('Blocks every online AI provider, online speech, the weather and reading web pages.')} /><Toggle k="saveConversations" label={t('Save conversations')} hint={t('When off, new conversations are deleted as soon as NEXUS closes.')} />
     <Choice k="retentionDays" label={t('Delete old conversations and activity')} hint={t('Pinned conversations are kept.')} options={[['0', t('Never')], ['7', t('After 7 days')], ['30', t('After 30 days')], ['90', t('After 90 days')], ['365', t('After a year')]]} />
     <Toggle k="diagnostics" label={t('Detailed local log')} hint={t('Adds technical events to a log file on this computer after a restart. It never contains messages or keys and is never sent anywhere.')} />
     <H>{t('Actions the assistant may take')}</H><Toggle k="toolsEnabled" label={t('Allow desktop actions')} hint={t('Models can only request the actions listed here. They cannot run commands.')} />
-    <ul className="rows perms">{tools.map((x) => <li key={x.name}><span className="grow"><b>{t(x.title)}</b><small>{t(x.description)}</small></span><Select value={x.permission} label={t(x.title)} options={(x.risk === 'danger' ? [['ask', t('Always ask')], ['deny', t('Never')]] : [['allow', t('Allow')], ['ask', t('Ask first')], ['deny', t('Never')]]) as [Permission, string][]} onChange={(v) => void useApp.getState().save({ toolPermissions: { ...useApp.getState().settings.toolPermissions, [x.name]: v } })} /></li>)}</ul>
+    <Actions tools={tools} />
     <p className="hint">{t('Actions that read your files also ask first when the active model is online, unless you choose Allow.')}</p>
     <H>{t('Authorised folders')}</H><p className="hint">{t('The assistant can find and read documents only in these folders.')}</p>
     <ul className="rows">{folders.map((f) => <li key={f.id}><Icon name="folder" size={18} /><span className="grow"><b>{f.path}</b><small>{t('{n} documents indexed.', { n: f.docs })}</small></span><IconButton icon="close" size={14} label={t('Remove {name}', { name: f.path })} onClick={() => void call('folder_remove', { id: f.id }).catch(fail)} /></li>)}</ul>
@@ -205,20 +279,22 @@ function Monitoring() {
     <H>{t('Alerts')}</H><Toggle k="alerts" label={t('Warn me about high usage')} hint={t('After a limit has been exceeded for several readings, at most every 15 minutes.')} />{lim('cpuAlert', 'CPU')}{lim('memAlert', t('Memory'))}{lim('diskAlert', t('Storage'))}<Range k="batteryAlert" label={t('Battery below')} min={5} max={50} step={1} show={pct} /></>
 }
 
-export const SHORTCUTS: [string, string][] = [['newConversation', 'New Conversation'], ['clearChat', 'Clear Chat'], ['search', 'Search everything'], ['dashboard', 'Dashboard'], ['assistant', 'Assistant'], ['system', 'System'], ['activity', 'Activity'], ['settings', 'Settings'], ['voice', 'Speak'], ['quickAssistant', 'Quick assistant, from any application']]
 function Shortcuts() {
-  const { settings, save } = useApp()
-  const [rec, setRec] = useState<string | null>(null), [err, setErr] = useState('')
+  const { settings, save, open } = useApp()
+  const [rec, setRec] = useState<string | null>(null), [err, setErr] = useState(''), [q, setQ] = useState('')
   const set = (id: string, keys: string) => {
-    const other = SHORTCUTS.find(([k]) => k !== id && sameShortcut(settings.shortcuts[k], keys))
-    if (keys && other) return setErr(t('{keys} is already used for “{name}”.', { keys, name: t(other[1]) }))
+    const other = Object.keys(COMMANDS).find((k) => k !== id && sameShortcut(settings.shortcuts[k], keys))
+    if (keys && other) return setErr(t('{keys} is already used for “{name}”.', { keys, name: t(COMMANDS[other].label) }))
     setErr(''); setRec(null)
     void save({ shortcuts: { ...settings.shortcuts, [id]: keys } })
   }
-  return <><H>{t('Keyboard shortcuts')}</H><p className="hint">{t('Select a shortcut, then press the new keys. Escape cancels and Backspace removes it.')}</p>{err && <p className="warn-line" role="alert"><Icon name="alert" size={15} />{err}</p>}
-    <ul className="rows">{SHORTCUTS.map(([id, l]) => <li key={id}><span className="grow"><b>{t(l)}</b></span><button type="button" className={cx('keycap', rec === id && 'rec')} aria-label={t('{name}: {keys}. Change', { name: t(l), keys: settings.shortcuts[id] || t('none') })} onClick={() => { setErr(''); setRec(id) }} onBlur={() => setRec(null)}
-      onKeyDown={(e) => { if (rec !== id) return; if (e.key === 'Tab') return; e.preventDefault(); e.stopPropagation(); if (e.key === 'Escape') return setRec(null); if (e.key === 'Backspace') return set(id, ''); const k = shortcutFrom(e.nativeEvent); if (k) set(id, k) }}>{rec === id ? t('Press keys...') : settings.shortcuts[id] || t('None')}</button></li>)}</ul>
-    <Button icon="refresh" onClick={() => { setErr(''); void save({ shortcuts: {} }) }}>{t('Restore defaults')}</Button></>
+  const low = q.trim().toLowerCase()
+  return <><H>{t('Everywhere in Windows')}</H><Toggle k="backgroundShortcuts" label={t('Also when NEXUS is closed')} hint={t('A tiny helper without a window starts with Windows and waits for the first two shortcuts. It uses a few megabytes and never goes online.')} />
+    <H>{t('Keyboard shortcuts')}</H><p className="hint">{t('Select a shortcut, then press the new keys. Escape cancels and Backspace removes it.')}</p>{err && <p className="warn-line" role="alert"><Icon name="alert" size={15} />{err}</p>}
+    <div className="bar-row"><input className="grow" value={q} placeholder={t('Find a shortcut')} aria-label={t('Find a shortcut')} onChange={(e) => setQ(e.target.value)} /><Button icon="keyboard" onClick={() => open({ kind: 'cheatSheet' })}>{t('All shortcuts')}</Button><Button icon="refresh" onClick={() => { setErr(''); void save({ shortcuts: {} }) }}>{t('Restore defaults')}</Button></div>
+    {GROUPS.map((g) => { const list = Object.entries(COMMANDS).filter(([id, c]) => c.group === g && `${t(c.label)} ${settings.shortcuts[id] ?? ''}`.toLowerCase().includes(low)); return list.length > 0 && <div key={g} role="group" aria-label={t(g)}><h3 className="set-h3">{t(g)}</h3>
+      <ul className="rows">{list.map(([id, c]) => <li key={id}><Icon name={c.icon} size={17} /><span className="grow"><b>{t(c.label)}</b></span><button type="button" className={cx('keycap', rec === id && 'rec')} aria-label={t('{name}: {keys}. Change', { name: t(c.label), keys: settings.shortcuts[id] || t('none') })} onClick={() => { setErr(''); setRec(id) }} onBlur={() => setRec(null)}
+        onKeyDown={(e) => { if (rec !== id) return; if (e.key === 'Tab') return; e.preventDefault(); e.stopPropagation(); if (e.key === 'Escape') return setRec(null); if (e.key === 'Backspace') return set(id, ''); const k = shortcutFrom(e.nativeEvent); if (k) set(id, k) }}>{rec === id ? t('Press keys...') : settings.shortcuts[id] || t('None')}</button></li>)}</ul></div> })}</>
 }
 
 function About() {
@@ -226,10 +302,10 @@ function About() {
   const link = (path: string) => () => void call('link_open', { url: repo + path }).catch(useApp.getState().fail)
   return <div className="about"><Emblem size={96} /><div className="wordmark">NEXUS</div><div className="tagline">DIGITAL COMMAND CENTER</div><p>{t('Version {v}', { v: version })}</p>
     <div className="bar-row wrap"><Button icon="external" onClick={link('')}>GitHub</Button><Button icon="book" onClick={link('#readme')}>{t('Documentation')}</Button><Button icon="alert" onClick={link('/issues/new/choose')}>{t('Report an issue')}</Button><Button icon="document" onClick={() => open({ kind: 'licenses' })}>{t('Third-party notices')}</Button></div>
-    <p className="hint">{t('Built with Tauri, Rust, React and SQLite. Typefaces: DINish, Iosevka and JetBrains Mono (SIL Open Font License). Land data: Natural Earth.')}</p></div>
+    <p className="hint">{t('Built with Tauri, Rust, React and SQLite. Typefaces: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible and OpenDyslexic (SIL Open Font License). Land data: Natural Earth. Weather: Open-Meteo.')}</p></div>
 }
 
-const TABS: [string, string, string, () => ReactNode][] = [['general', 'sliders', 'General', General], ['providers', 'key', 'AI Providers', Providers], ['local', 'cpu', 'Local Models', Local], ['appearance', 'palette', 'Appearance', Appearance], ['voice', 'mic', 'Voice', Voice], ['privacy', 'shield', 'Privacy and Security', Privacy], ['monitor', 'pulse', 'System Monitor', Monitoring], ['shortcuts', 'keyboard', 'Keyboard Shortcuts', Shortcuts], ['updates', 'download', 'Updates', () => <><H>{t('Updates')}</H><UpdatesView /></>], ['about', 'info', 'About', About]]
+const TABS: [string, string, string, () => ReactNode][] = [['general', 'sliders', 'General', General], ['providers', 'key', 'AI Providers', Providers], ['local', 'cpu', 'Local Models', Local], ['appearance', 'palette', 'Appearance', Appearance], ['accessibility', 'person', 'Accessibility', Accessibility], ['voice', 'mic', 'Voice', Voice], ['privacy', 'shield', 'Privacy and Security', Privacy], ['monitor', 'pulse', 'System Monitor', Monitoring], ['shortcuts', 'keyboard', 'Keyboard Shortcuts', Shortcuts], ['updates', 'download', 'Updates', () => <><H>{t('Updates')}</H><UpdatesView /></>], ['about', 'info', 'About', About]]
 export function Settings() {
   const { settingsTab, set } = useApp()
   const cur = TABS.find((x) => x[0] === settingsTab) ?? TABS[0]

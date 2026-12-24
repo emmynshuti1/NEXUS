@@ -3,7 +3,11 @@ import { autoZoom } from '../../src/App'
 import { bytes, clock, dayLabel, duration, modelLabel, rate, setHour12, size, temp, tokens } from '../../src/lib/format'
 import { bubbleFrame, panelFrame } from '../../src/lib/frames'
 import { shortcutFrom, sameShortcut } from '../../src/lib/shortcuts'
-import { resample, speakable, wake } from '../../src/lib/voice'
+import { detector, guessLanguage, pieces, resample, speakable, wake } from '../../src/lib/voice'
+import { COMMANDS, followUps, listItems } from '../../src/lib/commands'
+import { follows, look, shift, tint } from '../../src/lib/theme'
+// @ts-expect-error a build script without types
+import { transformCss } from '../../scripts/theme-plugin.mjs'
 import { timeTicks } from '../../src/components/charts'
 import { applyChat } from '../../src/store/app'
 import type { Message } from '../../src/lib/types'
@@ -61,6 +65,50 @@ describe('voice', () => {
   it('reads prose, not markup', () => {
     expect(speakable('## Title\n**bold** `x` [link](http://a.b)\n```js\ncode()\n```')).toBe('Title bold x link Code is shown on screen.')
   })
+})
+describe('speech output', () => {
+  it('cuts long texts at sentences, the first piece short', () => {
+    const p = pieces('One sentence here. '.repeat(120))
+    expect(p[0].length).toBeLessThanOrEqual(220)
+    expect(Math.max(...p.map((x) => x.length))).toBeLessThanOrEqual(900)
+    expect(p.join(' ')).toBe('One sentence here. '.repeat(120).trim())
+    expect(pieces('')).toEqual([])
+    expect(pieces('x'.repeat(2000)).join('')).toHaveLength(2000)
+  })
+  it('leaves tables and addresses out', () => { expect(speakable('| a | b |\n|---|---|\n| 1 | 2 |\nsee https://a.b/c now')).toBe('a b 1 2 see now') })
+  it('guesses the language for the offline voice', () => {
+    expect([guessLanguage('Le chat est dans la maison et il dort', 'en'), guessLanguage('The cat is in the house', 'fr'), guessLanguage('こんにちは', 'en'), guessLanguage('مرحبا', 'en'), guessLanguage('OK', 'fr')]).toEqual(['fr', 'en', 'ja', 'ar', 'fr'])
+  })
+  it('separates speech from a noisy room', () => {
+    const quiet = detector(), fan = detector()
+    for (let i = 0; i < 4000; i++) { quiet(0.002); fan(0.02) }
+    expect([quiet(0.03), quiet(0.004), fan(0.021), fan(0.12)]).toEqual([true, false, false, true])
+  })
+})
+describe('themes', () => {
+  it('returns the design itself for the original look', () => {
+    const k = look('dark', 'blue', 0, true)
+    expect([k.hue, k.lb, k.lk, k.light, shift('#1f5f98', k)]).toEqual([0, 0, 1, false, '#1f5f98'])
+  })
+  it('moves only the blues', () => { expect([follows('#1f5f98'), follows('#35eba6'), follows('#ff6b81'), follows('#1E9DFF'), follows('#ffffff')]).toEqual([true, false, false, false, false]) })
+  it('follows Windows', () => { expect([look('system', 'blue', 0, true).light, look('system', 'blue', 0, false).light]).toEqual([false, true]) })
+  it('changes colours but not references', () => {
+    const css = transformCss('a{color:#abc;fill:url(#abc);background:linear-gradient(#0f3357,#0f335788)}#root{top:0}')
+    expect(css).toContain(`color:${tint('#aabbcc')}`)
+    expect(css).toContain('url(#abc)')
+    expect(css.match(/oklch/g)).toHaveLength(3)
+    expect(css).toContain('#root{top:0}')
+  })
+})
+describe('commands', () => {
+  it('finds list items for tasks', () => { expect(listItems('Plan:\n- [x] **Buy** milk\n2. Call `Ann`\ntext')).toEqual(['Buy milk', 'Call Ann']) })
+  it('suggests what fits the reply', () => {
+    const f = (content: string) => followUps({ content } as Message).map((x) => x.label)
+    expect(f('```js\n1\n```')).toContain('Explain the code')
+    expect(f('- a\n- b\n- c')).toContain('Turn into tasks')
+    expect(f('x'.repeat(900))).toContain('Make it shorter')
+  })
+  it('knows every command by a unique name', () => { const l = Object.values(COMMANDS).map((c) => c.label); expect(new Set(l).size).toBe(l.length) })
 })
 describe('charts and frames', () => {
   it('puts ticks on round times', () => {

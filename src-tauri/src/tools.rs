@@ -36,7 +36,7 @@ pub enum Risk {
     Read,
     /// Reads the user's own files. Asks when the answer would travel to an online provider.
     Private,
-    /// Creates something inside NEXUS.
+    /// Stays inside NEXUS or is undone in a moment, such as the volume.
     Create,
     /// Acts outside NEXUS.
     Act,
@@ -49,47 +49,50 @@ pub struct Def {
     pub title: &'static str,
     pub description: &'static str,
     pub risk: Risk,
-    props: &'static str,
-    required: &'static [&'static str],
+    pub group: &'static str,
+    /// Further words, in English and French, by which a request for this action is recognised.
+    pub words: &'static str,
+    pub props: &'static str,
+    pub required: &'static [&'static str],
 }
 
-pub const TOOLS: &[Def] = &[
-    Def { name: "get_system_status", title: "Read system status", risk: Risk::Read, required: &[], props: "{}",
+const TOOLS: &[Def] = &[
+    Def { name: "get_system_status", title: "Read system status", risk: Risk::Read, group: "computer", words: "cpu memory ram battery status slow temperature uptime état", required: &[], props: "{}",
         description: "Current CPU, memory, disk, battery, network and uptime readings of this computer. Use it for any question about how the computer is doing." },
-    Def { name: "list_processes", title: "List running programs", risk: Risk::Read, required: &[], props: "{}",
+    Def { name: "list_processes", title: "List running programs", risk: Risk::Read, group: "computer", words: "running programs processes memory cpu using processus", required: &[], props: "{}",
         description: "Running programs with their CPU and memory use, largest memory first." },
-    Def { name: "open_application", title: "Open an application", risk: Risk::Act, required: &["name"],
+    Def { name: "open_application", title: "Open an application", risk: Risk::Act, group: "programs", words: "open launch start run app program ouvrir lancer", required: &["name"],
         props: r#"{"name":{"type":"string","description":"Application name as shown in the Start menu, for example Notepad"}}"#,
         description: "Opens an installed application from the Start menu." },
-    Def { name: "open_url", title: "Open a web page", risk: Risk::Act, required: &["url"],
+    Def { name: "open_url", title: "Open a web page", risk: Risk::Act, group: "web", words: "open website link url http site ouvrir", required: &["url"],
         props: r#"{"url":{"type":"string","description":"Full http or https address"}}"#, description: "Opens a web page in the default browser." },
-    Def { name: "open_calendar", title: "Open the calendar", risk: Risk::Create, required: &[], props: "{}", description: "Shows the NEXUS calendar with tasks and reminders." },
-    Def { name: "find_files", title: "Find files", risk: Risk::Private, required: &["query"],
+    Def { name: "open_calendar", title: "Open the calendar", risk: Risk::Create, group: "tasks", words: "calendar agenda calendrier", required: &[], props: "{}", description: "Shows the NEXUS calendar with tasks and reminders." },
+    Def { name: "find_files", title: "Find files", risk: Risk::Private, group: "files", words: "find file where fichier trouver", required: &["query"],
         props: r#"{"query":{"type":"string","description":"Part of a file name"}}"#, description: "Finds files by name inside the folders the user has authorised." },
-    Def { name: "search_documents", title: "Search documents", risk: Risk::Private, required: &["query"],
+    Def { name: "search_documents", title: "Search documents", risk: Risk::Private, group: "files", words: "document search inside pdf word chercher", required: &["query"],
         props: r#"{"query":{"type":"string","description":"Words to look for"}}"#, description: "Searches the text of documents in the folders the user has authorised. Returns matching excerpts." },
-    Def { name: "read_file", title: "Read a file", risk: Risk::Private, required: &["path"],
+    Def { name: "read_file", title: "Read a file", risk: Risk::Private, group: "files", words: "read file document summarise lire", required: &["path"],
         props: r#"{"path":{"type":"string","description":"Full path, as returned by find_files or search_documents"}}"#,
         description: "Reads a text, code, PDF or Word file inside an authorised folder." },
-    Def { name: "open_file", title: "Open a file", risk: Risk::Act, required: &["path"],
+    Def { name: "open_file", title: "Open a file", risk: Risk::Act, group: "files", words: "open file document ouvrir", required: &["path"],
         props: r#"{"path":{"type":"string","description":"Full path inside an authorised folder"}}"#, description: "Opens a file in its default application. Programs and scripts are refused." },
-    Def { name: "create_note", title: "Create a note", risk: Risk::Create, required: &["title"],
+    Def { name: "create_note", title: "Create a note", risk: Risk::Create, group: "notes", words: "note write down save noter", required: &["title"],
         props: r#"{"title":{"type":"string"},"body":{"type":"string"}}"#, description: "Saves a note in NEXUS." },
-    Def { name: "create_task", title: "Create a task", risk: Risk::Create, required: &["title"],
+    Def { name: "create_task", title: "Create a task", risk: Risk::Create, group: "tasks", words: "task todo add plan tâche", required: &["title"],
         props: r#"{"title":{"type":"string"},"detail":{"type":"string"},"due":{"type":"string","description":"Optional local date and time, YYYY-MM-DDTHH:MM"}}"#,
         description: "Adds a task to the mission timeline." },
-    Def { name: "list_tasks", title: "List tasks", risk: Risk::Read, required: &[], props: "{}", description: "Lists the user's tasks with their ids and status." },
-    Def { name: "complete_task", title: "Complete a task", risk: Risk::Create, required: &["id"],
+    Def { name: "list_tasks", title: "List tasks", risk: Risk::Read, group: "tasks", words: "tasks todo list tâches", required: &[], props: "{}", description: "Lists the user's tasks with their ids and status." },
+    Def { name: "complete_task", title: "Complete a task", risk: Risk::Create, group: "tasks", words: "task done finished complete terminée", required: &["id"],
         props: r#"{"id":{"type":"integer","description":"Task id from list_tasks"}}"#, description: "Marks a task as completed." },
-    Def { name: "create_reminder", title: "Create a reminder", risk: Risk::Create, required: &["text", "when"],
+    Def { name: "create_reminder", title: "Create a reminder", risk: Risk::Create, group: "tasks", words: "remind reminder tomorrow later rappelle rappel", required: &["text", "when"],
         props: r#"{"text":{"type":"string"},"when":{"type":"string","description":"Local date and time, YYYY-MM-DDTHH:MM"},"repeat":{"type":"string","enum":["none","daily","weekly"]}}"#,
         description: "Creates a reminder that shows a Windows notification at the given time." },
-    Def { name: "write_document", title: "Write a document", risk: Risk::Act, required: &["name", "content"],
+    Def { name: "write_document", title: "Write a document", risk: Risk::Act, group: "files", words: "write document file report save letter csv rédiger", required: &["name", "content"],
         props: r#"{"name":{"type":"string","description":"File name ending in .md, .txt, .html or .csv"},"content":{"type":"string"}}"#,
         description: "Creates a new document in the NEXUS folder inside Documents. Existing files are never overwritten." },
-    Def { name: "run_workflow", title: "Run a workflow", risk: Risk::Act, required: &["name"],
+    Def { name: "run_workflow", title: "Run a workflow", risk: Risk::Act, group: "nexus", words: "workflow run automation routine", required: &["name"],
         props: r#"{"name":{"type":"string"}}"#, description: "Runs one of the user's saved workflows by name." },
-    Def { name: "delete_file", title: "Delete a file", risk: Risk::Danger, required: &["path"],
+    Def { name: "delete_file", title: "Delete a file", risk: Risk::Danger, group: "files", words: "delete remove file supprimer", required: &["path"],
         props: r#"{"path":{"type":"string","description":"Full path inside an authorised folder"}}"#, description: "Moves a file to the Recycle Bin." },
 ];
 
@@ -97,7 +100,10 @@ pub fn schema(d: &Def) -> Value {
     json!({"type":"object","properties": serde_json::from_str::<Value>(d.props).unwrap_or_default(), "required": d.required, "additionalProperties": false})
 }
 pub fn def(name: &str) -> Option<&'static Def> {
-    TOOLS.iter().find(|d| d.name == name)
+    all().find(|d| d.name == name)
+}
+pub fn all() -> impl Iterator<Item = &'static Def> {
+    TOOLS.iter().chain(crate::actions::MORE)
 }
 
 #[derive(Debug, Clone, Copy, PartialEq)]
@@ -120,19 +126,45 @@ pub fn permission(d: &Def, chosen: Option<&str>, cloud: bool) -> Permission {
     if d.risk == Risk::Private && cloud && chosen != Some("allow") { Permission::Ask } else { p }
 }
 
-/// Tools offered to the model. Denied tools are not even mentioned to it.
-pub fn offered(st: &AppState) -> Vec<ToolSpec> {
+/// Actions a small model is always told about.
+const CORE: &[&str] = &["get_system_status", "open_application", "create_task", "create_reminder", "create_note", "calculate"];
+const LOCAL_MAX: usize = 16;
+
+/// How well an action fits what the user wrote. Whole words count, and so do their beginnings.
+fn relevance(d: &Def, topic: &[String]) -> usize {
+    let own: Vec<String> = split(&format!("{} {} {}", d.name.replace('_', " "), d.title, d.words));
+    topic.iter().map(|t| if own.contains(t) { 3 } else { usize::from(t.len() >= 5 && own.iter().any(|o| o.len() >= 4 && (o.starts_with(t.as_str()) || t.starts_with(o.as_str())))) }).sum()
+}
+fn split(s: &str) -> Vec<String> {
+    const COMMON: &[&str] = &["the", "and", "for", "you", "can", "with", "this", "that", "what", "how", "please", "are", "from", "une", "des", "les", "est", "que", "pour"];
+    let mut v: Vec<String> = s.to_lowercase().split(|c: char| !c.is_alphanumeric()).filter(|w| w.chars().count() > 1 && !COMMON.contains(w)).map(str::to_string).collect();
+    v.sort();
+    v.dedup();
+    v
+}
+
+/// Tools offered to the model. Denied tools are not even mentioned to it. A local model gets only those that fit the
+/// topic, because describing all of them would fill its context and slow every reply.
+pub fn offered(st: &AppState, topic: Option<&str>) -> Vec<ToolSpec> {
     let c = st.cfg();
     if !c.tools_enabled {
         return vec![];
     }
     let has_folders = knowledge::folders(st).is_ok_and(|f| !f.is_empty());
-    TOOLS
-        .iter()
-        .filter(|d| permission(d, c.tool_permissions.get(d.name).map(String::as_str), false) != Permission::Deny)
-        .filter(|d| has_folders || !(d.risk == Risk::Private || matches!(d.name, "open_file" | "delete_file")))
-        .map(|d| ToolSpec { name: d.name, description: d.description, schema: schema(d) })
-        .collect()
+    let usable = |d: &&Def| {
+        permission(d, c.tool_permissions.get(d.name).map(String::as_str), false) != Permission::Deny
+            && (has_folders || d.group != "files" || matches!(d.name, "write_document" | "open_folder"))
+            && !(c.local_only && matches!(d.name, "read_web_page" | "get_weather"))
+    };
+    let mut list: Vec<&Def> = all().filter(usable).collect();
+    if let Some(t) = topic {
+        let words = split(t);
+        let mut rank: Vec<(usize, &Def)> = list.into_iter().map(|d| (relevance(d, &words) * 10 + usize::from(CORE.contains(&d.name)) * 5, d)).filter(|x| x.0 > 0).collect();
+        rank.sort_by_key(|x| std::cmp::Reverse(x.0));
+        rank.truncate(LOCAL_MAX);
+        list = rank.into_iter().map(|x| x.1).collect();
+    }
+    list.into_iter().map(|d| ToolSpec { name: d.name, description: d.description, schema: schema(d) }).collect()
 }
 
 pub fn validate(d: &Def, args: &Value) -> Result<()> {
@@ -149,6 +181,8 @@ pub fn validate(d: &Def, args: &Value) -> Result<()> {
             || match p["type"].as_str() {
                 Some("string") => v.as_str().is_some_and(|s| s.len() <= 500_000 && !s.contains('\0')),
                 Some("integer") => v.is_i64(),
+                Some("number") => v.is_number(),
+                Some("boolean") => v.is_boolean(),
                 _ => false,
             };
         if !ok {
@@ -176,7 +210,12 @@ pub fn preview(name: &str, a: &Value) -> String {
         "create_reminder" => format!("{} at {}", s("text"), s("when").replace('T', " ")),
         "write_document" => format!("Documents\\NEXUS\\{}\n\n{}", s("name"), activity::clip(&s("content"), 600)),
         "run_workflow" => s("name"),
-        _ => String::new(),
+        "copy_file" | "move_file" => format!("{}\n→ {}", s("path"), s("folder")),
+        "rename_file" => format!("{}\n→ {}", s("path"), s("name")),
+        "create_folder" => format!("{}\\{}", s("parent"), s("name")),
+        "compose_email" => format!("{}\n{}\n\n{}", s("to"), s("subject"), activity::clip(&s("body"), 600)),
+        // Everything else is shown as it was asked for, so nothing runs without the user seeing its values.
+        _ => a.as_object().map(|o| o.iter().map(|(k, v)| match v { Value::String(t) => activity::clip(t, 400), v => format!("{k}: {v}") }).collect::<Vec<_>>().join("\n")).unwrap_or_default(),
     }
 }
 
@@ -236,7 +275,7 @@ pub fn open_url(app: &AppHandle, u: &str) -> Result<String> {
     Ok(format!("Opened {p}"))
 }
 
-fn shell_open(target: &str) -> Result<()> {
+pub fn shell_open(target: &str) -> Result<()> {
     let r = unsafe { ShellExecuteW(None, PCWSTR::null(), &HSTRING::from(target), PCWSTR::null(), PCWSTR::null(), SW_SHOWNORMAL) };
     if r.0 as usize > 32 { Ok(()) } else { Err(Error::Other("Windows could not open that item.".into())) }
 }
@@ -464,7 +503,7 @@ pub async fn execute(app: &AppHandle, name: &str, a: &Value) -> Result<String> {
             recycle(&p)?;
             format!("Moved {} to the Recycle Bin.", p.display())
         }
-        _ => return Err(Error::invalid(format!("Unknown tool: {name}."))),
+        _ => return crate::actions::run(app, name, a).await,
     })
 }
 
@@ -473,12 +512,30 @@ mod tests {
     use super::*;
     #[test]
     fn every_tool_is_well_formed() {
-        for d in TOOLS {
+        let mut names = std::collections::HashSet::new();
+        for d in all() {
+            assert!(names.insert(d.name) && !d.group.is_empty(), "{}", d.name);
+            serde_json::from_str::<Value>(d.props).unwrap_or_else(|e| panic!("{}: {e}", d.name));
             let s = schema(d);
             for r in d.required {
                 assert!(s["properties"][r].is_object(), "{} {r}", d.name);
             }
         }
+    }
+    #[test]
+    fn local_models_hear_only_of_what_fits() {
+        let d = tempfile::tempdir().unwrap();
+        let st = AppState::new(crate::db::Db::open(&d.path().join("t.db")).unwrap().0, d.path().into());
+        let names = |t: &str| offered(&st, Some(t)).into_iter().map(|t| t.name).collect::<Vec<_>>();
+        for (ask, want) in [("Make it a bit louder please, the sound is low", "set_volume"), ("What's the weather in Lisbon?", "get_weather"), ("convert 10 km to miles", "convert_units"), ("Mets le thème clair", "change_appearance"), ("turn on bluetooth", "open_windows_settings")] {
+            let n = names(ask);
+            assert!(n.contains(&want) && n.len() <= LOCAL_MAX, "{ask}: {n:?}");
+        }
+        assert_eq!(names("hello").len(), CORE.len());
+        assert!(offered(&st, None).len() > 50);
+        assert!(!offered(&st, None).iter().any(|t| t.name == "move_file"), "file actions need an authorised folder");
+        st.settings.write().unwrap().local_only = true;
+        assert!(!offered(&st, None).iter().any(|t| t.name == "read_web_page"));
     }
     #[test]
     fn permissions() {

@@ -19,6 +19,8 @@
 | ![Assistant](docs/images/assistant.png) | ![System](docs/images/system.png) |
 | **Activity** | **Local models** |
 | ![Activity](docs/images/activity.png) | ![Local models](docs/images/local-models.png) |
+| **Light theme** | **Daily briefing, midnight theme** |
+| ![Light theme](docs/images/light.png) | ![Daily briefing](docs/images/briefing.png) |
 
 <sub>Screenshots of the application with demonstration data.</sub>
 
@@ -28,15 +30,19 @@
 
 **Runs AI on your own computer.** NEXUS finds models you already have in Ollama, LM Studio, llama.cpp or vLLM. If you have none, it looks at your memory and graphics card, recommends models that fit, installs the one you pick, and asks it a test question before you start.
 
-**Acts, with permission.** Models can request 17 actions: read system status, open an application, find and read files in folders you allowed, create notes, tasks and reminders, write a document, run your workflows. They get no shell. Anything outside NEXUS asks you first.
+**Acts, with permission.** Models can request 78 actions in 12 groups: open and switch programs, change sound and brightness, find, move and read files in folders you allowed, read a web page, get the weather, draft an email, set timers, reminders and tasks, calculate, and more. They get no shell. Anything with consequences asks you first, and you decide per action or per group.
 
 **Watches your system.** Processor, memory, storage, battery, graphics load, network and temperature where the computer offers it, with history, alerts and process and disk views. A sensor that does not exist is shown as unavailable, never guessed.
 
-**Listens and speaks offline.** Whisper turns speech into text on your computer. Windows voices read replies aloud.
+**Listens and speaks.** Use the voice of a provider you have connected, such as Google Gemini, OpenAI or a compatible service, in more than a hundred languages. Or stay offline with Whisper and the voices of Windows. *Talk with NEXUS* is a spoken conversation without touching the keyboard.
 
-**Keeps you organised.** Mission timeline, calendar, reminders with Windows notifications, notes, saved prompts, workflows, and search inside your documents.
+**Looks and reads the way you need.** Dark, midnight and light themes, six accents or your own, your name and picture, zoom from 50 to 300%, fonts that are easier to read, colour vision palettes and more.
 
-**Stays out of the way.** Quick assistant with <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> from any application, system tray, command palette. English and French.
+**Keeps you organised.** Daily briefing, focus sessions, mission timeline, calendar, reminders with Windows notifications, notes, saved prompts, workflows, and search inside your documents.
+
+**Is one key away.** <kbd>Alt</kbd>+<kbd>N</kbd> opens NEXUS and <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> opens the quick assistant from any application, even while NEXUS is closed. English and French.
+
+**Keeps itself up to date.** New versions are downloaded, checked and installed when NEXUS closes, or only when you say so.
 
 ## Install
 
@@ -66,6 +72,18 @@ Model lists always come from the provider, so new models appear without an updat
 
 *Settings, Local Models* shows what your computer can run, with download size, memory, licence, abilities and an estimated speed. Downloads show progress and time left, can be cancelled, and continue where they stopped. Once a model is installed, NEXUS works without an internet connection.
 
+### Voice
+
+| Provider | Listens | Speaks |
+|---|---|---|
+| Google Gemini | yes | yes, 30 voices |
+| OpenAI | yes | yes, 10 voices |
+| OpenAI-compatible, such as Groq or a local server | if it offers a model | if it offers a model |
+| Anthropic Claude | no such service | no such service |
+| This computer | Whisper | voices of Windows |
+
+*Automatic* uses your online provider only while your model is online too. With a local model, your voice stays on this computer. A Claude conversation can be spoken with another provider or offline.
+
 ## Privacy
 
 No account, no telemetry. Conversations, notes and history stay in a database on your computer. An online provider receives data only in conversations that use it. *Local-only mode* blocks every online AI service in the core of the application. Details in [Privacy](PRIVACY.md) and [Security](SECURITY.md).
@@ -74,19 +92,23 @@ No account, no telemetry. Conversations, notes and history stay in a database on
 
 | Keys | Action |
 |---|---|
+| <kbd>Alt</kbd>+<kbd>N</kbd> | Open NEXUS, from any application |
+| <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> | Quick assistant, from any application |
 | <kbd>Ctrl</kbd>+<kbd>K</kbd> | Search everything, run commands |
 | <kbd>Ctrl</kbd>+<kbd>N</kbd> | New conversation |
 | <kbd>Ctrl</kbd>+<kbd>L</kbd> | Clear the chat |
 | <kbd>Ctrl</kbd>+<kbd>1</kbd> to <kbd>4</kbd> | Dashboard, Assistant, System, Activity |
 | <kbd>Ctrl</kbd>+<kbd>,</kbd> | Settings |
 | <kbd>Ctrl</kbd>+<kbd>M</kbd> | Speak |
-| <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> | Quick assistant, from any application |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> | Talk with NEXUS |
+| <kbd>Ctrl</kbd>+wheel, <kbd>Ctrl</kbd>+<kbd>+</kbd>, <kbd>Ctrl</kbd>+<kbd>-</kbd>, <kbd>Ctrl</kbd>+<kbd>0</kbd> | Zoom |
+| <kbd>Ctrl</kbd>+<kbd>/</kbd> | All 38 shortcuts |
 
-All of them can be changed. Typing `/help` lists commands that work without a model.
+All of them can be changed. Typing `/` in the message field shows commands and your saved prompts.
 
 ## Accessibility
 
-Full keyboard operation, screen reader names and live regions, visible focus, text and interface scaling, high contrast, adjustable glow and reduced motion. Automated checks against WCAG 2.2 AA rules run on every change.
+Full keyboard operation, screen reader names and announcements, visible focus, text size and zoom, two easy-to-read typefaces, line spacing, high contrast, palettes for colour vision, larger buttons, plain surfaces, visual alerts and reduced motion. Automated checks against WCAG 2.2 AA rules run on every change.
 
 ## Build from source
 
@@ -108,7 +130,6 @@ npx tauri dev
 ## Roadmap
 
 - Code-signed releases
-- Hands-free back-and-forth conversation
 - Calendar import (ICS)
 - Optional plugins for additional actions
 - More interface languages
@@ -119,4 +140,4 @@ No open-source licence has been granted for this repository yet, so the usual co
 
 ## Acknowledgements
 
-[Tauri](https://tauri.app), [React](https://react.dev), [SQLite](https://sqlite.org), [Ollama](https://ollama.com), [whisper.cpp](https://github.com/ggml-org/whisper.cpp), [DINish](https://github.com/playbeing/dinish), [Iosevka](https://typeof.net/Iosevka/), [JetBrains Mono](https://www.jetbrains.com/lp/mono/), [Natural Earth](https://www.naturalearthdata.com), and every project in the notices.
+[Tauri](https://tauri.app), [React](https://react.dev), [SQLite](https://sqlite.org), [Ollama](https://ollama.com), [whisper.cpp](https://github.com/ggml-org/whisper.cpp), [DINish](https://github.com/playbeing/dinish), [Iosevka](https://typeof.net/Iosevka/), [JetBrains Mono](https://www.jetbrains.com/lp/mono/), [Atkinson Hyperlegible](https://www.brailleinstitute.org/freefont/), [OpenDyslexic](https://opendyslexic.org), [Natural Earth](https://www.naturalearthdata.com), [Open-Meteo](https://open-meteo.com), and every project in the notices.

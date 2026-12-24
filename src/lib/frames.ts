@@ -1,3 +1,5 @@
+import { shift, type Look } from './theme'
+
 /** Panel borders are nine-slice SVG images built here, so every panel shares one geometry and costs no layout work. */
 export interface FrameStyle { corner: string; edge: string; edgeMid: string; inner: string; glow: number; ticks: 'none' | 'right' | 'both' }
 
@@ -26,23 +28,25 @@ export function panelFrame(s: FrameStyle, c = 6.5): string {
   )
 }
 
+const PLAIN: Look = { hue: 0, lb: 0, lk: 1 }
+
 /** Assistant bubble: a tail towards the avatar, a rounded top right corner and a hatched bottom right corner. */
-export function bubbleFrame(glow: number, hc: boolean): string {
+export function bubbleFrame(glow: number, hc: boolean, k: Look = PLAIN): string {
   const S = 60, n = S * 3, T = 14
-  const c = hc ? '#8fdcff' : '#2c9be0', e = hc ? '#6fc4f5' : '#1b6fae'
+  const c = shift(hc ? '#8fdcff' : '#2c9be0', k), e = shift(hc ? '#6fc4f5' : '#1b6fae', k)
   const x0 = 0.7, x1 = n - 0.7, y0 = 0.7, y1 = n - 0.7
   const d = `M${x0 - T} ${y0}H${x1 - 9}Q${x1} ${y0} ${x1} ${y0 + 10}V${y1 - 15}L${x1 - 13} ${y1}H${x0 + 8}L${x0} ${y1 - 8}V${y0 + 17}Z`
   return uri(
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${-T - 4} -8 ${n + T + 12} ${n + 16}" width="${n + T + 12}" height="${n + 16}"><defs><filter id="f" filterUnits="userSpaceOnUse" x="-20" y="-8" width="${n + 28}" height="${n + 16}"><feGaussianBlur stdDeviation="2.8"/></filter></defs><g fill="none"><path d="${d}" stroke="${c}" stroke-width="3" opacity="${(0.4 * glow).toFixed(3)}" filter="url(#f)"/><path d="${d}" stroke="${e}" stroke-width="1.3"/><path d="M${x1 - 40} ${y0}H${x1 - 9}Q${x1} ${y0} ${x1} ${y0 + 10}V44M${x1} ${y1 - 34}V${y1 - 15}L${x1 - 13} ${y1}H${x1 - 52}M${x0} 44V${y0 + 17}L${x0 - T} ${y0}H30" stroke="${c}" stroke-width="1.5"/><path d="M${x1 - 29} ${y1}L${x1} ${y1 - 33}M${x1 - 31} 9L${x1 - 14} 25" stroke="${c}" stroke-width="1" opacity=".6"/><path d="M${x1 - 14} ${y1 - 9}l7 -8" stroke="${c}" stroke-width="1.6"/></g></svg>`,
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${-T - 4} -8 ${n + T + 12} ${n + 16}" width="${n + T + 12}" height="${n + 16}"><defs><filter id="f" filterUnits="userSpaceOnUse" x="-20" y="-8" width="${n + 28}" height="${n + 16}"><feGaussianBlur stdDeviation="2.8"/></filter></defs><g fill="none"><path d="${d}" stroke="${c}" stroke-width="3" opacity="${(0.4 * glow).toFixed(3)}" filter="url(#f)"/><path d="${d}" stroke="${e}" stroke-width="1.3"/><path d="M${x1 - 40} ${y0}H${x1 - 9}Q${x1} ${y0} ${x1} ${y0 + 10}V44M${x1} ${y1 - 34}V${y1 - 15}L${x1 - 13} ${y1}H${x1 - 52}M${x0} 44V${y0 + 17}L${x0 - T} ${y0}H30" stroke="${c}" stroke-width="1.5"/><path d="M${x1 - 29} ${y1}L${x1} ${y1 - 33}" stroke="${c}" stroke-width="1" opacity=".6"/><path d="M${x1 - 14} ${y1 - 9}l7 -8" stroke="${c}" stroke-width="1.6"/></g></svg>`,
   )
 }
 
-export function applyFrames(glow: number, highContrast: boolean) {
+export function applyFrames(glow: number, highContrast: boolean, k: Look = PLAIN) {
   const r = document.documentElement.style
-  const hc = (a: string, b: string) => (highContrast ? b : a)
+  const hc = (a: string, b: string) => shift(highContrast ? b : a, k)
   const set = (name: string, s: Omit<FrameStyle, 'glow'>) => r.setProperty(name, panelFrame({ ...s, glow }))
-  set('--frame-dash', { corner: hc('#3b86c6', '#a5e3ff'), edge: hc('#1d5288', '#7cc8f2'), edgeMid: hc('#1a4676', '#7cc8f2'), inner: '#1b4a78', ticks: 'right' })
-  set('--frame-main', { corner: hc('#439fdd', '#a5e3ff'), edge: hc('#1f66a4', '#7cc8f2'), edgeMid: hc('#1a5088', '#7cc8f2'), inner: '#1b568c', ticks: 'both' })
-  set('--frame-cyan', { corner: hc('#36d6f2', '#b0f4ff'), edge: hc('#1f9ccc', '#7cdcf2'), edgeMid: hc('#1868a4', '#7cdcf2'), inner: '#1d5f9c', ticks: 'both' })
-  r.setProperty('--frame-bubble', bubbleFrame(glow, highContrast))
+  set('--frame-dash', { corner: hc('#3b86c6', '#a5e3ff'), edge: hc('#1d5288', '#7cc8f2'), edgeMid: hc('#1a4676', '#7cc8f2'), inner: hc('#1b4a78', '#1b4a78'), ticks: 'right' })
+  set('--frame-main', { corner: hc('#439fdd', '#a5e3ff'), edge: hc('#1f66a4', '#7cc8f2'), edgeMid: hc('#1a5088', '#7cc8f2'), inner: hc('#1b568c', '#1b568c'), ticks: 'both' })
+  set('--frame-cyan', { corner: hc('#36d6f2', '#b0f4ff'), edge: hc('#1f9ccc', '#7cdcf2'), edgeMid: hc('#1868a4', '#7cdcf2'), inner: hc('#1d5f9c', '#1d5f9c'), ticks: 'both' })
+  r.setProperty('--frame-bubble', bubbleFrame(glow, highContrast, k))
 }

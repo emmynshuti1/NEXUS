@@ -1,23 +1,30 @@
+mod actions;
 mod activity;
 mod automation;
+mod calc;
 mod chat;
 mod conversations;
 mod credentials;
+mod daily;
 mod db;
+mod desktop;
 mod documents;
 mod download;
 mod error;
 mod hardware;
+mod hotkeys;
 mod knowledge;
 mod local;
 mod logging;
 mod monitor;
 mod providers;
 mod settings;
+mod speech;
 mod state;
 mod tools;
 mod updates;
 mod voice;
+mod web;
 
 use error::{Error, Result};
 use serde::Serialize;
@@ -44,7 +51,9 @@ type R<T> = std::result::Result<T, Error>;
 
 pub fn notify(app: &AppHandle, title: &str, body: &str) {
     use tauri_plugin_notification::NotificationExt;
-    if !app.state::<AppState>().cfg().notifications {
+    let st = app.state::<AppState>();
+    // During a focus session only reminders come through.
+    if !st.cfg().notifications || (st.focus_until.load(Ordering::Relaxed) > db::now() && title != "Reminder") {
         return;
     }
     if let Err(e) = app.notification().builder().title(title).body(activity::clip(body, 200)).show() {
@@ -59,8 +68,12 @@ pub fn apply_settings(app: &AppHandle, new: Settings) -> Result<Settings> {
     if new.autostart != old.autostart || new.start_minimized != old.start_minimized {
         set_autostart(new.autostart, new.start_minimized)?;
     }
-    if new.shortcuts.get("quickAssistant") != old.shortcuts.get("quickAssistant") {
-        register_shortcut(app, new.shortcuts.get("quickAssistant").map(String::as_str).unwrap_or(""))?;
+    if global_keys(&new) != global_keys(&old) {
+        if let Err(e) = apply_global_keys(&new) {
+            // The earlier shortcuts keep working.
+            let _ = apply_global_keys(&old);
+            return Err(e);
+        }
     }
     new.save(&st.db)?;
     *st.settings.write().unwrap_or_else(|p| p.into_inner()) = new.clone();
@@ -69,31 +82,27 @@ pub fn apply_settings(app: &AppHandle, new: Settings) -> Result<Settings> {
 }
 
 /// A value name of its own, so another application called NEXUS keeps its entry.
+pub const RUN_NAME: &str = "NEXUS Command Center";
 fn set_autostart(on: bool, minimized: bool) -> Result<()> {
     let (k, _) = winreg::RegKey::predef(winreg::enums::HKEY_CURRENT_USER).create_subkey(r"Software\Microsoft\Windows\CurrentVersion\Run")?;
-    const NAME: &str = "NEXUS Command Center";
     if on {
         let exe = std::env::current_exe()?;
-        k.set_value(NAME, &format!("\"{}\"{}", exe.display(), if minimized { " --minimized" } else { "" }))?;
-    } else if k.get_raw_value(NAME).is_ok() {
-        k.delete_value(NAME)?;
+        k.set_value(RUN_NAME, &format!("\"{}\"{}", exe.display(), if minimized { " --minimized" } else { "" }))?;
+    } else if k.get_raw_value(RUN_NAME).is_ok() {
+        k.delete_value(RUN_NAME)?;
     }
     Ok(())
 }
 
-fn register_shortcut(app: &AppHandle, keys: &str) -> Result<()> {
-    use tauri_plugin_global_shortcut::{GlobalShortcutExt, ShortcutState};
-    let g = app.global_shortcut();
-    let _ = g.unregister_all();
-    if keys.trim().is_empty() {
-        return Ok(());
-    }
-    g.on_shortcut(keys, |app, _, e| {
-        if e.state == ShortcutState::Pressed {
-            toggle_quick(app);
-        }
-    })
-    .map_err(|_| Error::invalid(format!("{keys} cannot be used. Another application may already have it.")))
+fn global_keys(c: &Settings) -> (String, String, bool) {
+    let k = |n: &str| c.shortcuts.get(n).cloned().unwrap_or_default();
+    (k("openApp"), k("quickAssistant"), c.background_shortcuts)
+}
+fn apply_global_keys(c: &Settings) -> Result<()> {
+    let (open, quick, background) = global_keys(c);
+    // The portable edition leaves nothing behind in Windows. Tests ask for the listener explicitly.
+    let may_stay = separate_dir().is_none() || std::env::var_os("NEXUS_TEST_LISTENER").is_some();
+    hotkeys::sync(&open, &quick, background && may_stay)
 }
 
 fn browser_args(gpu: bool) -> String {
@@ -141,6 +150,7 @@ fn toggle_quick(app: &AppHandle) {
 }
 
 fn show_main(app: &AppHandle) {
+    app.state::<AppState>().quick_only.store(false, Ordering::Relaxed);
     if let Some(w) = app.get_webview_window("main") {
         let _ = w.unminimize();
         let _ = w.show();
@@ -218,8 +228,16 @@ fn restore_placement(w: &WebviewWindow) {
 
 #[tauri::command]
 fn ready(app: AppHandle, window: WebviewWindow) {
-    let hidden = window.label() == "main" && std::env::args().any(|a| a == "--minimized");
-    if !hidden {
+    let main = window.label() == "main";
+    let arg = |x: &str| std::env::args().any(|a| a == x);
+    // Only the first load may stay hidden. A reload happens in a window the user is looking at.
+    static FIRST: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(true);
+    let hidden = main && FIRST.swap(false, Ordering::Relaxed) && (arg("--minimized") || arg("--quick"));
+    if hidden && arg("--quick") {
+        app.state::<AppState>().quick_only.store(true, Ordering::Relaxed);
+        toggle_quick(&app);
+    }
+    if !hidden && !window.is_visible().unwrap_or(false) {
         let _ = window.show();
         let _ = window.set_focus();
     }
@@ -237,6 +255,10 @@ fn window_action(app: AppHandle, window: WebviewWindow, action: String) -> R<()>
         "main" => show_main(&app),
         "quick" => toggle_quick(&app),
         "quit" => app.exit(0),
+        "fullscreen" => {
+            let on = window.is_fullscreen()?;
+            window.set_fullscreen(!on)?;
+        }
         _ => return Err(Error::invalid("Unknown window action.")),
     }
     update_visibility(&app);
@@ -244,7 +266,7 @@ fn window_action(app: AppHandle, window: WebviewWindow, action: String) -> R<()>
 }
 #[tauri::command]
 fn app_info() -> Value {
-    json!({"version": env!("CARGO_PKG_VERSION"), "repo": format!("https://github.com/{}", updates::REPO)})
+    json!({"version": env!("CARGO_PKG_VERSION"), "repo": format!("https://github.com/{}", updates::REPO), "installed": updates::installable()})
 }
 #[tauri::command]
 fn settings_get(st: State<AppState>) -> Settings {
@@ -399,6 +421,33 @@ async fn attachments_pick(app: AppHandle) -> R<Vec<Value>> {
 fn attachment_drop(s: State<Stash>, id: u64) {
     s.0.lock().unwrap_or_else(|p| p.into_inner()).remove(&id);
 }
+/// A picture of the screen without NEXUS on it, ready to be sent with the next message.
+#[tauri::command]
+async fn screen_attach(app: AppHandle) -> R<Vec<Value>> {
+    let own: Vec<_> = ["main", "quick"].iter().filter_map(|l| app.get_webview_window(l)).filter(|w| w.is_visible().unwrap_or(false) && !w.is_minimized().unwrap_or(false)).collect();
+    own.iter().for_each(|w| drop(w.hide()));
+    tokio::time::sleep(std::time::Duration::from_millis(350)).await;
+    let shot = tauri::async_runtime::spawn_blocking(desktop::capture).await;
+    for w in &own {
+        let _ = w.show();
+        let _ = w.set_focus();
+    }
+    let png = shot??;
+    let a = app.clone();
+    tauri::async_runtime::spawn_blocking(move || {
+        let st = a.state::<AppState>();
+        let p = st.data_dir.join(format!("Screen {}.png", chrono::Local::now().format("%H-%M-%S")));
+        std::fs::write(&p, png)?;
+        let v = stash(&a, vec![p.clone()]);
+        let _ = std::fs::remove_file(p);
+        Ok(v)
+    })
+    .await?
+}
+#[tauri::command]
+async fn clipboard_text() -> R<String> {
+    tauri::async_runtime::spawn_blocking(desktop::clipboard).await?
+}
 #[tauri::command]
 fn chat_send(app: AppHandle, args: chat::Send) -> R<chat::Started> {
     let files: Vec<_> = {
@@ -449,15 +498,14 @@ fn approval_answer(st: State<AppState>, id: u64, allow: bool) {
 #[tauri::command]
 fn tools_list(st: State<AppState>) -> Vec<Value> {
     let c = st.cfg();
-    tools::TOOLS
-        .iter()
+    tools::all()
         .map(|d| {
             let p = match tools::permission(d, c.tool_permissions.get(d.name).map(String::as_str), false) {
                 tools::Permission::Allow => "allow",
                 tools::Permission::Ask => "ask",
                 tools::Permission::Deny => "deny",
             };
-            json!({"name": d.name, "title": d.title, "description": d.description, "risk": d.risk, "permission": p})
+            json!({"name": d.name, "title": d.title, "description": d.description, "risk": d.risk, "group": d.group, "permission": p})
         })
         .collect()
 }
@@ -495,6 +543,7 @@ fn provider_save(app: AppHandle, mut config: providers::Config, key: Option<Stri
         (&config.id, &config.kind, &config.name, &config.base_url, db::now()),
     )?;
     st.model_cache.lock().unwrap_or_else(|p| p.into_inner()).clear();
+    st.speech_models.lock().unwrap_or_else(|p| p.into_inner()).clear();
     app.emit("changed", "models")?;
     Ok(config.id)
 }
@@ -572,6 +621,103 @@ async fn runtime_install(app: AppHandle) -> R<()> {
 #[tauri::command]
 fn job_cancel(st: State<AppState>, name: String) -> bool {
     st.cancel_job(&name)
+}
+
+#[tauri::command]
+fn message_star(app: AppHandle, id: i64, on: bool) -> R<()> {
+    conversations::star(&app.state::<AppState>(), id, on)?;
+    app.emit("changed", "starred")?;
+    Ok(())
+}
+#[tauri::command]
+fn starred_list(st: State<AppState>) -> R<Vec<conversations::Starred>> {
+    conversations::starred(&st)
+}
+#[tauri::command]
+fn insights(st: State<AppState>) -> R<conversations::Insights> {
+    conversations::insights(&st)
+}
+#[tauri::command]
+async fn briefing(app: AppHandle) -> R<daily::Briefing> {
+    let st = app.state::<AppState>();
+    let p = st.cfg().weather_place;
+    let w = if p.is_empty() { None } else { web::weather(&st, &p).await.ok() };
+    daily::briefing(&st, w)
+}
+#[tauri::command]
+async fn weather(app: AppHandle, place: String) -> R<web::Weather> {
+    web::weather(&app.state::<AppState>(), &place).await
+}
+#[tauri::command]
+fn health(st: State<AppState>) -> Value {
+    let f = daily::health(st.snap().as_ref(), desktop::recycle_bin().map_or(0, |b| b.1));
+    json!({"score": daily::score(&f), "findings": f})
+}
+#[tauri::command]
+async fn recycle_bin_empty() -> R<()> {
+    tauri::async_runtime::spawn_blocking(desktop::empty_recycle_bin).await?
+}
+#[tauri::command]
+fn windows_settings(page: String) -> R<()> {
+    actions::open_settings(&page)
+}
+#[tauri::command]
+fn focus_start(app: AppHandle, minutes: i64, label: String) -> R<i64> {
+    actions::start_focus(&app, minutes, &label)
+}
+#[tauri::command]
+fn focus_end(app: AppHandle, minutes: i64, label: String, finished: bool) -> R<()> {
+    actions::end_focus(&app, minutes, &label, finished)
+}
+
+// profile picture: a small square image, kept in the database with the settings
+#[tauri::command]
+fn avatar_get(st: State<AppState>) -> R<Option<String>> {
+    st.db.get_setting("avatar")
+}
+#[tauri::command]
+async fn avatar_choose(app: AppHandle) -> R<Option<String>> {
+    let d = app.dialog().clone();
+    let p = tauri::async_runtime::spawn_blocking(move || d.file().add_filter("Images", &["png", "jpg", "jpeg", "webp", "gif", "bmp"]).blocking_pick_file()).await?;
+    let Some(p) = p.and_then(|p| p.into_path().ok()) else { return Ok(None) };
+    if std::fs::metadata(&p)?.len() > 25_000_000 {
+        return Err(Error::invalid("Choose a picture smaller than 25 MB."));
+    }
+    let b = std::fs::read(&p)?;
+    let mime = picture(&b).ok_or_else(|| Error::invalid("That file is not a picture NEXUS can read."))?;
+    use base64::{prelude::BASE64_STANDARD, Engine};
+    Ok(Some(format!("data:{mime};base64,{}", BASE64_STANDARD.encode(b))))
+}
+fn picture(b: &[u8]) -> Option<&'static str> {
+    match b {
+        [0x89, b'P', b'N', b'G', ..] => Some("image/png"),
+        [0xFF, 0xD8, 0xFF, ..] => Some("image/jpeg"),
+        [b'G', b'I', b'F', b'8', ..] => Some("image/gif"),
+        [b'B', b'M', ..] => Some("image/bmp"),
+        [b'R', b'I', b'F', b'F', _, _, _, _, b'W', b'E', b'B', b'P', ..] => Some("image/webp"),
+        _ => None,
+    }
+}
+fn valid_avatar(data: &str) -> bool {
+    use base64::{prelude::BASE64_STANDARD, Engine};
+    data.len() < 600_000
+        && data.strip_prefix("data:").and_then(|d| d.split_once(";base64,")).is_some_and(|(mime, b)| BASE64_STANDARD.decode(b).is_ok_and(|b| picture(&b) == Some(mime)))
+}
+/// An empty text removes the picture.
+#[tauri::command]
+fn avatar_set(app: AppHandle, data: String) -> R<()> {
+    let st = app.state::<AppState>();
+    if data.is_empty() {
+        st.db.lock().execute("DELETE FROM settings WHERE key='avatar'", [])?;
+        app.emit("avatar", Value::Null)?;
+        return Ok(());
+    }
+    if !valid_avatar(&data) {
+        return Err(Error::invalid("That picture cannot be used."));
+    }
+    st.db.set_setting("avatar", &data)?;
+    app.emit("avatar", data)?;
+    Ok(())
 }
 
 // tasks, notes, workflows
@@ -714,6 +860,15 @@ async fn voice_transcribe(app: AppHandle, request: tauri::ipc::Request<'_>) -> R
     let tauri::ipc::InvokeBody::Raw(b) = request.body() else { return Err(Error::invalid("Expected audio.")) };
     voice::transcribe(&app, b.clone()).await
 }
+#[tauri::command]
+fn speech_options(st: State<AppState>) -> R<speech::Options> {
+    speech::options(&st)
+}
+/// WAV bytes, or nothing when the Windows voice should speak.
+#[tauri::command]
+async fn speech_say(app: AppHandle, text: String) -> R<tauri::ipc::Response> {
+    Ok(tauri::ipc::Response::new(speech::speak(&app.state::<AppState>(), &text).await?.unwrap_or_default()))
+}
 
 // data
 #[tauri::command]
@@ -792,11 +947,15 @@ fn data_clear(app: AppHandle, kinds: Vec<String>) -> R<()> {
 // updates and links
 #[tauri::command]
 async fn updates_check(app: AppHandle) -> R<updates::Updates> {
-    let u = updates::check(&app.state::<AppState>()).await?;
-    if let Some(a) = &u.available {
-        activity::info(&app, "nexus", "update", "download", "Update available", format!("NEXUS {}", a.version));
-    }
-    Ok(u)
+    updates::check(&app.state::<AppState>()).await
+}
+#[tauri::command]
+async fn update_prepare(app: AppHandle) -> R<String> {
+    Ok(updates::prepare(&app).await?.version)
+}
+#[tauri::command]
+fn update_ready(st: State<AppState>) -> Option<String> {
+    updates::ready(&st).map(|r| r.version)
 }
 #[tauri::command]
 async fn update_install(app: AppHandle) -> R<()> {
@@ -845,13 +1004,23 @@ fn build(app: &mut tauri::App) -> Result<()> {
     let cfg = st.cfg();
     logging::init(dir.join("nexus.log"), cfg.diagnostics);
     conversations::purge(&st)?;
+    // Version 1.0 had no automatic choice. Its offline engine is replaced by it only where it was never installed.
+    if st.db.get_setting("since")?.is_none() {
+        if !quarantined.is_some() && cfg.first_run_done && cfg.stt_engine == "local" && !voice::status(&st).ready {
+            let s = Settings { stt_engine: "auto".into(), ..cfg.clone() };
+            s.save(&st.db)?;
+            *st.settings.write().unwrap_or_else(|p| p.into_inner()) = s;
+        }
+        st.db.set_setting("since", env!("CARGO_PKG_VERSION"))?;
+    }
+    updates::tidy(&st);
     app.manage(st);
     app.manage(Stash::default());
 
     let w = WebviewWindowBuilder::new(app, "main", WebviewUrl::default())
         .title("NEXUS")
         .inner_size(1678.0, 937.0)
-        .min_inner_size(900.0, 560.0)
+        .min_inner_size(420.0, 420.0)
         .decorations(false)
         .shadow(true)
         .visible(false)
@@ -885,9 +1054,22 @@ fn build(app: &mut tauri::App) -> Result<()> {
     })
     .build(app)?;
 
-    if let Err(e) = register_shortcut(&h, cfg.shortcuts.get("quickAssistant").map(String::as_str).unwrap_or("")) {
-        activity::warn(&h, "system", "warning", "alert", "Global shortcut unavailable", e.to_string());
-    }
+    let to = h.clone();
+    hotkeys::start(move |d| {
+        let app = to.clone();
+        // Windows are touched only from the thread that owns them.
+        let _ = to.run_on_main_thread(move || match d {
+            hotkeys::Do::Open => show_main(&app),
+            hotkeys::Do::Quick => toggle_quick(&app),
+            hotkeys::Do::Quit => app.exit(0),
+        });
+    });
+    let keys = h.clone();
+    std::thread::spawn(move || {
+        if let Err(e) = apply_global_keys(&keys.state::<AppState>().cfg()) {
+            activity::warn(&keys, "system", "warning", "alert", "Global shortcut unavailable", e.to_string());
+        }
+    });
     if let Some(p) = quarantined {
         activity::warn(&h, "system", "warning", "alert", "Damaged data was set aside", format!("A new database was started. The old file is {}", p.display()));
     }
@@ -907,14 +1089,8 @@ fn background(app: AppHandle) {
                 tracing::warn!("runtime: {}", e.code());
             }
         }
-        if st.cfg().update_check {
-            if let Ok(u) = updates::check(&st).await {
-                if let Some(a) = u.available {
-                    activity::info(&app, "nexus", "update", "download", "Update available", format!("NEXUS {}", a.version));
-                    let _ = app.emit("update-available", a);
-                }
-            }
-        }
+        let mut minutes = 0u32;
+        let mut unseen = 0;
         loop {
             if let Some(c) = st.cfg().default_provider.and_then(|p| chat::provider_config(&st, &p).ok()).filter(|c| c.is_local()) {
                 let url = if c.kind == "ollama" { format!("{}/api/version", c.base_url) } else { format!("{}/v1/models", c.base_url.trim_end_matches("/v1")) };
@@ -922,20 +1098,43 @@ fn background(app: AppHandle) {
                 chat::record_health(&st, &c.id, ok);
                 let _ = app.emit("changed", "health");
             }
+            if minutes.is_multiple_of(360) {
+                let a = app.clone();
+                tauri::async_runtime::spawn(async move { updates::background(&a).await });
+            }
+            minutes = minutes.wrapping_add(1);
+            // Started for one question by the quick assistant and no longer looked at: do not keep the memory.
+            let idle = st.quick_only.load(Ordering::Relaxed) && !st.cfg().close_to_tray && !st.visible.load(Ordering::Relaxed);
+            unseen = if idle { unseen + 1 } else { 0 };
+            if unseen >= 10 && st.jobs.lock().unwrap_or_else(|p| p.into_inner()).is_empty() {
+                app.exit(0);
+            }
             tokio::time::sleep(std::time::Duration::from_secs(60)).await;
         }
     });
 }
 
 pub fn run() {
+    let arg = std::env::args().nth(1).unwrap_or_default();
+    match arg.as_str() {
+        "--shortcuts" => return hotkeys::listen(),
+        "--stop" => return hotkeys::stop_all(),
+        "--uninstall" => return hotkeys::uninstall(),
+        _ => {}
+    }
     let mut builder = tauri::Builder::default();
     // The installed application brings its window forward when it is started twice. Copies with their own data folder
     // (portable, tests) run independently of it.
     if separate_dir().is_none() {
-        builder = builder.plugin(tauri_plugin_single_instance::init(|app, _, _| show_main(app)));
+        builder = builder.plugin(tauri_plugin_single_instance::init(|app, args, _| {
+            if args.iter().any(|a| a == "--quick") {
+                toggle_quick(app);
+            } else if !args.iter().any(|a| a == "--minimized") {
+                show_main(app);
+            }
+        }));
     }
     let r = builder
-        .plugin(tauri_plugin_global_shortcut::Builder::new().build())
         .plugin(tauri_plugin_notification::init())
         .plugin(tauri_plugin_dialog::init())
         .plugin(tauri_plugin_opener::init())
@@ -979,7 +1178,9 @@ pub fn run() {
             provider_models, ai_status, local_discover, local_recommend, local_install, local_remove, local_import, runtime_install, job_cancel,
             tasks_list, task_add, task_set, reminders_list, reminder_add, items_list, item_save, item_delete, workflows_list, workflow_save,
             workflow_run, apps_list, folders_list, folder_add, folder_remove, index, knowledge_search, document_open, model_dir_add, voice_status,
-            voice_install, voice_transcribe, data_backup, data_restore, data_export, data_clear, updates_check, update_install, link_open, calendar_open
+            voice_install, voice_transcribe, data_backup, data_restore, data_export, data_clear, updates_check, update_install, link_open, calendar_open,
+            update_prepare, update_ready, speech_options, speech_say, avatar_get, avatar_choose, avatar_set, message_star, starred_list, insights,
+            briefing, weather, health, recycle_bin_empty, windows_settings, focus_start, focus_end, screen_attach, clipboard_text
         ])
         .build(tauri::generate_context!());
     match r {
@@ -989,6 +1190,7 @@ pub fn run() {
                     for (_, t) in st.jobs.lock().unwrap_or_else(|p| p.into_inner()).drain() {
                         t.cancel();
                     }
+                    updates::install_on_exit(&st);
                     let _ = conversations::purge(&st);
                     let _ = st.db.lock().execute_batch("PRAGMA wal_checkpoint(TRUNCATE);");
                     *st.runtime.lock().unwrap_or_else(|p| p.into_inner()) = None;
@@ -1013,5 +1215,12 @@ mod tests {
         assert!(super::lock_folder(d.path()).is_err());
         drop(first);
         assert!(super::lock_folder(d.path()).is_ok());
+    }
+    #[test]
+    fn only_real_pictures_become_a_profile_picture() {
+        use base64::{prelude::BASE64_STANDARD, Engine};
+        let d = |mime: &str, b: &[u8]| format!("data:{mime};base64,{}", BASE64_STANDARD.encode(b));
+        assert!(super::valid_avatar(&d("image/png", b"\x89PNG....")) && super::valid_avatar(&d("image/jpeg", b"\xFF\xD8\xFF....")));
+        assert!(!super::valid_avatar(&d("image/svg+xml", b"<svg/>")) && !super::valid_avatar(&d("image/png", b"<html>")) && !super::valid_avatar("https://x"));
     }
 }

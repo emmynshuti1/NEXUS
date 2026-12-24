@@ -21,6 +21,8 @@ pub struct Conversation {
     pub created_at: i64,
     pub updated_at: i64,
     pub messages: i64,
+    /// Deleted as soon as NEXUS closes.
+    pub temporary: bool,
 }
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
@@ -67,9 +69,10 @@ pub struct Message {
     pub attachments: Vec<Attachment>,
     pub tools: Vec<ToolRecord>,
     pub created_at: i64,
+    pub starred: bool,
 }
 
-const MSG: &str = "id,conversation_id,role,content,reasoning,status,error,provider,model,tokens_in,tokens_out,latency_ms,first_token_ms,attachments,tools,created_at";
+const MSG: &str = "id,conversation_id,role,content,reasoning,status,error,provider,model,tokens_in,tokens_out,latency_ms,first_token_ms,attachments,tools,created_at,starred";
 
 fn message(r: &Row) -> rusqlite::Result<Message> {
     Ok(Message {
@@ -89,10 +92,11 @@ fn message(r: &Row) -> rusqlite::Result<Message> {
         attachments: serde_json::from_str(&r.get::<_, String>(13)?).unwrap_or_default(),
         tools: serde_json::from_str(&r.get::<_, String>(14)?).unwrap_or_default(),
         created_at: r.get(15)?,
+        starred: r.get(16)?,
     })
 }
 
-const CONV: &str = "c.id,c.title,c.folder,c.pinned,c.provider,c.model,c.parent_id,c.created_at,c.updated_at,(SELECT count(*) FROM messages m WHERE m.conversation_id=c.id)";
+const CONV: &str = "c.id,c.title,c.folder,c.pinned,c.provider,c.model,c.parent_id,c.created_at,c.updated_at,(SELECT count(*) FROM messages m WHERE m.conversation_id=c.id),c.temporary";
 fn conversation(r: &Row) -> rusqlite::Result<Conversation> {
     Ok(Conversation {
         id: r.get(0)?,
@@ -105,6 +109,7 @@ fn conversation(r: &Row) -> rusqlite::Result<Conversation> {
         created_at: r.get(7)?,
         updated_at: r.get(8)?,
         messages: r.get(9)?,
+        temporary: r.get(10)?,
     })
 }
 
@@ -128,9 +133,9 @@ pub fn get(st: &AppState, id: i64) -> Result<Conversation> {
         .ok_or_else(|| Error::NotFound("That conversation no longer exists.".into()))
 }
 
-pub fn create(st: &AppState, title: &str) -> Result<i64> {
+pub fn create(st: &AppState, title: &str, private: bool) -> Result<i64> {
     let t = now();
-    let temp = !st.cfg().save_conversations;
+    let temp = private || !st.cfg().save_conversations;
     let c = st.db.lock();
     c.execute("INSERT INTO conversations(title,temporary,created_at,updated_at) VALUES(?1,?2,?3,?3)", params![title_from(title), temp, t])?;
     Ok(c.last_insert_rowid())
@@ -364,6 +369,87 @@ pub fn stats(st: &AppState, provider: Option<&str>) -> Result<Stats> {
     })
 }
 
+pub fn star(st: &AppState, id: i64, on: bool) -> Result<()> {
+    st.db.lock().execute("UPDATE messages SET starred=?2 WHERE id=?1", params![id, on])?;
+    Ok(())
+}
+#[derive(Debug, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct Starred {
+    pub id: i64,
+    pub conversation_id: i64,
+    pub conversation: String,
+    pub role: String,
+    pub excerpt: String,
+    pub created_at: i64,
+}
+pub fn starred(st: &AppState) -> Result<Vec<Starred>> {
+    let c = st.db.lock();
+    let mut q = c.prepare("SELECT m.id,m.conversation_id,c.title,m.role,m.content,m.created_at FROM messages m JOIN conversations c ON c.id=m.conversation_id WHERE m.starred=1 ORDER BY m.id DESC LIMIT 300")?;
+    let r = q
+        .query_map([], |r| Ok(Starred { id: r.get(0)?, conversation_id: r.get(1)?, conversation: r.get(2)?, role: r.get(3)?, excerpt: clip(&r.get::<_, String>(4)?, 260), created_at: r.get(5)? }))?
+        .collect::<rusqlite::Result<_>>()?;
+    Ok(r)
+}
+
+/// How NEXUS has been used. Counted from the local database whenever it is asked for, and stored nowhere else.
+#[derive(Debug, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct Insights {
+    /// Messages the user wrote per day, oldest first, ending today.
+    pub days: Vec<i64>,
+    pub hours: Vec<i64>,
+    pub models: Vec<(String, i64)>,
+    pub actions: Vec<(String, i64)>,
+    pub streak: i64,
+    pub words: i64,
+    pub tasks_done: i64,
+    pub focus_minutes: i64,
+    pub starred: i64,
+}
+pub fn insights(st: &AppState) -> Result<Insights> {
+    const SPAN: i64 = 84;
+    let c = st.db.lock();
+    let pairs = |sql: &str| -> rusqlite::Result<Vec<(i64, i64)>> { c.prepare(sql)?.query_map([], |r| Ok((r.get(0)?, r.get(1)?)))?.collect() };
+    let one = |sql: &str| c.query_row(sql, [], |r| r.get::<_, i64>(0));
+    let mut days = vec![0; SPAN as usize];
+    for (ago, n) in pairs(
+        "SELECT CAST(julianday(date('now','localtime'))-julianday(date(created_at/1000,'unixepoch','localtime')) AS INTEGER) d, count(*)
+         FROM messages WHERE role='user' GROUP BY d",
+    )? {
+        if (0..SPAN).contains(&ago) {
+            days[(SPAN - 1 - ago) as usize] = n;
+        }
+    }
+    let mut hours = vec![0; 24];
+    for (h, n) in pairs("SELECT CAST(strftime('%H',created_at/1000,'unixepoch','localtime') AS INTEGER) h, count(*) FROM messages WHERE role='user' GROUP BY h")? {
+        if let Some(x) = hours.get_mut(h as usize) {
+            *x = n;
+        }
+    }
+    let models = c
+        .prepare("SELECT model,count(*) n FROM messages WHERE role='assistant' AND model IS NOT NULL AND provider<>'nexus' GROUP BY model ORDER BY n DESC LIMIT 5")?
+        .query_map([], |r| Ok((r.get(0)?, r.get(1)?)))?
+        .collect::<rusqlite::Result<_>>()?;
+    let actions = c
+        .prepare("SELECT json_extract(j.value,'$.title') t,count(*) n FROM messages m, json_each(m.tools) j WHERE m.tools<>'[]' AND json_extract(j.value,'$.status')='ok' GROUP BY t ORDER BY n DESC LIMIT 5")?
+        .query_map([], |r| Ok((r.get(0)?, r.get(1)?)))?
+        .collect::<rusqlite::Result<_>>()?;
+    // A day that has only just begun does not break a streak.
+    let back = days.iter().rev().skip(usize::from(days.last() == Some(&0)));
+    Ok(Insights {
+        streak: back.take_while(|n| **n > 0).count() as i64,
+        words: one("SELECT coalesce(sum(length(trim(content))-length(replace(trim(content),' ',''))+1),0) FROM messages WHERE role='user' AND content<>''")?,
+        tasks_done: one("SELECT count(*) FROM tasks WHERE status='completed'")?,
+        focus_minutes: one("SELECT coalesce(sum(minutes),0) FROM focus")?,
+        starred: one("SELECT count(*) FROM messages WHERE starred=1")?,
+        days,
+        hours,
+        models,
+        actions,
+    })
+}
+
 /// Retention and temporary conversations.
 pub fn purge(st: &AppState) -> Result<usize> {
     let days = st.cfg().retention_days;
@@ -403,7 +489,7 @@ mod tests {
     #[test]
     fn lifecycle_search_branch_and_cascade() {
         let (_d, s) = state();
-        let c = create(&s, "Plan").unwrap();
+        let c = create(&s, "Plan", false).unwrap();
         msg(&s, c, "user", "about budgets");
         let a = msg(&s, c, "assistant", "reply one");
         msg(&s, c, "user", "second");
@@ -423,7 +509,7 @@ mod tests {
         let (_d, s) = state();
         let st0 = stats(&s, None).unwrap();
         assert_eq!((st0.avg_response_ms, st0.success_rate, st0.uptime), (None, None, None));
-        let c = create(&s, "x").unwrap();
+        let c = create(&s, "x", false).unwrap();
         for (status, ms) in [("ok", 1000), ("ok", 3000), ("error", 50)] {
             let mut m = add_message(&s, c, NewMessage { role: "assistant", content: "x", status, provider: Some("p"), model: None, attachments: &[] }).unwrap();
             m.latency_ms = Some(ms);
@@ -437,11 +523,11 @@ mod tests {
     #[test]
     fn unsaved_and_expired_conversations_are_purged_but_pins_stay() {
         let (_d, s) = state();
-        let old = create(&s, "old").unwrap();
-        let pin = create(&s, "pin").unwrap();
+        let old = create(&s, "old", false).unwrap();
+        let pin = create(&s, "pin", false).unwrap();
         s.db.lock().execute("UPDATE conversations SET updated_at=0, pinned=(id=?1)", [pin]).unwrap();
         s.settings.write().unwrap().save_conversations = false;
-        create(&s, "temp").unwrap();
+        create(&s, "temp", false).unwrap();
         purge(&s).unwrap();
         assert_eq!(list(&s, None).unwrap().len(), 2);
         s.settings.write().unwrap().retention_days = 30;
@@ -451,12 +537,26 @@ mod tests {
     #[test]
     fn long_conversations_page() {
         let (_d, s) = state();
-        let c = create(&s, "x").unwrap();
+        let c = create(&s, "x", false).unwrap();
         for i in 0..120 {
             msg(&s, c, "user", &i.to_string());
         }
         let last = messages(&s, c, None, 50).unwrap();
         assert_eq!((last.len(), last[49].content.as_str()), (50, "119"));
         assert_eq!(messages(&s, c, Some(last[0].id), 50).unwrap()[49].content, "69");
+    }
+    #[test]
+    fn stars_private_chats_and_insights() {
+        let (_d, s) = state();
+        let c = create(&s, "Kept", false).unwrap();
+        let m = msg(&s, c, "user", "one two three");
+        star(&s, m.id, true).unwrap();
+        assert_eq!((starred(&s).unwrap()[0].conversation.as_str(), message_by_id(&s, m.id).unwrap().starred), ("Kept", true));
+        let p = create(&s, "Private", true).unwrap();
+        assert!(get(&s, p).unwrap().temporary && !get(&s, c).unwrap().temporary);
+        let i = insights(&s).unwrap();
+        assert_eq!((i.days.len(), i.days[83], i.hours.iter().sum::<i64>(), i.streak, i.words, i.starred), (84, 1, 1, 1, 3, 1));
+        purge(&s).unwrap();
+        assert_eq!(list(&s, None).unwrap().len(), 1);
     }
 }

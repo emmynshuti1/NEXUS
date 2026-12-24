@@ -1,5 +1,5 @@
 # Full life cycle of the installer. For disposable machines only: it installs, upgrades, removes and reinstalls NEXUS.
-param([Parameter(Mandatory)][string]$Msi)
+param([Parameter(Mandatory)][string]$Msi, [string]$Older)
 $ErrorActionPreference = 'Stop'
 if (-not $env:CI) { throw 'This script removes NEXUS. It runs only on CI machines.' }
 $Msi = (Resolve-Path $Msi).Path
@@ -9,6 +9,11 @@ $script:n = 0
 function Check($what, $ok) { if (-not $ok) { throw "FAILED: $what" }; $script:n++; "ok  $what" }
 function Msiexec($arguments) { $p = Start-Process msiexec -ArgumentList $arguments -Wait -PassThru; $p.ExitCode }
 function Listed { @(Get-ChildItem HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall, HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall -ErrorAction SilentlyContinue | Get-ItemProperty | Where-Object { $_.DisplayName -eq 'NEXUS' -and $_.Publisher -eq 'emmynshuti1' }) }
+function Listener { @(Get-CimInstance Win32_Process -Filter "Name='NEXUS.exe'" | Where-Object { $_.CommandLine -like '*--shortcuts*' }) }
+function App { @(Get-CimInstance Win32_Process -Filter "Name='NEXUS.exe'" | Where-Object { $_.CommandLine -notlike '*--shortcuts*' }) }
+function Wait($seconds, $test) { for ($i = 0; $i -lt $seconds * 2; $i++) { if (& $test) { return $true }; Start-Sleep -Milliseconds 500 }; $false }
+Add-Type -Namespace T -Name Keys -MemberDefinition '[DllImport("user32.dll")] public static extern void keybd_event(byte k, byte s, uint f, System.UIntPtr e);'
+function Press([byte[]]$keys) { foreach ($k in $keys) { [T.Keys]::keybd_event($k, 0, 0, [UIntPtr]::Zero) }; Start-Sleep -Milliseconds 80; [array]::Reverse($keys); foreach ($k in $keys) { [T.Keys]::keybd_event($k, 0, 2, [UIntPtr]::Zero) } }
 function Launch { $p = Start-Process $exe -PassThru; for ($i = 0; $i -lt 60 -and -not (Test-Path "$data\nexus.db"); $i++) { Start-Sleep 1 }; Start-Sleep 6; $p.Refresh(); $alive = -not $p.HasExited; if ($alive) { Stop-Process -Id $p.Id -Force; Start-Sleep 3 }; $alive }
 
 # another application called NEXUS, with the names it would really use
@@ -18,24 +23,46 @@ $run = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Run'
 if (-not (Test-Path $run)) { New-Item $run -Force | Out-Null }
 Set-ItemProperty HKCU:\Software\Microsoft\Windows\CurrentVersion\Run NEXUS 'other'
 
+if ($Older) {
+  $Older = (Resolve-Path $Older).Path
+  Check 'the earlier version installs' ((Msiexec "/i `"$Older`" /qn") -eq 0)
+  Check 'the earlier version starts' (Launch)
+}
 Check 'installs silently' ((Msiexec "/i `"$Msi`" /qn") -eq 0)
 Check 'program is present' (Test-Path $exe)
 Check 'Start menu entry' (Test-Path $menu)
 Check 'desktop shortcut beside the other one' (@(Get-ChildItem $desk -Filter 'NEXUS*.lnk').Count -eq 2)
 Check 'listed once in Installed apps' (@(Listed).Count -eq 1)
 Check 'starts and creates its data' (Launch)
+# the global shortcuts work while NEXUS is closed
+Check 'the shortcut helper starts with Windows' ((Get-ItemProperty $run).'NEXUS Command Center Shortcuts' -like '*NEXUS.exe" --shortcuts')
+Check 'the shortcut helper outlives the application' ((Listener).Count -eq 1 -and (App).Count -eq 0)
+"     helper memory: {0:N1} MB" -f ((Get-Process -Id (Listener)[0].ProcessId).PrivateMemorySize64 / 1MB)
+Press 0x12, 0x4E
+Check 'Alt+N starts NEXUS' (Wait 30 { (App).Count -ge 1 })
+Start-Sleep 6; & $exe --stop | Out-Null; Start-Sleep 2
+Check 'a request to stop ends both' ((App).Count -eq 0 -and (Listener).Count -eq 0)
+Check 'starts again' (Launch)
+Press 0x11, 0x12, 0x20
+Check 'Ctrl+Alt+Space starts the quick assistant' (Wait 30 { @((App) | Where-Object { $_.CommandLine -like '*--quick*' }).Count -ge 1 })
+Start-Sleep 6; & $exe --stop | Out-Null; Start-Sleep 2; Check 'and starts once more' (Launch)
 Set-ItemProperty HKCU:\Software\Microsoft\Windows\CurrentVersion\Run 'NEXUS Command Center' 'x'
 $before = (Get-Item "$data\nexus.db").CreationTimeUtc
 Get-ChildItem $desk -Filter "NEXUS$([char]0xA0).lnk" | Remove-Item
 Check 'upgrades in place' ((Msiexec "/i `"$Msi`" /qn") -eq 0)
+Check 'the helper runs again after the upgrade' (Wait 20 { (Listener).Count -eq 1 })
 Check 'still listed once' (@(Listed).Count -eq 1)
 Check 'a removed desktop shortcut stays removed' (@(Get-ChildItem $desk -Filter 'NEXUS*.lnk').Count -eq 1)
 Check 'data survives the upgrade' ((Get-Item "$data\nexus.db").CreationTimeUtc -eq $before)
 Check 'the start entry survives the upgrade' ((Get-ItemProperty $run).'NEXUS Command Center' -eq 'x')
 Check 'starts after the upgrade' (Launch)
+Check 'an update restarts NEXUS by itself' ((Msiexec "/i `"$Msi`" /passive REBOOT=ReallySuppress AUTOLAUNCH=1") -eq 0 -and (Wait 30 { (App).Count -ge 1 }))
+Start-Sleep 5
 Check 'uninstalls' ((Msiexec "/x $(@(Listed)[0].PSChildName) /qn") -eq 0)
 Check 'program and shortcuts are gone' (-not (Test-Path $dir) -and -not (Test-Path (Split-Path $menu)) -and @(Listed).Count -eq 0)
-Check 'start entry of NEXUS is gone' (-not (Get-ItemProperty HKCU:\Software\Microsoft\Windows\CurrentVersion\Run).'NEXUS Command Center')
+$left = Get-ItemProperty HKCU:\Software\Microsoft\Windows\CurrentVersion\Run
+Check 'start entries of NEXUS are gone' (-not $left.'NEXUS Command Center' -and -not $left.'NEXUS Command Center Shortcuts')
+Check 'nothing keeps running' ((App).Count -eq 0 -and (Listener).Count -eq 0)
 Check 'data is kept' (Test-Path "$data\nexus.db")
 Check 'reinstalls and starts' ((Msiexec "/i `"$Msi`" /qn") -eq 0 -and (Launch))
 Check 'uninstalls again' ((Msiexec "/x $(@(Listed)[0].PSChildName) /qn") -eq 0)

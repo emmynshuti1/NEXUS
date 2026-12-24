@@ -1,5 +1,6 @@
 import { useVirtualizer } from '@tanstack/react-virtual'
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { Person } from '../components/Avatar'
 import { Composer } from '../components/Composer'
 import { Feed, LogLines, look, QuickActions } from '../components/feeds'
 import { Icon } from '../components/Icon'
@@ -10,6 +11,7 @@ import { call } from '../lib/ipc'
 import type { ActivityEvent } from '../lib/types'
 import { onChanged, useApp } from '../store/app'
 import { useLogs } from './System'
+import { tint } from '../lib/theme'
 
 const SOURCE: Record<string, string> = { nexus: 'NEXUS', monitor: 'SYSTEM MONITOR', user: 'USER', system: 'SYSTEM' }
 const CATEGORIES = ['', 'system', 'monitor', 'command', 'ai', 'info', 'task', 'workflow', 'model', 'update', 'warning', 'error'] as const
@@ -21,7 +23,7 @@ export function body(e: ActivityEvent): [string, string] {
 }
 
 function Stream({ query }: { query: { category: string; text: string; from: number | null; to: number | null } }) {
-  const { open, fail, events: live } = useApp()
+  const { open, fail, events: live, settings, avatar } = useApp()
   const [list, set] = useState<ActivityEvent[]>([])
   const [more, setMore] = useState(true)
   const [loading, setLoading] = useState(true)
@@ -56,8 +58,8 @@ function Stream({ query }: { query: { category: string; text: string; from: numb
               <span className="ev-node" aria-hidden="true" />
               <time dateTime={new Date(e.ts).toISOString()}>{stamp(e.ts)}{newDay && <small>{dayLabel(e.ts)}</small>}</time>
               <button type="button" className="ev-card" onClick={() => open({ kind: 'event', event: e })}>
-                <span className={cx('ring lg', tone)}><Icon name={icon} size={28} stroke={1.8} /></span>
-                <span className="ev-tx"><strong>{SOURCE[e.source] ?? e.source.toUpperCase()}</strong><b>{msg}</b>{sub && <small>{sub}</small>}</span>
+                <span className={cx('ring lg', tone)}>{e.source === 'user' && avatar ? <Person size={43} /> : <Icon name={icon} size={28} stroke={1.8} />}</span>
+                <span className="ev-tx"><strong>{e.source === 'user' && settings.userName ? settings.userName : t(SOURCE[e.source] ?? e.source.toUpperCase())}</strong><b>{msg}</b>{sub && <small>{sub}</small>}</span>
                 <em className={cx('tag', e.level === 'error' ? 'red' : BADGE[badge])}>{t(badge.toUpperCase())}</em>
               </button>
             </article>
@@ -94,7 +96,7 @@ export function Activity() {
           </div>
           <span className="pill big ok"><i className="dot" />{t('LIVE')}</span>
           <button type="button" className="pill-btn" onClick={() => open({ kind: 'confirm', title: t('Clear all activity?'), body: t('Every recorded event will be permanently deleted. Conversations and tasks are not affected.'), action: t('Clear Activity'), danger: true, run: () => call('activity_clear').catch(fail) })}><Icon name="trash" size={21} />{t('Clear Activity')}</button>
-          {w > 0 && <svg className="head-line" width={w} height="16" fill="none" aria-hidden="true"><path d={`M2 6l6 7H${m - 58}l3-7h${Math.min(190, m - 80)}l5-5h${Math.max(10, m - Math.min(190, m - 80) - 60)}M${m + 60} 13H${w - 8}l6-6`} stroke="#1f7db8" strokeWidth="1.2" /><path d={`M2 6l6 7h22M${m - 55} 6h${Math.min(190, m - 80)}M${w - 40} 13h32l6-6`} stroke="#38bdec" strokeWidth="1.4" /></svg>}
+          {w > 0 && <svg className="head-line" width={w} height="16" fill="none" aria-hidden="true"><path d={`M2 6l6 7H${m - 58}l3-7h${Math.min(190, m - 80)}l5-5h${Math.max(10, m - Math.min(190, m - 80) - 60)}M${m + 60} 13H${w - 8}l6-6`} stroke={tint('#1f7db8')} strokeWidth="1.2" /><path d={`M2 6l6 7h22M${m - 55} 6h${Math.min(190, m - 80)}M${w - 40} 13h32l6-6`} stroke={tint('#38bdec')} strokeWidth="1.4" /></svg>}
         </header>
         {filter && (
           <div className="act-filter" role="search">

@@ -27,14 +27,30 @@ src-tauri/src/       core (Rust)
   hardware.rs        static hardware inventory (SMBIOS, DXGI, storage)
   providers/         one module per AI provider behind a common trait
   chat.rs            conversation engine: context window, streaming, tool loop
-  tools.rs           tool registry, validation, permissions, approval
+  tools.rs           tool registry, validation, permissions, approval, choice of tools for local models
+  actions.rs         the wider set of desktop actions
+  desktop.rs         sound, brightness, clipboard, windows, power, screen capture (Win32)
+  web.rs             reading an approved page, weather
+  daily.rs           briefing and computer health
+  calc.rs            exact arithmetic
   local.rs           runtime discovery, model recommendations, installs
   knowledge.rs       local document index (SQLite FTS5)
   voice.rs           offline speech recognition
+  speech.rs          online recognition and speech through the connected providers
+  hotkeys.rs         global shortcuts and the small listener that works while NEXUS is closed
+  updates.rs         release check, verified download, unattended installation
   automation.rs      reminders and workflows
   credentials.rs     Windows Credential Manager
 tests/visual/        reference fixtures and comparison tooling (never shipped)
 ```
+
+## Themes
+
+Colours are written as the hex values of the original design. The build (`scripts/theme-plugin.mjs`) turns each into an OKLCH formula of a few variables, and `tint()` does the same for SVG. Changing the variables gives every theme and accent with equal contrast. The original look returns the original values exactly.
+
+## Global shortcuts
+
+Windows sends a global shortcut only to a running program. `NEXUS.exe --shortcuts` is the same file without Tauri or WebView2: one hidden window and a message loop. It passes the key press to a running NEXUS, or starts it. The installer ends it with `--stop` before replacing the file.
 
 ## Principles
 

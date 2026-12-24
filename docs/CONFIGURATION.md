@@ -25,7 +25,23 @@ Plain `http` is accepted only for this computer and private network addresses.
 
 ## Command line
 
-`NEXUS.exe --minimized` starts in the system tray.
+| Option | Effect |
+|---|---|
+| `--minimized` | Starts in the system tray |
+| `--open` | Opens NEXUS or brings it to the front |
+| `--quick` | Opens only the quick assistant |
+| `--shortcuts` | Waits for the global shortcuts without starting NEXUS. Used by the start entry |
+| `--stop` | Ends NEXUS and the shortcut helper. Used by the installer |
+
+## Voice
+
+*Settings, Voice* offers every connected provider that can listen or speak. *Automatic* uses the online provider only while the active model is online too. For Kinyarwanda, Igbo, Luganda and Zulu, choose an online engine, because Whisper does not know them.
+
+For a compatible server, NEXUS looks for models with `whisper` or `transcribe` in their name for listening, and `tts`, `orpheus`, `kokoro` or `speech` for speaking.
+
+## Updates
+
+*Install automatically* downloads a new version in the background, compares it with the checksum GitHub publishes, and installs it when NEXUS closes. *Restart and install* does it at once. The portable edition only tells you about new versions.
 
 ## Workflows
 

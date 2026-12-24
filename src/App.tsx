@@ -1,22 +1,28 @@
 import { getCurrentWebview } from '@tauri-apps/api/webview'
-import { useEffect, useState } from 'react'
-import { confirmClear, Composer } from './components/Composer'
+import { getCurrentWindow } from '@tauri-apps/api/window'
+import { useCallback, useEffect, useState } from 'react'
+import { Composer } from './components/Composer'
 import { Dialogs } from './components/Dialogs'
+import { Guide, Tour } from './components/Guide'
 import { Emblem, Icon } from './components/Icon'
 import { Markdown } from './components/Markdown'
 import { Header, Sidebar } from './components/Shell'
-import { IconButton } from './components/ui'
+import { Splash } from './components/Splash'
+import { TalkView } from './components/Talk'
+import { cx, IconButton } from './components/ui'
+import { COMMANDS, pasteClipboard } from './lib/commands'
 import { t } from './lib/i18n'
 import { call, on } from './lib/ipc'
 import { shortcutFrom, sameShortcut } from './lib/shortcuts'
-import type { Screen } from './lib/types'
-import { toggleVoice, useVoice, useVoiceServices } from './lib/voice'
+import type { Message, Screen } from './lib/types'
+import { speakable, toggleVoice, useVoice, useVoiceServices } from './lib/voice'
 import { Activity } from './screens/Activity'
 import { Assistant } from './screens/Assistant'
 import { Dashboard } from './screens/Dashboard'
 import { Settings } from './screens/Settings'
 import { System } from './screens/System'
-import { useApp } from './store/app'
+import { botName, useApp } from './store/app'
+import { tint } from './lib/theme'
 
 const SCREENS: Record<Screen, () => React.ReactNode> = { dashboard: Dashboard, assistant: Assistant, system: System, activity: Activity, settings: Settings }
 
@@ -25,46 +31,85 @@ export function autoZoom(w: number, h: number, user: number): number {
   return Math.round(Math.min(2.4, Math.max(0.84, Math.min(w / 1678, h / 937))) * user * 100) / 100
 }
 
+let zoom = 1
 function useZoom() {
   const scale = useApp((s) => s.settings.uiScale)
   useEffect(() => {
     if (!scale) return
-    let zoom = 1
-    const fit = () => {
-      const z = autoZoom(innerWidth * zoom, innerHeight * zoom, scale)
+    let gone = false
+    const fit = async () => {
+      // devicePixelRatio contains the zoom, so the size of the window in its own units is known at any moment.
+      const screen = await getCurrentWindow().scaleFactor().catch(() => 0) || devicePixelRatio / zoom
+      if (gone) return
+      const k = devicePixelRatio / screen, z = autoZoom(innerWidth * k, innerHeight * k, scale)
       if (Math.abs(z - zoom) < 0.015) return
       zoom = z
       void getCurrentWebview().setZoom(z).catch(() => {})
     }
-    fit()
-    window.addEventListener('resize', fit)
-    return () => { window.removeEventListener('resize', fit); void getCurrentWebview().setZoom(1).catch(() => {}) }
+    void fit()
+    const h = () => void fit()
+    window.addEventListener('resize', h)
+    return () => { gone = true; window.removeEventListener('resize', h) }
   }, [scale])
+  useEffect(() => {
+    const wheel = (e: WheelEvent) => {
+      if (!e.ctrlKey) return
+      e.preventDefault()
+      if (Math.abs(e.deltaY) < 2) return
+      const { zoom: to, settings } = useApp.getState()
+      to(settings.uiScale + (e.deltaY < 0 ? 0.05 : -0.05))
+    }
+    window.addEventListener('wheel', wheel, { passive: false })
+    return () => window.removeEventListener('wheel', wheel)
+  }, [])
+}
+/** Shows the size for a moment after it changed. */
+function ZoomHint() {
+  const at = useApp((s) => s.zoomAt), scale = useApp((s) => s.settings.uiScale)
+  const [on, set] = useState(false)
+  useEffect(() => { if (!at) return; set(true); const h = setTimeout(() => set(false), 1600); return () => clearTimeout(h) }, [at])
+  if (!on) return null
+  return <div className="zoom-hint" role="status"><Icon name={scale >= 1 ? 'zoomIn' : 'zoomOut'} size={18} />{Math.round(scale * 100)}%{scale !== 1 && <button type="button" onClick={() => useApp.getState().zoom(1)}>{t('Reset')}</button>}</div>
 }
 
+const DIALOG_SAFE = ['settings', 'zoomIn', 'zoomOut', 'zoomReset', 'fullscreen', 'theme', 'speakReplies', 'readLast']
 function useShortcuts() {
   useEffect(() => {
     const h = (e: KeyboardEvent) => {
+      const { settings, modals, tour } = useApp.getState()
+      // The number pad has its own plus and minus.
+      const pad = e.ctrlKey && !e.altKey && !e.shiftKey ? { NumpadAdd: 'zoomIn', NumpadSubtract: 'zoomOut', Numpad0: 'zoomReset' }[e.code] : undefined
       const k = shortcutFrom(e)
-      if (!k) return
-      const { settings, go, select, open, modals } = useApp.getState()
-      const id = Object.keys(settings.shortcuts ?? {}).find((x) => sameShortcut(settings.shortcuts[x], k))
-      if (!id || id === 'quickAssistant' || (modals.length && id !== 'settings')) return
+      const id = pad ?? (k && Object.keys(settings.shortcuts ?? {}).find((x) => sameShortcut(settings.shortcuts[x], k)))
+      if (!id || !COMMANDS[id] || COMMANDS[id].global) return
       e.preventDefault()
-      const run: Record<string, () => void> = {
-        newConversation: () => { void select(null); go('assistant') }, clearChat: confirmClear, search: () => open({ kind: 'palette' }), voice: toggleVoice,
-        dashboard: () => go('dashboard'), assistant: () => go('assistant'), system: () => go('system'), activity: () => go('activity'), settings: () => go('settings'),
-      }
-      run[id]?.()
+      if (tour || document.querySelector('.guide,.splash,.talk') || (modals.length && !DIALOG_SAFE.includes(id))) return
+      COMMANDS[id].run()
     }
     window.addEventListener('keydown', h)
     // Browser menus and reload keys do not belong in a desktop application.
     const menu = (e: MouseEvent) => { if (!(e.target as HTMLElement).closest('input,textarea,.md,.me-tx')) e.preventDefault() }
-    const keys = (e: KeyboardEvent) => { if (e.key === 'F5' || (e.ctrlKey && ['r', 'p', 'j', 'u'].includes(e.key.toLowerCase())) || (e.ctrlKey && ['+', '-', '=', '0'].includes(e.key))) e.preventDefault() }
+    const keys = (e: KeyboardEvent) => { if (e.key === 'F5' || e.key === 'F3' || e.key === 'F7' || (e.ctrlKey && !e.altKey && ['r', 'p', 'j', 'u', 'g', 's', '+', '-', '=', '0'].includes(e.key.toLowerCase()))) e.preventDefault() }
     window.addEventListener('contextmenu', menu)
     window.addEventListener('keydown', keys)
     return () => { window.removeEventListener('keydown', h); window.removeEventListener('contextmenu', menu); window.removeEventListener('keydown', keys) }
   }, [])
+}
+
+/** Tells screen readers what arrived, and flashes the window for people who do not hear sounds. */
+function Announcer() {
+  const { settings } = useApp()
+  const [text, set] = useState(''), [flash, setFlash] = useState(false)
+  useEffect(() => {
+    const reply = (e: Event) => { const m = (e as CustomEvent<Message>).detail; if (settings.announceReplies && m.status === 'ok') set(`${botName(settings)}: ${speakable(m.content).slice(0, 600)}`) }
+    let h = 0
+    const alert = () => { if (!settings.visualAlerts) return; setFlash(true); clearTimeout(h); h = window.setTimeout(() => setFlash(false), 900) }
+    const off = on('reminder', alert)
+    window.addEventListener('nexus-reply', reply)
+    window.addEventListener('nexus-reply', alert)
+    return () => { off(); clearTimeout(h); window.removeEventListener('nexus-reply', reply); window.removeEventListener('nexus-reply', alert) }
+  }, [settings])
+  return <><div className="sr" aria-live="polite">{text}</div>{flash && <div className="flash" aria-hidden="true" />}</>
 }
 
 function MicBanner() {
@@ -74,53 +119,55 @@ function MicBanner() {
   return <div className="mic-banner" role="status"><Icon name="mic" size={15} />{t('The microphone is open. Say “Nexus” and your request.')}<button type="button" onClick={() => void save({ voiceActivation: false })}>{t('Turn off')}</button></div>
 }
 
-function Main() {
-  const { screen, settings, go } = useApp()
+function Main({ covered: splash }: { covered: boolean }) {
+  const { screen, settings, go, rail, tour, set, save, version, open } = useApp()
   useZoom()
   useShortcuts()
   useVoiceServices()
-  const [welcome, setWelcome] = useState(false)
-  useEffect(() => { if (!settings.firstRunDone) setWelcome(true) }, []) // eslint-disable-line react-hooks/exhaustive-deps
+  const [guide, setGuide] = useState(!settings.firstRunDone)
+  useEffect(() => {
+    if (splash || guide || !settings.firstRunDone || settings.seenVersion === version) return
+    void save({ seenVersion: version })
+    open({ kind: 'news' })
+  }, [splash]) // eslint-disable-line react-hooks/exhaustive-deps
+  const finish = (to?: { tab?: string; tour?: boolean }) => {
+    setGuide(false)
+    void save({ firstRunDone: true, seenVersion: version })
+    if (to?.tour) { go('dashboard'); set({ tour: true, settingsTab: to.tab ?? 'general' }) } else if (to?.tab) go('settings', to.tab)
+  }
   const View = SCREENS[screen]
   return (
-    <div className={`app s-${screen}`}>
-      <a className="skip" href="#main">{t('Skip to content')}</a>
-      <Header />
-      <Sidebar />
-      <main id="main" key={screen} tabIndex={-1}><View /></main>
-      <MicBanner />
-      <Dialogs />
-      {welcome && <Welcome done={(tab) => { setWelcome(false); void useApp.getState().save({ firstRunDone: true }); if (tab) go('settings', tab) }} />}
-    </div>
-  )
-}
-
-function Welcome({ done }: { done: (tab?: string) => void }) {
-  return (
-    <div className="welcome" role="dialog" aria-modal="true" aria-labelledby="wl">
-      <div className="panel f-main">
-        <Emblem size={84} /><h1 id="wl">{t('Welcome to NEXUS')}</h1>
-        <p>{t('NEXUS can use an AI model on this computer, or an online provider you choose. Nothing is sent anywhere until you add an online provider.')}</p>
-        <div className="wl-opts">
-          <button type="button" autoFocus onClick={() => done('local')}><Icon name="cpu" size={30} /><b>{t('Use a local model')}</b><small>{t('Private and works offline. NEXUS looks for models you already have and suggests ones that fit this computer.')}</small></button>
-          <button type="button" onClick={() => done('providers')}><Icon name="globe" size={30} /><b>{t('Connect an online provider')}</b><small>{t('OpenAI, Claude, Gemini or a compatible service, with your own API key.')}</small></button>
-        </div>
-        <button type="button" className="link" onClick={() => done()}>{t('Decide later')}</button>
+    <>
+      <div className={cx('app', `s-${screen}`, rail && 'rail')} inert={(guide || tour) || undefined}>
+        <a className="skip" href="#main">{t('Skip to content')}</a>
+        <Header />
+        <Sidebar />
+        <main id="main" key={screen} tabIndex={-1}><View /></main>
+        <MicBanner />
+        <Dialogs />
+        <ZoomHint />
       </div>
-    </div>
+      <TalkView />
+      <Announcer />
+      {guide && !splash && <Guide done={finish} />}
+      {tour && !splash && <Tour done={() => { set({ tour: false }); if (!useApp.getState().ai.model && settings.firstRunDone && useApp.getState().settingsTab !== 'general') go('settings', useApp.getState().settingsTab) }} />}
+    </>
   )
 }
+/** Known before the settings are read, because the last start left a note. */
+const showSplash = () => { try { return JSON.parse(localStorage.getItem('nexus-look') ?? '{}').splash !== false } catch { return true } }
 
 function Quick() {
-  const { messages, active, select } = useApp()
+  const { messages, active, select, settings } = useApp()
   const last = messages.slice(-6)
   useVoiceServices()
+  useEffect(() => { const h = (e: KeyboardEvent) => { const k = shortcutFrom(e); if (k && sameShortcut(settings.shortcuts.voice, k)) { e.preventDefault(); toggleVoice() } }; window.addEventListener('keydown', h); return () => window.removeEventListener('keydown', h) }, [settings.shortcuts.voice])
   useEffect(() => on('quick-shown', () => document.getElementById('composer')?.focus()), [])
   useEffect(() => { const h = (e: KeyboardEvent) => e.key === 'Escape' && void call('window_action', { action: 'hide' }); window.addEventListener('keydown', h); return () => window.removeEventListener('keydown', h) }, [])
   useEffect(() => { const b = document.querySelector('.quick-log'); if (b) b.scrollTop = b.scrollHeight }, [messages])
   return (
     <div className="quick-win panel f-main">
-      <header data-tauri-drag-region><Emblem size={30} /><b data-tauri-drag-region>NEXUS</b><span className="grow" data-tauri-drag-region />{active != null && <IconButton icon="plus" size={16} label={t('New conversation')} onClick={() => void select(null)} />}<IconButton icon="close" size={14} label={t('Close')} onClick={() => void call('window_action', { action: 'hide' })} /></header>
+      <header data-tauri-drag-region><Emblem size={30} /><b data-tauri-drag-region>{botName(settings).toUpperCase()}</b><span className="grow" data-tauri-drag-region /><button type="button" className="q-clip" onClick={() => void pasteClipboard()}><Icon name="copy" size={14} />{t('Copied text')}</button>{active != null && <IconButton icon="plus" size={16} label={t('New conversation')} onClick={() => void select(null)} />}<IconButton icon="close" size={14} label={t('Close')} onClick={() => void call('window_action', { action: 'hide' })} /></header>
       <div className="quick-log" role="log">{last.length ? last.map((m) => <div key={m.id} className={`q-${m.role}`}>{m.role === 'user' ? m.content : m.content ? <Markdown text={m.content} /> : m.error ? <p className="err">{(JSON.parse(m.error) as { message: string }).message}</p> : <span className="typing"><i /><i /><i /></span>}</div>) : <p className="hint">{t('Ask anything. Press Escape to hide this window.')}</p>}</div>
       <Composer variant="quick" /><Dialogs />
     </div>
@@ -128,12 +175,16 @@ function Quick() {
 }
 
 /** Gradients shared by every emblem. */
-const Defs = () => <svg width="0" height="0" style={{ position: 'absolute' }} aria-hidden="true"><defs><radialGradient id="nx-emblem"><stop offset="0" stopColor="#0668cf" stopOpacity=".7" /><stop offset=".7" stopColor="#033a80" stopOpacity=".35" /><stop offset="1" stopColor="#021a3c" stopOpacity="0" /></radialGradient></defs></svg>
+const Defs = () => <svg width="0" height="0" style={{ position: 'absolute' }} aria-hidden="true"><defs><radialGradient id="nx-emblem"><stop offset="0" stopColor={tint('#0668cf')} stopOpacity=".7" /><stop offset=".7" stopColor={tint('#033a80')} stopOpacity=".35" /><stop offset="1" stopColor={tint('#021a3c')} stopOpacity="0" /></radialGradient></defs></svg>
 
 export function App({ quick }: { quick: boolean }) {
   const { ready, boot } = useApp()
   const [err, setErr] = useState('')
-  useEffect(() => { void boot(quick).catch((e) => setErr(e.message)).finally(() => requestAnimationFrame(() => void call('ready').catch(() => {}))) }, [boot, quick])
+  // One opening screen from the first picture until everything is there.
+  const [splash, setSplash] = useState(() => !quick && showSplash())
+  const endSplash = useCallback(() => setSplash(false), [])
+  // The window appears with the first picture. The opening screen covers the rest of the loading.
+  useEffect(() => { requestAnimationFrame(() => void call('ready').catch(() => {})); void boot(quick).catch((e) => setErr(e.message)) }, [boot, quick])
   if (err) return <div className="fatal" role="alert"><Icon name="alert" size={40} /><h1>{t('NEXUS could not load its data')}</h1><p>{err}</p><button type="button" className="btn primary" onClick={() => location.reload()}>{t('Try again')}</button></div>
-  return <><Defs />{!ready ? <div className="boot"><Emblem size={72} /></div> : quick ? <Quick /> : <Main />}</>
+  return <><Defs />{ready ? (quick ? <Quick /> : <Main covered={splash} />) : !splash && <div className="boot"><Emblem size={72} /></div>}{splash && <Splash done={endSplash} />}</>
 }

@@ -25,6 +25,16 @@ export async function sendAudio(pcm: Int16Array): Promise<string> {
   }
 }
 
+/** WAV audio of a text. Empty when the Windows voice should speak instead. */
+export async function speechAudio(text: string): Promise<ArrayBuffer> {
+  try {
+    const r = await invoke<ArrayBuffer | number[] | null>('speech_say', { text })
+    return r instanceof ArrayBuffer ? r : new Uint8Array(r ?? []).buffer
+  } catch (e) {
+    throw toError(e)
+  }
+}
+
 /** Subscribes for the lifetime of an effect. Safe if the effect is torn down before the subscription exists. */
 export function on<T>(event: string, handler: (payload: T) => void): () => void {
   let off: UnlistenFn | null = null

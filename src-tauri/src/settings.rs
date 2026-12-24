@@ -3,10 +3,10 @@ use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 
 macro_rules! settings {
-    ($($name:ident : $ty:ty = $default:expr),* $(,)?) => {
+    ($($(#[$m:meta])* $name:ident : $ty:ty = $default:expr),* $(,)?) => {
         #[derive(Debug, Clone, Serialize, Deserialize, PartialEq)]
         #[serde(default, rename_all = "camelCase")]
-        pub struct Settings { $(pub $name: $ty),* }
+        pub struct Settings { $($(#[$m])* pub $name: $ty),* }
         impl Default for Settings { fn default() -> Self { Self { $($name: $default),* } } }
     };
 }
@@ -23,6 +23,12 @@ settings! {
     notifications: bool = true,
     notify_replies: bool = true,
     first_run_done: bool = false,
+    /// The version whose news were shown last.
+    seen_version: String = String::new(),
+    splash: bool = true,
+    sounds: bool = false,
+    weather_place: String = String::new(),
+    quick_commands: Vec<String> = ["task", "calendar", "info", "updates", "clear", "workflow"].map(String::from).to_vec(),
     // appearance
     ui_scale: f32 = 1.0,
     text_scale: f32 = 1.0,
@@ -31,6 +37,20 @@ settings! {
     animations: bool = true,
     reduced_motion: String = "system".into(),
     high_contrast: bool = false,
+    theme: String = "dark".into(),
+    accent: String = "blue".into(),
+    accent_hue: i32 = 0,
+    font: String = "nexus".into(),
+    color_vision: String = "normal".into(),
+    message_width: String = "normal".into(),
+    line_spacing: f32 = 1.0,
+    strong_focus: bool = false,
+    underline_links: bool = false,
+    large_targets: bool = false,
+    solid_panels: bool = false,
+    announce_replies: bool = true,
+    visual_alerts: bool = false,
+    suggestions: bool = true,
     hardware_acceleration: bool = true,
     // assistant
     default_provider: Option<String> = None,
@@ -41,6 +61,8 @@ settings! {
     context_tokens: u32 = 8192,
     effort: String = "default".into(),
     persona: String = String::new(),
+    assistant_name: String = String::new(),
+    tone: String = "balanced".into(),
     memory_enabled: bool = true,
     tools_enabled: bool = true,
     knowledge_enabled: bool = false,
@@ -52,10 +74,14 @@ settings! {
     model_dirs: Vec<String> = vec![],
     // voice
     mic_id: String = String::new(),
-    stt_engine: String = "local".into(),
+    stt_engine: String = "auto".into(),
     stt_model: String = "base".into(),
     stt_language: String = "auto".into(),
+    auto_send: bool = false,
     speak_replies: bool = false,
+    tts_engine: String = "auto".into(),
+    /// Chosen voice per provider id.
+    cloud_voices: BTreeMap<String, String> = BTreeMap::new(),
     tts_voice: String = String::new(),
     tts_rate: f32 = 1.0,
     voice_mode: String = "toggle".into(),
@@ -77,6 +103,10 @@ settings! {
     // updates
     update_check: bool = true,
     update_prereleases: bool = false,
+    /// "auto" downloads and installs, "download" waits for a click, "notify" only tells.
+    update_mode: String = "auto".into(),
+    /// Keep the two global shortcuts working while NEXUS is closed.
+    background_shortcuts: bool = true,
     shortcuts: BTreeMap<String, String> = default_shortcuts(),
 }
 
@@ -91,7 +121,35 @@ pub fn default_shortcuts() -> BTreeMap<String, String> {
         ("activity", "Ctrl+4"),
         ("settings", "Ctrl+,"),
         ("voice", "Ctrl+M"),
+        ("openApp", "Alt+N"),
         ("quickAssistant", "Ctrl+Alt+Space"),
+        ("conversationMode", "Ctrl+Shift+M"),
+        ("speakReplies", "Ctrl+Shift+V"),
+        ("readLast", "Ctrl+Shift+R"),
+        ("copyLast", "Ctrl+Shift+C"),
+        ("regenerate", "Ctrl+Shift+G"),
+        ("privateChat", "Ctrl+Shift+N"),
+        ("findInChat", "Ctrl+F"),
+        ("nextChat", "Ctrl+PageDown"),
+        ("previousChat", "Ctrl+PageUp"),
+        ("focusComposer", "Ctrl+I"),
+        ("attach", "Ctrl+O"),
+        ("screenshot", "Ctrl+Shift+S"),
+        ("models", "Ctrl+Shift+P"),
+        ("newTask", "Ctrl+T"),
+        ("calendar", "Ctrl+Shift+D"),
+        ("workspace", "Ctrl+Shift+W"),
+        ("briefing", "Ctrl+B"),
+        ("focusTimer", "Ctrl+Shift+F"),
+        ("insights", "Ctrl+Shift+I"),
+        ("theme", "Ctrl+Shift+L"),
+        ("sidebar", "Ctrl+\\"),
+        ("fullscreen", "F11"),
+        ("zoomIn", "Ctrl+="),
+        ("zoomOut", "Ctrl+-"),
+        ("zoomReset", "Ctrl+0"),
+        ("cheatSheet", "Ctrl+/"),
+        ("help", "F1"),
     ]
     .into_iter()
     .map(|(a, b)| (a.to_string(), b.to_string()))
@@ -116,13 +174,30 @@ impl Settings {
         one_of(&mut self.globe_quality, &["high", "balanced", "static", "off"]);
         one_of(&mut self.reduced_motion, &["system", "on", "off"]);
         one_of(&mut self.effort, &["default", "low", "medium", "high"]);
-        one_of(&mut self.stt_engine, &["local", "openai"]);
+        // An engine is a fixed name or the id of a provider.
+        for e in [&mut self.stt_engine, &mut self.tts_engine] {
+            if e.is_empty() || e.len() > 80 || !e.chars().all(|c| c.is_ascii_alphanumeric() || c == '-') {
+                *e = "auto".into();
+            }
+        }
+        one_of(&mut self.theme, &["dark", "midnight", "light", "system"]);
+        one_of(&mut self.accent, &["blue", "teal", "green", "violet", "magenta", "amber", "custom"]);
+        one_of(&mut self.font, &["nexus", "system", "readable", "dyslexic"]);
+        one_of(&mut self.color_vision, &["normal", "redgreen", "blueyellow", "mono"]);
+        one_of(&mut self.message_width, &["normal", "wide", "full"]);
+        one_of(&mut self.tone, &["balanced", "concise", "friendly", "professional", "teacher", "creative"]);
+        one_of(&mut self.update_mode, &["auto", "download", "notify"]);
+        self.accent_hue = self.accent_hue.rem_euclid(360);
+        self.line_spacing = clamp_f(self.line_spacing, 1.0, 1.8, 1.0);
+        self.assistant_name.truncate(floor_char(&self.assistant_name, 24));
+        self.weather_place.truncate(floor_char(&self.weather_place, 80));
+        self.quick_commands.truncate(6);
         one_of(&mut self.stt_model, &["base", "tiny", "small"]);
         one_of(&mut self.voice_mode, &["toggle", "hold"]);
         one_of(&mut self.temp_unit, &["C", "F"]);
         one_of(&mut self.keep_alive, &["5m", "0", "30m", "2h", "-1"]);
-        self.ui_scale = clamp_f(self.ui_scale, 0.8, 1.6, 1.0);
-        self.text_scale = clamp_f(self.text_scale, 0.9, 1.5, 1.0);
+        self.ui_scale = clamp_f(self.ui_scale, 0.5, 3.0, 1.0);
+        self.text_scale = clamp_f(self.text_scale, 0.8, 2.0, 1.0);
         self.glow = clamp_f(self.glow, 0.0, 1.5, 1.0);
         self.tts_rate = clamp_f(self.tts_rate, 0.5, 2.0, 1.0);
         self.temperature = self.temperature.filter(|v| v.is_finite()).map(|v| v.clamp(0.0, 2.0));
@@ -138,8 +213,12 @@ impl Settings {
         self.persona.truncate(floor_char(&self.persona, 4000));
         self.user_name.truncate(floor_char(&self.user_name, 60));
         self.tool_permissions.retain(|_, v| matches!(v.as_str(), "allow" | "ask" | "deny"));
+        // A shortcut that is new in this version must not take keys the user has given to something else.
         for (k, v) in default_shortcuts() {
-            self.shortcuts.entry(k).or_insert(v);
+            if !self.shortcuts.contains_key(&k) {
+                let taken = self.shortcuts.values().any(|x| x.eq_ignore_ascii_case(&v));
+                self.shortcuts.insert(k, if taken { String::new() } else { v });
+            }
         }
         self
     }
@@ -174,9 +253,20 @@ mod tests {
         )
         .unwrap();
         let s = s.sanitize();
-        assert_eq!((s.language.as_str(), s.ui_scale, s.poll_ms, s.temperature), ("en", 1.6, 1000, Some(2.0)));
+        assert_eq!((s.language.as_str(), s.ui_scale, s.poll_ms, s.temperature), ("en", 3.0, 1000, Some(2.0)));
         assert_eq!(s.tool_permissions.len(), 1);
         assert_eq!(s.shortcuts["newConversation"], "Ctrl+N");
+    }
+    #[test]
+    fn new_shortcuts_respect_the_users_own() {
+        let s: Settings = serde_json::from_str(r#"{"shortcuts":{"search":"Alt+N"},"sttEngine":"../x","quickCommands":["a","b","c","d","e","f","g"]}"#).unwrap();
+        let s = s.sanitize();
+        assert_eq!((s.shortcuts["search"].as_str(), s.shortcuts["openApp"].as_str(), s.stt_engine.as_str(), s.quick_commands.len()), ("Alt+N", "", "auto", 6));
+        let d = default_shortcuts();
+        let mut all: Vec<_> = d.values().collect();
+        all.sort();
+        all.dedup();
+        assert_eq!(all.len(), d.len(), "two actions share a shortcut");
     }
     #[test]
     fn privacy_defaults_are_conservative() {

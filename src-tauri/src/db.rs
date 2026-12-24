@@ -56,6 +56,11 @@ const MIGRATIONS: &[&str] = &[
     CREATE VIRTUAL TABLE kb_fts USING fts5(body, doc_id UNINDEXED, tokenize='unicode61 remove_diacritics 2');
     CREATE TRIGGER kb_docs_delete AFTER DELETE ON kb_docs BEGIN DELETE FROM kb_fts WHERE doc_id = old.id; END;
     "#,
+    r#"
+    ALTER TABLE messages ADD COLUMN starred INTEGER NOT NULL DEFAULT 0;
+    CREATE INDEX messages_starred ON messages(starred) WHERE starred=1;
+    CREATE TABLE focus(id INTEGER PRIMARY KEY, started_at INTEGER NOT NULL, minutes INTEGER NOT NULL, label TEXT NOT NULL DEFAULT '');
+    "#,
 ];
 
 pub struct Db {

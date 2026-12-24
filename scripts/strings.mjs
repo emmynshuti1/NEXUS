@@ -12,11 +12,19 @@ for (const f of files('src').filter((f) => !f.endsWith('fr.ts'))) {
 const extra = (f, re) => { for (const m of readFileSync(f, 'utf8').matchAll(re)) for (const g of m.slice(1)) if (g) keys.add(un(g)) }
 extra('src/components/Shell.tsx', /\['(?:dashboard|assistant|system|activity)', '\w+', '(\w+)'\]/g)
 extra('src/components/Dialogs.tsx', /\['(?:conversations|activity|tasks|notes|memories|metrics|workflows|folders|credentials)', '([^']+)', '([^']+)'\]/g)
-extra('src/components/Dialogs.tsx', /\['(?:tasks|reminders|notes|prompts|workflows|documents)', '\w+', '([^']+)'\]/g)
+extra('src/components/Dialogs.tsx', /\['(?:tasks|reminders|notes|prompts|workflows|documents|saved)', '\w+', '([^']+)'\]/g)
 extra('src/components/Dialogs.tsx', /(?:systemCheck|openApp|openUrl|notify|note|task|wait|ask): \['([^']+)', '([^']*)'\]/g)
 extra('src/components/Dialogs.tsx', /\b[mg]\('\w+', '([^']+)'/g)
 extra('src/screens/Settings.tsx', /\['\w+', '\w+', '([^']+)', (?:\w+|\(\))/g)
-extra('src/screens/Settings.tsx', /\['(?:newConversation|clearChat|search|dashboard|assistant|system|activity|settings|voice|quickAssistant)', '([^']+)'\]/g)
+extra('src/lib/commands.ts', /group: '([^']+)', label: '([^']+)'/g)
+extra('src/lib/commands.ts', /icon: '\w+', label: '([^']+)', run/g)
+extra('src/screens/Settings.tsx', /\w+: \['\w+', '([^']+)'\]/g)
+extra('src/components/Guide.tsx', /title: '([^']+)', text: '([^']+)'/g)
+extra('src/components/Guide.tsx', /^  \['\w+', '([^']+)', '([^']+)'\]/gm)
+extra('src-tauri/src/actions.rs', /^ {4}"\w+" \w+ \w+ "([^"]+)" "([^"]+)"/gm)
+extra('src-tauri/src/web.rs', /=> "([A-Z][^"]+)"/g)
+extra('src-tauri/src/daily.rs', /"(?:serious|advice)", "([^"]+)"/g)
+extra('src-tauri/src/actions.rs', /activity::info\(app, "\w+", "\w+", "\w+", "([^"]+)"/g)
 extra('src/screens/Dashboard.tsx', /(?:completed|running|pending|failed|cancelled): '(\w+)'/g)
 extra('src-tauri/src/tools.rs', /Def \{ name: "\w+", title: "([^"]+)"/g)
 extra('src-tauri/src/tools.rs', /description: "([^"]+)" \}/g)
@@ -26,6 +34,7 @@ for (const f of files('src-tauri/src').concat(readdirSync('src-tauri/src').filte
 extra('src-tauri/src/lib.rs', /activity::(?:info|warn)\(&h, "\w+", "\w+", "\w+", "([^"]+)"/g)
 extra('src-tauri/src/monitor.rs', /\("(?:cpu|memory|storage|battery)", [^"]*"([^"]+)"/g)
 for (const k of ['SYSTEM', 'MONITOR', 'COMMAND', 'AI', 'INFO', 'TASK', 'WORKFLOW', 'MODEL', 'UPDATE', 'WARNING', 'ERROR', 'offline', 'blocked', 'preparing', 'downloading', 'verifying', 'testing', 'installing', 'Network connected', 'Network disconnected', 'User command executed', 'Message sent', 'System check completed with warnings', 'System check completed', 'Real-time telemetry started.', 'Ollama is ready.', 'Monitoring continued.', 'NEXUS may read documents in it.', 'API keys are not included.', 'A network connection is available.', 'The network connection was lost.']) keys.add(k)
+for (const k of [...keys]) if (k.startsWith('#')) keys.delete(k)
 for (const k of ['', 'https://', 'NEXUS', 'mode', 'checkbox', 'document', 'bolt']) keys.delete(k)
 if (process.argv.includes('--list')) console.log([...keys].join('\n'))
 else {
@@ -33,5 +42,5 @@ else {
   const have = new Set([...fr.matchAll(/^ {2}(?:'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)"|(\w+)): /gm)].map((m) => un(m[1] ?? m[2] ?? m[3])))
   const miss = [...keys].filter((k) => !have.has(k))
   console.log(`${keys.size} strings, ${miss.length} untranslated`)
-  if (miss.length) { console.log(miss.slice(0, 40).join('\n')); process.exitCode = 1 }
+  if (miss.length) { console.log(miss.slice(0, process.argv.includes('--all') ? 1e4 : 40).join('\n')); process.exitCode = 1 }
 }

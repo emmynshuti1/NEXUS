@@ -3,7 +3,7 @@
 **Windows says it protected my PC.** Releases are not code-signed. Check the file against `SHA256SUMS.txt`, then choose *More info*, *Run anyway*.
 
 ```powershell
-Get-FileHash .\NEXUS-Setup-x64-1.0.0.msi -Algorithm SHA256
+Get-FileHash .\NEXUS-Setup-x64-1.1.0.msi -Algorithm SHA256
 ```
 
 **NEXUS does not start, or the window stays empty.** Install the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Windows 11 includes it. If the window shows display faults, turn off *Settings, Appearance, Use the graphics card for drawing* and restart.
@@ -20,9 +20,13 @@ Get-FileHash .\NEXUS-Setup-x64-1.0.0.msi -Algorithm SHA256
 
 **Temperature shows "Not available".** Many computers offer no temperature reading to normal applications. NEXUS does not estimate one.
 
-**The microphone does not work.** Check *Windows Settings, Privacy and security, Microphone*, including *Let desktop apps access your microphone*. Download the offline speech engine in *Settings, Voice*.
+**The microphone does not work.** Check *Windows Settings, Privacy and security, Microphone*, including *Let desktop apps access your microphone*. Choose an online engine or download the offline one in *Settings, Voice*.
 
-**Ctrl+Alt+Space does nothing.** Another application may own the combination. Change it in *Settings, Keyboard Shortcuts*.
+**Alt+N or Ctrl+Alt+Space does nothing.** Another application may own the combination. Change it in *Settings, Keyboard Shortcuts*. If it works only while NEXUS is open, turn on *Also when NEXUS is closed* there.
+
+**The online voice does not work.** NEXUS then uses the Windows voice and shows the reason once. A free Gemini key allows only a few spoken replies per minute and day. *Settings, Voice, Listen to a sample* tries it again.
+
+**Everything is too large or too small.** Ctrl+0 returns to the normal size.
 
 **Reminders do not appear.** NEXUS has to be running. Turn on *Keep running when the window is closed*.
 

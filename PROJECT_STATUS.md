@@ -4,7 +4,7 @@ Working notes for whoever continues this project. Results of testing are in [TES
 
 ## Phase
 
-1.0.0 release.
+1.1.0 release.
 
 ## Requirements checklist
 
@@ -14,13 +14,18 @@ Working notes for whoever continues this project. Results of testing are in [TES
 | Match with the four designs | Implemented and verified as a close match, not pixel-perfect |
 | Local AI with Ollama: discovery, chat, tools, recommendations | Implemented and verified |
 | LM Studio, llama.cpp, vLLM | Implemented, awaiting live verification |
-| OpenAI, Claude, Gemini | Implemented, awaiting live verification with valid keys |
+| Gemini chat | Implemented. The owner confirmed it with a real key |
+| OpenAI, Claude | Implemented, awaiting live verification with valid keys |
 | Conversations, attachments, Markdown, branching, comparison | Implemented and verified |
 | Desktop actions with permissions | Implemented and verified |
 | Hardware monitoring | Implemented and verified. Temperature awaits a computer with a readable sensor |
 | Offline speech to text | Implemented. Engine verified, microphone awaiting live verification |
-| Hands-free conversation | Not implemented |
-| Speech output | Implemented and verified |
+| Online speech to text and speech output | Implemented and verified with a mock provider and recorded sound, awaiting live verification with a valid key |
+| Spoken conversation | Implemented and verified the same way |
+| Global shortcuts while NEXUS is closed | Implemented and verified |
+| Updates that install themselves | Implemented, see the test report |
+| Themes, profile picture, guide, tour, opening screen | Implemented and verified |
+| 78 desktop actions | Implemented. Power actions and emptying the Recycle Bin were not triggered |
 | Tasks, reminders, calendar, notes, prompts, workflows | Implemented and verified |
 | Document search and memory | Implemented and verified |
 | Quick assistant, tray, notifications, command palette, shortcuts | Implemented and verified |
@@ -44,6 +49,12 @@ Working notes for whoever continues this project. Results of testing are in [TES
 | Per-user MSI with its own identity | No administrator rights, no conflict with other applications called NEXUS |
 | Paths are stripped from binaries | Compilers embed the name of the Windows account otherwise. `scripts/package.mjs` refuses to package if one remains |
 
+| Shortcut helper is the same program without a web view | Windows delivers global shortcuts only to a running process. This one needs under 2 MB |
+| Accents and light theme are formulas of the original colours | One source of colours, equal contrast in every theme |
+| Automatic voice stays offline with local models | Speaking to a private model must not send the voice to a provider |
+| OpenAI speech uses the speech endpoint while its models exist, then audio chat | OpenAI ends those models on 6 January 2027 |
+| Local models hear of at most 16 actions | 78 descriptions would fill their context |
+
 ## Problems found and fixed during development
 
 - Context menus were hidden behind the main area, and dialogs focused the close button instead of the safe choice
@@ -56,7 +67,7 @@ Working notes for whoever continues this project. Results of testing are in [TES
 ## Not done
 
 - Code signing: no certificate is available
-- Live tests of OpenAI, Claude and Gemini: no keys were available. Their adapters are tested against a mock server
+- Live tests of OpenAI and Claude, and of Gemini speech: no keys were available. Their adapters are tested against a mock server
 - Snap layout flyout when hovering over the maximise button: Windows offers it only for native title bars. Dragging to edges and Win+arrow keys work
 - ARM64 build, plugins, deep links
 

@@ -8,6 +8,7 @@ import { t } from '../lib/i18n'
 import { call } from '../lib/ipc'
 import type { ActivityEvent, Hardware, Point } from '../lib/types'
 import { onChanged, useApp } from '../store/app'
+import { tint } from '../lib/theme'
 
 let cached: Hardware | null = null
 /** Hardware rarely changes while the app is open. Only the address is refreshed when the network does. */
@@ -104,8 +105,8 @@ export function System() {
   const b = snap?.battery ?? null
   const na = t('Not available')
   const bars: [string, string, string, number | null, string][] = [
-    ['cpu', 'CPU', 'cpu', snap?.cpu ?? null, 'cpu'], ['memory', t('Memory'), 'memory', snap?.mem ?? null, 'gpu'],
-    ['storage', t('Storage'), 'storage', snap?.disk ?? null, 'brain'], ['battery', t('Battery'), 'battery', b?.percent ?? null, 'batteryV'],
+    ['cpu', 'CPU', 'cpu', snap?.cpu ?? null, 'cpu'], ['memory', t('Memory'), 'memory', snap?.mem ?? null, 'memory'],
+    ['storage', t('Storage'), 'storage', snap?.disk ?? null, 'storage'], ['battery', t('Battery'), 'battery', b?.percent ?? null, 'batteryV'],
   ]
   const rows: [string, string][] = h ? [
     ['OS', shortOs(h.os)], ['CPU', shortCpu(h.cpu)], ['RAM', `${(h.ramTotal / 1073741824).toFixed(1)} GB${h.ramType ? ` (${h.ramType})` : ''}`],
@@ -119,7 +120,7 @@ export function System() {
           <Emblem size={56} variant="scan" />
           <div><h1 id="sm-h">{t('SYSTEM MONITOR')}</h1><p>{t('REAL-TIME HARDWARE AND SYSTEM TELEMETRY')}</p></div>
           <span className="live-tab"><i className="dot" />{t('LIVE')}</span>
-          {hw > 0 && <svg className="head-line" width={hw} height="12" fill="none" aria-hidden="true"><path d={`M4 1l6 7H${hw - 12}l6-6`} stroke="#1f669f" strokeWidth="1.2" /><path d={`M4 1l6 7h20M${hw - 30} 8h18l6-6`} stroke="#48a8e6" strokeWidth="1.4" /></svg>}
+          {hw > 0 && <svg className="head-line" width={hw} height="12" fill="none" aria-hidden="true"><path d={`M4 1l6 7H${hw - 12}l6-6`} stroke={tint('#1f669f')} strokeWidth="1.2" /><path d={`M4 1l6 7h20M${hw - 30} 8h18l6-6`} stroke={tint('#48a8e6')} strokeWidth="1.4" /></svg>}
         </header>
         <div className="big-row">
           <Big tone="cpu" icon="cpu" value={snap?.cpu ?? null} label={t('CPU USAGE')} history={hist((s) => s.cpu)} detail={<>{snap?.cpuMhz ? `${(snap.cpuMhz / 1000).toFixed(1)} GHz` : snap ? na : '…'}<i>|</i>{h ? t('{n} Cores', { n: h.cores }) : '…'}</>} />
@@ -155,7 +156,7 @@ export function System() {
         {!h && <div className="skeleton" aria-label={t('Loading')} />}
       </Panel>
 
-      <Panel frame="main" className="sys-hw" title={t('HARDWARE OVERVIEW')} icon={<Icon name="brain" size={20} className="mini-ic" />}>
+      <Panel frame="main" className="sys-hw" title={t('HARDWARE OVERVIEW')} icon={<Icon name="cpu" size={20} className="mini-ic" />} right={<button type="button" className="link" onClick={() => open({ kind: 'health' })}>{t('Health check')}</button>}>
         <ul>{bars.map(([tone, label, , v, icon]) => <li key={tone} className={tone}><span className="hw-ic"><Icon name={icon} size={23} stroke={1.9} /></span><div className="meter"><span>{label}</span><b>{!snap ? '…' : v == null ? na : pct(v)}</b><Bar value={v} tone={tone} /></div></li>)}</ul>
       </Panel>
 
@@ -166,7 +167,7 @@ export function System() {
             <Tile icon="monitor" label={t('System Info')} onClick={() => open({ kind: 'info' })} />
             <Tile icon="batteryV" label={t('Battery')} onClick={() => open({ kind: 'battery' })} />
             <Tile icon="wifi" label={t('Network')} onClick={() => open({ kind: 'network' })} />
-            <Tile icon="gear" label={t('Process List')} onClick={() => open({ kind: 'processes' })} />
+            <Tile icon="process" label={t('Process List')} onClick={() => open({ kind: 'processes' })} />
             <Tile icon="disk" label={t('Disk Usage')} onClick={() => open({ kind: 'disks' })} />
             <Tile icon="thermometer" label={t('Temperature')} onClick={() => open({ kind: 'temperature' })} />
           </div>

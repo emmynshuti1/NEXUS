@@ -1,9 +1,8 @@
 //! Speech recognition. The local engine is whisper.cpp, downloaded once at the user's request. Audio is written to a
 //! private temporary file only while it is being transcribed.
 use crate::{
-    activity, chat, credentials, download,
+    activity, download,
     error::{Error, Result},
-    providers,
     state::AppState,
 };
 use serde::Serialize;
@@ -112,8 +111,8 @@ fn unzip(z: &Path, to: &Path) -> Result<()> {
     Ok(())
 }
 
-/// 16-bit mono PCM at 16 kHz to a WAV file image.
-pub fn wav(pcm: &[u8]) -> Vec<u8> {
+/// 16-bit mono PCM to a WAV file image.
+pub fn wav(pcm: &[u8], rate: u32) -> Vec<u8> {
     let n = pcm.len() as u32;
     let mut o = Vec::with_capacity(pcm.len() + 44);
     o.extend(b"RIFF");
@@ -122,8 +121,8 @@ pub fn wav(pcm: &[u8]) -> Vec<u8> {
     o.extend(16u32.to_le_bytes());
     o.extend(1u16.to_le_bytes());
     o.extend(1u16.to_le_bytes());
-    o.extend(16_000u32.to_le_bytes());
-    o.extend(32_000u32.to_le_bytes());
+    o.extend(rate.to_le_bytes());
+    o.extend((rate * 2).to_le_bytes());
     o.extend(2u16.to_le_bytes());
     o.extend(16u16.to_le_bytes());
     o.extend(b"data");
@@ -156,8 +155,11 @@ pub async fn transcribe(app: &AppHandle, pcm: Vec<u8>) -> Result<String> {
     if pcm.len() > 32_000 * 600 {
         return Err(Error::invalid("Recordings can be up to ten minutes long."));
     }
-    let w = wav(&pcm);
-    let text = if s.stt_engine == "openai" { cloud(&st, w).await? } else { local(&st, &s.stt_model, &s.stt_language, w).await? };
+    let w = wav(&pcm, 16_000);
+    let text = match crate::speech::listener(&st)? {
+        Some(p) => crate::speech::transcribe(&st, &p, w, &s.stt_language).await?,
+        None => local(&st, &s.stt_model, &s.stt_language, w).await?,
+    };
     let t = clean(&text);
     if t.is_empty() { Err(Error::invalid("No speech was recognised.")) } else { Ok(t) }
 }
@@ -194,44 +196,12 @@ async fn local(st: &AppState, m: &str, lang: &str, w: Vec<u8>) -> Result<String>
     Ok(String::from_utf8_lossy(&o.stdout).to_string())
 }
 
-async fn cloud(st: &AppState, w: Vec<u8>) -> Result<String> {
-    if st.cfg().local_only {
-        return Err(Error::Denied("Local-only mode is on, so online speech recognition is blocked.".into()));
-    }
-    let cfg = chat::provider_configs(st)?.into_iter().find(|c| c.kind == "openai").ok_or_else(|| Error::invalid("Add OpenAI in Settings, AI Providers first."))?;
-    let key = credentials::get(&cfg.id)?.ok_or_else(|| Error::provider("auth", "Add your OpenAI key in Settings first."))?;
-    let list = providers::get_json(st.http.get(format!("{}/models", cfg.base_url)).bearer_auth(&key)).await?;
-    let m = pick_stt(&list);
-    let form = reqwest::multipart::Form::new()
-        .text("model", m)
-        .part("file", reqwest::multipart::Part::bytes(w).file_name("speech.wav").mime_str("audio/wav").map_err(Error::from)?);
-    let r = st.http.post(format!("{}/audio/transcriptions", cfg.base_url)).bearer_auth(&key).multipart(form).send().await?;
-    let status = r.status();
-    let t = r.text().await?;
-    if !status.is_success() {
-        return Err(providers::http_error(status.as_u16(), &t));
-    }
-    Ok(serde_json::from_str::<serde_json::Value>(&t)?["text"].as_str().unwrap_or("").to_string())
-}
-
-/// Newest transcription model the account offers.
-fn pick_stt(list: &serde_json::Value) -> String {
-    list["data"]
-        .as_array()
-        .into_iter()
-        .flatten()
-        .filter_map(|m| Some((m["created"].as_i64().unwrap_or(0), m["id"].as_str()?)))
-        .filter(|(_, id)| id.contains("transcribe") && !id.contains("diarize") && !id.contains("realtime"))
-        .max()
-        .map_or_else(|| "whisper-1".into(), |m| m.1.to_string())
-}
-
 #[cfg(test)]
 mod tests {
     use super::*;
     #[test]
     fn wav_header() {
-        let w = wav(&[0; 100]);
+        let w = wav(&[0; 100], 16_000);
         assert_eq!((w.len(), &w[0..4], u32::from_le_bytes(w[40..44].try_into().unwrap())), (144, &b"RIFF"[..], 100));
     }
     #[test]
@@ -239,10 +209,5 @@ mod tests {
         assert_eq!(clean(" [BLANK_AUDIO] \n"), "");
         assert_eq!(clean(" Hello (wind) there.\n"), "Hello there.");
         assert_eq!(clean("a) b"), "a) b");
-    }
-    #[test]
-    fn transcription_model_choice() {
-        assert_eq!(pick_stt(&json!({"data":[{"id":"a-transcribe","created":1},{"id":"b-transcribe","created":2},{"id":"c-transcribe-diarize","created":3}]})), "b-transcribe");
-        assert_eq!(pick_stt(&json!({})), "whisper-1");
     }
 }

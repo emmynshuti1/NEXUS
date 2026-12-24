@@ -77,24 +77,122 @@ pub async fn check(st: &AppState) -> Result<Updates> {
     Ok(Updates { available: newer(&releases, &current, st.cfg().update_prereleases), current, releases })
 }
 
-/// Downloads the installer, checks it against the hash GitHub publishes, and hands it to Windows Installer.
-pub async fn install(app: AppHandle) -> Result<()> {
+/// An installer that has been downloaded and matched against the hash GitHub publishes.
+#[derive(Debug, Clone)]
+pub struct Ready {
+    pub version: String,
+    path: std::path::PathBuf,
+    sha: String,
+}
+
+/// Only the installed edition can replace itself. The portable edition and development builds point to the download page.
+pub fn installable() -> bool {
+    let dir = winreg::RegKey::predef(winreg::enums::HKEY_CURRENT_USER)
+        .open_subkey(r"Software\emmynshuti1\NEXUS Command Center")
+        .and_then(|k| k.get_value::<String, _>("InstallDir"));
+    let (Ok(dir), Ok(exe)) = (dir, std::env::current_exe()) else { return false };
+    exe.parent().is_some_and(|p| std::path::Path::new(&dir).canonicalize().is_ok_and(|a| p.canonicalize().is_ok_and(|b| a == b)))
+}
+
+pub fn ready(st: &AppState) -> Option<Ready> {
+    st.update.lock().unwrap_or_else(|p| p.into_inner()).clone()
+}
+
+/// Downloads the newest installer and keeps it for later. Does nothing if that has already happened.
+pub async fn prepare(app: &AppHandle) -> Result<Ready> {
     let st = app.state::<AppState>();
     let r = check(&st).await?.available.ok_or_else(|| Error::invalid("NEXUS is up to date."))?;
+    if let Some(x) = ready(&st).filter(|x| x.version == r.version) {
+        return Ok(x);
+    }
+    if !installable() {
+        return Err(Error::invalid("This edition of NEXUS does not update itself. Open the release page instead."));
+    }
     let (url, sha, _) = r.msi.ok_or_else(|| Error::invalid("This release has no installer. Open the release page instead."))?;
     let cancel = st.begin_job("install-update");
-    let dest = st.data_dir.join(format!("downloads\\NEXUS-{}.msi", r.version));
-    let res = download::fetch(&st.http, &url, &dest, &sha, &cancel, |d, t| {
-        let _ = app.emit("install", json!({"model":"update","phase":"downloading","done":d,"total":t,"speed":0,"eta":null}));
-    })
-    .await;
+    let path = st.data_dir.join(format!("downloads\\NEXUS-{}.msi", r.version));
+    let have = { let (p, s) = (path.clone(), sha.clone()); tauri::async_runtime::spawn_blocking(move || download::sha256_file(&p).is_ok_and(|h| h.eq_ignore_ascii_case(&s))).await? };
+    let res = if have {
+        Ok(())
+    } else {
+        download::fetch(&st.http, &url, &path, &sha, &cancel, |d, t| {
+            let _ = app.emit("install", json!({"model":"update","phase":"downloading","done":d,"total":t,"speed":0,"eta":null}));
+        })
+        .await
+    };
     st.end_job("install-update");
     let _ = app.emit("install", json!({"model":"update","phase": if res.is_ok() {"done"} else {"ended"},"error": res.as_ref().err().map(|e| e.to_string())}));
     res?;
-    activity::info(&app, "nexus", "update", "download", "Update downloaded", format!("NEXUS {}", r.version));
-    std::process::Command::new("msiexec").arg("/i").arg(&dest).spawn()?;
+    let x = Ready { version: r.version.clone(), path, sha };
+    *st.update.lock().unwrap_or_else(|p| p.into_inner()) = Some(x.clone());
+    activity::info(app, "nexus", "update", "download", "Update downloaded", format!("NEXUS {}", r.version));
+    app.emit("update-ready", &r.version)?;
+    Ok(x)
+}
+
+/// Hands the installer to Windows Installer. The file is checked once more, because time has passed since the download.
+fn launch(x: &Ready, restart: bool) -> Result<()> {
+    if !download::sha256_file(&x.path)?.eq_ignore_ascii_case(&x.sha) {
+        return Err(Error::provider("integrity", "The downloaded update was changed on disk, so it was not installed."));
+    }
+    let exe = std::path::PathBuf::from(std::env::var_os("SystemRoot").unwrap_or_else(|| "C:\\Windows".into())).join("System32\\msiexec.exe");
+    let mut c = std::process::Command::new(exe);
+    c.arg("/i").arg(&x.path).arg(if restart { "/passive" } else { "/qn" }).arg("REBOOT=ReallySuppress");
+    if restart {
+        c.arg("AUTOLAUNCH=1");
+    }
+    c.spawn()?;
+    Ok(())
+}
+pub async fn install(app: AppHandle) -> Result<()> {
+    let x = prepare(&app).await?;
+    launch(&x, true)?;
     app.exit(0);
     Ok(())
+}
+
+/// Called while NEXUS closes. An update that failed twice is left for the user to start.
+pub fn install_on_exit(st: &AppState) {
+    let Some(x) = ready(st).filter(|_| st.cfg().update_mode == "auto") else { return };
+    let tries = st.db.get_setting("updateTries").ok().flatten().and_then(|s| s.strip_prefix(&format!("{}:", x.version)).and_then(|n| n.parse::<u32>().ok())).unwrap_or(0);
+    if tries < 2 && st.db.set_setting("updateTries", &format!("{}:{}", x.version, tries + 1)).is_ok() {
+        if let Err(e) = launch(&x, false) {
+            tracing::warn!("update: {}", e.code());
+        }
+    }
+}
+
+/// Looks for a new version and, if the user wants that, downloads it without disturbing anything.
+pub async fn background(app: &AppHandle) {
+    let st = app.state::<AppState>();
+    if !st.cfg().update_check || ready(&st).is_some() {
+        return;
+    }
+    let Ok(u) = check(&st).await else { return };
+    let Some(a) = u.available else { return };
+    let known = st.db.get_setting("updateSeen").ok().flatten().is_some_and(|v| v == a.version);
+    if !known {
+        let _ = st.db.set_setting("updateSeen", &a.version);
+        activity::info(app, "nexus", "update", "download", "Update available", format!("NEXUS {}", a.version));
+    }
+    let _ = app.emit("update-available", &a);
+    if st.cfg().update_mode == "auto" && a.installable && installable() {
+        if let Err(e) = prepare(app).await {
+            tracing::warn!("update: {}", e.code());
+        }
+    }
+}
+
+/// Installers of versions that are already running are no longer needed.
+pub fn tidy(st: &AppState) {
+    let Ok(cur) = Version::parse(env!("CARGO_PKG_VERSION")) else { return };
+    for e in std::fs::read_dir(st.data_dir.join("downloads")).into_iter().flatten().flatten() {
+        let n = e.file_name().to_string_lossy().to_string();
+        let v = n.strip_prefix("NEXUS-").and_then(|n| n.strip_suffix(".msi").or(n.strip_suffix(".msi.part"))).and_then(|v| Version::parse(v).ok());
+        if v.is_some_and(|v| v <= cur) {
+            let _ = std::fs::remove_file(e.path());
+        }
+    }
 }
 
 #[cfg(test)]
@@ -116,5 +214,25 @@ mod tests {
         let mut r = rel("v9.0.0", false);
         r["assets"][0]["browser_download_url"] = json!("https://evil.example/N.msi");
         assert!(!parse(&json!([r]))[0].installable);
+    }
+    #[test]
+    fn a_changed_installer_is_refused() {
+        let d = tempfile::tempdir().unwrap();
+        let p = d.path().join("NEXUS-9.0.0.msi");
+        std::fs::write(&p, "tampered").unwrap();
+        assert_eq!(launch(&Ready { version: "9.0.0".into(), path: p, sha: "00".into() }, false).unwrap_err().code(), "integrity");
+    }
+    #[test]
+    fn old_installers_are_removed_and_others_kept() {
+        let d = tempfile::tempdir().unwrap();
+        let st = AppState::new(crate::db::Db::open(&d.path().join("t.db")).unwrap().0, d.path().into());
+        let dl = d.path().join("downloads");
+        std::fs::create_dir(&dl).unwrap();
+        for n in ["NEXUS-0.0.1.msi", "NEXUS-999.0.0.msi", "OllamaSetup.exe"] {
+            std::fs::write(dl.join(n), "x").unwrap();
+        }
+        tidy(&st);
+        assert!(!dl.join("NEXUS-0.0.1.msi").exists() && dl.join("NEXUS-999.0.0.msi").exists() && dl.join("OllamaSetup.exe").exists());
+        assert!(!installable());
     }
 }

@@ -292,7 +292,18 @@ pub async fn send(make: impl Fn() -> reqwest::RequestBuilder) -> Result<reqwest:
     }
 }
 
+/// Asks once more after a second when a service stumbles, because most of these moments are over by then.
 pub async fn get_json(rb: reqwest::RequestBuilder) -> Result<Value> {
+    let again = rb.try_clone();
+    match (get_once(rb).await, again) {
+        (Err(e), Some(r)) if matches!(e.code(), "unavailable" | "network") => {
+            tokio::time::sleep(std::time::Duration::from_millis(900)).await;
+            get_once(r).await
+        }
+        (r, _) => r,
+    }
+}
+async fn get_once(rb: reqwest::RequestBuilder) -> Result<Value> {
     let r = rb.timeout(std::time::Duration::from_secs(20)).send().await?;
     let s = r.status();
     let t = r.text().await?;

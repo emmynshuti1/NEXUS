@@ -87,7 +87,10 @@ fn run() {
             let (x, y) = origin();
             let h = CreateWindowExW(WS_EX_LAYERED | WS_EX_TRANSPARENT | WS_EX_TOPMOST | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE, w!("NexusMarks"), w!("NEXUS"), WS_POPUP, x, y, GetSystemMetrics(SM_CXVIRTUALSCREEN), GetSystemMetrics(SM_CYVIRTUALSCREEN), None, None, Some(inst.into()), None)?;
             SetLayeredWindowAttributes(h, NOTHING, 255, LWA_COLORKEY)?;
-            let _ = SetWindowDisplayAffinity(h, WDA_EXCLUDEFROMCAPTURE);
+            // Automated tests, which use a data folder of their own, look at the marks in a picture of the screen.
+            if std::env::var_os("NEXUS_DATA_DIR").is_none() {
+                let _ = SetWindowDisplayAffinity(h, WDA_EXCLUDEFROMCAPTURE);
+            }
             let _ = ShowWindow(h, SW_SHOWNOACTIVATE);
             SetTimer(Some(h), 1, 120, None);
             windows::core::Result::Ok(())

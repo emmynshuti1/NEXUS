@@ -726,8 +726,18 @@ pub fn choose(a: &Value) -> Result<String> {
             if let Ok(p) = open { let _ = p.Collapse(); }
             return Err(e);
         };
-        if e.el.GetCurrentPatternAs::<IUIAutomationSelectionItemPattern>(UIA_SelectionItemPatternId).and_then(|p| p.Select()).is_err() { c.use_item(&e, Click::Left)? }
-        if let Ok(p) = open { let _ = p.Collapse(); }
+        // A real press is what every program understands. Entries that cannot be seen are selected and confirmed by Enter.
+        if c.use_item(&e, Click::Left).is_err() {
+            e.el.GetCurrentPatternAs::<IUIAutomationSelectionItemPattern>(UIA_SelectionItemPatternId).and_then(|p| p.Select())?;
+            chord(&[VK_RETURN])?;
+        }
+        std::thread::sleep(Duration::from_millis(150));
+        if let Ok(p) = open {
+            if p.CurrentExpandCollapseState().is_ok_and(|s| s == ExpandCollapseState_Expanded) {
+                chord(&[VK_RETURN])?;
+                let _ = p.Collapse();
+            }
+        }
         Ok(format!("Chose “{}” for “{}”.", e.name, i.name))
     })
 }

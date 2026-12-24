@@ -52,7 +52,7 @@ pub fn on_halt(f: impl Fn() + Send + Sync + 'static) {
 fn now() -> u64 {
     unsafe { GetTickCount64() }
 }
-/// Notices real input for the next seconds. Only the time of it is kept, never which keys were pressed.
+/// Notices input that does not come from NEXUS for the next seconds, also from a remote desktop or an aid for typing. Only the time of it is kept, never which keys were pressed.
 pub fn watch(seconds: u64) {
     WATCH_UNTIL.fetch_max(now() + seconds * 1000, Relaxed);
     if WATCHING.swap(true, Relaxed) {
@@ -81,7 +81,7 @@ pub fn rest() {
 unsafe extern "system" fn key_hook(code: i32, w: WPARAM, l: LPARAM) -> LRESULT {
     if code >= 0 {
         let k = &*(l.0 as *const KBDLLHOOKSTRUCT);
-        if k.flags.0 & LLKHF_INJECTED.0 == 0 {
+        if k.dwExtraInfo != desktop::MINE {
             let t = now();
             let down = matches!(w.0 as u32, WM_KEYDOWN | WM_SYSKEYDOWN);
             if k.vkCode == u32::from(VK_ESCAPE.0) {
@@ -101,7 +101,7 @@ unsafe extern "system" fn key_hook(code: i32, w: WPARAM, l: LPARAM) -> LRESULT {
     CallNextHookEx(None, code, w, l)
 }
 unsafe extern "system" fn mouse_hook(code: i32, w: WPARAM, l: LPARAM) -> LRESULT {
-    if code >= 0 && (*(l.0 as *const MSLLHOOKSTRUCT)).flags & LLMHF_INJECTED == 0 {
+    if code >= 0 && (*(l.0 as *const MSLLHOOKSTRUCT)).dwExtraInfo != desktop::MINE {
         LAST_USER.store(now(), Relaxed);
     }
     CallNextHookEx(None, code, w, l)
@@ -260,7 +260,7 @@ fn take(name: &str) -> Result<Window> {
 // ---------------------------------------------------------------- mouse and keyboard
 
 fn mouse(x: i32, y: i32, data: i32, flags: MOUSE_EVENT_FLAGS) -> INPUT {
-    INPUT { r#type: INPUT_MOUSE, Anonymous: INPUT_0 { mi: MOUSEINPUT { dx: x, dy: y, mouseData: data as u32, dwFlags: flags, ..Default::default() } } }
+    INPUT { r#type: INPUT_MOUSE, Anonymous: INPUT_0 { mi: MOUSEINPUT { dx: x, dy: y, mouseData: data as u32, dwFlags: flags, dwExtraInfo: desktop::MINE, ..Default::default() } } }
 }
 fn key(vk: VIRTUAL_KEY, up: bool) -> INPUT {
     // Arrows and their neighbours are extended keys. Without this flag some programs see the number pad.
@@ -270,7 +270,7 @@ fn key(vk: VIRTUAL_KEY, up: bool) -> INPUT {
         f |= KEYEVENTF_EXTENDEDKEY;
     }
     let scan = unsafe { MapVirtualKeyW(u32::from(vk.0), MAPVK_VK_TO_VSC) } as u16;
-    INPUT { r#type: INPUT_KEYBOARD, Anonymous: INPUT_0 { ki: KEYBDINPUT { wVk: vk, wScan: scan, dwFlags: f, ..Default::default() } } }
+    INPUT { r#type: INPUT_KEYBOARD, Anonymous: INPUT_0 { ki: KEYBDINPUT { wVk: vk, wScan: scan, dwFlags: f, dwExtraInfo: desktop::MINE, ..Default::default() } } }
 }
 fn send(all: &[INPUT]) -> Result<()> {
     let n = unsafe { SendInput(all, std::mem::size_of::<INPUT>() as i32) };
@@ -403,7 +403,7 @@ fn write(text: &str) -> Result<()> {
                 '\t' => v.extend([key(VK_TAB, false), key(VK_TAB, true)]),
                 c => for u in c.encode_utf16(&mut [0; 2]) {
                     for up in [false, true] {
-                        v.push(INPUT { r#type: INPUT_KEYBOARD, Anonymous: INPUT_0 { ki: KEYBDINPUT { wScan: *u, dwFlags: if up { KEYEVENTF_UNICODE | KEYEVENTF_KEYUP } else { KEYEVENTF_UNICODE }, ..Default::default() } } });
+                        v.push(INPUT { r#type: INPUT_KEYBOARD, Anonymous: INPUT_0 { ki: KEYBDINPUT { wScan: *u, dwFlags: if up { KEYEVENTF_UNICODE | KEYEVENTF_KEYUP } else { KEYEVENTF_UNICODE }, dwExtraInfo: desktop::MINE, ..Default::default() } } });
                     }
                 },
             }

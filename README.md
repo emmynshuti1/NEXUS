@@ -24,6 +24,8 @@
 | ![Light theme](docs/images/light.png) | ![Daily briefing](docs/images/briefing.png) |
 | **Zoomed out: more cards appear** | **Choose what each screen shows** |
 | ![Dashboard at 70 percent](docs/images/zoomed-out.png) | ![List of cards](docs/images/cards.png) |
+| **Talk over any program, Ctrl+Shift+M** | **Permission, once or for the conversation** |
+| ![Small window for speaking](docs/images/talk.png) | ![Permission](docs/images/permission.png) |
 
 <sub>Screenshots of the application with demonstration data.</sub>
 

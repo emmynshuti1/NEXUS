@@ -128,6 +128,7 @@ pub fn permission(d: &Def, chosen: Option<&str>, cloud: bool) -> Permission {
 
 /// Actions a small model is always told about.
 const CORE: &[&str] = &["get_system_status", "open_application", "create_task", "create_reminder", "create_note", "calculate"];
+const STEPS: &[&str] = &["read_window", "click_control", "fill_field", "type_text", "press_keys", "scroll_window"];
 const LOCAL_MAX: usize = 16;
 /// Online models read quickly, but every description is sent with every message. Some services also refuse more than 128.
 const CLOUD_MAX: usize = 44;
@@ -167,6 +168,12 @@ pub fn offered(st: &AppState, topic: &str, cloud: bool) -> Vec<ToolSpec> {
     let words = split(topic);
     let mut rank: Vec<(usize, &Def)> = all().filter(|d| usable(st)(d)).map(|d| (relevance(d, &words) * 10 + usize::from(CORE.contains(&d.name)) * 5, d)).filter(|x| x.0 > 0).collect();
     rank.sort_by_key(|x| std::cmp::Reverse(x.0));
+    // Working in another program is a chain of steps. Whoever is told about one of them needs the others as well.
+    if rank.iter().take(6).any(|x| x.1.group == crate::more::TOGETHER) {
+        let steps: Vec<_> = STEPS.iter().filter_map(|n| def(n)).filter(|d| usable(st)(d)).map(|d| (usize::MAX, d)).collect();
+        rank.retain(|x| !STEPS.contains(&x.1.name));
+        rank.splice(0..0, steps);
+    }
     rank.truncate(if cloud { CLOUD_MAX } else { LOCAL_MAX });
     let mut v: Vec<ToolSpec> = rank.into_iter().map(|x| ToolSpec { name: x.1.name, description: x.1.description, schema: schema(x.1) }).collect();
     if cloud {
@@ -547,6 +554,8 @@ mod tests {
             assert!(n.contains(&want) && n.len() <= LOCAL_MAX, "{ask}: {n:?}");
         }
         assert_eq!(names("hello").len(), CORE.len());
+        let n = names("click on the save button in Notepad");
+        assert!(STEPS.iter().all(|s| n.contains(s)) && n.len() <= LOCAL_MAX, "{n:?}");
         let cloud = offered(&st, "read page about the weather, move the file, sound louder window task note", true);
         assert!(cloud.len() > 20 && cloud.len() <= CLOUD_MAX + 2 && cloud.iter().any(|t| t.name == FIND) && cloud.iter().any(|t| t.name == USE));
         assert!(!cloud.iter().any(|t| t.name == "move_file") && !crate::extra::find("move file", |d| usable(&st)(d)).contains("move_file"), "file actions need an authorised folder");

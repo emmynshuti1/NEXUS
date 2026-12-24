@@ -144,7 +144,7 @@ pub fn docx(md: &str) -> Result<Vec<u8>> {
                 body += &r#"<w:gridCol w:w="2000"/>"#.repeat(n);
                 body += "</w:tblGrid>";
                 for (i, r) in rows.iter().enumerate() {
-                    let cells: String = (0..n).map(|c| format!("<w:tc><w:tcPr>{}</w:tcPr><w:p>{}</w:p></w:tc>", if i == 0 { r#"<w:shd w:val="clear" w:color="auto" w:fill="DCE9F7"/>"# } else { "" }, r.get(c).map_or(String::new(), |r| w_runs(r, i == 0)))).collect();
+                    let cells: String = (0..n).map(|c| format!("<w:tc><w:tcPr>{}</w:tcPr><w:p><w:pPr><w:spacing w:before=\"40\" w:after=\"40\"/></w:pPr>{}</w:p></w:tc>", if i == 0 { r#"<w:shd w:val="clear" w:color="auto" w:fill="DCE9F7"/>"# } else { "" }, r.get(c).map_or(String::new(), |r| w_runs(r, i == 0)))).collect();
                     body += &format!("<w:tr>{cells}</w:tr>");
                 }
                 body += "</w:tbl><w:p/>";
@@ -259,7 +259,7 @@ pub fn xlsx(sheets: &[(String, Vec<Vec<String>>)]) -> Result<Vec<u8>> {
         ("_rels/.rels".into(), rels(&[("officeDocument", "xl/workbook.xml".into())])),
         ("xl/_rels/workbook.xml.rels".into(), rels(&list)),
         ("xl/workbook.xml".into(), format!(r#"<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="{REL}"><sheets>{book}</sheets><calcPr calcId="191029" fullCalcOnLoad="1"/></workbook>"#)),
-        ("xl/styles.xml".into(), r#"<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FFDCE9F7"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" xfId="0" applyFont="1" applyFill="1"/></cellXfs></styleSheet>"#.into()),
+        ("xl/styles.xml".into(), r#"<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FFDCE9F7"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" xfId="0" applyFont="1" applyFill="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>"#.into()),
     ]);
     files.sort_by_key(|f| f.0 != "[Content_Types].xml");
     pack(files)

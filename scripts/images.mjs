@@ -12,6 +12,12 @@ for (const screen of ['dashboard', 'assistant', 'system', 'activity']) { const p
 { const p = await open({ settings: { userName: 'Alex', theme: 'midnight', accent: 'violet' } }); await p.keyboard.press('Control+b'); await p.waitForTimeout(400); await p.screenshot({ path: `${out}/briefing.png` }); await p.close() }
 { const p = await open({ screen: 'dashboard' }, 2397, 1339); await p.screenshot({ path: `${out}/zoomed-out.png` }); await p.close() }
 { const p = await open({}); await p.keyboard.press('Alt+a'); await p.waitForTimeout(300); await p.screenshot({ path: `${out}/cards.png` }); await p.close() }
+{ const p = await open({ screen: 'assistant' }); await p.evaluate(() => window.__fire('approval', { id: 7, conversationId: 5, tool: 'click_control', title: 'Press a button or link', risk: 'act', preview: 'Next page\nMicrosoft Edge', reason: 'The result will be sent to Google Gemini.', remember: 'group' })); await p.waitForTimeout(400); await p.screenshot({ path: `${out}/permission.png` }); await p.close() }
+{ // the small window for speaking, over a page of plain colour
+  const p = await b.newPage({ viewport: { width: 440, height: 330 }, deviceScaleFactor: 2 }); await p.addInitScript(installFixture, { version, settings: { userName: 'Alex' } }); await p.goto(`${url}/?view=talk`); await p.waitForSelector('.talk-win'); await p.evaluate(() => document.fonts.ready)
+  await p.fill('.talk-win form input', 'Fill in this form with my address, please.'); await p.keyboard.press('Enter'); await p.waitForTimeout(250)
+  await p.evaluate(() => { const id = 500 + window.__calls.findIndex((c) => c[0] === 'chat_send') + 1; window.__fire('chat', { type: 'reset', conversationId: 5, id }); window.__fire('chat', { type: 'tools', conversationId: 5, id, tools: [{ id: 'a', name: 'fill_form', title: 'Fill in a form', detail: '', status: 'running', result: '' }] }) }); await p.waitForTimeout(400); await p.screenshot({ path: `${out}/talk.png` }); await p.close()
+}
 const hero = await open({ screen: 'dashboard' }, 1678, 937, 2)
 await hero.addStyleTag({ content: '.hero-tx,.hero-state,.hero-core,.hero-frame{display:none!important}.hero::after{display:none}' })
 const globe = (await hero.locator('.hero-in').screenshot()).toString('base64')

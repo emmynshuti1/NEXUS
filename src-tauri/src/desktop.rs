@@ -101,10 +101,12 @@ pub fn set_mute(on: bool) -> Result<()> {
     com(move || unsafe { endpoint()?.SetMute(on, std::ptr::null()) })
 }
 
+/// Marks the key presses and clicks of NEXUS itself. All others are those of the user.
+pub const MINE: usize = 0x4E58_5553;
 fn press(keys: &[VIRTUAL_KEY]) -> Result<()> {
     let key = |k: VIRTUAL_KEY, up: bool| INPUT {
         r#type: INPUT_KEYBOARD,
-        Anonymous: INPUT_0 { ki: KEYBDINPUT { wVk: k, dwFlags: if up { KEYEVENTF_KEYUP } else { Default::default() }, ..Default::default() } },
+        Anonymous: INPUT_0 { ki: KEYBDINPUT { wVk: k, dwFlags: if up { KEYEVENTF_KEYUP } else { Default::default() }, dwExtraInfo: MINE, ..Default::default() } },
     };
     let all: Vec<INPUT> = keys.iter().map(|k| key(*k, false)).chain(keys.iter().rev().map(|k| key(*k, true))).collect();
     let n = unsafe { SendInput(&all, std::mem::size_of::<INPUT>() as i32) };

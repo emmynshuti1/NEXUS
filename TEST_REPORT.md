@@ -81,6 +81,8 @@ On the clean CI machine (`scripts/test-installer.ps1`), every check passes again
 
 Self-update (`scripts/test-update.ps1`), also on a clean machine: a build numbered 1.0.9 found the public release, downloaded and verified it within 10 seconds without being asked, left the running program alone, installed the new version when NEXUS closed, started again, and removed the used installer.
 
+The published 1.1.1 also updated itself to the published 1.2.0 on a clean machine: downloaded and verified within 15 seconds, installed on closing, started again.
+
 On the laptop: 1.0.0 upgraded in place, data kept, both shortcuts active. Removal was tested only on the CI machine, because the laptop holds real user data.
 
 ## Performance

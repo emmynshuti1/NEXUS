@@ -6,7 +6,7 @@ import { execFileSync, spawn } from 'node:child_process'
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { createServer } from 'node:http'
 import { networkInterfaces, tmpdir } from 'node:os'
-import { join } from 'node:path'
+import { join, resolve } from 'node:path'
 import { chromium } from 'playwright-core'
 
 const exe = process.argv[2], safe = process.argv.includes('--safe'), only = (n) => process.argv.includes(`--${n}`), voiceOnly = only('voice'), part = (n) => !['switch', 'control', 'files'].some(only) || only(n)
@@ -145,7 +145,7 @@ if (part('files') && !voiceOnly) { // Office files, PDF, pictures, archives
 }
 if (part('control') && !safe && !voiceOnly) { // operating another program: a small window made for this test
   const csc = 'C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe', prog = join(dir, 'NxTestWindow.exe'), state = join(dir, 'state.txt')
-  execFileSync(csc, ['/nologo', '/target:winexe', `/out:${prog}`, '/r:System.Windows.Forms.dll', '/r:System.Drawing.dll', 'scripts/test-window.cs'], { stdio: 'inherit' })
+  execFileSync(csc, ['/nologo', '/target:winexe', `/out:${prog}`, '/r:System.Windows.Forms.dll', '/r:System.Drawing.dll', resolve('scripts/test-window.cs')], { stdio: 'inherit' })
   const w = spawn(prog, [state], { detached: true, stdio: 'ignore' }); await page.waitForTimeout(3500)
   const W = 'NxTestWindow', now = () => Object.fromEntries(readFileSync(state, 'utf8').split('\n').filter(Boolean).map((l) => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1).trim()]))
   const inside = async (name, want) => { await page.waitForTimeout(250); const s = now(); check(name, Object.entries(want).every(([k, v]) => s[k] === v), s) }

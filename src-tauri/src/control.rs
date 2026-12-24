@@ -333,10 +333,28 @@ fn press_at(x: i32, y: i32, how: Click) -> Result<()> {
     std::thread::sleep(Duration::from_millis(180));
     Ok(())
 }
+/// The small window for speaking goes to the other side of the screen when it is in the way.
+fn step_aside(w: Option<&Window>) {
+    let Some(w) = w else { return };
+    let (h, mut r) = (hwnd(w), RECT::default());
+    unsafe {
+        let floats = GetWindowLongPtrW(h, GWL_EXSTYLE) & WS_EX_TOPMOST.0 as isize != 0;
+        if let (true, Ok(()), Ok(a)) = (floats, GetWindowRect(h, &mut r), desktop::main_area()) {
+            let x = (a.left + a.right - r.right).clamp(a.left, a.right);
+            let _ = SetWindowPos(h, None, x, r.top, 0, 0, SWP_NOSIZE | SWP_NOZORDER | SWP_NOACTIVATE);
+            std::thread::sleep(Duration::from_millis(120));
+        }
+    }
+}
 /// Refuses to press where a program must not be operated, whatever lies on top there.
 fn press_safely(x: i32, y: i32, how: Click) -> Result<()> {
-    let h = unsafe { GetAncestor(WindowFromPoint(POINT { x, y }), GA_ROOT) };
-    if let Some(w) = desktop::window_of(h) {
+    let there = || desktop::window_of(unsafe { GetAncestor(WindowFromPoint(POINT { x, y }), GA_ROOT) });
+    let mut w = there();
+    if w.as_ref().is_some_and(mine) {
+        step_aside(w.as_ref());
+        w = there();
+    }
+    if let Some(w) = w {
         if mine(&w) {
             return Err(Error::Denied("NEXUS lies on top of that place. It does not operate itself.".into()));
         }
@@ -834,7 +852,14 @@ fn seen(w: Option<&Window>) -> Result<Vec<Vec<Word>>> {
         unsafe { GetWindowRect(hwnd(w), &mut q) }?;
         (x, y, r) = (q.left, q.top, Some(q));
     }
-    let mut l = pictures::read(desktop::capture_part(r)?)?;
+    // The windows of NEXUS lie above the program and would be read as a part of it.
+    let own: Vec<HWND> = desktop::windows().iter().filter(|w| w.pid == std::process::id() && !w.minimized).map(hwnd).collect();
+    let hide = |how| own.iter().for_each(|h| { let _ = unsafe { SetWindowDisplayAffinity(*h, how) }; });
+    hide(WDA_EXCLUDEFROMCAPTURE);
+    std::thread::sleep(Duration::from_millis(90));
+    let picture = desktop::capture_part(r);
+    hide(WDA_NONE);
+    let mut l = pictures::read(picture?)?;
     l.iter_mut().flatten().for_each(|w| { w.x += x as f32; w.y += y as f32 });
     Ok(l)
 }

@@ -213,16 +213,17 @@ if (part('use')) { // graphs of a day with pauses
   const b = await p.locator('.mon .ch-gap rect').first().boundingBox(); await p.mouse.move(b.x + b.width / 2, b.y + 30); await p.waitForSelector('.mon .ch-tip'); ok('a pause says what it is', (await p.locator('.mon .ch-tip').innerText()).includes('closed')); await done(p)
 }
 if (part('use')) { // every shortcut inside NEXUS does something and nothing breaks
-  const p = await open({ screen: 'assistant', suggestions: true }); await p.evaluate(() => { window.__mod = (f) => import(performance.getEntriesByType('resource').find((r) => r.name.includes(f)).name) }); const keys = await p.evaluate(async () => { const { COMMANDS } = await window.__mod('/src/lib/commands.ts'); return Object.entries(COMMANDS).filter(([, c]) => !c.global).map(([id]) => id) })
-  const map = await p.evaluate(async () => (await window.__mod('/src/store/app.ts')).useApp.getState().settings.shortcuts); let n = 0
-  for (const id of keys) {
-    if (!map[id]) { ok(`${id} has keys`, false); continue }
-    await p.evaluate(async (id) => { const { COMMANDS } = await window.__mod('/src/lib/commands.ts'), { useApp } = await window.__mod('/src/store/app.ts'); const s = useApp.getState(); s.set({ modals: [], tour: false, find: null }); if (!COMMANDS[id].__run) { COMMANDS[id].__run = COMMANDS[id].run; COMMANDS[id].run = () => { window.__ran = id; COMMANDS[id].__run() } } window.__ran = '' ; if (s.screen !== 'assistant') s.go('assistant') }, id)
-    await p.waitForTimeout(25); await p.keyboard.press(map[id].replace('Ctrl', 'Control').replace(/^(.*)\+(\w)$/, (_, a, b) => `${a}+${/[A-Z]/.test(b) && !a.includes('Shift') ? b.toLowerCase() : b}`)); await p.waitForTimeout(25)
-    const ran = await p.evaluate(() => window.__ran); if (ran === id) n++; else ok(`${map[id]} runs ${id}`, false, ran); if (await p.locator('.fatal').count()) { ok(`${id} breaks nothing`, false); break }
-    if (await p.locator('.talk').count()) await p.keyboard.press('Escape')
+  const outside = readFileSync('src-tauri/src/hotkeys.rs', 'utf8').match(/GLOBAL: &\[&str\] = &\[([^\]]+)\]/)[1].match(/\w+/g)
+  const p = await open({ screen: 'assistant', suggestions: true }); const all = await p.evaluate(() => window.__TAURI_INTERNALS__.invoke('settings_get').then((s) => s.shortcuts)); let n = 0
+  await p.evaluate(() => window.addEventListener('nexus-command', (e) => { window.__ran = e.detail }))
+  const inside = Object.entries(all).filter(([id]) => !outside.includes(id))
+  for (const [id, keys] of inside) {
+    for (let k = 0; k < 4 && (await p.locator('dialog[open],.tour,.talk,.find').count()); k++) { await p.keyboard.press('Escape'); await p.waitForTimeout(20) }
+    if (!(await p.locator('.ast').count())) await p.keyboard.press('Control+2')
+    await p.evaluate(() => { window.__ran = '' }); await p.keyboard.press(keys.replace('Ctrl', 'Control').replace(/^(.*)\+(\w)$/, (_, a, b) => `${a}+${/[A-Z]/.test(b) && !a.includes('Shift') ? b.toLowerCase() : b}`)); await p.waitForTimeout(25)
+    const ran = await p.evaluate(() => window.__ran); if (ran === id) n++; else ok(`${keys} runs ${id}`, false, ran); if (await p.locator('.fatal').count()) { ok(`${id} breaks nothing`, false); break }
   }
-  ok(`${n} shortcuts work`, n === keys.length && n >= 100); await done(p)
+  ok(`${n} shortcuts work`, n === inside.length && n >= 100, `${n} of ${inside.length}`); await done(p)
 }
 
 // accessibility

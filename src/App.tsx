@@ -93,6 +93,7 @@ function useShortcuts() {
       if (!id || !COMMANDS[id] || COMMANDS[id].global) return
       e.preventDefault()
       if (tour || document.querySelector('.guide,.splash,.talk') || (modals.length && !DIALOG_SAFE.includes(id))) return
+      window.dispatchEvent(new CustomEvent('nexus-command', { detail: id }))
       COMMANDS[id].run()
     }
     window.addEventListener('keydown', h)

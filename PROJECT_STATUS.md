@@ -4,7 +4,7 @@ Working notes for whoever continues this project. Results of testing are in [TES
 
 ## Phase
 
-1.2.0 release.
+1.3.0 release.
 
 ## Requirements checklist
 
@@ -25,10 +25,13 @@ Working notes for whoever continues this project. Results of testing are in [TES
 | Global shortcuts while NEXUS is closed | Implemented and verified |
 | Updates that install themselves | Implemented and verified |
 | Themes, profile picture, guide, tour, opening screen | Implemented and verified |
-| 218 desktop actions | Implemented and run in the real program. Power actions and emptying the Recycle Bin were not triggered |
+| 306 desktop actions | Implemented and run in the real program. Power actions and emptying the Recycle Bin were not triggered |
 | Cards that can be hidden, folded and shown when there is room | Implemented and verified |
 | Layout at every zoom, text and icon size | Implemented and verified |
 | Voice first, text along with it | Implemented and verified with a stand-in voice, awaiting the owner's key |
+| Another model steps in | Implemented and verified with a stand-in service and a real local model |
+| Working in other programs | Implemented and verified on a clean machine. Awaits use with many real programs |
+| Small window for speaking over any program | Implemented and verified, a real microphone awaits the owner |
 | Licence | MIT, chosen by the owner |
 | Tasks, reminders, calendar, notes, prompts, workflows | Implemented and verified |
 | Document search and memory | Implemented and verified |
@@ -57,7 +60,10 @@ Working notes for whoever continues this project. Results of testing are in [TES
 | Accents and light theme are formulas of the original colours | One source of colours, equal contrast in every theme |
 | Automatic voice stays offline with local models | Speaking to a private model must not send the voice to a provider |
 | OpenAI speech uses the speech endpoint while its models exist, then audio chat | OpenAI ends those models on 6 January 2027 |
-| Local models hear of at most 16 actions, online ones of 44 and a search | 218 descriptions would fill the context, cost money with every message, and exceed the limit of some services |
+| Local models hear of at most 16 actions, online ones of 44 and a search | 306 descriptions would fill the context, cost money with every message, and exceed the limit of some services |
+| A local model is never replaced by an online one | People choose it to keep a conversation on their computer |
+| Buttons and fields are found by name through UI Automation, pictures only as a second way | Works with every model, also without image input, and is exact. A live video of the screen, as some assistants use, would need a special model and send much more |
+| NEXUS marks its own key presses | Everything else, also from a remote desktop, counts as the user and stops it |
 | Breakpoints follow text and icon size, not only the window | Media queries cannot know that text is 1.5 times larger |
 | An overloaded online provider is "busy" for three minutes, never "offline" | One failed request says nothing about its state later |
 

@@ -1,6 +1,6 @@
-# Test report, NEXUS 1.2
+# Test report, NEXUS 1.3
 
-Written for 1.2.0. Parts that did not change were checked with 1.1.0 and are marked so.
+Written for 1.3.0. Parts that did not change were checked with earlier versions and are marked so.
 
 This report says what was checked, how, and what was not. "Live" means the real application against the real service or device. "Mock" means a local stand-in server that speaks the provider's protocol.
 
@@ -10,11 +10,13 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 
 | Area | Result |
 |---|---|
-| Automated tests | 121 core tests, 39 unit tests, 590 interface checks: all pass |
-| Actions of the assistant | 196 of 218 run live in the real program on a clean machine, 146 of them on the laptop as well. Power actions were not run |
+| Automated tests | 157 core tests, 39 unit tests, 996 interface checks: all pass |
+| Actions of the assistant | 271 of 306 run live in the real program on a clean machine, 169 of them on the laptop as well. Power actions were not run |
+| Another model steps in | Verified live, with a stand-in online service that fails in five ways and with a real local model |
+| Working in other programs | Verified live on the clean machine against a window made for the test |
 | Build | Installer, executable and portable archive built and started |
 | Installation, upgrade, removal, keys pressed while NEXUS is closed | Checked on a clean machine with every release build |
-| Local AI (Ollama) | Verified live with 1.1.0 |
+| Local AI (Ollama) | Verified live |
 | Online voice | Whole path verified in the real application with a stand-in provider and real sound. **No valid key was used** |
 | OpenAI, Claude, Gemini chat | Protocol verified with mocks. The owner uses Gemini with a real key |
 
@@ -22,29 +24,34 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 
 | Check | How | Result |
 |---|---|---|
-| The voice begins, the text follows | Live application, stand-in model that writes slowly and a voice that needs 1.2 s per part | First words after 1.9 s together with the sound, then written in 22 steps until the voice ended |
-| A stopped, failed or finished reply never hides text | Automated | Pass |
-| Actions: files, notes, tasks, reminders, conversations, texts, numbers, dates, NEXUS itself | Live, `scripts/test-actions.mjs`, data of its own | Clean machine: 196 actions, 210 checks. Laptop, without what would disturb its user: 146 actions, 158 checks. All pass |
-| A refused action is not carried out, also when it is asked for in a roundabout way | Live | Pass |
-| Lookups: currency, holidays, dictionary, Wikipedia, sun, air, feeds, website check | Live, the real services | Pass. A private address is refused |
-| Archives that try to write outside their folder | Core test | Refused |
-| Layout at 50 to 300% zoom, text from 80 to 200%, icons from 80 to 160%, two easier typefaces, French, and 12 combinations of hidden and folded cards | Automated, five screens each | 370 layouts: nothing overlaps, spills out or is cut off |
-| The original size is unchanged | Positions against the design | 46 of 48 within 2.2 px, as in 1.1 |
-| Every shortcut inside NEXUS | Automated, real key presses, 94 of them also in the real program | 101 of 101 run their command |
-| Shortcuts everywhere in Windows | Clean machine, NEXUS closed | Alt+N, Ctrl+Alt+Space, Ctrl+Alt+S and Ctrl+Alt+K pressed for real |
-| Header and assistant show the same state | Unit test over every combination | Pass |
+| An overloaded online model is replaced | Live, the program and a stand-in service on the network address of the computer: overloaded, over the limit, broken off in the middle, gone, wrong key | The other service answered. The half answer was gone, no dearer model was asked, the next message went straight to the helper |
+| Online models all fail | Live, laptop, real Ollama | `qwen3.5:4b` answered after 47 s, loading it included |
+| A local model fails | Live | Replaced by a local one. The online services received nothing |
+| Switching turned off | Live | Only the chosen model is asked, its error is shown |
+| Reading and operating a program | Live, clean machine, a small window written for the test that records what really happened in it | Fields in several scripts, forms, checkbox, list, menu, buttons, typing, marked text, words found in a picture, frames and arrows on the screen: all as intended |
+| A password field, the Windows key | Live | Refused |
+| One permission for a conversation | Live | Further steps were not asked about. *Delete all* was |
+| The user presses a key while NEXUS types | Live, key presses from another process | NEXUS stopped at once |
+| Esc twice | Live, the same way | The reply ended |
+| Word, Excel and PowerPoint files | Opened in Microsoft Office, and read by three independent libraries | No repair message, formula calculated |
+| PDF: writing, joining, taking pages, turning | Live, read again | Pass. Words are no longer torn apart |
+| Reading older Word and PowerPoint files, rich text, e-books, emails, notebooks, archives, other encodings | Core tests with files built for them | Pass |
+| Texts far longer than their place | Automated, 47 screens and windows at 8 sizes | Nothing leaves its card, nothing is cut without dots |
+| In a spoken conversation the old answer goes at once, and the new words come first | Automated | Pass |
+| The sidebar button on every screen, opening by pointing | Automated | Pass |
+| Ctrl+Shift+M while NEXUS is closed and another program is open | Clean machine, real key presses | The small window opens, the other program keeps the keyboard |
 
-**Not run**: shutting down, restarting, sleeping, hibernating, locking, turning the screen off and emptying the Recycle Bin. They were read through but not triggered.
+**Not run**: shutting down, restarting, sleeping, hibernating, locking, turning the screen off and emptying the Recycle Bin. They were read through but not triggered. Taking over was tested with key presses sent by another process, not with a hand on a real mouse. Recordings were tested with sound files, not with every video format.
 
 ## Automated tests
 
 | Suite | Command | Result |
 |---|---|---|
-| Core | `cargo test --lib` | 121 passed, 2 left out: one touches the real desktop, one asks real services (run by hand, passed) |
+| Core | `cargo test --lib` | 157 passed, 2 left out: one touches the real desktop, one asks real services (run by hand, passed) |
 | Static checks | `cargo clippy -- -D warnings`, `eslint`, `tsc` | clean |
 | Interface units | `npm test` | 39 passed |
-| Interface: 162 interactions, accessibility rules on 58 views, 370 layouts | `npm run test:ui` | 590 passed |
-| French coverage | `npm run strings` | 1825 strings, 0 untranslated |
+| Interface: 192 interactions, accessibility rules on 58 views, 370 layouts, 376 views with very long texts | `npm run test:ui` | 996 passed |
+| French coverage | `npm run strings` | 2033 strings, 0 untranslated |
 
 The interface suites use fixed demonstration data. They prove the interface, not the services behind it.
 

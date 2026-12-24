@@ -30,8 +30,9 @@ const server = createServer((req, res) => {
     const who = /^\/(a|b|key|broken)\//.exec(req.url)?.[1]
     if (who === 'key') return fail(res, 401, 'Invalid API key')
     if (who && req.url.split('?')[0].endsWith('/models')) { res.writeHead(200, { 'content-type': 'application/json' }); return res.end(JSON.stringify({ data: MODELS[who].map((id) => ({ id })) })) }
-    if (req.url.split('?')[0].endsWith('/models')) { res.writeHead(200, { 'content-type': 'application/json' }); return res.end(JSON.stringify({ data: [{ id: 'stand-in' }, { id: 'stand-in-tts' }] })) }
+    if (req.url.split('?')[0].endsWith('/models')) { res.writeHead(200, { 'content-type': 'application/json' }); return res.end(JSON.stringify({ data: [{ id: 'stand-in' }, { id: 'stand-in-tts' }, { id: 'stand-in-whisper' }] })) }
     if (req.url.endsWith('/audio/speech')) { const t = JSON.parse(body).input; seen.speech.push(t); return void setTimeout(() => { res.writeHead(200, { 'content-type': 'audio/wav' }); res.end(wav(Math.max(1.2, t.length / 16))) }, 1200) }
+    if (req.url.endsWith('/audio/transcriptions')) { seen.heard = body.length; res.writeHead(200, { 'content-type': 'application/json' }); return res.end(JSON.stringify({ text: 'Hello from the recording' })) }
     if (!body.length) { res.writeHead(404); return res.end() }
     const q = JSON.parse(body), last = q.messages.at(-1); seen.asked.push(q.model)
     if (who && down || q.model === 'a-busy-flash' || q.model === 'broken') return fail(res, 503, 'The model is overloaded.')
@@ -141,7 +142,7 @@ if (part('files') && !voiceOnly) { // Office files, PDF, pictures, archives
   await act('replace_in_file', { path: f('b.txt'), find: 'three', replace: '3' }, /Replaced 1/); await act('add_to_file', { path: f('b.txt'), text: 'four' }, /Added/); await act('read_file', { path: f('b.txt') }, /one\n2\n3\nfour/)
   mkdirSync(f('names')); for (const n of ['IMG_1.jpg', 'IMG_2.jpg']) writeFileSync(join(f('names'), n), n); await act('rename_files', { folder: f('names'), find: 'IMG', replace: 'Trip' }, /Renamed 2/); check('files were renamed', existsSync(join(f('names'), 'Trip_1.jpg')))
   await act('compress_files', { path: f('names') }, /names\.zip/); await act('list_archive', { path: f('names.zip') }, /Trip_2\.jpg/); await act('compress_files', { path: f('b.txt') }, /zip/); await act('read_from_archive', { path: f('b.zip'), file: 'b.txt' }, /four/)
-  writeFileSync(f('voice.wav'), wav(2)); await act('get_date_time', {}, /week/i); writeFileSync(f('b.txt'), 'one\n2\nthree\n')
+  writeFileSync(f('voice.wav'), wav(2)); await call('settings_set', { patch: { sttEngine: id } }); await act('transcribe_recording', { path: f('voice.wav') }, /Hello from the recording/); check('the sound of the file was sent', seen.heard > 60_000, seen.heard); await call('settings_set', { patch: { sttEngine: 'auto' } }); await act('get_date_time', {}, /week/i); writeFileSync(f('b.txt'), 'one\n2\nthree\n')
 }
 if (part('control') && !safe && !voiceOnly) { // operating another program: a small window made for this test
   const csc = 'C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe', prog = join(dir, 'NxTestWindow.exe'), state = join(dir, 'state.txt')

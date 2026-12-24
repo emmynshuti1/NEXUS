@@ -17,6 +17,11 @@ export function statusOf(online: boolean, ai: AiStatus): Status {
     none: [t('NO MODEL'), false, t('No AI model has been chosen yet.')],
   }
   const [aiWord, aiOk, aiTip] = model[state]
+  // Somebody else answers for the moment. That is worth knowing, but it is not a problem.
+  if (ai.standIn && online) {
+    const tip = t('{a} cannot answer at the moment, so {b} helps out. NEXUS returns to your choice by itself.', { a: ai.model ?? who, b: ai.standIn.model })
+    return { ok: true, word: t('Online'), tip, ai: t('ONLINE'), aiOk: true, aiTip: tip }
+  }
   const base = { ai: aiWord, aiOk, aiTip }
   if (!online) return { ...base, ok: false, word: t('Offline'), tip: local ? t('No internet connection. Your local model still works.') : t('No internet connection. Online models cannot answer until it is back.') }
   if (state === 'busy') return { ...base, ok: false, word: t('AI busy'), tip: aiTip }

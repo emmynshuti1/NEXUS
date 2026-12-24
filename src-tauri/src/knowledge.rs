@@ -59,7 +59,7 @@ pub fn plain(p: &Path) -> String {
 pub fn authorize(st: &AppState, path: &str) -> Result<PathBuf> {
     let deny = || Error::Denied("That file is outside the folders you have authorised in Settings, Privacy.".into());
     let real = Path::new(path).canonicalize().map_err(|_| Error::NotFound("That file was not found.".into()))?;
-    let ok = folders(st)?.iter().any(|f| Path::new(&f.path).canonicalize().is_ok_and(|root| real.starts_with(root)));
+    let ok = st.picked.lock().unwrap_or_else(|p| p.into_inner()).contains(&real) || folders(st)?.iter().any(|f| Path::new(&f.path).canonicalize().is_ok_and(|root| real.starts_with(root)));
     if ok { Ok(PathBuf::from(plain(&real))) } else { Err(deny()) }
 }
 

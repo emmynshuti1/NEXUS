@@ -35,6 +35,10 @@ Plain `http` is accepted only for this computer and private network addresses.
 | `--shortcuts` | Waits for the global shortcuts without starting NEXUS. Used by the start entry |
 | `--stop` | Ends NEXUS and the shortcut helper. Used by the installer |
 
+## When a model cannot answer
+
+*Settings, AI Providers, Switch to another model automatically* is on by default. The order is described in [Architecture](../ARCHITECTURE.md). To always return to one model, choose it at the top of the assistant: that also ends every waiting time.
+
 ## Voice
 
 *Settings, Voice* offers every connected provider that can listen or speak. *Automatic* uses the online provider only while the active model is online too. For Kinyarwanda, Igbo, Luganda and Zulu, choose an online engine, because Whisper does not know them.
@@ -48,6 +52,8 @@ For a compatible server, NEXUS looks for models with `whisper` or `transcribe` i
 ## Shortcuts everywhere in Windows
 
 On keyboards where AltGr and a letter type a character, such as € on many European layouts, NEXUS leaves that combination alone and tells you, so that you can choose another key.
+
+Ctrl+Shift+M is also used inside some programs, such as Teams for muting. While NEXUS has it, those programs do not receive it. Settings, Keyboard Shortcuts changes it.
 
 ## Updates
 

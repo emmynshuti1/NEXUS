@@ -59,6 +59,8 @@ settings! {
     // assistant
     default_provider: Option<String> = None,
     default_model: Option<String> = None,
+    /// Another model answers when the chosen one cannot.
+    auto_switch: bool = true,
     temperature: Option<f32> = None,
     top_p: Option<f32> = None,
     max_tokens: u32 = 4096,
@@ -92,6 +94,8 @@ settings! {
     tts_rate: f32 = 1.0,
     voice_mode: String = "toggle".into(),
     voice_activation: bool = false,
+    /// The narrow sidebar opens while the pointer is on it.
+    rail_hover: bool = true,
     // privacy
     local_only: bool = false,
     save_conversations: bool = true,

@@ -35,4 +35,5 @@ class Guard extends Component<{ children: ReactNode }, { message: string | null 
   }
 }
 
-createRoot(document.getElementById('root')!).render(<StrictMode><Guard><App quick={new URLSearchParams(location.search).get('view') === 'quick'} /></Guard></StrictMode>)
+const asked = new URLSearchParams(location.search).get('view'), view = asked === 'quick' || asked === 'talk' ? asked : 'main'
+createRoot(document.getElementById('root')!).render(<StrictMode><Guard><App view={view} /></Guard></StrictMode>)

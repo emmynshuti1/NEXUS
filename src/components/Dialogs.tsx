@@ -502,24 +502,26 @@ function One({ m, onClose }: { m: Modal; onClose: () => void }) {
 function ApprovalDialog() {
   const a = useApp((s) => s.approvals[0])
   if (!a) return null
-  const answer = (allow: boolean) => void call('approval_answer', { id: a.id, allow })
+  const answer = (allow: boolean, remember = false) => void call('approval_answer', { id: a.id, allow, remember })
   return (
-    <Dialog key={a.id} title={t('Allow this action?')} onClose={() => answer(false)} footer={<><Button autoFocus data-autofocus="" onClick={() => answer(false)}>{t('Do not allow')}</Button><Button tone={a.risk === 'danger' ? 'danger' : 'primary'} onClick={() => answer(true)}>{t('Allow once')}</Button></>}>
+    <Dialog key={a.id} title={t('Allow this action?')} onClose={() => answer(false)} footer={<><Button autoFocus data-autofocus="" onClick={() => answer(false)}>{t('Do not allow')}</Button>{a.remember && <Button onClick={() => answer(true, true)}>{a.remember === 'group' ? t('Allow all steps in this conversation') : t('Allow in this conversation')}</Button>}<Button tone={a.risk === 'danger' ? 'danger' : 'primary'} onClick={() => answer(true)}>{t('Allow once')}</Button></>}>
       <div className="approval"><Icon name={a.risk === 'danger' ? 'alert' : 'shield'} size={30} /><div><b>{t(a.title)}</b><p>{t('The AI model asked NEXUS to do this. Allow it only if it matches what you want.')}</p></div></div>
       {a.preview && <pre className="preview">{a.preview}</pre>}
+      {a.remember === 'group' && <p className="hint">{t('All steps means: NEXUS may read and operate other programs for this conversation without asking each time. It still asks before it sends, buys or deletes something. Move the mouse to take over, press Esc twice to stop.')}</p>}
       {a.reason && <p className="warn-line"><Icon name="alert" size={16} />{a.reason}</p>}
     </Dialog>
   )
 }
 
-export function Dialogs() {
+/** `quiet` is for the small window for speaking, which asks for permission in its own way. */
+export function Dialogs({ quiet }: { quiet?: boolean }) {
   const { modals, close, toasts, installs, settings } = useApp()
   // An automatic update works quietly. Everything the user started is shown.
   const p = Object.values(installs).find((x) => x.model !== 'voice' && !(x.model === 'update' && settings.updateMode === 'auto'))
   return (
     <>
       {modals.map((m, i) => <One key={i} m={m} onClose={close} />)}
-      <ApprovalDialog />
+      {!quiet && <ApprovalDialog />}
       <div className="toasts" aria-live="polite">
         {p && <div className="toast"><span className="spinner" /><span>{p.model === 'runtime' ? 'Ollama' : p.model === 'update' ? 'NEXUS' : p.model}: {p.total ? `${pct((p.done! / p.total) * 100)} · ${size(p.done!)} / ${size(p.total)}` : t(p.phase)}</span></div>}
         {toasts.map((x) => <div key={x.id} className={cx('toast', x.tone)} role={x.tone === 'error' ? 'alert' : undefined}><Icon name={x.tone === 'error' ? 'alert' : x.tone === 'ok' ? 'check' : 'info'} size={17} /><span>{x.text}</span>{x.action && <button type="button" className="link" onClick={() => { x.action!.run(); useApp.setState({ toasts: toasts.filter((o) => o !== x) }) }}>{x.action.label}</button>}</div>)}

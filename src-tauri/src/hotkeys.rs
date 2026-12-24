@@ -38,7 +38,7 @@ const MSG_RELOAD: u32 = WM_APP + 1;
 const MSG_DO: u32 = WM_APP + 2;
 
 /// Shortcuts of this kind by the name of their command. The order is the number under which Windows reports them.
-pub const GLOBAL: &[&str] = &["openApp", "quickAssistant", "talkAnywhere", "askScreen", "askClipboard", "quickNote", "quickTask", "briefingAnywhere", "focusAnywhere", "systemAnywhere", "saveScreenshot", "muteSound", "playPause", "keepOnTop", "stopVoice"];
+pub const GLOBAL: &[&str] = &["openApp", "quickAssistant", "talkAnywhere", "askScreen", "askClipboard", "quickNote", "quickTask", "briefingAnywhere", "focusAnywhere", "systemAnywhere", "saveScreenshot", "muteSound", "playPause", "keepOnTop", "stopVoice", "conversationMode"];
 #[derive(Debug, Clone, Copy, PartialEq)]
 pub enum Do {
     Command(usize),
@@ -247,7 +247,7 @@ pub fn listen() {
         let recent = STARTED.with(|s| s.replace(Some(Instant::now()))).is_some_and(|t| t.elapsed() < Duration::from_secs(4));
         if !recent {
             if let Ok(exe) = std::env::current_exe() {
-                let quick = matches!(GLOBAL[i], "quickAssistant" | "askScreen" | "askClipboard");
+                let quick = matches!(GLOBAL[i], "quickAssistant" | "askScreen" | "askClipboard" | "conversationMode");
                 let _ = std::process::Command::new(exe).args([if quick { "--quick" } else { "--open" }, &format!("--do={}", GLOBAL[i])]).spawn();
             }
         }

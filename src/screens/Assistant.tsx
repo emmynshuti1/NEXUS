@@ -9,11 +9,11 @@ import { SavedCard } from '../components/Cards'
 import { CARDS, setCard, useCards, visible } from '../lib/cards'
 import { statusOf } from '../lib/status'
 import { Button, cx, IconButton, MenuButton, Panel, useSize, type MenuItem } from '../components/ui'
-import { bytes, time, tokens } from '../lib/format'
+import { bytes, modelLabel, time, tokens } from '../lib/format'
 import { t } from '../lib/i18n'
 import { call } from '../lib/ipc'
 import type { Conversation, Day, Message, ToolRecord } from '../lib/types'
-import { branch, copyText, followUps, newChat, regenerate, saveAsNote, setRail } from '../lib/commands'
+import { branch, copyText, followUps, newChat, regenerate, saveAsNote, toggleSidebar } from '../lib/commands'
 import { speak, stopSpeaking, useVoiceState } from '../lib/voice'
 import { Person } from '../components/Avatar'
 import { botName, nameOf, useApp } from '../store/app'
@@ -24,11 +24,12 @@ const COLLAPSED = 285
 
 function Tools({ list }: { list: ToolRecord[] }) {
   if (!list.length) return null
+  const why = (code: string) => ({ auth: t('its key was not accepted'), billing: t('your key has no quota left for it'), model_not_found: t('it is no longer offered'), timeout: t('it took too long'), rate_limited: t('the limit of your key is reached for now'), unavailable: t('it is overloaded'), network: t('it could not be reached'), context_length: t('the conversation is too long for it'), denied: t('local-only mode is on'), runtime_missing: t('its program is not installed') })[code] ?? t('it did not accept the request')
   const icon = { running: '', waiting: 'shield', ok: 'check', error: 'alert', denied: 'stop' }
   const word = { running: t('Working'), waiting: t('Waiting for your approval'), ok: t('Done'), error: t('Failed'), denied: t('Declined') }
   return (
     <ul className="tools" aria-label={t('Actions')}>
-      {list.map((x, i) => <li key={i} className={x.status}>{x.status === 'running' ? <span className="spinner" /> : <Icon name={icon[x.status]} size={14} stroke={2} />}<b>{t(x.title)}</b><span title={x.result || x.detail}>{x.detail}</span><em>{word[x.status]}</em></li>)}
+      {list.map((x, i) => x.name === 'switch_model' ? <li key={i} className="switched" data-tip={t('{a} did not answer: {why}. You can turn this off in Settings, AI Providers.', { a: x.detail, why: why(x.id) })}><Icon name="refresh" size={14} stroke={2} /><b>{t('{b} answers for {a}', { a: modelLabel(x.detail), b: modelLabel(x.result) })}</b><span>{why(x.id)}</span></li> : <li key={i} className={x.status}>{x.status === 'running' ? <span className="spinner" /> : <Icon name={icon[x.status]} size={14} stroke={2} />}<b>{t(x.title)}</b><span title={x.result || x.detail}>{x.detail}</span><em>{word[x.status]}</em></li>)}
     </ul>
   )
 }
@@ -83,12 +84,12 @@ function Bubble({ m, last }: { m: Message; last: boolean }) {
           {text ? <Markdown text={text} /> : live && (!m.tools.length || !!lead) && <span className="typing" role="status" aria-label={t('NEXUS is thinking')}><i /><i /><i />{lead && m.content && <small>{t('Preparing the voice…')}</small>}</span>}
         </div>
         {err && (
-          <div className="msg-err" role="alert"><Icon name="alert" size={18} /><span>{err.message}</span>
+          <div className={cx('msg-err', err.code === 'nobody' && 'calm')} role="alert"><Icon name="alert" size={18} /><span>{err.message}</span>
             {err.code === 'auth' || err.code === 'runtime_missing' || err.code === 'denied' ? <Button onClick={() => useApp.getState().go('settings', err.code === 'runtime_missing' ? 'local' : err.code === 'denied' ? 'privacy' : 'providers')}>{t('Open Settings')}</Button> : <Button icon="refresh" onClick={retry}>{t('Try again')}</Button>}
           </div>
         )}
         <footer>
-          <span className={cx('state', live ? 'streaming' : m.status)}><i aria-hidden="true" />{lead && !lead.waiting ? t('SPEAKING') : live ? t('GENERATING') : m.status === 'error' ? t('FAILED') : m.status === 'cancelled' ? t('STOPPED') : t('GENERATED')}</span>
+          <span className={cx('state', live ? 'streaming' : err?.code === 'nobody' ? 'cancelled' : m.status)}><i aria-hidden="true" />{lead && !lead.waiting ? t('SPEAKING') : live ? t('GENERATING') : m.status === 'error' ? (err?.code === 'nobody' ? t('NO ANSWER') : t('FAILED')) : m.status === 'cancelled' ? t('STOPPED') : t('GENERATED')}</span>
           {!live && <small title={[m.model, secs, m.tokensOut ? t('{n} tokens', { n: m.tokensOut }) : ''].filter(Boolean).join(' · ')}>• {time(m.createdAt)}</small>}
           {lead && <button type="button" className="more" title={t('Show all')} data-tip={t('Stops the voice and shows the whole reply at once.')} onClick={stopSpeaking}><Icon name="stop" size={11} />{t('Show all')}</button>}
           {tall && !live && <button type="button" className="more" aria-expanded={!shut} onClick={() => setShut(!shut)}>{shut ? t('Show More') : t('Show Less')}<Icon name="chevronDown" size={11} stroke={2} style={shut ? undefined : { transform: 'rotate(180deg)' }} /></button>}
@@ -265,7 +266,7 @@ export function Assistant() {
         <header ref={head} className="screen-head">
           <span className="avatar"><Emblem size={42} variant="avatar" /></span>
           <div ref={title}><h1 id="as-h">{t('{name} AI ASSISTANT', { name: botName(settings).toUpperCase() })}</h1><p>{hidden ? <><Icon name="incognito" size={14} /> {t('PRIVATE, DELETED ON CLOSING')}</> : mode}</p></div>
-          <IconButton icon="incognito" size={20} className={cx('head-tool', hidden && 'on')} label={t('New private conversation')} cmd="privateChat" tip={t('A conversation that is not kept. It is deleted when NEXUS closes.')} onClick={() => newChat(true)} /><IconButton icon="sidebar" size={19} className="head-tool" label={t('Narrow or wide sidebar')} cmd="sidebar" tip={t('Shrinks the list of screens and conversations on the left to icons, or opens it again.')} aria-pressed={rail} onClick={() => setRail(!rail)} />
+          <IconButton icon="incognito" size={20} className={cx('head-tool', hidden && 'on')} label={t('New private conversation')} cmd="privateChat" tip={t('A conversation that is not kept. It is deleted when NEXUS closes.')} onClick={() => newChat(true)} /><IconButton icon="sidebar" size={19} className="head-tool" label={t('Narrow or wide sidebar')} cmd="sidebar" tip={t('Shrinks the list of screens and conversations on the left to icons, or opens it again.')} aria-pressed={rail} onClick={toggleSidebar} />
           <IconButton icon="sidebar" size={19} className={cx('head-tool side-tool', !side && 'on')} label={side ? t('Hide the right column') : t('Show the right column')} cmd="sideColumn" tip={t(CARDS.assistantSide.tip)} aria-pressed={!side} onClick={() => setCard('assistantSide', side ? 'off' : 'on', true)} />
           <button type="button" className={cx('pill big state-pill', !st.aiOk && 'off')} title={t('State of the AI model')} data-tip={st.aiTip} onClick={() => open({ kind: 'status' })}><i className="dot" />{st.ai}</button>
           <ModelPicker />

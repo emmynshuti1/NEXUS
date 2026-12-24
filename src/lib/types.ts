@@ -11,7 +11,7 @@ export interface Settings {
   toolPermissions: Record<string, Permission>
   autoStartRuntime: boolean; keepAlive: string; gpuLayers: number | null; modelDirs: string[]
   micId: string; sttEngine: string; sttModel: 'tiny' | 'base' | 'small'; sttLanguage: string; autoSend: boolean; speakReplies: boolean; writeWithVoice: boolean; ttsEngine: string; cloudVoices: Record<string, string>; ttsVoice: string; ttsRate: number
-  voiceMode: 'toggle' | 'hold'; voiceActivation: boolean
+  voiceMode: 'toggle' | 'hold'; voiceActivation: boolean; railHover: boolean; autoSwitch: boolean
   localOnly: boolean; saveConversations: boolean; retentionDays: number; diagnostics: boolean
   pollMs: number; historyDays: number; tempUnit: 'C' | 'F'; alerts: boolean; cpuAlert: number; memAlert: number; diskAlert: number; batteryAlert: number
   updateCheck: boolean; updatePrereleases: boolean; updateMode: 'auto' | 'download' | 'notify'; backgroundShortcuts: boolean; shortcuts: Record<string, string>
@@ -55,6 +55,8 @@ export interface Provider { id: string; kind: string; name: string; baseUrl: str
 export interface AiStatus {
   state: 'none' | 'online' | 'busy' | 'offline' | 'unknown' | 'blocked'; reason?: string | null; checkedAt?: number | null; provider?: string; providerName?: string; kind?: string; model?: string; local?: boolean
   caps?: Caps | null; contextTokens?: number
+  /** Another model that answers while the chosen one cannot. */
+  standIn?: { model: string; provider: string; local: boolean } | null
 }
 export type TaskStatus = 'pending' | 'running' | 'completed' | 'failed' | 'cancelled'
 export interface Task { id: number; title: string; detail: string; status: TaskStatus; source: string; dueAt: number | null; createdAt: number; finishedAt: number | null }
@@ -64,7 +66,7 @@ export type Step =
   | { type: 'systemCheck' } | { type: 'openApp'; value: string } | { type: 'openUrl'; value: string } | { type: 'notify'; value: string }
   | { type: 'note'; value: string } | { type: 'task'; value: string } | { type: 'wait'; seconds: number } | { type: 'ask'; value: string }
 export interface Workflow { id: number; name: string; description: string; steps: Step[]; lastRun: number | null }
-export interface Approval { id: number; conversationId: number; tool: string; title: string; risk: string; preview: string; reason: string }
+export interface Approval { id: number; conversationId: number; tool: string; title: string; risk: string; preview: string; reason: string; /** What can be allowed for the rest of the conversation: this action, or all steps in other programs. */ remember?: 'action' | 'group' | null }
 export interface Runtime { kind: string; name: string; installed: boolean; running: boolean; version: string | null; baseUrl: string; models: ModelInfo[] }
 export interface Discovery { runtimes: Runtime[]; files: { name: string; path: string; size: number }[] }
 export interface Recommendation {

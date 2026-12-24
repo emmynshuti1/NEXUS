@@ -27,11 +27,22 @@ src-tauri/src/       core (Rust)
   hardware.rs        static hardware inventory (SMBIOS, DXGI, storage)
   providers/         one module per AI provider behind a common trait
   chat.rs            conversation engine: context window, streaming, tool loop
+  switch.rs          which model answers when the chosen one cannot
   tools.rs           tool registry, validation, permissions, approval, choice of tools for local models
   actions.rs         the wider set of desktop actions
   extra.rs           text, numbers, dates, window layout, files, lookups and NEXUS itself as actions
+  more.rs            other programs, Office files, PDF, pictures, recordings, messages as actions
+  control.rs         reading and operating other programs (UI Automation, mouse, keyboard, text recognition)
+  overlay.rs         marks drawn on the screen
+  shell.rs           sound of single programs, taskbar, Explorer, more window layout
   texts.rs           the pure functions behind text, number and date actions
   desktop.rs         sound, brightness, clipboard, windows, power, screen capture (Win32)
+  documents.rs       which file is read how
+  formats.rs         readers for Office, e-books, emails, archives and older formats
+  pdf_text.rs        text of PDF files
+  pictures.rs        decoding, changing and reading pictures and scanned pages (Windows)
+  media.rs           sound of audio and video files (Windows)
+  office.rs          writers for Word, Excel, PowerPoint and PDF
   web.rs             reading an approved page, weather, and small public lookups
   daily.rs           briefing and computer health
   calc.rs            exact arithmetic
@@ -57,6 +68,14 @@ Breakpoints are classes on the root element, set by `src/lib/fit.ts`, not media 
 ## Actions
 
 Every action is one line in a registry with its schema, risk and search words. A local model hears of at most 16 that fit the question. An online model hears of at most 44, plus `find_actions` and `use_action`, with which it reaches the rest. Both go through the same checks and permissions.
+
+## Switching models
+
+`answer()` in `chat.rs` asks the chosen model. If it fails for a reason another model may not have, `switch::Walk` names the next one: up to three of the same service, one of each other service in turn, five in all, then up to three installed ones. A model is never replaced by one of a dearer class, guessed from its name. A refusal is an answer and ends the search. Models that failed rest for 90 seconds or ten minutes, so the next message goes straight to the one that works. Actions already carried out are told to the next model and are not repeated.
+
+## Working in other programs
+
+`read_window` lists the controls of a window through UI Automation, `read_screen` recognises words in a picture. Steps use the real pointer and keyboard, so the user sees what happens. Three guards are in the core, below the model: a hook that pauses as soon as the user moves the mouse or types and stops everything after Esc twice, a list of programs that are never operated, and `needs_yes`, which asks again before a button that sends, pays, deletes or publishes, whatever was allowed before. The permission for a conversation lasts until NEXUS closes.
 
 ## Voice and text
 

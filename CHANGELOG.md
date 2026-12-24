@@ -2,6 +2,26 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
+## 1.3.0
+
+### New
+- **Talk from anywhere.** Ctrl+Shift+M opens a small window for speaking or typing over any program, even while NEXUS is closed. It does not take the keyboard away from the program you work in. In front of NEXUS it opens the large view as before
+- **Help inside other programs.** NEXUS can read windows, the marked text and the screen, press buttons, fill in fields and forms, choose from lists and menus, scroll, type, and show you where something is by drawing on the screen. One permission can cover a whole conversation. Sending, buying and deleting is still asked about every time. Moving the mouse takes over, Esc twice stops
+- **Another model steps in** when the chosen one is overloaded, over its limit or gone: up to five online ones, then the ones on this computer. A local model is only replaced by a local one
+- **306 actions** instead of 218: Word, Excel, PowerPoint and PDF files, joining and splitting PDFs, pictures, the volume of single programs, what is playing, calendar events, messages and more
+- **Reads nearly every file**: Excel, PowerPoint, OpenDocument, older Office files, rich text, e-books, emails, notebooks, ZIP, more kinds of pictures, scanned pages, and the speech in audio and video files
+- **A button for the sidebar on every screen**, beside the state. A narrow sidebar opens while the pointer is on it
+- The voice window and the assistant now say what NEXUS is doing in another program
+
+### Fixed
+- Long texts of actions ran out of their message. Every screen and window is now tested with texts far longer than their place, which also found recent conversations, attachments, notices and titles
+- In a spoken conversation the last answer stayed on the screen until the new words were recognised. It now goes at once, and your words come first
+- Words in PDF files were torn apart ("Pl an 2 .5 0"), and columns of tables ran together
+- Short recordings could be taken for another language. NEXUS now tells the service which languages you probably speak
+- A failed online recognition or voice no longer ends the conversation. Another service, or this computer, takes over
+- The button to the latest message covered the menu of your own message
+- Models opened a translation service instead of answering in the language they were asked for
+
 ## 1.2.0
 
 ### New

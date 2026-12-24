@@ -15,7 +15,8 @@ Conversations, tasks, reminders, notes, workflows, settings, activity and perfor
 | When you install a model or Ollama | `registry.ollama.ai`, `github.com` | The name of the model |
 | When you install offline speech recognition | `github.com`, `huggingface.co` | Nothing about you |
 | When a conversation uses an online provider **you added** | That provider | The conversation, attached files, results of actions, your remembered facts, instructions and name |
-| When speech recognition uses an online provider | That provider | The recording |
+| When the chosen online model cannot answer and another one steps in | Another service **you added**, or none if a local model helps | The same as above |
+| When speech recognition uses an online provider | That provider | The recording. For an audio or video file you attach, its sound |
 | When an online voice reads something aloud | That provider | The text |
 | When the weather, sunrise or air quality is shown, if you named a town | `open-meteo.com` | The name and position of the town |
 | When you or the assistant convert money | `open.er-api.com` | The code of the currency |
@@ -24,6 +25,8 @@ Conversations, tasks, reminders, notes, workflows, settings, activity and perfor
 | When Wikipedia is read | `wikipedia.org` | The topic |
 | When the internet connection is tested | `cloudflare.com`, `google.com`, `msftconnecttest.com` | A plain request |
 | When you allow the actions *Read a web page*, *Check a website* or *Read a news feed* | That website | An ordinary page request |
+
+Switching to another service can be turned off in Settings, AI Providers. A conversation with a local model never moves to an online one.
 
 Local models receive the same information, but on your computer. Models that Ollama marks as cloud models are labelled ONLINE in NEXUS because they run elsewhere.
 
@@ -39,10 +42,16 @@ Export everything as JSON, back up and restore, delete any category permanently,
 
 With on-device recognition, a recording exists as a temporary file only while it is transcribed and is then deleted.
 
+## Other programs
+
+NEXUS reads a window, the marked text or the screen only when a model asks for it and you allow it, for one step or for the conversation. The result goes to the active model like any other answer, so with an online model it leaves your computer. NEXUS says so when it asks. Recognising words on the screen and in pictures happens on this computer, through Windows.
+
+While NEXUS works in another program or its small window for speaking is open, it notices that you move the mouse or press a key, so that you can take over, and whether Esc was pressed twice. It keeps only the time of that, never which keys. It does not read or type passwords, and does not operate command windows, the registry, password managers or itself.
+
 ## Your name and picture
 
 The name is stored with the settings and is told to the active model so that it can address you. The picture is reduced to a small square, stored in the same database, and never sent anywhere.
 
 ## Shortcuts while NEXUS is closed
 
-If this setting is on, a small second copy of the program (`NEXUS.exe --shortcuts`) starts with Windows. It waits for the fifteen shortcuts of the group *Everywhere in Windows*, has no window, reads no other keys, and never uses the network. Four of them it carries out itself: saving a screenshot in your Pictures folder, muting the sound, playing or pausing music, and keeping a window on top. Settings, Keyboard Shortcuts turns it off and removes its start entry.
+If this setting is on, a small second copy of the program (`NEXUS.exe --shortcuts`) starts with Windows. It waits for the sixteen shortcuts of the group *Everywhere in Windows*, has no window, reads no other keys, and never uses the network. Four of them it carries out itself: saving a screenshot in your Pictures folder, muting the sound, playing or pausing music, and keeping a window on top. Settings, Keyboard Shortcuts turns it off and removes its start entry.

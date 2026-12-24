@@ -6,9 +6,9 @@ import { Dialogs } from './components/Dialogs'
 import { Guide, Tour } from './components/Guide'
 import { Emblem, Icon } from './components/Icon'
 import { Markdown } from './components/Markdown'
-import { Header, Sidebar } from './components/Shell'
+import { Header, Sidebar, usePeek } from './components/Shell'
 import { Splash } from './components/Splash'
-import { TalkView } from './components/Talk'
+import { TalkPanel, TalkView } from './components/Talk'
 import { Tips } from './components/Tips'
 import { cx, IconButton } from './components/ui'
 import { COMMANDS, pasteClipboard } from './lib/commands'
@@ -90,7 +90,7 @@ function useShortcuts() {
       const pad = e.ctrlKey && !e.altKey && !e.shiftKey ? { NumpadAdd: 'zoomIn', NumpadSubtract: 'zoomOut', Numpad0: 'zoomReset' }[e.code] : undefined
       const k = shortcutFrom(e)
       const id = pad ?? (k && Object.keys(settings.shortcuts ?? {}).find((x) => sameShortcut(settings.shortcuts[x], k)))
-      if (!id || !COMMANDS[id] || COMMANDS[id].global) return
+      if (!id || !COMMANDS[id] || (COMMANDS[id].global && !COMMANDS[id].inside)) return
       e.preventDefault()
       if (tour || document.querySelector('.guide,.splash,.talk') || (modals.length && !DIALOG_SAFE.includes(id))) return
       window.dispatchEvent(new CustomEvent('nexus-command', { detail: id }))
@@ -146,13 +146,13 @@ function Main({ covered: splash }: { covered: boolean }) {
     void save({ firstRunDone: true, seenVersion: version })
     if (to?.tour) { go('dashboard'); set({ tour: true, settingsTab: to.tab ?? 'general' }) } else if (to?.tab) go('settings', to.tab)
   }
-  const View = SCREENS[screen]
+  const View = SCREENS[screen], peek = usePeek()
   return (
     <>
-      <div className={cx('app', `s-${screen}`, rail && 'rail')} inert={(guide || tour) || undefined}>
+      <div className={cx('app', `s-${screen}`, rail && 'rail', peek.on && 'peek')} inert={(guide || tour) || undefined}>
         <a className="skip" href="#main">{t('Skip to content')}</a>
         <Header />
-        <Sidebar />
+        <Sidebar peek={peek} />
         <main id="main" key={screen} tabIndex={-1}><View /></main>
         <MicBanner />
         <Dialogs />
@@ -190,7 +190,8 @@ function Quick() {
 /** Gradients shared by every emblem. */
 const Defs = () => <svg width="0" height="0" style={{ position: 'absolute' }} aria-hidden="true"><defs><radialGradient id="nx-emblem"><stop offset="0" stopColor={tint('#0668cf')} stopOpacity=".7" /><stop offset=".7" stopColor={tint('#033a80')} stopOpacity=".35" /><stop offset="1" stopColor={tint('#021a3c')} stopOpacity="0" /></radialGradient></defs></svg>
 
-export function App({ quick }: { quick: boolean }) {
+export function App({ view }: { view: 'main' | 'quick' | 'talk' }) {
+  const quick = view !== 'main'
   const { ready, boot } = useApp()
   const [err, setErr] = useState('')
   // One opening screen from the first picture until everything is there.
@@ -199,5 +200,5 @@ export function App({ quick }: { quick: boolean }) {
   // The window appears with the first picture. The opening screen covers the rest of the loading.
   useEffect(() => { requestAnimationFrame(() => void call('ready').catch(() => {})); void boot(quick).catch((e) => setErr(e.message)) }, [boot, quick])
   if (err) return <div className="fatal" role="alert"><Icon name="alert" size={40} /><h1>{t('NEXUS could not load its data')}</h1><p>{err}</p><button type="button" className="btn primary" onClick={() => location.reload()}>{t('Try again')}</button></div>
-  return <><Defs />{ready ? (quick ? <Quick /> : <Main covered={splash} />) : !splash && <div className="boot"><Emblem size={72} /></div>}{splash && <Splash done={endSplash} />}</>
+  return <><Defs />{ready ? (view === 'talk' ? <TalkPanel /> : quick ? <Quick /> : <Main covered={splash} />) : !splash && <div className="boot"><Emblem size={72} /></div>}{splash && <Splash done={endSplash} />}</>
 }

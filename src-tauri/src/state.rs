@@ -10,6 +10,9 @@ use std::{
 use tokio::sync::oneshot;
 use tokio_util::sync::CancellationToken;
 
+/// Where the answer goes, and what is allowed from then on if the user says so for the whole conversation.
+pub type Approval = (oneshot::Sender<bool>, Option<(i64, String)>);
+
 pub struct AppState {
     pub db: Db,
     pub data_dir: PathBuf,
@@ -18,7 +21,7 @@ pub struct AppState {
     pub recent: RwLock<std::collections::VecDeque<Snapshot>>,
     pub http: reqwest::Client,
     pub jobs: Mutex<HashMap<String, CancellationToken>>,
-    pub approvals: Mutex<HashMap<u64, oneshot::Sender<bool>>>,
+    pub approvals: Mutex<HashMap<u64, Approval>>,
     /// Milliseconds a reply has waited for the user's permission. They say nothing about the speed of a model.
     pub waits: Mutex<HashMap<i64, i64>>,
     /// What a window should do once it has loaded, by window name.
@@ -28,6 +31,15 @@ pub struct AppState {
     pub visible: AtomicBool,
     pub runtime: Mutex<Option<crate::local::OwnedRuntime>>,
     pub model_cache: Mutex<HashMap<String, crate::providers::Caps>>,
+    /// Models that failed a moment ago, until when they are left alone, and why. See `switch`.
+    pub resting: Mutex<HashMap<String, (std::time::Instant, String)>>,
+    /// The model that answers in place of the chosen one: key of the chosen one, and who helps out.
+    pub stand_in: Mutex<Option<(String, crate::switch::Choice)>>,
+    pub model_lists: Mutex<HashMap<String, (std::time::Instant, Vec<crate::providers::ModelInfo>)>>,
+    /// Files the user chose in the file window of Windows, or that NEXUS has made. They may be used until NEXUS closes.
+    /// The next field holds actions the user has allowed for the rest of a conversation, or whole groups of them.
+    pub picked: Mutex<std::collections::HashSet<PathBuf>>,
+    pub grants: Mutex<std::collections::HashSet<(i64, String)>>,
     /// Model ids per provider, asked for once per session by the speech module.
     pub speech_models: Mutex<HashMap<String, Vec<String>>>,
     /// A verified installer that waits for the application to close.
@@ -62,6 +74,11 @@ impl AppState {
             visible: AtomicBool::new(true),
             runtime: Mutex::new(None),
             model_cache: Default::default(),
+            resting: Default::default(),
+            stand_in: Default::default(),
+            model_lists: Default::default(),
+            picked: Default::default(),
+            grants: Default::default(),
             speech_models: Default::default(),
             update: Default::default(),
             quick_only: AtomicBool::new(false),

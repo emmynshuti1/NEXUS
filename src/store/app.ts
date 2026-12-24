@@ -60,6 +60,8 @@ interface State {
   /** Text searched inside the open conversation, or null while the search bar is closed. */
   find: string | null
   rail: boolean
+  /** Name of a recording whose speech is being written down. */
+  reading: string | null
   tour: boolean
   zoomAt: number
 }
@@ -159,6 +161,7 @@ export const useApp = create<App>((set, get) => ({
   secret: false,
   find: null,
   rail: localStorage.getItem('nexus-rail') === '1',
+  reading: null,
   tour: false,
   zoomAt: 0,
 
@@ -290,6 +293,7 @@ export type ChatEvent =
   | { type: 'start'; conversationId: number; user: Message | null; assistant: Message }
   | { type: 'delta'; conversationId: number; id: number; text: string; reasoning: string }
   | { type: 'tools'; conversationId: number; id: number; tools: ToolRecord[] }
+  | { type: 'reset'; conversationId: number; id: number }
   | { type: 'truncate'; conversationId: number; from: number }
   | { type: 'done'; conversationId: number; message: Message }
 
@@ -304,6 +308,9 @@ export function applyChat(messages: Message[], e: ChatEvent): Message[] {
       return messages.map((m) => (m.id === e.id ? { ...m, content: m.content + e.text, reasoning: m.reasoning + e.reasoning } : m))
     case 'tools':
       return messages.map((m) => (m.id === e.id ? { ...m, tools: e.tools } : m))
+    // Another model begins again. What the first one had written is not part of the reply.
+    case 'reset':
+      return messages.map((m) => (m.id === e.id ? { ...m, content: '', reasoning: '' } : m))
     case 'truncate':
       return messages.filter((m) => m.id < e.from)
     case 'done':
@@ -342,6 +349,8 @@ function subscribe(set: (p: Partial<State>) => void, get: () => App) {
       else replied(e.message)
     }
   })
+  on<string | null>('reading', (reading) => set({ reading }))
+  on<{ provider: string; model: string }>('model-chosen', (picked) => { set({ picked }); void get().refreshAi() })
   on<Approval>('approval', (a) => set({ approvals: [...get().approvals, a] }))
   on<number>('approval-closed', (id) => set({ approvals: get().approvals.filter((a) => a.id !== id) }))
   on<InstallProgress>('install', (p) => {
@@ -365,6 +374,13 @@ function subscribe(set: (p: Partial<State>) => void, get: () => App) {
     if (to === 'new') {
       void get().select(null)
       get().go('assistant')
+    } else if (to.startsWith('chat/')) {
+      void get().select(+to.slice(5))
+      get().go('assistant')
+    } else if (to.startsWith('rail/')) {
+      const rail = to === 'rail/narrow'
+      localStorage.setItem('nexus-rail', rail ? '1' : '0')
+      set({ rail })
     } else if (to === 'calendar') get().open({ kind: 'calendar' })
     else if (to.startsWith('settings/')) get().go('settings', to.slice(9))
     else if (to.startsWith('view/')) get().open(viewOf(to.slice(5)))

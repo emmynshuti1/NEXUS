@@ -112,6 +112,7 @@ function Providers() {
   return <><H>{t('Providers')}</H><p className="hint">{t('Online providers receive the messages, files and tool results of conversations that use them. Local providers keep everything on this computer.')}</p>
     {list?.map((p) => <ProviderCard key={p.id + p.baseUrl + p.name} p={p} reload={load} />)}
     <div className="add-prov">{kinds.filter((k) => k.kind === 'compatible' || !list?.some((p) => p.kind === k.kind)).map((k) => <Button key={k.kind} icon="plus" onClick={() => void call('provider_save', { config: { id: '', kind: k.kind, name: k.name, baseUrl: k.baseUrl }, key: null }).then(load).catch(fail)}>{k.name}</Button>)}</div>
+    <H>{t('When a model cannot answer')}</H><Toggle k="autoSwitch" label={t('Switch to another model automatically')} hint={t('An online model is followed by up to five other online models of your providers, none of them dearer, and then by the models on this computer. A local model is followed only by other local ones, so a private conversation never goes online. Each reply says which model wrote it.')} />
     <H>{t('Generation')}</H><Choice k="effort" label={t('Reasoning effort')} hint={t('For models that reason. Higher is slower and more thorough.')} options={[['default', t('Model default')], ['low', t('Low')], ['medium', t('Medium')], ['high', t('High')]]} />
     <Row label={t('Temperature')} hint={t('Lower is more predictable. Ignored by models that do not accept it, including current Claude models.')}><Select value={opt(settings.temperature)} label={t('Temperature')} options={[['', t('Model default')], ...['0', '0.3', '0.7', '1', '1.5'].map((x): [string, string] => [x, x])]} onChange={(v) => void save({ temperature: v === '' ? null : +v })} /></Row>
     <Choice k="maxTokens" label={t('Longest reply')} options={[['1024', '1K'], ['2048', '2K'], ['4096', '4K'], ['8192', '8K'], ['16384', '16K'], ['32768', '32K']].map(([a, b]) => [a, t('{n} tokens', { n: b })])} />
@@ -177,6 +178,7 @@ function Appearance() {
     <H>{t('Light and motion')}</H><Range k="glow" label={t('Glow intensity')} min={0} max={1.5} step={0.1} show={(v) => pct(v * 100)} /><Toggle k="animations" label={t('Animations')} />
     <Choice k="globeQuality" label={t('Globe')} hint={t('A still globe uses almost no energy.')} options={[['high', t('High quality')], ['balanced', t('Balanced')], ['static', t('Still')], ['off', t('Off')]]} />
     <Toggle k="hardwareAcceleration" label={t('Use the graphics card for drawing')} hint={t('Takes effect after a restart. Turn it off only if you see display faults.')} />
+    <Toggle k="railHover" label={t('Open the narrow sidebar when pointed at')} hint={t('It lies over the page while the pointer is on it. The arrow at its lower end always makes it narrow or wide.')} />
     <Choice k="tooltips" label={t('Explanations at the pointer')} hint={t('What a button or a card does, shown after a moment.')} options={[['full', t('Name and explanation')], ['short', t('Only the name')], ['off', t('Off')]]} /></>
 }
 
@@ -236,7 +238,7 @@ function Voice() {
     <Range k="ttsRate" label={t('Speed')} min={0.5} max={2} step={0.1} show={(x) => `${x.toFixed(1)}×`} /><div className="bar-row"><Button icon={speaking ? 'stop' : 'speaker'} onClick={() => (speaking ? stopSpeaking() : void speak(t('Hello, I am NEXUS. This is how I sound.')))}>{speaking ? t('Stop') : t('Listen to a sample')}</Button></div></>
 }
 
-const TOOL_GROUPS: Record<string, [string, string]> = { computer: ['monitor', 'Computer'], sound: ['speaker', 'Sound and media'], screen: ['sun', 'Screen'], programs: ['process', 'Programs and windows'], web: ['globe', 'Internet'], clipboard: ['copy', 'Clipboard'], files: ['folder', 'Files'], notes: ['document', 'Notes'], tasks: ['checkbox', 'Tasks and time'], memory: ['brain', 'Memory and history'], nexus: ['hexNut', 'NEXUS'], numbers: ['chart', 'Numbers'], text: ['edit', 'Text tools'], dates: ['calendar', 'Dates and times'], windows: ['layers', 'Window layout'], conversations: ['chat', 'Conversations'] }
+const TOOL_GROUPS: Record<string, [string, string]> = { control: ['target', 'Other programs'], computer: ['monitor', 'Computer'], sound: ['speaker', 'Sound and media'], screen: ['sun', 'Screen'], programs: ['process', 'Programs and windows'], web: ['globe', 'Internet'], clipboard: ['copy', 'Clipboard'], files: ['folder', 'Files'], notes: ['document', 'Notes'], tasks: ['checkbox', 'Tasks and time'], memory: ['brain', 'Memory and history'], nexus: ['hexNut', 'NEXUS'], numbers: ['chart', 'Numbers'], text: ['edit', 'Text tools'], dates: ['calendar', 'Dates and times'], windows: ['layers', 'Window layout'], conversations: ['chat', 'Conversations'] }
 /** Every action in its group, with one choice for the whole group. */
 function Actions({ tools }: { tools: ToolInfo[] }) {
   const { settings, save } = useApp()

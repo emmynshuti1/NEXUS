@@ -13,8 +13,8 @@ type Phase = 'idle' | 'listening' | 'working'
 export type Talk = 'off' | 'listening' | 'thinking' | 'speaking'
 /** The reply that is written while it is spoken: up to where it is shown, and whether the first sound is still awaited. */
 export interface Lead { id: number; shown: number; waiting: boolean }
-interface VoiceState { state: Phase; level: number; missing: boolean; hands: boolean; speaking: boolean; talk: Talk; heard: string; lead: Lead | null }
-const store = create<VoiceState>(() => ({ state: 'idle', level: 0, missing: false, hands: false, speaking: false, talk: 'off', heard: '', lead: null }))
+interface VoiceState { state: Phase; level: number; missing: boolean; hands: boolean; speaking: boolean; talk: Talk; heard: string; /** Replies up to this message belong to earlier questions. */ since: number; lead: Lead | null }
+const store = create<VoiceState>(() => ({ state: 'idle', level: 0, missing: false, hands: false, speaking: false, talk: 'off', heard: '', since: 0, lead: null }))
 export const useVoiceState = store
 
 export const RATE = 16000
@@ -103,6 +103,7 @@ async function begin(): Promise<boolean> {
   const s = useApp.getState().settings
   try {
     if (!(await canHear())) {
+      ending.by = 'error'
       store.setState({ state: 'idle', missing: true, talk: 'off' })
       useApp.getState().toast(t('Speech recognition needs an online provider with a key, or a one-time offline download. Open Settings, Voice.'))
       return false
@@ -117,7 +118,7 @@ async function begin(): Promise<boolean> {
       if (loud(level)) { heard = true; quiet = 0 } else quiet += sec
       // In toggle mode a pause after speech ends the recording. A conversation also ends by itself when nobody speaks.
       if (heard && quiet > (talking() ? 1.3 : 1.6) && (talking() || s.voiceMode === 'toggle')) void end()
-      if (!heard && total > 25 && talking()) stopTalk()
+      if (!heard && total > 25 && talking()) stopTalk('silence')
     })
     if (store.getState().state !== 'listening') { m.close(); return false }
     mic = m
@@ -125,6 +126,7 @@ async function begin(): Promise<boolean> {
     cue('listen')
     return true
   } catch (e) {
+    ending.by = 'error'
     store.setState({ state: 'idle', level: 0, talk: 'off' })
     micError(e)
     return false
@@ -139,13 +141,14 @@ async function end() {
   m.close()
   store.setState({ state: 'working', level: 0 })
   const talking = store.getState().talk !== 'off'
-  if (talking) store.setState({ talk: 'thinking' })
+  // What was said last time is gone at once. The new words follow as soon as they are recognised.
+  if (talking) store.setState({ talk: 'thinking', heard: '', since: newest() })
   let text = ''
   try {
     text = await sendAudio(resample(join(m.chunks), m.ctx.sampleRate))
   } catch (e) {
     const err = toError(e)
-    if (!(talking && err.code === 'invalid')) { useApp.getState().toast(err.message, 'error'); store.setState({ talk: 'off' }) }
+    if (!(talking && err.code === 'invalid')) { useApp.getState().toast(err.message, 'error'); ending.by = 'error'; store.setState({ talk: 'off' }) }
   } finally {
     store.setState({ state: 'idle' })
   }
@@ -154,7 +157,7 @@ async function end() {
     // Noise without words: keep listening.
     if (!text) return void listenAgain()
     store.setState({ heard: text })
-    if (!(await useApp.getState().send(text))) stopTalk()
+    if (!(await useApp.getState().send(text))) stopTalk('error')
     return
   }
   if (text) {
@@ -173,24 +176,35 @@ function drop() {
   if (store.getState().state === 'listening') store.setState({ state: 'idle', level: 0 })
 }
 
+const newest = () => useApp.getState().messages.reduce((n, m) => Math.max(n, m.id), 0)
+
 // ---------- spoken conversation: listen, think, answer aloud, listen again ----------
 async function listenAgain() {
-  store.setState({ talk: 'listening' })
+  store.setState({ talk: 'listening', heard: '', since: newest() })
   if (!(await begin()) && store.getState().state === 'idle') store.setState({ talk: 'off' })
 }
 export function startTalk() {
   if (store.getState().talk !== 'off') return stopTalk()
   drop()
-  store.setState({ heard: '' })
   void listenAgain()
 }
-export function stopTalk() {
+/** How the last spoken conversation ended. The small window closes itself after `user` and stays for a message after `error`. */
+export const ending: { by: 'user' | 'silence' | 'error' } = { by: 'user' }
+export function stopTalk(by: typeof ending.by = 'user') {
   if (store.getState().talk === 'off') return
+  ending.by = by
   store.setState({ talk: 'off' })
   drop()
   stopSpeaking()
   cue('stop')
   void syncHandsFree()
+}
+/** A question typed during a spoken conversation. It is answered aloud like the others. */
+export async function typeTalk(text: string) {
+  drop()
+  stopSpeaking()
+  store.setState({ talk: 'thinking', heard: text, since: newest() })
+  if (!(await useApp.getState().send(text))) stopTalk('error')
 }
 /** Interrupts the answer and listens at once, or sends what was said. While the microphone still opens there is nothing to send. */
 export function interruptTalk() {
@@ -333,10 +347,10 @@ async function run(src: Source, mine: number, hooks: Hooks = {}) {
           await play(wav, useApp.getState().settings.ttsRate, begin, progress)
           spoken = true
         } else online = false
-      } catch (e) {
+      } catch {
         if (mine !== turn) return
         online = false
-        if (!warned) { warned = true; useApp.getState().toast(`${toError(e).message} ${t('Using the Windows voice instead.')}`, 'error') }
+        if (!warned) { warned = true; useApp.getState().toast(t('The online voice does not answer at the moment. Windows speaks instead.')) }
       }
     }
     if (!spoken) { if (mine !== turn) return; coming = next(p.end); await offline(p.text, mine, begin, progress) } else if (!p.text) coming = next(p.end)
@@ -396,8 +410,10 @@ export function onChat(e: ChatEvent) {
   }
   if (!current) return
   if (e.type === 'delta' && e.id === current.id) { current.src.raw += e.text; current.src.more() }
+  // Another model begins this reply again, so the voice does as well.
+  if (e.type === 'reset' && e.id === current.id) { if (current.src.raw) void follow(e.id, source('', false)); return }
   if (e.type === 'done' && e.message.id === current.id) {
-    if (e.message.status !== 'ok') { if (talking) stopTalk(); else stopSpeaking(); return }
+    if (e.message.status !== 'ok') { if (talking) stopTalk(e.message.status === 'cancelled' ? 'user' : 'error'); else stopSpeaking(); return }
     current.src.raw = e.message.content
     current.src.done = true
     current.src.more()
@@ -479,6 +495,8 @@ export function useVoiceServices() {
     window.addEventListener('nexus-chat', h)
     // Both windows hear this request. The one in front answers it.
     const off = on<string>('speak', (text) => { if (document.visibilityState === 'visible' && (document.hasFocus() || !document.querySelector('.quick-win'))) void speak(text) })
-    return () => { window.removeEventListener('nexus-chat', h); off() }
+    // Esc pressed twice anywhere, or a conversation that begins in the small window.
+    const halt = on('halt', () => { stopTalk(); stopSpeaking() }), elsewhere = on('talk-elsewhere', () => stopTalk())
+    return () => { window.removeEventListener('nexus-chat', h); off(); halt(); elsewhere() }
   }, [])
 }

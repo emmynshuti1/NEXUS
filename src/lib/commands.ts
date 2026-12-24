@@ -38,6 +38,8 @@ export function setRail(rail: boolean) {
   localStorage.setItem('nexus-rail', rail ? '1' : '0')
   app().set({ rail })
 }
+/** A wide sidebar becomes narrow and the other way round. In a small window it opens over the page. */
+export const toggleSidebar = () => void window.dispatchEvent(new Event('nexus-sidebar'))
 const screen = (s: Parameters<ReturnType<typeof app>['go']>[0]) => () => app().go(s)
 
 /** The menu of a conversation, also reachable by keys. */
@@ -80,12 +82,12 @@ export function newNote() {
 const ACCENTS = ['blue', 'teal', 'green', 'violet', 'magenta', 'amber']
 const native = (id: string) => () => void call('desktop_shortcut', { id }).catch(app().fail)
 
-export interface Command { label: string; icon: string; group: string; run: () => void; /** Handled by Windows, not by this window. */ global?: boolean }
+export interface Command { label: string; icon: string; group: string; run: () => void; /** Handled by Windows, not by this window. */ global?: boolean; /** Also works by itself while NEXUS has the keyboard. */ inside?: boolean }
 /** Everything a key can do. The same list feeds the settings, the overview of shortcuts, the tooltips and the search. */
 export const COMMANDS: Record<string, Command> = {
   openApp: { group: 'Everywhere in Windows', label: 'Open NEXUS', icon: 'external', global: true, run: () => {} },
   quickAssistant: { group: 'Everywhere in Windows', label: 'Quick assistant', icon: 'bolt', global: true, run: () => void call('window_action', { action: 'quick' }) },
-  talkAnywhere: { group: 'Everywhere in Windows', label: 'Start a spoken conversation', icon: 'wave', global: true, run: () => { if (useVoiceState.getState().talk === 'off') startTalk() } },
+  talkAnywhere: { group: 'Everywhere in Windows', label: 'Open NEXUS and talk', icon: 'wave', global: true, run: () => { if (useVoiceState.getState().talk === 'off') startTalk() } },
   askScreen: { group: 'Everywhere in Windows', label: 'Ask about what is on the screen', icon: 'camera', global: true, run: () => void grabScreen() },
   askClipboard: { group: 'Everywhere in Windows', label: 'Ask about the copied text', icon: 'copy', global: true, run: () => void pasteClipboard() },
   quickNote: { group: 'Everywhere in Windows', label: 'Write a note', icon: 'document', global: true, run: newNote },
@@ -98,6 +100,7 @@ export const COMMANDS: Record<string, Command> = {
   playPause: { group: 'Everywhere in Windows', label: 'Play or pause music', icon: 'play', global: true, run: native('playPause') },
   keepOnTop: { group: 'Everywhere in Windows', label: 'Keep the current window on top', icon: 'layers', global: true, run: native('keepOnTop') },
   stopVoice: { group: 'Everywhere in Windows', label: 'Silence NEXUS', icon: 'stop', global: true, run: stopSpeaking },
+  conversationMode: { group: 'Everywhere in Windows', label: 'Talk with NEXUS', icon: 'wave', global: true, inside: true, run: startTalk },
 
   newConversation: { group: 'Conversation', label: 'New Conversation', icon: 'plus', run: () => newChat() },
   privateChat: { group: 'Conversation', label: 'New private conversation', icon: 'incognito', run: () => newChat(true) },
@@ -135,7 +138,6 @@ export const COMMANDS: Record<string, Command> = {
   translateLast: { group: 'Last reply', label: 'Translate the last reply', icon: 'globe', run: follow(() => (app().settings.language === 'fr' ? 'Translate your last reply into English.' : 'Traduis ta dernière réponse en français.')) },
 
   voice: { group: 'Voice', label: 'Speak', icon: 'mic', run: toggleVoice },
-  conversationMode: { group: 'Voice', label: 'Talk with NEXUS', icon: 'wave', run: startTalk },
   speakReplies: { group: 'Voice', label: 'Read replies aloud', icon: 'speaker', run: () => { const v = !app().settings.speakReplies; if (!v) stopSpeaking(); void app().save({ speakReplies: v }); app().toast(v ? t('Replies are read aloud.') : t('Replies are no longer read aloud.')) } },
   readLast: { group: 'Voice', label: 'Read the last reply, or stop', icon: 'speaker', run: () => { if (useVoiceState.getState().speaking) return stopSpeaking(); const m = lastReply(); if (m) void speak(m.content) } },
   faster: { group: 'Voice', label: 'Speak faster', icon: 'chevronRight', run: () => pace(0.1) },
@@ -195,7 +197,7 @@ export const COMMANDS: Record<string, Command> = {
   iconsSmaller: { group: 'View', label: 'Smaller icons', icon: 'min', run: () => resize('iconScale', -0.1) },
   cards: { group: 'View', label: 'Choose cards', icon: 'grid', run: () => app().open({ kind: 'cards', screen: app().screen === 'settings' ? 'dashboard' : app().screen }) },
   sideColumn: { group: 'View', label: 'Show or hide the right column', icon: 'sidebar', run: () => { const id = { assistant: 'assistantSide', activity: 'activitySide' }[app().screen as string]; if (id) toggleCard(id); else app().toast(t('The assistant and the activity have a right column.')) } },
-  sidebar: { group: 'View', label: 'Narrow or wide sidebar', icon: 'sidebar', run: () => setRail(!app().rail) },
+  sidebar: { group: 'View', label: 'Narrow or wide sidebar', icon: 'sidebar', run: toggleSidebar },
   fullscreen: { group: 'View', label: 'Full screen', icon: 'expand', run: () => void call('window_action', { action: 'fullscreen' }) },
   theme: { group: 'View', label: 'Light or dark', icon: 'sun', run: () => void app().save({ theme: document.documentElement.dataset.theme === 'light' ? 'dark' : 'light' }) },
   accent: { group: 'View', label: 'Next accent colour', icon: 'palette', run: () => void app().save({ accent: ACCENTS[(ACCENTS.indexOf(app().settings.accent) + 1) % ACCENTS.length] }) },

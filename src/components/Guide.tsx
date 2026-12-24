@@ -117,14 +117,14 @@ export function Tour({ done }: { done: () => void }) {
 }
 
 const NEWS: [string, string, string][] = [
-  ['wave', 'The voice leads, the text follows', 'With reading aloud on, NEXUS speaks first and writes the reply along with its voice.'],
-  ['sidebar', 'Your own arrangement', 'Hide, show or fold cards with the three dots in their corner, or all at once under Choose cards.'],
-  ['zoomOut', 'Fits at every size', 'Zooming out shows more cards and columns. Larger text and icons get the room they need.'],
-  ['bolt', '200 actions', 'Window layout, text tools, files, dates, currencies, the clipboard and much more, always with your permission.'],
-  ['keyboard', 'More than 100 shortcuts', 'Fifteen of them work in every application, for example Ctrl+Alt+S for a screenshot.'],
-  ['wifi', 'One clear state', 'Online and offline now mean the same everywhere. Click the word to see the internet and the AI model separately.'],
-  ['chart', 'Whole curves', 'Times without readings are shaded and bridged, so a graph no longer falls into pieces.'],
-  ['info', 'Explanations', 'Point at a button, a card or a number to learn what it means, with its shortcut.'],
+  ['wave', 'Talk from anywhere', 'Ctrl+Shift+M opens a small window over any program. Speak or type, and go on working.'],
+  ['target', 'Help inside other programs', 'NEXUS reads windows, presses buttons, fills in fields and shows you where something is. You allow it first, moving the mouse takes over, and Esc twice stops it.'],
+  ['refresh', 'Somebody always answers', 'When a model is busy or its limit is reached, another one steps in by itself, at last one on this computer.'],
+  ['document', 'Nearly every file', 'Excel, PowerPoint, e-books, emails, archives, scanned pages, photos, and the speech in recordings and videos.'],
+  ['edit', 'Real documents', 'Ask for a Word, Excel, PowerPoint or PDF file, join and split PDFs, or change pictures.'],
+  ['chat', 'Your words first', 'In a spoken conversation the last answer is gone at once, and what you just said appears before the new one.'],
+  ['sidebar', 'A sidebar that makes room', 'The arrow beside the state makes it narrow on every screen, and it opens while you point at it.'],
+  ['bolt', 'More than 300 actions', 'With a list in Settings, Privacy, where you decide what each of them may do.'],
 ]
 export function News({ onClose }: { onClose: () => void }) {
   const { version, set, go } = useApp()

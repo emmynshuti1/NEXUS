@@ -55,12 +55,9 @@ pub struct Options {
     pub silent: Vec<String>,
 }
 
-fn has_key(c: &Config) -> bool {
-    !providers::needs_key(&c.kind) || credentials::get(&c.id).ok().flatten().is_some()
-}
 fn ready(st: &AppState) -> Result<Vec<Config>> {
     let only_local = st.cfg().local_only;
-    Ok(chat::provider_configs(st)?.into_iter().filter(|c| speaks(&c.kind) && has_key(c) && (!only_local || c.is_local())).collect())
+    Ok(chat::provider_configs(st)?.into_iter().filter(|c| speaks(&c.kind) && chat::has_key(c) && (!only_local || c.is_local())).collect())
 }
 
 /// The automatic choice. A conversation with a local model stays on this computer: its text and the user's voice go
@@ -90,11 +87,38 @@ fn resolve(st: &AppState, choice: &str) -> Result<Option<Config>> {
         None => Error::invalid("The chosen speech provider is no longer connected. Choose another one in Settings, Voice."),
     })
 }
-pub fn listener(st: &AppState) -> Result<Option<Config>> {
-    resolve(st, &st.cfg().stt_engine)
+/// Who may turn a recording into text, in this order. None is the engine on this computer. As with the models, a choice
+/// that stays on this computer never falls back to an online service.
+pub fn listeners(st: &AppState) -> Vec<Option<Config>> {
+    let s = st.cfg();
+    let first = resolve(st, &s.stt_engine);
+    let mut v: Vec<Option<Config>> = first.as_ref().ok().cloned().into_iter().collect();
+    let stays_here = matches!(&first, Ok(None)) || matches!(&first, Ok(Some(c)) if c.is_local());
+    if s.auto_switch && !stays_here {
+        v.extend(ready(st).unwrap_or_default().into_iter().filter(|c| matches!(c.kind.as_str(), "gemini" | "openai")).map(Some));
+    }
+    if s.auto_switch || v.is_empty() {
+        v.push(None);
+    }
+    let mut seen = std::collections::HashSet::new();
+    v.retain(|c| seen.insert(c.as_ref().map(|c| c.id.clone())));
+    v
+}
+/// Languages this person probably speaks: the one of NEXUS, then those set up in Windows. Short recordings are easily
+/// taken for another language without this.
+fn probable_languages(own: &str) -> String {
+    let win: Vec<String> = winreg::RegKey::predef(winreg::enums::HKEY_CURRENT_USER).open_subkey(r"Control Panel\International\User Profile").and_then(|k| k.get_value("Languages")).unwrap_or_default();
+    let mut v = vec![language(own).to_string()];
+    for w in &win {
+        let l = language(w.split('-').next().unwrap_or(w)).to_string();
+        if !v.contains(&l) && v.len() < 4 {
+            v.push(l);
+        }
+    }
+    v.join(", ")
 }
 pub fn options(st: &AppState) -> Result<Options> {
-    let silent = chat::provider_configs(st)?.into_iter().filter(|c| c.kind == "anthropic" && has_key(c)).map(|c| c.name).collect();
+    let silent = chat::provider_configs(st)?.into_iter().filter(|c| c.kind == "anthropic" && chat::has_key(c)).map(|c| c.name).collect();
     let name = |c: Option<Config>| c.map(|c| c.name);
     Ok(Options {
         engines: ready(st)?.into_iter().map(|c| SpeechEngine { voices: voices(&c.kind), local: c.is_local(), id: c.id, name: c.name, kind: c.kind }).collect(),
@@ -250,7 +274,7 @@ async fn gemini_hear(api: &Api<'_>, model: &str, wav: &[u8], lang: &str) -> Resu
         let v: Value = api.post("interactions", &b).await?.json().await?;
         return Ok(outputs(&v, "text").filter_map(|c| c["text"].as_str()).collect());
     }
-    let hint = if lang == "auto" { String::new() } else { format!(" The language is {}.", language(lang)) };
+    let hint = if lang == "auto" { format!(" The speaker most likely uses one of these languages, often with an accent: {}. Choose another language only if it is clearly spoken.", probable_languages(&api.st.cfg().language)) } else { format!(" The language is {}.", language(lang)) };
     let ask = format!(
         "Write down exactly what is said in this recording, in the language that is spoken.{hint} Do not translate, answer, or describe it. \
          Reply with the spoken words only. If nobody speaks, reply with [silence]."

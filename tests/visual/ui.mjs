@@ -15,10 +15,12 @@ const open = async (o = {}, viewport = { width: 1678, height: 937 }, deviceScale
   p.errors = []
   p.on('pageerror', (e) => p.errors.push(e.message))
   await p.addInitScript(installFixture, o)
-  await p.goto(url)
+  await p.goto(url, { timeout: 90_000 })
   await p.waitForSelector('.app main')
   // Clicks and keys wait behind the opening screen, for a person as well.
   await p.waitForFunction(() => !document.querySelector('.splash'))
+  // Until the fonts are there, texts are measured in another one.
+  await p.evaluate(() => document.fonts.ready.then(() => {}))
   return p
 }
 const calls = (p, n) => p.evaluate((n) => window.__calls.filter((c) => c[0] === n).map((c) => c[1]), n)
@@ -226,6 +228,40 @@ if (part('use')) { // every shortcut inside NEXUS does something and nothing bre
   ok(`${n} shortcuts work`, n === inside.length && n >= 100, `${n} of ${inside.length}`); await done(p)
 }
 
+if (part('use')) { // a spoken question: the old answer goes at once, the new words come first
+  const p = await open({ screen: 'assistant', hears: 'Google Gemini' })
+  await p.evaluate(() => { const i = window.__TAURI_INTERNALS__, old = i.invoke; window.Audio = class { constructor() { this.duration = 5; this.currentTime = 5 } play() { setTimeout(() => this.onended?.(), 400); return Promise.resolve() } pause() {} }; i.invoke = async (c, a) => { if (c === 'speech_say') return new ArrayBuffer(500); if (c === 'voice_transcribe') { await new Promise((r) => { window.__heard = r }); return 'And what about tomorrow?' } return old(c, a) } })
+  await p.keyboard.press('Control+Shift+M'); await p.waitForSelector('.talk.listening'); await p.waitForTimeout(500); await p.waitForFunction(() => { document.querySelector('.talk.listening .talk-orb')?.click(); return !!window.__heard }, null, { polling: 200 })
+  const during = await p.locator('.talk-log').innerText(); ok('while the voice becomes text the last answer is not shown', !during.includes('finance') && during.includes('Writing down'), during)
+  await p.evaluate(() => window.__heard()); await p.waitForFunction(() => document.querySelector('.talk-me')?.innerText.includes('tomorrow')); const after = await p.locator('.talk-log').innerText(); ok('what was said appears before any answer', !after.includes('finance'), after)
+  await p.evaluate(() => window.__finish()); await p.waitForFunction(() => document.querySelector('.talk-it')?.innerText.includes('Fixture reply')); ok('then the new answer', true); await p.evaluate(() => window.__fire('halt')); await p.waitForTimeout(80); ok('Esc twice anywhere ends it', !(await p.locator('.talk').count())); await done(p)
+}
+if (part('use')) { // another model steps in
+  const p = await open({ screen: 'assistant', settings: { speakReplies: false } }); await p.fill('#composer', 'Hi'); await p.keyboard.press('Enter'); await p.waitForSelector('.msg.streaming'); const id = +(await p.locator('.row').last().getAttribute('data-id'))
+  await p.evaluate((id) => { window.__fire('chat', { type: 'reset', conversationId: 5, id }); window.__fire('chat', { type: 'tools', conversationId: 5, id, tools: [{ id: 'unavailable', name: 'switch_model', title: 'Another model answers', detail: 'gemini-3.8-flash', status: 'ok', result: 'qwen3.5:4b' }] }); window.__fire('chat', { type: 'delta', conversationId: 5, id, text: 'From the helper', reasoning: '' }) }, id); await p.waitForTimeout(80)
+  const text = await p.locator('.msg.bot').last().innerText(); ok('the reply begins again and says who answers', !text.includes('Fixture') && text.includes('From the helper') && /QWEN 3.5.*answers for GEMINI 3.8/i.test(text) && text.includes('overloaded'), text); await done(p)
+}
+if (part('use')) { // the sidebar on every screen
+  const p = await open(); const wide = async () => (await p.locator('.side').boundingBox()).width > 200, main = async () => (await p.locator('main').boundingBox()).x
+  for (const s of ['1', '2', '3', '4', ',']) { await p.keyboard.press(`Control+${s}`); await p.waitForTimeout(60); ok(`the sidebar button is on screen ${s}`, await p.locator('.side-toggle').isVisible()) }
+  const x = await main(); await p.locator('.side-toggle').click(); await p.mouse.move(900, 500); await p.waitForTimeout(450); ok('it makes the sidebar narrow', !(await wide()) && (await main()) < x - 150)
+  const narrow = await main(); await p.locator('.nav').nth(2).hover(); await p.waitForTimeout(700); ok('pointing opens it over the page', (await wide()) && (await main()) === narrow); await p.mouse.move(900, 500); await p.waitForTimeout(600); ok('and it closes again', !(await wide()))
+  await p.locator('.side-toggle').click(); await p.waitForTimeout(150); ok('the button makes it wide for good', (await wide()) && (await main()) === x); await done(p)
+  const q = await open({ settings: { railHover: false } }, { width: 1100, height: 800 }); await q.locator('.nav').nth(2).hover(); await q.waitForTimeout(600); ok('opening by pointing can be turned off', (await q.locator('.side').boundingBox()).width < 100); await q.locator('.side-toggle').click(); await q.waitForTimeout(200); ok('in a small window the button opens it over the page', (await q.locator('.side').boundingBox()).width > 200); await q.keyboard.press('Escape'); await q.waitForTimeout(100); ok('Escape closes it', (await q.locator('.side').boundingBox()).width < 100); await done(q)
+}
+if (part('use')) { // the small window for speaking
+  const c = await b.newContext({ viewport: { width: 440, height: 330 } }), p = await c.newPage(); p.errors = []; p.on('pageerror', (e) => p.errors.push(e.message)); await p.addInitScript(installFixture, { hears: 'Google Gemini' }); await p.goto(`${url}/?view=talk`); await p.waitForSelector('.talk-win')
+  await p.evaluate(() => window.__fire('run-command', 'conversationMode')); await p.waitForSelector('.talk-win.listening'); ok('the shortcut starts listening', true)
+  await p.fill('.talk-win form input', 'Open Notepad'); await p.keyboard.press('Enter'); await p.waitForTimeout(150); ok('typing works as well', (await calls(p, 'chat_send'))[0]?.args.text === 'Open Notepad' && (await p.locator('.talk-me').innerText()) === 'Open Notepad')
+  await p.evaluate(() => window.__fire('approval', { id: 9, conversationId: 5, tool: 'click_control', title: 'Press a button or link', risk: 'act', preview: 'Save', reason: '', remember: 'group' })); await p.getByRole('button', { name: 'Allow all steps' }).click(); const a = (await calls(p, 'approval_answer'))[0]; ok('all steps can be allowed at once', a?.allow === true && a?.remember === true); await p.evaluate(() => window.__fire('approval-closed', 9))
+  await p.evaluate(() => window.__fire('halt')); await p.waitForFunction(() => window.__calls.some((x) => x[0] === 'window_action' && x[1].action === 'hide')); ok('the window leaves with the conversation', true)
+  await p.evaluate(axe); const r = await p.evaluate(() => window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21aa'] })); ok('axe small talk window', !r.violations.length, r.violations.map((v) => `${v.id}: ${v.nodes[0].target} ${v.nodes[0].any[0]?.message ?? ''}`).join(' | ')); await done(p)
+}
+if (part('use')) { // permission for a whole conversation
+  const p = await open({ screen: 'assistant' }); await p.evaluate(() => window.__fire('approval', { id: 3, conversationId: 5, tool: 'open_url', title: 'Open a web page', risk: 'act', preview: 'x', reason: '', remember: 'action' })); await p.getByRole('button', { name: 'Allow in this conversation' }).click(); ok('an action can be allowed for the conversation', (await calls(p, 'approval_answer'))[0]?.remember === true)
+  await p.evaluate(() => { window.__fire('approval-closed', 3); window.__fire('approval', { id: 4, conversationId: 5, tool: 'delete_file', title: 'Delete a file', risk: 'danger', preview: 'x', reason: '', remember: null }) }); await p.waitForTimeout(80); ok('a dangerous one cannot', !(await p.getByRole('button', { name: 'Allow in this conversation' }).count())); await done(p)
+}
+
 // accessibility
 const axeJobs = !part('axe') ? [] : [['dashboard', {}], ['assistant', { screen: 'assistant' }], ['system', { screen: 'system' }], ['activity', { screen: 'activity' }], ...['general', 'providers', 'local', 'appearance', 'cards', 'accessibility', 'voice', 'privacy', 'shortcuts', 'updates', 'about'].map((t) => [`settings-${t}`, {}, (p) => p.evaluate(() => {}).then(() => p.keyboard.press('Control+,')).then(() => p.locator(`#st-${t}`).click())]), ['workspace', {}, (p) => p.locator('.quick .link').click()], ['calendar', {}, (p) => p.locator('.quick .tile').nth(1).click()], ['palette', {}, (p) => p.keyboard.press('Control+k')], ['briefing', {}, (p) => p.keyboard.press('Control+b')], ['cards', {}, (p) => p.keyboard.press('Alt+a')], ['connection', { ai: 'busy' }, (p) => p.locator('.head-pill').click()], ['card menu', {}, async (p) => { await p.locator('.card.cpu').hover(); await p.locator('.card.cpu .card-menu').click() }], ['tooltip', {}, async (p) => { await p.locator('.nav').nth(2).hover(); await p.waitForSelector('.tip') }], ['insights', {}, (p) => p.keyboard.press('Control+Shift+I')], ['focus', {}, (p) => p.keyboard.press('Control+Shift+F')], ['all shortcuts', {}, (p) => p.keyboard.press('Control+/')], ['help', {}, (p) => p.keyboard.press('F1')], ['guide', { firstRun: true }], ['guide look', { firstRun: true }, async (p) => { for (let i = 0; i < 3; i++) await p.getByRole('button', { name: 'Next' }).click() }], ['conversation with extras', { screen: 'assistant', suggestions: true }, async (p) => { await p.keyboard.press('Control+f'); await p.keyboard.type('python') }],
   ...['light', 'midnight'].flatMap((theme) => ['dashboard', 'assistant', 'system', 'activity', 'settings'].map((x) => [`${theme} ${x}`, { screen: x === 'settings' ? 'dashboard' : x, suggestions: true, settings: { theme } }, x === 'settings' ? (p) => p.keyboard.press('Control+,') : undefined])), ...['teal', 'green', 'violet', 'magenta', 'amber'].flatMap((accent) => ['dark', 'light'].map((theme) => [`${accent} ${theme}`, { screen: 'assistant', settings: { accent, theme } }])), ...['dashboard', 'assistant', 'system', 'activity'].map((screen) => [`large ${screen}`, { screen, settings: { textScale: 1.5, iconScale: 1.4 } }]), ['zoomed out dashboard', {}, async (p) => { await p.setViewportSize({ width: 3356, height: 1888 }) }], ['zoomed out system', { screen: 'system' }, async (p) => { await p.setViewportSize({ width: 3356, height: 1888 }) }], ...['redgreen', 'blueyellow'].map((colorVision) => [colorVision, { settings: { colorVision } }])]
@@ -283,6 +319,62 @@ await pool(!part('layout') ? [] : [...plain, ...looks], async ([w, h, s, user, s
     if (process.env.SHOTS) await p.screenshot({ path: `tests/visual/out/size-${Math.round(w)}x${Math.round(h)}-${user}-${JSON.stringify(set).replace(/[^\w.]+/g, '_').slice(0, 60)}-${screen}.png` })
     await p.context().close()
   }
+})
+
+// texts far longer than their place, on every screen, in every settings page and in the windows
+const CARD = '.panel,.bubble,.me,.card,.xcard,.timeline,.ev-card,.tile,.conv,.toast,.prov,.composer,.act-group,.tools li,.msg-err,.set-row,.talk-win,.picker-pop,.rec,.upd,.release,.rows li,.attached li,.me-tx,.md-card,.pill,.btn'
+const spilled = (p) => p.evaluate((CARD) => {
+  const out = new Set(), name = (e) => `${e.tagName.toLowerCase()}${typeof e.className === 'string' && e.className ? `.${e.className.trim().split(/\s+/).join('.')}` : ''}`
+  if (document.documentElement.scrollWidth > innerWidth + 1) out.add('page is wider than the window')
+  const root = document.querySelector('dialog[open]:last-of-type') ?? document.body
+  for (const e of root.querySelectorAll('*')) {
+    if (e.closest('svg') && e.tagName !== 'svg' || !e.checkVisibility?.({ opacityProperty: true }) || e.closest('.sr,.skip,.tip')) continue
+    const r = e.getBoundingClientRect(); if (r.width < 2 || r.height < 2) continue
+    // Whatever a box in between cuts off or scrolls does not leave the card.
+    for (let a = e.parentElement; a; a = a.parentElement) {
+      const c = getComputedStyle(a), q = a.getBoundingClientRect(), clips = /hidden|clip|auto|scroll/.test(c.overflowX)
+      if (a.matches(CARD) && (r.right > q.right + 1.5 || r.left < q.left - 24)) { out.add(`${name(e)} leaves ${name(a)} by ${Math.round(Math.max(r.right - q.right, q.left - r.left))}px`); break }
+      if (clips || c.position === 'fixed' || a === root) break
+    }
+    // Text that is cut off must say so with dots, except where it scrolls or wraps.
+    if (e.children.length === 0 && e.scrollWidth > e.clientWidth + 1 && e.clientWidth > 0) { const c = getComputedStyle(e); if (c.overflowX === 'hidden' && c.textOverflow !== 'ellipsis' && !e.matches('textarea,input,select')) out.add(`${name(e)} is cut without dots`) }
+  }
+  // Where something can really be seen: its box, and texts and parts that stick out of it.
+  const extent = (e) => {
+    const q = e.getBoundingClientRect(), all = [q]
+    if (!/hidden|clip|auto|scroll/.test(getComputedStyle(e).overflowX)) for (const n of e.childNodes) {
+      if (n.nodeType === 3 && n.data.trim()) { const x = document.createRange(); x.selectNodeContents(n); all.push(x.getBoundingClientRect()) }
+      if (n.nodeType === 1 && n.getBoundingClientRect().width && !n.matches('svg,.picker-pop,.sr') && getComputedStyle(n).position !== 'fixed') all.push(extent(n))
+    }
+    return { left: Math.min(...all.map((x) => x.left)), right: Math.max(...all.map((x) => x.right)), top: q.top, bottom: q.bottom }
+  }
+  for (const box of root.querySelectorAll('.panel-head,.screen-head,.timeline header,.head-right,.meter,.voice-box,.keys-row,.card header,.msg header,.side-foot,.dialog-head,.dialog-foot,.tools li,.set-row,.status-rows li,.bubble footer')) {
+    if (!box.checkVisibility()) continue
+    const kids = [...box.children].filter((e) => !e.matches('svg.head-line,.bar,.card-menu,.msg-menu') && e.checkVisibility()).map((e) => [e, extent(e)]).filter(([, q]) => q.right - q.left > 1)
+    for (let i = 0; i < kids.length; i++) for (let j = i + 1; j < kids.length; j++) { const [a, x] = kids[i], [c, y] = kids[j]; if (Math.min(x.right, y.right) - Math.max(x.left, y.left) > 2 && Math.min(x.bottom, y.bottom) - Math.max(x.top, y.top) > 3) out.add(`${name(a)} runs into ${name(c)} in ${name(box)}`) }
+  }
+  return [...out]
+}, CARD)
+const tabs = ['general', 'providers', 'local', 'appearance', 'cards', 'accessibility', 'voice', 'privacy', 'monitor', 'shortcuts', 'updates', 'about']
+const go = (to) => (p) => p.evaluate((to) => window.__fire('navigate', to), to)
+const chat = async (p) => { await go('assistant')(p); await p.waitForTimeout(120) }
+const views = [...['dashboard', 'assistant', 'system', 'activity'].map((s) => [s, go(s)]), ...tabs.map((t) => [`settings ${t}`, go(`settings/${t}`)]), ...['tasks', 'reminders', 'notes', 'prompts', 'workflows', 'documents', 'saved', 'briefing', 'insights', 'health', 'cheatSheet', 'help', 'cards', 'processes', 'disks', 'network', 'battery', 'logs', 'calendar', 'focus', 'news', 'status', 'conversations', 'info', 'temperature', 'compare', 'updates'].map((v) => [`window ${v}`, go(`view/${v}`)]),
+  ['permission', async (p) => { await chat(p); await p.evaluate(() => window.__fire('approval', { id: 7, conversationId: 5, tool: 'x', title: 'Press a button or link', risk: 'act', preview: 'x'.repeat(400), reason: 'y'.repeat(300), remember: 'group' })) }, (p) => p.evaluate(() => window.__fire('approval-closed', 7))],
+  ['models', async (p) => { await chat(p); await p.locator('.pill.model').click({ timeout: 2000 }) }], ['message', (p) => p.evaluate(() => window.__fire('reminder', { text: 'z'.repeat(300) }))],
+  ['sidebar over the page', async (p) => { await chat(p); await p.locator('.side-toggle').click({ timeout: 2000 }); await p.mouse.move(700, 400); await p.waitForTimeout(350); const n = await p.locator('.side').boundingBox(); if (n && n.height > n.width) await p.mouse.move(n.x + 30, n.y + 300); await p.waitForTimeout(600) }]]
+const spillSizes = [[1678, 937, {}], [1366, 768, {}], [1100, 800, {}], [820, 900, {}], [430, 700, {}], [3000, 1700, {}], [1678, 937, { textScale: 1.5 }], [1678, 937, { language: 'fr', textScale: 1.2 }]]
+await pool(!part('spill') ? [] : spillSizes, async ([w, h, set]) => {
+  const p = await open({ long: true, globe: 'off', language: set.language, settings: { ...set, railHover: true, cards: { reminders: 'on', notes: 'on', healthCard: 'on', programs: 'on', drives: 'on', saved: 'on', kinds: 'on' } } }, { width: w, height: h })
+  // The outline of the timeline follows the first scrollbar, which a slow computer shows late.
+  await p.waitForFunction(() => { const n = document.querySelector('.notch'), t = document.querySelector('.timeline'); return !n || Math.abs(n.getAttribute('width') - t.clientWidth) < 2 }, null, { timeout: 20_000 }).catch(() => {}); await p.waitForTimeout(600)
+  for (const [name, act, undo] of views) {
+    try { await act(p) } catch { /* not every button exists at every size */ }
+    await p.waitForTimeout(170); const r = await spilled(p)
+    ok(`long texts ${w}x${h} ${JSON.stringify(set)} ${name}`, !r.length && !p.errors.length, [...r, ...p.errors].slice(0, 5).join(' | '))
+    if (process.env.SHOTS) await p.screenshot({ path: `tests/visual/out/long-${w}-${JSON.stringify(set).replace(/\W+/g, '_')}-${name.replace(/ /g, '-')}.png` })
+    if (undo) await undo(p); for (let k = 0; k < 3 && (await p.locator('dialog[open],.picker-pop').count()); k++) await p.keyboard.press('Escape')
+  }
+  await p.context().close()
 })
 await b.close()
 console.log(`${pass} passed, ${bad.length} failed`)

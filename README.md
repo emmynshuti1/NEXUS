@@ -29,21 +29,25 @@
 
 ## What it does
 
-**Talks to the model you choose.** Replies stream in with Markdown, tables and highlighted code. Edit and resend, regenerate, branch a conversation, compare two models, attach PDF, Word, text, code and images.
+**Talks to the model you choose.** Replies stream in with Markdown, tables and highlighted code. Edit and resend, regenerate, branch a conversation, compare two models, and attach nearly any file: documents, tables, slides, e-books, emails, archives, code, pictures, scanned pages, and recordings, whose speech is written down.
 
 **Runs AI on your own computer.** NEXUS finds models you already have in Ollama, LM Studio, llama.cpp or vLLM. If you have none, it looks at your memory and graphics card, recommends models that fit, installs the one you pick, and asks it a test question before you start.
 
-**Acts, with permission.** Models can request 218 actions in 16 groups: open programs and arrange their windows, change sound and brightness, find, sort, compare and pack files in folders you allowed, read a web page, convert money and units, get the weather, draft an email, set timers, reminders and tasks, work on texts and dates, change NEXUS itself, and more. They get no shell. Anything with consequences asks you first, and you decide per action or per group.
+**Always finds somebody to answer.** When the chosen online model is overloaded, over its limit or gone, up to five others step in, never a dearer kind, and at last a model on your own computer. A local model is only ever replaced by another local one, so a private conversation never goes online. The reply says who wrote it.
+
+**Acts, with permission.** Models can request 306 actions in 17 groups: open programs and arrange their windows, change sound and brightness, find, sort, compare and pack files in folders you allowed, write Word, Excel, PowerPoint and PDF files, change pictures, read a web page, convert money and units, get the weather, draft an email, set timers, reminders and tasks, work on texts and dates, change NEXUS itself, and more. They get no shell. Anything with consequences asks you first, and you decide per action or per group.
+
+**Helps inside other programs.** NEXUS can read the window you are working in, press its buttons, fill in fields, choose from lists and menus, scroll, type, rewrite the marked text, and draw a frame around the button you are looking for. You allow it once, for a step or for the conversation. Sending, buying and deleting is asked about every time. Move the mouse to take over, press <kbd>Esc</kbd> twice to stop. It never types into password fields or command windows.
 
 **Watches your system.** Processor, memory, storage, battery, graphics load, network and temperature where the computer offers it, with history, alerts and process and disk views. A sensor that does not exist is shown as unavailable, never guessed.
 
-**Listens and speaks.** Use the voice of a provider you have connected, such as Google Gemini, OpenAI or a compatible service, in more than a hundred languages. Or stay offline with Whisper and the voices of Windows. The voice leads and the text is written along with it. *Talk with NEXUS* is a spoken conversation without touching the keyboard.
+**Listens and speaks.** Use the voice of a provider you have connected, such as Google Gemini, OpenAI or a compatible service, in more than a hundred languages. Or stay offline with Whisper and the voices of Windows. The voice leads and the text is written along with it. *Talk with NEXUS* is a spoken conversation without touching the keyboard. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> opens it as a small window over any program.
 
 **Looks and reads the way you need.** Dark, midnight and light themes, six accents or your own, your name and picture, and fonts that are easier to read. Hide, show or fold the cards of every screen. Zoom from 50 to 300%: zoomed out, more cards and columns appear, and larger text or icons get the room they need.
 
 **Keeps you organised.** Daily briefing, focus sessions, mission timeline, calendar, reminders with Windows notifications, notes, saved prompts, workflows, and search inside your documents.
 
-**Is one key away.** <kbd>Alt</kbd>+<kbd>N</kbd> opens NEXUS and <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> opens the quick assistant from any application, even while NEXUS is closed. Thirteen more keys work everywhere, for example for a screenshot, a note or muting the sound. Point at anything to learn what it does. English and French.
+**Is one key away.** <kbd>Alt</kbd>+<kbd>N</kbd> opens NEXUS and <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> opens the quick assistant from any application, even while NEXUS is closed. Fourteen more keys work everywhere, for example for a screenshot, a note or muting the sound. Point at anything to learn what it does. English and French.
 
 **Keeps itself up to date.** New versions are downloaded, checked and installed when NEXUS closes, or only when you say so.
 
@@ -103,10 +107,11 @@ No account, no telemetry. Conversations, notes and history stay in a database on
 | <kbd>Ctrl</kbd>+<kbd>1</kbd> to <kbd>4</kbd> | Dashboard, Assistant, System, Activity |
 | <kbd>Ctrl</kbd>+<kbd>,</kbd> | Settings |
 | <kbd>Ctrl</kbd>+<kbd>M</kbd> | Speak |
-| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> | Talk with NEXUS |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> | Talk with NEXUS, from any application |
+| <kbd>Esc</kbd> twice | Stop NEXUS while it works in another program |
 | <kbd>Ctrl</kbd>+wheel, <kbd>Ctrl</kbd>+<kbd>+</kbd>, <kbd>Ctrl</kbd>+<kbd>-</kbd>, <kbd>Ctrl</kbd>+<kbd>0</kbd> | Zoom |
 | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>S</kbd> | Save a screenshot, from any application |
-| <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd> | Start a spoken conversation, from any application |
+| <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd> | Open NEXUS and talk, from any application |
 | <kbd>Alt</kbd>+<kbd>A</kbd> | Choose the cards of a screen |
 | <kbd>Alt</kbd>+<kbd>=</kbd>, <kbd>Alt</kbd>+<kbd>-</kbd> | Larger or smaller text |
 | <kbd>Ctrl</kbd>+<kbd>/</kbd> | All 116 shortcuts |

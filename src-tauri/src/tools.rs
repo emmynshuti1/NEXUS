@@ -103,7 +103,7 @@ pub fn def(name: &str) -> Option<&'static Def> {
     all().find(|d| d.name == name)
 }
 pub fn all() -> impl Iterator<Item = &'static Def> {
-    TOOLS.iter().chain(crate::actions::MORE).chain(crate::extra::EXTRA)
+    TOOLS.iter().chain(crate::actions::MORE).chain(crate::extra::EXTRA).chain(crate::more::MORE2)
 }
 
 #[derive(Debug, Clone, Copy, PartialEq)]
@@ -151,10 +151,10 @@ pub fn split(s: &str) -> Vec<String> {
 /// Which actions can be used at all right now. Denied ones are not even mentioned to a model.
 pub fn usable(st: &AppState) -> impl Fn(&Def) -> bool {
     let c = st.cfg();
-    let has_folders = knowledge::folders(st).is_ok_and(|f| !f.is_empty());
+    let has_folders = knowledge::folders(st).is_ok_and(|f| !f.is_empty()) || !st.picked.lock().unwrap_or_else(|p| p.into_inner()).is_empty();
     move |d: &Def| {
         permission(d, c.tool_permissions.get(d.name).map(String::as_str), false) != Permission::Deny
-            && (has_folders || d.group != "files" || matches!(d.name, "write_document" | "open_folder" | "add_to_document"))
+            && (has_folders || d.group != "files" || matches!(d.name, "write_document" | "open_folder" | "add_to_document") || crate::more::FREE.contains(&d.name))
             && !(c.local_only && crate::extra::ONLINE.contains(&d.name))
     }
 }
@@ -170,7 +170,7 @@ pub fn offered(st: &AppState, topic: &str, cloud: bool) -> Vec<ToolSpec> {
     rank.truncate(if cloud { CLOUD_MAX } else { LOCAL_MAX });
     let mut v: Vec<ToolSpec> = rank.into_iter().map(|x| ToolSpec { name: x.1.name, description: x.1.description, schema: schema(x.1) }).collect();
     if cloud {
-        v.push(ToolSpec { name: FIND, description: "Looks up further actions on this computer. There are more than 200, for windows, sound, files, text, dates, money, the internet, notes, tasks and NEXUS itself. Use it before you say that something is not possible.", schema: json!({"type":"object","properties":{"words":{"type":"string","description":"What should be done, in a few English words"}},"required":["words"],"additionalProperties":false}) });
+        v.push(ToolSpec { name: FIND, description: "Looks up further actions on this computer. There are more than 300, for reading and operating other programs, windows, sound, files, text, dates, money, the internet, notes, tasks and NEXUS itself. Use it before you say that something is not possible.", schema: json!({"type":"object","properties":{"words":{"type":"string","description":"What should be done, in a few English words"}},"required":["words"],"additionalProperties":false}) });
         v.push(ToolSpec { name: USE, description: "Runs an action that find_actions returned.", schema: json!({"type":"object","properties":{"action":{"type":"string"},"arguments":{"type":"string","description":"The arguments of the action as a JSON object, for example {\"name\":\"Notepad\"}"}},"required":["action"],"additionalProperties":false}) });
     }
     v
@@ -228,15 +228,21 @@ pub fn preview(name: &str, a: &Value) -> String {
     }
 }
 
+/// Operating a program takes many small steps, so they are allowed together. Everything else is allowed by itself.
+pub fn grant_name(d: &Def) -> String {
+    if d.group == crate::more::TOGETHER { d.group } else { d.name }.into()
+}
 /// Emits a request to the interface and waits. No answer within five minutes counts as no.
-pub async fn ask_user(app: &AppHandle, conversation: i64, d: &Def, args: &Value, reason: &str, cancel: &CancellationToken) -> Result<bool> {
+pub async fn ask_user(app: &AppHandle, conversation: i64, d: &Def, args: &Value, reason: &str, once: bool, cancel: &CancellationToken) -> Result<bool> {
     let st = app.state::<AppState>();
     let id = st.id();
     let (tx, rx) = tokio::sync::oneshot::channel();
-    st.approvals.lock().unwrap_or_else(|p| p.into_inner()).insert(id, tx);
+    let grant = (!once && d.risk != Risk::Danger).then(|| (conversation, grant_name(d)));
+    let whole = grant.as_ref().map(|g| g.1 == crate::more::TOGETHER);
+    st.approvals.lock().unwrap_or_else(|p| p.into_inner()).insert(id, (tx, grant));
     app.emit(
         "approval",
-        json!({"id": id, "conversationId": conversation, "tool": d.name, "title": d.title, "risk": d.risk, "preview": preview(d.name, args), "reason": reason}),
+        json!({"id": id, "conversationId": conversation, "tool": d.name, "title": d.title, "risk": d.risk, "preview": preview(d.name, args), "reason": reason, "remember": whole.map(|w| if w { "group" } else { "action" })}),
     )?;
     let r = tokio::select! {
         r = rx => r.unwrap_or(false),
@@ -347,7 +353,7 @@ pub fn open_app(name: &str) -> Result<String> {
     Ok(format!("Opened {n}"))
 }
 
-const RUNNABLE: &[&str] = &[
+pub const RUNNABLE: &[&str] = &[
     "exe", "msi", "msix", "appx", "bat", "cmd", "com", "scr", "ps1", "vbs", "vbe", "js", "jse", "wsf", "wsh", "hta", "lnk", "url", "reg", "cpl", "msc", "jar",
     "py", "pyw", "pif", "scf", "inf", "gadget", "application", "chm", "iso", "img", "vhd", "vhdx", "settingcontent-ms", "library-ms", "search-ms",
 ];

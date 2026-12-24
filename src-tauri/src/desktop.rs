@@ -8,7 +8,7 @@ use windows::{
         Foundation::{CloseHandle, GlobalFree, LocalFree, HANDLE, HGLOBAL, HLOCAL, HWND, LPARAM, RECT, WPARAM},
         Graphics::Gdi::{
             BitBlt, CreateCompatibleBitmap, CreateCompatibleDC, DeleteDC, DeleteObject, EnumDisplayMonitors, GetDC, GetDIBits, GetMonitorInfoW, MonitorFromWindow, ReleaseDC, SelectObject,
-            BITMAPINFO, BITMAPINFOHEADER, BI_RGB, CAPTUREBLT, DIB_RGB_COLORS, HDC, HMONITOR, MONITORINFO, MONITOR_DEFAULTTONEAREST, SRCCOPY,
+            BITMAPINFO, BITMAPINFOHEADER, BI_RGB, CAPTUREBLT, DIB_RGB_COLORS, HDC, HMONITOR, MONITORINFO, MONITOR_DEFAULTTONEAREST, MONITOR_DEFAULTTOPRIMARY, SRCCOPY,
         },
         Graphics::Dwm::{DwmGetWindowAttribute, DWMWA_EXTENDED_FRAME_BOUNDS},
         Media::Audio::{eCapture, eConsole, eRender, EDataFlow, Endpoints::IAudioEndpointVolume, IMMDeviceEnumerator, MMDeviceEnumerator},
@@ -31,7 +31,7 @@ use windows::{
             HiDpi::GetDpiForSystem,
             Shell::{FOLDERID_Pictures, SHEmptyRecycleBinW, SHGetKnownFolderPath, SHQueryRecycleBinW, KF_FLAG_DEFAULT, SHERB_NOCONFIRMATION, SHERB_NOPROGRESSUI, SHERB_NOSOUND, SHQUERYRBINFO},
             WindowsAndMessaging::{
-                EnumWindows, GetForegroundWindow, GetSystemMetrics, GetWindow, GetWindowLongPtrW, GetWindowRect, GetWindowTextW, GetWindowThreadProcessId, IsIconic, IsWindowVisible, PostMessageW, SendMessageTimeoutW, SetForegroundWindow, SetWindowPos,
+                EnumWindows, GetClassNameW, GetForegroundWindow, GetSystemMetrics, GetWindow, GetWindowLongPtrW, GetWindowRect, GetWindowTextW, GetWindowThreadProcessId, IsIconic, IsWindowVisible, PostMessageW, SendMessageTimeoutW, SetForegroundWindow, SetWindowPos,
                 ShowWindow, SystemParametersInfoW, GWL_EXSTYLE, GW_OWNER, HWND_BROADCAST, HWND_NOTOPMOST, HWND_TOPMOST, MB_ICONHAND, MB_OK, SC_MONITORPOWER, SMTO_ABORTIFHUNG,
                 SPIF_SENDCHANGE, SPIF_UPDATEINIFILE, SPI_SETDESKWALLPAPER, SWP_NOACTIVATE, SWP_NOMOVE, SWP_NOSIZE, SWP_NOZORDER, SW_MAXIMIZE, SW_MINIMIZE, WM_SETTINGCHANGE,
                 WM_SYSCOMMAND, WS_EX_TOPMOST, SM_CXVIRTUALSCREEN, SM_CYVIRTUALSCREEN, SM_XVIRTUALSCREEN, SM_YVIRTUALSCREEN, SW_RESTORE, WM_CLOSE,
@@ -205,12 +205,13 @@ pub fn set_clipboard(text: &str) -> Result<()> {
     Ok(())
 }
 
+#[derive(Clone)]
 pub struct Window {
-    hwnd: isize,
+    pub hwnd: isize,
     pub title: String,
     pub program: String,
     pub minimized: bool,
-    pid: u32,
+    pub pid: u32,
 }
 unsafe extern "system" fn collect(h: HWND, l: LPARAM) -> BOOL {
     let out = &mut *(l.0 as *mut Vec<Window>);
@@ -226,7 +227,7 @@ unsafe extern "system" fn collect(h: HWND, l: LPARAM) -> BOOL {
     }
     true.into()
 }
-fn program(pid: u32) -> String {
+pub fn program(pid: u32) -> String {
     unsafe {
         let Ok(p) = OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, false, pid) else { return String::new() };
         let mut b = [0u16; 600];
@@ -255,10 +256,46 @@ pub fn match_window<'a>(all: &'a [Window], want: &str) -> Option<&'a Window> {
     let by = |f: &dyn Fn(&Window) -> bool| all.iter().find(|x| f(x));
     by(&|x| x.program.to_lowercase() == w).or_else(|| by(&|x| x.title.to_lowercase() == w)).or_else(|| by(&|x| x.program.to_lowercase().starts_with(&w))).or_else(|| by(&|x| x.title.to_lowercase().contains(&w)))
 }
-fn find(want: &str) -> Result<Window> {
+pub fn find(want: &str) -> Result<Window> {
     let mut all = windows();
     let i = match_window(&all, want).map(|m| m.hwnd).ok_or_else(|| Error::NotFound(format!("No open window matches “{want}”.")))?;
     Ok(all.swap_remove(all.iter().position(|w| w.hwnd == i).unwrap_or(0)))
+}
+/// The window with this handle, even if it has no title.
+pub fn window_of(h: HWND) -> Option<Window> {
+    if h.is_invalid() {
+        return None;
+    }
+    unsafe {
+        let mut b = [0u16; 400];
+        let n = GetWindowTextW(h, &mut b) as usize;
+        let mut pid = 0;
+        GetWindowThreadProcessId(h, Some(&mut pid));
+        (pid != 0).then(|| Window { hwnd: h.0 as isize, title: String::from_utf16_lossy(&b[..n]), program: program(pid), minimized: IsIconic(h).as_bool(), pid })
+    }
+}
+/// Open menus, lists and questions of a program, other than its window `main`.
+pub fn popups(pid: u32, main: isize) -> Vec<isize> {
+    struct Look(u32, isize, Vec<isize>);
+    unsafe extern "system" fn each(h: HWND, l: LPARAM) -> BOOL {
+        let s = &mut *(l.0 as *mut Look);
+        let mut pid = 0;
+        GetWindowThreadProcessId(h, Some(&mut pid));
+        let mut r = RECT::default();
+        if pid == s.0 && h.0 as isize != s.1 && IsWindowVisible(h).as_bool() && GetWindowRect(h, &mut r).is_ok() && r.right - r.left > 20 && r.bottom - r.top > 20 {
+            let mut c = [0u16; 64];
+            let n = GetClassNameW(h, &mut c) as usize;
+            let c = String::from_utf16_lossy(&c[..n]).to_lowercase();
+            if GetWindow(h, GW_OWNER).is_ok_and(|o| !o.is_invalid()) || c == "#32768" || c.contains("popup") || c.contains("dropdown") || c.contains("menu") {
+                s.2.push(h.0 as isize);
+            }
+        }
+        true.into()
+    }
+    let mut l = Look(pid, main, vec![]);
+    let _ = unsafe { EnumWindows(Some(each), LPARAM(&mut l as *mut _ as isize)) };
+    l.2.truncate(4);
+    l.2
 }
 pub fn focus(want: &str) -> Result<String> {
     let w = find(want)?;
@@ -320,9 +357,16 @@ pub fn empty_recycle_bin() -> Result<()> {
 
 /// Every monitor in one picture, as PNG.
 pub fn capture() -> Result<Vec<u8>> {
+    capture_part(None)
+}
+pub fn capture_part(part: Option<RECT>) -> Result<Vec<u8>> {
     let bad = || Error::Other("Windows did not allow a picture of the screen.".into());
     unsafe {
         let (x, y, w, h) = (GetSystemMetrics(SM_XVIRTUALSCREEN), GetSystemMetrics(SM_YVIRTUALSCREEN), GetSystemMetrics(SM_CXVIRTUALSCREEN), GetSystemMetrics(SM_CYVIRTUALSCREEN));
+        let (x, y, w, h) = match part {
+            Some(r) => { let (a, b) = (r.left.max(x), r.top.max(y)); (a, b, r.right.min(x + w) - a, r.bottom.min(y + h) - b) }
+            None => (x, y, w, h),
+        };
         if w <= 0 || h <= 0 {
             return Err(bad());
         }
@@ -348,7 +392,7 @@ pub fn capture() -> Result<Vec<u8>> {
         png(&rgb, w as u32, h as u32)
     }
 }
-fn png(rgb: &[u8], w: u32, h: u32) -> Result<Vec<u8>> {
+pub fn png(rgb: &[u8], w: u32, h: u32) -> Result<Vec<u8>> {
     let mut out = vec![];
     let mut e = png::Encoder::new(&mut out, w, h);
     e.set_color(png::ColorType::Rgb);
@@ -380,6 +424,10 @@ fn work_area(m: HMONITOR) -> Result<RECT> {
     let mut i = MONITORINFO { cbSize: std::mem::size_of::<MONITORINFO>() as u32, ..Default::default() };
     if unsafe { GetMonitorInfoW(m, &mut i) }.as_bool() { Ok(i.rcWork) } else { Err(Error::Other("The monitor could not be read.".into())) }
 }
+/// The room for windows on the main screen.
+pub fn main_area() -> Result<RECT> {
+    work_area(unsafe { MonitorFromWindow(HWND::default(), MONITOR_DEFAULTTOPRIMARY) })
+}
 /// The part of a work area that a side stands for.
 pub fn region(r: RECT, side: &str) -> Option<RECT> {
     let (w, h) = (r.right - r.left, r.bottom - r.top);
@@ -397,7 +445,7 @@ pub fn region(r: RECT, side: &str) -> Option<RECT> {
         _ => return None,
     })
 }
-fn put(h: HWND, r: RECT) -> Result<()> {
+pub fn put(h: HWND, r: RECT) -> Result<()> {
     unsafe {
         let _ = ShowWindow(h, SW_RESTORE);
         // Windows draws an invisible border around a window. Without this, two halves would leave a gap.
@@ -484,6 +532,8 @@ pub fn windows_keys(what: &str) -> Result<()> {
         "clipboard_history" => press(&[VK_LWIN, k(b'V')]),
         "snip" => press(&[VK_LWIN, VK_SHIFT, k(b'S')]),
         "project" => press(&[VK_LWIN, k(b'P')]),
+        "start" => press(&[VK_LWIN]),
+        "emoji" => press(&[VK_LWIN, VIRTUAL_KEY(0xBE)]),
         "minimize_all" => press(&[VK_LWIN, k(b'M')]),
         _ => Err(Error::invalid("Unknown part of Windows.")),
     }

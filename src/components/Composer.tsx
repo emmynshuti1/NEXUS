@@ -45,13 +45,14 @@ function useSlash(draft: string): Choice[] {
 }
 
 export function AttachmentList() {
-  const { attachments, set } = useApp()
-  if (!attachments.length) return null
+  const { attachments, set, reading } = useApp()
+  if (!attachments.length && !reading) return null
   return (
     <ul className="attached" aria-label={t('Attached files')}>
+      {reading && <li className="reading" role="status"><span className="spinner" /><span>{t('Writing down the speech in {name}…', { name: reading })}</span></li>}
       {attachments.map((a) => (
         <li key={a.id}>
-          <Icon name={a.kind === 'image' ? 'palette' : 'document'} size={14} /><span>{a.name}</span><small>{bytes(a.size, 0)}{a.truncated ? ` · ${t('first part only')}` : ''}</small>
+          <Icon name={{ image: 'palette', table: 'grid', mail: 'send', archive: 'layers', recording: 'mic' }[a.kind] ?? 'document'} size={14} /><span>{a.name}</span><small>{bytes(a.size, 0)}{a.truncated ? ` · ${t('first part only')}` : ''}</small>
           <button type="button" aria-label={t('Remove {name}', { name: a.name })} onClick={() => { if (a.id != null) void call('attachment_drop', { id: a.id }); set({ attachments: attachments.filter((x) => x !== a) }) }}><Icon name="close" size={11} stroke={2.4} /></button>
         </li>
       ))}
@@ -132,7 +133,7 @@ export function Composer({ variant }: { variant: 'dashboard' | 'assistant' | 'ac
             <button type="button" className="key-act" title={t('New Conversation')} data-cmd="newConversation" data-tip={t('Starts an empty conversation. The current one is kept.')} onClick={() => void useApp.getState().select(null)}><Icon name="plus" size={15} />{t('New')}</button>
             <button type="button" className="key-act" title={t('Clear Chat')} data-cmd="clearChat" data-tip={t('Deletes all messages of the open conversation, after asking you.')} onClick={() => confirmClear()}><Icon name="trash" size={15} />{t('Clear')}</button>
             <IconButton icon="camera" size={19} label={t('Ask about my screen')} cmd="screenshot" tip={t('Takes a picture of the screen without NEXUS and attaches it to your question.')} onClick={() => void grabScreen()} />
-            <IconButton icon="clip" size={19} label={t('Attach files')} cmd="attach" tip={t('Text, PDF, Word, code and pictures. You can also drop files on the window.')} onClick={() => void pickFiles()} />
+            <IconButton icon="clip" size={19} label={t('Attach files')} cmd="attach" tip={t('Documents, tables, slides, books, emails, archives, code, pictures, scans and recordings. You can also drop files on the window.')} onClick={() => void pickFiles()} />
           </div>
         </div>
       )}

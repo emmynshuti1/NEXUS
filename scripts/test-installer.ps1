@@ -58,6 +58,16 @@ Check 'starts again' (Launch)
 Press 0x11, 0x12, 0x20
 Check 'Ctrl+Alt+Space starts the quick assistant' (Wait 30 { @((App) | Where-Object { $_.CommandLine -like '*--quick*' }).Count -ge 1 })
 Start-Sleep 6; & $exe --stop | Out-Null; Start-Sleep 2; Check 'and starts once more' (Launch)
+# the small window for speaking opens over another program and leaves the keyboard there
+Add-Type -Namespace T -Name Win -MemberDefinition '[DllImport("user32.dll")] public static extern System.IntPtr GetForegroundWindow(); [DllImport("user32.dll", CharSet = CharSet.Unicode)] public static extern System.IntPtr FindWindowW(string c, string t); [DllImport("user32.dll")] public static extern uint GetWindowThreadProcessId(System.IntPtr h, out uint p); [DllImport("user32.dll")] public static extern bool GetWindowRect(System.IntPtr h, out R r); public struct R { public int L, T, Rt, B; }'
+$paint = Start-Process mspaint -PassThru; Start-Sleep 6
+Press 0x11, 0x10, 0x4D
+Check 'Ctrl+Shift+M starts the small window for speaking' (Wait 30 { @((App) | Where-Object { $_.CommandLine -like '*--quick*' -and $_.CommandLine -like '*--do=conversationMode*' }).Count -ge 1 })
+Start-Sleep 9
+$owner = 0; [void][T.Win]::GetWindowThreadProcessId([T.Win]::GetForegroundWindow(), [ref]$owner)
+Check 'and leaves the keyboard in the other program' ($owner -notin @((App) | ForEach-Object ProcessId))
+Stop-Process -Id $paint.Id -Force -ErrorAction SilentlyContinue
+& $exe --stop | Out-Null; Start-Sleep 2; Check 'and starts after that' (Launch)
 Set-ItemProperty HKCU:\Software\Microsoft\Windows\CurrentVersion\Run 'NEXUS Command Center' 'x'
 $before = (Get-Item "$data\nexus.db").CreationTimeUtc
 Get-ChildItem $desk -Filter "NEXUS$([char]0xA0).lnk" | Remove-Item

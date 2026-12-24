@@ -120,6 +120,13 @@ pub async fn start_ollama(app: &AppHandle, base: &str) -> Result<bool> {
     Ok(true)
 }
 
+/// Adds Ollama to the known providers when it is installed, so that its models can be found.
+pub fn known(st: &AppState) {
+    if ollama_exe().is_some() {
+        let _ = ollama_config(st);
+    }
+}
+
 pub async fn ensure_running(app: &AppHandle, provider: &str) -> Result<()> {
     let st = app.state::<AppState>();
     let cfg = chat::provider_config(&st, provider)?;

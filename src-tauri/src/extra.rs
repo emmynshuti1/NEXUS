@@ -929,7 +929,7 @@ pub async fn run(app: &AppHandle, name: &str, a: &Value) -> Result<String> {
                 format!("{} ({}): {}", p.name, if p.is_local() { "on this computer" } else { "online" }, if l.is_empty() { "models are listed after the first contact".into() } else { l.into_iter().take(40).map(|x| if Some(x) == c.default_model.as_deref() { format!("{x} (in use)") } else { x.into() }).collect::<Vec<_>>().join(", ") })
             }).collect(), "No provider is connected.")
         }
-        _ => return Err(Error::invalid(format!("Unknown tool: {name}."))),
+        _ => return crate::more::run(app, name, a).await,
     })
 }
 
@@ -950,7 +950,7 @@ mod tests {
     #[test]
     fn every_action_is_carried_out() {
         // The name of an action appears in its definition and again where it is carried out.
-        let all = [include_str!("tools.rs"), include_str!("actions.rs"), include_str!("extra.rs")].concat();
+        let all = [include_str!("tools.rs"), include_str!("actions.rs"), include_str!("extra.rs"), include_str!("more.rs")].concat();
         for d in tools::all() {
             let arm = |s: &str| all.contains(&format!("\"{}\"{s}", d.name));
             assert!(arm(" =>") || arm(" | \""), "{} does nothing", d.name);

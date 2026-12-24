@@ -1,5 +1,5 @@
 import { getCurrentWindow } from '@tauri-apps/api/window'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { clock, longDate, when } from '../lib/format'
 import { t } from '../lib/i18n'
 import { call } from '../lib/ipc'
@@ -12,6 +12,7 @@ import { Emblem, Icon } from './Icon'
 import { cx, IconButton, MenuButton, useSize } from './ui'
 import { tint } from '../lib/theme'
 import { statusOf } from '../lib/status'
+import { useFit } from '../lib/fit'
 
 function Clock() {
   const [now, set] = useState(() => new Date())
@@ -115,8 +116,39 @@ export function Header() {
 const NAV: [Screen, string, string][] = [['dashboard', 'home', 'Dashboard'], ['assistant', 'chat', 'Assistant'], ['system', 'monitor', 'System'], ['activity', 'list', 'Activity']]
 const navTip = (s: Screen) => ({ dashboard: t('Everything at a glance. You choose which cards are here.'), assistant: t('Your conversations with NEXUS, typed or spoken.'), system: t('How this computer is doing, live and over time.'), activity: t('Everything NEXUS did, with time and details.'), settings: '' })[s]
 
-export function Sidebar() {
+/** A narrow sidebar opens over the page while the pointer is on it, or after a click on its arrow. */
+export interface Peek { on: boolean; enter(): void; leave(): void; toggle(): void }
+export function usePeek(): Peek {
+  const [on, set] = useState(false)
+  const { rail, settings, screen } = useApp()
+  const classes = useFit((f) => f.classes)
+  const bar = /\bw860\b/.test(classes), narrow = !bar && (rail || /\bw1420\b/.test(classes))
+  const timer = useRef(0)
+  const later = (v: boolean, ms: number) => { clearTimeout(timer.current); timer.current = window.setTimeout(() => set(v), ms) }
+  useEffect(() => { if (!narrow) set(false) }, [narrow])
+  // Choosing a screen is the end of the visit.
+  useEffect(() => { clearTimeout(timer.current); set(false) }, [screen])
+  useEffect(() => {
+    if (!on) return
+    const away = (e: PointerEvent) => { if (!(e.target as HTMLElement).closest('.side,.menu-pop')) set(false) }
+    const esc = (e: KeyboardEvent) => { if (e.key === 'Escape') set(false) }
+    window.addEventListener('pointerdown', away)
+    window.addEventListener('keydown', esc)
+    return () => { window.removeEventListener('pointerdown', away); window.removeEventListener('keydown', esc) }
+  }, [on])
+  const toggle = () => { clearTimeout(timer.current); if (rail && !/\bw1420\b/.test(classes)) { set(false); setRail(false) } else if (narrow) set(!on); else setRail(true) }
+  useEffect(() => { window.addEventListener('nexus-sidebar', toggle); return () => window.removeEventListener('nexus-sidebar', toggle) })
+  return {
+    on: on && narrow,
+    enter: () => { if (narrow && settings.railHover) later(true, 380); else clearTimeout(timer.current) },
+    leave: () => { if (narrow) later(false, 280) },
+    toggle,
+  }
+}
+
+export function Sidebar({ peek }: { peek: Peek }) {
   const { screen, go, conversations, active, select, version, busy, open, ai, online, rail } = useApp()
+  const small = useFit((f) => /\bw1420\b/.test(f.classes))
   const st = statusOf(online, ai)
   const groups = useMemo(() => {
     const m = new Map<string, Conversation[]>()
@@ -125,7 +157,7 @@ export function Sidebar() {
   }, [conversations])
   const fresh = () => newChat()
   return (
-    <aside className="side panel f-dash" aria-label={t('Navigation')}>
+    <aside className="side panel f-dash" aria-label={t('Navigation')} onPointerEnter={(e) => { if (e.pointerType === 'mouse') peek.enter() }} onPointerLeave={(e) => { if (e.pointerType === 'mouse') peek.leave() }}>
       <nav aria-label={t('Main')}>
         {NAV.map(([id, icon, label]) => (
           <button key={id} type="button" className={cx('nav', screen === id && 'on')} aria-current={screen === id ? 'page' : undefined} onClick={() => go(id)} title={t(label)} data-cmd={id} data-tip={navTip(id)}>
@@ -156,9 +188,10 @@ export function Sidebar() {
         {!conversations.length && <p className="conv-empty">{t('Your conversations will appear here.')}</p>}
       </div>
       <footer className="side-foot">
-        <i className={cx('dot', !st.ok && 'warn')} aria-hidden="true" />{rail && <IconButton icon="chevronRight" size={13} label={t('Wide sidebar')} onClick={() => setRail(false)} />}
+        <i className={cx('dot', !st.ok && 'warn')} aria-hidden="true" />
         <button type="button" onClick={() => go('settings', 'about')} title={t('About NEXUS')} data-tip={t('Version, licence, privacy and updates.')}>NEXUS v{version}</button>
         <span className="side-state" title={t('State of the AI model')} data-tip={st.aiTip}>{st.ok && st.aiOk ? t('ready') : st.ai.toLowerCase()}</span>
+        <IconButton icon={(rail || small) && !(small && peek.on) ? 'chevronRight' : 'chevronLeft'} size={14} className="side-toggle" label={(rail || small) && !(small && peek.on) ? t('Wide sidebar') : t('Narrow sidebar')} cmd="sidebar" tip={t('Shrinks the list of screens and conversations on the left to icons, or opens it again.')} aria-expanded={!(rail || small) || peek.on} onClick={peek.toggle} />
       </footer>
     </aside>
   )

@@ -1,0 +1,28 @@
+name: Actions test
+# Runs the actions of the assistant in the real program on a clean machine, where the mouse and the keyboard may be used.
+on:
+  workflow_dispatch:
+    inputs:
+      part: { description: 'Empty for everything, or --switch, --files, --control, --rest, --voice', required: false, default: '' }
+permissions: { contents: read }
+jobs:
+  actions:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - uses: Swatinem/rust-cache@v2
+        with: { workspaces: src-tauri }
+      - run: npm ci
+      - run: npx tauri build --no-bundle
+      - name: Run the actions
+        timeout-minutes: 20
+        shell: bash
+        env: { PART: '${{ inputs.part }}', PICTURES: pictures }
+        run: mkdir -p pictures && node scripts/test-actions.mjs src-tauri/target/release/nexus-command-center.exe $PART
+      # Only pictures of the test machine itself.
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: pictures, path: pictures, if-no-files-found: ignore }

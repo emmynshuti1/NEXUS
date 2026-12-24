@@ -251,8 +251,8 @@ pub fn add_message(st: &AppState, conv: i64, m: NewMessage) -> Result<Message> {
 
 pub fn save_message(st: &AppState, m: &Message) -> Result<()> {
     st.db.lock().execute(
-        "UPDATE messages SET content=?2,reasoning=?3,status=?4,error=?5,tokens_in=?6,tokens_out=?7,latency_ms=?8,first_token_ms=?9,tools=?10 WHERE id=?1",
-        params![m.id, m.content, m.reasoning, m.status, m.error, m.tokens_in, m.tokens_out, m.latency_ms, m.first_token_ms, serde_json::to_string(&m.tools)?],
+        "UPDATE messages SET content=?2,reasoning=?3,status=?4,error=?5,tokens_in=?6,tokens_out=?7,latency_ms=?8,first_token_ms=?9,tools=?10,provider=?11,model=?12 WHERE id=?1",
+        params![m.id, m.content, m.reasoning, m.status, m.error, m.tokens_in, m.tokens_out, m.latency_ms, m.first_token_ms, serde_json::to_string(&m.tools)?, m.provider, m.model],
     )?;
     Ok(())
 }
@@ -432,7 +432,7 @@ pub fn insights(st: &AppState) -> Result<Insights> {
         .query_map([], |r| Ok((r.get(0)?, r.get(1)?)))?
         .collect::<rusqlite::Result<_>>()?;
     let actions = c
-        .prepare("SELECT json_extract(j.value,'$.title') t,count(*) n FROM messages m, json_each(m.tools) j WHERE m.tools<>'[]' AND json_extract(j.value,'$.status')='ok' GROUP BY t ORDER BY n DESC LIMIT 5")?
+        .prepare("SELECT json_extract(j.value,'$.title') t,count(*) n FROM messages m, json_each(m.tools) j WHERE m.tools<>'[]' AND json_extract(j.value,'$.status')='ok' AND json_extract(j.value,'$.name')<>'switch_model' GROUP BY t ORDER BY n DESC LIMIT 5")?
         .query_map([], |r| Ok((r.get(0)?, r.get(1)?)))?
         .collect::<rusqlite::Result<_>>()?;
     // A day that has only just begun does not break a streak.

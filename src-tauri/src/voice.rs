@@ -156,12 +156,52 @@ pub async fn transcribe(app: &AppHandle, pcm: Vec<u8>) -> Result<String> {
         return Err(Error::invalid("Recordings can be up to ten minutes long."));
     }
     let w = wav(&pcm, 16_000);
-    let text = match crate::speech::listener(&st)? {
-        Some(p) => crate::speech::transcribe(&st, &p, w, &s.stt_language).await?,
-        None => local(&st, &s.stt_model, &s.stt_language, w).await?,
-    };
-    let t = clean(&text);
-    if t.is_empty() { Err(Error::invalid("No speech was recognised.")) } else { Ok(t) }
+    let mut first = None;
+    for who in crate::speech::listeners(&st) {
+        let r = match &who {
+            Some(p) => crate::providers::HURRY.scope(s.auto_switch, crate::speech::transcribe(&st, p, w.clone(), &s.stt_language)).await,
+            None => local(&st, installed_model(&st, &s.stt_model), &s.stt_language, w.clone()).await,
+        };
+        match r {
+            Ok(text) => {
+                let t = clean(&text);
+                return if t.is_empty() { Err(Error::invalid("No speech was recognised.")) } else { Ok(t) };
+            }
+            Err(e) => {
+                tracing::warn!("speech recognition: {}", e.code());
+                // The first problem is the one worth telling. Later engines are only helpers.
+                first.get_or_insert(e);
+            }
+        }
+    }
+    Err(first.unwrap_or_else(|| Error::provider("voice_missing", "Offline speech recognition is not installed yet.")))
+}
+/// The speech in an audio or video file, in parts of five minutes, because services limit the length.
+pub async fn transcribe_file(app: &AppHandle, p: &Path) -> Result<String> {
+    const PART: usize = 32_000 * 300;
+    let q = p.to_path_buf();
+    let (pcm, cut) = tauri::async_runtime::spawn_blocking(move || crate::media::decode(&q)).await??;
+    let mut out: Vec<String> = vec![];
+    for c in pcm.chunks(PART) {
+        match transcribe(app, c.to_vec()).await {
+            Ok(t) => out.push(t),
+            // Silence, or a last part that is too short.
+            Err(Error::Invalid(_)) => {}
+            Err(e) => return Err(e),
+        }
+    }
+    if out.is_empty() {
+        return Err(Error::invalid("No speech was recognised in that recording."));
+    }
+    if cut {
+        out.push("[Only the first hour was written down.]".into());
+    }
+    Ok(out.join("\n"))
+}
+/// The chosen offline model, or another one that is there.
+fn installed_model<'a>(st: &AppState, want: &'a str) -> &'a str {
+    let have = status(st).models;
+    if have.iter().any(|m| m == want) { want } else { MODELS.iter().map(|m| m.id).find(|id| have.iter().any(|h| h == id)).unwrap_or(want) }
 }
 
 async fn local(st: &AppState, m: &str, lang: &str, w: Vec<u8>) -> Result<String> {

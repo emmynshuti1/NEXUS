@@ -3,6 +3,7 @@ mod activity;
 mod automation;
 mod calc;
 mod chat;
+mod control;
 mod conversations;
 mod credentials;
 mod daily;
@@ -12,16 +13,25 @@ mod documents;
 mod download;
 mod error;
 mod extra;
+mod formats;
 mod hardware;
 mod hotkeys;
 mod knowledge;
 mod local;
 mod logging;
+mod media;
 mod monitor;
+mod more;
+mod office;
+mod overlay;
+mod pdf_text;
+mod pictures;
 mod providers;
 mod settings;
+mod shell;
 mod speech;
 mod state;
+mod switch;
 mod texts;
 mod tools;
 mod updates;
@@ -76,6 +86,9 @@ pub fn apply_settings(app: &AppHandle, new: Settings) -> Result<Settings> {
             let _ = apply_global_keys(&old);
             return Err(e);
         }
+    }
+    if (&new.default_provider, &new.default_model, new.local_only) != (&old.default_provider, &old.default_model, old.local_only) {
+        switch::forget(&st);
     }
     new.save(&st.db)?;
     *st.settings.write().unwrap_or_else(|p| p.into_inner()) = new.clone();
@@ -160,6 +173,11 @@ fn outside(app: &AppHandle, id: &str) {
         "openApp" => show_main(app),
         "quickAssistant" => toggle_quick(app),
         "stopVoice" => { let _ = app.emit("run-command", id); }
+        // In front of NEXUS the large view opens, over other programs the small one.
+        "conversationMode" => match app.get_webview_window("main") {
+            Some(w) if w.is_focused().unwrap_or(false) => { let _ = app.emit_to("main", "run-command", id); }
+            _ => open_talk(app),
+        },
         "askScreen" | "askClipboard" => {
             match app.get_webview_window("quick") {
                 Some(w) => {
@@ -190,6 +208,58 @@ async fn desktop_shortcut(id: String) -> R<()> {
     Ok(())
 }
 
+/// The small window for speaking, above whatever program is open. It does not take the keyboard away from that program.
+pub fn open_talk(app: &AppHandle) {
+    // Two windows must not listen at the same time.
+    let _ = app.emit_to("main", "talk-elsewhere", ());
+    control::watch(3600);
+    if let Some(w) = app.get_webview_window("talk") {
+        place_talk(&w);
+        show_quietly(&w);
+        update_visibility(app);
+        let _ = app.emit_to("talk", "run-command", "conversationMode");
+        return;
+    }
+    later(app, "talk", "conversationMode");
+    let app = app.clone();
+    // Windows must be created off the event-loop callback, otherwise WebView2 deadlocks.
+    tauri::async_runtime::spawn(async move {
+        let st = app.state::<AppState>();
+        let r = WebviewWindowBuilder::new(&app, "talk", WebviewUrl::App("index.html?view=talk".into()))
+            .title("NEXUS")
+            .inner_size(TALK.0, TALK.1)
+            .decorations(false)
+            .resizable(false)
+            .always_on_top(true)
+            .skip_taskbar(true)
+            .focused(false)
+            .visible(false)
+            .data_directory(st.data_dir.join("webview"))
+            .additional_browser_args(&browser_args(st.cfg().hardware_acceleration))
+            .build();
+        match r {
+            Ok(w) => place_talk(&w),
+            Err(e) => tracing::error!("talk window: {e}"),
+        }
+    });
+}
+const TALK: (f64, f64) = (440.0, 330.0);
+fn place_talk(w: &WebviewWindow) {
+    if let Ok(Some(m)) = w.primary_monitor() {
+        let (f, a) = (m.scale_factor(), m.work_area());
+        let (x, y) = (a.position.x + a.size.width as i32 - ((TALK.0 + 18.0) * f) as i32, a.position.y + a.size.height as i32 - ((TALK.1 + 18.0) * f) as i32);
+        let _ = w.set_position(PhysicalPosition::new(x, y));
+    }
+}
+fn show_quietly(w: &WebviewWindow) {
+    use windows::Win32::UI::WindowsAndMessaging::{ShowWindow, SW_SHOWNOACTIVATE};
+    match w.hwnd() {
+        // `show` would activate the window and take the cursor out of the program the user is working in.
+        Ok(h) => { let _ = unsafe { ShowWindow(windows::Win32::Foundation::HWND(h.0), SW_SHOWNOACTIVATE) }; }
+        Err(_) => { let _ = w.show(); }
+    }
+}
+
 fn show_main(app: &AppHandle) {
     app.state::<AppState>().quick_only.store(false, Ordering::Relaxed);
     if let Some(w) = app.get_webview_window("main") {
@@ -202,7 +272,7 @@ fn show_main(app: &AppHandle) {
 
 fn update_visibility(app: &AppHandle) {
     let vis = |l: &str| app.get_webview_window(l).is_some_and(|w| w.is_visible().unwrap_or(false) && !w.is_minimized().unwrap_or(false));
-    let now = vis("main") || vis("quick");
+    let now = vis("main") || vis("quick") || vis("talk");
     if app.state::<AppState>().visible.swap(now, Ordering::Relaxed) != now {
         let _ = app.emit("visible", now);
     }
@@ -275,10 +345,14 @@ fn ready(app: AppHandle, window: WebviewWindow) {
     static FIRST: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(true);
     let hidden = main && FIRST.swap(false, Ordering::Relaxed) && (arg("--minimized") || arg("--quick"));
     if hidden && arg("--quick") {
-        app.state::<AppState>().quick_only.store(true, Ordering::Relaxed);
-        toggle_quick(&app);
+        let st = app.state::<AppState>();
+        st.quick_only.store(true, Ordering::Relaxed);
+        let talk = st.pending.lock().unwrap_or_else(|p| p.into_inner()).contains_key("talk");
+        if talk { open_talk(&app) } else { toggle_quick(&app) }
     }
-    if !hidden && !window.is_visible().unwrap_or(false) {
+    if window.label() == "talk" {
+        show_quietly(&window);
+    } else if !hidden && !window.is_visible().unwrap_or(false) {
         let _ = window.show();
         let _ = window.set_focus();
     }
@@ -292,8 +366,18 @@ fn window_action(app: AppHandle, window: WebviewWindow, action: String) -> R<()>
             if window.is_maximized()? { window.unmaximize()? } else { window.maximize()? }
         }
         "close" => window.close()?,
-        "hide" => window.hide()?,
+        "hide" => {
+            window.hide()?;
+            if window.label() == "talk" {
+                control::rest();
+            }
+        }
         "main" => show_main(&app),
+        // The conversation of the small window goes on in the large one.
+        a if a.strip_prefix("main/").is_some_and(|n| n.parse::<i64>().is_ok()) => {
+            show_main(&app);
+            app.emit_to("main", "navigate", format!("chat/{}", &a[5..]))?;
+        }
         "quick" => toggle_quick(&app),
         "quit" => app.exit(0),
         "fullscreen" => {
@@ -439,7 +523,19 @@ fn stash(app: &AppHandle, paths: Vec<PathBuf>) -> Vec<Value> {
     paths
         .into_iter()
         .take(10)
-        .map(|p| match documents::attach(&p) {
+        .map(|p| {
+            // The speech in recordings is written down first. This already runs on a thread that may wait.
+            let r = if documents::MEDIA.contains(&documents::ext(&p).as_str()) {
+                let _ = app.emit("reading", p.file_name().map(|n| n.to_string_lossy().to_string()));
+                let r = tauri::async_runtime::block_on(voice::transcribe_file(app, &p)).map(|t| documents::recording(&p, t));
+                let _ = app.emit("reading", None::<String>);
+                r
+            } else {
+                documents::attach(&p)
+            };
+            (p, r)
+        })
+        .map(|(p, r)| match r {
             Ok(a) => {
                 let id = st.id();
                 let v = json!({"id": id, "name": a.name, "kind": a.kind, "size": a.size, "truncated": a.truncated});
@@ -465,7 +561,7 @@ fn attachment_drop(s: State<Stash>, id: u64) {
 /// A picture of the screen without NEXUS on it, ready to be sent with the next message.
 #[tauri::command]
 async fn screen_attach(app: AppHandle) -> R<Vec<Value>> {
-    let own: Vec<_> = ["main", "quick"].iter().filter_map(|l| app.get_webview_window(l)).filter(|w| w.is_visible().unwrap_or(false) && !w.is_minimized().unwrap_or(false)).collect();
+    let own: Vec<_> = ["main", "quick", "talk"].iter().filter_map(|l| app.get_webview_window(l)).filter(|w| w.is_visible().unwrap_or(false) && !w.is_minimized().unwrap_or(false)).collect();
     own.iter().for_each(|w| drop(w.hide()));
     tokio::time::sleep(std::time::Duration::from_millis(350)).await;
     let shot = tauri::async_runtime::spawn_blocking(desktop::capture).await;
@@ -531,8 +627,11 @@ async fn chat_compare(app: AppHandle, prompt: String, provider: String, model: S
     Ok(json!({"text": text, "ms": ms as u64, "tokens": rep.tokens_out}))
 }
 #[tauri::command]
-fn approval_answer(st: State<AppState>, id: u64, allow: bool) {
-    if let Some(tx) = st.approvals.lock().unwrap_or_else(|p| p.into_inner()).remove(&id) {
+fn approval_answer(st: State<AppState>, id: u64, allow: bool, remember: Option<bool>) {
+    if let Some((tx, grant)) = st.approvals.lock().unwrap_or_else(|p| p.into_inner()).remove(&id) {
+        if let (true, Some(g)) = (allow && remember == Some(true), grant) {
+            st.grants.lock().unwrap_or_else(|p| p.into_inner()).insert(g);
+        }
         let _ = tx.send(allow);
     }
 }
@@ -585,6 +684,8 @@ fn provider_save(app: AppHandle, mut config: providers::Config, key: Option<Stri
     )?;
     st.model_cache.lock().unwrap_or_else(|p| p.into_inner()).clear();
     st.speech_models.lock().unwrap_or_else(|p| p.into_inner()).clear();
+    st.model_lists.lock().unwrap_or_else(|p| p.into_inner()).clear();
+    switch::forget(&st);
     app.emit("changed", "models")?;
     Ok(config.id)
 }
@@ -639,8 +740,10 @@ async fn ai_status(app: AppHandle, provider: Option<String>, model: Option<Strin
         st.db.lock().query_row("SELECT ok,ts FROM health WHERE provider=?1 ORDER BY ts DESC LIMIT 1", [&p], |r| Ok((r.get(0)?, r.get(1)?))).optional()?
     };
     let blocked = s.local_only && !cfg.is_local();
-    let state = if blocked { "blocked" } else { ai_state(cfg.is_local(), last.map(|l| (l.0, db::now() - l.1))) };
-    Ok(json!({"state": state, "checkedAt": last.map(|l| l.1), "provider": p, "providerName": cfg.name, "kind": cfg.kind, "model": m, "local": cfg.is_local(), "caps": caps, "contextTokens": s.context_tokens}))
+    // While another model helps out, NEXUS works. The chosen model is named together with the one that answers.
+    let helper = switch::stand_in(&st, &format!("{p}/{m}")).filter(|_| s.auto_switch);
+    let state = if helper.is_some() { "online" } else if blocked { "blocked" } else { ai_state(cfg.is_local(), last.map(|l| (l.0, db::now() - l.1))) };
+    Ok(json!({"state": state, "checkedAt": last.map(|l| l.1), "provider": p, "providerName": cfg.name, "kind": cfg.kind, "model": m, "local": cfg.is_local(), "caps": caps, "contextTokens": s.context_tokens, "standIn": helper.map(|h| json!({"model": h.model, "provider": h.service, "local": h.local}))}))
 }
 
 // local models
@@ -1073,7 +1176,7 @@ fn build(app: &mut tauri::App) -> Result<()> {
     updates::tidy(&st);
     if let Some(id) = asked_for(std::env::args()) {
         if !matches!(id, "openApp" | "quickAssistant") {
-            let window = if matches!(id, "askScreen" | "askClipboard") { "quick" } else { "main" };
+            let window = match id { "askScreen" | "askClipboard" => "quick", "conversationMode" => "talk", _ => "main" };
             st.pending.lock().unwrap_or_else(|p| p.into_inner()).insert(window.into(), id.into());
         }
     }
@@ -1139,6 +1242,14 @@ fn build(app: &mut tauri::App) -> Result<()> {
     if let Some(p) = quarantined {
         activity::warn(&h, "system", "warning", "alert", "Damaged data was set aside", format!("A new database was started. The old file is {}", p.display()));
     }
+    let to = h.clone();
+    control::on_halt(move || {
+        for (_, t) in to.state::<AppState>().jobs.lock().unwrap_or_else(|p| p.into_inner()).extract_if(|k, _| k.starts_with("chat-")) {
+            t.cancel();
+        }
+        overlay::clear();
+        let _ = to.emit("halt", ());
+    });
     monitor::start(h.clone());
     automation::start_clock(h.clone());
     background(h);
@@ -1211,7 +1322,7 @@ pub fn run() {
             let app = w.app_handle();
             match e {
                 WindowEvent::CloseRequested { api, .. } => {
-                    if w.label() == "quick" {
+                    if w.label() != "main" {
                         api.prevent_close();
                         let _ = w.hide();
                     } else {

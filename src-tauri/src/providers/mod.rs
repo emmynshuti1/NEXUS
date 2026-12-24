@@ -263,9 +263,16 @@ pub fn redact(s: &str) -> String {
         .collect()
 }
 
+tokio::task_local! {
+    /// Set while another model could take over: then a busy service is not waited for.
+    pub static HURRY: bool;
+}
+
 /// Sends a request, retrying a rate limit or overload at most twice and only for short waits.
 pub async fn send(make: impl Fn() -> reqwest::RequestBuilder) -> Result<reqwest::Response> {
     let mut tries = 0;
+    let hurry = HURRY.try_with(|h| *h).unwrap_or(false);
+    let (most, longest) = if hurry { (1, 2) } else { (2, 15) };
     loop {
         let r = make().send().await?;
         let s = r.status().as_u16();
@@ -276,7 +283,7 @@ pub async fn send(make: impl Fn() -> reqwest::RequestBuilder) -> Result<reqwest:
         let body = r.text().await.unwrap_or_default();
         let err = http_error(s, &body);
         let wait = after.or_else(|| retry_hint(&body)).unwrap_or(1 << tries);
-        if tries < 2 && matches!(err.code(), "rate_limited" | "unavailable") && matches!(s, 429 | 503 | 529) && wait <= 15 {
+        if tries < most && matches!(err.code(), "rate_limited" | "unavailable") && matches!(s, 429 | 503 | 529) && wait <= longest {
             tries += 1;
             tokio::time::sleep(std::time::Duration::from_secs(wait)).await;
             continue;

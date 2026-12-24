@@ -11,7 +11,7 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 | Area | Result |
 |---|---|
 | Automated tests | 121 core tests, 39 unit tests, 590 interface checks: all pass |
-| Actions of the assistant | 146 of 218 run live on the laptop, more on the clean machine with every release build. Power actions were not run |
+| Actions of the assistant | 196 of 218 run live in the real program on a clean machine, 146 of them on the laptop as well. Power actions were not run |
 | Build | Installer, executable and portable archive built and started |
 | Installation, upgrade, removal, keys pressed while NEXUS is closed | Checked on a clean machine with every release build |
 | Local AI (Ollama) | Verified live with 1.1.0 |
@@ -24,13 +24,13 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 |---|---|---|
 | The voice begins, the text follows | Live application, stand-in model that writes slowly and a voice that needs 1.2 s per part | First words after 1.9 s together with the sound, then written in 22 steps until the voice ended |
 | A stopped, failed or finished reply never hides text | Automated | Pass |
-| Actions: files, notes, tasks, reminders, conversations, texts, numbers, dates, NEXUS itself | Live, `scripts/test-actions.mjs`, data of its own | 146 actions, 158 checks, all pass |
+| Actions: files, notes, tasks, reminders, conversations, texts, numbers, dates, NEXUS itself | Live, `scripts/test-actions.mjs`, data of its own | Clean machine: 196 actions, 210 checks. Laptop, without what would disturb its user: 146 actions, 158 checks. All pass |
 | A refused action is not carried out, also when it is asked for in a roundabout way | Live | Pass |
 | Lookups: currency, holidays, dictionary, Wikipedia, sun, air, feeds, website check | Live, the real services | Pass. A private address is refused |
 | Archives that try to write outside their folder | Core test | Refused |
 | Layout at 50 to 300% zoom, text from 80 to 200%, icons from 80 to 160%, two easier typefaces, French, and 12 combinations of hidden and folded cards | Automated, five screens each | 370 layouts: nothing overlaps, spills out or is cut off |
 | The original size is unchanged | Positions against the design | 46 of 48 within 2.2 px, as in 1.1 |
-| Every shortcut inside NEXUS | Automated, real key presses | 101 of 101 run their command |
+| Every shortcut inside NEXUS | Automated, real key presses, 94 of them also in the real program | 101 of 101 run their command |
 | Shortcuts everywhere in Windows | Clean machine, NEXUS closed | Alt+N, Ctrl+Alt+Space, Ctrl+Alt+S and Ctrl+Alt+K pressed for real |
 | Header and assistant show the same state | Unit test over every combination | Pass |
 

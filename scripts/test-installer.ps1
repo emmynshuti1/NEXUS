@@ -39,8 +39,10 @@ Check 'the shortcut helper starts with Windows' ((Get-ItemProperty $run).'NEXUS 
 Check 'the shortcut helper outlives the application' (@(Listener).Count -eq 1 -and @(App).Count -eq 0)
 "     helper memory: {0:N1} MB" -f ((Get-Process -Id @(Listener)[0].ProcessId).PrivateMemorySize64 / 1MB)
 $shots = Join-Path ([Environment]::GetFolderPath('MyPictures')) 'NEXUS'
+function Shots { @(Get-ChildItem $shots -Filter 'Screenshot*.png' -ErrorAction SilentlyContinue).Count }
+$had = Shots
 Press 0x11, 0x12, 0x53
-Check 'Ctrl+Alt+S saves a screenshot while NEXUS is closed' ((Wait 15 { @(Get-ChildItem $shots -Filter 'Screenshot*.png' -ErrorAction SilentlyContinue).Count -eq 1 }) -and @(App).Count -eq 0)
+Check 'Ctrl+Alt+S saves a screenshot while NEXUS is closed' ((Wait 15 { (Shots) -eq $had + 1 }) -and @(App).Count -eq 0)
 Press 0x11, 0x12, 0x58
 Start-Sleep 3
 Check 'silencing the voice does not start NEXUS' (@(App).Count -eq 0)

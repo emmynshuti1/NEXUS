@@ -50,10 +50,10 @@ fn whole_service(code: &str, internet: bool) -> bool {
 fn passing(code: &str) -> bool {
     matches!(code, "unavailable" | "timeout" | "network")
 }
-/// How long an online model may take until its first sign of life while others could answer. Small models are quick,
-/// large ones think first.
+/// How long an online model has for its first word before another one is asked as well. Whoever begins first answers.
+/// Small models are quick, large ones think first.
 pub fn patience(model: &str) -> Duration {
-    Duration::from_secs([14, 24, 45][class(model) as usize])
+    Duration::from_secs([5, 11, 24][class(model) as usize])
 }
 /// How long a model is left alone after it failed, so that the next messages do not wait for it again.
 fn rest(e: &Error) -> Option<Duration> {
@@ -261,12 +261,16 @@ impl Walk {
         }
         None
     }
-    pub async fn next(&mut self, app: &AppHandle) -> Option<Choice> {
+    /// The next online model, or None when five were asked or no other one is left.
+    pub async fn another(&mut self, app: &AppHandle) -> Option<Choice> {
         let st = app.state::<AppState>();
         if self.online.is_none() {
             self.online = Some(online(&st, &self.first, self.vision).await);
         }
-        if let Some(c) = self.next_online(|k| resting(&st, k)) {
+        self.next_online(|k| resting(&st, k))
+    }
+    pub async fn next(&mut self, app: &AppHandle) -> Option<Choice> {
+        if let Some(c) = self.another(app).await {
             return Some(c);
         }
         if self.local.is_none() {
@@ -376,7 +380,7 @@ mod tests {
     }
     #[test]
     fn nobody_waits_a_minute_for_a_silent_model() {
-        assert_eq!([patience("gemini-3.1-flash-lite"), patience("gpt-5.6"), patience("claude-opus-5-6")].map(|d| d.as_secs()), [14, 24, 45]);
+        assert_eq!([patience("gemini-3.1-flash-lite"), patience("gpt-5.6"), patience("claude-opus-5-6")].map(|d| d.as_secs()), [5, 11, 24]);
         let day = Error::provider("rate_limited", "The limit of your key for this model is reached for now. Try again in 6 hours, or choose another model.");
         assert_eq!(rest(&day).unwrap().as_secs(), 21_600);
     }

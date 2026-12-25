@@ -18,12 +18,13 @@ This project follows [Semantic Versioning](https://semver.org).
 ### Changed
 - Replies are read by an online voice whenever there is internet, also in conversations with a local model. The voices of Windows are the backup. *Settings, Voice* and local-only mode keep every text on this computer
 - Up to five online models are asked before one on this computer answers. Models that were busy a moment ago get another chance first, and one lost connection no longer ends the search
-- A silent online model is given up after 14 to 45 seconds, depending on its size, instead of a minute
+- A silent online model is given up after 9 to 35 seconds, depending on its size, instead of a minute
 
 ### Fixed
 - The small window for talking could not be moved, showed no answer and spoke nothing, and closing it did nothing
 - An English voice of Windows read texts in other languages. A voice now never reads a language it does not know
 - After ten spoken sentences a free Gemini key was used up for the day, and NEXUS did not say so. The next voice now takes over at once, and used-up limits are remembered
+- “Speak French” changed the language of the menus and turned the voice on instead of getting an answer in French
 - Limits that last for hours were shown and treated as seconds
 
 ## 1.3.1

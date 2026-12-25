@@ -47,12 +47,14 @@ z=zipfile.ZipFile(sys.argv[1],'w')
 z.writestr('word/document.xml','<w:document xmlns:w="x"><w:body><w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t>Our plan</w:t></w:r></w:p><w:p><w:r><w:t>We </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t>must</w:t></w:r><w:r><w:t> go.</w:t></w:r></w:p></w:body></w:document>')
 z.close()`, F('plan.docx')])
 
-const env = { ...process.env, NEXUS_DATA_DIR: dir, NEXUS_TEST_PORT: '9444', NEXUS_TEST_SILENT: '1' }
+// A free port each time, because the browser part of a copy that was stopped may keep its port for a while.
+const debug = await new Promise((ok) => { const x = createServer().listen(0, '127.0.0.1', () => { const { port } = x.address(); x.close(() => ok(port)) }) })
+const env = { ...process.env, NEXUS_DATA_DIR: dir, NEXUS_TEST_PORT: String(debug), NEXUS_TEST_SILENT: '1' }
 const invoke = (p, c, a) => p.evaluate(([c, a]) => window.__TAURI_INTERNALS__.invoke(c, a), [c, a])
 let app, browser, page
 async function start() {
   app = spawn(exe, [], { env, stdio: 'ignore' }); page = null
-  for (let i = 0; i < 80 && !page; i++) { await sleep(700); try { browser = await chromium.connectOverCDP('http://127.0.0.1:9444'); page = browser.contexts()[0].pages()[0] } catch { /* not yet */ } }
+  for (let i = 0; i < 80 && !page; i++) { await sleep(700); try { browser = await chromium.connectOverCDP(`http://127.0.0.1:${debug}`); page = browser.contexts()[0].pages()[0] } catch { /* not yet */ } }
   if (!page) throw new Error('NEXUS did not start')
   await page.waitForFunction(() => document.querySelector('.app main') || document.querySelector('.guide'), null, { timeout: 60_000 })
 }
@@ -157,21 +159,25 @@ await small.click('.talk-win [aria-label="Close"]'); await until(() => !win()); 
 }
 
 // ---------- dictating into another program and correcting marked text there, with the real shortcuts
-if (mouse && process.env.CI) {
+if (mouse && (process.env.CI || process.argv.includes('--keys'))) {
   const csc = 'C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe', prog = join(dir, 'NxTestWindow.exe'), state = join(dir, 'state.txt')
   execFileSync(csc, ['/nologo', '/target:winexe', `/out:${prog}`, '/r:System.Windows.Forms.dll', '/r:System.Drawing.dll', resolve('scripts/test-window.cs')], { stdio: 'inherit' })
   await invoke(page, 'settings_set', { patch: { sttEngine: id } }); await invoke(page, 'window_action', { action: 'minimize' })
   const w = spawn(prog, [state], { stdio: 'ignore' }); await until(() => existsSync(state)); await sleep(1500)
   const box = () => ps('windows', w.pid).split(/\r?\n/).filter((l) => l.endsWith('Window for tests')).map((l) => l.split(' ').map(Number))[0], now = () => Object.fromEntries(readFileSync(state, 'utf8').split('\n').map((l) => l.split(/=(.*)/s).slice(0, 2)))
-  const b = box(), scale = (b[2] - b[0]) / 536, click = (y) => ps('click', Math.round(b[0] + 300 * scale), Math.round(b[1] + (y + 45) * scale))
-  click(105); await sleep(300); ps('keys', 17, 18, 77)
+  const front = () => execFileSync('powershell', ['-NoProfile', '-Command', "Add-Type -Namespace T -Name W -MemberDefinition '[DllImport(\"user32.dll\")] public static extern System.IntPtr GetForegroundWindow(); [DllImport(\"user32.dll\")] public static extern uint GetWindowThreadProcessId(System.IntPtr h, out uint p);'; $p = 0; [void][T.W]::GetWindowThreadProcessId([T.W]::GetForegroundWindow(), [ref]$p); (Get-Process -Id $p).ProcessName"], { encoding: 'utf8' }).trim()
+  // The title bar gives the window the keyboard. Its first field has the cursor, and Tab goes to the next one.
+  const b = box(); ps('click', b[0] + 200, b[1] + 14); await sleep(400); ps('keys', 9); await sleep(200); const CTRL = 17, ALT = 18
+  ps('keys', CTRL, ALT, 77)
   check('Ctrl+Alt+M: spoken words arrive in the other program', await until(() => now().city.startsWith('Parle FRENCH avec moi'), 25_000), now()); await small.screenshot({ path: `${out}/talk-dictate.png` })
-  check('without taking its keyboard', !!(await until(() => small.evaluate(() => !document.hasFocus()))))
-  ps('keys', 17, 18, 77); await until(() => !win(), 9000); await sleep(500)
-  click(105); await sleep(200); ps('keys', 17, 65); await sleep(300); ps('keys', 17, 18, 87)
-  check('Ctrl+Alt+W: the marked text is read', await until(() => small.evaluate(() => /Parle FRENCH/.test(document.querySelector('.talk-write blockquote')?.innerText ?? '')), 12_000)); await small.locator('.talk-wishes button').first().click(); await small.waitForSelector('.talk-out', { timeout: 12_000 }); await small.screenshot({ path: `${out}/talk-write.png` }); await small.locator('.talk-do button').first().click()
-  check('and replaced by the better one', await until(() => now().city === ANSWERS.FRENCH, 9000), now())
-  click(150); await sleep(300); ps('keys', 17, 18, 77); await sleep(9000); check('a password field is never written into', now().secret === '', now()); await small.click('.talk-win [aria-label="Close"]').catch(() => {})
+  check('without taking its keyboard', front() === 'NxTestWindow', front())
+  ps('keys', CTRL, ALT, 77); await until(() => !win(), 12_000); await sleep(800); const before = now().city
+  ps('keys', CTRL, 65); await sleep(300); ps('keys', CTRL, ALT, 87)
+  const read = await until(() => small.evaluate(() => document.querySelector('.talk-write blockquote')?.innerText), 12_000); check('Ctrl+Alt+W: exactly the marked text is read', read?.trim() === before.trim(), [read, before]); if (!read) console.log(await small.evaluate(() => document.querySelector('.talk-win')?.innerText), await invoke(small, 'helper_marked'), now(), front()); await small.locator('.talk-wishes button').first().click({ timeout: 4000 }); await small.waitForSelector('.talk-out', { timeout: 12_000 }); await small.screenshot({ path: `${out}/talk-write.png` })
+  // A person clicks on the small window, which then has the keyboard.
+  ps('click', ...(await at('.talk-do button')))
+  check('and replaced by the better one', await until(() => now().city === ANSWERS.FRENCH, 9000), [now(), front()])
+  await until(() => !win(), 5000); ps('click', b[0] + 200, b[1] + 14); await sleep(300); ps('keys', 9); await sleep(300); ps('keys', CTRL, ALT, 77); await sleep(9000); check('a password field is never written into', now().secret === '', now()); await small.click('.talk-win [aria-label="Close"]').catch(() => {})
   try { process.kill(w.pid) } catch { /* it has closed */ }
 }
 await invoke(page, 'window_action', { action: 'quit' }).catch(() => {}); await sleep(2500)

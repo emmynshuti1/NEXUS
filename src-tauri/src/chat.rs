@@ -128,7 +128,7 @@ fn system_prompt(st: &AppState, cfg: &Config, with_tools: bool) -> String {
     let mut p = format!(
         "You are {name}, a desktop assistant on the user's Windows computer. Be accurate, direct and helpful. Use Markdown when structure helps. \
          If you do not know something, say so. You write and speak every language yourself, so answer in the language of the user's latest message unless they ask for another one, \
-         and never open a translation service for that.\nCurrent local date and time: {}.",
+         and never open a translation service or change a setting for that. “Speak French” means: answer in French.\nCurrent local date and time: {}.",
         chrono::Local::now().format("%A, %d %B %Y, %H:%M")
     );
     if !s.user_name.is_empty() {
@@ -474,6 +474,26 @@ async fn answer(app: &AppHandle, m: &mut Message, provider: &str, model: &str, c
         }
     }
     loop {
+        // Online models that stay silent are not waited for one after the other. Whoever begins first goes on alone.
+        let mut begun = None;
+        if auto && !now.local {
+            match race(app, m, &mut walk, now.clone(), &first, cancel).await? {
+                Some(a) => { now = a.choice.clone(); begun = Some(a) }
+                None => {
+                    let next = tokio::select! { c = walk.next(app) => c, _ = cancel.cancelled() => return Err(Error::Cancelled) };
+                    now = match next {
+                        Some(c) => c,
+                        None if spared => {
+                            spared = false;
+                            walk.failed.remove(0);
+                            first.clone()
+                        }
+                        None => return Err(walk.explain()),
+                    };
+                    continue;
+                }
+            }
+        }
         if now != first || m.provider.as_deref() != Some(provider) || m.model.as_deref() != Some(model) {
             (m.provider, m.model) = (Some(now.provider.clone()), Some(now.model.clone()));
             m.tools.retain(|t| t.name != SWITCHED);
@@ -484,7 +504,8 @@ async fn answer(app: &AppHandle, m: &mut Message, provider: &str, model: &str, c
             let _ = app.emit("chat", json!({"type":"tools","conversationId":m.conversation_id,"id":m.id,"tools":m.tools}));
         }
         let hurry = auto && !now.local;
-        let e = match providers::HURRY.scope(hurry, converse(app, m, &now.provider, &now.model, cancel, t0, Manner { limit: hurry.then(|| if m_kind(&st, &now.provider) == "anthropic" { UNSEEN } else { switch::patience(&now.model) }), helper: now != first })).await {
+        let how = Manner { limit: hurry.then(|| if m_kind(&st, &now.provider) == "anthropic" { UNSEEN } else { switch::patience(&now.model) + PATIENT }), helper: now != first };
+        let e = match providers::HURRY.scope(hurry, converse(app, m, (&now.provider, &now.model), cancel, t0, how, begun)).await {
             Ok(()) => {
                 record_health(&st, &now.provider, true);
                 switch::note_success(&st, &now, &first);
@@ -523,6 +544,127 @@ async fn answer(app: &AppHandle, m: &mut Message, provider: &str, model: &str, c
         };
     }
 }
+/// An online model that is being asked. It works on its own until it is needed, and stops when it is dropped.
+struct Attempt {
+    choice: switch::Choice,
+    cfg: Config,
+    dropped: usize,
+    rx: tokio::sync::mpsc::UnboundedReceiver<Delta>,
+    /// The first words, received while it was not yet clear who answers.
+    head: Option<Delta>,
+    task: tokio::task::JoinHandle<Finished>,
+    done: Option<Finished>,
+    since: Instant,
+}
+type Finished = (Box<dyn Session>, Result<providers::Reply>);
+impl Drop for Attempt {
+    fn drop(&mut self) {
+        self.task.abort();
+    }
+}
+async fn attempt(app: &AppHandle, m: &Message, c: &switch::Choice, helper: bool) -> Result<Attempt> {
+    let st = app.state::<AppState>();
+    let (cfg, mut session, dropped) = prepare(app, &st, m, &c.provider, &c.model, helper).await?;
+    let (tx, rx) = tokio::sync::mpsc::unbounded_channel();
+    let task = tokio::spawn(providers::HURRY.scope(true, async move {
+        let r = session.run(&tx).await;
+        (session, r)
+    }));
+    Ok(Attempt { choice: c.clone(), cfg, dropped, rx, head: None, task, done: None, since: Instant::now() })
+}
+/// The first word or the end of any of them.
+async fn sign_of_life(all: &mut [Attempt]) -> (usize, Option<Error>) {
+    use std::{future::Future, pin::Pin, task::Poll};
+    futures_util::future::poll_fn(|cx| {
+        for (i, a) in all.iter_mut().enumerate() {
+            if let Poll::Ready(Some(d)) = a.rx.poll_recv(cx) {
+                a.head = Some(d);
+                return Poll::Ready((i, None));
+            }
+            if let Poll::Ready(r) = Pin::new(&mut a.task).poll(cx) {
+                return Poll::Ready(match r {
+                    Ok((_, Err(e))) => (i, Some(e)),
+                    // Finished without a word: it wants to act, or its words come with the end.
+                    Ok(f) => { a.done = Some(f); (i, None) }
+                    Err(_) => (i, Some(Error::provider("unavailable", "The service took too long to respond."))),
+                });
+            }
+        }
+        Poll::Pending
+    })
+    .await
+}
+/// Asks `c`, and one more model whenever nobody has begun after a while. None when no online model could answer. All
+/// failures are noted in `walk`. An error comes back only if trying others would be wrong.
+async fn race(app: &AppHandle, m: &Message, walk: &mut Walk, c: switch::Choice, first: &switch::Choice, cancel: &CancellationToken) -> Result<Option<Attempt>> {
+    let st = app.state::<AppState>();
+    let fail = |walk: &mut Walk, c: &switch::Choice, e: &Error| {
+        if is_outage(e.code()) {
+            record_health(&st, &c.provider, false);
+        }
+        tracing::warn!("model could not answer: {}", e.code());
+        switch::note_failure(&st, c, e);
+        walk.failed(c, e.code());
+    };
+    let late = || Error::provider("timeout", "The service took too long to respond.");
+    let (mut running, mut next, mut more): (Vec<Attempt>, Option<switch::Choice>, bool) = (vec![], Some(c), true);
+    loop {
+        if let Some(c) = next.take() {
+            match tokio::select! { r = attempt(app, m, &c, c != *first) => r, _ = cancel.cancelled() => return Err(Error::Cancelled) } {
+                Ok(a) => running.push(a),
+                Err(e) if !switch::worth_it(e.code()) => return Err(e),
+                Err(e) => fail(walk, &c, &e),
+            }
+        }
+        if running.is_empty() {
+            next = tokio::select! { c = walk.another(app) => c, _ = cancel.cancelled() => return Err(Error::Cancelled) };
+            if next.is_none() {
+                return Ok(None);
+            }
+            continue;
+        }
+        let wait = |a: &Attempt| if a.cfg.kind == "anthropic" { UNSEEN } else { switch::patience(&a.choice.model) };
+        let due = running.last().map(|a| a.since + wait(a)).unwrap_or_else(Instant::now);
+        let (old, end) = running.iter().enumerate().map(|(i, a)| (i, a.since + wait(a) + PATIENT)).min_by_key(|x| x.1).unwrap_or((0, due));
+        tokio::select! {
+            biased;
+            _ = cancel.cancelled() => return Err(Error::Cancelled),
+            (i, e) = sign_of_life(&mut running) => match e {
+                None => {
+                    let winner = running.remove(i);
+                    // The others had their time. The next message goes straight to the one that works.
+                    for a in &running {
+                        if a.since.elapsed() >= wait(a) {
+                            fail(walk, &a.choice, &late());
+                        }
+                    }
+                    return Ok(Some(winner));
+                }
+                Some(e) => {
+                    let a = running.remove(i);
+                    if !switch::worth_it(e.code()) {
+                        return Err(e);
+                    }
+                    fail(walk, &a.choice, &e);
+                    if more {
+                        next = walk.another(app).await;
+                        more = next.is_some();
+                    }
+                }
+            },
+            _ = tokio::time::sleep_until(due.into()), if more && running.len() < 3 => {
+                next = walk.another(app).await;
+                more = next.is_some();
+            }
+            _ = tokio::time::sleep_until(end.into()) => {
+                let a = running.remove(old);
+                fail(walk, &a.choice, &late());
+            }
+        }
+    }
+}
+/// How much longer a silent model may go on beside the others.
+const PATIENT: Duration = Duration::from_secs(35);
 /// For services that do not tell when they have begun to think.
 const UNSEEN: Duration = Duration::from_secs(45);
 /// A model that has accepted the question gets this much more time for its first word.
@@ -540,7 +682,36 @@ struct Manner {
 
 /// Forwards deltas to the interface in small batches, so a fast model does not flood it.
 async fn round(app: &AppHandle, m: &mut Message, s: &mut dyn Session, cancel: &CancellationToken, t0: Instant, limit: Option<Duration>) -> Result<providers::Reply> {
-    let (tx, mut rx) = tokio::sync::mpsc::unbounded_channel();
+    let (tx, rx) = tokio::sync::mpsc::unbounded_channel();
+    let begun = std::sync::Arc::new(std::sync::atomic::AtomicBool::new(false));
+    pump(app, m, rx, providers::BEGUN.scope(begun.clone(), s.run(&tx)), cancel, t0, limit, begun).await?
+}
+/// The rest of a round that has begun in a race.
+async fn go_on(app: &AppHandle, m: &mut Message, mut a: Attempt, cancel: &CancellationToken, t0: Instant) -> Result<Finished> {
+    let (tx, rx) = tokio::sync::mpsc::unbounded_channel();
+    if let Some(d) = a.head.take() {
+        let _ = tx.send(d);
+    }
+    let run = async {
+        if let Some(f) = a.done.take() {
+            while let Ok(d) = a.rx.try_recv() { let _ = tx.send(d); }
+            return Ok(f);
+        }
+        loop {
+            tokio::select! {
+                biased;
+                Some(d) = a.rx.recv() => { let _ = tx.send(d); }
+                r = &mut a.task => {
+                    while let Ok(d) = a.rx.try_recv() { let _ = tx.send(d); }
+                    return r.map_err(|_| Error::provider("unavailable", "The service took too long to respond."));
+                }
+            }
+        }
+    };
+    pump(app, m, rx, run, cancel, t0, None, Default::default()).await?
+}
+#[allow(clippy::too_many_arguments)]
+async fn pump<T>(app: &AppHandle, m: &mut Message, mut rx: tokio::sync::mpsc::UnboundedReceiver<Delta>, run: impl std::future::Future<Output = T>, cancel: &CancellationToken, t0: Instant, limit: Option<Duration>, begun: std::sync::Arc<std::sync::atomic::AtomicBool>) -> Result<T> {
     let (mut text, mut think) = (String::new(), String::new());
     let mut tick = tokio::time::interval(Duration::from_millis(33));
     tick.set_missed_tick_behavior(tokio::time::MissedTickBehavior::Delay);
@@ -568,8 +739,6 @@ async fn round(app: &AppHandle, m: &mut Message, s: &mut dyn Session, cancel: &C
             }
         }
     };
-    let begun = std::sync::Arc::new(std::sync::atomic::AtomicBool::new(false));
-    let run = providers::BEGUN.scope(begun.clone(), s.run(&tx));
     let late = tokio::time::sleep(limit.unwrap_or_default());
     let mut silent = limit.is_some();
     tokio::pin!(run, late);
@@ -579,7 +748,7 @@ async fn round(app: &AppHandle, m: &mut Message, s: &mut dyn Session, cancel: &C
             _ = cancel.cancelled() => break Err(Error::Cancelled),
             Some(d) = rx.recv() => { silent = false; take(d, &mut text, &mut think) }
             _ = tick.tick() => flush(&mut text, &mut think),
-            r = &mut run => break r,
+            r = &mut run => break Ok(r),
             _ = &mut late, if silent => {
                 // The service has accepted the question, so the model is thinking.
                 if !begun.swap(false, std::sync::atomic::Ordering::Relaxed) {
@@ -596,25 +765,38 @@ async fn round(app: &AppHandle, m: &mut Message, s: &mut dyn Session, cancel: &C
     out
 }
 
-async fn converse(app: &AppHandle, m: &mut Message, provider: &str, model: &str, cancel: &CancellationToken, t0: Instant, how: Manner) -> Result<()> {
+async fn prepare(app: &AppHandle, st: &AppState, m: &Message, provider: &str, model: &str, helper: bool) -> Result<(Config, Box<dyn Session>, usize)> {
+    crate::local::ensure_running(app, provider).await?;
+    let (cfg, p) = connect(st, provider)?;
+    let (mut req, dropped) = build_request(st, &cfg, p.as_ref(), model, m.conversation_id, &m.tools).await?;
+    // Somebody has already waited for another model. On an ordinary computer long thinking can take minutes.
+    if helper && cfg.is_local() && req.effort == "default" {
+        req.effort = "low".into();
+    }
+    Ok((cfg, p.open(req)?, dropped))
+}
+async fn converse(app: &AppHandle, m: &mut Message, (provider, model): (&str, &str), cancel: &CancellationToken, t0: Instant, how: Manner, mut begun: Option<Attempt>) -> Result<()> {
     let st = app.state::<AppState>();
-    let prep = async {
-        crate::local::ensure_running(app, provider).await?;
-        let (cfg, p) = connect(&st, provider)?;
-        let (mut req, dropped) = build_request(&st, &cfg, p.as_ref(), model, m.conversation_id, &m.tools).await?;
-        // Somebody has already waited for another model. On an ordinary computer long thinking can take minutes.
-        if how.helper && cfg.is_local() && req.effort == "default" {
-            req.effort = "low".into();
+    let (cfg, mut session, dropped) = match &begun {
+        Some(a) => (a.cfg.clone(), None, a.dropped),
+        None => {
+            let (c, s, d) = tokio::select! { r = prepare(app, &st, m, provider, model, how.helper) => r?, _ = cancel.cancelled() => return Err(Error::Cancelled) };
+            (c, Some(s), d)
         }
-        let tools = !req.tools.is_empty();
-        Ok::<_, Error>((cfg, p.open(req)?, dropped, tools))
     };
-    let (cfg, mut session, dropped, _) = tokio::select! { r = prep => r?, _ = cancel.cancelled() => return Err(Error::Cancelled) };
     if dropped > 0 {
         activity::info(app, "system", "info", "document", "Updated conversation context", format!("{dropped} older messages no longer fit the model's context."));
     }
     for n in 0..MAX_ROUNDS {
-        let r = round(app, m, session.as_mut(), cancel, t0, how.limit).await?;
+        let r = match (begun.take(), session.as_mut()) {
+            (Some(a), _) => {
+                let (s, r) = go_on(app, m, a, cancel, t0).await?;
+                session = Some(s);
+                r?
+            }
+            (None, Some(s)) => round(app, m, s.as_mut(), cancel, t0, how.limit).await?,
+            (None, None) => return Err(Error::Other("The conversation has no model.".into())),
+        };
         m.tokens_in = r.tokens_in.map(|v| v as i64).or(m.tokens_in);
         m.tokens_out = match (m.tokens_out, r.tokens_out) {
             (a, Some(b)) => Some(a.unwrap_or(0) + b as i64),
@@ -641,7 +823,9 @@ async fn converse(app: &AppHandle, m: &mut Message, provider: &str, model: &str,
             m.content += "\n\n";
             let _ = app.emit("chat", json!({"type":"delta","conversationId":m.conversation_id,"id":m.id,"text":"\n\n","reasoning":""}));
         }
-        session.push_results(results);
+        if let Some(s) = session.as_mut() {
+            s.push_results(results);
+        }
     }
     m.content += "\n\n*Stopped after several tool steps without a final answer.*";
     Ok(())

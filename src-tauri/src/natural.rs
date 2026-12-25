@@ -75,6 +75,8 @@ const PAGE: &str = r#"(async () => {
     speechSynthesis.speak(u)
   }
   for (let i = 0; i < 60; i++) { if (speechSynthesis.getVoices().some((v) => !v.localService)) break; await new Promise((r) => setTimeout(r, 100)) }
+  // The first use connects with the service. Done silently now, it does not delay the first real word.
+  const v = speechSynthesis.getVoices().find((v) => !v.localService && /Ava/.test(v.name)); if (v) { const u = new SpeechSynthesisUtterance('a'); u.voice = v; u.lang = v.lang; u.volume = 0; window.keep = u; speechSynthesis.speak(u) }
   return JSON.stringify(speechSynthesis.getVoices().filter((v) => !v.localService && !/undefined/.test(v.name)).map((v) => ({ name: v.name, lang: v.lang })))
 })()"#;
 

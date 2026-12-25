@@ -917,6 +917,7 @@ fn provider_save(app: AppHandle, mut config: providers::Config, key: Option<Stri
     st.speech_models.lock().unwrap_or_else(|p| p.into_inner()).clear();
     st.model_lists.lock().unwrap_or_else(|p| p.into_inner()).clear();
     switch::forget(&st);
+    speech::forget(&st);
     app.emit("changed", "models")?;
     Ok(config.id)
 }
@@ -1438,6 +1439,7 @@ fn build(app: &mut tauri::App) -> Result<()> {
             st.pending.lock().unwrap_or_else(|p| p.into_inner()).insert(window.into(), id.into());
         }
     }
+    speech::recall(&st);
     app.manage(st);
     app.manage(Stash::default());
 

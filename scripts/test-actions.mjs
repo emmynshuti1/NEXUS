@@ -22,12 +22,12 @@ const sse = (res, list) => { res.writeHead(200, { 'content-type': 'text/event-st
 const wav = (sec) => { const n = Math.round(sec * 16000), b = Buffer.alloc(44 + n * 2); b.write('RIFF', 0); b.writeUInt32LE(36 + n * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(16000, 24); b.writeUInt32LE(32000, 28); b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(n * 2, 40); return b }
 const seen = { tools: [], speech: [], asked: [] }
 // Models that fail in every way a real one does, and one that works. A name says what happens.
-const MODELS = { a: ['a-busy-flash', 'a-limited-flash', 'a-cut-flash', 'a-gone-flash'], b: ['b-good-flash', 'b-huge-pro'], key: ['key-flash'], broken: ['broken'] }
+const MODELS = { a: ['a-busy-flash', 'a-limited-flash', 'a-cut-flash', 'a-gone-flash'], b: ['b-good-flash', 'b-huge-pro'], key: ['key-flash'], broken: ['broken'], c: ['c-silent-flash'] }
 const fail = (res, code, message) => { res.writeHead(code, { 'content-type': 'application/json' }); res.end(JSON.stringify({ error: { message } })) }
 let down = false
 const server = createServer((req, res) => {
   let body = Buffer.alloc(0); req.on('data', (c) => { body = Buffer.concat([body, c]) }); req.on('end', () => {
-    const who = /^\/(a|b|key|broken)\//.exec(req.url)?.[1]
+    const who = /^\/(a|b|c|key|broken)\//.exec(req.url)?.[1]
     if (who === 'key') return fail(res, 401, 'Invalid API key')
     if (who && req.url.split('?')[0].endsWith('/models')) { res.writeHead(200, { 'content-type': 'application/json' }); return res.end(JSON.stringify({ data: MODELS[who].map((id) => ({ id })) })) }
     if (req.url.split('?')[0].endsWith('/models')) { res.writeHead(200, { 'content-type': 'application/json' }); return res.end(JSON.stringify({ data: [{ id: 'stand-in' }, { id: 'stand-in-tts' }, { id: 'stand-in-whisper' }] })) }
@@ -36,6 +36,7 @@ const server = createServer((req, res) => {
     if (!body.length) { res.writeHead(404); return res.end() }
     const q = JSON.parse(body), last = q.messages.at(-1); seen.asked.push(q.model)
     if (who && down || q.model === 'a-busy-flash' || q.model === 'broken') return fail(res, 503, 'The model is overloaded.')
+    if (q.model === 'c-silent-flash') { seen.hung = (seen.hung ?? 0) + 1; req.on('close', () => { seen.freed = (seen.freed ?? 0) + 1 }); res.on('close', () => { seen.freed = (seen.freed ?? 0) + 1 }); return }
     if (q.model === 'a-limited-flash') return fail(res, 429, 'Rate limit reached')
     if (q.model === 'a-gone-flash') return fail(res, 404, 'No such model')
     if (q.model === 'a-cut-flash') { res.writeHead(200, { 'content-type': 'text/event-stream' }); res.write(`data: ${JSON.stringify({ choices: [{ index: 0, delta: { content: 'HALF AN ANSWER' } }] })}\n\n`); return void setTimeout(() => res.destroy(), 300) }
@@ -121,6 +122,8 @@ if (part('switch') && !voiceOnly) {
     seen.asked.length = 0; const t0 = Date.now(); m = await reply('And again?', m.conversation); check('the next message goes straight to the model that works', m.model === 'b-good-flash' && seen.asked.join() === 'b-good-flash', [seen.asked, Date.now() - t0])
     const st = await call('ai_status', { provider: a, model: 'a-busy-flash' }); check('the state says who helps out', st.state === 'online' && st.standIn?.model === 'b-good-flash', st)
     await call('settings_set', { patch: { defaultModel: 'a-busy-flash' } }); seen.asked.length = 0; await reply('Choose it again', m.conversation); check('choosing the same model again asks it again', seen.asked[0] === 'a-busy-flash', seen.asked)
+    const c = await add('c', 'Silent service'); await call('settings_set', { patch: { defaultProvider: c, defaultModel: 'c-silent-flash' } }); seen.asked.length = 0; const s0 = Date.now(); m = await reply('Anybody there?'); const took = Date.now() - s0
+    check('nobody waits for a silent model: another one is asked beside it', m.status === 'ok' && m.content === 'Hello.' && seen.asked[0] === 'c-silent-flash' && took < 13_000, [took, seen.asked, m.model]); check('and the silent one is let go', seen.freed > 0, seen); console.log(`a silent model cost ${took} ms`); await call('provider_delete', { id: c, onlyKey: false }); await call('settings_set', { patch: { defaultProvider: a } })
     down = true; await call('settings_set', { patch: { defaultModel: 'a-limited-flash' } }); seen.asked.length = 0; m = await reply('Nobody online?')
     check('at last a model on this computer answers', m.status === 'ok' && m.content.length > 0 && !/^[ab]-/.test(m.model), m); console.log(`the local model that stepped in: ${m.model}, after ${m.latencyMs} ms`)
     down = false; const br = await call('provider_save', { config: { id: '', kind: 'compatible', name: 'Broken local', baseUrl: base.replace('/v1', '/broken/v1') }, key: null })

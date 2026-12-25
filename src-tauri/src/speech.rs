@@ -342,7 +342,12 @@ fn rests(st: &AppState, key: &str) -> bool {
 }
 /// All speaking models of this service have reached their limit.
 fn tired(st: &AppState, cfg: &Config) -> bool {
-    let Some(ids) = st.speech_models.lock().unwrap_or_else(|p| p.into_inner()).get(&cfg.id).cloned() else { return rests(st, &rest_key(cfg, "")) };
+    let Some(ids) = st.speech_models.lock().unwrap_or_else(|p| p.into_inner()).get(&cfg.id).cloned() else {
+        // Not asked yet in this session: only a memory of the last one can tell.
+        let g = st.speech_rest.lock().unwrap_or_else(|p| p.into_inner());
+        let mine: Vec<_> = g.iter().filter(|x| x.0.starts_with(&format!("{}/", cfg.id))).collect();
+        return mine.len() >= 3 && mine.iter().all(|x| *x.1 > std::time::Instant::now());
+    };
     rests(st, &rest_key(cfg, "")) || speaking_models(&cfg.kind, &ids).iter().all(|m| rests(st, &rest_key(cfg, m)))
 }
 fn let_rest(st: &AppState, key: String, e: &Error) {
@@ -353,7 +358,28 @@ fn let_rest(st: &AppState, key: String, e: &Error) {
         "unavailable" | "network" | "timeout" => 45,
         _ => return,
     };
-    st.speech_rest.lock().unwrap_or_else(|p| p.into_inner()).insert(key, std::time::Instant::now() + Duration::from_secs(secs));
+    st.speech_rest.lock().unwrap_or_else(|p| p.into_inner()).insert(key.clone(), std::time::Instant::now() + Duration::from_secs(secs));
+    // A limit of the day is still reached after a restart. Asking all models again would only delay the first word.
+    if secs >= 900 {
+        let mut all = stored_rests(st);
+        all.insert(key, crate::db::now() + secs as i64 * 1000);
+        let _ = serde_json::to_string(&all).map(|t| st.db.set_setting("voiceRests", &t));
+    }
+}
+fn stored_rests(st: &AppState) -> std::collections::HashMap<String, i64> {
+    let all: std::collections::HashMap<String, i64> = st.db.get_setting("voiceRests").ok().flatten().and_then(|t| serde_json::from_str(&t).ok()).unwrap_or_default();
+    let now = crate::db::now();
+    all.into_iter().filter(|x| x.1 > now).collect()
+}
+/// Called once at the start, and again when a key or an address has changed.
+pub fn recall(st: &AppState) {
+    let now = (crate::db::now(), std::time::Instant::now());
+    let v = stored_rests(st).into_iter().map(|(k, until)| (k, now.1 + Duration::from_millis((until - now.0).max(0) as u64))).collect();
+    *st.speech_rest.lock().unwrap_or_else(|p| p.into_inner()) = v;
+}
+pub fn forget(st: &AppState) {
+    let _ = st.db.set_setting("voiceRests", "{}");
+    st.speech_rest.lock().unwrap_or_else(|p| p.into_inner()).clear();
 }
 
 /// Lets the voice of a connected service read `text` and returns a WAV file.

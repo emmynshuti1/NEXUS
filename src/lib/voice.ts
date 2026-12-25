@@ -2,78 +2,30 @@ import { useCallback, useEffect } from 'react'
 import { create } from 'zustand'
 import { useApp } from '../store/app'
 import { t } from './i18n'
-import { call, on, sendAudio, speechAudio, toError } from './ipc'
+import { askedHere, call, on, speechAudio, toError } from './ipc'
+import { openMic, words, type Kind, type Mic } from './mic'
 import { cue } from './sound'
-import type { SpeechOptions, VoiceStatus } from './types'
-import { askedHere } from './ipc'
+import type { SpeechOptions, VoicePack, VoiceStatus } from './types'
 import type { ChatEvent } from '../store/app'
 
-type Phase = 'idle' | 'listening' | 'working'
+/** Opening is not listening: nothing on the screen claims that NEXUS hears before it really does. */
+type Phase = 'idle' | 'opening' | 'listening' | 'working'
 /** What a spoken conversation is doing. Off means there is none. */
 export type Talk = 'off' | 'listening' | 'thinking' | 'speaking'
 /** The reply that is written while it is spoken: up to where it is shown, and whether the first sound is still awaited. */
 export interface Lead { id: number; shown: number; waiting: boolean }
-interface VoiceState { state: Phase; level: number; missing: boolean; hands: boolean; speaking: boolean; talk: Talk; heard: string; /** Replies up to this message belong to earlier questions. */ since: number; lead: Lead | null }
-const store = create<VoiceState>(() => ({ state: 'idle', level: 0, missing: false, hands: false, speaking: false, talk: 'off', heard: '', since: 0, lead: null }))
+/** Who has the one microphone of the program. */
+export interface MicOwner { id: number; window: string; kind: Kind }
+interface VoiceState { state: Phase; level: number; /** Somebody is speaking right now. */ voice: boolean; missing: boolean; hands: boolean; mic: MicOwner | null; speaking: boolean; talk: Talk; heard: string; /** Replies up to this message belong to earlier questions. */ since: number; lead: Lead | null }
+const store = create<VoiceState>(() => ({ state: 'idle', level: 0, voice: false, missing: false, hands: false, mic: null, speaking: false, talk: 'off', heard: '', since: 0, lead: null }))
 export const useVoiceState = store
-
-export const RATE = 16000
-
-export function resample(input: Float32Array, from: number): Int16Array {
-  const n = Math.floor((input.length * RATE) / from)
-  const out = new Int16Array(n)
-  const k = from / RATE
-  for (let i = 0; i < n; i++) {
-    // Averaging the covered samples is enough of a low-pass filter for speech.
-    const a = Math.floor(i * k), b = Math.min(input.length, Math.max(a + 1, Math.floor((i + 1) * k)))
-    let s = 0
-    for (let j = a; j < b; j++) s += input[j]
-    out[i] = Math.max(-1, Math.min(1, s / (b - a))) * 32767
-  }
-  return out
-}
+/** Which window this is. */
+export const HERE = (typeof location === 'undefined' ? null : new URLSearchParams(location.search).get('view')) ?? 'main'
 
 /** Recognises the wake word at the start of a phrase and returns the rest, or null. */
 export function wake(text: string): string | null {
   const m = /^\W*(?:hey|ok|okay|hello|hi|salut|dis)?\W*(?:nexus|next us|nexxus|lexus)\b[\s,.!?:]*(.*)$/is.exec(text)
   return m ? m[1].trim() : null
-}
-
-/** Loud enough to be speech. The threshold follows the noise of the room, so a fan does not count as talking. */
-export function detector() {
-  let floor = 0.006
-  return (level: number) => {
-    floor = level < floor ? floor * 0.9 + level * 0.1 : Math.min(0.03, floor * 1.0006)
-    return level > Math.max(0.013, floor * 2.6)
-  }
-}
-
-interface Mic { stream: MediaStream; ctx: AudioContext; chunks: Float32Array[]; timer: number; close(): void }
-let mic: Mic | null = null
-
-async function open(onChunk: (c: Float32Array, level: number) => void): Promise<Mic> {
-  const { micId } = useApp.getState().settings
-  const stream = await navigator.mediaDevices.getUserMedia({ audio: { deviceId: micId ? { ideal: micId } : undefined, echoCancellation: true, noiseSuppression: true, autoGainControl: true, channelCount: 1 } })
-  const ctx = new AudioContext()
-  await ctx.audioWorklet.addModule('/tap.js')
-  const src = ctx.createMediaStreamSource(stream)
-  const tap = new AudioWorkletNode(ctx, 'tap')
-  const chunks: Float32Array[] = []
-  tap.port.onmessage = (e: MessageEvent<Float32Array>) => {
-    let s = 0
-    for (const v of e.data) s += v * v
-    chunks.push(e.data)
-    onChunk(e.data, Math.sqrt(s / e.data.length))
-  }
-  src.connect(tap)
-  return { stream, ctx, chunks, timer: 0, close() { tap.port.onmessage = null; stream.getTracks().forEach((x) => x.stop()); void ctx.close() } }
-}
-
-const join = (c: Float32Array[]) => {
-  const out = new Float32Array(c.reduce((n, x) => n + x.length, 0))
-  let o = 0
-  for (const x of c) { out.set(x, o); o += x.length }
-  return out
 }
 
 function micError(e: unknown) {
@@ -94,103 +46,123 @@ async function canHear(): Promise<boolean> {
   return (await call<VoiceStatus>('voice_status')).ready
 }
 
-async function begin(): Promise<boolean> {
-  if (store.getState().state !== 'idle') return false
-  stopSpeaking()
+// ---------- listening: one phrase at a time ----------
+/** Every start and every stop of listening counts one further. Whoever still carries an older number has nothing to say. */
+let gen = 0
+let mic: Mic | null = null
+/** Ends the phrase now, as if a pause had followed. */
+let finish: (() => void) | null = null
+type Why = 'words' | 'silence' | 'user' | 'error'
+
+/** Closes the microphone of this window and throws away what it heard. Works in every moment, also while it still opens. */
+function drop() {
+  gen++
+  const m = mic
+  mic = null
+  finish = null
+  void m?.close()
+  if (store.getState().state !== 'idle') store.setState({ state: 'idle', level: 0, voice: false })
+}
+
+/** Waits for one phrase. `limit` is how long nobody may speak, in milliseconds. */
+function phrase(kind: Kind, limit: number, first: boolean, still: () => boolean): Promise<number | Why> {
+  return new Promise((ok) => {
+    let last = 0
+    openMic(kind, {
+      ready: () => { store.setState({ state: 'listening', level: 0, voice: false }); if (first) cue('listen') },
+      sound: (h) => {
+        if (!still()) return
+        const now = performance.now()
+        if (now - last > 90 || h.speaking !== store.getState().voice) { last = now; store.setState({ level: Math.min(1, h.level * 9), voice: h.speaking }) }
+        if (limit && !h.speaking && h.idle > limit) { ok('silence'); void mic?.close() }
+      },
+      part: ok,
+      over: () => ok('user'),
+    }, still).then((m) => {
+      if (!m) return ok('user')
+      mic = m
+      finish = () => { finish = null; const end = m.close(true); void end.then((n) => ok(n ?? 'user')) }
+    }, (e) => { if (still()) micError(e); ok('error') })
+  })
+}
+/** Listens until somebody has said something. Null when somebody else took over or the user closed the microphone. */
+async function hear(kind: Kind, limit: number): Promise<{ text: string; why: Why } | null> {
+  drop()
   stopHandsFree()
-  // Taken at once, so that a second press while the microphone opens does not open it twice.
-  store.setState({ state: 'listening', level: 0 })
-  const s = useApp.getState().settings
+  stopSpeaking()
+  const mine = gen, still = () => mine === gen, talking = kind === 'talk'
+  store.setState({ state: 'opening', level: 0, voice: false })
+  const end = (r: { text: string; why: Why }) => { if (!still()) return null; mic = null; finish = null; store.setState({ state: 'idle', level: 0, voice: false }); return r }
   try {
     if (!(await canHear())) {
-      ending.by = 'error'
-      store.setState({ state: 'idle', missing: true, talk: 'off' })
+      if (!still()) return null
+      store.setState({ missing: true })
       useApp.getState().toast(t('Speech recognition needs an online provider with a key, or a one-time offline download. Open Settings, Voice.'))
-      return false
+      return end({ text: '', why: 'error' })
     }
-    let quiet = 0, heard = false, last = 0, total = 0
-    const loud = detector()
-    const talking = () => store.getState().talk !== 'off'
-    const m = await open((c, level) => {
-      const now = performance.now(), sec = c.length / m.ctx.sampleRate
-      total += sec
-      if (now - last > 60) { last = now; store.setState({ level: Math.min(1, level * 9) }) }
-      if (loud(level)) { heard = true; quiet = 0 } else quiet += sec
-      // In toggle mode a pause after speech ends the recording. A conversation also ends by itself when nobody speaks.
-      if (heard && quiet > (talking() ? 1.3 : 1.6) && (talking() || s.voiceMode === 'toggle')) void end()
-      if (!heard && total > 25 && talking()) stopTalk('silence')
-    })
-    if (store.getState().state !== 'listening') { m.close(); return false }
-    mic = m
-    m.timer = window.setTimeout(() => void end(), 120_000)
-    cue('listen')
-    return true
+    // A cough or a door is not an answer. After a few of them the microphone is closed all the same.
+    for (let noises = 0; noises < 4; noises++) {
+      if (!still()) return null
+      const got = await phrase(kind, limit, !noises, still)
+      if (!still()) return null
+      mic = null
+      finish = null
+      if (typeof got !== 'number') return end({ text: '', why: got })
+      store.setState({ state: 'working', level: 0, voice: false, ...(talking ? { talk: 'thinking' as const } : {}) })
+      const text = await words(got)
+      if (!still()) return null
+      if (text) return end({ text, why: 'words' })
+      if (kind === 'hold') break
+      store.setState({ state: 'opening', ...(talking ? { talk: 'listening' as const } : {}) })
+    }
+    return end({ text: '', why: 'silence' })
   } catch (e) {
-    ending.by = 'error'
-    store.setState({ state: 'idle', level: 0, talk: 'off' })
-    micError(e)
-    return false
+    if (still()) useApp.getState().toast(toError(e).message, 'error')
+    return end({ text: '', why: 'error' })
   }
 }
 
-async function end() {
-  const m = mic
-  mic = null
-  if (!m) return store.setState({ state: 'idle', level: 0 })
-  clearTimeout(m.timer)
-  m.close()
-  store.setState({ state: 'working', level: 0 })
-  const talking = store.getState().talk !== 'off'
-  // What was said last time is gone at once. The new words follow as soon as they are recognised.
-  if (talking) store.setState({ talk: 'thinking', heard: '', since: newest() })
-  let text = ''
-  try {
-    text = await sendAudio(resample(join(m.chunks), m.ctx.sampleRate))
-  } catch (e) {
-    const err = toError(e)
-    if (!(talking && err.code === 'invalid')) { useApp.getState().toast(err.message, 'error'); ending.by = 'error'; store.setState({ talk: 'off' }) }
-  } finally {
-    store.setState({ state: 'idle' })
-  }
-  if (talking) {
-    if (store.getState().talk === 'off') return
-    // Noise without words: keep listening.
-    if (!text) return void listenAgain()
-    store.setState({ heard: text })
-    if (!(await useApp.getState().send(text))) stopTalk('error')
-    return
-  }
-  if (text) {
+/** Spoken words for the message field. */
+async function note(hold = false) {
+  const h = await hear(hold ? 'hold' : 'note', hold ? 0 : 12_000)
+  if (!h) return
+  if (h.text) {
     const { draft, set, settings, send, go, screen } = useApp.getState()
-    const all = draft ? `${draft.trimEnd()} ${text}` : text
+    const all = draft ? `${draft.trimEnd()} ${h.text}` : h.text
     set({ draft: all })
-    if (settings.autoSend) { if ((await send(all)) && screen !== 'assistant' && !document.querySelector('.quick-win')) go('assistant') } else document.getElementById('composer')?.focus()
-  }
+    if (settings.autoSend) { if ((await send(all)) && screen !== 'assistant' && HERE === 'main') go('assistant') } else document.getElementById('composer')?.focus()
+  } else if (h.why === 'silence') useApp.getState().toast(t('Nobody spoke, so the microphone is closed again.'))
   void syncHandsFree()
 }
-/** Throws the recording away. */
-function drop() {
-  const m = mic
-  mic = null
-  if (m) { clearTimeout(m.timer); m.close() }
-  if (store.getState().state === 'listening') store.setState({ state: 'idle', level: 0 })
+/** The button was pressed a second time, or let go. */
+function endNote() {
+  if (finish) finish()
+  else if (store.getState().state === 'opening') { drop(); void syncHandsFree() }
 }
+
+/** Settings: shows whether this microphone hears the user, and which words arrive. */
+export async function tryMic(): Promise<{ text: string; why: Why } | null> { const r = await hear('note', 10_000); void syncHandsFree(); return r }
+export const endTry = endNote
 
 const newest = () => useApp.getState().messages.reduce((n, m) => Math.max(n, m.id), 0)
 
 // ---------- spoken conversation: listen, think, answer aloud, listen again ----------
 async function listenAgain() {
   store.setState({ talk: 'listening', heard: '', since: newest() })
-  if (!(await begin()) && store.getState().state === 'idle') store.setState({ talk: 'off' })
+  const h = await hear('talk', 15_000)
+  if (!h || store.getState().talk === 'off') return
+  if (!h.text) return stopTalk(h.why === 'words' ? 'silence' : h.why === 'user' ? 'pause' : h.why)
+  // What was said last time is gone at once. The answer that follows belongs to these words.
+  store.setState({ talk: 'thinking', heard: h.text, since: newest() })
+  if (!(await useApp.getState().send(h.text, true)) && store.getState().talk === 'thinking') stopTalk('error')
 }
 export function startTalk() {
   if (store.getState().talk !== 'off') return stopTalk()
-  drop()
   warmVoice()
   void listenAgain()
 }
-/** How the last spoken conversation ended. The small window closes itself after `user` and stays for a message after `error`. */
-export const ending: { by: 'user' | 'silence' | 'error' } = { by: 'user' }
+/** How the last spoken conversation ended. The small window closes itself after `user` and stays after `pause` and `error`. */
+export const ending: { by: 'user' | 'pause' | 'silence' | 'error' } = { by: 'user' }
 export function stopTalk(by: typeof ending.by = 'user') {
   if (store.getState().talk === 'off') return
   ending.by = by
@@ -205,106 +177,101 @@ export async function typeTalk(text: string) {
   drop()
   stopSpeaking()
   store.setState({ talk: 'thinking', heard: text, since: newest() })
-  if (!(await useApp.getState().send(text))) stopTalk('error')
+  if (!(await useApp.getState().send(text, true)) && store.getState().talk === 'thinking') stopTalk('error')
 }
-/** Interrupts the answer and listens at once, or sends what was said. While the microphone still opens there is nothing to send. */
+/** The round button: interrupts the answer and listens, sends what was said, or closes the microphone when nobody speaks. */
 export function interruptTalk() {
-  const { talk } = store.getState()
-  if (talk === 'speaking') { stopSpeaking(); void listenAgain() } else if (talk === 'listening' && mic) void end()
+  const { talk, voice } = store.getState()
+  if (talk === 'speaking') { stopSpeaking(); void listenAgain() } else if (talk === 'listening') { if (voice && finish) finish(); else stopTalk('pause') }
 }
+
 // ---------- dictating into another program: the microphone stays open, and every pause sends a sentence ----------
-let dictation: { stop: () => void } | null = null
+let dictation: { stop: (why: 'user' | 'silence' | 'error') => void; cancel: () => void } | null = null
 export const dictating = () => !!dictation
 /** `put` receives the recognised words one part after the other. `end` tells why it is over. */
 export async function dictate(put: (text: string) => Promise<void>, end: (why: 'user' | 'silence' | 'error') => void) {
-  // The last recording may still be on its way.
-  for (let i = 0; i < 40 && store.getState().state !== 'idle'; i++) await pause(100)
-  if (dictation || store.getState().state !== 'idle') return
-  stopSpeaking()
+  if (dictation) return
+  drop()
   stopHandsFree()
-  store.setState({ state: 'listening', level: 0 })
-  let quiet = 0, heard = false, idle = 0, last = 0, over = false, line = Promise.resolve()
-  const loud = detector()
-  const send = (m: Mic) => {
-    const audio = join(m.chunks)
-    m.chunks.length = 0
-    const spoke = heard
-    heard = false
-    quiet = 0
-    if (!spoke || audio.length < m.ctx.sampleRate * 0.4) return
-    // Recognised at the same time, written in the order in which it was said.
-    const text = sendAudio(resample(audio, m.ctx.sampleRate)).catch((e) => { const err = toError(e); if (err.code !== 'invalid') useApp.getState().toast(err.message, 'error'); return '' })
-    line = line.then(async () => { const x = await text; if (x) await put(x) }).catch((e) => useApp.getState().fail(e))
+  stopSpeaking()
+  const mine = gen, still = () => mine === gen
+  let over = false, unwanted = false, m: Mic | null = null, line = Promise.resolve(), last = 0
+  // Recognised at the same time, written in the order in which it was said.
+  const write = (n: number) => {
+    const text = words(n).catch((e) => { if (!unwanted) useApp.getState().toast(toError(e).message, 'error'); return '' })
+    line = line.then(async () => { const x = await text; if (x && !unwanted) await put(x) }).catch((e) => useApp.getState().fail(e))
   }
-  const stop = (why: 'user' | 'silence' | 'error') => {
+  const me = {
+    stop: (why: 'user' | 'silence' | 'error') => {
+      if (over) return
+      over = true
+      dictation = null
+      const rest = m ? m.close(true) : Promise.resolve(null)
+      if (still()) { drop(); store.setState({ state: 'working' }) }
+      const now = gen
+      cue('stop')
+      void rest.then((n) => { if (n != null) write(n); return line }).then(() => line).finally(() => { if (gen === now) store.setState({ state: 'idle' }); end(why); void syncHandsFree() })
+    },
+    // The window was closed: nothing more is written into the other program.
+    cancel: () => { unwanted = true; if (over) return; over = true; dictation = null; if (still()) drop(); else void m?.close(); void syncHandsFree() },
+  }
+  // From the first moment on it can be ended, also while the microphone still opens.
+  dictation = me
+  store.setState({ state: 'opening', level: 0, voice: false })
+  try {
+    if (!(await canHear())) { if (!over) useApp.getState().toast(t('Speech recognition needs an online provider with a key, or a one-time offline download. Open Settings, Voice.')); return me.stop('error') }
     if (over) return
-    over = true
-    dictation = null
-    if (mic) { send(mic); clearTimeout(mic.timer); mic.close(); mic = null }
-    store.setState({ state: 'working', level: 0 })
-    cue('stop')
-    void line.finally(() => { store.setState({ state: 'idle' }); end(why); void syncHandsFree() })
-  }
-  dictation = { stop: () => stop('user') }
-  try {
-    if (!(await canHear())) { useApp.getState().toast(t('Speech recognition needs an online provider with a key, or a one-time offline download. Open Settings, Voice.')); return stop('error') }
-    const m = await open((c, level) => {
-      const now = performance.now(), sec = c.length / m.ctx.sampleRate
-      if (now - last > 60) { last = now; store.setState({ level: Math.min(1, level * 9) }) }
-      if (loud(level)) { heard = true; quiet = 0; idle = 0 } else { quiet += sec; idle += sec }
-      if (heard && (quiet > 0.9 || m.chunks.length * 128 > m.ctx.sampleRate * 45)) send(m)
-      // Before the first word only a short lead-in is kept.
-      if (!heard) { const keep = Math.ceil((m.ctx.sampleRate * 0.5) / 128); if (m.chunks.length > keep) m.chunks.splice(0, m.chunks.length - keep) }
-      if (idle > 20) stop('silence')
-    })
-    if (over) return m.close()
-    mic = m
-    cue('listen')
+    m = await openMic('dictate', {
+      ready: () => { store.setState({ state: 'listening' }); cue('listen') },
+      sound: (h) => {
+        if (over) return
+        const now = performance.now()
+        if (now - last > 90 || h.speaking !== store.getState().voice) { last = now; store.setState({ level: Math.min(1, h.level * 9), voice: h.speaking }) }
+        if (!h.speaking && h.idle > 20_000) me.stop('silence')
+      },
+      part: write,
+      over: () => { if (!over) me.stop('user') },
+    }, () => still() && !over)
+    if (m) mic = over ? null : m
   } catch (e) {
-    micError(e)
-    stop('error')
+    if (!over) micError(e)
+    me.stop('error')
   }
 }
-export const endDictation = () => dictation?.stop()
+export const endDictation = () => dictation?.stop('user')
+export const cancelDictation = () => dictation?.cancel()
 
-// Hands-free: only while the setting is on, always with a visible indicator, always recognised on this computer.
-let ear: Mic | null = null
+// ---------- hands-free: only while the setting is on, always with a visible sign, always recognised on this computer ----------
+let ear: Mic | null = null, earGen = 0, earOpening = false
 export function stopHandsFree() {
-  ear?.close()
+  earGen++
+  earOpening = false
+  const e = ear
   ear = null
-  store.setState({ hands: false })
+  void e?.close()
+  if (store.getState().hands) store.setState({ hands: false })
 }
+/** Only the main window listens for the name. Two windows would hear it twice. */
 export async function syncHandsFree() {
-  const { settings: s, visible } = useApp.getState()
-  const want = s.voiceActivation && visible && store.getState().state === 'idle' && store.getState().talk === 'off'
-  if (!want) return stopHandsFree()
-  // The continuous microphone never uses an online engine, whatever is chosen for ordinary recordings.
-  if (ear || s.sttEngine !== 'local' || !(await call<VoiceStatus>('voice_status')).ready) return
-  let talking = false, quiet = 0, busy = false
-  const loud = detector()
+  const wanted = () => { const { settings: s, visible } = useApp.getState(), v = store.getState(); return HERE === 'main' && s.voiceActivation && s.sttEngine === 'local' && visible && v.state === 'idle' && v.talk === 'off' && (!v.mic || v.mic.kind === 'wake') }
+  if (!wanted()) { if (ear || earOpening) stopHandsFree(); return }
+  if (ear || earOpening) return
+  const mine = ++earGen, still = () => mine === earGen
+  earOpening = true
   try {
-    const m = await open((c, level) => {
-      if (busy || store.getState().speaking) { m.chunks.length = 0; return }
-      if (loud(level)) { talking = true; quiet = 0 } else quiet += c.length / m.ctx.sampleRate
-      // Silence is discarded continuously. At most half a second is kept as the lead-in of a phrase.
-      if (!talking) { const keep = Math.ceil((m.ctx.sampleRate * 0.5) / 128); if (m.chunks.length > keep) m.chunks.splice(0, m.chunks.length - keep); return }
-      if (quiet > 0.9 || m.chunks.length * 128 > m.ctx.sampleRate * 15) {
-        const audio = join(m.chunks)
-        m.chunks.length = 0
-        talking = false
-        if (audio.length < m.ctx.sampleRate * 0.9) return
-        busy = true
-        sendAudio(resample(audio, m.ctx.sampleRate))
-          .then((x) => { const cmd = wake(x); if (cmd) void useApp.getState().send(cmd); else if (cmd === '') void begin() })
-          .catch(() => {})
-          .finally(() => { busy = false })
-      }
-    })
-    if (ear) return m.close()
-    ear = m
-    store.setState({ hands: true })
+    // The continuous microphone never uses an online engine, whatever is chosen for ordinary recordings.
+    if (!(await call<VoiceStatus>('voice_status')).ready || !still() || !wanted()) return
+    const m = await openMic('wake', {
+      ready: () => store.setState({ hands: true }),
+      part: (n) => void words(n).then((x) => { if (!still()) return; const cmd = wake(x); if (cmd) void useApp.getState().send(cmd); else if (cmd === '') void note() }).catch(() => {}),
+      over: () => { if (still()) { ear = null; store.setState({ hands: false }) } },
+    }, still)
+    if (still()) ear = m
+    else void m?.close()
   } catch (e) {
-    micError(e)
+    if (still() && toError(e).code !== 'busy') micError(e)
+  } finally {
+    if (still()) earOpening = false
   }
 }
 
@@ -312,7 +279,7 @@ export async function syncHandsFree() {
 
 /** Markdown read aloud should sound like prose. */
 export function speakable(md: string): string {
-  return md.replace(/```[\s\S]*?```/g, ` ${t('Code is shown on screen.')} `).replace(/`([^`]*)`/g, '$1').replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/https?:\/\/\S+/g, ' ')
+  return md.replace(/^\[(?:Page|Slide|Sheet|File) [^\]\n]*\]$/gm, ' ').replace(/```[\s\S]*?```/g, ` ${t('Code is shown on screen.')} `).replace(/`([^`]*)`/g, '$1').replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/https?:\/\/\S+/g, ' ')
     .replace(/^\s*\|?[\s:|-]+\|?\s*$/gm, '').replace(/^\s*[#>|-]+\s*/gm, '').replace(/[*_~|]/g, ' ').replace(/\s+/g, ' ').trim()
 }
 /** The next part of a text to be spoken, cut where a sentence, a line or a code block ends. Null while the text that has
@@ -393,15 +360,27 @@ export function windowsVoice<V extends { voiceURI: string; lang: string }>(list:
   const can = (v: V) => { const l = v.lang.toLowerCase().split(/[-_]/)[0]; return l === lang || l === near[lang] }
   return list.find((x) => x.voiceURI === chosen && can(x)) ?? list.find(can)
 }
+/** Counts what is said in this window. Whoever carries an older number stays silent. */
 let turn = 0
+/** The permission of the core to speak. There is one voice in the whole program, whatever window it comes from. */
+let mouth = 0
 let player: HTMLAudioElement | null = null
 let release: (() => void) | null = null
-let natural = false
+async function claim(mine: number): Promise<boolean> {
+  const id = await call<number | null>('mouth_take').catch(() => null)
+  if (!id) return false
+  if (mine !== turn) { void call('mouth_done', { id }).catch(() => {}); return false }
+  mouth = id
+  return true
+}
 /** What has been told already, so that nobody hears the same remark after every sentence. */
 const told = new Set<string>()
 const once = (key: string, text: string, tone: 'info' | 'error' = 'info') => { if (told.has(key)) return; told.add(key); useApp.getState().toast(text, tone) }
 const pause = (ms: number) => new Promise<void>((ok) => setTimeout(ok, ms))
 const languageName = (l: string) => { try { return new Intl.DisplayNames([document.documentElement.lang || 'en'], { type: 'language' }).of(l) ?? l } catch { return l } }
+
+/** Voices that can be downloaded for this computer. `alone` means that no online voice speaks the language. */
+const voicePacks = () => call<VoicePack[]>('voice_packs').then((x) => x ?? []).catch((): VoicePack[] => [])
 
 /** Makes the online voice ready, so that its first word comes at once. */
 let warmed = 0
@@ -412,9 +391,9 @@ export function warmVoice() {
 }
 
 /** A text that may still be growing while it is spoken. */
-interface Source { raw: string; done: boolean; /** Called when more of the text has arrived. */ more: () => void }
+interface Source { raw: string; done: boolean; /** What an action wants to have said before the answer goes on. */ first: string[]; /** Called when more of the text has arrived. */ more: () => void }
 interface Hooks { start?: () => void; shown?: (to: number) => void }
-const source = (raw: string, done: boolean): Source => ({ raw, done, more: () => {} })
+const source = (raw: string, done: boolean): Source => ({ raw, done, first: [], more: () => {} })
 export interface Speaker { id: string; name: string }
 
 /** The language of the last question. An answer usually has the same one. */
@@ -424,20 +403,28 @@ function hintOf(): string {
 }
 /** Speaks a source part by part and resolves when the voice has finished or was stopped.
     The voices are tried in the order of the core: online voices first, the ones of Windows only when nothing else is left. */
-async function run(src: Source, mine: number, hooks: Hooks = {}, known?: string) {
-  const order = await call<Speaker[]>('speech_order').catch(() => [{ id: 'windows', name: 'Windows' }])
+async function run(src: Source, mine: number, hooks: Hooks = {}, known?: string, only?: string) {
+  const [all, packs] = await Promise.all([call<Speaker[]>('speech_order').catch(() => [{ id: 'windows', name: 'Windows' }]), voicePacks()])
   if (mine !== turn) return
+  const order = only ? [{ id: only, name: only }] : all
+  // While the user speaks to NEXUS in another window, the text is only shown.
+  if (!(await claim(mine))) return
+  /** What was said already. An answer that repeats what an action has just said is not read a second time. */
+  const said: string[] = []
+  const plain = (x: string) => x.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
   let who = 0, at = 0, started = false
   // Until the text itself is clear, the words of the user tell which language is meant.
   let tongue = known ?? hintOf()
-  const service = () => { const x = order[who]?.id; return x && x !== 'natural' && x !== 'windows' ? x : null }
-  interface Part { end: number; text: string; engine: string | null; wav: Promise<ArrayBuffer> | null }
+  const service = () => { const x = order[who]?.id; return x && x !== 'natural' && x !== 'windows' && x !== 'here' ? x : null }
+  interface Part { end: number; text: string; extra?: boolean; engine: string | null; wav: Promise<ArrayBuffer> | null }
   const next = async (from: number): Promise<Part | null> => {
     for (;;) {
       if (mine !== turn) return null
+      const extra = src.first.shift()
+      if (extra) return { end: from, text: extra, extra: true, engine: null, wav: null }
       const p = segment(src.raw, from, src.done)
       // Rules and empty rows have nothing to say. They are shown together with what follows.
-      if (p) { const engine = service(), wav = engine && p.text ? speechAudio(p.text, engine) : null; wav?.catch(() => {}); return { ...p, engine, wav } }
+      if (p) { const engine = service(), wav = engine && p.text ? speechAudio(p.text, engine, tongue) : null; wav?.catch(() => {}); return { ...p, engine, wav } }
       if (src.done) return null
       await new Promise<void>((ok) => { src.more = ok; setTimeout(ok, 500) })
     }
@@ -450,20 +437,27 @@ async function run(src: Source, mine: number, hooks: Hooks = {}, known?: string)
     let asked = false
     const ahead = () => { if (!asked) { asked = true; coming = next(p.end) } }
     const begin = () => { if (!started) { started = true; hooks.start?.() } }
-    const from = at, progress = (k: number) => hooks.shown?.(wordEnd(src.raw, from + (p.end - from) * k, p.end))
-    let spoken = !p.text
+    const from = at, progress = (k: number) => { if (!p.extra) hooks.shown?.(wordEnd(src.raw, from + (p.end - from) * k, p.end)) }
+    const key = plain(p.text)
+    let spoken = !p.text || (!p.extra && key.length > 12 && said.some((x) => x.includes(key)))
+    if (p.extra) said.push(key)
     if (p.text && !known) {
       const own = detectLanguage(p.text, tongue), whole = own.sure ? own : detectLanguage(src.raw.slice(0, 1500), tongue)
       tongue = whole.lang
     }
-    while (!spoken && who < order.length) {
-      const engine = order[who].id
+    // This part alone may need another voice, because not every voice knows its language.
+    for (let k = who; !spoken && k < order.length;) {
+      const { id: engine } = order[k]
       try {
-        if (engine === 'natural') await naturally(p.text, tongue, begin, progress)
+        // A language without an online voice of its own is read by the one that was downloaded for it.
+        const own = engine === 'natural' ? packs.find((x) => x.lang === tongue && x.alone) : undefined
+        if (own && !own.ready) once(`pack-${tongue}`, t('There is a voice made for {language}. You can download it in Settings, Voice.', { language: languageName(tongue) }))
+        if (engine === 'natural' && !own?.ready) await naturally(p.text, tongue, begin, progress)
         else if (engine === 'windows') await offline(p.text, tongue, mine, begin, progress)
         else {
+          const by = own?.ready ? 'here' : engine
           // A part that was asked for from an earlier voice is asked for again.
-          const wav = await Promise.race([p.engine === engine && p.wav ? p.wav : speechAudio(p.text, engine), pause(started ? 20_000 : 9_000).then(() => { throw { code: 'timeout', message: '' } })])
+          const wav = await Promise.race([p.engine === by && p.wav ? p.wav : speechAudio(p.text, by, tongue), pause(by === 'here' ? 60_000 : started ? 20_000 : 9_000).then(() => { throw { code: 'timeout', message: '' } })])
           if (mine !== turn) return
           if (!wav.byteLength) throw { code: 'empty', message: '' }
           ahead()
@@ -472,7 +466,11 @@ async function run(src: Source, mine: number, hooks: Hooks = {}, known?: string)
         spoken = true
       } catch (e) {
         if (mine !== turn) return
-        const limit = toError(e).code === 'rate_limited' || toError(e).code === 'billing', last = order[who], then = order[++who]
+        const { code } = toError(e), limit = code === 'rate_limited' || code === 'billing', last = order[k], then = order[++k]
+        // Another language is no reason to give up a voice for the rest of the answer.
+        if (code === 'voice_missing') continue
+        if (code === 'timeout' && last.id !== 'here') void call('speech_slow', { engine: last.id }).catch(() => {})
+        who = k
         if (then?.id === 'windows') once('windows', t('No online voice can be reached at the moment. A voice of Windows speaks until one is back.'))
         else if (limit && then) once(`limit-${last.id}`, t('The voice of {a} has reached the limit of your key for today. The voice of {b} speaks instead.', { a: last.name, b: then.name }))
       }
@@ -492,13 +490,28 @@ export function wordEnd(raw: string, at: number, max: number): number {
   return m ? i + m.index : max
 }
 
+/** The end of a text that nobody interrupted. */
+function finished(mine: number): boolean {
+  if (mine !== turn) return false
+  const id = mouth
+  mouth = 0
+  if (id) void call('mouth_done', { id }).catch(() => {})
+  store.setState({ speaking: false })
+  return true
+}
 /** Reads a finished text aloud. */
-export async function speak(text: string, lang?: string): Promise<void> {
+export async function speak(text: string, lang?: string, only?: string): Promise<void> {
   stopSpeaking()
   const mine = ++turn
   if (!speakable(text)) return
   store.setState({ speaking: true })
-  try { await run(source(text, true), mine, {}, lang) } finally { if (mine === turn) store.setState({ speaking: false }) }
+  try { await run(source(text, true), mine, {}, lang, only) } finally { finished(mine) }
+}
+/** What an action wants to have said. While an answer is read aloud it takes its turn there, so that there are never two voices. */
+export function sayAlso(text: string) {
+  if (!current) return void speak(text)
+  current.src.first.push(text)
+  current.src.more()
 }
 
 /** Reads a text aloud and reports how far the voice has come. */
@@ -507,7 +520,7 @@ export async function speakPart(text: string, shown: (at: number) => void): Prom
   const mine = ++turn
   if (!speakable(text)) return
   store.setState({ speaking: true })
-  try { await run(source(text, true), mine, { start: () => shown(0), shown: (to) => { if (mine === turn) shown(to) } }) } finally { if (mine === turn) store.setState({ speaking: false }) }
+  try { await run(source(text, true), mine, { start: () => shown(0), shown: (to) => { if (mine === turn) shown(to) } }) } finally { finished(mine) }
 }
 
 // ---------- replies: the voice leads, the text is written along with it ----------
@@ -524,19 +537,23 @@ async function follow(id: number, src: Source) {
       shown: (to) => { const { lead } = store.getState(); if (lead?.id === id && to > lead.shown) store.setState({ lead: { ...lead, shown: to } }) },
     })
   } finally {
-    if (mine === turn) {
+    if (finished(mine)) {
       current = null
-      store.setState({ speaking: false, lead: null })
+      store.setState({ lead: null })
       if (store.getState().talk === 'speaking' || store.getState().talk === 'thinking') void listenAgain()
     }
   }
 }
 /** Follows the messages of the core. Only the window in which the question was asked speaks the answer. */
+let own = 0
 export function onChat(e: ChatEvent) {
   const { settings } = useApp.getState(), talking = store.getState().talk !== 'off'
+  // The tone for a finished reply belongs to the window in which the question was asked, and never sounds into a voice.
+  if (e.type === 'done' && e.message.id === own && e.message.status === 'ok' && !talking && !settings.speakReplies && !store.getState().speaking) cue('reply')
   if (e.type === 'start') {
     const mine = askedHere()
     if (!mine) return
+    own = e.assistant.id
     if (talking || settings.speakReplies) warmVoice()
     if (e.assistant.status === 'streaming') { if (talking || settings.speakReplies) void follow(e.assistant.id, source('', false)) }
     // Answers that need no model, such as the system status, arrive complete.
@@ -572,14 +589,15 @@ function play(wav: ArrayBuffer, rate: number, begin: () => void, progress: (k: n
   })
 }
 /** One of the natural online voices. The core reports each word, so the text can be written along exactly. */
+let parts = 0
 function naturally(text: string, lang: string, begin: () => void, progress: (k: number) => void): Promise<void> {
   return new Promise((ok, bad) => {
-    natural = true
-    const off = on<{ k: string; i: number; n: number }>('voice', (x) => { if (x.k === 'start') begin(); if (x.k === 'at') { begin(); progress(Math.min(1, (x.i + (x.n || 6)) / text.length)) } })
-    const done = (f: () => void) => () => { off(); natural = false; if (release === stop) release = null; f() }
+    const part = ++parts
+    const off = on<{ part: number; k: string; i: number; n: number }>('voice', (x) => { if (x.part !== part) return; if (x.k === 'start') begin(); if (x.k === 'at') { begin(); progress(Math.min(1, (x.i + (x.n || 6)) / text.length)) } })
+    const done = (f: () => void) => () => { off(); if (release === stop) release = null; f() }
     const stop = done(ok)
     release = stop
-    call('natural_say', { text, lang }).then(done(ok), (e) => done(() => bad(e))())
+    call('natural_say', { turn: mouth, part, text, lang }).then(done(ok), (e) => done(() => bad(e))())
   })
 }
 function offline(text: string, lang: string, mine: number, begin: () => void, progress: (k: number) => void): Promise<void> {
@@ -613,7 +631,9 @@ function offline(text: string, lang: string, mine: number, begin: () => void, pr
 }
 export function stopSpeaking() {
   turn++
-  if (natural) void call('natural_hush').catch(() => {})
+  const id = mouth
+  mouth = 0
+  if (id) void call('mouth_done', { id }).catch(() => {})
   if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel()
   player?.pause()
   release?.()
@@ -627,13 +647,12 @@ export function stopSpeaking() {
 
 export function useVoice() {
   const s = store()
-  const start = useCallback(() => void begin(), [])
-  const stop = useCallback(() => void end(), [])
-  return { ...s, start, stop, toggle: toggleVoice, dismiss: () => store.setState({ missing: false }) }
+  const start = useCallback(() => void note(true), [])
+  return { ...s, start, stop: endNote, toggle: toggleVoice, dismiss: () => store.setState({ missing: false }) }
 }
-export const toggleVoice = () => (store.getState().talk !== 'off' ? stopTalk() : store.getState().state === 'listening' ? void end() : void begin())
+export const toggleVoice = () => { const { talk, state } = store.getState(); if (talk !== 'off') stopTalk(); else if (state === 'listening' || state === 'opening') endNote(); else if (state === 'idle') void note() }
 
-/** Mounted once: reads replies aloud when asked to and keeps hands-free listening in step with the settings. */
+/** Mounted once in each window: reads replies aloud when asked to, and follows what the core says about microphone and voice. */
 export function useVoiceServices() {
   const active = useApp((s) => s.settings.voiceActivation)
   const visible = useApp((s) => s.visible)
@@ -644,10 +663,21 @@ export function useVoiceServices() {
   useEffect(() => {
     const h = (e: Event) => onChat((e as CustomEvent<ChatEvent>).detail)
     window.addEventListener('nexus-chat', h)
-    // Both windows hear this request. The one in front answers it.
-    const off = on<string>('speak', (text) => { if (document.visibilityState === 'visible' && (document.hasFocus() || !document.querySelector('.quick-win'))) void speak(text) })
-    // Esc pressed twice anywhere, or a conversation that begins in the small window.
-    const halt = on('halt', () => { stopTalk(); stopSpeaking() }), elsewhere = on('talk-elsewhere', () => stopTalk())
-    return () => { window.removeEventListener('nexus-chat', h); off(); halt(); elsewhere() }
+    const offs = [
+      // The core has chosen this window.
+      on<string>('speak', sayAlso),
+      // Another window has begun to speak.
+      on<number>('mouth', (id) => { if (mouth && id !== mouth) stopSpeaking() }),
+      on<MicOwner | null>('mic', (mic) => {
+        store.setState({ mic })
+        if (mic && mic.kind !== 'wake' && mic.window !== HERE) { stopTalk(); cancelDictation(); if (store.getState().state !== 'idle') drop(); stopHandsFree() }
+        if (!mic) void syncHandsFree()
+      }),
+      // This window was hidden or closed. Nothing of it goes on in secret.
+      on('left', () => { stopTalk(); cancelDictation(); if (store.getState().state !== 'idle') drop(); if (HERE !== 'main') stopSpeaking() }),
+      // Esc pressed twice anywhere.
+      on('halt', () => { stopTalk(); cancelDictation(); if (store.getState().state !== 'idle') drop(); stopSpeaking() }),
+    ]
+    return () => { window.removeEventListener('nexus-chat', h); offs.forEach((f) => f()) }
   }, [])
 }

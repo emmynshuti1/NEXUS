@@ -13,8 +13,10 @@ const open = (m: Modal) => () => app().open(m)
 const lastReply = (): Message | undefined => app().messages.findLast((m) => m.role === 'assistant' && m.content)
 
 export const focusComposer = () => setTimeout(() => document.getElementById('composer')?.focus(), 50)
-export function newChat(secret = false) {
-  void app().select(null).then(() => app().set({ secret }))
+export function newChat(secret = false, folder = '') {
+  void app().select(null).catch(app().fail)
+  // At once, not when the state of the model is known: a quick first message must be private as well.
+  app().set({ secret, folder })
   app().go('assistant')
   focusComposer()
   if (secret) app().toast(t('Private conversation. It is deleted when NEXUS closes.'))

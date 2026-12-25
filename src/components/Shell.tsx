@@ -158,8 +158,10 @@ export function Sidebar({ peek }: { peek: Peek }) {
     return [...m].sort(([a], [b]) => (a === '' ? -1 : b === '' ? 1 : a.localeCompare(b)))
   }, [conversations])
   const fresh = () => newChat()
+  const [folded, setFolded] = useState<string[]>(() => { try { return JSON.parse(localStorage.getItem('nexus-folders') ?? '[]') as string[] } catch { return [] } })
+  const fold = (f: string) => { const next = folded.includes(f) ? folded.filter((x) => x !== f) : [...folded, f]; setFolded(next); localStorage.setItem('nexus-folders', JSON.stringify(next)) }
   return (
-    <aside className="side panel f-dash" aria-label={t('Navigation')} onPointerEnter={(e) => { if (e.pointerType === 'mouse') peek.enter() }} onPointerLeave={(e) => { if (e.pointerType === 'mouse') peek.leave() }} onPointerDown={hold.move}>
+    <aside className="side panel f-dash" aria-label={t('Navigation')} onPointerEnter={(e) => { if (e.pointerType === 'mouse') peek.enter() }} onPointerLeave={(e) => { if (e.pointerType === 'mouse') peek.leave() }} onPointerDown={hold.move} onPointerMove={hold.look}>
       <span className="side-grip" aria-hidden="true" title={t('Drag to move the sidebar')} />
       <span className="side-size" aria-hidden="true" title={t('Drag to change the size')} onPointerDown={hold.width} />
       {hold.view && createPortal(hold.view, document.body)}
@@ -178,8 +180,8 @@ export function Sidebar({ peek }: { peek: Peek }) {
       <div className="conv-list">
         {groups.map(([folder, list]) => (
           <div key={folder} role="group" aria-label={folder || t('Conversations')}>
-            {folder && <div className="conv-folder"><Icon name="folder" size={12} />{folder}</div>}
-            {list.map((c) => (
+            {folder && <div className="conv-folder"><button type="button" className="conv-fold" aria-expanded={!folded.includes(folder)} title={folder} onClick={() => fold(folder)}><Icon name={folded.includes(folder) ? 'chevronRight' : 'folder'} size={12} /><span>{folder}</span>{folded.includes(folder) && <small>{list.length}</small>}</button><IconButton icon="edit" size={12} label={t('Name and instructions of “{name}”', { name: folder })} tip={t('What NEXUS should know in all conversations of this folder.')} onClick={() => open({ kind: 'folder', name: folder })} /><IconButton icon="plus" size={13} label={t('New conversation in “{name}”', { name: folder })} onClick={() => newChat(false, folder)} /></div>}
+            {(folded.includes(folder) && folder ? list.filter((c) => c.id === active) : list).map((c) => (
               <div key={c.id} className={cx('conv', c.id === active && 'on')}>
                 <button type="button" className="conv-main" aria-current={c.id === active || undefined} title={c.title} onClick={() => { void select(c.id); if (screen !== 'assistant') go('assistant') }}>
                   <span className="conv-ic">{busy.has(c.id) ? <span className="spinner" /> : <Icon name={c.temporary ? 'incognito' : c.pinned ? 'pin' : 'chat'} size={20} />}</span>

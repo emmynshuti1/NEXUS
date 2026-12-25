@@ -13,7 +13,7 @@ Conversations, tasks, reminders, notes, workflows, settings, activity and perfor
 | At start and every six hours, if update checks are on, or when you check | `api.github.com` | A plain request for the list of releases |
 | When an update is downloaded | `github.com` | Nothing about you |
 | When you install a model or Ollama | `registry.ollama.ai`, `github.com` | The name of the model |
-| When you install offline speech recognition | `github.com`, `huggingface.co` | Nothing about you |
+| When you install offline speech recognition or a voice for this computer | `github.com`, `huggingface.co` | Nothing about you |
 | When a conversation uses an online provider **you added** | That provider | The conversation, attached files, results of actions, your remembered facts, instructions and name |
 | When the chosen online model cannot answer and another one steps in | Another service **you added**, or none if a local model helps | The same as above |
 | When speech recognition uses an online provider | That provider | The recording. For an audio or video file you attach, its sound |
@@ -41,7 +41,9 @@ Export everything as JSON, back up and restore, delete any category permanently,
 
 ## Voice
 
-**Reading aloud** uses the natural online voices of Microsoft whenever there is an internet connection, also when the model runs on your computer. To keep these texts on your computer, choose *Windows (offline)* under *Settings, Voice*, or turn on local-only mode. NEXUS uses an invisible window of Microsoft Edge with a folder of its own for this, so your browser, its history and your account are not involved.
+**Reading aloud** uses the natural online voices of Microsoft whenever there is an internet connection, also when the model runs on your computer. To keep these texts on your computer, choose *Natural voices on this computer* or *Windows (offline)* under *Settings, Voice*, or turn on local-only mode. NEXUS uses an invisible window of Microsoft Edge with a folder of its own for this, so your browser, its history and your account are not involved.
+
+**The microphone** is open only while a window of NEXUS shows it, and closes together with that window. What counts as speech is decided on your computer. Sound without a voice is thrown away and sent to nobody.
 
 **Listening** stays on this computer while your model is a local one, unless you choose an online engine yourself. NEXUS asks Google and OpenAI not to store speech requests. With a free Gemini key, Google's terms still allow it to use the content to improve its products.
 

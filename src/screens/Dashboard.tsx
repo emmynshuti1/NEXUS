@@ -9,7 +9,7 @@ import { Icon } from '../components/Icon'
 import { HealthCard, NotesCard, RemindersCard, useRows } from '../components/Cards'
 import { Button, CardMenu, cx, Empty, IconButton, Panel, Select, Tile, useSize } from '../components/ui'
 import { CARDS, useCards } from '../lib/cards'
-import { DEFAULT_ROWS, useArranged, wrap } from '../lib/layout'
+import { DEFAULT_ROWS, heights, useArranged, widths, wrap } from '../lib/layout'
 import { useFit } from '../lib/fit'
 import { hm, pct, rate, startOfDay, when } from '../lib/format'
 import { QUICK } from '../lib/commands'
@@ -198,11 +198,11 @@ export function midRow(w: number, gauges: number, text: number, wanted: boolean)
 
 export function Dashboard() {
   const { snap, recent, open } = useApp()
-  const [row, { w }] = useSize<HTMLDivElement>()
+  const [row, { w, h: room }] = useSize<HTMLDivElement>()
   const { grow, text: letters } = useFit(), icons = useApp((s) => s.settings.iconScale ?? 1), text = Math.max(letters, 1 + (icons - 1) * 0.3)
   const get = useCards()
   const stacked = w > 0 && w < 1080 * grow
-  const { rows: wished, own } = useArranged('dashboard'), placed = own && !stacked ? wrap(wished, w, grow) : wished
+  const { rows: wished, own, sizes } = useArranged('dashboard'), placed = own && !stacked ? wrap(wished, w, grow) : wished
   const at = (n: number) => (own ? [] : placed.find((r) => DEFAULT_ROWS.dashboard![n].includes(r[0])) ?? [])
   const top = at(0), mid = at(1), low = at(2), more = at(3)
   const has = (x: string) => [...top, ...mid, ...low, ...more].includes(x)
@@ -227,12 +227,12 @@ export function Dashboard() {
   const draw = (ids: string[], feed = 0) => ids.map((id) => <Fragment key={id}>{show(id, feed)}</Fragment>)
   // Rows made by the user. Every card brings the height and the share of the width it has in the design.
   const tall = (id: string) => (['hero', 'feed'].includes(id) ? [238, 291] : ['cpu', 'memory', 'storage', 'battery', 'timeline'].includes(id) ? [Math.max(224, 150 + 74 * icons), 232] : ['reminders', 'notes', 'healthCard'].includes(id) ? [186, 215] : [Math.max(214, 82 + 132 * icons), 225])
-  const share2: Record<string, string> = { hero: '942fr', feed: '400fr', cpu: '176fr', memory: '168fr', storage: '168fr', battery: '168fr', timeline: '627fr', monitor: '529fr', quick: '395fr', recent: '406fr', reminders: '440fr', notes: '440fr', healthCard: '440fr' }
-  const ownRows = own ? placed.map((r) => min(Math.max(...r.map((x) => tall(x)[0])), Math.max(...r.map((x) => tall(x)[1])))).join(' ') : ''
+  const wide: Record<string, number> = { hero: 942, feed: 400, cpu: 176, memory: 168, storage: 168, battery: 168, timeline: 627, monitor: 529, quick: 395, recent: 406, reminders: 440, notes: 440, healthCard: 440 }
+  const ownRows = own ? heights(placed, placed.map((r) => ({ least: Math.max(...r.map((x) => tall(x)[0])) * grow, share: Math.max(...r.map((x) => tall(x)[1])) })), sizes, room - 14 * (placed.length - 1)) : ''
   return (
     <Board screen="dashboard" className="dash" show={show}>
       <div ref={row} className={cx('dash-grid', stacked && 'stacked', notch && 'notched', own && 'own')} style={stacked ? undefined : { gridTemplateRows: own ? ownRows : rows }}>
-        {own && placed.map((r) => <div key={r.join()} className="low" style={{ '--n': r.length, '--cols': cols(r, share2) } as React.CSSProperties}>{draw(r)}</div>)}
+        {own && placed.map((r) => <div key={r.join()} className="low" style={{ '--n': r.length, '--cols': widths(r, wide, sizes).map((x) => `minmax(0, ${x}fr)`).join(' ') } as React.CSSProperties}>{draw(r)}</div>)}
         {top.length > 0 && <div className="top" style={{ '--cols': cols(top, { hero: '942fr', feed: '400fr' }) } as React.CSSProperties}>{draw(top)}</div>}
         {mid.length > 0 && <div className="cards" style={{ '--n': gauges.length, '--cols': cols(mid, { cpu: '176fr', memory: '168fr', storage: '168fr', battery: '168fr', timeline: share }) } as React.CSSProperties}>{draw(mid, feedW)}</div>}
         {low.length > 0 && <div className="low" style={{ '--cols': cols(low, { monitor: '529fr', quick: '395fr', recent: '406fr' }) } as React.CSSProperties}>{draw(low)}</div>}

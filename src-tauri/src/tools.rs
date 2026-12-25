@@ -452,7 +452,7 @@ pub async fn execute(app: &AppHandle, name: &str, a: &Value) -> Result<String> {
         }
         "open_url" => open_url(app, &s("url"))?,
         "open_calendar" => {
-            app.emit("navigate", "calendar")?;
+            app.emit_to("main", "navigate", "calendar")?;
             "The calendar is open.".into()
         }
         "find_files" => {

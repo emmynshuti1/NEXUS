@@ -2,7 +2,7 @@
   "name": "nexus-command-center",
   "private": true,
   "license": "MIT",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "type": "module",
   "description": "NEXUS - a Windows desktop AI assistant and digital command center",
   "scripts": {

@@ -2,6 +2,33 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
+## 1.5.0
+
+### Fixed
+- **Two microphones and two voices.** What NEXUS said to its small window also reached the large one. Ctrl+Shift+M therefore started a conversation in both: two recordings, two answers in the same voice, and a second microphone that went on listening and writing after the small window had been closed. Every window now hears only what is meant for it, and the core allows one microphone and one voice in the whole program
+- **Words nobody said.** Everything loud enough counted as speech, and services invent words for noise. Two small neural networks now decide what is a voice. Of 480 recordings of everyday noises, 1.4.0 took all for speech and 1.5.0 takes 26, nearly all of them laughing or coughing. No sentence was missed. Words that no person can have said in that time are left out as well
+- A microphone could stay open when its window was closed or its button pressed a second time while it was still opening. Hiding a window now closes its microphone in every case, and one that brings no sound is released after five seconds
+- A voice that was stopped in the moment it began went on speaking beside the next one
+- Pressing the round button while speaking could lose the words
+- A quick first message in a new private conversation could be kept like an ordinary one
+- The page number in the preview could not be deleted and written anew, a jump could show the number of the page before, slides always showed page 1, and *Find* reached only pages that had been drawn already
+- Text typed in the settings was lost when a key left the page
+- More than ten files were cut down to ten without a word
+
+### New
+- **Every card in your size.** Pull the edge between two cards, between two rows or beside a column. Free cards and the free sidebar can be taken at every edge. A double click brings the usual size back, and the menu of a card has *Larger* and *Smaller*
+- **A better look into files.** Small pictures of all pages, the contents of documents, a list of all places found with their pages, the whole page or full width, turning, and a window that fills the screen. A file opens where you left it. Questions are asked and answered beside the document, with marks that lead to the page, and marked words go to your notes
+- **Natural voices without internet**, one by one, in 14 languages, about 20 MB each. Among them is a voice for **Kinyarwanda**, which no online voice of NEXUS speaks. It is used for that language as soon as it is installed
+- **Short answers when you talk.** Spoken questions get answers the length of a conversation, without lists and symbols
+- **Names and words NEXUS should know**: names of people and places that speech recognition then writes correctly
+- **Folders of conversations know what they are about.** What you write down for a folder goes along with every question in it. Folders can be folded, renamed and removed
+- *Try the microphone* in *Settings, Voice* shows what NEXUS hears. The window for talking says “Listening” only while the microphone is really open, and *I hear you* when it hears a voice. The large window says when a microphone is open elsewhere
+- The window for talking can open without listening at once, if you prefer that
+
+### Changed
+- When the voice of a service fails, the one that steps in stays for ten minutes, so that voices do not take turns
+- A conversation ends after 15 seconds without a voice
+
 ## 1.4.0
 
 ### New

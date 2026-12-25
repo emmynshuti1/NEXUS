@@ -49,6 +49,9 @@ src-tauri/src/       core (Rust)
   local.rs           runtime discovery, model recommendations, installs
   knowledge.rs       local document index (SQLite FTS5)
   voice.rs           offline speech recognition
+  ear.rs             what is speech: two small neural networks, phrases, invented words
+  mic.rs             the one microphone and the one voice of the program
+  here.rs            natural voices on this computer
   natural.rs         the natural voices of Microsoft Edge, spoken by an invisible Edge window
   helper.rs          dictating and marked text in other programs
   meeting.rs         notes of a meeting from microphone and computer sound
@@ -83,9 +86,17 @@ Every action is one line in a registry with its schema, risk and search words. A
 
 `read_window` lists the controls of a window through UI Automation, `read_screen` recognises words in a picture. Steps use the real pointer and keyboard, so the user sees what happens. Three guards are in the core, below the model: a hook that pauses as soon as the user moves the mouse or types and stops everything after Esc twice, a list of programs that are never operated, and `needs_yes`, which asks again before a button that sends, pays, deletes or publishes, whatever was allowed before. The permission for a conversation lasts until NEXUS closes.
 
+## One microphone, one voice
+
+NEXUS has three windows, and each is a page of its own. `mic.rs` gives out the microphone (`mic_open`) and the turn to speak (`mouth_take`), both with numbers that only grow. Whoever asks later takes over. The page brings sound in pieces of a tenth of a second (`mic_feed`), and the answer says whether its microphone is still wanted, so a forgotten one closes itself. Nothing is heard while NEXUS speaks. `hide_window` takes the microphone of that window back, whatever its page believes.
+
+`ear.rs` runs every 16 ms through two networks, *earshot* and the voice detector of *RNNoise* (`nnnoiseless`), and multiplies their answers. A phrase counts when both were sure for the length of a syllable. `invented()` leaves out what services write for silence.
+
+A page listens to core events only under the name of its window (`on()` in `src/lib/ipc.ts`). A listener without a name also receives what `emit_to` sends to other windows. `scripts/test-window.mjs` checks with two real windows and a recorded voice that only one of them listens and speaks.
+
 ## Voice and text
 
-`speech_order` names who may read a text: the chosen service, the natural voices, the other connected services, and Windows at last. `run()` in `src/lib/voice.ts` goes down this list and stays with the voice that works. `detectLanguage()` decides the language from the part, the whole reply and the question, and a voice of Windows is used only for its own language.
+`speech_order` names who may read a text: the chosen service, the natural voices, the other connected services, voices downloaded for this computer, and Windows at last. `run()` in `src/lib/voice.ts` goes down this list and stays with the voice that works. `detectLanguage()` decides the language from the part, the whole reply and the question, and a voice of Windows is used only for its own language.
 
 The natural voices belong to Edge and are offered to web pages there through the ordinary Web Speech interface. `natural.rs` starts Edge without a window, with an empty page and a profile of its own, and talks with that page over two anonymous pipes. Edge reports every word, so the text can be written along exactly. It ends after four minutes without use, and by itself when the pipes close.
 

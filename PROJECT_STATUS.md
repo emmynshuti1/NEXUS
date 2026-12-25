@@ -19,7 +19,9 @@ Working notes for whoever continues this project. Results of testing are in [TES
 | Natural online voices | Implemented and verified live |
 | Dictating, help with marked text | Implemented and verified on a clean machine with real keys and a stand-in for the microphone |
 | Meeting notes | Implemented. Cutting, speakers and summary verified, a real meeting awaits the owner |
-| Movable cards and sidebars | Implemented and verified |
+| One microphone and one voice in the whole program, detection of speech | Implemented and verified live with a recorded voice, a real microphone awaits the owner |
+| Natural voices on this computer, with Kinyarwanda | Implemented and verified live. How they sound awaits the owner |
+| Movable cards and sidebars, sizes at every edge | Implemented and verified |
 | Preview of files | Implemented and verified with real files |
 | OpenAI, Claude | Implemented, awaiting live verification with valid keys |
 | Conversations, attachments, Markdown, branching, comparison | Implemented and verified |
@@ -67,6 +69,9 @@ Working notes for whoever continues this project. Results of testing are in [TES
 | Listening stays offline with local models, reading aloud does not | The owner wants a good voice whenever there is internet. It is stated in the news, in the settings and in the privacy page, and one choice turns it off |
 | Natural voices through an invisible Edge window and its ordinary speech interface | The browser part inside NEXUS does not offer them. No key, no limit, and no imitation of another program |
 | The small window is hidden with the same Windows call that shows it | The window library does not notice windows shown without focus and would do nothing |
+| The unofficial route to the voices of Edge (edge-tts) is not used | It imitates the browser and can be blocked at any time. NEXUS reaches the same voices through Edge itself |
+| Two small detectors of speech in the program instead of one large model | Each of them alone let far more noise through. Together 26 false alarms in 480, without an extra download |
+| Voices from Piper and MMS through one downloaded engine | One program for both families. Faster-Whisper was not added, because whisper.cpp runs the same models without Python |
 | OpenAI speech uses the speech endpoint while its models exist, then audio chat | OpenAI ends those models on 6 January 2027 |
 | Local models hear of at most 16 actions, online ones of 44 and a search | 308 descriptions would fill the context, cost money with every message, and exceed the limit of some services |
 | A local model is never replaced by an online one | People choose it to keep a conversation on their computer |

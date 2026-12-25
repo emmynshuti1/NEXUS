@@ -3,6 +3,7 @@ import { CARDS, resolve, setCard } from '../lib/cards'
 import { COLUMN, docked, drop, layoutNow, nudge, setLayout, useLayout, useRoom } from '../lib/layout'
 import { useFit } from '../lib/fit'
 import { t } from '../lib/i18n'
+import { resizeCard } from '../lib/resize'
 import { useApp } from '../store/app'
 import { Icon } from './Icon'
 
@@ -38,6 +39,7 @@ export function CardMenu({ id }: { id: string }) {
   const items: MenuItem[] = [
     ...(d.fold ? [{ label: folded ? t('Unfold') : t('Fold to its title'), icon: folded ? 'chevronDown' : 'chevronUp', run: () => setCard(id, folded ? 'on' : 'fold') }] : []),
     ...moves,
+    ...(room && (free || rows.some((r) => r.includes(id))) && !folded ? [{ label: t('Larger'), icon: 'plus', run: () => resizeCard(id, 0.14) }, { label: t('Smaller'), icon: 'min', run: () => resizeCard(id, -0.14) }] : []),
     { label: t('Hide this card'), icon: 'eyeOff', run: () => setCard(id, 'off') },
     { label: t('Choose cards…'), icon: 'sliders', run: () => useApp.getState().open({ kind: 'cards', screen: d.screen }) },
   ]

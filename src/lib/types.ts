@@ -10,7 +10,7 @@ export interface Settings {
   effort: 'default' | 'low' | 'medium' | 'high'; persona: string; assistantName: string; tone: string; memoryEnabled: boolean; toolsEnabled: boolean; knowledgeEnabled: boolean
   toolPermissions: Record<string, Permission>
   autoStartRuntime: boolean; keepAlive: string; gpuLayers: number | null; modelDirs: string[]
-  micId: string; sttEngine: string; sttModel: 'tiny' | 'base' | 'small'; sttLanguage: string; autoSend: boolean; dictationClean: boolean; speakReplies: boolean; writeWithVoice: boolean; ttsEngine: string; cloudVoices: Record<string, string>; naturalVoices: Record<string, string>; ttsVoice: string; ttsRate: number
+  micId: string; sttEngine: string; sttModel: 'tiny' | 'base' | 'small'; sttLanguage: string; autoSend: boolean; dictationClean: boolean; speakReplies: boolean; writeWithVoice: boolean; ttsEngine: string; talkListens: boolean; ownWords: string; folderNotes: Record<string, string>; cloudVoices: Record<string, string>; naturalVoices: Record<string, string>; ttsVoice: string; ttsRate: number
   voiceMode: 'toggle' | 'hold'; voiceActivation: boolean; railHover: boolean; autoSwitch: boolean
   localOnly: boolean; saveConversations: boolean; retentionDays: number; diagnostics: boolean
   pollMs: number; historyDays: number; tempUnit: 'C' | 'F'; alerts: boolean; cpuAlert: number; memAlert: number; diskAlert: number; batteryAlert: number
@@ -82,6 +82,7 @@ export interface Folder { id: number; path: string; docs: number }
 export interface Hit { path: string; name: string; snippet: string }
 export interface Proc { name: string; count: number; cpu: number; mem: number }
 export interface Volume { name: string; mount: string; fs: string; kind: string; used: number; total: number; removable: boolean }
+export interface VoicePack { id: string; lang: string; name: string; size: number; ready: boolean; alone: boolean; licence: string }
 export interface SpeechOptions { engines: { id: string; name: string; kind: string; local: boolean; voices: string[] }[]; hears: string | null; speaks: string | null; silent: string[] }
 export interface Weather { place: string; temp: number; feels: number; humidity: number; wind: number; code: number; text: string; days: { date: string; min: number; max: number; rain: number | null; code: number; text: string }[] }
 export interface Finding { id: string; level: 'serious' | 'advice'; title: string; value: string; action: string }

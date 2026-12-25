@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { ProfileEditor } from '../components/Avatar'
 import { UpdatesView } from '../components/Dialogs'
 import { LookPicker } from '../components/Guide'
@@ -13,8 +13,8 @@ import { call, toError } from '../lib/ipc'
 import { COMMANDS, GROUPS } from '../lib/commands'
 import { LANGUAGES, OFFLINE_MISSING } from '../lib/languages'
 import { shortcutFrom, sameShortcut } from '../lib/shortcuts'
-import type { Screen, Discovery, Folder, Hardware, Item, ModelInfo, Permission, Provider, Recommendation, Settings as S, SpeechOptions, ToolInfo, VoiceStatus, Weather } from '../lib/types'
-import { speak, stopSpeaking, useVoiceState, voices } from '../lib/voice'
+import type { Screen, Discovery, Folder, Hardware, Item, ModelInfo, Permission, Provider, Recommendation, Settings as S, SpeechOptions, ToolInfo, VoicePack, VoiceStatus, Weather } from '../lib/types'
+import { endTry, speak, stopSpeaking, tryMic, useVoiceState, voices } from '../lib/voice'
 import { onChanged, useApp } from '../store/app'
 
 const Row = ({ label, hint, children }: { label: string; hint?: ReactNode; children: ReactNode }) => (
@@ -43,6 +43,10 @@ function Text({ k, label, hint, placeholder, area }: { k: keyof S; label: string
   const cur = String(settings[k] ?? '')
   const [v, set] = useState(cur)
   useEffect(() => set(cur), [cur])
+  // Leaving the page with a key does not take the cursor out of the field first, so what was typed is stored then as well.
+  const last = useRef({ v, cur }), store = useRef(save)
+  useEffect(() => { last.current = { v, cur }; store.current = save })
+  useEffect(() => () => { const { v, cur } = last.current; if (v !== cur) void store.current({ [k]: v }) }, [k])
   const p = { value: v, placeholder, 'aria-label': label, onChange: (e: { target: { value: string } }) => set(e.target.value), onBlur: () => v !== cur && void save({ [k]: v }) }
   return area ? <div className="set-row col"><div><b>{label}</b>{hint && <small>{hint}</small>}</div><textarea rows={4} {...p} /></div> : <Row label={label} hint={hint}><input {...p} /></Row>
 }
@@ -224,7 +228,31 @@ function NaturalVoices() {
     <Button icon="speaker" onClick={() => void speak(SAMPLES[lang] ?? SAMPLES.en, lang)}>{t('Listen')}</Button>
   </Row>
 }
-const SAMPLES: Record<string, string> = { en: 'Hello, I am NEXUS. This is how I sound.', fr: 'Bonjour, je suis NEXUS. Voici le son de ma voix.', es: 'Hola, soy NEXUS. Así es como sueno.', de: 'Hallo, ich bin NEXUS. So klinge ich.', it: 'Ciao, sono NEXUS. Questa è la mia voce.', pt: 'Olá, eu sou o NEXUS. Esta é a minha voz.', sw: 'Habari, mimi ni NEXUS. Hii ni sauti yangu.', nl: 'Hallo, ik ben NEXUS. Zo klink ik.', ar: 'مرحبا، أنا نيكسوس. هذا هو صوتي.', zh: '你好，我是 NEXUS。这是我的声音。', ja: 'こんにちは、NEXUSです。これが私の声です。', ko: '안녕하세요, 저는 NEXUS입니다. 이것이 제 목소리입니다.', hi: 'नमस्ते, मैं नेक्सस हूँ। यह मेरी आवाज़ है।', ru: 'Здравствуйте, я НЕКСУС. Вот как звучит мой голос.', tr: 'Merhaba, ben NEXUS. Sesim böyle.', pl: 'Cześć, jestem NEXUS. Tak brzmi mój głos.' }
+const SAMPLES: Record<string, string> = { en: 'Hello, I am NEXUS. This is how I sound.', fr: 'Bonjour, je suis NEXUS. Voici le son de ma voix.', es: 'Hola, soy NEXUS. Así es como sueno.', de: 'Hallo, ich bin NEXUS. So klinge ich.', it: 'Ciao, sono NEXUS. Questa è la mia voce.', pt: 'Olá, eu sou o NEXUS. Esta é a minha voz.', rw: 'Muraho, nitwa NEXUS. Iri ni ijwi ryanjye.', uk: 'Привіт, я НЕКСУС. Ось як звучить мій голос.', sw: 'Habari, mimi ni NEXUS. Hii ni sauti yangu.', nl: 'Hallo, ik ben NEXUS. Zo klink ik.', ar: 'مرحبا، أنا نيكسوس. هذا هو صوتي.', zh: '你好，我是 NEXUS。这是我的声音。', ja: 'こんにちは、NEXUSです。これが私の声です。', ko: '안녕하세요, 저는 NEXUS입니다. 이것이 제 목소리입니다.', hi: 'नमस्ते, मैं नेक्सस हूँ। यह मेरी आवाज़ है।', ru: 'Здравствуйте, я НЕКСУС. Вот как звучит мой голос.', tr: 'Merhaba, ben NEXUS. Sesim böyle.', pl: 'Cześć, jestem NEXUS. Tak brzmi mój głos.' }
+
+/** Everybody can see here whether the microphone works, without starting a conversation. */
+function MicTest() {
+  const { state, level, voice } = useVoiceState(), [mine, setMine] = useState(false), [said, set] = useState<string | null>(null)
+  const on = mine && (state === 'listening' || state === 'opening')
+  useEffect(() => () => { if (['listening', 'opening'].includes(useVoiceState.getState().state)) endTry() }, [])
+  const run = () => { if (on) return endTry(); setMine(true); set(null); void tryMic().then((r) => { setMine(false); if (r) set(r.text ? `“${r.text}”` : r.why === 'error' ? '' : t('No voice was heard. Check that this is the right microphone and that it is not muted.')) }) }
+  return <Row label={t('Try the microphone')} hint={<span role="status">{on ? (state === 'opening' ? t('The microphone is being opened.') : voice ? t('I hear you…') : t('Say something. Only a voice counts, noise does not.')) : mine ? t('Recognising speech') : (said || t('Shows what NEXUS hears and which words it understands. Nothing is written or sent.'))}</span>}>
+    {on && <span className={cx('mic-level', voice && 'hears')} aria-hidden="true"><i style={{ width: `${Math.round(level * 100)}%` }} /></span>}<Button icon={on ? 'stop' : 'mic'} disabled={!on && state !== 'idle'} onClick={run}>{on ? t('Stop') : t('Try it')}</Button></Row>
+}
+/** Natural voices for this computer. Each one is downloaded only when somebody asks for it. */
+function OwnVoices() {
+  const { installs, fail, open } = useApp(), [list, set] = useState<VoicePack[]>([]), [lang, setLang] = useState('')
+  const load = useCallback(() => void call<VoicePack[]>('voice_packs').then((x) => set(x ?? [])).catch(fail), [fail])
+  useEffect(() => { load(); window.addEventListener('nexus-install', load); return () => window.removeEventListener('nexus-install', load) }, [load])
+  if (!list.length) return null
+  const page = document.documentElement.lang || 'en', at = list.find((x) => x.lang === lang) ?? list.find((x) => installs[x.id]) ?? list.find((x) => x.lang === page) ?? list[0], p = installs[at.id]
+  return <><Row label={t('Natural voices on this computer')} hint={<>{t('They speak without internet, and the text stays here.')} {at.alone ? t('No online voice speaks this language, so this one is then used for it. Its licence allows private use, not commercial use.') : t('Used when no online voice can be reached.')} {!at.ready && t('One-time download of {s}, verified by checksum.', { s: size(at.size) })}</>}>
+    <Select value={at.lang} label={t('Language')} options={list.map((x): [string, string] => [x.lang, `${t(x.name)}${x.ready ? ' ✓' : ''}`])} onChange={setLang} />
+    {p ? <><small role="status">{p.total ? pct((p.done! / p.total) * 100) : '…'}</small><Button onClick={() => void call('job_cancel', { name: `install-${at.id}` })}>{t('Cancel')}</Button></>
+      : at.ready ? <><Button icon="speaker" onClick={() => void speak(SAMPLES[at.lang] ?? SAMPLES.en, at.lang, 'here')}>{t('Listen')}</Button><IconButton icon="trash" size={16} label={t('Remove {name}', { name: t(at.name) })} onClick={() => open({ kind: 'confirm', title: t('Remove {name}?', { name: t(at.name) }), body: t('You can download this voice again at any time.'), action: t('Remove'), danger: true, run: () => call('voice_pack_remove', { lang: at.lang }).then(load).catch(fail) })} /></>
+        : <Button tone="primary" icon="download" onClick={() => void call('voice_pack_install', { lang: at.lang }).catch((e) => { if (toError(e).code !== 'cancelled') fail(e) })}>{t('Download')}</Button>}
+  </Row></>
+}
 
 function Voice() {
   const { settings, save, fail, installs, open, go } = useApp()
@@ -249,15 +277,18 @@ function Voice() {
     {o && o.silent.length > 0 && <p className="hint">{t('Claude has no service for hearing or speaking. It can still answer: another provider or this computer then does the listening and reading.')}</p>}
     <H>{t('Speech recognition')}</H><Row label={t('Engine')} hint={(settings.sttEngine === 'auto' ? `${t('Now: {name}.', { name: o?.hears ?? t('this computer') })} ${t('Automatic uses your online provider when your model is online, and this computer when your model is local.')}` : offline ? t('Your voice is recognised on this computer and the recording is deleted immediately.') : t('Recordings are sent to {name} with your API key.', { name: heard.name })) + where(heard)}><Select value={sttValue} label={t('Speech recognition')} options={keep(sttValue, [['auto', t('Automatic')], ...online, ['local', t('On this computer (Whisper)')]])} onChange={(x) => void save({ sttEngine: x })} /></Row>
     <Choice k="sttLanguage" label={t('Spoken language')} hint={offline && OFFLINE_MISSING.includes(settings.sttLanguage) ? <span className="err">{t('The offline engine does not know this language. Choose an online engine for it.')}</span> : t('A hint for difficult recordings. Automatic is usually right.')} options={[['auto', t('Detect automatically')], ...LANGUAGES]} />
+    <Text k="ownWords" area label={t('Names and words NEXUS should know')} hint={t('Names of people, places and firms, or special terms. Speech recognition then writes them correctly. Separate them with commas.')} placeholder={t('For example: Uwimana, Nyabihu, Irembo')} />
     {offline && <><Choice k="sttModel" label={t('Recognition quality')} options={[['tiny', t('Fast (32 MB)')], ['base', t('Balanced (60 MB)')], ['small', t('Accurate (190 MB)')]]} />
       <Row label={t('Offline speech engine')} hint={v?.ready ? t('Installed and ready.') : v ? t('One-time download of {s} from the whisper.cpp project, verified by checksum.', { s: size(v.downloadSize) }) : undefined}>{p ? <><small>{p.total ? pct((p.done! / p.total) * 100) : '…'}</small><Button onClick={() => void call('job_cancel', { name: 'install-voice' })}>{t('Cancel')}</Button></> : v?.ready ? <span className="ok-tx"><Icon name="check" size={14} stroke={2.4} /> {t('Ready')}</span> : <Button tone="primary" icon="download" onClick={() => void call('voice_install').catch(fail)}>{t('Download')}</Button>}</Row></>}
     <Row label={t('Microphone')} hint={mics.some((m) => m.label) ? undefined : t('Allow access once to see device names.')}>{mics.some((m) => m.label) ? <Select value={settings.micId} label={t('Microphone')} options={[['', t('Windows default')], ...mics.map((m): [string, string] => [m.deviceId, m.label])]} onChange={(x) => void save({ micId: x })} /> : <Button icon="mic" onClick={ask}>{t('Allow microphone')}</Button>}</Row>
-    <Choice k="voiceMode" label={t('Microphone button')} options={[['toggle', t('Press once, stops after a pause')], ['hold', t('Hold to talk')]]} /><Toggle k="autoSend" label={t('Send as soon as I stop speaking')} hint={t('Otherwise the text waits in the message field, so you can correct it.')} /><Toggle k="dictationClean" label={t('Tidy up dictated text')} hint={t('Dictating into other programs: filler words and slips are left out, punctuation is added. The words go to your AI model for this.')} />
+    <MicTest />
+    <Choice k="voiceMode" label={t('Microphone button')} options={[['toggle', t('Press once, stops after a pause')], ['hold', t('Hold to talk')]]} /><Toggle k="autoSend" label={t('Send as soon as I stop speaking')} hint={t('Otherwise the text waits in the message field, so you can correct it.')} /><Toggle k="talkListens" label={t('Listen as soon as the talk window opens')} hint={t('Otherwise the window opens quietly, and the round button opens the microphone.')} /><Toggle k="dictationClean" label={t('Tidy up dictated text')} hint={t('Dictating into other programs: filler words and slips are left out, punctuation is added. The words go to your AI model for this.')} />
     <Row label={t('Listen for “Nexus”')} hint={t('Off by default. Needs the engine on this computer. While on, the microphone stays open whenever the window is visible, a banner says so, and speech is recognised only on this computer.')}><Switch checked={settings.voiceActivation} disabled={settings.sttEngine !== 'local' || !v?.ready} label={t('Listen for “Nexus”')} onChange={(x) => (x ? open({ kind: 'confirm', title: t('Keep the microphone open?'), body: t('NEXUS will listen continuously while its window is visible and act on phrases that begin with “Nexus”. Audio never leaves this computer.'), action: t('Turn on'), run: () => save({ voiceActivation: true }) }) : void save({ voiceActivation: false }))} /></Row>
     <H>{t('Speech output')}</H><Toggle k="speakReplies" label={t('Read replies aloud')} /><Toggle k="writeWithVoice" label={t('Write along with the voice')} hint={t('The voice begins first and the text appears as it is spoken. When off, the text appears at once and the voice follows.')} />
-    <Row label={t('Voice from')} hint={natural ? `${settings.ttsEngine === 'auto' ? t('Now: {name}.', { name: t('Natural online voices') }) : ''} ${t('More than 300 voices in over 70 languages, free and without a limit. The text that is read goes to Microsoft.')}` : (said ? t('Replies are sent to {name} to be spoken.', { name: said.name }) : t('Voices installed in Windows. They work offline.')) + where(said) + (said?.kind === 'gemini' ? ` ${t('Free keys allow about 10 spoken texts a day per model. After that the natural online voices speak.')}` : '')}><Select value={ttsValue} label={t('Voice from')} options={keep(ttsValue, [['auto', t('Automatic')], ['natural', t('Natural online voices')], ...online, ['windows', t('Windows (offline)')]])} onChange={(x) => void save({ ttsEngine: x })} /></Row>
+    <Row label={t('Voice from')} hint={natural ? `${settings.ttsEngine === 'auto' ? t('Now: {name}.', { name: t('Natural online voices') }) : ''} ${t('More than 300 voices in over 70 languages, free and without a limit. The text that is read goes to Microsoft.')}` : (said ? t('Replies are sent to {name} to be spoken.', { name: said.name }) : settings.ttsEngine === 'here' ? t('The voices you have downloaded speak. For other languages a voice of Windows is used.') : t('Voices installed in Windows. They work offline.')) + where(said) + (said?.kind === 'gemini' ? ` ${t('Free keys allow about 10 spoken texts a day per model. After that the natural online voices speak.')}` : '')}><Select value={ttsValue} label={t('Voice from')} options={keep(ttsValue, [['auto', t('Automatic')], ['natural', t('Natural online voices')], ...online, ['here', t('Natural voices on this computer')], ['windows', t('Windows (offline)')]])} onChange={(x) => void save({ ttsEngine: x })} /></Row>
     {said && <Row label={t('Voice')} hint={t('It speaks the language of the text by itself.')}><Select value={settings.cloudVoices[said.id] ?? said.voices[0]} label={t('Voice')} options={said.voices.map((x): [string, string] => [x, x[0].toUpperCase() + x.slice(1)])} onChange={(x) => void save({ cloudVoices: { ...settings.cloudVoices, [said.id]: x } })} /></Row>}
-    {settings.ttsEngine !== 'windows' && !settings.localOnly && <NaturalVoices />}
+    {!['windows', 'here'].includes(settings.ttsEngine) && !settings.localOnly && <NaturalVoices />}
+    {settings.ttsEngine !== 'windows' && <OwnVoices />}
     <Row label={settings.ttsEngine === 'windows' ? t('Voice') : t('Backup voice of Windows')} hint={settings.ttsEngine === 'windows' ? t('Automatic follows the language of the text.') : t('Speaks only without internet, and only texts in its own language.')}><Select value={settings.ttsVoice} label={t('Backup voice of Windows')} options={[['', t('Automatic')], ...tts.map((x): [string, string] => [x.voiceURI, x.name])]} onChange={(x) => void save({ ttsVoice: x })} /></Row>
     <Range k="ttsRate" label={t('Speed')} min={0.5} max={2} step={0.1} show={(x) => `${x.toFixed(1)}×`} /><div className="bar-row"><Button icon={speaking ? 'stop' : 'speaker'} onClick={() => (speaking ? stopSpeaking() : void speak(t('Hello, I am NEXUS. This is how I sound.')))}>{speaking ? t('Stop') : t('Listen to a sample')}</Button></div></>
 }

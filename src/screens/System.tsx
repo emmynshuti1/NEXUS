@@ -5,7 +5,7 @@ import { Board } from '../components/Board'
 import { Emblem, Icon } from '../components/Icon'
 import { DrivesCard, ProgramsCard, useRows } from '../components/Cards'
 import { CARDS } from '../lib/cards'
-import { DEFAULT_ROWS, useArranged, wrap } from '../lib/layout'
+import { DEFAULT_ROWS, heights, useArranged, widths, wrap } from '../lib/layout'
 import { useFit } from '../lib/fit'
 import { Bar, Button, CardMenu, cx, Empty, Panel, Select, Tile, useSize } from '../components/ui'
 import { bytes, duration, pct, rate, temp } from '../lib/format'
@@ -107,7 +107,6 @@ function Logs() {
   const logs = useLogs(n)
   return <Panel frame="main" card="logs" className="sys-logs" title={t('SYSTEM LOGS')} icon={<span className="head-orb sm"><Icon name="scan" size={18} /></span>} right={<button type="button" className="link" onClick={() => open({ kind: 'logs' })}>{t('View All')}</button>}><div ref={ref} className="logs-in"><LogLines events={logs} limit={n} /></div></Panel>
 }
-const cols = (ids: string[], fr: Record<string, number>) => ids.map((x) => `minmax(0, ${fr[x]}fr)`).join(' ')
 
 export function System() {
   const { snap, recent, settings, open } = useApp()
@@ -121,9 +120,9 @@ export function System() {
     ['cpu', 'CPU', 'cpu', snap?.cpu ?? null, 'cpu'], ['memory', t('Memory'), 'memory', snap?.mem ?? null, 'memory'],
     ['storage', t('Storage'), 'storage', snap?.disk ?? null, 'storage'], ['battery', t('Battery'), 'battery', b?.percent ?? null, 'batteryV'],
   ]
-  const { rows: wished, own } = useArranged('system'), [page, { w: pw }] = useSize<HTMLDivElement>(), placed = own ? wrap(wished, pw, grow) : wished
+  const { rows: wished, own, sizes } = useArranged('system'), [page, { w: pw, h: ph }] = useSize<HTMLDivElement>(), placed = own ? wrap(wished, pw, grow) : wished
   const TALL = [[326, 363], [Math.max(212, 72 + 170 * icons / grow), 251], [156, 172], [190, 235]], home = (id: string) => DEFAULT_ROWS.system!.findIndex((r) => r.includes(id))
-  const heights = placed.map((r) => `minmax(${Math.round(Math.max(...r.map((x) => TALL[home(x)][0])) * grow)}px, ${Math.max(...r.map((x) => TALL[home(x)][1]))}fr)`).join(' ')
+  const tall = heights(placed, placed.map((r) => ({ least: Math.max(...r.map((x) => TALL[home(x)][0])) * grow, share: Math.max(...r.map((x) => TALL[home(x)][1])) })), sizes, ph - 15.5 * (placed.length - 1))
   const rows: [string, string][] = h ? [
     ['OS', shortOs(h.os)], ['CPU', shortCpu(h.cpu)], ['RAM', `${(h.ramTotal / 1073741824).toFixed(1)} GB${h.ramType ? ` (${h.ramType})` : ''}`],
     ['GPU', h.gpus.map((g) => g.name.replace(/\(R\)|\(TM\)/g, '')).join(' + ') || na], [t('Storage'), `${bytes(h.storageTotal)}${h.storageType ? ` (${h.storageType})` : ''}`],
@@ -186,9 +185,9 @@ export function System() {
   }) as Record<string, () => React.ReactNode>)[id]?.()
   const WIDE = { gauges: 826, live: 517, history: 604, info: 374, hardware: 349, logs: 766, quickS: 576, programs: 675, drives: 675 }
   return (
-    <Board screen="system" className="sys-board" show={show}><div ref={page} className={cx('sys', own && 'own')} style={{ '--rows': heights } as React.CSSProperties}>
+    <Board screen="system" className="sys-board" show={show}><div ref={page} className={cx('sys', own && 'own')} style={{ '--rows': tall } as React.CSSProperties}>
       {!placed.length && <Empty icon="eyeOff" title={t('All cards are hidden')}><Button onClick={() => open({ kind: 'cards', screen: 'system' })}>{t('Choose cards…')}</Button></Empty>}
-      {placed.map((r) => <div key={r.join()} className={cx('sys-row', !own && `r${home(r[0]) + 1}`)} style={{ '--cols': cols(r, WIDE) } as React.CSSProperties}>{r.map((id) => <Fragment key={id}>{show(id)}</Fragment>)}</div>)}
+      {placed.map((r) => <div key={r.join()} className={cx('sys-row', !own && `r${home(r[0]) + 1}`)} style={{ '--cols': widths(r, WIDE, sizes).map((x) => `minmax(0, ${x}fr)`).join(' ') } as React.CSSProperties}>{r.map((id) => <Fragment key={id}>{show(id)}</Fragment>)}</div>)}
     </div></Board>
   )
 }

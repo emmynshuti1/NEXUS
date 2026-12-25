@@ -117,14 +117,14 @@ export function Tour({ done }: { done: () => void }) {
 }
 
 const NEWS: [string, string, string][] = [
-  ['speaker', 'A natural voice in every language', 'More than 300 online voices, free and without a daily limit. French is read by a French voice. The voices of Windows are only the backup without internet. The text that is read goes to Microsoft, and Settings, Voice changes that.'],
-  ['wave', 'A small window for talking', 'Ctrl+Shift+M opens it over any program. Drag it anywhere, change its size, or shrink it to a round button.'],
-  ['mic', 'Dictate into any program', 'Ctrl+Alt+M: speak, and tidy text appears where your cursor is.'],
-  ['edit', 'Help with marked text', 'Mark text anywhere and press Ctrl+Alt+W: correct, shorten, translate or answer it, and put it back with one click.'],
-  ['grid', 'Your own arrangement', 'Take cards by their title and drop them where you like. The sidebar goes to the right, to the left, or lies freely.'],
-  ['search', 'Look into every file', 'Pages, tables, slides, pictures and recordings, without leaving NEXUS. Mark words or draw a frame and ask about it.'],
-  ['document', 'Meeting notes', 'NEXUS writes down a call or a lesson and sums up decisions and tasks. The recording is never saved.'],
-  ['refresh', 'Online first', 'Five online models are asked before one on this computer answers, and nobody waits a minute for a silent one any more.'],
+  ['mic', 'A microphone that hears a voice, not noise', 'It opens only when you ask for it and closes with its window. Noise, tones and the voice of NEXUS no longer become words.'],
+  ['speaker', 'One voice at a time', 'Whatever window it comes from, only one voice speaks, and a voice that you stop stays silent.'],
+  ['wave', 'Short answers when you talk', 'Spoken questions get answers the length of a conversation. Ask for more whenever you want more.'],
+  ['download', 'Natural voices without internet', 'Settings, Voice offers natural voices for this computer in 14 languages, among them a real voice for Kinyarwanda.'],
+  ['grid', 'Every card in your size', 'Pull the edge between two cards, between two rows or beside a column. A double click brings the usual size back.'],
+  ['search', 'A better look into files', 'Type any page number, see all pages at a glance, find words on every page, and ask questions beside the document.'],
+  ['folder', 'Folders that know what they are about', 'Tell NEXUS once what a folder of conversations is for, and it keeps to that in each of them.'],
+  ['edit', 'Your names, written correctly', 'Enter names and special words in Settings, Voice, and speech recognition writes them as you do.'],
 ]
 export function News({ onClose }: { onClose: () => void }) {
   const { version, set, go } = useApp()

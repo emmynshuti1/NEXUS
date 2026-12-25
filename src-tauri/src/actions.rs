@@ -591,7 +591,7 @@ pub async fn run(app: &AppHandle, name: &str, a: &Value) -> Result<String> {
             if w.is_empty() { "There are no saved workflows.".into() } else { w.iter().map(|w| format!("{} ({} steps) {}", w.name, w.steps.len(), w.description)).collect::<Vec<_>>().join("\n") }
         }
         "open_nexus_screen" => {
-            app.emit("navigate", s("screen"))?;
+            app.emit_to("main", "navigate", s("screen"))?;
             "The screen is open.".into()
         }
         "change_appearance" => {
@@ -606,7 +606,7 @@ pub async fn run(app: &AppHandle, name: &str, a: &Value) -> Result<String> {
             "The notification was sent.".into()
         }
         "speak_aloud" => {
-            app.emit("speak", s("text"))?;
+            crate::say_in_one(app, s("text"))?;
             "Speaking.".into()
         }
         "calculate" => format!("{} = {}", s("expression"), calc::eval(&s("expression"))?),

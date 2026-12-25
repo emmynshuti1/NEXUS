@@ -3,7 +3,7 @@
 **Windows says it protected my PC.** Releases are not code-signed. Check the file against `SHA256SUMS.txt`, then choose *More info*, *Run anyway*.
 
 ```powershell
-Get-FileHash .\NEXUS-Setup-x64-1.4.0.msi -Algorithm SHA256
+Get-FileHash .\NEXUS-Setup-x64-1.5.0.msi -Algorithm SHA256
 ```
 
 **NEXUS does not start, or the window stays empty.** Install the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Windows 11 includes it. If the window shows display faults, turn off *Settings, Appearance, Use the graphics card for drawing* and restart.
@@ -19,6 +19,8 @@ Get-FileHash .\NEXUS-Setup-x64-1.4.0.msi -Algorithm SHA256
 **The model cannot open applications or read files.** Not every model can use actions. Look for "tools" beside its name. Files also need an authorised folder in *Settings, Privacy and Security*.
 
 **Temperature shows "Not available".** Many computers offer no temperature reading to normal applications. NEXUS does not estimate one.
+
+**NEXUS does not hear me, or writes words I did not say.** *Settings, Voice, Try the microphone* shows whether a voice arrives. The bar turns green when NEXUS takes the sound for a voice. A television or people in the same room are voices as well.
 
 **The microphone does not work.** Check *Windows Settings, Privacy and security, Microphone*, including *Let desktop apps access your microphone*. Choose an online engine or download the offline one in *Settings, Voice*.
 

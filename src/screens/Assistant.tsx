@@ -8,7 +8,8 @@ import { Markdown } from '../components/Markdown'
 import { ModelPicker } from '../components/ModelPicker'
 import { SavedCard } from '../components/Cards'
 import { CARDS, setCard, useCards, } from '../lib/cards'
-import { useArranged } from '../lib/layout'
+import { useFit } from '../lib/fit'
+import { heights, useArranged, type Layout } from '../lib/layout'
 import { statusOf } from '../lib/status'
 import { Button, cx, IconButton, MenuButton, Panel, useSize, type MenuItem } from '../components/ui'
 import { bytes, modelLabel, time, tokens } from '../lib/format'
@@ -111,7 +112,7 @@ function Mine({ m }: { m: Message }) {
     { label: t('Edit and resend'), icon: 'edit', run: () => setEdit(m.content) },
     { label: t('Copy'), icon: 'copy', run: () => copyText(m.content) },
   ]
-  const go = () => { if (edit?.trim()) void call('chat_edit', { message: m.id, text: edit }).then(() => setEdit(null)).catch(fail) }
+  const sent = useRef(false), go = () => { if (!edit?.trim() || sent.current) return; sent.current = true; void call('chat_edit', { message: m.id, text: edit }).then(() => setEdit(null)).catch(fail).finally(() => { sent.current = false }) }
   return (
     <article className={cx('msg me', edit != null && 'editing')} aria-label={t('{name} at {time}', { name: who, time: time(m.createdAt) })}>
       <span className="me-ic"><Person size={34} icon={24} /></span>
@@ -119,7 +120,7 @@ function Mine({ m }: { m: Message }) {
         <header><b>{who}</b><time>{time(m.createdAt)}</time></header>
         {edit != null ? (
           <div className="me-edit">
-            <textarea autoFocus value={edit} rows={3} aria-label={t('Edit message')} onChange={(e) => setEdit(e.target.value)} onKeyDown={(e) => { if (e.key === 'Escape') setEdit(null); if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); go() } }} />
+            <textarea autoFocus value={edit} rows={3} aria-label={t('Edit message')} onChange={(e) => setEdit(e.target.value)} onKeyDown={(e) => { if (e.key === 'Escape') setEdit(null); if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); go() } }} />
             <p>{t('Later messages will be replaced.')}</p>
             <Button onClick={() => setEdit(null)}>{t('Cancel')}</Button><Button tone="primary" onClick={go}>{t('Resend')}</Button>
           </div>
@@ -133,7 +134,7 @@ function Mine({ m }: { m: Message }) {
 const Row = memo(({ m, last }: { m: Message; last: boolean }) => (m.role === 'user' ? <Mine m={m} /> : <Bubble m={m} last={last} />))
 
 function Greeting({ at }: { at: number }) {
-  const { ai, go, settings } = useApp()
+  const { ai, go, settings, folder } = useApp()
   const none = ai.state === 'none'
   return (
     <article className="msg bot hello">
@@ -142,6 +143,7 @@ function Greeting({ at }: { at: number }) {
         <header><b>{botName(settings)}</b><time>{time(at)}</time></header>
         <div className="msg-body"><div className="md">
           <p>{settings.userName ? t('Hello {name}! I\'m {bot}, your AI assistant. I\'m here to help you with questions, analysis, planning, coding, and more.', { name: settings.userName, bot: botName(settings) }) : t('Hello! I\'m {bot}, your AI assistant. I\'m here to help you with questions, analysis, planning, coding, and more.', { bot: botName(settings) })}</p>
+          {folder && <p>{t('This conversation begins in the folder “{name}”.', { name: folder })}</p>}
           {none ? <p>{t('Set up an AI model to begin. Commands such as /help already work.')} <button type="button" className="link" onClick={() => go('settings', 'local')}>{t('Set up a model')}</button></p> : <p>{t('What would you like to work on today?')}</p>}
         </div></div>
         <footer><span className={cx('state', none ? 'cancelled' : 'ok')}><i aria-hidden="true" />{none ? t('NO MODEL') : t('READY')}</span></footer>
@@ -241,12 +243,15 @@ function Line({ icon, tone, label, value, extra, tip }: { icon: string; tone: st
 }
 
 /** Heights of the cards in a side column. A folded card keeps the height of its title, the others share the rest. */
-export const sideRows = (cards: string[], get: (id: string) => string, fr: Record<string, number>) => cards.map((x) => (get(x) === 'fold' ? 'auto' : `minmax(0, ${fr[x]}fr)`)).join(' ')
+export const sideRows = (cards: string[], get: (id: string) => string, fr: Record<string, number>, sizes: Layout['sizes'], grow: number) => {
+  const open = cards.filter((x) => get(x) !== 'fold'), own = open.some((x) => sizes?.[x]?.h), h = heights(open.map((x) => [x]), open.map((x) => ({ least: own ? 118 * grow : 0, share: fr[x] })), sizes).split(/ (?=minmax)/)
+  return cards.map((x) => (get(x) === 'fold' ? 'auto' : h[open.indexOf(x)])).join(' ')
+}
 
 export function Assistant() {
   const { ai, stats, go, open, online: net, active, conversations, secret, settings, rail } = useApp()
   const get = useCards(), side = get('assistantSide') !== 'off'
-  const { rows: placed, flip } = useArranged('assistant'), cards = placed.flat()
+  const { rows: placed, flip, sizes, side: wide } = useArranged('assistant'), grow = useFit((f) => f.grow), cards = placed.flat()
   const conv: Conversation | undefined = conversations.find((c) => c.id === active)
   const hidden = conv?.temporary || (active == null && secret)
   const [well, { w, h }] = useSize<HTMLDivElement>()
@@ -283,7 +288,7 @@ export function Assistant() {
     actionsA: () => <QuickActions frame="main" />, saved: () => <SavedCard />,
   }) as Record<string, () => ReactNode>)[id]?.()
   return (
-    <Board screen="assistant" className={cx('ast', (!side || !cards.length) && 'alone', flip && 'flipped')} show={show}>
+    <Board screen="assistant" className={cx('ast', (!side || !cards.length) && 'alone', flip && 'flipped', !!wide && 'sized')} style={wide ? ({ '--side': `${wide * 100}%` } as React.CSSProperties) : undefined} show={show}>
       <section className="ast-main panel f-main" aria-labelledby="as-h">
         <header ref={head} className="screen-head">
           <span className="avatar"><Emblem size={42} variant="avatar" /></span>
@@ -297,7 +302,7 @@ export function Assistant() {
         <div ref={well} className="chat-well"><Well w={w} h={h} /><Thread /></div>
         <Composer variant="assistant" />
       </section>
-      {side && cards.length > 0 && <div className="ast-side" style={{ '--rows': sideRows(cards, get, { core: 347, stats: 242, actionsA: 185, saved: 200 }) } as React.CSSProperties}>{cards.map((id) => <Fragment key={id}>{show(id)}</Fragment>)}</div>}
+      {side && cards.length > 0 && <div className="ast-side" style={{ '--rows': sideRows(cards, get, { core: 347, stats: 242, actionsA: 185, saved: 200 }, sizes, grow) } as React.CSSProperties}>{cards.map((id) => <Fragment key={id}>{show(id)}</Fragment>)}</div>}
     </Board>
   )
 }

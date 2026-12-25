@@ -155,6 +155,11 @@ pub async fn transcribe(app: &AppHandle, pcm: Vec<u8>) -> Result<String> {
     if pcm.len() > 32_000 * 600 {
         return Err(Error::invalid("Recordings can be up to ten minutes long."));
     }
+    // Services invent words for noise, so a recording without a voice is not sent to anybody.
+    let part = pcm.clone();
+    if !tauri::async_runtime::spawn_blocking(move || crate::ear::anybody(&crate::ear::samples(&part))).await? {
+        return Err(Error::invalid("No speech was recognised."));
+    }
     let w = wav(&pcm, 16_000);
     let mut first = None;
     for who in crate::speech::listeners(&st) {
@@ -219,13 +224,15 @@ async fn local(st: &AppState, m: &str, lang: &str, w: Vec<u8>) -> Result<String>
     tokio::fs::write(&f.0, w).await?;
     let lang = if lang.len() == 2 && lang.chars().all(|c| c.is_ascii_lowercase()) { lang } else { "auto" };
     let threads = std::thread::available_parallelism().map_or(4, |n| (n.get() / 2).clamp(2, 8)).to_string();
+    let own = crate::speech::own_words(st);
     let run = tokio::process::Command::new(&exe)
         .current_dir(exe.parent().unwrap_or(&d))
         .arg("-m")
         .arg(d.join(model(m).file))
         .arg("-f")
         .arg(&f.0)
-        .args(["-l", lang, "-t", &threads, "-nt", "-np"])
+        .args(["-l", lang, "-t", &threads, "-nt", "-np", "-sns"])
+        .args(if own.is_empty() { vec![] } else { vec!["--prompt".to_string(), own] })
         .creation_flags(crate::local::NO_WINDOW)
         .kill_on_drop(true)
         .output();

@@ -41,7 +41,11 @@ Plain `http` is accepted only for this computer and private network addresses.
 
 ## Voice
 
-For reading aloud, *Automatic* uses the natural online voices of Microsoft Edge, then your connected providers, then the voices of Windows. *Natural voice* chooses one voice for each language. Voices called *Multilingual* speak many languages with one sound. Kinyarwanda has no voice of its own there and is read by a Swahili one, whose letters sound almost the same.
+For reading aloud, *Automatic* uses the natural online voices of Microsoft Edge, then your connected providers, then natural voices you have downloaded for this computer, then the voices of Windows. *Natural voice* chooses one voice for each language. Voices called *Multilingual* speak many languages with one sound. Kinyarwanda has no voice of its own there. Download one under *Natural voices on this computer*. Until then a Swahili voice reads it, whose letters sound almost the same.
+
+The voices for this computer come from the projects Piper and MMS and are spoken by the engine sherpa-onnx. The engine takes 25 MB, a voice about 21 MB, and the one for Kinyarwanda 114 MB. The licence of MMS (CC BY-NC 4.0) allows private use, not commercial use.
+
+*Names and words NEXUS should know* goes along with each recording to the engine that recognises it. *Listen as soon as the talk window opens* can be turned off, and the round button then opens the microphone.
 
 A free Gemini key allows about 10 spoken texts a day per model. If you choose Gemini as the voice, the natural voices take over after that.
 

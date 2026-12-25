@@ -7,6 +7,7 @@ import { Feed, LogLines, look, QuickActions } from '../components/feeds'
 import { Icon } from '../components/Icon'
 import { KindsCard, useRows } from '../components/Cards'
 import { CARDS, setCard, useCards, } from '../lib/cards'
+import { useFit } from '../lib/fit'
 import { useArranged } from '../lib/layout'
 import { sideRows } from './Assistant'
 import { cx, Empty, IconButton, MenuButton, Panel, Select, useSize } from '../components/ui'
@@ -86,7 +87,7 @@ function Logs() {
 export function Activity() {
   const { open, fail, toast } = useApp()
   const get = useCards(), side = get('activitySide') !== 'off'
-  const { rows: placed, flip } = useArranged('activity'), cards = placed.flat()
+  const { rows: placed, flip, sizes, side: wide } = useArranged('activity'), grow = useFit((f) => f.grow), cards = placed.flat()
   const show = (id: string): React.ReactNode => (({ feedL: () => <Feed upper />, logsL: () => <Logs />, actionsL: () => <QuickActions frame="cyan" />, kinds: () => <KindsCard /> }) as Record<string, () => React.ReactNode>)[id]?.()
   const [head, { w }] = useSize<HTMLElement>()
   const [filter, setFilter] = useState(false)
@@ -100,7 +101,7 @@ export function Activity() {
   const exp = (format: string) => void call<boolean>('activity_export', { format, query }).then((ok) => ok && toast(t('Activity exported.'), 'ok')).catch(fail)
   const m = w / 2
   return (
-    <Board screen="activity" className={cx('act', (!side || !cards.length) && 'alone', flip && 'flipped')} show={show}>
+    <Board screen="activity" className={cx('act', (!side || !cards.length) && 'alone', flip && 'flipped', !!wide && 'sized')} style={wide ? ({ '--side': `${wide * 100}%` } as React.CSSProperties) : undefined} show={show}>
       <section className="act-main panel f-cyan" aria-labelledby="act-h">
         <header ref={head} className="screen-head">
           <span className="pulse-orb"><Icon name="pulse" size={34} stroke={1.7} /></span>
@@ -124,7 +125,7 @@ export function Activity() {
         <Stream query={query} />
         {get('actComposer') !== 'off' && <Composer variant="activity" />}
       </section>
-      {side && cards.length > 0 && <div className="act-side" style={{ '--rows': sideRows(cards, get, { feedL: 353, logsL: 208, actionsL: 204, kinds: 220 }) } as React.CSSProperties}>{cards.map((id) => <Fragment key={id}>{show(id)}</Fragment>)}</div>}
+      {side && cards.length > 0 && <div className="act-side" style={{ '--rows': sideRows(cards, get, { feedL: 353, logsL: 208, actionsL: 204, kinds: 220 }, sizes, grow) } as React.CSSProperties}>{cards.map((id) => <Fragment key={id}>{show(id)}</Fragment>)}</div>}
     </Board>
   )
 }

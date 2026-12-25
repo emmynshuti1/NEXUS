@@ -47,13 +47,13 @@
 
 **Watches your system.** Processor, memory, storage, battery, graphics load, network and temperature where the computer offers it, with history, alerts and process and disk views. A sensor that does not exist is shown as unavailable, never guessed.
 
-**Listens and speaks, in your language.** More than 300 natural voices in over 70 languages, free and without a limit, or the voice of a provider you have connected. Each text is read by a voice of its own language. Without internet, Whisper and the voices of Windows take over. *Talk with NEXUS* is a spoken conversation, and <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> opens it as a small window over any program, which you can put anywhere or shrink to a button.
+**Listens and speaks, in your language.** More than 300 natural voices in over 70 languages, free and without a limit, or the voice of a provider you have connected. Each text is read by a voice of its own language. Without internet, Whisper and natural voices on your computer take over, 14 languages to choose from, Kinyarwanda among them. NEXUS tells a voice from noise, and there is only ever one microphone and one voice. *Talk with NEXUS* is a spoken conversation, and <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> opens it as a small window over any program, which you can put anywhere or shrink to a button.
 
 **Writes where you write.** <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>M</kbd> turns speech into tidy text at the cursor of any program. <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>W</kbd> corrects, shortens, translates or answers the text you have marked and puts it back.
 
 **Takes notes in meetings.** NEXUS writes down a call, a lesson or a talk, with who said what, and sums up decisions and tasks. The recording is never saved.
 
-**Looks and reads the way you need.** Dark, midnight and light themes, six accents or your own, your name and picture, and fonts that are easier to read. Drag cards and sidebars wherever you want them, let them float, change their size, or hide them. Zoom from 50 to 300%: zoomed out, more cards and columns appear, and larger text or icons get the room they need.
+**Looks and reads the way you need.** Dark, midnight and light themes, six accents or your own, your name and picture, and fonts that are easier to read. Drag cards and sidebars wherever you want them, let them float, pull their edges to change their size, or hide them. Zoom from 50 to 300%: zoomed out, more cards and columns appear, and larger text or icons get the room they need.
 
 **Keeps you organised.** Daily briefing, focus sessions, mission timeline, calendar, reminders with Windows notifications, notes, saved prompts, workflows, and search inside your documents.
 
@@ -98,7 +98,7 @@ Model lists always come from the provider, so new models appear without an updat
 | OpenAI | yes | yes, 10 voices |
 | OpenAI-compatible, such as Groq or a local server | if it offers a model | if it offers a model |
 | Anthropic Claude | no such service | no such service |
-| This computer | Whisper | voices of Windows |
+| This computer | Whisper | natural voices to download, and the voices of Windows |
 
 *Automatic* reads aloud with the natural online voices, and the voices of Windows are the backup without internet. It listens through your online provider only while your model is online too, so with a local model your own voice stays on this computer. A Claude conversation can be spoken with another provider or offline.
 

@@ -268,7 +268,7 @@ pub async fn run(app: &AppHandle, name: &str, a: &Value) -> Result<String> {
         }
         "read_selected_aloud" => {
             let t = blocking(control::selected).await?;
-            app.emit("speak", clip_long(&t))?;
+            crate::say_in_one(app, clip_long(&t))?;
             "Reading it aloud.".into()
         }
         "save_selected_as_note" => {
@@ -534,7 +534,7 @@ pub async fn run(app: &AppHandle, name: &str, a: &Value) -> Result<String> {
                 "NEXUS now writes down what is said. Remind the user to tell the others about it.".into()
             }
         }
-        "arrange_nexus" => { app.emit("navigate", format!("arrange/{}", s("what")))?; "Done.".into() }
+        "arrange_nexus" => { app.emit_to("main", "navigate", format!("arrange/{}", s("what")))?; "Done.".into() }
         "talk_with_nexus" => { crate::open_talk(app); "The conversation window is open.".into() }
         "choose_model" => {
             let w = s("name").to_lowercase();
@@ -556,7 +556,7 @@ pub async fn run(app: &AppHandle, name: &str, a: &Value) -> Result<String> {
             format!("{m} answers from the next message on.")
         }
         "set_model_switching" => { save(Settings { auto_switch: a["on"] == true, ..st.cfg() })?; if a["on"] == true { "Another model steps in when the chosen one cannot answer." } else { "Only the chosen model answers now." }.into() }
-        "set_sidebar" => { app.emit("navigate", format!("rail/{}", s("width")))?; format!("The sidebar is {}.", s("width")) }
+        "set_sidebar" => { app.emit_to("main", "navigate", format!("rail/{}", s("width")))?; format!("The sidebar is {}.", s("width")) }
         _ => return Err(Error::invalid(format!("Unknown tool: {name}."))),
     })
 }

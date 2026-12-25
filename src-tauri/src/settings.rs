@@ -69,6 +69,8 @@ settings! {
     context_tokens: u32 = 8192,
     effort: String = "default".into(),
     persona: String = String::new(),
+    /// What the assistant should know in the conversations of a folder.
+    folder_notes: BTreeMap<String, String> = BTreeMap::new(),
     assistant_name: String = String::new(),
     tone: String = "balanced".into(),
     memory_enabled: bool = true,
@@ -85,11 +87,15 @@ settings! {
     stt_engine: String = "auto".into(),
     stt_model: String = "base".into(),
     stt_language: String = "auto".into(),
+    /// Names and special words of the user, which speech recognition would otherwise write wrongly.
+    own_words: String = String::new(),
     auto_send: bool = false,
     speak_replies: bool = false,
     /// The text of a spoken reply appears along with the voice.
     write_with_voice: bool = true,
     tts_engine: String = "auto".into(),
+    /// The small window listens as soon as it opens. Off: only after a press on the round button.
+    talk_listens: bool = true,
     /// Chosen voice per provider id.
     cloud_voices: BTreeMap<String, String> = BTreeMap::new(),
     /// Chosen natural online voice per language, such as "fr".
@@ -328,6 +334,9 @@ impl Settings {
         self.disk_alert = self.disk_alert.clamp(50, 100);
         self.battery_alert = self.battery_alert.clamp(5, 50);
         self.persona.truncate(floor_char(&self.persona, 4000));
+        self.own_words.truncate(floor_char(&self.own_words, 600));
+        self.folder_notes.retain(|k, v| !k.trim().is_empty() && k.len() <= 200 && !v.trim().is_empty());
+        self.folder_notes.values_mut().for_each(|v| v.truncate(floor_char(v, 8000)));
         self.user_name.truncate(floor_char(&self.user_name, 60));
         self.tool_permissions.retain(|_, v| matches!(v.as_str(), "allow" | "ask" | "deny"));
         // A shortcut that is new in this version must not take keys the user has given to something else.

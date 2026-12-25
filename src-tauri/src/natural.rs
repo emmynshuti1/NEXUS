@@ -43,7 +43,8 @@ pub struct Said {
     pub n: usize,
 }
 type Waiting = Arc<Mutex<HashMap<u64, mpsc::Sender<Value>>>>;
-type Listeners = Arc<Mutex<HashMap<u64, tokio::sync::mpsc::UnboundedSender<Said>>>>;
+/// Who waits for the progress of a text, with the turn it belongs to.
+type Listeners = Arc<Mutex<HashMap<u64, (u64, tokio::sync::mpsc::UnboundedSender<Said>)>>>;
 
 struct Edge {
     out: Mutex<PipeWriter>,
@@ -56,14 +57,19 @@ struct Edge {
     used: Mutex<Instant>,
 }
 static EDGE: Mutex<Option<Arc<Edge>>> = Mutex::new(None);
+/// Held while Edge starts or ends, so that there is never more than one.
+static STARTING: Mutex<()> = Mutex::new(());
 /// Without use Edge is closed after this time, so that it does not hold memory for nothing.
 const IDLE: Duration = Duration::from_secs(240);
 
 const PAGE: &str = r#"(async () => {
-  const tell = (o) => nx(JSON.stringify(o)); let now = 0
-  window.hush = () => { now = 0; speechSynthesis.cancel() }
-  window.say = (id, text, name, rate) => {
-    speechSynthesis.cancel(); now = id
+  const tell = (o) => nx(JSON.stringify(o)); let now = 0, dead = 0, turn = 0
+  // Turns are numbered. One that is over never speaks again, even when its text arrives late.
+  const quiet = () => { const was = now; now = 0; speechSynthesis.cancel(); if (was) tell({ id: was, k: 'end' }) }
+  window.hush = (t) => { dead = Math.max(dead, t); if (turn <= dead) quiet() }
+  window.say = (id, t, text, name, rate) => {
+    if (t <= dead || t < turn) return tell({ id, k: 'end' })
+    quiet(); now = id; turn = t
     const v = speechSynthesis.getVoices().find((v) => v.name === name)
     if (!v) return tell({ id, k: 'error' })
     const u = new SpeechSynthesisUtterance(text); window.keep = u
@@ -123,7 +129,7 @@ impl Edge {
                         let _ = tx.send(v);
                     } else if v["method"] == "Runtime.bindingCalled" {
                         if let Ok(s) = serde_json::from_str::<Said>(v["params"]["payload"].as_str().unwrap_or("")) {
-                            if let Some(tx) = quiet(&talks).get(&s.id) {
+                            if let Some((_, tx)) = quiet(&talks).get(&s.id) {
                                 let _ = tx.send(s);
                             }
                         }
@@ -131,12 +137,16 @@ impl Edge {
                 }
                 b.clear();
             }
-            // Edge has ended. Whoever still waits is told by the closed channel.
+            // Edge has ended. Whoever still waits is told by the closed channel. Another Edge may have taken its place
+            // in the meantime, which must not be forgotten: nobody could silence it any more.
             quiet(&waiting).clear();
             quiet(&talks).clear();
-            quiet(&EDGE).take();
+            quiet(&EDGE).take_if(|e| Arc::ptr_eq(&e.talks, &talks));
         });
-        me.prepare()?;
+        if let Err(e) = me.prepare() {
+            let _ = quiet(&me.child).kill();
+            return Err(e);
+        }
         let watch = Arc::downgrade(&me);
         std::thread::spawn(move || loop {
             std::thread::sleep(Duration::from_secs(20));
@@ -149,10 +159,13 @@ impl Edge {
         Ok(me)
     }
     fn end(&self) {
-        quiet(&EDGE).take();
+        // Nobody starts another one until this one is gone, because both would want the same folder.
+        let _one = quiet(&STARTING);
+        quiet(&EDGE).take_if(|e| Arc::ptr_eq(&e.talks, &self.talks));
         let _ = self.ask("Browser.close", json!({}), false);
         std::thread::sleep(Duration::from_millis(300));
         let _ = quiet(&self.child).kill();
+        let _ = quiet(&self.child).wait();
     }
     fn ask(&self, method: &str, params: Value, page: bool) -> Result<Value> {
         let id = self.next.fetch_add(1, Relaxed);
@@ -208,8 +221,6 @@ fn muted() -> bool {
 }
 
 fn edge(profile: &Path) -> Result<Arc<Edge>> {
-    // Held while Edge starts, so that two questions at the same moment do not start it twice.
-    static STARTING: Mutex<()> = Mutex::new(());
     let _one = quiet(&STARTING);
     if let Some(e) = quiet(&EDGE).as_ref() {
         return Ok(e.clone());
@@ -258,17 +269,18 @@ pub fn choose<'a>(list: &'a [Voice], lang: &str, wish: Option<&str>) -> Option<&
 }
 
 /// Speaks a text and reports the progress. Returns when the voice has finished, was stopped, or has failed.
-pub async fn say(st: &AppState, id: u64, text: String, lang: &str, progress: impl Fn(&Said) + Send) -> Result<()> {
+/// `turn` is the permission to speak from `mic`, which may end at any moment.
+pub async fn say(st: &AppState, turn: u64, id: u64, text: String, lang: &str, progress: impl Fn(&Said) + Send) -> Result<()> {
     let list = voices(st).await?;
     let s = st.cfg();
     let v = choose(&list, lang, s.natural_voices.get(relative(lang)).map(String::as_str)).ok_or_else(|| Error::provider("voice_missing", "There is no online voice for this language."))?.name.clone();
     let e = quiet(&EDGE).clone().ok_or_else(silent)?;
     let (tx, mut rx) = tokio::sync::mpsc::unbounded_channel();
     // One voice at a time. Whoever spoke before, perhaps in another window, has finished.
-    for (old, tx) in quiet(&e.talks).drain() {
+    for (old, (_, tx)) in quiet(&e.talks).drain() {
         let _ = tx.send(Said { id: old, k: "end".into(), i: 0, n: 0 });
     }
-    quiet(&e.talks).insert(id, tx);
+    quiet(&e.talks).insert(id, (turn, tx));
     struct Leave(Arc<Edge>, u64);
     impl Drop for Leave {
         fn drop(&mut self) {
@@ -277,7 +289,7 @@ pub async fn say(st: &AppState, id: u64, text: String, lang: &str, progress: imp
         }
     }
     let _leave = Leave(e.clone(), id);
-    let js = format!("say({id}, {}, {}, {})", serde_json::to_string(&text)?, serde_json::to_string(&v)?, s.tts_rate.clamp(0.5, 3.0));
+    let js = format!("say({id}, {turn}, {}, {}, {})", serde_json::to_string(&text)?, serde_json::to_string(&v)?, s.tts_rate.clamp(0.5, 3.0));
     let to = e.clone();
     tauri::async_runtime::spawn_blocking(move || to.run(&js)).await??;
     let mut begun = false;
@@ -285,7 +297,7 @@ pub async fn say(st: &AppState, id: u64, text: String, lang: &str, progress: imp
         // The first sound comes within a second. Between two words there is never a long silence.
         let wait = Duration::from_secs(if begun { 14 } else { 6 });
         let Ok(got) = tokio::time::timeout(wait, rx.recv()).await else {
-            hush();
+            hush(turn);
             return Err(silent());
         };
         let Some(x) = got else { return Err(silent()) };
@@ -298,13 +310,15 @@ pub async fn say(st: &AppState, id: u64, text: String, lang: &str, progress: imp
         }
     }
 }
-/// Silence at once. The one who waits in `say` is released as if the text had ended.
-pub fn hush() {
+/// Silence at once for this turn and all before it. The one who waits in `say` is released as if the text had ended.
+pub fn hush(turn: u64) {
     if let Some(e) = quiet(&EDGE).clone() {
-        for (id, tx) in quiet(&e.talks).iter() {
-            let _ = tx.send(Said { id: *id, k: "end".into(), i: 0, n: 0 });
+        for (id, (t, tx)) in quiet(&e.talks).iter() {
+            if *t <= turn {
+                let _ = tx.send(Said { id: *id, k: "end".into(), i: 0, n: 0 });
+            }
         }
-        std::thread::spawn(move || e.run("hush()"));
+        std::thread::spawn(move || e.run(&format!("hush({turn})")));
     }
 }
 pub fn close() {
@@ -343,10 +357,61 @@ mod tests {
             let t = Instant::now();
             let seen = Arc::new(Mutex::new(vec![]));
             let s = seen.clone();
-            say(&st, i as u64 + 1, text.into(), lang, move |x| quiet(&s).push(format!("{}@{} {:?}", x.k, x.i, t.elapsed()))).await.unwrap();
+            say(&st, i as u64 + 1, i as u64 + 1, text.into(), lang, move |x| quiet(&s).push(format!("{}@{} {:?}", x.k, x.i, t.elapsed()))).await.unwrap();
             println!("{lang}: {:?}", quiet(&seen));
             assert!(quiet(&seen).len() > 3);
         }
+        close();
+    }
+    /// The faults of 1.4.0: a text that was stopped before it began was read all the same, beside the next one, and a
+    /// new Edge could be forgotten while an old one ended. cargo test natural -- --ignored
+    #[tokio::test(flavor = "multi_thread")]
+    #[ignore]
+    async fn there_is_never_a_second_voice() {
+        let d = tempfile::tempdir().unwrap();
+        let (db, _) = crate::db::Db::open(&d.path().join("t.db")).unwrap();
+        let st = Arc::new(AppState::new(db, d.path().into()));
+        voices(&st).await.unwrap();
+        let long = "This is a long sentence that takes several seconds to read aloud from its beginning to its end. ";
+        let speak = |turn: u64, id: u64, text: &str| {
+            let (st, text) = (st.clone(), text.to_string());
+            let seen = Arc::new(Mutex::new(vec![]));
+            let s = seen.clone();
+            (seen, tokio::spawn(async move { say(&st, turn, id, text, "en", move |x| quiet(&s).push(x.k.clone())).await }))
+        };
+        let busy = || async { let e = quiet(&EDGE).clone().unwrap(); tauri::async_runtime::spawn_blocking(move || e.run("JSON.stringify([speechSynthesis.speaking, speechSynthesis.pending])")).await.unwrap().unwrap().as_str().unwrap().to_string() };
+        // Stopped in the same moment in which it begins
+        let (_, a) = speak(1, 1, long);
+        hush(1);
+        a.await.unwrap().unwrap();
+        tokio::time::sleep(Duration::from_millis(1500)).await;
+        assert_eq!(busy().await, "[false,false]");
+        // A text of a turn that is over arrives late
+        let (seen, late) = speak(1, 2, long);
+        late.await.unwrap().unwrap();
+        let told = quiet(&seen).clone();
+        assert_eq!((told, busy().await), (vec!["end".to_string()], "[false,false]".into()));
+        // A new turn takes over from one in full flow. The silence for the old one, which comes too late, does not touch it
+        let (_, old) = speak(3, 3, &long.repeat(3));
+        tokio::time::sleep(Duration::from_millis(1800)).await;
+        let (seen, new) = speak(4, 4, "Now the second one speaks.");
+        hush(3);
+        old.await.unwrap().unwrap();
+        new.await.unwrap().unwrap();
+        let told = quiet(&seen).clone();
+        assert!(told.iter().any(|k| k == "at") && busy().await == "[false,false]", "{told:?}");
+        // One Edge ends while the next one is wanted: there is one, and it obeys
+        let e = quiet(&EDGE).clone().unwrap();
+        let end = std::thread::spawn(move || e.end());
+        tokio::time::sleep(Duration::from_millis(30)).await;
+        let (_, a) = speak(5, 5, long);
+        end.join().unwrap();
+        tokio::time::sleep(Duration::from_millis(3500)).await;
+        assert!(quiet(&EDGE).is_some());
+        hush(5);
+        a.await.unwrap().unwrap();
+        tokio::time::sleep(Duration::from_millis(600)).await;
+        assert_eq!(busy().await, "[false,false]");
         close();
     }
 }

@@ -69,7 +69,7 @@ fn automatic(ready: &[Config], active: Option<&Config>) -> Option<Config> {
 }
 /// `choice` is "auto", "local", "windows", a provider id, or a provider kind from version 1.0.
 fn resolve(st: &AppState, choice: &str) -> Result<Option<Config>> {
-    if matches!(choice, "local" | "windows") {
+    if matches!(choice, "local" | "windows" | "here") {
         return Ok(None);
     }
     let list = ready(st)?;
@@ -264,6 +264,10 @@ async fn form_hear(api: &Api<'_>, model: &str, wav: &[u8], lang: &str) -> Result
     if lang != "auto" {
         form = form.text(if model.starts_with("gpt-transcribe") { "languages[]" } else { "language" }, lang.to_string());
     }
+    let own = own_words(api.st);
+    if !own.is_empty() {
+        form = form.text("prompt", own);
+    }
     let r = api.auth(api.st.http.post(format!("{}/audio/transcriptions", api.base))).timeout(Duration::from_secs(120)).multipart(form).send().await?;
     let (s, t) = (r.status(), r.text().await?);
     if !s.is_success() {
@@ -279,6 +283,8 @@ async fn gemini_hear(api: &Api<'_>, model: &str, wav: &[u8], lang: &str) -> Resu
         return Ok(outputs(&v, "text").filter_map(|c| c["text"].as_str()).collect());
     }
     let hint = if lang == "auto" { format!(" The speaker most likely uses one of these languages, often with an accent: {}. Choose another language only if it is clearly spoken.", probable_languages(&api.st.cfg().language)) } else { format!(" The language is {}.", language(lang)) };
+    let own = own_words(api.st);
+    let hint = if own.is_empty() { hint } else { format!("{hint} These names and words may occur, spelled like this: {own}. Use them only where they are really spoken.") };
     let ask = format!(
         "Write down exactly what is said in this recording, in the language that is spoken.{hint} Do not translate, answer, or describe it. \
          Reply with the spoken words only. If nobody speaks, reply with [silence]."
@@ -293,6 +299,10 @@ async fn gemini_hear(api: &Api<'_>, model: &str, wav: &[u8], lang: &str) -> Resu
 /// Content blocks of one type in an Interactions answer.
 fn outputs<'a>(v: &'a Value, kind: &'a str) -> impl Iterator<Item = &'a Value> {
     v["steps"].as_array().into_iter().flatten().filter(|s| s["type"] == "model_output").flat_map(|s| s["content"].as_array().into_iter().flatten()).filter(move |c| c["type"] == kind)
+}
+/// The names and special words of the user, on one line.
+pub fn own_words(st: &AppState) -> String {
+    st.cfg().own_words.split(['\n', ',', ';']).map(str::trim).filter(|w| !w.is_empty()).collect::<Vec<_>>().join(", ")
 }
 /// English names, which every model understands as a hint.
 fn language(code: &str) -> &str {
@@ -315,14 +325,14 @@ pub struct Speaker {
 /// know only the languages that are installed. A choice that stays on this computer never falls back to a service.
 pub fn order(st: &AppState) -> Vec<Speaker> {
     let s = st.cfg();
-    plan(&s.tts_engine, crate::natural::possible(st), crate::monitor::internet(), &ready(st).unwrap_or_default(), |c| !tired(st, c))
+    plan(&s.tts_engine, crate::natural::possible(st), crate::monitor::internet(), crate::here::any(st), &ready(st).unwrap_or_default(), |c| !tired(st, c))
 }
-fn plan(choice: &str, natural: bool, internet: bool, ready: &[Config], fresh: impl Fn(&Config) -> bool) -> Vec<Speaker> {
+fn plan(choice: &str, natural: bool, internet: bool, here: bool, ready: &[Config], fresh: impl Fn(&Config) -> bool) -> Vec<Speaker> {
     let mut v = vec![];
     let named = |c: &Config| Speaker { id: c.id.clone(), name: c.name.clone() };
     let can = |c: &&Config| (internet || c.is_local()) && fresh(c);
     let wish = ready.iter().find(|c| c.id == choice).or_else(|| ready.iter().find(|c| c.kind == choice));
-    if choice != "windows" {
+    if !matches!(choice, "windows" | "here") {
         v.extend(wish.filter(can).map(named));
         if !wish.is_some_and(Config::is_local) {
             if natural {
@@ -330,6 +340,10 @@ fn plan(choice: &str, natural: bool, internet: bool, ready: &[Config], fresh: im
             }
             v.extend(ready.iter().filter(|c| matches!(c.kind.as_str(), "gemini" | "openai")).filter(can).map(named).filter(|x| wish.is_none_or(|w| w.id != x.id)).collect::<Vec<_>>());
         }
+    }
+    // The downloaded voices sound far better than those of Windows.
+    if here && choice != "windows" {
+        v.push(Speaker { id: "here".into(), name: "NEXUS".into() });
     }
     v.push(Speaker { id: "windows".into(), name: "Windows".into() });
     v
@@ -355,7 +369,9 @@ fn let_rest(st: &AppState, key: String, e: &Error) {
         "rate_limited" => providers::wait_of(e).map_or(60, |d| d.as_secs().clamp(20, 86_400)),
         "billing" => 3600,
         "auth" | "model_not_found" => 1800,
-        "unavailable" | "network" | "timeout" => 45,
+        "network" => 45,
+        // The voice that stepped in stays for a while. Two voices that take turns are worse than either.
+        "unavailable" | "timeout" | "rejected" | "refused" | "empty" => 600,
         _ => return,
     };
     st.speech_rest.lock().unwrap_or_else(|p| p.into_inner()).insert(key.clone(), std::time::Instant::now() + Duration::from_secs(secs));
@@ -380,6 +396,13 @@ pub fn recall(st: &AppState) {
 pub fn forget(st: &AppState) {
     let _ = st.db.set_setting("voiceRests", "{}");
     st.speech_rest.lock().unwrap_or_else(|p| p.into_inner()).clear();
+}
+
+/// The interface waited too long for this service.
+pub fn slow(st: &AppState, engine: &str) {
+    if let Ok(Some(c)) = resolve(st, engine) {
+        let_rest(st, rest_key(&c, ""), &Error::provider("timeout", ""));
+    }
 }
 
 /// Lets the voice of a connected service read `text` and returns a WAV file.
@@ -588,7 +611,7 @@ mod tests {
     fn online_voices_come_first_and_windows_last() {
         let (g, o, l) = (c("g", "gemini", "https://g.example"), c("o", "openai", "https://o.example"), c("l", "lmstudio", "http://127.0.0.1:1"));
         let all = [g, o, l];
-        let ids = |choice, natural, internet, tired: &str| plan(choice, natural, internet, &all, |c| c.id != tired).into_iter().map(|s| s.id).collect::<Vec<_>>().join(" ");
+        let ids = |choice, natural, internet, tired: &str| plan(choice, natural, internet, false, &all, |c| c.id != tired).into_iter().map(|s| s.id).collect::<Vec<_>>().join(" ");
         assert_eq!(ids("auto", true, true, ""), "natural g o windows");
         assert_eq!(ids("g", true, true, ""), "g natural o windows");
         // The limit of the day is reached: the natural voice speaks at once, not the one of Windows
@@ -596,6 +619,9 @@ mod tests {
         assert_eq!((ids("windows", true, true, ""), ids("auto", false, false, "")), ("windows".into(), "windows".into()));
         // A voice on this computer stays there
         assert_eq!(ids("l", true, true, ""), "l windows");
+        // Voices that were downloaded are better than the ones of Windows, and can be chosen for everything
+        let here = |choice| plan(choice, true, true, true, &all, |_| true).into_iter().map(|s| s.id).collect::<Vec<_>>().join(" ");
+        assert_eq!((here("auto"), here("here"), here("windows")), ("natural g o here windows".into(), "here windows".into(), "windows".into()));
     }
     #[tokio::test]
     async fn a_used_up_limit_is_not_asked_again() {

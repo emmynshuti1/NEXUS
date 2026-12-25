@@ -22,29 +22,24 @@ export async function call<T = void>(command: string, args?: Record<string, unkn
   }
 }
 
-export async function sendAudio(pcm: Int16Array): Promise<string> {
-  try {
-    return await invoke<string>('voice_transcribe', new Uint8Array(pcm.buffer, pcm.byteOffset, pcm.byteLength))
-  } catch (e) {
-    throw toError(e)
-  }
-}
-
 /** WAV audio of a text, spoken by a connected service. */
-export async function speechAudio(text: string, engine: string): Promise<ArrayBuffer> {
+export async function speechAudio(text: string, engine: string, lang: string): Promise<ArrayBuffer> {
   try {
-    const r = await invoke<ArrayBuffer | number[] | null>('speech_say', { text, engine })
+    const r = await invoke<ArrayBuffer | number[] | null>('speech_say', { text, engine, lang })
     return r instanceof ArrayBuffer ? r : new Uint8Array(r ?? []).buffer
   } catch (e) {
     throw toError(e)
   }
 }
 
+/** The name of this window. Without it, a page also hears what the core says to the other windows only. Until 1.4.0 the
+    order “start listening”, meant for the small window, therefore opened a second microphone in the large one. */
+const me = () => (window as unknown as { __TAURI_INTERNALS__?: { metadata?: { currentWindow?: { label?: string } } } }).__TAURI_INTERNALS__?.metadata?.currentWindow?.label ?? 'main'
 /** Subscribes for the lifetime of an effect. Safe if the effect is torn down before the subscription exists. */
 export function on<T>(event: string, handler: (payload: T) => void): () => void {
   let off: UnlistenFn | null = null
   let gone = false
-  void listen<T>(event, (e) => { if (!gone) handler(e.payload) }).then((f) => (gone ? f() : (off = f))).catch((e) => console.error(`NEXUS cannot hear “${event}” in this window`, e))
+  void listen<T>(event, (e) => { if (!gone) handler(e.payload) }, { target: { kind: 'WebviewWindow', label: me() } }).then((f) => (gone ? f() : (off = f))).catch((e) => console.error(`NEXUS cannot hear “${event}” in this window`, e))
   return () => {
     gone = true
     off?.()

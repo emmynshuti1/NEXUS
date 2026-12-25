@@ -1,7 +1,8 @@
 // Tests the small talk window in the real application with the real mouse of Windows: moving, resizing, shrinking,
 // answering, speaking and closing. A page alone cannot show whether a window can be moved or closed.
 // node scripts/test-window.mjs <NEXUS.exe> [--no-mouse]
-// The mouse is touched only when nobody has used the computer for 15 seconds. The microphone is never opened.
+// The mouse is touched only when nobody has used the computer for 15 seconds. The real microphone is never opened: a recorded
+// voice, noise and tones take its place, and go the same way through the page, the core and its detector of speech.
 import { execFileSync, spawn, spawnSync } from 'node:child_process'
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { createServer } from 'node:http'
@@ -16,13 +17,15 @@ const ps = (...a) => execFileSync('powershell', ['-NoProfile', '-ExecutionPolicy
 
 // ---------- a model on this computer that says what the test needs
 const ANSWERS = { FRENCH: 'Bonjour ! Je peux tout à fait parler français avec vous. Comment puis-je vous aider ?', LONG: 'This is the first sentence. '.repeat(24).trim() }
-const seen = { heard: 0 }
+const seen = { heard: 0, said: [] }
+const beep = (secs) => { const n = Math.round(16000 * secs), b = Buffer.alloc(44 + n * 2); b.write('RIFF', 0); b.writeUInt32LE(36 + n * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(16000, 24); b.writeUInt32LE(32000, 28); b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(n * 2, 40); return b }
 const server = createServer((req, res) => {
   let body = Buffer.alloc(0); req.on('data', (c) => { body = Buffer.concat([body, c]) }); req.on('end', () => {
     const json = (o) => { res.writeHead(200, { 'content-type': 'application/json' }); res.end(JSON.stringify(o)) }
-    if (req.url.split('?')[0].endsWith('/models')) return json({ data: [{ id: 'stand-in' }, { id: 'stand-in-whisper' }] })
+    if (req.url.split('?')[0].endsWith('/models')) return json({ data: [{ id: 'stand-in' }, { id: 'stand-in-whisper' }, { id: 'stand-in-tts' }] })
     if (req.url.endsWith('/audio/transcriptions')) { seen.heard++; return json({ text: 'Parle FRENCH avec moi' }) }
     if (!body.length) { res.writeHead(404); return res.end() }
+    if (req.url.endsWith('/audio/speech')) { const { input } = JSON.parse(body); seen.said.push(input); setTimeout(() => { res.writeHead(200, { 'content-type': 'audio/wav' }); res.end(beep(1.2)) }, 60); return }
     const q = JSON.parse(body), last = q.messages.at(-1), text = typeof last.content === 'string' ? last.content : last.content.map((c) => c.text ?? '').join('')
     const send = (list) => { res.writeHead(200, { 'content-type': 'text/event-stream' }); for (const d of list) res.write(`data: ${JSON.stringify({ choices: [{ index: 0, ...d }] })}\n\n`); res.end('data: [DONE]\n\n') }
     if (last.role === 'tool') return send([{ delta: { role: 'assistant', content: `RESULT ${last.content}` } }, { delta: {}, finish_reason: 'stop' }])
@@ -73,7 +76,7 @@ let pass = 0; const bad = []
 const check = (name, ok, extra = '') => { if (ok) pass++; else bad.push(name); console.log(`${ok ? '  ok ' : 'FAIL '} ${name}${ok && extra === '' ? '' : `  ${typeof extra === 'string' ? extra : JSON.stringify(extra)}`}`) }
 
 const id = await invoke(page, 'provider_save', { config: { id: '', kind: 'compatible', name: 'Stand-in', baseUrl: `http://127.0.0.1:${server.address().port}/v1` }, key: null })
-await invoke(page, 'settings_set', { patch: { firstRunDone: true, seenVersion: 'x', splash: false, defaultProvider: id, defaultModel: 'stand-in', updateCheck: false, notifications: false, sttEngine: 'local', speakReplies: false, toolPermissions: {} } })
+await invoke(page, 'settings_set', { patch: { firstRunDone: true, seenVersion: (await invoke(page, 'app_info')).version, splash: false, defaultProvider: id, defaultModel: 'stand-in', updateCheck: false, notifications: false, sttEngine: 'local', speakReplies: false, toolPermissions: {} } })
 await page.reload(); await page.waitForSelector('.app main'); await sleep(800)
 
 // ---------- helpers for the small window
@@ -81,6 +84,20 @@ const win = () => ps('windows', app.pid).split(/\r?\n/).filter(Boolean).map((l) 
 let conv = null
 const open = async () => { const r = await invoke(page, 'chat_send', { args: { conversationId: conv, text: 'DO talk_with_nexus {}', attachments: [], provider: null, model: null, private: false } }); conv = r.conversationId; for (let i = 0; i < 40; i++) { await sleep(250); if (win()) return true } return false }
 const talk = () => browser.contexts()[0].pages().find((p) => p.url().includes('view=talk'))
+// What the microphone delivers: a voice of two seconds after half a second, or a keyboard, a fan and tones, or silence.
+const voice = readFileSync('src-tauri/tests/voice.pcm').toString('base64')
+const stage = (p) => p.evaluate((b64) => {
+  const raw = atob(b64), pcm = new Int16Array(raw.length / 2); for (let i = 0; i < pcm.length; i++) pcm[i] = raw.charCodeAt(i * 2) | (raw.charCodeAt(i * 2 + 1) << 8)
+  window.__tracks ??= []; window.__sound = 'voice'; window.__slow = 0
+  navigator.mediaDevices.getUserMedia = async () => {
+    await new Promise((r) => setTimeout(r, window.__slow))
+    const c = new AudioContext(), d = c.createMediaStreamDestination(), n = c.createBuffer(1, 16000 * 30, 16000), x = n.getChannelData(0), kind = window.__sound
+    if (kind === 'voice') for (let i = 0; i < pcm.length; i++) x[8000 + i] = pcm[i] / 32768
+    if (kind === 'noise') for (let i = 0; i < x.length; i++) { const t = i / 16000, key = (t * 5.3) % 1 < 0.012 ? 0.5 : 0; x[i] = (Math.random() * 2 - 1) * (0.05 + key) + (t % 3 < 0.12 ? 0.15 * Math.sin(t * 2 * Math.PI * 880) : 0) + 0.03 * Math.sin(t * 2 * Math.PI * 100) }
+    const s = c.createBufferSource(); s.buffer = n; s.connect(d); s.start(); window.__tracks.push(...d.stream.getTracks()); return d.stream
+  }
+}, voice)
+const live = (p) => p.evaluate(() => (window.__tracks ?? []).filter((t) => t.readyState === 'live').length)
 const until = async (f, ms = 8000) => { for (const end = Date.now() + ms; Date.now() < end;) { const v = await f(); if (v) return v; await sleep(120) } return f() }
 
 // Another program is in front, as in real life. It is also the one that is written into later.
@@ -95,7 +112,7 @@ if (mouse && (process.env.CI || process.argv.includes('--keys'))) {
 }
 check('the small window opens', await open()); await sleep(w ? 300 : 1500)
 const small = talk()
-await small.waitForSelector('.talk-win'); await small.evaluate(() => { navigator.mediaDevices.getUserMedia = async () => { const c = new AudioContext(), o = c.createOscillator(), g = c.createGain(), d = c.createMediaStreamDestination(); o.frequency.value = 220; g.gain.value = 0.5; o.connect(g).connect(d); o.start(); setTimeout(() => { g.gain.value = 0 }, 1400); return d.stream } })
+await small.waitForSelector('.talk-win'); await stage(small); await stage(page)
 const f = await small.evaluate(() => devicePixelRatio), first = win()
 check('it is small', first.w <= 345 * f && first.h <= 175 * f, [first.w / f, first.h / f])
 await small.screenshot({ path: `${out}/talk-small.png` })
@@ -137,11 +154,31 @@ await small.screenshot({ path: `${out}/talk-answer.png` })
 // Now with the voice of the user: a tone stands in for the words
 await invoke(page, 'settings_set', { patch: { sttEngine: id } }); await sleep(400)
 if (!(await small.locator('.talk-win.off').count())) { await small.press('.talk-win input', 'Escape'); await until(() => small.evaluate(() => !!document.querySelector('.talk-win.off'))) }
-if (!win()) { await open(); await sleep(400) } else await small.click('#talk-orb')
+await until(() => !win(), 5000); await open()
 check('it listens', !!(await until(() => small.evaluate(() => !!document.querySelector('.talk-win.listening')))))
 check('the spoken words are recognised and shown', !!(await until(() => small.evaluate(() => /Parle FRENCH/.test(document.querySelector('.talk-me')?.innerText ?? '')), 12_000)) && seen.heard > 0)
 check('and answered', !!(await until(() => small.evaluate(() => /Bonjour/.test(document.querySelector('.talk-it')?.innerText ?? '')), 12_000)))
 check('then it listens again', !!(await until(() => small.evaluate(() => !!document.querySelector('.talk-win.listening')), 25_000)))
+// ---------- what went wrong until 1.4.0: noise became words, microphones stayed open, two windows spoke at once
+await small.press('.talk-win input', 'Escape').catch(() => {}); await until(() => !win(), 5000); check('after the conversation no microphone is open', (await live(small)) === 0, await live(small))
+{
+  await small.evaluate(() => { window.__sound = 'noise' }); const before = seen.heard
+  await open(); await until(() => small.evaluate(() => !!document.querySelector('.talk-win.listening'))); await sleep(9000)
+  check('keyboard, fan and tones are not taken for words', seen.heard === before && (await small.evaluate(() => !document.querySelector('.talk-me'))), [before, seen.heard])
+  check('without a voice it closes the microphone by itself', await until(async () => (await live(small)) === 0, 14_000), await live(small)); await until(() => !win(), 4000)
+  await small.evaluate(() => { window.__sound = 'voice'; window.__slow = 900 }); await open(); await sleep(250); if (win()) await small.click('.talk-win [aria-label="Close"]'); await sleep(2500)
+  check('closed while the microphone was still opening, it does not stay open', (await live(small)) === 0 && seen.heard === before, [await live(small), seen.heard])
+  await small.evaluate(() => { window.__slow = 0; window.__sound = 'silent' }); await open(); await until(async () => (await live(small)) === 1, 6000)
+  await page.evaluate(() => { window.__sound = 'silent' }); await page.locator('.composer .orb').click(); await until(async () => (await live(page)) === 1 && (await live(small)) === 0, 6000)
+  check('two windows never listen at the same time', (await live(page)) === 1 && (await live(small)) === 0, [await live(page), await live(small)])
+  await page.locator('.composer .orb').click(); await until(async () => (await live(page)) === 0); check('the button closes the microphone of the large window', (await live(page)) === 0)
+}
+{
+  await invoke(page, 'settings_set', { patch: { ttsEngine: id, speakReplies: true, sttEngine: 'local' } }); await open(); await sleep(700); seen.said.length = 0
+  const phrase = 'The weather in Kigali is fine and warm today'; await small.fill('.talk-win input', `DO speak_aloud ${JSON.stringify({ text: phrase })}`); await small.press('.talk-win input', 'Enter'); await until(() => seen.said.some((x) => x.includes('Kigali')), 12_000); await sleep(4000)
+  check('with both windows open, each sentence is spoken once', seen.said.filter((x) => x.includes(phrase)).length === 1, seen.said)
+  await small.click('.talk-win [aria-label="Close"]').catch(() => {}); await until(() => !win()); await invoke(page, 'settings_set', { patch: { ttsEngine: 'auto', speakReplies: false } }); await open(); await sleep(500)
+}
 await invoke(page, 'settings_set', { patch: { sttEngine: 'local' } })
 await small.fill('.talk-win input', 'Tell me something LONG'); await small.press('.talk-win input', 'Enter')
 if (!mouse) { await until(() => win()?.h > first.h + 40); check('it grows for a longer answer, but not without end', win().h > first.h + 20 && win().h <= 340 * f, win()) }
@@ -149,6 +186,14 @@ await small.press('.talk-win input', 'Escape'); await sleep(1200)
 check('Escape ends the conversation and the window leaves', !(await until(() => win() === null ? false : win(), 1)) || !win(), win())
 check('it can be opened a third time', await open()); await until(() => small.evaluate(() => !!document.querySelector('.talk-win')))
 await small.click('.talk-win [aria-label="Close"]'); await until(() => !win()); check('and closed', !win())
+
+// ---------- a natural voice for this computer: downloaded, unpacked, spoken, removed
+{
+  await invoke(page, 'voice_pack_install', { lang: 'sw' }).then(() => {}, (e) => console.log('     ', e)); const list = await invoke(page, 'voice_packs'); check('a voice for this computer can be installed', list.find((x) => x.lang === 'sw')?.ready === true && !list.find((x) => x.lang === 'fr').ready)
+  const size = await page.evaluate(() => window.__TAURI_INTERNALS__.invoke('speech_say', { text: 'Habari yako rafiki, leo ni siku nzuri.', engine: 'here', lang: 'sw' }).then((b) => (b.byteLength ?? b.length), (e) => String(e?.message ?? e))); check('it speaks', size > 60_000, size)
+  check('it is a backup for the online voices', (await invoke(page, 'speech_order')).map((x) => x.id).join() === 'natural,here,windows' || !(await invoke(page, 'speech_order')).some((x) => x.id === 'natural'), (await invoke(page, 'speech_order')).map((x) => x.id).join())
+  await invoke(page, 'voice_pack_remove', { lang: 'sw' }); check('and leaves without a trace', !existsSync(join(dir, 'voices')))
+}
 
 // ---------- real files in the preview
 {
@@ -172,6 +217,7 @@ if (w) {
   const box = () => ps('windows', w.pid).split(/\r?\n/).filter((l) => l.endsWith('Window for tests')).map((l) => l.split(' ').map(Number))[0], now = () => { for (;;) { try { const v = Object.fromEntries(readFileSync(state, 'utf8').split('\n').map((l) => l.split(/=(.*)/s).slice(0, 2))); if ('deleted' in v) return v } catch { /* it is being written */ } } }
   const front = () => execFileSync('powershell', ['-NoProfile', '-Command', "Add-Type -Namespace T -Name W -MemberDefinition '[DllImport(\"user32.dll\")] public static extern System.IntPtr GetForegroundWindow(); [DllImport(\"user32.dll\")] public static extern uint GetWindowThreadProcessId(System.IntPtr h, out uint p);'; $p = 0; [void][T.W]::GetWindowThreadProcessId([T.W]::GetForegroundWindow(), [ref]$p); (Get-Process -Id $p).ProcessName"], { encoding: 'utf8' }).trim()
   // The title bar gives the window the keyboard. Its first field has the cursor, and Tab goes to the next one.
+  await small.evaluate(() => { window.__sound = 'voice'; window.__slow = 0 })
   const b = box(); ps('click', b[0] + 200, b[1] + 14); await sleep(400); ps('keys', 9); await sleep(200); const CTRL = 17, ALT = 18
   ps('keys', CTRL, ALT, 77)
   check('Ctrl+Alt+M: spoken words arrive in the other program', await until(() => now().city.startsWith('Parle FRENCH avec moi'), 25_000), now()); await small.screenshot({ path: `${out}/talk-dictate.png` })

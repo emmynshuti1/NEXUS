@@ -179,6 +179,14 @@ async fn build_request(st: &AppState, cfg: &Config, p: &dyn Provider, model: &st
     let topic: String = history.iter().rev().filter(|m| m.role == "user").take(3).map(|m| m.content.as_str()).collect::<Vec<_>>().join(" ");
     let specs = if caps.tools { tools::offered(st, &topic, !cfg.is_local()) } else { vec![] };
     let mut system = system_prompt(st, cfg, !specs.is_empty());
+    let folder = conv::get(st, conversation)?.folder;
+    if let Some(n) = s.folder_notes.get(&folder).filter(|n| !folder.is_empty() && !n.trim().is_empty()) {
+        system += &format!("\n\nThis conversation belongs to the project “{folder}”. What the user wants you to know and to follow in it:\n{}", n.trim());
+    }
+    if SPOKEN.lock().unwrap_or_else(|p| p.into_inner()).contains(&conversation) {
+        system += "\n\nThe user is talking with you and hears your answer instead of reading it. Answer the way people speak: the answer itself first, in one to three short sentences, without headings, lists, tables, symbols or links. \
+                   Give more only when the user asks for more, for a story or for step-by-step help. The user's words were written down by a machine, so if one makes no sense, go by what was most likely meant.";
+    }
     // Another model began this reply and could not finish it. What it has already done must not happen twice.
     let done: Vec<String> = done.iter().filter(|t| t.status == "ok" && t.name != SWITCHED).map(|t| format!("\n- {} ({}): {}", t.name, activity::clip(&t.detail, 200), t.result)).collect();
     if !done.is_empty() {
@@ -254,7 +262,13 @@ pub struct Send {
     pub model: Option<String>,
     /// Starts a conversation that is deleted when NEXUS closes.
     pub private: bool,
+    /// The question was spoken, and the answer will be heard.
+    pub spoken: bool,
+    /// A new conversation begins in this folder.
+    pub folder: Option<String>,
 }
+/// Conversations whose latest question was spoken.
+static SPOKEN: std::sync::Mutex<std::collections::BTreeSet<i64>> = std::sync::Mutex::new(std::collections::BTreeSet::new());
 
 #[derive(Debug, Clone, Serialize)]
 #[serde(rename_all = "camelCase")]
@@ -335,6 +349,13 @@ pub fn send(app: &AppHandle, a: Send, files: Vec<Attachment>) -> Result<Started>
     };
     if st.jobs.lock().unwrap_or_else(|p| p.into_inner()).contains_key(&format!("chat-{id}")) {
         return Err(Error::invalid("Wait for the current reply to finish, or stop it first."));
+    }
+    {
+        let mut s = SPOKEN.lock().unwrap_or_else(|p| p.into_inner());
+        if a.spoken { s.insert(id); } else { s.remove(&id); }
+    }
+    if let Some(f) = a.folder.filter(|f| fresh && !f.trim().is_empty()) {
+        conv::update(&st, id, &conv::Patch { folder: Some(f), ..Default::default() })?;
     }
     let empty_before = conv::get(&st, id)?.messages == 0;
     let user = conv::add_message(&st, id, NewMessage { role: "user", content: &text, status: "ok", provider: None, model: None, attachments: &files })?;

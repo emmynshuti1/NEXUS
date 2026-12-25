@@ -848,11 +848,11 @@ pub async fn run(app: &AppHandle, name: &str, a: &Value) -> Result<String> {
         }
         // NEXUS
         "open_nexus_settings" => {
-            app.emit("navigate", format!("settings/{}", s("page")))?;
+            app.emit_to("main", "navigate", format!("settings/{}", s("page")))?;
             "The settings are open.".into()
         }
         "open_nexus_view" => {
-            app.emit("navigate", format!("view/{}", s("view")))?;
+            app.emit_to("main", "navigate", format!("view/{}", s("view")))?;
             "It is open.".into()
         }
         "set_nexus_size" => {

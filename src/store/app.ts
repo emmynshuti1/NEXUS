@@ -14,6 +14,7 @@ export type Modal =
   | { kind: 'palette'; q?: string } | { kind: 'logs' } | { kind: 'event'; event: ActivityEvent } | { kind: 'conversations' } | { kind: 'compare' } | { kind: 'licenses' }
   | { kind: 'briefing' } | { kind: 'focus' } | { kind: 'insights' } | { kind: 'cheatSheet' } | { kind: 'health' } | { kind: 'news' } | { kind: 'quickCommands' } | { kind: 'cards'; screen?: Screen } | { kind: 'status' } | { kind: 'meeting' } | { kind: 'picture'; src: string } | { kind: 'preview'; list: { source: { id: number } | { message: number; index: number }; name: string }[]; index: number; page?: number }
   | { kind: 'confirm'; title: string; body: string; action: string; danger?: boolean; run: () => void | Promise<void> }
+  | { kind: 'folder'; name: string }
   | { kind: 'prompt'; title: string; label: string; value: string; action: string; run: (v: string) => void | Promise<void> }
 export interface Toast { id: number; text: string; tone: 'info' | 'ok' | 'error'; action?: { label: string; run: () => void } }
 
@@ -57,6 +58,7 @@ interface State {
   focus: { until: number; minutes: number; label: string } | null
   /** The next new conversation is deleted when NEXUS closes. */
   secret: boolean
+  /** The folder in which the next new conversation begins. */ folder: string
   /** Text searched inside the open conversation, or null while the search bar is closed. */
   find: string | null
   rail: boolean
@@ -76,7 +78,7 @@ interface Actions {
   loadConversations(): Promise<void>
   select(id: number | null): Promise<void>
   loadOlder(): Promise<void>
-  send(text: string): Promise<boolean>
+  /** `spoken`: the question was said aloud, and the answer will be heard. */ send(text: string, spoken?: boolean): Promise<boolean>
   refreshAi(): Promise<void>
   /** Contacts the provider now and shows the result. */
   checkAi(): Promise<void>
@@ -91,7 +93,7 @@ let toastId = 0
 let zoomSave = 0
 let recheck = 0
 /** A quick reply can be complete before the new conversation is open. It waits here until it is. */
-let sending = 0
+let sending = 0, saving = 0
 let early: Message | null = null
 const replied = (m: Message) => window.dispatchEvent(new CustomEvent('nexus-reply', { detail: m }))
 let listening = false
@@ -159,6 +161,7 @@ export const useApp = create<App>((set, get) => ({
   updateAvailable: null,
   focus: null,
   secret: false,
+  folder: '',
   find: null,
   rail: localStorage.getItem('nexus-rail') === '1',
   reading: null,
@@ -199,12 +202,15 @@ export const useApp = create<App>((set, get) => ({
     if (err.code !== 'cancelled') get().toast(err.message, 'error')
   },
   async save(patch) {
+    saving++
     try {
       const settings = await call<Settings>('settings_set', { patch })
-      applyAppearance(settings)
-      set({ settings })
+      // While a later change is on its way, an earlier answer would show the old state for a moment.
+      if (saving === 1) { applyAppearance(settings); set({ settings }) }
     } catch (e) {
       get().fail(e)
+    } finally {
+      saving--
     }
   },
   async loadConversations() {
@@ -215,7 +221,7 @@ export const useApp = create<App>((set, get) => ({
   },
   async select(id) {
     if (id == null) {
-      set({ active: null, messages: [], hasMore: false, picked: null, find: null, secret: false })
+      set({ active: null, messages: [], hasMore: false, picked: null, find: null, secret: false, folder: '' })
       return get().refreshAi()
     }
     set({ active: id, ...(id === get().active ? {} : { picked: null, find: null, secret: false }) })
@@ -229,13 +235,13 @@ export const useApp = create<App>((set, get) => ({
     const m = await call<Message[]>('messages_list', { conversation: active, before: messages[0].id, limit: 60 })
     if (get().active === active) set({ messages: [...m, ...get().messages], hasMore: m.length === 60 })
   },
-  async send(text) {
+  async send(text, spoken = false) {
     const s = get()
     const files = s.attachments.filter((a) => a.id != null).map((a) => a.id)
     if (!text.trim() && !files.length) return false
     sending++
     try {
-      const r = await call<{ conversationId: number }>('chat_send', { args: { conversationId: s.active, text, attachments: files, provider: s.picked?.provider ?? null, model: s.picked?.model ?? null, private: s.secret && s.active == null } })
+      const r = await call<{ conversationId: number }>('chat_send', { args: { conversationId: s.active, text, attachments: files, provider: s.picked?.provider ?? null, model: s.picked?.model ?? null, spoken, folder: s.active == null && !s.secret && s.folder ? s.folder : null, private: s.secret && s.active == null } })
       cue('send')
       set({ attachments: [], draft: '' })
       if (s.active !== r.conversationId) await get().select(r.conversationId)
@@ -318,6 +324,13 @@ export function applyChat(messages: Message[], e: ChatEvent): Message[] {
   }
 }
 
+/** Adds files to the next message. Nobody should believe that a file was sent which was not. */
+export function addFiles(list: Attachment[]) {
+  const { attachments, set, toast } = useApp.getState(), all = [...attachments, ...list]
+  set({ attachments: all.slice(0, 10) })
+  for (const a of all.slice(10)) if (a.id != null) void call('attachment_drop', { id: a.id }).catch(() => {})
+  if (all.length > 10) toast(t('A message can hold 10 files. {n} were left out.', { n: all.length - 10 }), 'error')
+}
 /** Views the assistant can open by name. */
 const viewOf = (v: string): Modal => (['tasks', 'reminders', 'notes', 'prompts', 'workflows', 'documents', 'saved'].includes(v) ? { kind: 'workspace', tab: v } : ({ kind: v } as Modal))
 
@@ -332,6 +345,7 @@ function subscribe(set: (p: Partial<State>) => void, get: () => App) {
   window.addEventListener('online', () => set({ online: true }))
   window.addEventListener('offline', () => set({ online: false }))
   on<Settings>('settings', (settings) => {
+    if (saving > 1 || document.documentElement.dataset.sizing) return
     applyAppearance(settings)
     set({ settings })
     void get().refreshAi()
@@ -344,7 +358,6 @@ function subscribe(set: (p: Partial<State>) => void, get: () => App) {
     set(e.conversationId === get().active ? { messages: applyChat(get().messages, e), busy } : { busy })
     if (e.type === 'done') {
       void get().refreshAi()
-      if (e.message.status === 'ok') cue('reply')
       if (sending && e.conversationId !== get().active) early = e.message
       else replied(e.message)
     }
@@ -361,12 +374,13 @@ function subscribe(set: (p: Partial<State>) => void, get: () => App) {
     } else installs[p.model] = p
     set({ installs })
   })
-  on<Reminder>('reminder', (r) => { cue('done'); get().toast(`${t('Reminder')}: ${r.text}`) })
+  // Every window shows it, one of them plays the tone.
+  on<Reminder>('reminder', (r) => { if (!new URLSearchParams(location.search).get('view')) cue('done'); get().toast(`${t('Reminder')}: ${r.text}`) })
   on<Attachment[]>('dropped', (list) => {
     list.filter((a) => a.error).forEach((a) => get().toast(a.error!, 'error'))
     const ok = list.filter((a) => !a.error)
     if (ok.length) {
-      set({ attachments: [...get().attachments, ...ok].slice(0, 10) })
+      addFiles(ok)
       if (get().screen !== 'assistant' && get().screen !== 'dashboard') get().go('assistant')
     }
   })

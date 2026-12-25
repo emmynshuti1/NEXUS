@@ -5,9 +5,9 @@ import { bubbleFrame, panelFrame } from '../../src/lib/frames'
 import { shortcutFrom, sameShortcut } from '../../src/lib/shortcuts'
 import { cited } from '../../src/components/Markdown'
 import { tasksIn } from '../../src/components/Meeting'
-import { facts, numberIn, sortRows, statsOf } from '../../src/lib/facts'
-import { docked, drop, fitSpot, parse, wrap, zone, DEFAULT_ROWS } from '../../src/lib/layout'
-import { detectLanguage, detector, guessLanguage, resample, segment, speakable, wake, windowsVoice, wordEnd } from '../../src/lib/voice'
+import { facts, numberIn, pageStart, places, sortRows, statsOf } from '../../src/lib/facts'
+import { docked, drop, edges, fitSpot, heights, parse, stretch, widths, wrap, zone, DEFAULT_ROWS } from '../../src/lib/layout'
+import { detectLanguage, guessLanguage, segment, speakable, wake, windowsVoice, wordEnd } from '../../src/lib/voice'
 import { CARDS, resolve } from '../../src/lib/cards'
 import { measure } from '../../src/lib/fit'
 import { statusOf } from '../../src/lib/status'
@@ -68,10 +68,6 @@ describe('voice', () => {
     expect(wake('Hey Nexus')).toBe('')
     expect(wake('I read about the nexus of trade')).toBeNull()
   })
-  it('resamples to 16 kHz without clipping artefacts', () => {
-    const out = resample(new Float32Array(48000).fill(2), 48000)
-    expect([out.length, Math.max(...out)]).toEqual([16000, 32767])
-  })
   it('reads prose, not markup', () => {
     expect(speakable('## Title\n**bold** `x` [link](http://a.b)\n```js\ncode()\n```')).toBe('Title bold x link Code is shown on screen.')
   })
@@ -106,11 +102,6 @@ describe('speech output', () => {
   it('leaves tables and addresses out', () => { expect(speakable('| a | b |\n|---|---|\n| 1 | 2 |\nsee https://a.b/c now')).toBe('a b 1 2 see now') })
   it('guesses the language for the offline voice', () => {
     expect([guessLanguage('Le chat est dans la maison et il dort', 'en'), guessLanguage('The cat is in the house', 'fr'), guessLanguage('こんにちは', 'en'), guessLanguage('مرحبا', 'en'), guessLanguage('OK', 'fr')]).toEqual(['fr', 'en', 'ja', 'ar', 'fr'])
-  })
-  it('separates speech from a noisy room', () => {
-    const quiet = detector(), fan = detector()
-    for (let i = 0; i < 4000; i++) { quiet(0.002); fan(0.02) }
-    expect([quiet(0.03), quiet(0.004), fan(0.021), fan(0.12)]).toEqual([true, false, false, true])
   })
 })
 describe('themes', () => {
@@ -148,6 +139,16 @@ describe('commands', () => {
     for (const id of rs.match(/\w+/g)!) expect(CARDS[id], id).toBeTruthy()
   })
   it('knows every command by a unique name', () => { const l = Object.values(COMMANDS).map((c) => c.label); expect(new Set(l).size).toBe(l.length) })
+})
+describe('finding in a file', () => {
+  const text = '[Page 1]\nOne tree. A Tree again.\n\n[Page 2]\nNothing here.\n\n[Page 12]\nThe last tree'
+  it('names the page and the how manieth place on it', () => {
+    expect(places(text, 'tree').map((p) => [p.page, p.nth, p.hit])).toEqual([[1, 0, 'tree'], [1, 1, 'Tree'], [12, 0, 'tree']])
+    expect(places(text, 'tree')[1].after).toBe(' again.')
+    expect(places('No pages, one tree', 'tree')[0]).toMatchObject({ page: 0, before: 'No pages, one ' })
+  })
+  it('does not find the marks of the pages themselves', () => { expect([places(text, 'page').length, places(text, 'x').length, places(text, '').length]).toEqual([0, 0, 0]) })
+  it('knows where a page begins', () => { expect(text.slice(pageStart(text, 12)).trim()).toBe('The last tree'); expect(pageStart(text, 99)).toBe(0) })
 })
 describe('layout', () => {
   const plain = { text: 1, icon: 1, font: 'nexus' }
@@ -254,6 +255,27 @@ describe('moving cards', () => {
     expect(parse({ rows: { system: [['logs', 'logs', 'x'], [], ['gauges']] } }).rows!.system!.flat().sort()).toEqual(DEFAULT_ROWS.system!.flat().sort())
     expect(parse({ bar: { w: 9999, right: 'yes' } })).toEqual({ bar: { w: 460 } })
   })
+  it('keeps the shares of the design for cards without a size of their own', () => {
+    const d = { a: 100, b: 200, c: 300 }
+    expect(widths(['a', 'b', 'c'], d)).toEqual([100, 200, 300])
+    expect(widths(['a', 'b', 'c'], d, { a: { w: 200 }, b: { w: 400 }, c: { w: 600 } })).toEqual([200, 400, 600])
+    // A card that comes into a row in which others were made larger
+    expect(widths(['a', 'c'], d, { a: { w: 200 } })).toEqual([200, 600])
+  })
+  it('scrolls when the rows together are taller than the screen', () => {
+    const rows = [['a'], ['b']], d = [{ least: 100, share: 200 }, { least: 100, share: 300 }]
+    expect(heights(rows, d)).toBe('minmax(100px, 200fr) minmax(100px, 300fr)')
+    expect(heights(rows, d, { a: { h: 400 }, b: { h: 300 } }, 500)).toBe('minmax(400px, 400fr) minmax(300px, 300fr)')
+    expect(heights(rows, d, { a: { h: 200 }, b: { h: 300 } }, 500)).toBe('minmax(100px, 200fr) minmax(100px, 300fr)')
+  })
+  it('moves only the edge that was taken, and never beyond the smallest size', () => {
+    const box = { left: 100, top: 100, right: 400, bottom: 300 }, s = { x: 100, y: 100, w: 300, h: 200 }, min = { w: 210, h: 130 }
+    expect([edges(box, 250, 200), edges(box, 402, 200), edges(box, 98, 101), edges(box, 500, 500)]).toEqual([null, { l: false, r: true, t: false, b: false }, { l: true, r: false, t: true, b: false }, null])
+    expect(stretch(s, edges(box, 98, 200)!, -50, 9, 1000, 800, min)).toEqual({ x: 50, y: 100, w: 350, h: 200 })
+    expect(stretch(s, edges(box, 98, 200)!, 500, 0, 1000, 800, min)).toEqual({ x: 190, y: 100, w: 210, h: 200 })
+    expect(stretch(s, edges(box, 402, 302)!, 9000, 9000, 1000, 800, min)).toEqual({ x: 100, y: 100, w: 900, h: 700 })
+  })
+  it('reads stored sizes and leaves out what makes no sense', () => { expect(parse({ sizes: { cpu: { w: 200, h: -5 }, nobody: { w: 9 }, hero: 'x', feed: { h: 1e9 } }, side: { assistant: 0.4, dashboard: 0.4, activity: 'x' } })).toEqual({ sizes: { cpu: { w: 200, h: 60 }, feed: { h: 6000 } }, side: { assistant: 0.4 } }) })
   it('gives a crowded row a second line', () => { expect(wrap([['timeline', 'storage', 'battery', 'quick', 'recent'], ['hero']], 1400, 1)).toEqual([['timeline', 'storage', 'battery', 'quick', 'recent'], ['hero']]); expect(wrap([['timeline', 'storage', 'battery', 'quick', 'recent']], 1100, 1)).toEqual([['timeline', 'storage', 'battery', 'quick'], ['recent']]); expect(wrap([['hero', 'feed']], 300, 1)).toEqual([['hero'], ['feed']]) })
   it('knows where a card would go', () => {
     const b = [{ id: 'a', l: 0, t: 0, r: 400, b: 200 }, { id: 'b', l: 412, t: 0, r: 800, b: 200 }]

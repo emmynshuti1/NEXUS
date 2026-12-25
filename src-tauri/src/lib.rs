@@ -11,17 +11,20 @@ mod db;
 mod desktop;
 mod documents;
 mod download;
+mod ear;
 mod error;
 mod extra;
 mod formats;
 mod hardware;
 mod helper;
+mod here;
 mod hotkeys;
 mod knowledge;
 mod local;
 mod logging;
 mod media;
 mod meeting;
+mod mic;
 mod monitor;
 mod more;
 mod natural;
@@ -140,11 +143,12 @@ fn toggle_quick(app: &AppHandle) {
     if let Some(w) = app.get_webview_window("quick") {
         if w.is_visible().unwrap_or(false) {
             let _ = w.hide();
+            mic::leave(app, "quick");
         } else {
             let _ = w.center();
             let _ = w.show();
             let _ = w.set_focus();
-            let _ = w.emit("quick-shown", ());
+            let _ = w.emit_to("quick", "quick-shown", ());
         }
         return;
     }
@@ -222,6 +226,11 @@ async fn desktop_shortcut(id: String) -> R<()> {
     Ok(())
 }
 
+/// Reads a text aloud in one window: the one in which the user talks with NEXUS.
+pub fn say_in_one(app: &AppHandle, text: String) -> Result<()> {
+    let to = ["talk", "quick"].into_iter().find(|l| app.get_webview_window(l).is_some_and(|w| shown(&w))).unwrap_or("main");
+    Ok(app.emit_to(to, "speak", text)?)
+}
 /// The small window for speaking, above whatever program is open. It does not take the keyboard away from that program.
 pub fn open_talk(app: &AppHandle) {
     open_small(app, "conversationMode");
@@ -229,8 +238,6 @@ pub fn open_talk(app: &AppHandle) {
 /// The same window helps with dictating and with marked text. `id` says what it is opened for.
 fn open_small(app: &AppHandle, id: &'static str) {
     keep_front();
-    // Two windows must not listen at the same time.
-    let _ = app.emit_to("main", "talk-elsewhere", ());
     control::watch(3600);
     if let Some(w) = app.get_webview_window("talk") {
         if !shown(&w) {
@@ -401,6 +408,7 @@ fn show_quietly(w: &WebviewWindow) {
 fn hide_window(w: &WebviewWindow) {
     let _ = w.hide();
     native(w, windows::Win32::UI::WindowsAndMessaging::SW_HIDE);
+    mic::leave(w.app_handle(), w.label());
     if w.label() == "talk" {
         control::rest();
     }
@@ -1245,10 +1253,37 @@ fn voice_status(st: State<AppState>) -> voice::Status {
 async fn voice_install(app: AppHandle) -> R<()> {
     voice::install(app).await
 }
-#[tauri::command]
-async fn voice_transcribe(app: AppHandle, request: tauri::ipc::Request<'_>) -> R<String> {
+/// Opens the one microphone of the program for this window. Whoever had it before is told to let go.
+#[tauri::command(async)]
+fn mic_open(app: AppHandle, window: WebviewWindow, kind: mic::Kind) -> R<u64> {
+    mic::open(&app, window.label(), kind)
+}
+/// A piece of sound: 16-bit mono, 16 000 samples a second. The header says which microphone it is from.
+#[tauri::command(async)]
+fn mic_feed(app: AppHandle, request: tauri::ipc::Request<'_>) -> R<mic::Heard> {
     let tauri::ipc::InvokeBody::Raw(b) = request.body() else { return Err(Error::invalid("Expected audio.")) };
-    voice::transcribe(&app, b.clone()).await
+    let id = request.headers().get("mic").and_then(|h| h.to_str().ok()).and_then(|h| h.parse().ok()).unwrap_or(0);
+    if b.len() > 32_000 * 30 {
+        return Err(Error::invalid("Expected audio."));
+    }
+    Ok(mic::feed(&app, id, &ear::samples(b)))
+}
+#[tauri::command(async)]
+fn mic_close(app: AppHandle, id: u64, finish: bool) -> Option<u64> {
+    mic::close(&app, id, finish)
+}
+#[tauri::command]
+async fn mic_words(app: AppHandle, part: u64) -> R<String> {
+    mic::words(&app, part).await
+}
+/// The turn to speak. There is one voice at a time in the whole program.
+#[tauri::command(async)]
+fn mouth_take(app: AppHandle, window: WebviewWindow) -> Option<u64> {
+    mic::speak(&app, window.label())
+}
+#[tauri::command(async)]
+fn mouth_done(id: u64) {
+    mic::spoken(id);
 }
 #[tauri::command]
 fn speech_options(st: State<AppState>) -> R<speech::Options> {
@@ -1261,8 +1296,28 @@ fn speech_order(st: State<AppState>) -> Vec<speech::Speaker> {
 }
 /// WAV bytes from the voice of a connected service.
 #[tauri::command]
-async fn speech_say(app: AppHandle, text: String, engine: String) -> R<tauri::ipc::Response> {
+async fn speech_say(app: AppHandle, text: String, engine: String, lang: String) -> R<tauri::ipc::Response> {
+    if engine == "here" {
+        return Ok(tauri::ipc::Response::new(here::speak(&app.state::<AppState>(), &text, &lang).await?));
+    }
     Ok(tauri::ipc::Response::new(speech::speak(&app.state::<AppState>(), &text, &engine).await?))
+}
+/// Natural voices that can be downloaded for this computer.
+#[tauri::command]
+fn voice_packs(st: State<AppState>) -> Vec<here::Voice> {
+    here::list(&st)
+}
+#[tauri::command]
+async fn voice_pack_install(app: AppHandle, lang: String) -> R<()> {
+    here::install(app, lang).await
+}
+#[tauri::command]
+fn voice_pack_remove(st: State<AppState>, lang: String) -> R<()> {
+    here::remove(&st, &lang)
+}
+#[tauri::command]
+fn speech_slow(st: State<AppState>, engine: String) {
+    speech::slow(&st, &engine);
 }
 /// Starts the natural voices, so that the first word comes without delay.
 #[tauri::command]
@@ -1271,20 +1326,19 @@ async fn natural_voices(app: AppHandle) -> R<Vec<natural::Voice>> {
 }
 /// Speaks with a natural online voice. The window hears "voice" events meanwhile. Returns when the voice has finished.
 #[tauri::command]
-async fn natural_say(app: AppHandle, window: WebviewWindow, text: String, lang: String) -> R<()> {
+async fn natural_say(app: AppHandle, window: WebviewWindow, turn: u64, part: u32, text: String, lang: String) -> R<()> {
     if text.trim().is_empty() || text.len() > 6000 || lang.len() > 12 {
         return Err(Error::invalid("That text cannot be read aloud in one piece."));
     }
+    if !mic::may_speak(turn) {
+        return Ok(());
+    }
     let st = app.state::<AppState>();
-    let r = natural::say(&st, st.id(), text, &lang, |x| { let _ = window.emit_to(window.label(), "voice", json!({"k": x.k, "i": x.i, "n": x.n})); }).await;
+    let r = natural::say(&st, turn, st.id(), text, &lang, |x| { let _ = window.emit_to(window.label(), "voice", json!({"part": part, "k": x.k, "i": x.i, "n": x.n})); }).await;
     if let Err(e) = &r {
         tracing::warn!("natural voice: {}", e.code());
     }
     r
-}
-#[tauri::command]
-fn natural_hush() {
-    natural::hush();
 }
 
 // data
@@ -1477,7 +1531,7 @@ fn build(app: &mut tauri::App) -> Result<()> {
         "show" => show_main(app),
         "new" => {
             show_main(app);
-            let _ = app.emit("navigate", "new");
+            let _ = app.emit_to("main", "navigate", "new");
         }
         "quick" => toggle_quick(app),
         "quit" => app.exit(0),
@@ -1518,6 +1572,7 @@ fn build(app: &mut tauri::App) -> Result<()> {
             t.cancel();
         }
         overlay::clear();
+        mic::hush(&to);
         let _ = to.emit("halt", ());
     });
     monitor::start(h.clone());
@@ -1604,6 +1659,7 @@ pub fn run() {
                         if app.state::<AppState>().cfg().close_to_tray {
                             api.prevent_close();
                             let _ = w.hide();
+                            mic::leave(app, "main");
                         } else {
                             app.exit(0);
                         }
@@ -1629,8 +1685,8 @@ pub fn run() {
             provider_models, ai_status, local_discover, local_recommend, local_install, local_remove, local_import, runtime_install, job_cancel,
             tasks_list, task_add, task_set, reminders_list, reminder_add, items_list, item_save, item_delete, workflows_list, workflow_save,
             workflow_run, apps_list, folders_list, folder_add, folder_remove, index, knowledge_search, document_open, model_dir_add, voice_status,
-            voice_install, voice_transcribe, data_backup, data_restore, data_export, data_clear, updates_check, update_install, link_open, calendar_open,
-            update_prepare, update_ready, speech_options, speech_order, speech_say, natural_voices, natural_say, natural_hush, avatar_get, avatar_choose, avatar_set, message_star, starred_list, insights,
+            voice_install, mic_open, mic_feed, mic_close, mic_words, mouth_take, mouth_done, data_backup, data_restore, data_export, data_clear, updates_check, update_install, link_open, calendar_open,
+            update_prepare, update_ready, speech_options, speech_order, speech_say, speech_slow, voice_packs, voice_pack_install, voice_pack_remove, natural_voices, natural_say, avatar_get, avatar_choose, avatar_set, message_star, starred_list, insights,
             briefing, weather, health, recycle_bin_empty, windows_settings, focus_start, focus_end, screen_attach, clipboard_text, helper_marked, helper_work, helper_put, dictated, meeting_state, meeting_do, preview_open, preview_bytes, preview_entry, preview_page, preview_words, preview_outside, preview_cut
         ])
         .build(tauri::generate_context!());

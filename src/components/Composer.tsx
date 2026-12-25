@@ -5,17 +5,17 @@ import { call } from '../lib/ipc'
 import { slash } from '../lib/commands'
 import { startTalk, stopSpeaking, useVoice } from '../lib/voice'
 import type { Attachment, Item } from '../lib/types'
-import { botName, onChanged, useApp } from '../store/app'
+import { addFiles, botName, onChanged, useApp } from '../store/app'
 import { Icon } from './Icon'
 import { cx, IconButton, Switch } from './ui'
 import { tint } from '../lib/theme'
 
 export async function pickFiles() {
-  const { set, toast, fail } = useApp.getState()
+  const { toast, fail } = useApp.getState()
   try {
     const list = await call<Attachment[]>('attachments_pick')
     list.filter((a) => a.error).forEach((a) => toast(a.error!, 'error'))
-    set({ attachments: [...useApp.getState().attachments, ...list.filter((a) => !a.error)].slice(0, 10) })
+    addFiles(list.filter((a) => !a.error))
   } catch (e) {
     fail(e)
   }
@@ -23,10 +23,10 @@ export async function pickFiles() {
 
 /** A picture of the screen without NEXUS on it, attached to the next message. */
 export async function grabScreen() {
-  const { set, fail, go, screen } = useApp.getState()
+  const { fail, go, screen } = useApp.getState()
   try {
     const list = await call<Attachment[]>('screen_attach')
-    set({ attachments: [...useApp.getState().attachments, ...list.filter((a) => !a.error)].slice(0, 10) })
+    addFiles(list.filter((a) => !a.error))
     if (screen !== 'assistant' && !document.querySelector('.quick-win')) go('assistant')
     setTimeout(() => document.getElementById('composer')?.focus(), 60)
   } catch (e) { fail(e) }
@@ -91,20 +91,20 @@ export function Composer({ variant }: { variant: 'dashboard' | 'assistant' | 'ac
   }, [variant, active])
   const hold = settings.voiceMode === 'hold'
   const micProps = hold
-    ? { onPointerDown: () => void voice.start(), onPointerUp: () => voice.stop(), onPointerLeave: () => voice.state === 'listening' && voice.stop(), onKeyDown: (e: React.KeyboardEvent) => e.key === ' ' && !e.repeat && void voice.start(), onKeyUp: (e: React.KeyboardEvent) => e.key === ' ' && voice.stop() }
+    ? { onPointerDown: () => void voice.start(), onPointerUp: () => voice.stop(), onPointerLeave: () => (voice.state === 'listening' || voice.state === 'opening') && voice.stop(), onKeyDown: (e: React.KeyboardEvent) => e.key === ' ' && !e.repeat && void voice.start(), onKeyUp: (e: React.KeyboardEvent) => e.key === ' ' && voice.stop() }
     : { onClick: () => voice.toggle() }
-  const micLabel = voice.state === 'listening' ? t('Stop listening') : voice.state === 'working' ? t('Recognising speech') : hold ? t('Hold to talk') : t('Speak')
+  const micLabel = voice.state === 'opening' ? t('The microphone is being opened.') : voice.state === 'listening' ? t('Stop listening') : voice.state === 'working' ? t('Recognising speech') : hold ? t('Hold to talk') : t('Speak')
   const lead = variant === 'activity' ? <Icon name="chat" size={32} stroke={1.7} /> : variant === 'assistant' ? <Diamond /> : <Icon name="mic" size={26} />
   return (
     <div className={cx('composer', variant)}>
       {menu && <ul id="slash" className="slash" role="listbox" aria-label={t('Commands')}>{choices.map((c, n) => <li key={c.key + n} id={`sl-${n}`} role="option" aria-selected={n === at} className={cx(n === at && 'on')} onMouseMove={() => setAt(n)} onMouseDown={(e) => { e.preventDefault(); c.pick(); box.current?.focus() }}><Icon name={c.icon} size={17} /><b>{c.key}</b><span>{c.hint}</span></li>)}</ul>}
-      <button type="button" className={cx('orb', voice.state)} aria-label={micLabel} title={micLabel} data-cmd="voice" data-tip={hold ? t('Hold the button while you speak, and release it to send your words to the message field.') : t('Press once and speak. Your words appear in the message field after a short pause.')} aria-pressed={voice.state === 'listening'} style={{ '--level': voice.level } as React.CSSProperties} {...micProps}>
-        {voice.state === 'working' ? <span className="spinner" /> : voice.state === 'listening' ? <Icon name="mic" size={26} /> : lead}
+      <button type="button" className={cx('orb', voice.state, voice.voice && 'hears')} aria-label={micLabel} title={micLabel} data-cmd="voice" data-tip={hold ? t('Hold the button while you speak, and release it to send your words to the message field.') : t('Press once and speak. Your words appear in the message field after a short pause.')} aria-pressed={voice.state === 'listening'} style={{ '--level': voice.level } as React.CSSProperties} {...micProps}>
+        {voice.state === 'working' || voice.state === 'opening' ? <span className="spinner" /> : voice.state === 'listening' ? <Icon name="mic" size={26} /> : lead}
       </button>
       <div className="field">
         <AttachmentList />
         <div className="field-row">
-          <textarea id="composer" ref={box} rows={1} value={draft} spellCheck placeholder={voice.state === 'listening' ? t('Listening...') : t('Ask {name} anything...', { name: botName(settings) })} aria-label={t('Message to NEXUS')}
+          <textarea id="composer" ref={box} rows={1} value={draft} spellCheck placeholder={voice.state === 'listening' ? (voice.voice ? t('I hear you…') : t('Listening...')) : t('Ask {name} anything...', { name: botName(settings) })} aria-label={t('Message to NEXUS')}
             onChange={(e) => set({ draft: e.target.value })}
             role={menu ? 'combobox' : undefined} aria-expanded={menu || undefined} aria-controls={menu ? 'slash' : undefined} aria-activedescendant={menu ? `sl-${at}` : undefined}
             onKeyDown={(e) => {

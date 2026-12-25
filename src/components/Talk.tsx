@@ -3,7 +3,7 @@ import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react
 import { t } from '../lib/i18n'
 import { call, on, toError } from '../lib/ipc'
 import { COMMANDS } from '../lib/commands'
-import { dictate, dictating, endDictation, ending, interruptTalk, detectLanguage, startTalk, stopTalk, typeTalk, useVoiceServices, useVoiceState, type Talk } from '../lib/voice'
+import { cancelDictation, dictate, dictating, endDictation, ending, interruptTalk, detectLanguage, startTalk, stopTalk, typeTalk, useVoiceServices, useVoiceState, type Talk } from '../lib/voice'
 import { botName, useApp } from '../store/app'
 import { Emblem, Icon } from './Icon'
 import { Markdown } from './Markdown'
@@ -11,7 +11,8 @@ import { Dialogs } from './Dialogs'
 import { Button, cx, IconButton } from './ui'
 import { Tips } from './Tips'
 
-const words = (talk: Talk) => ({ listening: t('Listening'), thinking: t('Thinking'), speaking: t('Speaking'), off: '' })[talk]
+/** What the small window says about itself. It says “Listening” only while the microphone is really open. */
+const words = (talk: Talk, opening = false) => (talk === 'listening' && opening ? t('One moment…') : { listening: t('Listening'), thinking: t('Thinking'), speaking: t('Speaking'), off: '' }[talk])
 
 /** The question and the answer to it. An answer to an earlier question is never shown beside a new one. */
 function useTurn() {
@@ -39,9 +40,10 @@ function Log({ turn }: { turn: ReturnType<typeof useTurn> }) {
   )
 }
 function Orb({ talk, size }: { talk: Talk; size: number }) {
-  const level = useVoiceState((s) => s.level)
+  const level = useVoiceState((s) => s.level), voice = useVoiceState((s) => s.voice), opening = useVoiceState((s) => s.state === 'opening')
+  const label = talk === 'speaking' ? t('Interrupt') : talk === 'listening' ? (voice ? t('Send now') : t('Close the microphone')) : talk === 'off' ? t('Talk with NEXUS') : words(talk)
   return (
-    <button id="talk-orb" type="button" className="talk-orb" style={{ '--level': level } as React.CSSProperties} aria-label={talk === 'speaking' ? t('Interrupt') : talk === 'listening' ? t('Send now') : talk === 'off' ? t('Talk with NEXUS') : words(talk)} onClick={() => (talk === 'off' ? startTalk() : interruptTalk())}>
+    <button id="talk-orb" type="button" className={cx('talk-orb', voice && 'hears', opening && 'opens')} style={{ '--level': voice ? level : 0 } as React.CSSProperties} title={label} aria-label={label} onClick={() => (talk === 'off' ? startTalk() : interruptTalk())}>
       <i /><i /><i /><Icon name={talk === 'speaking' ? 'speaker' : talk === 'thinking' ? 'brain' : 'mic'} size={size} stroke={1.4} />
     </button>
   )
@@ -50,7 +52,7 @@ function Orb({ talk, size }: { talk: Talk; size: number }) {
 /** A spoken conversation over the whole window: NEXUS listens, answers aloud and listens again. */
 export function TalkView() {
   const turn = useTurn(), { talk } = turn
-  const running = talk !== 'off'
+  const running = talk !== 'off', opening = useVoiceState((s) => s.state === 'opening'), voice = useVoiceState((s) => s.voice)
   useEffect(() => {
     if (!running) return
     const h = (e: KeyboardEvent) => {
@@ -64,11 +66,11 @@ export function TalkView() {
     return () => window.removeEventListener('keydown', h, true)
   }, [running])
   if (!running) return null
-  const tip = { listening: t('Speak now. A short pause sends it.'), thinking: t('One moment.'), speaking: t('Press the circle to interrupt.'), off: '' }[talk]
+  const tip = { listening: opening ? t('The microphone is being opened.') : voice ? t('I hear you. A short pause sends it.') : t('Speak now. A short pause sends it.'), thinking: t('One moment.'), speaking: t('Press the circle to interrupt.'), off: '' }[talk]
   return (
     <div className={cx('talk', talk)} role="dialog" aria-modal="true" aria-label={t('Talk with NEXUS')}>
       <Orb talk={talk} size={46} />
-      <h2 role="status">{words(talk)}</h2><p className="talk-tip">{tip}</p>
+      <h2 role="status">{words(talk, opening)}</h2><p className="talk-tip">{tip}</p>
       <Log turn={turn} />
       <button type="button" className="btn" onClick={() => stopTalk()}><Icon name="close" size={14} />{t('End conversation')}<kbd>Esc</kbd></button>
     </div>
@@ -139,10 +141,10 @@ function Dictate({ done }: { done: (why: string) => void }) {
       finally { setBusy((n) => n - 1) }
     }, done)
   }, [done, fail])
-  useEffect(() => { const first = setTimeout(begin, 30), again = () => { if (dictating()) endDictation(); else begin() }; window.addEventListener('nexus-dictate', again); return () => { clearTimeout(first); window.removeEventListener('nexus-dictate', again); endDictation() } }, [begin])
-  const on = state === 'listening'
-  return <><div className="talk-mid" data-grow=""><button type="button" className="talk-orb" style={{ '--level': level } as React.CSSProperties} aria-label={on ? t('Stop') : t('Dictate')} onClick={() => (on ? endDictation() : begin())}><i /><i /><i /><Icon name={on ? 'mic' : 'edit'} size={20} stroke={1.4} /></button>
-    <div className="talk-log" tabIndex={0} role="log" aria-label={t('Written so far')}>{text ? <p className="talk-me">{text}</p> : <p className="talk-tip">{on ? t('Speak. Every pause writes a sentence where your cursor is.') : t('One moment.')}</p>}{busy > 0 && <p className="talk-act"><span className="spinner" />{t('Writing…')}</p>}</div></div>
+  useEffect(() => { const first = setTimeout(begin, 30), again = () => { if (dictating()) endDictation(); else begin() }; window.addEventListener('nexus-dictate', again); return () => { clearTimeout(first); window.removeEventListener('nexus-dictate', again); cancelDictation() } }, [begin])
+  const on = state === 'listening' || state === 'opening', voice = useVoiceState((s) => s.voice)
+  return <><div className="talk-mid" data-grow=""><button type="button" className={cx('talk-orb', voice && 'hears', state === 'opening' && 'opens')} style={{ '--level': voice ? level : 0 } as React.CSSProperties} aria-label={on ? t('Stop') : t('Dictate')} onClick={() => (on ? endDictation() : begin())}><i /><i /><i /><Icon name={on ? 'mic' : 'edit'} size={20} stroke={1.4} /></button>
+    <div className="talk-log" tabIndex={0} role="log" aria-label={t('Written so far')}>{text ? <p className="talk-me">{text}</p> : <p className="talk-tip">{state === 'listening' ? t('Speak. Every pause writes a sentence where your cursor is.') : t('One moment.')}</p>}{busy > 0 && <p className="talk-act"><span className="spinner" />{t('Writing…')}</p>}</div></div>
     <footer className="talk-foot"><label><input type="checkbox" checked={settings.dictationClean} onChange={(e) => void save({ dictationClean: e.target.checked })} />{t('Without “um”, with punctuation')}</label></footer></>
 }
 
@@ -184,6 +186,8 @@ export function TalkPanel() {
   const need = () => { const b = body.current ?? document.querySelector<HTMLElement>('[data-grow]'); if (!b) return 0; if (b.classList.contains('talk-write')) return innerHeight - b.clientHeight + b.scrollHeight + 4; const log = b.querySelector<HTMLElement>('.talk-log'); return innerHeight - b.clientHeight + (log ? Math.max(62, log.scrollHeight + 10) : a ? b.scrollHeight : 62) }
   const win = useWindow(need, [turn.text, turn.heard, turn.wrong, turn.act, turn.writing, a?.id, talk, mode, grown])
   const grab = useGrab(win.drag), whole = useGrab(win.drag, true)
+  const opening = useVoiceState((s) => s.state === 'opening'), voice = useVoiceState((s) => s.voice)
+  /** The window has just appeared. */ const fresh = useRef(true)
   const small = useRef(win.mini), current = useRef<Mode>(mode)
   current.current = mode
   small.current = win.mini
@@ -195,10 +199,15 @@ export function TalkPanel() {
       if (id === 'writeTools') { stopTalk(); endDictation(); if (current.current === 'write') window.dispatchEvent(new Event('nexus-write')); setMode('write'); return }
       endDictation()
       setMode('talk')
+      const first = fresh.current
+      fresh.current = false
+      // Whoever prefers it opens the window first and the microphone with the round button.
+      if (id === 'conversationMode' && first && !useApp.getState().settings.talkListens) return
       setTimeout(() => COMMANDS[id]?.run(), 60)
     }
     void call<string | null>('pending_command').then(go).catch(() => {})
-    return on<string>('run-command', go)
+    const offs = [on<string>('run-command', go), on('left', () => { fresh.current = true; setMode('talk') })]
+    return () => offs.forEach((f) => f())
   }, []) // eslint-disable-line react-hooks/exhaustive-deps
   // What the other two uses of this window show changes by itself.
   useEffect(() => { if (mode === 'talk') return; const o = new MutationObserver(() => setGrown((n) => n + 1)), el = document.querySelector('.talk-win'); if (el) o.observe(el, { childList: true, subtree: true, characterData: true }); return () => o.disconnect() }, [mode])
@@ -210,10 +219,10 @@ export function TalkPanel() {
     if (talk !== 'off') { was.current = true; return }
     if (!was.current) return
     was.current = false
-    const h = setTimeout(() => { if (ending.by !== 'error' && !small.current && !(ending.by === 'silence' && over.current) && !typed.current && useVoiceState.getState().talk === 'off') hide() }, 700)
+    const h = setTimeout(() => { if (ending.by !== 'error' && ending.by !== 'pause' && !small.current && !(ending.by === 'silence' && over.current) && !typed.current && useVoiceState.getState().talk === 'off') hide() }, 700)
     return () => clearTimeout(h)
   }, [talk])
-  const shut = () => { stopTalk(); endDictation(); setMode('talk'); if (small.current) win.shrink(false); hide() }
+  const shut = () => { stopTalk(); cancelDictation(); setMode('talk'); if (small.current) win.shrink(false); hide() }
   useEffect(() => {
     const h = (e: KeyboardEvent) => { if (e.key === 'Escape' && !document.querySelector('dialog[open]')) { if (useVoiceState.getState().talk === 'off') shut(); else stopTalk() } }
     window.addEventListener('keydown', h)
@@ -228,7 +237,7 @@ export function TalkPanel() {
   }
   return (
     <div className={cx('talk-win', talk)} onPointerEnter={() => { over.current = true }} onPointerLeave={() => { over.current = false }} {...grab}>
-      <header onDoubleClick={(e) => { if (!(e.target as HTMLElement).closest('button')) win.usual() }} title={t('Drag to move')}><Emblem size={20} /><em role="status">{mode === 'dictate' ? t('Dictate') : mode === 'write' ? t('Writing help') : talk === 'off' ? botName(settings) : words(talk)}</em><span className="grow" />
+      <header onDoubleClick={(e) => { if (!(e.target as HTMLElement).closest('button')) win.usual() }} title={t('Drag to move')}><Emblem size={20} /><em role="status">{mode === 'dictate' ? t('Dictate') : mode === 'write' ? t('Writing help') : talk === 'off' ? botName(settings) : words(talk, opening)}</em><span className="grow" />
         <IconButton icon="external" size={14} label={t('Open in NEXUS')} onClick={() => { stopTalk(); void call('window_action', { action: active == null ? 'main' : `main/${active}` }); hide() }} />
         <IconButton icon="min" size={13} label={t('Shrink to a button')} tip={t('NEXUS stays on the screen as a small round button and goes on listening and speaking.')} onClick={() => win.shrink(true)} />
         <IconButton icon="close" size={12} label={t('Close')} onClick={shut} /></header>
@@ -239,7 +248,7 @@ export function TalkPanel() {
           {a.reason && <p>{a.reason}</p>}
           <div><Button onClick={() => answer(false)}>{t('Do not allow')}</Button>{a.remember && <Button onClick={() => answer(true, true)}>{a.remember === 'group' ? t('Allow all steps') : t('Allow in this conversation')}</Button>}<Button tone={a.risk === 'danger' ? 'danger' : 'primary'} onClick={() => answer(true)}>{t('Allow once')}</Button></div>
         </div>
-      ) : mode === 'dictate' ? <Dictate done={finished} /> : mode === 'write' ? <Write shut={shut} /> : <div ref={body} className="talk-mid"><Orb talk={talk} size={20} />{turn.heard || turn.text || turn.writing || turn.act || turn.wrong ? <Log turn={turn} /> : <p className="talk-tip">{talk === 'listening' ? t('Speak now. A short pause sends it.') : t('Press the circle and speak, or type below.')}</p>}</div>}
+      ) : mode === 'dictate' ? <Dictate done={finished} /> : mode === 'write' ? <Write shut={shut} /> : <div ref={body} className="talk-mid"><Orb talk={talk} size={20} />{turn.heard || turn.text || turn.writing || turn.act || turn.wrong ? <Log turn={turn} /> : <p className="talk-tip">{talk === 'listening' ? (opening ? t('The microphone is being opened.') : voice ? t('I hear you. A short pause sends it.') : t('Speak now. A short pause sends it.')) : t('Press the circle and speak, or type below.')}</p>}</div>}
       {mode === 'talk' && <form onSubmit={submit}>
         <input value={text} onChange={(e) => set(e.target.value)} placeholder={t('Or type here…')} aria-label={t('Message to NEXUS')} />
         {text.trim() ? <IconButton icon="send" size={17} type="submit" className="talk-go" label={t('Send')} /> : talk !== 'off' && <IconButton icon="stop" size={15} className="talk-go" label={t('Stop')} onClick={() => { if (active != null) void call('chat_cancel', { conversation: active }); stopTalk() }} />}

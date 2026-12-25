@@ -125,11 +125,12 @@ function Announcer() {
   return <><div className="sr" aria-live="polite">{text}</div>{flash && <div className="flash" aria-hidden="true" />}</>
 }
 
+/** The microphone is open somewhere outside this view: hands-free, or in one of the small windows. */
 function MicBanner() {
-  const { hands } = useVoice()
-  const save = useApp((s) => s.save)
-  if (!hands) return null
-  return <div className="mic-banner" role="status"><Icon name="mic" size={15} />{t('The microphone is open. Say “Nexus” and your request.')}<button type="button" onClick={() => void save({ voiceActivation: false })}>{t('Turn off')}</button></div>
+  const { hands, mic } = useVoice(), save = useApp((s) => s.save)
+  if (hands) return <div className="mic-banner" role="status"><Icon name="mic" size={15} />{t('The microphone is open. Say “Nexus” and your request.')}<button type="button" onClick={() => void save({ voiceActivation: false })}>{t('Turn off')}</button></div>
+  if (!mic || mic.window === 'main' || mic.kind === 'wake') return null
+  return <div className="mic-banner" role="status"><Icon name="mic" size={15} />{t('The microphone is open in the small window.')}<button type="button" onClick={() => void call('mic_close', { id: mic.id, finish: false }).catch(() => {})}>{t('Close the microphone')}</button></div>
 }
 
 function Main({ covered: splash }: { covered: boolean }) {

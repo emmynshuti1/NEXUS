@@ -465,6 +465,31 @@ function Prompt({ m, onClose }: { m: Extract<Modal, { kind: 'prompt' }>; onClose
   return <Dialog title={m.title} onClose={onClose} footer={<><Button onClick={onClose}>{t('Cancel')}</Button><Button tone="primary" onClick={ok}>{m.action}</Button></>}><form className="form" onSubmit={(e) => { e.preventDefault(); ok() }}><label>{m.label}<input autoFocus data-autofocus="" value={v} onFocus={(e) => e.target.select()} onChange={(e) => set(e.target.value)} /></label></form></Dialog>
 }
 
+/** A folder of conversations as a project: its name, and what the assistant should know in it. */
+function FolderView({ name, onClose }: { name: string; onClose: () => void }) {
+  const { settings, conversations, save, fail, toast, loadConversations } = useApp()
+  const [title, setTitle] = useState(name), [note, setNote] = useState(settings.folderNotes?.[name] ?? ''), [busy, setBusy] = useState(false)
+  const list = conversations.filter((c) => c.folder === name)
+  const move = async (to: string, text: string) => {
+    setBusy(true)
+    try {
+      if (to !== name) for (const c of list) await call('conversation_update', { id: c.id, patch: { folder: to } })
+      const notes = { ...settings.folderNotes }
+      delete notes[name]
+      // Two folders with one name become one. What was known in the other one stays.
+      if (to && text.trim()) notes[to] = to !== name && notes[to] && notes[to] !== text ? `${notes[to]}\n${text}` : text
+      await save({ folderNotes: notes })
+      await loadConversations()
+      onClose()
+    } catch (e) { fail(e); setBusy(false) }
+  }
+  const ok = () => void move(title.trim() || name, note).then(() => toast(t('Saved'), 'ok'))
+  return <Dialog title={t('Folder “{name}”', { name })} onClose={onClose} footer={<><Button tone="danger" disabled={busy} onClick={() => useApp.getState().open({ kind: 'confirm', title: t('Remove the folder?'), body: t('Its conversations stay. What you have written for NEXUS about this folder is deleted.'), action: t('Remove'), danger: true, run: () => move('', '') })}>{t('Remove the folder')}</Button><span className="grow" /><Button onClick={onClose}>{t('Cancel')}</Button><Button tone="primary" busy={busy} onClick={ok}>{t('Save')}</Button></>}>
+    <form className="form" onSubmit={(e) => { e.preventDefault(); ok() }}><label>{t('Name')}<input data-autofocus="" autoFocus value={title} maxLength={60} onChange={(e) => setTitle(e.target.value)} /></label>
+      <label>{t('What NEXUS should know here')}<textarea rows={7} value={note} onChange={(e) => setNote(e.target.value)} placeholder={t('For example: This is about my thesis on soil erosion. Answer in French, name your sources, and keep to the APA style.')} /></label></form>
+    <p className="hint">{t('This goes along with every question in this folder, so you need not explain it again. Removing the folder keeps its {n} conversations.', { n: list.length })}</p></Dialog>
+}
+
 function One({ m, onClose }: { m: Modal; onClose: () => void }) {
   switch (m.kind) {
     case 'info': return <Info onClose={onClose} />
@@ -474,6 +499,7 @@ function One({ m, onClose }: { m: Modal; onClose: () => void }) {
     case 'processes': return <Processes onClose={onClose} />
     case 'disks': return <Disks onClose={onClose} />
     case 'task': return <NewTask onClose={onClose} />
+    case 'folder': return <FolderView name={m.name} onClose={onClose} />
     case 'calendar': return <Calendar onClose={onClose} />
     case 'workspace': return <Workspace tab={m.tab} onClose={onClose} />
     case 'updates': return <Dialog title={t('Updates')} onClose={onClose}><UpdatesView /></Dialog>

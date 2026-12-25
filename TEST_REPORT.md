@@ -1,6 +1,6 @@
-# Test report, NEXUS 1.4
+# Test report, NEXUS 1.5
 
-Written for 1.4.0. Parts that did not change were checked with earlier versions and are marked so.
+Written for 1.5.0. Parts that did not change were checked with earlier versions and are marked so.
 
 This report says what was checked, how, and what was not. "Live" means the real application against the real service or device. "Mock" means a local stand-in server that speaks the provider's protocol.
 
@@ -10,10 +10,10 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 
 | Area | Result |
 |---|---|
-| Automated tests | 173 core tests, 67 unit tests, 1291 interface checks: all pass |
+| Automated tests | 179 core tests, 72 unit tests, 1378 interface checks: all pass |
 | Small window for talking | Verified live with the real mouse: moved, resized, shrunk, closed, opened again |
 | Natural online voices | Verified live, with the real voices of Edge and a real Gemini model behind them |
-| Dictating and marked text in another program | Verified live with the real shortcuts. A test sound stood in for the microphone |
+| Dictating and marked text in another program | Verified live with the real shortcuts. A recorded voice stood in for the microphone |
 | Preview | Verified live with real files |
 | Actions of the assistant | 271 of 308 run live in the real program on a clean machine, 169 of them on the laptop as well. Power actions were not run |
 | Another model steps in | Verified live, with a stand-in online service that fails in five ways and with a real local model |
@@ -24,6 +24,29 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 | Voice of a provider | Verified with a stand-in provider and real sound. With the owner's free Gemini key, the program itself showed that its limit of 10 texts a day was used up, and changed to the natural voices |
 | Gemini chat | Verified live through the program with the owner's key |
 | OpenAI, Claude | Protocol verified with mocks |
+
+## New in 1.5.0
+
+The owner reported words nobody had said, a microphone that stayed open, and two equal voices at once. The tests of 1.4 had used a stand-in tone for the voice of a person and had looked at one window only. Each fault was first reproduced in the published 1.4.0 with the new test, and then checked again in 1.5.0.
+
+| Check | How | 1.4.0 | 1.5.0 |
+|---|---|---|---|
+| One microphone and one voice with two windows open | Live, the real program, a recorded human voice in place of the microphone | Both windows began to listen | One window listens, each sentence is spoken once |
+| Keyboard, fan and tones for nine seconds | Live | Sent to be recognised, five recordings | Nothing sent |
+| The microphone closes when nobody speaks | Live | Stayed open | Closed after 15 seconds |
+| The window is closed while its microphone still opens | Live | Went on recording | No microphone, no words |
+| 480 recordings of 40 everyday noises (ESC-50), loud and soft | By hand, the detector of the program | 480 taken for speech | 26, nearly all laughing, coughing or crying |
+| 160 recordings of sentences by people and voices in four languages, normal, quiet and with noise behind them | The same | | None missed |
+| 96 recordings of single words | The same | | 85 heard |
+| Stopping a voice in the moment it begins, a text that arrives late, one Edge that ends while another starts | Live with the real voices, muted | | Never a second voice |
+| Real Gemini | Live, through the program with the owner's key | | The recorded sentence written word for word. A whole spoken conversation in Kinyarwanda, written along with the voice |
+| The Kinyarwanda voice on this computer | Its recording was given to Gemini to write down | | Understood nearly word for word. A person has not judged how it sounds |
+| Downloading, speaking and removing a voice for this computer | Live | | Pass |
+| Page numbers, finding, small pages, contents, going on where one stopped, questions beside the file | Automated, a file of 40 pages, slides and a document | The number could not be deleted | Pass |
+| Changing the size of cards, rows, columns, free cards and the free sidebar | Automated with a pointer | | Pass. Nothing is cut off |
+| Restless visitor: presses anything at random, 12 visits of 70 to 150 seconds in two languages and four sizes | `node tests/visual/monkey.mjs` | | No fault, no window left open |
+
+**Not run in 1.5**: a real microphone in a real room, the judgement of how the voices sound, and downloaded voices other than Kinyarwanda, French and Swahili.
 
 ## New in 1.4.0
 
@@ -75,11 +98,11 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 
 | Suite | Command | Result |
 |---|---|---|
-| Core | `cargo test --lib` | 173 passed, 4 left out, because they touch the real desktop, real services, the voices of Edge or the loudspeaker (run by hand, passed) |
+| Core | `cargo test --lib` | 179 passed, 6 left out, because they touch the real desktop, real services, the voices of Edge or the loudspeaker (run by hand, passed) |
 | Static checks | `cargo clippy -- -D warnings`, `eslint`, `tsc` | clean |
-| Interface units | `npm test` | 67 passed |
-| Interface: 259 interactions, accessibility rules on 58 views, 470 layouts, 504 checks with very long texts | `npm run test:ui` | 1291 passed |
-| French coverage | `npm run strings` | 2199 strings, 0 untranslated |
+| Interface units | `npm test` | 72 passed |
+| Interface: 346 interactions, accessibility rules on 58 views, 470 layouts, 504 checks with very long texts | `npm run test:ui` | 1378 passed |
+| French coverage | `npm run strings` | 2282 strings, 0 untranslated |
 
 The interface suites use fixed demonstration data. They prove the interface, not the services behind it.
 

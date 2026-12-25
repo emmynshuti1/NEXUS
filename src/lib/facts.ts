@@ -46,3 +46,22 @@ export function statsOf(cells: string[]): { numbers: number; sum: number; min: n
   const real = values.length >= full.length * 0.6 ? values : []
   return { numbers: real.length, sum: real.reduce((a, b) => a + b, 0), min: real.reduce((a, b) => Math.min(a, b), Infinity), max: real.reduce((a, b) => Math.max(a, b), -Infinity), different: new Set(full).size, values: real }
 }
+
+/** A place where the searched words stand: the page if the file has pages, and the how manieth on it. */
+export interface Place { page: number; nth: number; before: string; hit: string; after: string }
+export function places(text: string, find: string, most = 500): Place[] {
+  const q = find.trim().toLowerCase()
+  if (q.length < 2) return []
+  const low = text.toLowerCase(), marks = [...text.matchAll(/^\[(?:Page|Slide) (\d+)\]$/gm)].map((m) => ({ at: m.index, page: +m[1], end: m.index + m[0].length })), out: Place[] = []
+  let k = -1, nth = 0
+  for (let i = low.indexOf(q); i >= 0 && out.length < most; i = low.indexOf(q, i + q.length)) {
+    while (marks[k + 1] && marks[k + 1].at <= i) { k++; nth = 0 }
+    // The mark of a page is not a part of the file.
+    if (marks[k] && i < marks[k].end) continue
+    const from = Math.max(marks[k]?.end ?? 0, i - 34), line = (s: string) => s.replace(/\s+/g, ' ')
+    out.push({ page: marks[k]?.page ?? 0, nth: nth++, before: line(text.slice(from, i)).trimStart(), hit: text.slice(i, i + q.length), after: line(text.slice(i + q.length, Math.min(marks[k + 1]?.at ?? Infinity, i + q.length + 60))).trimEnd() })
+  }
+  return out
+}
+/** Where a page begins in the text, or its beginning. */
+export const pageStart = (text: string, page: number): number => { const m = new RegExp(`^\\[(?:Page|Slide) ${page}\\]$`, 'm').exec(text); return m ? m.index + m[0].length : 0 }

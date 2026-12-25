@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { CARDS } from '../lib/cards'
-import { drop, COLUMN, fitSpot, layoutNow, setLayout, useArranged, useLayout, useRoom, zone, type Box, type Drop, type Spot } from '../lib/layout'
+import { drop, COLUMN, edges, fitSpot, stretch, layoutNow, setLayout, useArranged, useLayout, useRoom, zone, type Box, type Drop, type Spot } from '../lib/layout'
+import { useEdges } from '../lib/resize'
 import { t } from '../lib/i18n'
 import type { Screen } from '../lib/types'
 import { Icon } from './Icon'
@@ -15,9 +16,10 @@ const PRESS = 'button,input,select,textarea,a,label,[role="menu"],[role="slider"
 export function Board({ screen, className, style, children, show }: { screen: Screen; className?: string; style?: CSSProperties; children: ReactNode; show: (id: string) => ReactNode }) {
   const area = useRef<HTMLDivElement>(null), { free } = useArranged(screen), room = useRoom()
   const [held, setHeld] = useState<Held | null>(null)
-  const stop = useRef<(() => void) | null>(null)
+  const stop = useRef<(() => void) | null>(null), size = useEdges(screen, area, room)
   useEffect(() => () => stop.current?.(), [])
   const grab = (e: React.PointerEvent) => {
+    if (size.press(e)) return
     const at = e.target as HTMLElement
     if (e.button !== 0 || !room || at.closest(PRESS) || !at.closest('.panel-head, .screen-head, .card > header, .timeline > header, .hero-in, .card-grip')) return
     const card = at.closest<HTMLElement>('[data-card]'), id = card?.dataset.card, box = area.current
@@ -60,9 +62,10 @@ export function Board({ screen, className, style, children, show }: { screen: Sc
     stop.current = () => { delete document.documentElement.dataset.moving; window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', up); window.removeEventListener('pointercancel', off); window.removeEventListener('blur', off); window.removeEventListener('keydown', esc, true) }
   }
   return (
-    <div ref={area} className={cx('board', className)} style={style} onPointerDown={grab}>
+    <div ref={area} className={cx('board', className, size.at && `size-${size.at.cursor}`)} style={style} onPointerDown={grab} onPointerMove={size.look} onPointerLeave={size.leave} onDoubleClick={size.usual}>
       {children}
       {free.map(([id, s], i) => <FreeCard key={id} id={id} spot={s} z={i} area={area}>{show(id)}</FreeCard>)}
+      {size.at?.line && !held && <span className={cx('size-line', size.at.cursor)} style={size.at.line} aria-hidden="true" />}
       {held && <Ghost held={held} area={area} />}
     </div>
   )
@@ -141,11 +144,27 @@ export function placeBar(way: Way, at?: Spot) {
   if (way === 'free') bar.free = at ?? { x: 0.06, y: 0.14, w: 0.18, h: 0.78 }
   setLayout({ ...l, bar }, t('The sidebar has been moved.'))
 }
+const MIN = { w: 210, h: 320 }
+const cursorOf = (e: NonNullable<ReturnType<typeof edges>>) => ((e.l && e.t) || (e.r && e.b) ? 'nwse' : (e.l && e.b) || (e.r && e.t) ? 'nesw' : e.l || e.r ? 'ew' : 'ns')
+/** A sidebar that lies freely can be taken at each of its edges, like a window. */
+function stretchBar(e: React.PointerEvent<HTMLElement>): boolean {
+  const r = e.currentTarget.getBoundingClientRect(), app = e.currentTarget.closest<HTMLElement>('.app')!, a = app.getBoundingClientRect(), at = (e.target as HTMLElement).closest('.side-grip') ? null : edges(r, e.clientX, e.clientY, 5)
+  if (!at || document.documentElement.classList.contains('w1420')) return false
+  e.preventDefault()
+  const x0 = e.clientX, y0 = e.clientY, from = { x: r.left - a.left, y: r.top - a.top, w: r.width, h: r.height }
+  let now: Spot | null = null
+  const go = (p: PointerEvent) => { const s = stretch(from, at, p.clientX - x0, p.clientY - y0, a.width, a.height, MIN); now = { x: s.x / a.width, y: s.y / a.height, w: s.w / a.width, h: s.h / a.height }; for (const [k, v] of [['--fx', now.x], ['--fy', now.y], ['--fw', now.w], ['--fh', now.h]] as const) app.style.setProperty(k, `${v * 100}%`) }
+  const up = () => { window.removeEventListener('pointermove', go); window.removeEventListener('pointerup', up); delete document.documentElement.dataset.sizing; if (now) { const l = layoutNow(); setLayout({ ...l, bar: { ...l.bar, free: now } }) } }
+  document.documentElement.dataset.sizing = cursorOf(at)
+  window.addEventListener('pointermove', go); window.addEventListener('pointerup', up)
+  return true
+}
 /** Moving the sidebar by any part of it that is not a button, and changing its width at its inner edge. */
 export function useBarDrag() {
   const [ghost, set] = useState<{ x: number; y: number; w: number; h: number; way: Way } | null>(null)
   const move = (e: React.PointerEvent<HTMLElement>) => {
     if (e.button !== 0 || (e.target as HTMLElement).closest(PRESS) || document.documentElement.classList.contains('w860')) return
+    if (layoutNow().bar?.free && stretchBar(e)) return
     const el = e.currentTarget, app = el.closest('.app')!.getBoundingClientRect(), r = el.getBoundingClientRect(), dx = e.clientX - r.left, dy = e.clientY - r.top, x0 = e.clientX, y0 = e.clientY
     const free = !document.documentElement.classList.contains('w1420')
     let now: typeof ghost = null
@@ -189,5 +208,6 @@ export function useBarDrag() {
     el.addEventListener('pointerup', up)
   }
   const view = ghost && <div className="moving" aria-hidden="true"><div className="held" style={{ left: ghost.x, top: ghost.y, width: ghost.w, height: ghost.h }}><Icon name="sidebar" size={22} /><b>{t('Sidebar')}</b><small>{ghost.way === 'left' ? t('On the left') : ghost.way === 'right' ? t('On the right') : t('Leave it here')}</small></div></div>
-  return { move, width, view }
+  const look = (e: React.PointerEvent<HTMLElement>) => { if (e.buttons) return; const at = layoutNow().bar?.free && !(e.target as HTMLElement).closest('.side-grip') ? edges(e.currentTarget.getBoundingClientRect(), e.clientX, e.clientY, 5) : null, c = at ? `${cursorOf(at)}-resize` : ''; if (e.currentTarget.style.cursor !== c) e.currentTarget.style.cursor = c }
+  return { move, look, width, view }
 }

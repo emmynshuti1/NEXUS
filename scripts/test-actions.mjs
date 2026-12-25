@@ -152,7 +152,7 @@ if (part('control') && !safe && !voiceOnly) { // operating another program: a sm
   const csc = 'C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe', prog = join(dir, 'NxTestWindow.exe'), state = join(dir, 'state.txt')
   execFileSync(csc, ['/nologo', '/target:winexe', `/out:${prog}`, '/r:System.Windows.Forms.dll', '/r:System.Drawing.dll', resolve('scripts/test-window.cs')], { stdio: 'inherit' })
   const w = spawn(prog, [state], { detached: true, stdio: 'ignore' }); await page.waitForTimeout(3500)
-  const W = 'NxTestWindow', now = () => Object.fromEntries(readFileSync(state, 'utf8').split('\n').filter(Boolean).map((l) => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1).trim()]))
+  const W = 'NxTestWindow', now = () => { for (;;) { try { const v = Object.fromEntries(readFileSync(state, 'utf8').split('\n').filter(Boolean).map((l) => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1).trim()])); if ('deleted' in v) return v } catch { /* it is being written */ } } }
   const inside = async (name, want) => { await page.waitForTimeout(250); const s = now(); check(name, Object.entries(want).every(([k, v]) => s[k] === v), s) }
   await act('read_window', { window: W }, /field “Name”[\s\S]*button “Count”/); await act('fill_field', { window: W, field: 'Name', text: 'Ann é 你好' }, /Filled in/); await inside('text arrives in every script', { name: 'Ann é 你好' })
   shot('filled'); await act('fill_form', { window: W, fields: 'Name: Bob\nCity: Kigali' }, /Name, City/); await inside('a form is filled in', { name: 'Bob', city: 'Kigali' })

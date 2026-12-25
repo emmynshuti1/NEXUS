@@ -21,7 +21,7 @@ This project follows [Semantic Versioning](https://semver.org).
 - A silent online model is given up after 9 to 35 seconds, depending on its size, instead of a minute
 
 ### Fixed
-- The small window for talking could not be moved, showed no answer and spoke nothing, and closing it did nothing
+- The small window for talking could not be moved, showed no answer showed no answer and spoke nothing, and closing it did nothing. In the first seconds, clicks on it could be undone when another program was open
 - An English voice of Windows read texts in other languages. A voice now never reads a language it does not know
 - After ten spoken sentences a free Gemini key was used up for the day, and NEXUS did not say so. The next voice now takes over at once, and used-up limits are remembered
 - “Speak French” changed the language of the menus and turned the voice on instead of getting an answer in French

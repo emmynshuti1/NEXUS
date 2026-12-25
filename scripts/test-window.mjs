@@ -83,7 +83,17 @@ const open = async () => { const r = await invoke(page, 'chat_send', { args: { c
 const talk = () => browser.contexts()[0].pages().find((p) => p.url().includes('view=talk'))
 const until = async (f, ms = 8000) => { for (const end = Date.now() + ms; Date.now() < end;) { const v = await f(); if (v) return v; await sleep(120) } return f() }
 
-check('the small window opens', await open()); await sleep(1500)
+// Another program is in front, as in real life. It is also the one that is written into later.
+let mouse = !process.argv.includes('--no-mouse')
+if (mouse && !process.env.CI) { mouse = !!(await until(() => +ps('idle') >= 15, 240_000)); if (!mouse) console.log('somebody is using this computer, so the mouse was left alone') }
+let w = null; const state = join(dir, 'state.txt')
+if (mouse && (process.env.CI || process.argv.includes('--keys'))) {
+  const csc = 'C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe', prog = join(dir, 'NxTestWindow.exe')
+  execFileSync(csc, ['/nologo', '/target:winexe', `/out:${prog}`, '/r:System.Windows.Forms.dll', '/r:System.Drawing.dll', resolve('scripts/test-window.cs')], { stdio: 'inherit' })
+  w = spawn(prog, [state], { stdio: 'ignore' }); await until(() => existsSync(state)); await sleep(1500)
+  const t = ps('windows', w.pid).split(/\r?\n/).find((l) => l.endsWith('Window for tests')).split(' ').map(Number); ps('click', t[0] + 200, t[1] + 14); await sleep(400)
+}
+check('the small window opens', await open()); await sleep(w ? 300 : 1500)
 const small = talk()
 await small.waitForSelector('.talk-win'); await small.evaluate(() => { navigator.mediaDevices.getUserMedia = async () => { const c = new AudioContext(), o = c.createOscillator(), g = c.createGain(), d = c.createMediaStreamDestination(); o.frequency.value = 220; g.gain.value = 0.5; o.connect(g).connect(d); o.start(); setTimeout(() => { g.gain.value = 0 }, 1400); return d.stream } })
 const f = await small.evaluate(() => devicePixelRatio), first = win()
@@ -92,8 +102,6 @@ await small.screenshot({ path: `${out}/talk-small.png` })
 const at = async (sel) => { const r = await small.locator(sel).first().boundingBox({ timeout: 5000 }).catch(async (e) => { console.log('page:', await small.evaluate(() => document.body.innerHTML.slice(0, 900)), win()); throw e }), w = win(); return [Math.round(w.x + (r.x + r.width / 2) * f), Math.round(w.y + (r.y + r.height / 2) * f)] }
 
 // ---------- the real mouse
-let mouse = !process.argv.includes('--no-mouse')
-if (mouse && !process.env.CI) { mouse = !!(await until(() => +ps('idle') >= 15, 240_000)); if (!mouse) console.log('somebody is using this computer, so the mouse was left alone') }
 const near = (a, b, d = 14) => Math.abs(a - b) <= d
 if (mouse) {
   const head = await at('.talk-win header em')
@@ -159,11 +167,8 @@ await small.click('.talk-win [aria-label="Close"]'); await until(() => !win()); 
 }
 
 // ---------- dictating into another program and correcting marked text there, with the real shortcuts
-if (mouse && (process.env.CI || process.argv.includes('--keys'))) {
-  const csc = 'C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe', prog = join(dir, 'NxTestWindow.exe'), state = join(dir, 'state.txt')
-  execFileSync(csc, ['/nologo', '/target:winexe', `/out:${prog}`, '/r:System.Windows.Forms.dll', '/r:System.Drawing.dll', resolve('scripts/test-window.cs')], { stdio: 'inherit' })
+if (w) {
   await invoke(page, 'settings_set', { patch: { sttEngine: id } }); await invoke(page, 'window_action', { action: 'minimize' })
-  const w = spawn(prog, [state], { stdio: 'ignore' }); await until(() => existsSync(state)); await sleep(1500)
   const box = () => ps('windows', w.pid).split(/\r?\n/).filter((l) => l.endsWith('Window for tests')).map((l) => l.split(' ').map(Number))[0], now = () => { for (;;) { try { const v = Object.fromEntries(readFileSync(state, 'utf8').split('\n').map((l) => l.split(/=(.*)/s).slice(0, 2))); if ('deleted' in v) return v } catch { /* it is being written */ } } }
   const front = () => execFileSync('powershell', ['-NoProfile', '-Command', "Add-Type -Namespace T -Name W -MemberDefinition '[DllImport(\"user32.dll\")] public static extern System.IntPtr GetForegroundWindow(); [DllImport(\"user32.dll\")] public static extern uint GetWindowThreadProcessId(System.IntPtr h, out uint p);'; $p = 0; [void][T.W]::GetWindowThreadProcessId([T.W]::GetForegroundWindow(), [ref]$p); (Get-Process -Id $p).ProcessName"], { encoding: 'utf8' }).trim()
   // The title bar gives the window the keyboard. Its first field has the cursor, and Tab goes to the next one.

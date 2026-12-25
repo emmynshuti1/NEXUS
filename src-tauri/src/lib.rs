@@ -276,14 +276,18 @@ fn keep_front() {
     use windows::Win32::{
         Foundation::{HWND, POINT},
         System::SystemInformation::GetTickCount,
-        UI::{Input::KeyboardAndMouse::{GetLastInputInfo, LASTINPUTINFO}, WindowsAndMessaging::{GetCursorPos, GetForegroundWindow, GetWindowThreadProcessId, SetForegroundWindow, WindowFromPoint}},
+        UI::{Input::KeyboardAndMouse::{GetLastInputInfo, LASTINPUTINFO}, WindowsAndMessaging::{GetAncestor, GetCursorPos, GetForegroundWindow, GA_ROOT, GetWindowThreadProcessId, SetForegroundWindow, WindowFromPoint}},
     };
     let mine = |h: HWND| { let mut p = 0; unsafe { GetWindowThreadProcessId(h, Some(&mut p)) }; p == std::process::id() };
     // The pointer lies on a window of NEXUS and something was pressed just now.
     let clicked = move || unsafe {
         let mut l = LASTINPUTINFO { cbSize: std::mem::size_of::<LASTINPUTINFO>() as u32, dwTime: 0 };
         let mut p = POINT::default();
-        GetLastInputInfo(&mut l).as_bool() && GetCursorPos(&mut p).is_ok() && GetTickCount().wrapping_sub(l.dwTime) < 400 && mine(WindowFromPoint(p))
+        GetLastInputInfo(&mut l).as_bool()
+            && GetCursorPos(&mut p).is_ok()
+            && GetTickCount().wrapping_sub(l.dwTime) < 400
+            // What lies under the pointer is a part of the browser, which is another process. Its outermost window is ours.
+            && mine(GetAncestor(WindowFromPoint(p), GA_ROOT))
     };
     let user = unsafe { GetForegroundWindow() };
     if user.is_invalid() || mine(user) {

@@ -1,6 +1,6 @@
-# Test report, NEXUS 1.3
+# Test report, NEXUS 1.4
 
-Written for 1.3.1. Parts that did not change were checked with earlier versions and are marked so.
+Written for 1.4.0. Parts that did not change were checked with earlier versions and are marked so.
 
 This report says what was checked, how, and what was not. "Live" means the real application against the real service or device. "Mock" means a local stand-in server that speaks the provider's protocol.
 
@@ -10,17 +10,45 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 
 | Area | Result |
 |---|---|
-| Automated tests | 157 core tests, 39 unit tests, 996 interface checks: all pass |
-| Actions of the assistant | 271 of 306 run live in the real program on a clean machine, 169 of them on the laptop as well. Power actions were not run |
+| Automated tests | 173 core tests, 67 unit tests, 1291 interface checks: all pass |
+| Small window for talking | Verified live with the real mouse: moved, resized, shrunk, closed, opened again |
+| Natural online voices | Verified live, with the real voices of Edge and a real Gemini model behind them |
+| Dictating and marked text in another program | Verified live with the real shortcuts. A test sound stood in for the microphone |
+| Preview | Verified live with real files |
+| Actions of the assistant | 271 of 308 run live in the real program on a clean machine, 169 of them on the laptop as well. Power actions were not run |
 | Another model steps in | Verified live, with a stand-in online service that fails in five ways and with a real local model |
 | Working in other programs | Verified live on the clean machine against a window made for the test |
 | Build | Installer, executable and portable archive built and started |
 | Installation, upgrade, removal, keys pressed while NEXUS is closed | Checked on a clean machine with every release build |
 | Local AI (Ollama) | Verified live |
-| Online voice | Whole path verified in the real application with a stand-in provider and real sound. **No valid key was used** |
-| OpenAI, Claude, Gemini chat | Protocol verified with mocks. The owner uses Gemini with a real key |
+| Voice of a provider | Verified with a stand-in provider and real sound. With the owner's free Gemini key, the program itself showed that its limit of 10 texts a day was used up, and changed to the natural voices |
+| Gemini chat | Verified live through the program with the owner's key |
+| OpenAI, Claude | Protocol verified with mocks |
 
-## New in this version
+## New in 1.4.0
+
+1.3 was published with a small window that could neither be moved nor closed and gave no answer. The tests of 1.3 had only checked that it opens, with input sent into the page instead of the real mouse. The checks below were made so that this cannot happen again. They are part of every release build.
+
+| Check | How | Result |
+|---|---|---|
+| Moving the small window by its title and by its empty space, changing its size at the corner, shrinking it to a button, moving the button, closing, opening again at the same place | Live, real mouse, on the clean machine and on the laptop, with another program in front | Pass |
+| Rights of every window | Core test compares the list of windows with the code | Pass. The missing entry was the reason for the silent window |
+| A typed and a spoken question in the small window | Live. A tone stood in for the words, a stand-in service recognised it | Answered, written along with the voice, then listening again |
+| “speak french for me” | Live, the real Gemini model and real natural voices, muted | Answered in French, read by a French voice. The English voice chosen for Windows was not used |
+| Several languages, no internet, a language no voice speaks | Automated | The French voice of Windows reads French. A language without a voice stays silent and NEXUS says why |
+| A used-up limit | Core test with the real text of the error, and live | The next voice speaks at once. The limit is remembered, also after a restart |
+| A silent online model | Live, a service that never answers | Another model answered after 5.4 s. The silent request was ended |
+| Five online models before a local one | Core test, and live with failing services | Pass. The real `qwen3.5:4b` then answered after 53 s, loading included |
+| Dictating into another program, correcting marked text and replacing it | Live, real shortcuts, a window made for the test | Pass. The program kept the keyboard. A password field stayed empty |
+| Moving cards, sidebar and columns | Automated with a pointer, 24 steps, and 3000 random moves in a unit test | No card gets lost. Undo and Esc work |
+| 20 moved arrangements at several sizes | Automated | Nothing is cut off or overlaps, except cards that lie freely on purpose |
+| Preview of PDF, table, picture, sound and Word | Live, real files | Pages drawn, words on them recognised, sums right, sound playable |
+| Sound of the computer for meeting notes | Live, a very quiet tone | Heard |
+| Summary of a meeting, tasks from it | Automated with fixed data | Pass |
+
+**Not run in 1.4**: a real meeting with several people, a real microphone, the judgement of how the voices sound, and Office files with unusual contents in the preview.
+
+## Added in 1.3
 
 | Check | How | Result |
 |---|---|---|
@@ -47,11 +75,11 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 
 | Suite | Command | Result |
 |---|---|---|
-| Core | `cargo test --lib` | 157 passed, 2 left out: one touches the real desktop, one asks real services (run by hand, passed) |
+| Core | `cargo test --lib` | 173 passed, 4 left out, because they touch the real desktop, real services, the voices of Edge or the loudspeaker (run by hand, passed) |
 | Static checks | `cargo clippy -- -D warnings`, `eslint`, `tsc` | clean |
-| Interface units | `npm test` | 39 passed |
-| Interface: 192 interactions, accessibility rules on 58 views, 370 layouts, 376 views with very long texts | `npm run test:ui` | 996 passed |
-| French coverage | `npm run strings` | 2033 strings, 0 untranslated |
+| Interface units | `npm test` | 67 passed |
+| Interface: 259 interactions, accessibility rules on 58 views, 470 layouts, 504 checks with very long texts | `npm run test:ui` | 1291 passed |
+| French coverage | `npm run strings` | 2199 strings, 0 untranslated |
 
 The interface suites use fixed demonstration data. They prove the interface, not the services behind it.
 
@@ -66,7 +94,8 @@ The interface suites use fixed demonstration data. They prove the interface, not
 | OpenAI, Claude, Gemini, compatible servers: streaming, tools, usage, errors | Mock | Pass |
 | OpenAI, Claude, Gemini with an invalid key | Live | Real services reached, reported as a key problem, key shown nowhere and not written to files |
 | Local-only mode | Live | Online providers blocked in the core |
-| OpenAI, Claude, Gemini with a valid key | | **Not tested** |
+| Gemini with a valid key | Live, through the program | Pass: chat, correcting a text. Single models of the service were silent for up to 30 s at times |
+| OpenAI, Claude with a valid key | | **Not tested** |
 | LM Studio, llama.cpp, vLLM | Mock of their protocol | Not tested with the real programs |
 | Speech recognition | Live, recorded sentence | Installed in 47 s, transcribed word for word in about 25 s on a busy computer |
 | Speech output | Live | Windows voices listed (3 English, 3 French). Sound quality was not judged |
@@ -121,4 +150,4 @@ From version 1.0.0. Whole-screen SSIM: Dashboard 0.72, Assistant 0.76, System 0.
 
 ## Not tested
 
-Windows 10, ARM64, several monitors with different scaling, a real screen reader, very long sessions, online speech with a valid key, and the items marked above.
+Windows 10, ARM64, several monitors with different scaling, a real screen reader, very long sessions, and the items marked above.

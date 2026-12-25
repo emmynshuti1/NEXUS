@@ -84,14 +84,28 @@ pub fn faithful(said: &str, written: &str) -> bool {
     let known = b.iter().filter(|w| a.contains(w)).count();
     b.len() <= a.len() + 3 && known * 10 >= b.len() * 7
 }
+/// Leaves out sounds that are no words, without a model.
+pub fn tidy(said: &str) -> String {
+    const SOUNDS: &[&str] = &["um", "umm", "uh", "uhh", "uhm", "erm", "hmm", "mhm", "euh", "heu", "äh", "ähm"];
+    let bare = |w: &str| w.trim_matches(|c: char| !c.is_alphanumeric()).to_lowercase();
+    let words: Vec<&str> = said.split_whitespace().filter(|w| !SOUNDS.contains(&bare(w).as_str())).collect();
+    let t = words.join(" ");
+    let mut c = t.chars();
+    // Only a beginning that lost its first word needs a new capital letter.
+    if said.chars().next().is_some_and(char::is_uppercase) { c.next().map_or(String::new(), |f| f.to_uppercase().chain(c).collect()) } else { t }
+}
 /// Cleans dictated words and puts them where the user writes. Returns what was written.
 pub async fn dictated(app: &AppHandle, said: &str) -> Result<String> {
     let said = said.trim();
     if said.is_empty() || said.len() > 20_000 {
         return Err(Error::invalid("No speech was recognised."));
     }
-    let mut out = said.to_string();
-    if app.state::<AppState>().cfg().dictation_clean && said.split_whitespace().count() > 3 {
+    let st = app.state::<AppState>();
+    let s = st.cfg();
+    let mut out = if s.dictation_clean { tidy(said) } else { said.to_string() };
+    // A model on this computer would take longer for a sentence than speaking it.
+    let quick = s.default_provider.as_deref().and_then(|p| chat::provider_config(&st, p).ok()).is_some_and(|c| !c.is_local());
+    if s.dictation_clean && quick && said.split_whitespace().count() > 3 {
         let cancel = CancellationToken::new();
         let prompt = format!("{CLEAN}\n\n<<<WORDS\n{said}\nWORDS>>>");
         let ask = chat::ask_once(app, &prompt, &cancel);
@@ -103,6 +117,9 @@ pub async fn dictated(app: &AppHandle, said: &str) -> Result<String> {
             }
         }
         cancel.cancel();
+    }
+    if out.trim().is_empty() {
+        return Ok(String::new());
     }
     let text = format!("{out} ");
     tauri::async_runtime::spawn_blocking(move || control::put(&text, 0)).await??;
@@ -119,6 +136,12 @@ mod tests {
         assert_eq!(only_text("“Bonjour”"), "Bonjour");
         assert_eq!(only_text("\"A\" and \"B\""), "\"A\" and \"B\"");
         assert_eq!(only_text("Three things:\n- one"), "Three things:\n- one");
+    }
+    #[test]
+    fn sounds_are_left_out_without_a_model() {
+        assert_eq!(tidy("Um, we meet, uh, on Friday."), "We meet, on Friday.");
+        assert_eq!(tidy("the umbrella is here"), "the umbrella is here");
+        assert_eq!(tidy("Euh"), "");
     }
     #[test]
     fn an_answer_is_not_a_clean_version() {

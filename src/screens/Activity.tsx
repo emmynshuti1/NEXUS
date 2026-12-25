@@ -1,11 +1,13 @@
 import { useVirtualizer } from '@tanstack/react-virtual'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { Fragment, useCallback, useEffect, useRef, useState } from 'react'
 import { Person } from '../components/Avatar'
+import { Board } from '../components/Board'
 import { Composer } from '../components/Composer'
 import { Feed, LogLines, look, QuickActions } from '../components/feeds'
 import { Icon } from '../components/Icon'
 import { KindsCard, useRows } from '../components/Cards'
-import { CARDS, setCard, useCards, visible } from '../lib/cards'
+import { CARDS, setCard, useCards, } from '../lib/cards'
+import { useArranged } from '../lib/layout'
 import { sideRows } from './Assistant'
 import { cx, Empty, IconButton, MenuButton, Panel, Select, useSize } from '../components/ui'
 import { dayLabel, stamp, startOfDay } from '../lib/format'
@@ -84,7 +86,8 @@ function Logs() {
 export function Activity() {
   const { open, fail, toast } = useApp()
   const get = useCards(), side = get('activitySide') !== 'off'
-  const cards = visible(get, ['feedL', 'logsL', 'actionsL', 'kinds'])
+  const { rows: placed, flip } = useArranged('activity'), cards = placed.flat()
+  const show = (id: string): React.ReactNode => (({ feedL: () => <Feed upper />, logsL: () => <Logs />, actionsL: () => <QuickActions frame="cyan" />, kinds: () => <KindsCard /> }) as Record<string, () => React.ReactNode>)[id]?.()
   const [head, { w }] = useSize<HTMLElement>()
   const [filter, setFilter] = useState(false)
   useEffect(() => { const h = () => setFilter((v) => !v); window.addEventListener('nexus-filter', h); return () => window.removeEventListener('nexus-filter', h) }, [])
@@ -97,7 +100,7 @@ export function Activity() {
   const exp = (format: string) => void call<boolean>('activity_export', { format, query }).then((ok) => ok && toast(t('Activity exported.'), 'ok')).catch(fail)
   const m = w / 2
   return (
-    <div className={cx('act', (!side || !cards.length) && 'alone')}>
+    <Board screen="activity" className={cx('act', (!side || !cards.length) && 'alone', flip && 'flip')} show={show}>
       <section className="act-main panel f-cyan" aria-labelledby="act-h">
         <header ref={head} className="screen-head">
           <span className="pulse-orb"><Icon name="pulse" size={34} stroke={1.7} /></span>
@@ -121,12 +124,7 @@ export function Activity() {
         <Stream query={query} />
         {get('actComposer') !== 'off' && <Composer variant="activity" />}
       </section>
-      {side && cards.length > 0 && <div className="act-side" style={{ '--rows': sideRows(cards, get, { feedL: 353, logsL: 208, actionsL: 204, kinds: 220 }) } as React.CSSProperties}>
-        {cards.includes('feedL') && <Feed upper />}
-        {cards.includes('logsL') && <Logs />}
-        {cards.includes('actionsL') && <QuickActions frame="cyan" />}
-        {cards.includes('kinds') && <KindsCard />}
-      </div>}
-    </div>
+      {side && cards.length > 0 && <div className="act-side" style={{ '--rows': sideRows(cards, get, { feedL: 353, logsL: 208, actionsL: 204, kinds: 220 }) } as React.CSSProperties}>{cards.map((id) => <Fragment key={id}>{show(id)}</Fragment>)}</div>}
+    </Board>
   )
 }

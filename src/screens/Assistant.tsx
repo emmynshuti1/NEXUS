@@ -1,12 +1,14 @@
-import { memo, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
+import { Fragment, memo, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { Spark } from '../components/charts'
+import { Board } from '../components/Board'
 import { Composer } from '../components/Composer'
 import { QuickActions } from '../components/feeds'
 import { Emblem, Icon } from '../components/Icon'
 import { Markdown } from '../components/Markdown'
 import { ModelPicker } from '../components/ModelPicker'
 import { SavedCard } from '../components/Cards'
-import { CARDS, setCard, useCards, visible } from '../lib/cards'
+import { CARDS, setCard, useCards, } from '../lib/cards'
+import { useArranged } from '../lib/layout'
 import { statusOf } from '../lib/status'
 import { Button, cx, IconButton, MenuButton, Panel, useSize, type MenuItem } from '../components/ui'
 import { bytes, modelLabel, time, tokens } from '../lib/format'
@@ -122,7 +124,7 @@ function Mine({ m }: { m: Message }) {
             <Button onClick={() => setEdit(null)}>{t('Cancel')}</Button><Button tone="primary" onClick={go}>{t('Resend')}</Button>
           </div>
         ) : <p>{m.content}</p>}
-        {m.attachments.length > 0 && <ul className="attached in">{m.attachments.map((a, i) => <li key={i}>{a.image ? <img src={`data:${a.image.mime};base64,${a.image.data}`} alt={a.name} /> : <Icon name="document" size={14} />}<span>{a.name}</span><small>{bytes(a.size, 0)}</small></li>)}</ul>}
+        {m.attachments.length > 0 && <ul className="attached in">{m.attachments.map((a, i) => <li key={i}><button type="button" className="look" title={t('Look into {name}', { name: a.name })} onClick={() => useApp.getState().open({ kind: 'preview', list: m.attachments.map((x, n) => ({ source: { message: m.id, index: n }, name: x.name })), index: i })}>{a.image ? <img src={`data:${a.image.mime};base64,${a.image.data}`} alt={a.name} /> : <Icon name="document" size={14} />}<span>{a.name}</span><small>{bytes(a.size, 0)}</small></button></li>)}</ul>}
       </div>
       <MenuButton items={items} label={t('Message actions')} className="msg-menu round"><Icon name="more" size={16} stroke={2.6} /></MenuButton>
     </article>
@@ -244,7 +246,7 @@ export const sideRows = (cards: string[], get: (id: string) => string, fr: Recor
 export function Assistant() {
   const { ai, stats, go, open, online: net, active, conversations, secret, settings, rail } = useApp()
   const get = useCards(), side = get('assistantSide') !== 'off'
-  const cards = visible(get, ['core', 'stats', 'actionsA', 'saved'])
+  const { rows: placed, flip } = useArranged('assistant'), cards = placed.flat()
   const conv: Conversation | undefined = conversations.find((c) => c.id === active)
   const hidden = conv?.temporary || (active == null && secret)
   const [well, { w, h }] = useSize<HTMLDivElement>()
@@ -260,8 +262,28 @@ export function Assistant() {
     return <Spark values={n.length < 2 ? [0, 0] : n} color="#2f9fe8" dots height={34} fill={false} range={n.length < 2 ? [-1, 1] : [lo - pad, hi + pad]} />
   }
   const upt = stats?.uptimeTrend.filter((x) => x != null) ?? []
+  const show = (id: string): ReactNode => (({
+    core: () => <Panel frame="main" card="core" className="core" title={t('AI CORE STATUS')} right={<svg width="34" height="10" viewBox="0 0 34 10" fill="none" stroke={tint('#2a6ca8')} aria-hidden="true"><path d="M1 8l5-5 4 1 3 4ZM18 8l5-6 3 4 3-4 4 6" /></svg>}>
+          <div className="core-id"><Emblem size={62} variant="core" /><div><b>NEXUS AI CORE</b><span>{ai.state === 'none' ? t('NOT CONFIGURED') : ai.local ? t('LOCAL LLM INTERFACE') : `${ai.providerName?.toUpperCase()}`}</span></div><span className={cx('pill big', st.aiOk ? 'ok' : 'off')}><i className="dot" />{st.ai}</span></div>
+          <ul className="well lines">
+            <Line icon="brain" tone="indigo" label={t('MODEL')} tip={t('The model that answers your messages. Change it with the button beside the state.')} value={ai.model ?? t('None')} extra={ai.state === 'none' && <button type="button" className="link" onClick={() => go('settings', 'local')}>{t('Set up')}</button>} />
+            <Line icon="document" tone="teal" label={t('CONTEXT LENGTH')} tip={t('How much text the model can hold at once. A token is about three quarters of a word. Older messages are left out when a conversation grows beyond it.')} value={ctx ? t('{n} tokens', { n: tokens(ctx) }) : t('Not published')} />
+            <Line icon="chat" tone="lime" label={t('RESPONSES')} tip={t('Replies you have received in all conversations.')} value={String(stats?.responses ?? 0)} />
+            <Line icon="clock" tone="violet" label={t('UPTIME')} tip={t('How often this provider answered in the last seven days. Your own internet problems count as well.')} value={stats?.uptime != null ? `${+stats.uptime.toFixed(1)}%` : t('Not measured yet')} extra={upt.length > 1 && <div className="up-spark"><Spark values={stats!.uptimeTrend} color="#2f9fe8" dots height={34} fill={false} range={[Math.min(95, ...(upt as number[])), 100]} /></div>} />
+          </ul>
+        </Panel>,
+    stats: () => <Panel frame="main" card="stats" className="stats" title={t('CONVERSATION STATS')}>
+          <ul className="well lines">
+            <Line icon="chat" tone="flat" label={t('Total Conversations')} tip={t('Conversations stored on this computer.')} value={String(stats?.conversations ?? 0)} extra={trend(day((d) => d.conversations))} />
+            <Line icon="chat" tone="flat" label={t('Messages Exchanged')} tip={t('Your messages and the replies together.')} value={String(stats?.messages ?? 0)} extra={trend(day((d) => d.messages))} />
+            <Line icon="bolt" tone="flat" label={t('Avg Response Time')} tip={t('Time from sending to the complete reply. Local models on a slow computer raise it. Waiting for your permission is not counted.')} value={stats?.avgResponseMs != null ? `${(stats.avgResponseMs / 1000).toFixed(1)}s` : '—'} extra={trend(day((d) => d.avgMs))} />
+            <Line icon="check" tone="ok" label={t('Success Rate')} tip={t('Share of requests that ended with a reply.')} value={stats?.successRate != null ? `${Math.round(stats.successRate)}%` : '—'} extra={trend(day((d) => d.success))} />
+          </ul>
+        </Panel>,
+    actionsA: () => <QuickActions frame="main" />, saved: () => <SavedCard />,
+  }) as Record<string, () => ReactNode>)[id]?.()
   return (
-    <div className={cx('ast', (!side || !cards.length) && 'alone')}>
+    <Board screen="assistant" className={cx('ast', (!side || !cards.length) && 'alone', flip && 'flip')} show={show}>
       <section className="ast-main panel f-main" aria-labelledby="as-h">
         <header ref={head} className="screen-head">
           <span className="avatar"><Emblem size={42} variant="avatar" /></span>
@@ -275,27 +297,7 @@ export function Assistant() {
         <div ref={well} className="chat-well"><Well w={w} h={h} /><Thread /></div>
         <Composer variant="assistant" />
       </section>
-      {side && cards.length > 0 && <div className="ast-side" style={{ '--rows': sideRows(cards, get, { core: 347, stats: 242, actionsA: 185, saved: 200 }) } as React.CSSProperties}>
-        {cards.includes('core') && <Panel frame="main" card="core" className="core" title={t('AI CORE STATUS')} right={<svg width="34" height="10" viewBox="0 0 34 10" fill="none" stroke={tint('#2a6ca8')} aria-hidden="true"><path d="M1 8l5-5 4 1 3 4ZM18 8l5-6 3 4 3-4 4 6" /></svg>}>
-          <div className="core-id"><Emblem size={62} variant="core" /><div><b>NEXUS AI CORE</b><span>{ai.state === 'none' ? t('NOT CONFIGURED') : ai.local ? t('LOCAL LLM INTERFACE') : `${ai.providerName?.toUpperCase()}`}</span></div><span className={cx('pill big', st.aiOk ? 'ok' : 'off')}><i className="dot" />{st.ai}</span></div>
-          <ul className="well lines">
-            <Line icon="brain" tone="indigo" label={t('MODEL')} tip={t('The model that answers your messages. Change it with the button beside the state.')} value={ai.model ?? t('None')} extra={ai.state === 'none' && <button type="button" className="link" onClick={() => go('settings', 'local')}>{t('Set up')}</button>} />
-            <Line icon="document" tone="teal" label={t('CONTEXT LENGTH')} tip={t('How much text the model can hold at once. A token is about three quarters of a word. Older messages are left out when a conversation grows beyond it.')} value={ctx ? t('{n} tokens', { n: tokens(ctx) }) : t('Not published')} />
-            <Line icon="chat" tone="lime" label={t('RESPONSES')} tip={t('Replies you have received in all conversations.')} value={String(stats?.responses ?? 0)} />
-            <Line icon="clock" tone="violet" label={t('UPTIME')} tip={t('How often this provider answered in the last seven days. Your own internet problems count as well.')} value={stats?.uptime != null ? `${+stats.uptime.toFixed(1)}%` : t('Not measured yet')} extra={upt.length > 1 && <div className="up-spark"><Spark values={stats!.uptimeTrend} color="#2f9fe8" dots height={34} fill={false} range={[Math.min(95, ...(upt as number[])), 100]} /></div>} />
-          </ul>
-        </Panel>}
-        {cards.includes('stats') && <Panel frame="main" card="stats" className="stats" title={t('CONVERSATION STATS')}>
-          <ul className="well lines">
-            <Line icon="chat" tone="flat" label={t('Total Conversations')} tip={t('Conversations stored on this computer.')} value={String(stats?.conversations ?? 0)} extra={trend(day((d) => d.conversations))} />
-            <Line icon="chat" tone="flat" label={t('Messages Exchanged')} tip={t('Your messages and the replies together.')} value={String(stats?.messages ?? 0)} extra={trend(day((d) => d.messages))} />
-            <Line icon="bolt" tone="flat" label={t('Avg Response Time')} tip={t('Time from sending to the complete reply. Local models on a slow computer raise it. Waiting for your permission is not counted.')} value={stats?.avgResponseMs != null ? `${(stats.avgResponseMs / 1000).toFixed(1)}s` : '—'} extra={trend(day((d) => d.avgMs))} />
-            <Line icon="check" tone="ok" label={t('Success Rate')} tip={t('Share of requests that ended with a reply.')} value={stats?.successRate != null ? `${Math.round(stats.successRate)}%` : '—'} extra={trend(day((d) => d.success))} />
-          </ul>
-        </Panel>}
-        {cards.includes('actionsA') && <QuickActions frame="main" />}
-        {cards.includes('saved') && <SavedCard />}
-      </div>}
-    </div>
+      {side && cards.length > 0 && <div className="ast-side" style={{ '--rows': sideRows(cards, get, { core: 347, stats: 242, actionsA: 185, saved: 200 }) } as React.CSSProperties}>{cards.map((id) => <Fragment key={id}>{show(id)}</Fragment>)}</div>}
+    </Board>
   )
 }

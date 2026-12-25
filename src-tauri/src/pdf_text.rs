@@ -11,12 +11,15 @@ struct Page {
     size: f64,
     /// Whether anything was written on this page yet.
     begun: bool,
+    pages: u32,
 }
 impl OutputDev for Page {
-    fn begin_page(&mut self, _: u32, _: &MediaBox, _: Option<(f64, f64, f64, f64)>) -> std::result::Result<(), OutputError> {
+    fn begin_page(&mut self, number: u32, _: &MediaBox, _: Option<(f64, f64, f64, f64)>) -> std::result::Result<(), OutputError> {
         if !self.out.is_empty() {
             self.out += "\n\n";
         }
+        self.pages += 1;
+        self.out += &format!("[Page {number}]\n");
         self.begun = false;
         Ok(())
     }
@@ -72,5 +75,11 @@ pub fn read(b: &[u8]) -> Result<String> {
     }
     let mut p = Page::default();
     output_doc(&d, &mut p).map_err(|_| Error::invalid("That PDF could not be read. It may be damaged."))?;
-    Ok(p.out.lines().map(str::trim_end).collect::<Vec<_>>().join("\n"))
+    let mark = |l: &&str| l.starts_with("[Page ") && l.ends_with(']');
+    let lines: Vec<&str> = p.out.lines().map(str::trim_end).collect();
+    // The marks tell where something stands. They are worth nothing on a single page, and on pages without a text layer.
+    if !lines.iter().any(|l| !mark(l) && l.chars().any(char::is_alphanumeric)) {
+        return Ok(String::new());
+    }
+    Ok(lines.into_iter().filter(|l| p.pages > 1 || !mark(l)).collect::<Vec<_>>().join("\n").trim_start_matches('\n').to_string())
 }

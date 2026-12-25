@@ -27,6 +27,7 @@ mod office;
 mod overlay;
 mod pdf_text;
 mod pictures;
+mod preview;
 mod providers;
 mod settings;
 mod shell;
@@ -657,6 +658,7 @@ fn stash(app: &AppHandle, paths: Vec<PathBuf>) -> Vec<Value> {
             } else {
                 documents::attach(&p)
             };
+            let r = r.map(|a| conversations::Attachment { path: Some(p.display().to_string()), ..a });
             (p, r)
         })
         .map(|(p, r)| match r {
@@ -682,6 +684,54 @@ async fn attachments_pick(app: AppHandle) -> R<Vec<Value>> {
 fn attachment_drop(s: State<Stash>, id: u64) {
     s.0.lock().unwrap_or_else(|p| p.into_inner()).remove(&id);
 }
+// preview
+async fn attached<T: Send + 'static>(app: AppHandle, source: preview::Source, f: impl FnOnce(conversations::Attachment) -> R<T> + Send + 'static) -> R<T> {
+    let a = source.load(&app.state::<AppState>(), |id| app.state::<Stash>().0.lock().unwrap_or_else(|p| p.into_inner()).get(&id).cloned())?;
+    tauri::async_runtime::spawn_blocking(move || f(a)).await?
+}
+#[tauri::command]
+async fn preview_open(app: AppHandle, source: preview::Source) -> R<Value> {
+    attached(app, source, |a| preview::open(&a)).await
+}
+#[tauri::command]
+async fn preview_bytes(app: AppHandle, source: preview::Source, entry: Option<String>) -> R<tauri::ipc::Response> {
+    attached(app, source, move |a| preview::bytes(&a, entry.as_deref())).await.map(tauri::ipc::Response::new)
+}
+#[tauri::command]
+async fn preview_entry(app: AppHandle, source: preview::Source, entry: String) -> R<String> {
+    attached(app, source, move |a| preview::inner_text(&a, &entry)).await
+}
+#[tauri::command]
+async fn preview_page(app: AppHandle, source: preview::Source, page: u32, width: u32) -> R<tauri::ipc::Response> {
+    attached(app, source, move |a| preview::page(&a, page, width)).await.map(tauri::ipc::Response::new)
+}
+#[tauri::command]
+async fn preview_words(app: AppHandle, source: preview::Source, page: Option<u32>) -> R<Value> {
+    attached(app, source, move |a| preview::words(&a, page)).await
+}
+/// Opens the file in the program Windows uses for it.
+#[tauri::command]
+async fn preview_outside(app: AppHandle, source: preview::Source) -> R<()> {
+    attached(app, source, |a| tools::open_known(std::path::Path::new(a.path.as_deref().filter(|p| std::path::Path::new(p).is_file()).ok_or_else(|| Error::NotFound("The file has been moved or deleted. NEXUS still has the text it read from it.".into()))?)).map(drop)).await
+}
+/// A part the user has cut out of a page or a picture, ready to be sent with the next message.
+#[tauri::command]
+async fn preview_cut(app: AppHandle, request: tauri::ipc::Request<'_>) -> R<Vec<Value>> {
+    let tauri::ipc::InvokeBody::Raw(b) = request.body() else { return Err(Error::invalid("Expected a picture.")) };
+    if b.len() > 20_000_000 || !b.starts_with(b"\x89PNG") {
+        return Err(Error::invalid("Expected a picture."));
+    }
+    let (a, b) = (app.clone(), b.clone());
+    tauri::async_runtime::spawn_blocking(move || {
+        let p = a.state::<AppState>().data_dir.join(format!("Part {}.png", chrono::Local::now().format("%H-%M-%S")));
+        std::fs::write(&p, b)?;
+        let v = stash(&a, vec![p.clone()]);
+        let _ = std::fs::remove_file(p);
+        Ok(v)
+    })
+    .await?
+}
+
 /// A picture of the screen without NEXUS on it, ready to be sent with the next message.
 #[tauri::command]
 async fn screen_attach(app: AppHandle) -> R<Vec<Value>> {
@@ -1518,7 +1568,7 @@ pub fn run() {
             workflow_run, apps_list, folders_list, folder_add, folder_remove, index, knowledge_search, document_open, model_dir_add, voice_status,
             voice_install, voice_transcribe, data_backup, data_restore, data_export, data_clear, updates_check, update_install, link_open, calendar_open,
             update_prepare, update_ready, speech_options, speech_order, speech_say, natural_voices, natural_say, natural_hush, avatar_get, avatar_choose, avatar_set, message_star, starred_list, insights,
-            briefing, weather, health, recycle_bin_empty, windows_settings, focus_start, focus_end, screen_attach, clipboard_text
+            briefing, weather, health, recycle_bin_empty, windows_settings, focus_start, focus_end, screen_attach, clipboard_text, preview_open, preview_bytes, preview_entry, preview_page, preview_words, preview_outside, preview_cut
         ])
         .build(tauri::generate_context!());
     match r {

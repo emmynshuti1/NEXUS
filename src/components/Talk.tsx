@@ -161,7 +161,7 @@ export function TalkPanel() {
     const h = (e: KeyboardEvent) => { if (e.key === 'Escape' && !document.querySelector('dialog[open]')) { if (useVoiceState.getState().talk === 'off') shut(); else stopTalk() } }
     window.addEventListener('keydown', h)
     return () => window.removeEventListener('keydown', h)
-  }) // eslint-disable-line react-hooks/exhaustive-deps
+  })  
   const submit = (e: React.FormEvent) => { e.preventDefault(); if (!text.trim()) return; const q = text.trim(); set(''); void typeTalk(q) }
   const answer = (allow: boolean, remember = false) => void call('approval_answer', { id: a.id, allow, remember })
   if (win.mini) {

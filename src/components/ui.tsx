@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type ButtonHTMLAttributes, type ReactNode, type RefObject } from 'react'
 import { CARDS, resolve, setCard } from '../lib/cards'
+import { COLUMN, docked, drop, layoutNow, nudge, setLayout, useLayout, useRoom } from '../lib/layout'
 import { useFit } from '../lib/fit'
 import { t } from '../lib/i18n'
 import { useApp } from '../store/app'
@@ -26,9 +27,17 @@ export function useSize<T extends Element>(): [RefObject<T | null>, { w: number;
 /** Corner button of a card: fold it, hide it, or choose all cards. It shows while the pointer or the keyboard is on the card. */
 export function CardMenu({ id }: { id: string }) {
   const stored = useApp((s) => s.settings.cards), tall = useFit((s) => s.tall)
-  const d = CARDS[id], folded = resolve(id, stored, tall) === 'fold'
+  const d = CARDS[id], folded = resolve(id, stored, tall) === 'fold', room = useRoom(), free = !!useLayout().floats?.[id] && room
+  const off = (x: string) => resolve(x, stored, tall) === 'off', moved = () => t('“{name}” has been moved.', { name: t(d.title) })
+  const release = () => { const c = document.querySelector(`[data-card="${id}"]`)?.getBoundingClientRect(), b = document.querySelector('.board')?.getBoundingClientRect(); if (c && b) { const w = Math.min(0.7, c.width / b.width), h = Math.min(0.7, c.height / b.height); setLayout(drop(layoutNow(), d.screen, id, { kind: 'free', spot: { x: Math.min(1 - w, Math.max(0, (c.left - b.left) / b.width + 0.02)), y: Math.min(1 - h, Math.max(0, (c.top - b.top) / b.height + 0.03)), w, h } }), moved()) } }
+  const rows = docked(useLayout(), d.screen, off)
+  const step = (way: 'left' | 'right' | 'up' | 'down', label: string, icon: string): MenuItem[] => (nudge(d.screen, id, way, off) ? [{ label, icon, run: () => { const l = nudge(d.screen, id, way, off); if (l) setLayout(l, moved()) } }] : [])
+  const moves: MenuItem[] = !room ? [] : free ? [{ label: t('Put it back in its row'), icon: 'grid', run: () => setLayout(drop(layoutNow(), d.screen, id, { kind: 'home' }), moved()) }]
+    : !rows.some((r) => r.includes(id)) ? [] : [...step('left', t('Move left'), 'chevronLeft'), ...step('right', t('Move right'), 'chevronRight'), ...step('up', t('Move up'), 'chevronUp'), ...step('down', t('Move down'), 'chevronDown'), { label: t('Place it freely'), icon: 'external', run: release },
+      ...(COLUMN.includes(d.screen) ? [{ label: t('Column to the other side'), icon: 'swap', run: () => { const l = layoutNow(); setLayout({ ...l, flip: { ...l.flip, [d.screen]: !l.flip?.[d.screen] } }, t('The column has changed sides.')) } }] : [])]
   const items: MenuItem[] = [
     ...(d.fold ? [{ label: folded ? t('Unfold') : t('Fold to its title'), icon: folded ? 'chevronDown' : 'chevronUp', run: () => setCard(id, folded ? 'on' : 'fold') }] : []),
+    ...moves,
     { label: t('Hide this card'), icon: 'eyeOff', run: () => setCard(id, 'off') },
     { label: t('Choose cards…'), icon: 'sliders', run: () => useApp.getState().open({ kind: 'cards', screen: d.screen }) },
   ]
@@ -48,7 +57,7 @@ export function Panel({ title, icon, right, className, children, frame = 'dash',
   const def = card ? CARDS[card] : undefined
   const folded = !!card && resolve(card, stored, tall) === 'fold'
   return (
-    <section className={cx('panel', `f-${frame}`, className, folded && 'folded')} aria-labelledby={title ? id : undefined}>
+    <section data-card={card} className={cx('panel', `f-${frame}`, className, folded && 'folded')} aria-labelledby={title ? id : undefined}>
       {title && (
         <header className={cx('panel-head', headClass)}>
           {icon}

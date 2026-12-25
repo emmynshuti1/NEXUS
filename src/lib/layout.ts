@@ -1,0 +1,144 @@
+import { useApp } from '../store/app'
+import { CARDS, useCards } from './cards'
+import { useFit } from './fit'
+import { t } from './i18n'
+import type { Screen } from './types'
+
+/* Where the user has put cards and sidebars. Nothing stored means the design decides, exactly as before. */
+
+/** Place and size as parts of the area of the screen, so that it fits a window of any size. */
+export interface Spot { x: number; y: number; w: number; h: number }
+export interface Layout {
+  /** Cards in rows, from top to bottom. A side column has rows of one card. */ rows?: Partial<Record<Screen, string[][]>>
+  /** Cards that lie freely above the others, the last one on top. */ floats?: Record<string, Spot>
+  /** Side columns on the left. */ flip?: Partial<Record<Screen, boolean>>
+  /** The sidebar: on the right, or lying freely, and its width. */ bar?: { right?: boolean; w?: number; free?: Spot }
+}
+export const DEFAULT_ROWS: Partial<Record<Screen, string[][]>> = {
+  dashboard: [['hero', 'feed'], ['cpu', 'memory', 'storage', 'battery', 'timeline'], ['monitor', 'quick', 'recent'], ['reminders', 'notes', 'healthCard']],
+  system: [['gauges', 'live'], ['history', 'info', 'hardware'], ['logs', 'quickS'], ['programs', 'drives']],
+  assistant: [['core'], ['stats'], ['actionsA'], ['saved']],
+  activity: [['feedL'], ['logsL'], ['actionsL'], ['kinds']],
+}
+/** Screens whose cards stand in one column beside the main part. */
+export const COLUMN: Screen[] = ['assistant', 'activity']
+
+const num = (v: unknown, lo: number, hi: number, or: number) => (typeof v === 'number' && Number.isFinite(v) ? Math.min(hi, Math.max(lo, v)) : or)
+const spot = (v: unknown): Spot | null => { if (!v || typeof v !== 'object') return null; const s = v as Spot; return { x: num(s.x, 0, 1, 0), y: num(s.y, 0, 1, 0), w: num(s.w, 0.05, 1, 0.3), h: num(s.h, 0.05, 1, 0.3) } }
+/** Reads what is stored. Anything unknown, double or damaged is left out, so that no card can get lost. */
+export function parse(raw: unknown): Layout {
+  if (!raw || typeof raw !== 'object') return {}
+  const l = raw as Layout, out: Layout = {}
+  const floats = Object.entries(l.floats ?? {}).flatMap(([id, s]) => { const p = CARDS[id] && spot(s); return p ? [[id, p] as const] : [] })
+  if (floats.length) out.floats = Object.fromEntries(floats)
+  for (const screen of Object.keys(DEFAULT_ROWS) as Screen[]) {
+    const have = l.rows?.[screen]
+    if (!Array.isArray(have)) continue
+    const known = DEFAULT_ROWS[screen]!, all = known.flat(), seen = new Set<string>()
+    const rows = have.map((r) => (Array.isArray(r) ? r.filter((id) => all.includes(id) && !seen.has(id) && seen.add(id)) : [])).filter((r) => r.length)
+    // Cards of a later version come where the design has them.
+    known.forEach((r, i) => { const rest = r.filter((id) => !seen.has(id)); if (rest.length) rows.splice(Math.min(i, rows.length), 0, rest) })
+    out.rows = { ...out.rows, [screen]: rows }
+  }
+  const flip = Object.fromEntries(COLUMN.filter((s) => l.flip?.[s] === true).map((s) => [s, true]))
+  if (Object.keys(flip).length) out.flip = flip
+  if (l.bar && typeof l.bar === 'object') { const free = spot(l.bar.free); out.bar = { ...(l.bar.right === true ? { right: true } : {}), ...(typeof l.bar.w === 'number' ? { w: num(l.bar.w, 210, 460, 300) } : {}), ...(free ? { free } : {}) } }
+  return out
+}
+
+const without = (rows: string[][], id: string) => rows.map((r) => r.filter((x) => x !== id)).filter((r) => r.length)
+export type Drop =
+  | { kind: 'swap'; with: string } | { kind: 'beside'; of: string; after: boolean } | { kind: 'row'; of: string; after: boolean }
+  | { kind: 'free'; spot: Spot } | { kind: 'home' }
+/** The layout after a card was dropped. Pure, so it can be tested. */
+export function drop(l: Layout, screen: Screen, id: string, to: Drop): Layout {
+  const rows = l.rows?.[screen] ?? DEFAULT_ROWS[screen]!
+  const floats = { ...l.floats }
+  delete floats[id]
+  const put = (r: string[][]): Layout => ({ ...l, floats, rows: { ...l.rows, [screen]: r } })
+  switch (to.kind) {
+    // Its place in the rows is kept, so that it can be put back.
+    case 'free': return { ...l, floats: { ...floats, [id]: to.spot } }
+    case 'home': return { ...l, floats }
+    case 'swap': return to.with === id ? l : put(rows.map((r) => r.map((x) => (x === id ? to.with : x === to.with ? id : x))))
+    case 'beside': {
+      if (to.of === id) return l
+      if (COLUMN.includes(screen)) return drop(l, screen, id, { ...to, kind: 'row' })
+      return put(without(rows, id).map((r) => { const i = r.indexOf(to.of); return i < 0 ? r : [...r.slice(0, i + +to.after), id, ...r.slice(i + +to.after)] }))
+    }
+    case 'row': {
+      if (to.of === id && rows.some((r) => r.length === 1 && r[0] === id)) return put(rows)
+      const at = rows.find((r) => r.includes(to.of))!.filter((x) => x !== id), rest = without(rows, id)
+      const i = at.length ? rest.findIndex((r) => r.includes(at[0])) : rows.findIndex((r) => r.includes(id))
+      return put([...rest.slice(0, i + +to.after), [id], ...rest.slice(i + +to.after)])
+    }
+  }
+}
+/** Rows without cards that are hidden or lie freely. */
+export const docked = (l: Layout, screen: Screen, off: (id: string) => boolean): string[][] => (l.rows?.[screen] ?? DEFAULT_ROWS[screen] ?? []).map((r) => r.filter((id) => !off(id) && !l.floats?.[id])).filter((r) => r.length)
+
+/** Where a pointer over the docked cards would drop a card. */
+export interface Box { id: string; l: number; t: number; r: number; b: number }
+export function zone(boxes: Box[], id: string, x: number, y: number, column: boolean): Drop | null {
+  const b = boxes.find((b) => x >= b.l - 8 && x <= b.r + 8 && y >= b.t - 8 && y <= b.b + 8)
+  if (!b || b.id === id) return null
+  const w = b.r - b.l, h = b.b - b.t, edge = Math.min(34, w * 0.18), top = Math.min(26, h * 0.18)
+  if (y < b.t + top) return { kind: 'row', of: b.id, after: false }
+  if (y > b.b - top) return { kind: 'row', of: b.id, after: true }
+  if (!column && x < b.l + edge) return { kind: 'beside', of: b.id, after: false }
+  if (!column && x > b.r - edge) return { kind: 'beside', of: b.id, after: true }
+  return Math.hypot(x - (b.l + w / 2), y - (b.t + h / 2)) < Math.min(46, w * 0.25, h * 0.32) ? { kind: 'swap', with: b.id } : null
+}
+/** Keeps a free card inside its area and large enough to be read. */
+export function fitSpot(px: { x: number; y: number; w: number; h: number }, W: number, H: number, min = { w: 210, h: 130 }): Spot {
+  const w = Math.min(W, Math.max(min.w, px.w)), h = Math.min(H, Math.max(min.h, px.h))
+  return { x: Math.min(W - w, Math.max(0, px.x)) / W, y: Math.min(H - h, Math.max(0, px.y)) / H, w: w / W, h: h / H }
+}
+
+let noticed = 0
+let last: { raw: unknown; parsed: Layout } | null = null
+const read = (raw: unknown): Layout => { if (!last || last.raw !== raw) last = { raw, parsed: parse(raw) }; return last.parsed }
+export const layoutNow = () => read(useApp.getState().settings.layout)
+export const useLayout = () => read(useApp((s) => s.settings.layout))
+/** Stores a layout. The first word of a change is a way back. */
+export function setLayout(to: Layout, note?: string) {
+  const { settings, save, toast } = useApp.getState(), old = settings.layout
+  // Shown at once, stored right after.
+  useApp.setState({ settings: { ...settings, layout: to } })
+  void save({ layout: to })
+  // One notice for moving things, not a pile of them.
+  if (note) useApp.setState((s) => ({ toasts: s.toasts.filter((x) => x.id !== noticed) }))
+  if (note) toast(note, 'info', { label: t('Undo'), run: () => void save({ layout: old ?? null }) })
+  if (note) noticed = useApp.getState().toasts.at(-1)?.id ?? 0
+}
+export function resetLayout(screen?: Screen) {
+  const l = layoutNow()
+  if (!screen) return setLayout({}, t('Everything is back in its place.'))
+  const mine = (id: string) => CARDS[id]?.screen === screen, rows = { ...l.rows }, flip = { ...l.flip }
+  delete rows[screen]
+  delete flip[screen]
+  setLayout({ ...l, rows, flip, floats: Object.fromEntries(Object.entries(l.floats ?? {}).filter(([id]) => !mine(id))) }, t('Everything is back in its place.'))
+}
+/** Free cards need room. In a narrow window they stand in their rows like the others. */
+export const useRoom = () => useFit((f) => !/\bw(?:860|1130)\b/.test(f.classes))
+/** The visible cards of a screen: in rows, and lying freely. */
+export function useArranged(screen: Screen) {
+  const l = useLayout(), get = useCards(), room = useRoom(), used = room ? l : { ...l, floats: undefined }
+  const off = (id: string) => get(id) === 'off'
+  return {
+    rows: docked(used, screen, off),
+    free: Object.entries(used.floats ?? {}).filter(([id]) => CARDS[id].screen === screen && !off(id)),
+    /** The user has changed the rows, so the special forms of the design no longer fit. */ own: !!l.rows?.[screen] || Object.keys(used.floats ?? {}).some((id) => CARDS[id].screen === screen),
+    flip: !!l.flip?.[screen],
+  }
+}
+/** Moves with the keyboard, from the menu of a card. */
+export function nudge(screen: Screen, id: string, way: 'left' | 'right' | 'up' | 'down', off: (id: string) => boolean): Layout | null {
+  const l = layoutNow(), rows = docked(l, screen, off), y = rows.findIndex((r) => r.includes(id))
+  if (y < 0) return null
+  const x = rows[y].indexOf(id)
+  if (way === 'left' || way === 'right') { const n = rows[y][x + (way === 'left' ? -1 : 1)]; return n ? drop(l, screen, id, { kind: 'swap', with: n }) : null }
+  const next = rows[y + (way === 'up' ? -1 : 1)]
+  if (!next) return rows[y].length > 1 ? drop(l, screen, id, { kind: 'row', of: rows[y].find((c) => c !== id)!, after: way === 'down' }) : null
+  return COLUMN.includes(screen) ? drop(l, screen, id, { kind: 'swap', with: next[0] }) : drop(l, screen, id, { kind: 'beside', of: next[Math.min(x, next.length - 1)], after: false })
+}

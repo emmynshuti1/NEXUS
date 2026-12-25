@@ -366,8 +366,11 @@ pub const RUNNABLE: &[&str] = &[
 ];
 
 pub fn open_file(st: &AppState, path: &str) -> Result<String> {
-    let p = knowledge::authorize(st, path)?;
-    if RUNNABLE.contains(&documents::ext(&p).as_str()) || p.extension().is_none() {
+    open_known(&knowledge::authorize(st, path)?)
+}
+/// Opens a file the user has chosen before, in the program Windows uses for it.
+pub fn open_known(p: &Path) -> Result<String> {
+    if RUNNABLE.contains(&documents::ext(p).as_str()) || p.extension().is_none() {
         return Err(Error::Denied("NEXUS does not open programs or scripts through this tool.".into()));
     }
     shell_open(&p.to_string_lossy())?;

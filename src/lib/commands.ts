@@ -1,3 +1,5 @@
+import { layoutNow, resetLayout } from './layout'
+import { placeBar } from '../components/Board'
 import { confirmClear, grabScreen, pickFiles } from '../components/Composer'
 import { toggleCard } from './cards'
 import type { Conversation, Message, Screen } from './types'
@@ -197,6 +199,9 @@ export const COMMANDS: Record<string, Command> = {
   iconsSmaller: { group: 'View', label: 'Smaller icons', icon: 'min', run: () => resize('iconScale', -0.1) },
   cards: { group: 'View', label: 'Choose cards', icon: 'grid', run: () => app().open({ kind: 'cards', screen: app().screen === 'settings' ? 'dashboard' : app().screen }) },
   sideColumn: { group: 'View', label: 'Show or hide the right column', icon: 'sidebar', run: () => { const id = { assistant: 'assistantSide', activity: 'activitySide' }[app().screen as string]; if (id) toggleCard(id); else app().toast(t('The assistant and the activity have a right column.')) } },
+  sidebarSide: { group: 'View', label: 'Sidebar to the other side', icon: 'swap', run: () => placeBar(layoutNow().bar?.right ? 'left' : 'right') },
+  sidebarFree: { group: 'View', label: 'Let the sidebar lie freely', icon: 'external', run: () => placeBar(layoutNow().bar?.free ? 'left' : 'free') },
+  resetLayout: { group: 'View', label: 'Put all cards back in their place', icon: 'refresh', run: () => resetLayout() },
   sidebar: { group: 'View', label: 'Narrow or wide sidebar', icon: 'sidebar', run: toggleSidebar },
   fullscreen: { group: 'View', label: 'Full screen', icon: 'expand', run: () => void call('window_action', { action: 'fullscreen' }) },
   theme: { group: 'View', label: 'Light or dark', icon: 'sun', run: () => void app().save({ theme: document.documentElement.dataset.theme === 'light' ? 'dark' : 'light' }) },

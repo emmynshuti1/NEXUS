@@ -1,5 +1,6 @@
-import { useEffect, useMemo, useState } from 'react'
+import { Fragment, useEffect, useMemo, useState } from 'react'
 import { Gauge, Spark, TimeChart, timeTicks, TONES } from '../components/charts'
+import { Board } from '../components/Board'
 import { Composer } from '../components/Composer'
 import { Feed } from '../components/feeds'
 import { Globe } from '../components/Globe'
@@ -7,7 +8,8 @@ import { greeting } from '../components/Extras'
 import { Icon } from '../components/Icon'
 import { HealthCard, NotesCard, RemindersCard, useRows } from '../components/Cards'
 import { Button, CardMenu, cx, Empty, IconButton, Panel, Select, Tile, useSize } from '../components/ui'
-import { CARDS, useCards, visible } from '../lib/cards'
+import { CARDS, useCards } from '../lib/cards'
+import { DEFAULT_ROWS, useArranged } from '../lib/layout'
 import { useFit } from '../lib/fit'
 import { hm, pct, rate, startOfDay, when } from '../lib/format'
 import { QUICK } from '../lib/commands'
@@ -29,7 +31,7 @@ function Hero() {
     : ready ? t('NEXUS is online and monitoring your system. Ready to help, answer, and get things done.')
     : t('NEXUS is monitoring your system. The AI model will start when you ask something.')
   return (
-    <section className="hero panel f-dash dark" aria-labelledby="hero-h">
+    <section data-card="hero" className="hero panel f-dash dark" aria-labelledby="hero-h">
       <div ref={ref} className="hero-in">
         <Globe cx={0.634} cy={0.5636} r={0.476} />
         {w > 0 && (
@@ -58,7 +60,7 @@ function Card({ id, tone, icon, title, value, sub, history }: { id: string; tone
   // Before the first reading arrives nothing is known, which is different from not available.
   const waiting = useApp((s) => !s.snap)
   return (
-    <section className={cx('card panel f-dash', tone)} aria-label={title}>
+    <section data-card={id} className={cx('card panel f-dash', tone)} aria-label={title}>
       <header title={title} data-tip={t(CARDS[id].tip)}><span className="card-ic"><Icon name={icon} size={26} /></span><h2>{title}</h2></header>
       <Gauge value={value} tone={tone} label={title} sub={waiting ? t('Loading') : sub} waiting={waiting} />
       <Spark values={history} color={{ cpu: '#1a86e0', memory: '#1fc296', storage: '#7b4df0', battery: '#35c98a' }[tone]} dots={history.length < 30} height={36} />
@@ -91,7 +93,7 @@ function Timeline({ feedW }: { feedW: number }) {
   const list = tasks.filter((x) => (at(x) >= from && at(x) < to) || (range === 'today' && (x.status === 'pending' || x.status === 'running')))
   const tab = feedW ? w - feedW - 14 : w
   return (
-    <section ref={ref} className="timeline" aria-labelledby="tl-h">
+    <section data-card="timeline" ref={ref} className="timeline" aria-labelledby="tl-h">
       {w > 0 && <Notch w={w} h={h} tab={feedW ? tab : w - 0.7} drop={feedW ? 51 : 0.7} />}
       <header style={{ width: feedW ? tab : '100%' }}>
         <h2 id="tl-h" title={t('MISSION TIMELINE')} data-tip={t(CARDS.timeline.tip)}>{t('MISSION TIMELINE')}</h2>
@@ -200,7 +202,9 @@ export function Dashboard() {
   const { grow, text: letters } = useFit(), icons = useApp((s) => s.settings.iconScale ?? 1), text = Math.max(letters, 1 + (icons - 1) * 0.3)
   const get = useCards()
   const stacked = w > 0 && w < 1080 * grow
-  const top = visible(get, ['hero', 'feed']), mid = visible(get, ['cpu', 'memory', 'storage', 'battery', 'timeline']), low = visible(get, ['monitor', 'quick', 'recent']), more = visible(get, ['reminders', 'notes', 'healthCard'])
+  const { rows: placed, own } = useArranged('dashboard')
+  const at = (n: number) => (own ? [] : placed.find((r) => DEFAULT_ROWS.dashboard![n].includes(r[0])) ?? [])
+  const top = at(0), mid = at(1), low = at(2), more = at(3)
   const has = (x: string) => [...top, ...mid, ...low, ...more].includes(x)
   const gauges = mid.filter((x) => x !== 'timeline')
   // The feed reaches into the outline of the timeline, as long as the title of the timeline still fits beside it.
@@ -211,22 +215,31 @@ export function Dashboard() {
   const rows = [top.length && min(238, 291), mid.length && min(Math.max(224, 150 + 74 * icons), 232), low.length && min(Math.max(214, 82 + 132 * icons), 225), more.length && min(186, 215)].filter(Boolean).join(' ')
   const pick = (f: (s: (typeof recent)[number]) => number | null) => recent.slice(-24).map(f)
   const b = snap?.battery ?? null
+  const show = (id: string, feed = 0): React.ReactNode => (({
+    hero: () => <Hero />, feed: () => <Feed />,
+    cpu: () => <Card id="cpu" tone="cpu" icon="cpu" title="CPU" value={snap?.cpu ?? null} sub={t('Usage')} history={pick((s) => s.cpu)} />,
+    memory: () => <Card id="memory" tone="memory" icon="memory" title={t('MEMORY')} value={snap?.mem ?? null} sub={t('Usage')} history={pick((s) => s.mem)} />,
+    storage: () => <Card id="storage" tone="storage" icon="storage" title={t('STORAGE')} value={snap?.disk ?? null} sub={t('Usage')} history={pick((s) => s.disk)} />,
+    battery: () => <Card id="battery" tone="battery" icon="battery" title={t('BATTERY')} value={b?.percent ?? null} sub={b ? (b.charging ? t('Charging') : b.plugged ? t('Plugged in') : t('On battery')) : t('No battery')} history={pick((s) => s.battery?.percent ?? null)} />,
+    timeline: () => <Timeline feedW={feed} />, monitor: () => <Monitor />, quick: () => <QuickCommands />, recent: () => <Recent />,
+    reminders: () => <RemindersCard />, notes: () => <NotesCard />, healthCard: () => <HealthCard />,
+  }) as Record<string, () => React.ReactNode>)[id]?.()
+  const draw = (ids: string[], feed = 0) => ids.map((id) => <Fragment key={id}>{show(id, feed)}</Fragment>)
+  // Rows made by the user. Every card brings the height and the share of the width it has in the design.
+  const tall = (id: string) => (['hero', 'feed'].includes(id) ? [238, 291] : ['cpu', 'memory', 'storage', 'battery', 'timeline'].includes(id) ? [Math.max(224, 150 + 74 * icons), 232] : ['reminders', 'notes', 'healthCard'].includes(id) ? [186, 215] : [Math.max(214, 82 + 132 * icons), 225])
+  const share2: Record<string, string> = { hero: '942fr', feed: '400fr', cpu: '176fr', memory: '168fr', storage: '168fr', battery: '168fr', timeline: '627fr', monitor: '529fr', quick: '395fr', recent: '406fr', reminders: '440fr', notes: '440fr', healthCard: '440fr' }
+  const ownRows = own ? placed.map((r) => min(Math.max(...r.map((x) => tall(x)[0])), Math.max(...r.map((x) => tall(x)[1])))).join(' ') : ''
   return (
-    <div className="dash">
-      <div ref={row} className={cx('dash-grid', stacked && 'stacked', notch && 'notched')} style={stacked ? undefined : { gridTemplateRows: rows }}>
-        {top.length > 0 && <div className="top" style={{ '--cols': cols(top, { hero: '942fr', feed: '400fr' }) } as React.CSSProperties}>{has('hero') && <Hero />}{has('feed') && <Feed />}</div>}
-        {mid.length > 0 && <div className="cards" style={{ '--n': gauges.length, '--cols': cols(mid, { cpu: '176fr', memory: '168fr', storage: '168fr', battery: '168fr', timeline: share }) } as React.CSSProperties}>
-          {has('cpu') && <Card id="cpu" tone="cpu" icon="cpu" title="CPU" value={snap?.cpu ?? null} sub={t('Usage')} history={pick((s) => s.cpu)} />}
-          {has('memory') && <Card id="memory" tone="memory" icon="memory" title={t('MEMORY')} value={snap?.mem ?? null} sub={t('Usage')} history={pick((s) => s.mem)} />}
-          {has('storage') && <Card id="storage" tone="storage" icon="storage" title={t('STORAGE')} value={snap?.disk ?? null} sub={t('Usage')} history={pick((s) => s.disk)} />}
-          {has('battery') && <Card id="battery" tone="battery" icon="battery" title={t('BATTERY')} value={b?.percent ?? null} sub={b ? (b.charging ? t('Charging') : b.plugged ? t('Plugged in') : t('On battery')) : t('No battery')} history={pick((s) => s.battery?.percent ?? null)} />}
-          {has('timeline') && <Timeline feedW={feedW} />}
-        </div>}
-        {low.length > 0 && <div className="low" style={{ '--cols': cols(low, { monitor: '529fr', quick: '395fr', recent: '406fr' }) } as React.CSSProperties}>{has('monitor') && <Monitor />}{has('quick') && <QuickCommands />}{has('recent') && <Recent />}</div>}
-        {more.length > 0 && <div className="low more-row" style={{ '--cols': cols(more, {}) } as React.CSSProperties}>{has('reminders') && <RemindersCard />}{has('notes') && <NotesCard />}{has('healthCard') && <HealthCard />}</div>}
-        {!top.length && !mid.length && !low.length && !more.length && <Empty icon="eyeOff" title={t('All cards are hidden')}><Button onClick={() => open({ kind: 'cards', screen: 'dashboard' })}>{t('Choose cards…')}</Button></Empty>}
+    <Board screen="dashboard" className="dash" show={show}>
+      <div ref={row} className={cx('dash-grid', stacked && 'stacked', notch && 'notched', own && 'own')} style={stacked ? undefined : { gridTemplateRows: own ? ownRows : rows }}>
+        {own && placed.map((r) => <div key={r.join()} className="low" style={{ '--n': r.length, '--cols': cols(r, share2) } as React.CSSProperties}>{draw(r)}</div>)}
+        {top.length > 0 && <div className="top" style={{ '--cols': cols(top, { hero: '942fr', feed: '400fr' }) } as React.CSSProperties}>{draw(top)}</div>}
+        {mid.length > 0 && <div className="cards" style={{ '--n': gauges.length, '--cols': cols(mid, { cpu: '176fr', memory: '168fr', storage: '168fr', battery: '168fr', timeline: share }) } as React.CSSProperties}>{draw(mid, feedW)}</div>}
+        {low.length > 0 && <div className="low" style={{ '--cols': cols(low, { monitor: '529fr', quick: '395fr', recent: '406fr' }) } as React.CSSProperties}>{draw(low)}</div>}
+        {more.length > 0 && <div className="low more-row" style={{ '--cols': cols(more, {}) } as React.CSSProperties}>{draw(more)}</div>}
+        {!placed.length && <Empty icon="eyeOff" title={t('All cards are hidden')}><Button onClick={() => open({ kind: 'cards', screen: 'dashboard' })}>{t('Choose cards…')}</Button></Empty>}
       </div>
       {get('dashComposer') !== 'off' && <Composer variant="dashboard" />}
-    </div>
+    </Board>
   )
 }

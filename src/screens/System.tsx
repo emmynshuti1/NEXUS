@@ -1,9 +1,11 @@
-import { useEffect, useMemo, useState } from 'react'
+import { Fragment, useEffect, useMemo, useState } from 'react'
 import { Gauge, Spark, TimeChart, timeTicks, TONES } from '../components/charts'
 import { LogLines } from '../components/feeds'
+import { Board } from '../components/Board'
 import { Emblem, Icon } from '../components/Icon'
 import { DrivesCard, ProgramsCard, useRows } from '../components/Cards'
-import { CARDS, useCards, visible } from '../lib/cards'
+import { CARDS } from '../lib/cards'
+import { DEFAULT_ROWS, useArranged } from '../lib/layout'
 import { useFit } from '../lib/fit'
 import { Bar, Button, CardMenu, cx, Empty, Panel, Select, Tile, useSize } from '../components/ui'
 import { bytes, duration, pct, rate, temp } from '../lib/format'
@@ -110,7 +112,7 @@ const cols = (ids: string[], fr: Record<string, number>) => ids.map((x) => `minm
 export function System() {
   const { snap, recent, settings, open } = useApp()
   const h = useHardware()
-  const get = useCards(), grow = useFit((s) => s.grow), icons = settings.iconScale ?? 1
+  const grow = useFit((s) => s.grow), icons = settings.iconScale ?? 1
   const [head, { w: hw }] = useSize<HTMLDivElement>()
   const hist = (f: (s: (typeof recent)[number]) => number | null) => recent.slice(-28).map(f)
   const b = snap?.battery ?? null
@@ -119,18 +121,16 @@ export function System() {
     ['cpu', 'CPU', 'cpu', snap?.cpu ?? null, 'cpu'], ['memory', t('Memory'), 'memory', snap?.mem ?? null, 'memory'],
     ['storage', t('Storage'), 'storage', snap?.disk ?? null, 'storage'], ['battery', t('Battery'), 'battery', b?.percent ?? null, 'batteryV'],
   ]
-  const r1 = visible(get, ['gauges', 'live']), r2 = visible(get, ['history', 'info', 'hardware']), r3 = visible(get, ['logs', 'quickS']), r4 = visible(get, ['programs', 'drives'])
-  const rows4 = [{ ids: r1, min: 326, fr: 363 }, { ids: r2, min: Math.max(212, 72 + 170 * icons / grow), fr: 251 }, { ids: r3, min: 156, fr: 172 }, { ids: r4, min: 190, fr: 235 }]
+  const { rows: placed, own } = useArranged('system')
+  const TALL = [[326, 363], [Math.max(212, 72 + 170 * icons / grow), 251], [156, 172], [190, 235]], home = (id: string) => DEFAULT_ROWS.system!.findIndex((r) => r.includes(id))
+  const heights = placed.map((r) => `minmax(${Math.round(Math.max(...r.map((x) => TALL[home(x)][0])) * grow)}px, ${Math.max(...r.map((x) => TALL[home(x)][1]))}fr)`).join(' ')
   const rows: [string, string][] = h ? [
     ['OS', shortOs(h.os)], ['CPU', shortCpu(h.cpu)], ['RAM', `${(h.ramTotal / 1073741824).toFixed(1)} GB${h.ramType ? ` (${h.ramType})` : ''}`],
     ['GPU', h.gpus.map((g) => g.name.replace(/\(R\)|\(TM\)/g, '')).join(' + ') || na], [t('Storage'), `${bytes(h.storageTotal)}${h.storageType ? ` (${h.storageType})` : ''}`],
     [t('Hostname'), h.hostname || na], [t('IP Address'), h.ip ?? t('Not connected')],
   ] : []
-  return (
-    <div className="sys" style={{ '--rows': rows4.filter((r) => r.ids.length).map((r) => `minmax(${Math.round(r.min * grow)}px, ${r.fr}fr)`).join(' ') } as React.CSSProperties}>
-      {rows4.every((r) => !r.ids.length) && <Empty icon="eyeOff" title={t('All cards are hidden')}><Button onClick={() => open({ kind: 'cards', screen: 'system' })}>{t('Choose cards…')}</Button></Empty>}
-      {r1.length > 0 && <div className="sys-row r1" style={{ '--cols': cols(r1, { gauges: 826, live: 517 }) } as React.CSSProperties}>
-      {r1.includes('gauges') && <section className="sys-main panel f-main" aria-labelledby="sm-h">
+  const show = (id: string): React.ReactNode => (({
+    gauges: () => <section data-card="gauges" className="sys-main panel f-main" aria-labelledby="sm-h">
         <CardMenu id="gauges" />
         <header ref={head} className="screen-head">
           <Emblem size={56} variant="scan" />
@@ -145,9 +145,8 @@ export function System() {
           <Big tone="battery" icon="battery" value={b?.percent ?? null} label={t('BATTERY')} tip={t('Charge of the battery. The time left is an estimate by Windows.')} history={hist((s) => s.battery?.percent ?? null)}
             detail={b ? <span className="ok">{b.charging && <Icon name="bolt" size={14} stroke={2} />}{b.charging ? t('Charging') : b.plugged ? t('Plugged in') : b.secondsLeft ? t('{t} remaining', { t: duration(b.secondsLeft) }) : t('On battery')}</span> : snap ? t('No battery detected') : '…'} />
         </div>
-      </section>}
-
-      {r1.includes('live') && <Panel frame="main" card="live" className="sys-stats" title={t('LIVE SYSTEM STATISTICS')} icon={<Icon name="trefoil" size={19} className="mini-ic" />}>
+      </section>,
+    live: () => <Panel frame="main" card="live" className="sys-stats" title={t('LIVE SYSTEM STATISTICS')} icon={<Icon name="trefoil" size={19} className="mini-ic" />}>
         <div className="stats-in">
           <ul className="stat-list">
             <Stat icon="thermometer" label={t('CPU Temperature')} tip={t('Many computers do not tell applications their temperature. Then it says “Not available”.')} value={snap?.temp != null ? temp(snap.temp, settings.tempUnit) : snap ? na : '…'} muted={snap?.temp == null} />
@@ -163,25 +162,17 @@ export function System() {
             ))}
           </div>
         </div>
-      </Panel>}
-      </div>}
-
-      {r2.length > 0 && <div className="sys-row r2" style={{ '--cols': cols(r2, { history: 604, info: 374, hardware: 349 }) } as React.CSSProperties}>
-      {r2.includes('history') && <ActivityChart />}
-
-      {r2.includes('info') && <Panel frame="main" card="info" className="sys-info" title={t('SYSTEM INFORMATION')} icon={<span className="head-orb"><Icon name="vault" size={20} /></span>}>
+      </Panel>,
+    history: () => <ActivityChart />,
+    info: () => <Panel frame="main" card="info" className="sys-info" title={t('SYSTEM INFORMATION')} icon={<span className="head-orb"><Icon name="vault" size={20} /></span>}>
         <dl>{rows.map(([k, v]) => <div key={k}><dt>{k}</dt><dd title={v}>{v}</dd></div>)}</dl>
         {!h && <div className="skeleton" aria-label={t('Loading')} />}
-      </Panel>}
-
-      {r2.includes('hardware') && <Panel frame="main" card="hardware" className="sys-hw" title={t('HARDWARE OVERVIEW')} icon={<Icon name="cpu" size={20} className="mini-ic" />} right={<button type="button" className="link" onClick={() => open({ kind: 'health' })}>{t('Health check')}</button>}>
+      </Panel>,
+    hardware: () => <Panel frame="main" card="hardware" className="sys-hw" title={t('HARDWARE OVERVIEW')} icon={<Icon name="cpu" size={20} className="mini-ic" />} right={<button type="button" className="link" onClick={() => open({ kind: 'health' })}>{t('Health check')}</button>}>
         <ul>{bars.map(([tone, label, , v, icon]) => <li key={tone} className={tone}><span className="hw-ic"><Icon name={icon} size={23} stroke={1.9} /></span><div className="meter"><span>{label}</span><b>{!snap ? '…' : v == null ? na : pct(v)}</b><Bar value={v} tone={tone} /></div></li>)}</ul>
-      </Panel>}
-      </div>}
-
-      {r3.length > 0 && <div className="sys-row r3" style={{ '--cols': cols(r3, { logs: 766, quickS: 576 }) } as React.CSSProperties}>
-        {r3.includes('logs') && <Logs />}
-        {r3.includes('quickS') && <Panel frame="main" card="quickS" className="sys-quick" title={t('QUICK COMMANDS')} icon={<span className="head-orb sm sq"><Icon name="grid" size={18} /></span>} right={<button type="button" className="link" onClick={() => open({ kind: 'palette' })}>{t('View All')}</button>}>
+      </Panel>,
+    logs: () => <Logs />,
+    quickS: () => <Panel frame="main" card="quickS" className="sys-quick" title={t('QUICK COMMANDS')} icon={<span className="head-orb sm sq"><Icon name="grid" size={18} /></span>} right={<button type="button" className="link" onClick={() => open({ kind: 'palette' })}>{t('View All')}</button>}>
           <div className="tiles three">
             <Tile icon="monitor" label={t('System Info')} cmd="systemInfo" tip={t('Processor, memory, graphics, storage and Windows version.')} onClick={() => open({ kind: 'info' })} />
             <Tile icon="batteryV" label={t('Battery')} cmd="batteryInfo" tip={t('Charge, state and time left.')} onClick={() => open({ kind: 'battery' })} />
@@ -190,9 +181,14 @@ export function System() {
             <Tile icon="disk" label={t('Disk Usage')} cmd="diskInfo" tip={t('Every drive with its used space.')} onClick={() => open({ kind: 'disks' })} />
             <Tile icon="thermometer" label={t('Temperature')} cmd="temperatureInfo" tip={t('Temperatures this computer reports.')} onClick={() => open({ kind: 'temperature' })} />
           </div>
-        </Panel>}
-      </div>}
-      {r4.length > 0 && <div className="sys-row r4" style={{ '--cols': cols(r4, { programs: 1, drives: 1 }) } as React.CSSProperties}>{r4.includes('programs') && <ProgramsCard />}{r4.includes('drives') && <DrivesCard />}</div>}
-    </div>
+        </Panel>,
+    programs: () => <ProgramsCard />, drives: () => <DrivesCard />,
+  }) as Record<string, () => React.ReactNode>)[id]?.()
+  const WIDE = { gauges: 826, live: 517, history: 604, info: 374, hardware: 349, logs: 766, quickS: 576, programs: 675, drives: 675 }
+  return (
+    <Board screen="system" className="sys-board" show={show}><div className="sys" style={{ '--rows': heights } as React.CSSProperties}>
+      {!placed.length && <Empty icon="eyeOff" title={t('All cards are hidden')}><Button onClick={() => open({ kind: 'cards', screen: 'system' })}>{t('Choose cards…')}</Button></Empty>}
+      {placed.map((r) => <div key={r.join()} className={cx('sys-row', !own && `r${home(r[0]) + 1}`)} style={{ '--cols': cols(r, WIDE) } as React.CSSProperties}>{r.map((id) => <Fragment key={id}>{show(id)}</Fragment>)}</div>)}
+    </div></Board>
   )
 }

@@ -1,5 +1,6 @@
 import { getCurrentWindow } from '@tauri-apps/api/window'
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { clock, longDate, when } from '../lib/format'
 import { t } from '../lib/i18n'
 import { call } from '../lib/ipc'
@@ -7,6 +8,7 @@ import type { Conversation, Screen } from '../lib/types'
 import { useApp } from '../store/app'
 import { conversationItems, newChat, setRail } from '../lib/commands'
 import { Person } from './Avatar'
+import { useBarDrag } from './Board'
 import { FocusPill } from './Extras'
 import { Emblem, Icon } from './Icon'
 import { cx, IconButton, MenuButton, useSize } from './ui'
@@ -149,7 +151,7 @@ export function usePeek(): Peek {
 export function Sidebar({ peek }: { peek: Peek }) {
   const { screen, go, conversations, active, select, version, busy, open, ai, online, rail } = useApp()
   const small = useFit((f) => /\bw1420\b/.test(f.classes))
-  const st = statusOf(online, ai)
+  const st = statusOf(online, ai), hold = useBarDrag()
   const groups = useMemo(() => {
     const m = new Map<string, Conversation[]>()
     for (const c of conversations.slice(0, 200)) m.set(c.folder, [...(m.get(c.folder) ?? []), c])
@@ -157,7 +159,10 @@ export function Sidebar({ peek }: { peek: Peek }) {
   }, [conversations])
   const fresh = () => newChat()
   return (
-    <aside className="side panel f-dash" aria-label={t('Navigation')} onPointerEnter={(e) => { if (e.pointerType === 'mouse') peek.enter() }} onPointerLeave={(e) => { if (e.pointerType === 'mouse') peek.leave() }}>
+    <aside className="side panel f-dash" aria-label={t('Navigation')} onPointerEnter={(e) => { if (e.pointerType === 'mouse') peek.enter() }} onPointerLeave={(e) => { if (e.pointerType === 'mouse') peek.leave() }} onPointerDown={hold.move}>
+      <span className="side-grip" aria-hidden="true" title={t('Drag to move the sidebar')} />
+      <span className="side-size" aria-hidden="true" title={t('Drag to change the size')} onPointerDown={hold.width} />
+      {hold.view && createPortal(hold.view, document.body)}
       <nav aria-label={t('Main')}>
         {NAV.map(([id, icon, label]) => (
           <button key={id} type="button" className={cx('nav', screen === id && 'on')} aria-current={screen === id ? 'page' : undefined} onClick={() => go(id)} title={t(label)} data-cmd={id} data-tip={navTip(id)}>

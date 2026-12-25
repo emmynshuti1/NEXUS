@@ -249,6 +249,65 @@ if (part('use')) { // the sidebar on every screen
   await p.locator('.side-toggle').click(); await p.waitForTimeout(150); ok('the button makes it wide for good', (await wide()) && (await main()) === x); await done(p)
   const q = await open({ settings: { railHover: false } }, { width: 1100, height: 800 }); await q.locator('.nav').nth(2).hover(); await q.waitForTimeout(600); ok('opening by pointing can be turned off', (await q.locator('.side').boundingBox()).width < 100); await q.locator('.side-toggle').click(); await q.waitForTimeout(200); ok('in a small window the button opens it over the page', (await q.locator('.side').boundingBox()).width > 200); await q.keyboard.press('Escape'); await q.waitForTimeout(100); ok('Escape closes it', (await q.locator('.side').boundingBox()).width < 100); await done(q)
 }
+if (part('use') || part('move')) { // moving cards and sidebars with the pointer
+  const p = await open(), box = (sel) => p.locator(sel).first().boundingBox(), mid = (b) => [b.x + b.width / 2, b.y + b.height / 2]
+  const drag = async (from, to, before) => { await p.mouse.move(...from); await p.mouse.down(); await p.mouse.move(from[0] + 12, from[1] + 12, { steps: 3 }); await p.mouse.move(...to, { steps: 8 }); if (before) await before(); await p.mouse.up(); await p.waitForTimeout(120) }
+  const head = async (id) => { const b = await box(`[data-card="${id}"]`); return [b.x + b.width * 0.42, b.y + 22] }
+  const stored = () => p.evaluate(() => window.__calls.filter((c) => c[0] === 'settings_set' && 'layout' in c[1].patch).at(-1)?.[1].patch.layout), order = () => p.evaluate(() => [...document.querySelectorAll('.board [data-card]')].map((x) => x.dataset.card).join(' '))
+  const start = await order(), was = await box('[data-card="monitor"]')
+  await drag(await head('monitor'), mid(await box('[data-card="recent"]')), async () => ok('it says what will happen', (await p.locator('.held').innerText()).includes('Swap places') && (await p.locator('.swap-spot').count()) > 5))
+  ok('two cards change places', /recent quick monitor/.test(await order()), await order())
+  const wide = await box('[data-card="recent"]'); ok('and every card is still there', (await order()).split(' ').length === start.split(' ').length && Math.abs(wide.y - was.y) < 40)
+  await p.locator('.toast button', { hasText: 'Undo' }).click(); await p.waitForTimeout(80); ok('undo puts them back', (await order()) === start, await order())
+  const area = await box('.dash'), free = [area.x + area.width * 0.62, area.y + 70]; await drag(await head('quick'), free)
+  const f = await box('.float-card'); ok('dropped anywhere it lies there freely', !!f && Math.abs(f.y + 22 - free[1]) < 12 && Math.abs(f.x + f.width * 0.42 - free[0]) < 16, f)
+  ok('the others close the gap', !(await p.locator('.dash-grid [data-card="quick"]').count()))
+  const h = await box('.float-size'); await drag(mid(h), [h.x + 90, h.y + 75]); const g = await box('.float-card'); ok('its size can be changed', g.width > f.width + 60 && g.height > f.height + 50, [f, g])
+  ok('its buttons still work', await p.locator('.float-card .tile').first().click().then(() => p.locator('dialog[open]').isVisible())); await p.keyboard.press('Escape')
+  await drag([g.x + g.width * 0.42, g.y + 22], [area.x + area.width + 15, area.y + area.height + 15]); const edge = await box('.float-card'); ok('it never leaves the page', edge.x + edge.width <= area.x + area.width + 1 && edge.y + edge.height <= area.y + area.height + 1, edge)
+  const m = await box('[data-card="monitor"]'); if (await p.locator('.float-card').count()) { const c = await box('.float-card'); await drag([c.x + c.width * 0.42, c.y + 22], [m.x + m.width - 6, m.y + m.height / 2]) }
+  ok('dropped at an edge it is back in a row', !(await p.locator('.float-card').count()) && /monitor quick/.test(await order()), await order())
+  await drag(await head('cpu'), [m.x + 60, m.y + 60]); await p.keyboard.press('Escape'); const n = await order(); await p.mouse.move(...(await head('memory'))); await p.mouse.down(); await p.mouse.move(700, 500, { steps: 5 }); await p.keyboard.press('Escape'); await p.mouse.up(); await p.waitForTimeout(80); ok('Escape cancels a move', (await order()) === n && !(await p.locator('.held').count()))
+  await p.locator('[data-card="notes"], [data-card="feed"]').first().hover(); await p.locator('[data-card="feed"] .card-menu').click(); await p.getByRole('menuitem', { name: 'Move left' }).click(); await p.waitForTimeout(80); ok('the menu moves a card without a mouse', /feed hero/.test(await order()), await order())
+  await p.evaluate(() => window.__calls.length); ok('it is stored', !!(await stored())?.rows?.dashboard)
+  // the sidebar
+  const s = await box('.side'), grip = [s.x + s.width / 2, s.y + 7]; await drag(grip, [1660, 400]); const r = await box('.side'); ok('the sidebar moves to the right', r.x > 1250 && (await box('main')).x < 40, r)
+  await p.screenshot({ path: 'tests/visual/out/move-right.png' })
+  await drag([r.x + r.width / 2, r.y + 7], [800, 300]); const fr = await box('.side'); ok('or lies anywhere', fr.x > 500 && fr.x < 900 && (await box('main')).width > 1600, fr)
+  await p.screenshot({ path: 'tests/visual/out/move-free.png' })
+  await drag([fr.x + fr.width / 2, fr.y + 7], [20, 400]); const lf = await box('.side'); ok('and back to the left', Math.abs(lf.x - s.x) < 3 && Math.abs(lf.width - s.width) < 3, lf)
+  await drag([lf.x + lf.width + 4, 500], [lf.x + lf.width + 84, 500]); ok('its width can be changed', (await box('.side')).width > lf.width + 60, await box('.side'))
+  ok('the navigation still works', await p.locator('.nav').nth(1).click().then(() => p.locator('.ast').isVisible()))
+  // a side column
+  const col = () => p.evaluate(() => [...document.querySelectorAll('.ast-side [data-card]')].map((x) => x.dataset.card).join(' ')); await drag(await head('core'), mid(await box('[data-card="stats"]'))); ok('cards of a column change places', (await col()).startsWith('stats core'), await col())
+  await drag(await head('stats'), [(await box('.ast')).x + 12, 500]); ok('the column changes sides', (await box('.ast-side')).x < (await box('.ast-main')).x)
+  await p.screenshot({ path: 'tests/visual/out/move-assistant.png' })
+  await p.keyboard.press('Control+3'); await drag(await head('info'), mid(await box('[data-card="logs"]'))); ok('cards of the system page move as well', /logs/.test((await order()).split(' ').slice(2, 5).join(' ')), await order())
+  await p.setViewportSize({ width: 820, height: 900 }); await p.waitForTimeout(250); ok('a small window keeps its own order', (await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth)) && (await p.locator('.side').boundingBox()).y > 700)
+  await done(p)
+}
+if (part('use') || part('look')) { // looking into files
+  const p = await open({ screen: 'assistant', files: true, settings: { speakReplies: false } }), dlg = p.locator('dialog.looking'), shot = (n) => p.screenshot({ path: `tests/visual/out/look-${n}.png` })
+  const look = async (n) => { await p.locator('.me .look').nth(n).click(); await dlg.waitFor(); await p.waitForTimeout(260) }, shut = async () => { await dlg.getByRole('button', { name: 'Close' }).click(); await p.waitForTimeout(60) }
+  await p.locator('.cite').click(); await dlg.waitFor(); await p.waitForTimeout(500); ok('a mark in an answer opens the file at its page', (await p.locator('.pv-num input').inputValue()) === '2', await p.locator('.pv-num input').inputValue()); await shot('pdf')
+  ok('all pages are there', (await p.locator('.pv-page').count()) === 3); ok('important things are listed', /14 March 2026/.test(await p.locator('.pv-info').innerText()) && /anna@example.org/.test(await p.locator('.pv-info').innerText()) && /3\.500/.test(await p.locator('.pv-info').innerText()), await p.locator('.pv-info').innerText())
+  await p.fill('#pv-find', 'report'); await p.waitForTimeout(100); ok('words on a page are found', (await p.locator('.pv-words .hit').count()) > 0 && (await p.locator('.pv-head form small').innerText()) === '1')
+  await p.keyboard.press('Escape'); ok('Escape first ends the search', (await dlg.count()) === 1 && (await p.inputValue('#pv-find')) === '')
+  await p.locator('.pv-tools button', { hasText: 'Words only' }).click(); ok('words only', /Quarterly report/.test(await p.locator('.pv-body').innerText())); await p.locator('.pv-text p').nth(1).click({ clickCount: 3 }); await p.waitForSelector('.pv-pop'); ok('selected words can be asked about', (await p.locator('.pv-pop button').count()) === 6)
+  await p.locator('.pv-pop button', { hasText: 'Explain' }).click(); await p.waitForTimeout(80); ok('the question reaches the model', /Explain this in simple words[\s\S]*> Quarterly report/.test((await calls(p, 'chat_send'))[0]?.args.text ?? '') && !(await dlg.count())); await p.evaluate(() => window.__finish())
+  await look(0); await p.locator('.pv-tools button', { hasText: 'Ask about a part' }).click(); const s = await p.locator('.pv-sheet').first().boundingBox(); await p.mouse.move(s.x + 60, s.y + 60); await p.mouse.down(); await p.mouse.move(s.x + 260, s.y + 200, { steps: 5 }); await p.mouse.up(); await p.waitForTimeout(250)
+  ok('a frame around a part is attached to the next message', (await calls(p, 'preview_cut')).length === 1 && /Part 10/.test(await p.locator('.composer .attached').innerText()) && /What does this show/.test(await p.inputValue('#composer')))
+  await look(1); await p.locator('.pv-tr.head button').nth(1).click(); await p.waitForTimeout(60); ok('a table is sorted by a click and counted', /Sum/.test(await p.locator('.pv-data footer').innerText()) && (await p.locator('.pv-tr:not(.head)').first().innerText()).includes('0') && (await p.locator('.pv-tr').count()) < 80); await p.locator('.pv-tr.head button').nth(1).click(); await p.waitForTimeout(60); ok('and the other way round', /999|99\d/.test(await p.locator('.pv-tr:not(.head)').first().innerText())); await shot('table')
+  await p.fill('#pv-find', 'Huye'); await p.waitForTimeout(80); ok('a search leaves the rows that match', /400 rows/.test(await p.locator('.pv-data footer').innerText()), await p.locator('.pv-data footer').innerText()); await shut()
+  await look(2); ok('a Word document keeps its form', (await p.locator('.pv-paper h3').innerText()) === 'Our plan' && (await p.locator('.pv-paper b').innerText()) === 'must' && await p.locator('.pv-paper table').isVisible()); await shot('word'); await shut()
+  await look(3); ok('slides', (await p.locator('.pv-slide').count()) === 2); await shut()
+  await look(4); await p.locator('.pv-tools [aria-label="Turn"]').click(); ok('a picture can be turned', (await p.locator('.pv-sheet').getAttribute('style')).includes('90deg')); await p.mouse.move(700, 500); await p.keyboard.down('Control'); await p.mouse.wheel(0, -200); await p.keyboard.up('Control'); await p.waitForTimeout(60); ok('Ctrl and the wheel enlarge it', parseInt(await p.locator('.pv-tools .link').innerText()) > 100); await shut()
+  await look(5); ok('code has colours and line numbers', (await p.locator('.pv-code .hljs-keyword').count()) > 0 && (await p.locator('.pv-code pre').first().innerText()).startsWith('1\n2')); await shut()
+  await look(6); await p.locator('.pv-arc li button').first().click(); await p.waitForTimeout(60); ok('files in an archive can be read', /Text of docs\/readme/.test(await p.locator('.pv-arc').innerText())); await shut()
+  await look(9); ok('a file that is gone still shows its words', /Quarterly report/.test(await p.locator('.pv-body').innerText()) && /no longer where it was/.test(await p.locator('.pv-info').innerText())); await p.locator('[aria-label="Previous file"]').click(); await p.waitForTimeout(150); ok('the next file without closing', (await p.locator('.pv-head h2').innerText()) === 'notes.md')
+  await p.addScriptTag({ content: axe }).catch(() => {}); const a = await p.evaluate(() => window.axe?.run('dialog.looking', { runOnly: ['wcag2a', 'wcag2aa'] }).then((r) => r.violations.map((v) => `${v.id}: ${v.nodes[0].target}`))); ok('everybody can use it', !a?.length, a); await shut()
+  await done(p)
+}
 if (part('use')) { // the small window for speaking
   const c = await b.newContext({ viewport: { width: 440, height: 330 } }), p = await c.newPage(); p.errors = []; p.on('pageerror', (e) => p.errors.push(e.message)); await p.addInitScript(installFixture, { hears: 'Google Gemini' }); await p.goto(`${url}/?view=talk`); await p.waitForSelector('.talk-win')
   await p.evaluate(() => window.__fire('run-command', 'conversationMode')); await p.waitForSelector('.talk-win.listening'); ok('the shortcut starts listening', true)

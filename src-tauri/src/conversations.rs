@@ -35,6 +35,9 @@ pub struct Attachment {
     pub text: Option<String>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub image: Option<Image>,
+    /// Where the file lies, so that the preview can show it in its own form. It never leaves this computer.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub path: Option<String>,
     pub truncated: bool,
 }
 

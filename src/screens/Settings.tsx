@@ -4,7 +4,7 @@ import { UpdatesView } from '../components/Dialogs'
 import { LookPicker } from '../components/Guide'
 import { Emblem, Icon } from '../components/Icon'
 import { capText } from '../components/ModelPicker'
-import { CardList } from '../components/Panels'
+import { Arrange, CardList } from '../components/Panels'
 import { resetCards } from '../lib/cards'
 import { Button, cx, Empty, IconButton, Panel, Select, Switch } from '../components/ui'
 import { bytes, pct, size } from '../lib/format'
@@ -186,6 +186,7 @@ function Cards() {
   const { open } = useApp()
   return <><p className="hint">{t('Hide what you do not need. The other cards take the space. You can also use the three dots in the corner of a card.')}</p>
     {([['dashboard', 'Dashboard'], ['assistant', 'Assistant'], ['system', 'System'], ['activity', 'Activity']] as [Screen, string][]).map(([id, l]) => <section key={id} aria-label={t(l)} className="card-sec"><H>{t(l)}</H><CardList screen={id} /></section>)}
+    <H>{t('Arrangement')}</H><Arrange />
     <div className="bar-row wrap"><Button icon="grid" onClick={() => open({ kind: 'quickCommands' })}>{t('Choose quick commands')}</Button><Button icon="refresh" onClick={() => resetCards()}>{t('Show all cards as designed')}</Button></div></>
 }
 

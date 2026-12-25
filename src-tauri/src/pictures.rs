@@ -193,6 +193,32 @@ pub fn read_pdf(b: Vec<u8>, most: u32) -> Result<(String, u32)> {
     })
 }
 
+fn open_pdf(b: &[u8]) -> Result<PdfDocument> {
+    let s: IRandomAccessStream = windows::core::Interface::cast(&stream(b)?)?;
+    PdfDocument::LoadFromStreamAsync(&s)?.join().map_err(|_| Error::invalid("That PDF could not be read. It may be encrypted."))
+}
+/// Width and height of every page, in points.
+pub fn pdf_sizes(b: Vec<u8>) -> Result<Vec<[f32; 2]>> {
+    apart(move || {
+        let d = open_pdf(&b)?;
+        (0..d.PageCount()?.min(3000)).map(|i| { let s = d.GetPage(i)?.Size()?; Ok([s.Width, s.Height]) }).collect()
+    })
+}
+/// One page as a PNG picture. Pages are counted from 0.
+pub fn pdf_page(b: Vec<u8>, number: u32, width: u32) -> Result<Vec<u8>> {
+    apart(move || {
+        let d = open_pdf(&b)?;
+        if number >= d.PageCount()? {
+            return Err(Error::NotFound("The document has no such page.".into()));
+        }
+        let o = windows::Data::Pdf::PdfPageRenderOptions::new()?;
+        o.SetDestinationWidth(width)?;
+        let img = InMemoryRandomAccessStream::new()?;
+        d.GetPage(number)?.RenderWithOptionsToStreamAsync(&img, &o)?.join()?;
+        bytes(&img)
+    })
+}
+
 #[cfg(test)]
 pub mod tests {
     use super::*;

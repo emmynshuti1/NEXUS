@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { CARDS, resetCards, resolve, setCard } from '../lib/cards'
 import { useFit } from '../lib/fit'
+import { COLUMN, resetLayout, setLayout, useLayout } from '../lib/layout'
+import { placeBar, type Way } from './Board'
 import { when } from '../lib/format'
 import { t } from '../lib/i18n'
 import { statusOf } from '../lib/status'
@@ -30,6 +32,17 @@ export function CardList({ screen }: { screen: Screen }) {
   )
 }
 
+/** Where things stand. Moving with the mouse needs none of this, but the keyboard does. */
+export function Arrange({ screen }: { screen?: Screen }) {
+  const l = useLayout(), bar: Way = l.bar?.free ? 'free' : l.bar?.right ? 'right' : 'left', columns = screen ? COLUMN.filter((s) => s === screen) : COLUMN
+  return <>
+    <div className="set-row"><div><b>{t('Sidebar')}</b><small>{t('You can also drag it by the short line at its top, and change its width at its edge.')}</small></div><div className="set-ctl"><Select value={bar} label={t('Sidebar')} options={[['left', t('On the left')], ['right', t('On the right')], ['free', t('Free')]]} onChange={(v) => placeBar(v)} /></div></div>
+    {columns.map((s) => <div key={s} className="set-row"><div><b>{s === 'assistant' ? t('Cards beside the conversation') : t('Cards beside the activity')}</b></div><div className="set-ctl"><Select value={l.flip?.[s] ? 'left' : 'right'} label={s === 'assistant' ? t('Cards beside the conversation') : t('Cards beside the activity')} options={[['left', t('On the left')], ['right', t('On the right')]]} onChange={(v) => setLayout({ ...l, flip: { ...l.flip, [s]: v === 'left' } })} /></div></div>)}
+    <p className="hint">{t('Take any card by its title. Dropped anywhere it stays there and you can change its size. On the middle of another card both change places, at an edge it moves in.')}</p>
+    <div className="bar-row"><Button icon="refresh" onClick={() => resetLayout(screen)}>{t('Put everything back in its place')}</Button></div>
+  </>
+}
+
 export function CardsDialog({ screen, onClose }: { screen?: Screen; onClose: () => void }) {
   const [at, set] = useState<Screen>(screen ?? 'dashboard')
   return (
@@ -37,6 +50,7 @@ export function CardsDialog({ screen, onClose }: { screen?: Screen; onClose: () 
       <div className="tabs" role="tablist" aria-label={t('Screens')}>{SCREENS.map(([id, l]) => <button key={id} type="button" role="tab" aria-selected={at === id} onClick={() => set(id)}>{t(l)}</button>)}</div>
       <p className="hint">{t('The other cards take the space of a hidden one. You can also hide a card with the three dots in its corner.')}</p>
       <CardList screen={at} />
+      <h3 className="set-h">{t('Arrangement')}</h3><Arrange screen={at} />
     </Dialog>
   )
 }

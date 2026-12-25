@@ -1,6 +1,7 @@
 import { getCurrentWebview } from '@tauri-apps/api/webview'
 import { getCurrentWindow } from '@tauri-apps/api/window'
 import { useCallback, useEffect, useState } from 'react'
+import { useBar } from './components/Board'
 import { Composer } from './components/Composer'
 import { Dialogs } from './components/Dialogs'
 import { Guide, Tour } from './components/Guide'
@@ -146,10 +147,10 @@ function Main({ covered: splash }: { covered: boolean }) {
     void save({ firstRunDone: true, seenVersion: version })
     if (to?.tour) { go('dashboard'); set({ tour: true, settingsTab: to.tab ?? 'general' }) } else if (to?.tab) go('settings', to.tab)
   }
-  const View = SCREENS[screen], peek = usePeek()
+  const View = SCREENS[screen], peek = usePeek(), bar = useBar()
   return (
     <>
-      <div className={cx('app', `s-${screen}`, rail && 'rail', peek.on && 'peek')} inert={(guide || tour) || undefined}>
+      <div className={cx('app', `s-${screen}`, rail && 'rail', peek.on && 'peek', bar.className)} style={bar.style} inert={(guide || tour) || undefined}>
         <a className="skip" href="#main">{t('Skip to content')}</a>
         <Header />
         <Sidebar peek={peek} />

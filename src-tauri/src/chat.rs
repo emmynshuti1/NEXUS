@@ -111,7 +111,12 @@ fn user_text(m: &Message) -> String {
     for a in &m.attachments {
         if let Some(t) = &a.text {
             let note = if a.truncated { " (only the first part)" } else { "" };
-            out += &format!("<attached_file name=\"{}\"{note}>\n{t}\n</attached_file>\n\n", a.name.replace('"', "'"));
+            out += &format!("<attached_file name=\"{}\"{note}>\n{t}\n</attached_file>\n", a.name.replace('"', "'"));
+            // The interface turns such a mark into a button that opens the file at this place.
+            if t.starts_with("[Page 1]") || t.starts_with("[Slide 1]") {
+                out += &format!("(After a statement taken from this file, name its page like this: [{}, p. 3])\n", a.name.replace(['[', ']'], ""));
+            }
+            out.push('\n');
         }
     }
     out + &m.content

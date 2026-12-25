@@ -45,14 +45,15 @@ function useSlash(draft: string): Choice[] {
 }
 
 export function AttachmentList() {
-  const { attachments, set, reading } = useApp()
+  const { attachments, set, reading, open } = useApp()
   if (!attachments.length && !reading) return null
   return (
     <ul className="attached" aria-label={t('Attached files')}>
       {reading && <li className="reading" role="status"><span className="spinner" /><span>{t('Writing down the speech in {name}…', { name: reading })}</span></li>}
-      {attachments.map((a) => (
+      {attachments.map((a, i) => (
         <li key={a.id}>
-          <Icon name={{ image: 'palette', table: 'grid', mail: 'send', archive: 'layers', recording: 'mic' }[a.kind] ?? 'document'} size={14} /><span>{a.name}</span><small>{bytes(a.size, 0)}{a.truncated ? ` · ${t('first part only')}` : ''}</small>
+          <button type="button" className="look" title={t('Look into {name}', { name: a.name })} data-tip={t('Shows the file with its pages, tables or pictures. You can search it and ask about any part.')} onClick={() => open({ kind: 'preview', list: attachments.map((x) => ({ source: { id: x.id! }, name: x.name })), index: i })}>
+          <Icon name={{ image: 'palette', table: 'grid', mail: 'send', archive: 'layers', recording: 'mic' }[a.kind] ?? 'document'} size={14} /><span>{a.name}</span><small>{bytes(a.size, 0)}{a.truncated ? ` · ${t('first part only')}` : ''}</small></button>
           <button type="button" aria-label={t('Remove {name}', { name: a.name })} onClick={() => { if (a.id != null) void call('attachment_drop', { id: a.id }); set({ attachments: attachments.filter((x) => x !== a) }) }}><Icon name="close" size={11} stroke={2.4} /></button>
         </li>
       ))}

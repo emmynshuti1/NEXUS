@@ -12,6 +12,7 @@ import { BriefingView, CheatSheet, FocusView, HealthView, InsightsView } from '.
 import { News } from './Guide'
 import { look, LogLines } from './feeds'
 import { Icon } from './Icon'
+import { Preview } from './Preview'
 import { Markdown } from './Markdown'
 import { useModels } from './ModelPicker'
 import { CardsDialog, StatusDialog } from './Panels'
@@ -484,6 +485,7 @@ function One({ m, onClose }: { m: Modal; onClose: () => void }) {
     case 'cheatSheet': return <CheatSheet onClose={onClose} />
     case 'health': return <HealthView onClose={onClose} />
     case 'news': return <News onClose={onClose} />
+    case 'preview': return <Preview list={m.list} index={m.index} page={m.page} onClose={onClose} />
     case 'picture': return <PictureDialog src={m.src} onClose={onClose} />
     case 'cards': return <CardsDialog screen={m.screen} onClose={onClose} />
     case 'status': return <StatusDialog onClose={onClose} />

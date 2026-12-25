@@ -442,6 +442,15 @@ export async function speak(text: string, lang?: string): Promise<void> {
   try { await run(source(text, true), mine, {}, lang) } finally { if (mine === turn) store.setState({ speaking: false }) }
 }
 
+/** Reads a text aloud and reports how far the voice has come. */
+export async function speakPart(text: string, shown: (at: number) => void): Promise<void> {
+  stopSpeaking()
+  const mine = ++turn
+  if (!speakable(text)) return
+  store.setState({ speaking: true })
+  try { await run(source(text, true), mine, { start: () => shown(0), shown: (to) => { if (mine === turn) shown(to) } }) } finally { if (mine === turn) store.setState({ speaking: false }) }
+}
+
 // ---------- replies: the voice leads, the text is written along with it ----------
 let current: { id: number; src: Source } | null = null
 async function follow(id: number, src: Source) {

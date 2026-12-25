@@ -46,6 +46,17 @@ function Code({ children, ...p }: ComponentPropsWithoutRef<'pre'>) {
   )
 }
 
+/** A mark such as [report.pdf, p. 3] becomes a button that opens the file at this page. */
+export const cited = (text: string) => text.replace(/\[([^[\]\n]{1,140}\.\w{2,5}),? (?:pp?\.|pages?|slides?) ?(\d{1,4})(?:[-–, ]+\d+)*\](?!\()/gi, (_, name: string, page: string) => `[${name}, ${t('p. {n}', { n: page })}](#file/${page}/${encodeURIComponent(name)})`)
+function openCited(href: string) {
+  const [, page, name] = /^#file\/(\d+)\/(.+)$/.exec(href) ?? [], { messages, open, toast } = useApp.getState(), want = decodeURIComponent(name ?? '').trim().toLowerCase()
+  for (const m of [...messages].reverse()) {
+    const index = m.attachments.findIndex((a) => a.name.toLowerCase() === want || a.name.replace(/[[\]]/g, '').toLowerCase() === want)
+    if (index >= 0) return open({ kind: 'preview', list: m.attachments.map((x, n) => ({ source: { message: m.id, index: n }, name: x.name })), index, page: +page })
+  }
+  toast(t('That file is not attached to this conversation.'))
+}
+
 /** Raw HTML is never rendered, images are not fetched, and links open in the browser only after the core has checked them. */
 export const Markdown = memo(function Markdown({ text }: { text: string }) {
   return (
@@ -54,7 +65,7 @@ export const Markdown = memo(function Markdown({ text }: { text: string }) {
         remarkPlugins={[remarkGfm]}
         rehypePlugins={[[rehypeHighlight, { detect: false, ignoreMissing: true }], sections]}
         components={{
-          a: ({ href, children }) => <a href={href} title={href} onClick={(e) => { e.preventDefault(); if (href) void call('link_open', { url: href }).catch(useApp.getState().fail) }}>{children}</a>,
+          a: ({ href, children }) => href?.startsWith('#file/') ? <button type="button" className="cite" title={t('Show this page')} onClick={() => openCited(href)}><Icon name="document" size={12} />{children}</button> : <a href={href} title={href} onClick={(e) => { e.preventDefault(); if (href) void call('link_open', { url: href }).catch(useApp.getState().fail) }}>{children}</a>,
           img: ({ alt }) => <span className="md-img"><Icon name="palette" size={14} />{alt || t('image')}</span>,
           pre: ({ node: _, ...p }) => <Code {...p} />,
           table: ({ node: _, ...p }) => <div className="md-table" tabIndex={0}><table {...p} /></div>,
@@ -65,7 +76,7 @@ export const Markdown = memo(function Markdown({ text }: { text: string }) {
           input: ({ checked }) => <span className="md-check" role="img" aria-label={checked ? t('done') : t('not done')}><Icon name={checked ? 'checkbox' : 'square'} size={16} /></span>,
         }}
       >
-        {text}
+        {cited(text)}
       </ReactMarkdown>
     </div>
   )

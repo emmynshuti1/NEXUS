@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState, type ReactNode } from 'react'
+import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { ProfileEditor } from '../components/Avatar'
 import { UpdatesView } from '../components/Dialogs'
 import { LookPicker } from '../components/Guide'
@@ -203,6 +203,28 @@ function Accessibility() {
     <div className="bar-row"><Button icon="refresh" onClick={reset}>{t('Reset this page')}</Button><Button icon="external" onClick={() => void call('windows_settings', { page: 'accessibility' }).catch(useApp.getState().fail)}>{t('Windows accessibility settings')}</Button></div></>
 }
 
+/** One natural voice for each language. The list comes from Edge and is asked for when this page is open. */
+function NaturalVoices() {
+  const { settings, save } = useApp()
+  const [list, set] = useState<{ name: string; lang: string }[] | null>(null), [bad, setBad] = useState(false), [lang, setLang] = useState<string>(settings.language)
+  useEffect(() => { let on = true; call<{ name: string; lang: string }[]>('natural_voices').then((l) => on && set(l ?? [])).catch(() => on && setBad(true)); return () => { on = false } }, [])
+  const names = useMemo(() => new Intl.DisplayNames([settings.language], { type: 'language' }), [settings.language]), places = useMemo(() => new Intl.DisplayNames([settings.language], { type: 'region' }), [settings.language])
+  const base = (l: string) => l.split('-')[0], word = (l: string) => { const n = names.of(l) ?? l; return n[0].toUpperCase() + n.slice(1) }
+  const place = (l: string) => { const r = l.split('-').at(-1)!; try { return /^[A-Z]{2}$/.test(r) ? places.of(r) ?? r : r } catch { return r } }
+  const short = (n: string) => n.replace(/^Microsoft /, '').replace(/ Online \(Natural\).*$/, '')
+  if (bad) return <p className="hint">{t('The natural online voices need Microsoft Edge and an internet connection.')}</p>
+  if (!list) return <p className="hint" role="status"><span className="spinner" /> {t('Loading the natural voices…')}</p>
+  const langs = [...new Set(list.map((v) => base(v.lang)))].map((l): [string, string] => [l, word(l)]).sort((a, b) => a[1].localeCompare(b[1]))
+  const own = list.filter((v) => base(v.lang) === lang), many = list.filter((v) => /Multiling/.test(v.name) && base(v.lang) !== lang)
+  const put = (name: string) => { const next = { ...settings.naturalVoices }; if (name) next[lang] = name; else delete next[lang]; void save({ naturalVoices: next }) }
+  return <Row label={t('Natural voice')} hint={t('Each language has its own voice, and NEXUS changes by itself. “Multilingual” voices speak many languages with one sound.')}>
+    <Select value={lang} label={t('Language')} options={langs} onChange={setLang} />
+    <Select value={settings.naturalVoices?.[lang] ?? ''} label={t('Natural voice')} options={[['', t('Automatic')], ...own.map((v): [string, string] => [v.name, `${short(v.name)}, ${place(v.lang)}`]), ...many.map((v): [string, string] => [v.name, `${short(v.name)}, ${word(base(v.lang))}`])]} onChange={put} />
+    <Button icon="speaker" onClick={() => void speak(SAMPLES[lang] ?? SAMPLES.en, lang)}>{t('Listen')}</Button>
+  </Row>
+}
+const SAMPLES: Record<string, string> = { en: 'Hello, I am NEXUS. This is how I sound.', fr: 'Bonjour, je suis NEXUS. Voici le son de ma voix.', es: 'Hola, soy NEXUS. Así es como sueno.', de: 'Hallo, ich bin NEXUS. So klinge ich.', it: 'Ciao, sono NEXUS. Questa è la mia voce.', pt: 'Olá, eu sou o NEXUS. Esta é a minha voz.', sw: 'Habari, mimi ni NEXUS. Hii ni sauti yangu.', nl: 'Hallo, ik ben NEXUS. Zo klink ik.', ar: 'مرحبا، أنا نيكسوس. هذا هو صوتي.', zh: '你好，我是 NEXUS。这是我的声音。', ja: 'こんにちは、NEXUSです。これが私の声です。', ko: '안녕하세요, 저는 NEXUS입니다. 이것이 제 목소리입니다.', hi: 'नमस्ते, मैं नेक्सस हूँ। यह मेरी आवाज़ है।', ru: 'Здравствуйте, я НЕКСУС. Вот как звучит мой голос.', tr: 'Merhaba, ben NEXUS. Sesim böyle.', pl: 'Cześć, jestem NEXUS. Tak brzmi mój głos.' }
+
 function Voice() {
   const { settings, save, fail, installs, open, go } = useApp()
   const speaking = useVoiceState((x) => x.speaking)
@@ -218,7 +240,7 @@ function Voice() {
   const online = eng.map((e): [string, string] => [e.id, e.local ? e.name : t('{name} (online)', { name: e.name })])
   // A provider that lost its key stays visible as the current choice instead of silently showing another one.
   const keep = (value: string, l: [string, string][]): [string, string][] => (l.some((x) => x[0] === value) || !o ? l : [...l, [value, t('{name}, not connected', { name: value })]])
-  const heard = settings.sttEngine === 'auto' ? eng.find((e) => e.name === o?.hears) : pick(settings.sttEngine), said = settings.ttsEngine === 'auto' ? eng.find((e) => e.name === o?.speaks) : pick(settings.ttsEngine)
+  const heard = settings.sttEngine === 'auto' ? eng.find((e) => e.name === o?.hears) : pick(settings.sttEngine), natural = settings.ttsEngine === 'natural' || (settings.ttsEngine === 'auto' && o?.speaks === 'Microsoft'), said = natural ? undefined : settings.ttsEngine === 'auto' ? eng.find((e) => e.name === o?.speaks) : pick(settings.ttsEngine)
   const offline = !heard, sttValue = pick(settings.sttEngine)?.id ?? settings.sttEngine, ttsValue = pick(settings.ttsEngine)?.id ?? settings.ttsEngine
   const where = (e: typeof heard) => (e?.kind === 'gemini' ? ` ${t('With a free Gemini key, Google may use the recordings and texts to improve its products.')}` : '')
   return <>
@@ -232,9 +254,10 @@ function Voice() {
     <Choice k="voiceMode" label={t('Microphone button')} options={[['toggle', t('Press once, stops after a pause')], ['hold', t('Hold to talk')]]} /><Toggle k="autoSend" label={t('Send as soon as I stop speaking')} hint={t('Otherwise the text waits in the message field, so you can correct it.')} />
     <Row label={t('Listen for “Nexus”')} hint={t('Off by default. Needs the engine on this computer. While on, the microphone stays open whenever the window is visible, a banner says so, and speech is recognised only on this computer.')}><Switch checked={settings.voiceActivation} disabled={settings.sttEngine !== 'local' || !v?.ready} label={t('Listen for “Nexus”')} onChange={(x) => (x ? open({ kind: 'confirm', title: t('Keep the microphone open?'), body: t('NEXUS will listen continuously while its window is visible and act on phrases that begin with “Nexus”. Audio never leaves this computer.'), action: t('Turn on'), run: () => save({ voiceActivation: true }) }) : void save({ voiceActivation: false }))} /></Row>
     <H>{t('Speech output')}</H><Toggle k="speakReplies" label={t('Read replies aloud')} /><Toggle k="writeWithVoice" label={t('Write along with the voice')} hint={t('The voice begins first and the text appears as it is spoken. When off, the text appears at once and the voice follows.')} />
-    <Row label={t('Voice from')} hint={(settings.ttsEngine === 'auto' ? t('Now: {name}.', { name: o?.speaks ?? t('Windows') }) : said ? t('Replies are sent to {name} to be spoken.', { name: said.name }) : t('Voices installed in Windows. They work offline.')) + where(said)}><Select value={ttsValue} label={t('Voice from')} options={keep(ttsValue, [['auto', t('Automatic')], ...online, ['windows', t('Windows (offline)')]])} onChange={(x) => void save({ ttsEngine: x })} /></Row>
-    {said ? <Row label={t('Voice')} hint={t('It speaks the language of the text by itself.')}><Select value={settings.cloudVoices[said.id] ?? said.voices[0]} label={t('Voice')} options={said.voices.map((x): [string, string] => [x, x[0].toUpperCase() + x.slice(1)])} onChange={(x) => void save({ cloudVoices: { ...settings.cloudVoices, [said.id]: x } })} /></Row>
-      : <Row label={t('Voice')} hint={t('Automatic follows the language of the text.')}><Select value={settings.ttsVoice} label={t('Voice')} options={[['', t('Automatic')], ...tts.map((x): [string, string] => [x.voiceURI, x.name])]} onChange={(x) => void save({ ttsVoice: x })} /></Row>}
+    <Row label={t('Voice from')} hint={natural ? `${settings.ttsEngine === 'auto' ? t('Now: {name}.', { name: t('Natural online voices') }) : ''} ${t('More than 300 voices in over 70 languages, free and without a limit. The text that is read goes to Microsoft.')}` : (said ? t('Replies are sent to {name} to be spoken.', { name: said.name }) : t('Voices installed in Windows. They work offline.')) + where(said) + (said?.kind === 'gemini' ? ` ${t('Free keys allow about 10 spoken texts a day per model. After that the natural online voices speak.')}` : '')}><Select value={ttsValue} label={t('Voice from')} options={keep(ttsValue, [['auto', t('Automatic')], ['natural', t('Natural online voices')], ...online, ['windows', t('Windows (offline)')]])} onChange={(x) => void save({ ttsEngine: x })} /></Row>
+    {said && <Row label={t('Voice')} hint={t('It speaks the language of the text by itself.')}><Select value={settings.cloudVoices[said.id] ?? said.voices[0]} label={t('Voice')} options={said.voices.map((x): [string, string] => [x, x[0].toUpperCase() + x.slice(1)])} onChange={(x) => void save({ cloudVoices: { ...settings.cloudVoices, [said.id]: x } })} /></Row>}
+    {settings.ttsEngine !== 'windows' && !settings.localOnly && <NaturalVoices />}
+    <Row label={settings.ttsEngine === 'windows' ? t('Voice') : t('Backup voice of Windows')} hint={settings.ttsEngine === 'windows' ? t('Automatic follows the language of the text.') : t('Speaks only without internet, and only texts in its own language.')}><Select value={settings.ttsVoice} label={t('Backup voice of Windows')} options={[['', t('Automatic')], ...tts.map((x): [string, string] => [x.voiceURI, x.name])]} onChange={(x) => void save({ ttsVoice: x })} /></Row>
     <Range k="ttsRate" label={t('Speed')} min={0.5} max={2} step={0.1} show={(x) => `${x.toFixed(1)}×`} /><div className="bar-row"><Button icon={speaking ? 'stop' : 'speaker'} onClick={() => (speaking ? stopSpeaking() : void speak(t('Hello, I am NEXUS. This is how I sound.')))}>{speaking ? t('Stop') : t('Listen to a sample')}</Button></div></>
 }
 

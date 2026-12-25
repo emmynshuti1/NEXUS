@@ -1,7 +1,7 @@
 export type Screen = 'dashboard' | 'assistant' | 'system' | 'activity' | 'settings'
 export interface Settings {
   language: 'en' | 'fr'; userName: string; startScreen: Screen; autostart: boolean; startMinimized: boolean; closeToTray: boolean; hour12: boolean
-  notifications: boolean; notifyReplies: boolean; firstRunDone: boolean; seenVersion: string; splash: boolean; sounds: boolean; weatherPlace: string; quickCommands: string[]; cards: Record<string, string>; tooltips: 'full' | 'short' | 'off'
+  notifications: boolean; notifyReplies: boolean; firstRunDone: boolean; seenVersion: string; splash: boolean; sounds: boolean; weatherPlace: string; quickCommands: string[]; cards: Record<string, string>; layout: unknown; tooltips: 'full' | 'short' | 'off'
   uiScale: number; textScale: number; iconScale: number; glow: number; globeQuality: 'high' | 'balanced' | 'static' | 'off'; animations: boolean
   reducedMotion: 'system' | 'on' | 'off'; highContrast: boolean; hardwareAcceleration: boolean
   theme: 'dark' | 'midnight' | 'light' | 'system'; accent: string; accentHue: number; font: 'nexus' | 'system' | 'readable' | 'dyslexic'; colorVision: 'normal' | 'redgreen' | 'blueyellow' | 'mono'
@@ -10,7 +10,7 @@ export interface Settings {
   effort: 'default' | 'low' | 'medium' | 'high'; persona: string; assistantName: string; tone: string; memoryEnabled: boolean; toolsEnabled: boolean; knowledgeEnabled: boolean
   toolPermissions: Record<string, Permission>
   autoStartRuntime: boolean; keepAlive: string; gpuLayers: number | null; modelDirs: string[]
-  micId: string; sttEngine: string; sttModel: 'tiny' | 'base' | 'small'; sttLanguage: string; autoSend: boolean; speakReplies: boolean; writeWithVoice: boolean; ttsEngine: string; cloudVoices: Record<string, string>; ttsVoice: string; ttsRate: number
+  micId: string; sttEngine: string; sttModel: 'tiny' | 'base' | 'small'; sttLanguage: string; autoSend: boolean; speakReplies: boolean; writeWithVoice: boolean; ttsEngine: string; cloudVoices: Record<string, string>; naturalVoices: Record<string, string>; ttsVoice: string; ttsRate: number
   voiceMode: 'toggle' | 'hold'; voiceActivation: boolean; railHover: boolean; autoSwitch: boolean
   localOnly: boolean; saveConversations: boolean; retentionDays: number; diagnostics: boolean
   pollMs: number; historyDays: number; tempUnit: 'C' | 'F'; alerts: boolean; cpuAlert: number; memAlert: number; diskAlert: number; batteryAlert: number

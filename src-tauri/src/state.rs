@@ -42,6 +42,8 @@ pub struct AppState {
     pub grants: Mutex<std::collections::HashSet<(i64, String)>>,
     /// Model ids per provider, asked for once per session by the speech module.
     pub speech_models: Mutex<HashMap<String, Vec<String>>>,
+    /// Voices of services that have reached their limit, until when.
+    pub speech_rest: Mutex<HashMap<String, std::time::Instant>>,
     /// A verified installer that waits for the application to close.
     pub update: Mutex<Option<crate::updates::Ready>>,
     /// Started only for the quick assistant, with the main window never shown.
@@ -80,6 +82,7 @@ impl AppState {
             picked: Default::default(),
             grants: Default::default(),
             speech_models: Default::default(),
+            speech_rest: Default::default(),
             update: Default::default(),
             quick_only: AtomicBool::new(false),
             focus_until: Default::default(),

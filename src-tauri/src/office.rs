@@ -358,7 +358,7 @@ pub fn html(md: &str, title: &str) -> String {
     format!("<!DOCTYPE html>\n<html><head><meta charset=\"utf-8\"><meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; style-src 'unsafe-inline'; img-src data:\"><title>{}</title><style>@page{{size:A4;margin:19mm 17mm}}body{{font:11.5pt/1.55 Calibri,'Segoe UI',sans-serif;color:#1b2733;max-width:46em;margin:0 auto}}h1,h2,h3,h4{{color:#1f4e79;line-height:1.25;break-after:avoid;margin:1.3em 0 .45em}}h1{{font-size:1.75em;margin-top:0}}h2{{font-size:1.32em}}h3{{font-size:1.12em}}table{{border-collapse:collapse;width:100%;margin:.8em 0}}th,td{{border:1px solid #9db4cc;padding:5px 9px;text-align:left;vertical-align:top}}th{{background:#dce9f7}}tr{{break-inside:avoid}}pre,code{{font-family:Consolas,monospace;font-size:.9em;background:#f2f5f9}}pre{{padding:10px 12px;white-space:pre-wrap;overflow-wrap:anywhere}}blockquote{{margin:.8em 0;padding-left:1em;border-left:3px solid #9db4cc;color:#46586b}}img{{max-width:100%}}hr{{border:0;border-top:1px solid #9db4cc}}</style></head><body>\n{body}</body></html>", x(title))
 }
 /// Edge is part of every Windows 10 and 11 and prints pages in all scripts of the world.
-fn edge() -> Option<std::path::PathBuf> {
+pub fn edge() -> Option<std::path::PathBuf> {
     ["ProgramFiles(x86)", "ProgramFiles", "LOCALAPPDATA"].iter().filter_map(std::env::var_os).map(|d| Path::new(&d).join("Microsoft\\Edge\\Application\\msedge.exe")).find(|p| p.is_file())
 }
 pub fn pdf(page: &str, to: &Path, work: &Path) -> Result<()> {

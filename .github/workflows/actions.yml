@@ -3,7 +3,7 @@ name: Actions test
 on:
   workflow_dispatch:
     inputs:
-      part: { description: 'Empty for everything, or --switch, --files, --control, --rest, --voice', required: false, default: '' }
+      part: { description: 'Empty for everything, or --switch, --files, --control, --rest, --voice, window', required: false, default: '' }
 permissions: { contents: read }
 jobs:
   actions:
@@ -21,7 +21,11 @@ jobs:
         timeout-minutes: 20
         shell: bash
         env: { PART: '${{ inputs.part }}', PICTURES: pictures }
-        run: mkdir -p pictures && node scripts/test-actions.mjs src-tauri/target/release/nexus-command-center.exe $PART
+        run: |
+          mkdir -p pictures tests/visual/out
+          EXE=src-tauri/target/release/nexus-command-center.exe
+          if [ "$PART" != window ]; then node scripts/test-actions.mjs $EXE $PART; fi
+          if [ -z "$PART" ] || [ "$PART" = window ]; then node scripts/test-window.mjs $EXE; cp tests/visual/out/talk-*.png pictures/; fi
       # Only pictures of the test machine itself.
       - uses: actions/upload-artifact@v4
         if: always()

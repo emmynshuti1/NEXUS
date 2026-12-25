@@ -41,13 +41,26 @@ pub fn worth_it(code: &str) -> bool {
         "auth" | "billing" | "model_not_found" | "timeout" | "rate_limited" | "unavailable" | "network" | "rejected" | "empty" | "context_length" | "runtime_missing" | "format" | "denied" | "not_found"
     )
 }
-/// Problems of the whole service. Its other models would fail in the same way.
-fn whole_service(code: &str) -> bool {
-    matches!(code, "auth" | "network" | "runtime_missing" | "denied" | "not_found")
+/// Problems of the whole service. Its other models would fail in the same way. A broken connection counts only when
+/// Windows has no internet either, because one lost request says little.
+fn whole_service(code: &str, internet: bool) -> bool {
+    matches!(code, "auth" | "runtime_missing" | "denied" | "not_found") || code == "network" && !internet
+}
+/// Problems that may be over in the next moment.
+fn passing(code: &str) -> bool {
+    matches!(code, "unavailable" | "timeout" | "network")
+}
+/// How long an online model may take until its first sign of life while others could answer. Small models are quick,
+/// large ones think first.
+pub fn patience(model: &str) -> Duration {
+    Duration::from_secs([14, 24, 45][class(model) as usize])
 }
 /// How long a model is left alone after it failed, so that the next messages do not wait for it again.
-fn rest(code: &str) -> Option<Duration> {
-    Some(Duration::from_secs(match code {
+fn rest(e: &Error) -> Option<Duration> {
+    if let Some(d) = providers::wait_of(e) {
+        return Some(d.clamp(Duration::from_secs(20), Duration::from_secs(86_400)));
+    }
+    Some(Duration::from_secs(match e.code() {
         "rate_limited" | "unavailable" | "timeout" | "network" => 90,
         "billing" | "auth" | "model_not_found" => 600,
         // These depend on the message, not on the model.
@@ -71,9 +84,9 @@ pub fn reason(code: &str) -> &'static str {
     }
 }
 
-pub fn note_failure(st: &AppState, c: &Choice, code: &str) {
-    if let Some(d) = rest(code) {
-        st.resting.lock().unwrap_or_else(|p| p.into_inner()).insert(c.key(), (Instant::now() + d, code.to_string()));
+pub fn note_failure(st: &AppState, c: &Choice, e: &Error) {
+    if let Some(d) = rest(e) {
+        st.resting.lock().unwrap_or_else(|p| p.into_inner()).insert(c.key(), (Instant::now() + d, e.code().to_string()));
     }
 }
 pub fn note_success(st: &AppState, c: &Choice, first: &Choice) {
@@ -205,36 +218,56 @@ pub struct Walk {
     vision: bool,
     online: Option<VecDeque<Choice>>,
     local: Option<VecDeque<Choice>>,
+    /// Online models that failed a moment ago and get another chance after the others.
+    later: VecDeque<Choice>,
     dead: HashSet<String>,
+    internet: bool,
     /// Models that did not answer, with the code of the reason.
     pub failed: Vec<(Choice, String)>,
     count: usize,
 }
 impl Walk {
     pub fn new(first: Choice, vision: bool) -> Self {
-        Self { first, vision, online: None, local: None, dead: HashSet::new(), failed: vec![], count: 0 }
+        Self { first, vision, online: None, local: None, later: VecDeque::new(), dead: HashSet::new(), internet: true, failed: vec![], count: 0 }
     }
     pub fn failed(&mut self, c: &Choice, code: &str) {
-        if whole_service(code) && !c.local {
+        self.failed_with(c, code, crate::monitor::internet());
+    }
+    fn failed_with(&mut self, c: &Choice, code: &str, internet: bool) {
+        if whole_service(code, internet) && !c.local {
             self.dead.insert(c.provider.clone());
         }
+        self.internet = internet;
         self.failed.push((c.clone(), code.into()));
     }
-    /// Two services that cannot be reached mean that there is no internet connection.
-    fn no_internet(&self) -> bool {
-        self.failed.iter().filter(|f| f.1 == "network" && !f.0.local).map(|f| &f.0.provider).collect::<HashSet<_>>().len() >= 2
+    /// The next online model. Those that failed a moment ago come after the fresh ones, but they come: a model on this
+    /// computer answers only after five online models could not, or when there is no other online model left.
+    fn next_online(&mut self, rests: impl Fn(&str) -> Option<String>) -> Option<Choice> {
+        while self.count < ONLINE_MAX && self.internet {
+            let c = match self.online.as_mut().and_then(VecDeque::pop_front) {
+                Some(c) => {
+                    match rests(&c.key()) {
+                        Some(code) if passing(&code) => { self.later.push_back(c); continue }
+                        Some(_) => continue,
+                        None => c,
+                    }
+                }
+                None => self.later.pop_front()?,
+            };
+            if !self.dead.contains(&c.provider) && !self.failed.iter().any(|f| f.0 == c) {
+                self.count += 1;
+                return Some(c);
+            }
+        }
+        None
     }
     pub async fn next(&mut self, app: &AppHandle) -> Option<Choice> {
         let st = app.state::<AppState>();
         if self.online.is_none() {
             self.online = Some(online(&st, &self.first, self.vision).await);
         }
-        while self.count < ONLINE_MAX && !self.no_internet() {
-            let Some(c) = self.online.as_mut().and_then(VecDeque::pop_front) else { break };
-            if !self.dead.contains(&c.provider) && !self.failed.iter().any(|f| f.0 == c) && resting(&st, &c.key()).is_none() {
-                self.count += 1;
-                return Some(c);
-            }
+        if let Some(c) = self.next_online(|k| resting(&st, k)) {
+            return Some(c);
         }
         if self.local.is_none() {
             let mut l = installed(app, &self.first, self.vision).await;
@@ -311,8 +344,8 @@ mod tests {
         let d = tempfile::tempdir().unwrap();
         let st = AppState::new(crate::db::Db::open(&d.path().join("t.db")).unwrap().0, d.path().into());
         let (a, b) = (c("a", "1"), c("a", "2"));
-        note_failure(&st, &a, "unavailable");
-        note_failure(&st, &b, "context_length");
+        note_failure(&st, &a, &Error::provider("unavailable", ""));
+        note_failure(&st, &b, &Error::provider("context_length", ""));
         assert_eq!((resting(&st, "a/1").as_deref(), resting(&st, "a/2")), (Some("unavailable"), None));
         note_success(&st, &b, &a);
         assert_eq!(stand_in(&st, "a/1"), Some(b));
@@ -325,9 +358,26 @@ mod tests {
         w.failed(&Choice { local: true, ..c("o", "qwen") }, "unavailable");
         assert!(w.explain().to_string().contains("Install a second one"));
         let mut w = Walk::new(c("g", "flash"), false);
-        w.failed(&c("g", "flash"), "network");
-        assert!(!w.no_internet() && w.dead.contains("g"));
-        w.failed(&c("x", "y"), "network");
-        assert!(w.no_internet() && w.explain().to_string().contains("flash: it could not be reached"));
+        w.failed_with(&c("g", "flash"), "network", true);
+        assert!(w.dead.is_empty() && w.explain().to_string().contains("flash: it could not be reached"));
+        w.failed_with(&c("g", "lite"), "network", false);
+        assert!(w.dead.contains("g") && w.next_online(|_| None).is_none());
+    }
+    #[test]
+    fn five_online_models_are_asked_before_a_local_one() {
+        // One service only, a connection that broke once, and three models that were busy a moment ago
+        let mut w = Walk::new(c("g", "0"), false);
+        w.online = Some((1..=7).map(|i| c("g", &i.to_string())).collect());
+        w.failed_with(&c("g", "0"), "network", true);
+        let busy = |k: &str| match k { "g/1" | "g/2" | "g/3" => Some("timeout".to_string()), "g/4" => Some("billing".into()), _ => None };
+        let mut order = vec![];
+        while let Some(x) = w.next_online(busy) { w.failed_with(&x, "unavailable", true); order.push(x.model) }
+        assert_eq!(order, ["5", "6", "7", "1", "2"]);
+    }
+    #[test]
+    fn nobody_waits_a_minute_for_a_silent_model() {
+        assert_eq!([patience("gemini-3.1-flash-lite"), patience("gpt-5.6"), patience("claude-opus-5-6")].map(|d| d.as_secs()), [14, 24, 45]);
+        let day = Error::provider("rate_limited", "The limit of your key for this model is reached for now. Try again in 6 hours, or choose another model.");
+        assert_eq!(rest(&day).unwrap().as_secs(), 21_600);
     }
 }

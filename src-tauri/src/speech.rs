@@ -123,7 +123,7 @@ pub fn options(st: &AppState) -> Result<Options> {
     Ok(Options {
         engines: ready(st)?.into_iter().map(|c| SpeechEngine { voices: voices(&c.kind), local: c.is_local(), id: c.id, name: c.name, kind: c.kind }).collect(),
         hears: name(resolve(st, "auto")?),
-        speaks: name(resolve(st, "auto")?),
+        speaks: order(st).into_iter().next().filter(|s| s.id != "windows").map(|s| s.name),
         silent,
     })
 }
@@ -151,6 +151,10 @@ impl<'a> Api<'a> {
         }
     }
     async fn post(&self, path: &str, body: &Value) -> Result<reqwest::Response> {
+        // Another voice is always there, so a busy one is not waited for.
+        providers::HURRY.scope(true, self.post_now(path, body)).await
+    }
+    async fn post_now(&self, path: &str, body: &Value) -> Result<reqwest::Response> {
         providers::send(|| self.auth(self.st.http.post(format!("{}/{path}", self.base))).timeout(Duration::from_secs(120)).json(body)).await
     }
     /// Model ids, newest first when the provider says when they were made. Remembered for the session.
@@ -301,28 +305,100 @@ fn language(code: &str) -> &str {
     }
 }
 
-/// Speaks `text` and returns a WAV file. None means the offline Windows voice should be used.
-pub async fn speak(st: &AppState, text: &str) -> Result<Option<Vec<u8>>> {
+/// One who can read aloud. `id` is "natural", "windows" or the id of a provider.
+#[derive(Debug, Clone, Serialize, PartialEq)]
+pub struct Speaker {
+    pub id: String,
+    pub name: String,
+}
+/// Who reads aloud, in this order. The voices of Windows come last, because they sound worse than any online voice and
+/// know only the languages that are installed. A choice that stays on this computer never falls back to a service.
+pub fn order(st: &AppState) -> Vec<Speaker> {
+    let s = st.cfg();
+    plan(&s.tts_engine, crate::natural::possible(st), crate::monitor::internet(), &ready(st).unwrap_or_default(), |c| !tired(st, c))
+}
+fn plan(choice: &str, natural: bool, internet: bool, ready: &[Config], fresh: impl Fn(&Config) -> bool) -> Vec<Speaker> {
+    let mut v = vec![];
+    let named = |c: &Config| Speaker { id: c.id.clone(), name: c.name.clone() };
+    let can = |c: &&Config| (internet || c.is_local()) && fresh(c);
+    let wish = ready.iter().find(|c| c.id == choice).or_else(|| ready.iter().find(|c| c.kind == choice));
+    if choice != "windows" {
+        v.extend(wish.filter(can).map(named));
+        if !wish.is_some_and(Config::is_local) {
+            if natural {
+                v.push(Speaker { id: "natural".into(), name: "Microsoft".into() });
+            }
+            v.extend(ready.iter().filter(|c| matches!(c.kind.as_str(), "gemini" | "openai")).filter(can).map(named).filter(|x| wish.is_none_or(|w| w.id != x.id)).collect::<Vec<_>>());
+        }
+    }
+    v.push(Speaker { id: "windows".into(), name: "Windows".into() });
+    v
+}
+fn rest_key(cfg: &Config, model: &str) -> String {
+    format!("{}/{model}", cfg.id)
+}
+fn rests(st: &AppState, key: &str) -> bool {
+    st.speech_rest.lock().unwrap_or_else(|p| p.into_inner()).get(key).is_some_and(|t| *t > std::time::Instant::now())
+}
+/// All speaking models of this service have reached their limit.
+fn tired(st: &AppState, cfg: &Config) -> bool {
+    let Some(ids) = st.speech_models.lock().unwrap_or_else(|p| p.into_inner()).get(&cfg.id).cloned() else { return rests(st, &rest_key(cfg, "")) };
+    rests(st, &rest_key(cfg, "")) || speaking_models(&cfg.kind, &ids).iter().all(|m| rests(st, &rest_key(cfg, m)))
+}
+fn let_rest(st: &AppState, key: String, e: &Error) {
+    let secs = match e.code() {
+        "rate_limited" => providers::wait_of(e).map_or(60, |d| d.as_secs().clamp(20, 86_400)),
+        "billing" => 3600,
+        "auth" | "model_not_found" => 1800,
+        "unavailable" | "network" | "timeout" => 45,
+        _ => return,
+    };
+    st.speech_rest.lock().unwrap_or_else(|p| p.into_inner()).insert(key, std::time::Instant::now() + Duration::from_secs(secs));
+}
+
+/// Lets the voice of a connected service read `text` and returns a WAV file.
+pub async fn speak(st: &AppState, text: &str, engine: &str) -> Result<Vec<u8>> {
     let text = text.trim();
     if text.is_empty() || text.len() > 6000 {
         return Err(Error::invalid("That text cannot be read aloud in one piece."));
     }
     let s = st.cfg();
-    let Some(cfg) = resolve(st, &s.tts_engine)? else { return Ok(None) };
-    let api = Api::new(st, &cfg)?;
+    let cfg = resolve(st, engine)?.ok_or_else(|| Error::invalid("The chosen speech provider is no longer connected. Choose another one in Settings, Voice."))?;
+    let r = say_with(st, &cfg, text, &s).await;
+    if let Err(e) = &r {
+        // Without this line nobody could tell later why another voice spoke.
+        tracing::warn!("online voice: {}", e.code());
+        if !matches!(e.code(), "rate_limited" | "billing" | "model_not_found") {
+            let_rest(st, rest_key(&cfg, ""), e);
+        }
+    }
+    r
+}
+async fn say_with(st: &AppState, cfg: &Config, text: &str, s: &crate::settings::Settings) -> Result<Vec<u8>> {
+    let api = Api::new(st, cfg)?;
     let known = voices(&cfg.kind);
     let voice = s.cloud_voices.get(&cfg.id).filter(|v| !v.is_empty()).cloned().unwrap_or_else(|| known[0].to_string());
-    let mut last = none_offered(&cfg, "speech");
+    let mut last = none_offered(cfg, "speech");
     for m in speaking_models(&cfg.kind, &api.models().await?) {
+        let key = rest_key(cfg, &m);
+        if rests(st, &key) {
+            last = Error::provider("rate_limited", "The limit of your key for this voice is reached for now.");
+            continue;
+        }
         let r = match cfg.kind.as_str() {
             "gemini" => gemini_say(&api, &m, &voice, text).await,
             "openai" if m.contains("audio") => audio_chat(&api, &m, &voice, text).await,
             _ => endpoint_say(&api, &m, &voice, text).await,
         };
         match r {
-            Ok(a) => return Ok(Some(a)),
-            Err(e) if try_next(&e) => last = e,
-            Err(e) => return Err(e),
+            Ok(a) => return Ok(a),
+            Err(e) => {
+                let_rest(st, key, &e);
+                if !try_next(&e) {
+                    return Err(e);
+                }
+                last = e;
+            }
         }
     }
     Err(last)
@@ -472,9 +548,9 @@ mod tests {
         let (_d, st) = state(Settings { tts_engine: "x".into(), ..Default::default() });
         st.db.lock().execute("INSERT INTO providers(id,kind,name,base_url,created_at) VALUES('x','compatible','X',?1,1)", [&s.uri()]).unwrap();
         assert_eq!(transcribe(&st, &cfg, vec![0; 500], "auto").await.unwrap(), "hello");
-        assert!(speak(&st, "Hi there").await.unwrap().unwrap().starts_with(b"RIFF"));
+        assert!(speak(&st, "Hi there", "x").await.unwrap().starts_with(b"RIFF"));
         assert!(audio_chat(&Api::new(&st, &cfg).unwrap(), "gpt-audio-1.5", "marin", "Hi").await.unwrap().starts_with(b"RIFF"));
-        assert!(speak(&st, "  ").await.is_err());
+        assert!(speak(&st, "  ", "x").await.is_err());
     }
     #[tokio::test]
     async fn local_only_mode_blocks_online_speech() {
@@ -482,9 +558,31 @@ mod tests {
         let g = c("g", "gemini", "https://example.invalid");
         assert_eq!(transcribe(&st, &g, vec![0; 500], "auto").await.unwrap_err().code(), "denied");
     }
+    #[test]
+    fn online_voices_come_first_and_windows_last() {
+        let (g, o, l) = (c("g", "gemini", "https://g.example"), c("o", "openai", "https://o.example"), c("l", "lmstudio", "http://127.0.0.1:1"));
+        let all = [g, o, l];
+        let ids = |choice, natural, internet, tired: &str| plan(choice, natural, internet, &all, |c| c.id != tired).into_iter().map(|s| s.id).collect::<Vec<_>>().join(" ");
+        assert_eq!(ids("auto", true, true, ""), "natural g o windows");
+        assert_eq!(ids("g", true, true, ""), "g natural o windows");
+        // The limit of the day is reached: the natural voice speaks at once, not the one of Windows
+        assert_eq!(ids("g", true, true, "g"), "natural o windows");
+        assert_eq!((ids("windows", true, true, ""), ids("auto", false, false, "")), ("windows".into(), "windows".into()));
+        // A voice on this computer stays there
+        assert_eq!(ids("l", true, true, ""), "l windows");
+    }
     #[tokio::test]
-    async fn the_offline_voice_needs_no_provider() {
-        let (_d, st) = state(Settings { tts_engine: "windows".into(), ..Default::default() });
-        assert!(speak(&st, "Hi").await.unwrap().is_none());
+    async fn a_used_up_limit_is_not_asked_again() {
+        let s = MockServer::start().await;
+        Mock::given(path("/models")).respond_with(ResponseTemplate::new(200).set_body_json(json!({"data":[{"id":"some-tts"}]}))).mount(&s).await;
+        let limit = json!({"error":{"message":"Rate limit exceeded for model some-tts (limit: 10 requests per day on Free Tier). Please retry in 5h57m25s or upgrade your tier."}});
+        Mock::given(path("/audio/speech")).respond_with(ResponseTemplate::new(429).set_body_json(limit)).expect(1).mount(&s).await;
+        let (_d, st) = state(Settings { tts_engine: "x".into(), ..Default::default() });
+        st.db.lock().execute("INSERT INTO providers(id,kind,name,base_url,created_at) VALUES('x','compatible','X',?1,1)", [&s.uri()]).unwrap();
+        assert_eq!(speak(&st, "One", "x").await.unwrap_err().code(), "rate_limited");
+        assert_eq!(speak(&st, "Two", "x").await.unwrap_err().code(), "rate_limited");
+        assert!(tired(&st, &c("x", "compatible", &s.uri())) && !order(&st).iter().any(|x| x.id == "x"));
+        let left = st.speech_rest.lock().unwrap()["x/some-tts"].duration_since(std::time::Instant::now()).as_secs();
+        assert!((20_000..=21_700).contains(&left), "{left}");
     }
 }

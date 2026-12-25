@@ -36,4 +36,5 @@ class Guard extends Component<{ children: ReactNode }, { message: string | null 
 }
 
 const asked = new URLSearchParams(location.search).get('view'), view = asked === 'quick' || asked === 'talk' ? asked : 'main'
+document.documentElement.dataset.view = view
 createRoot(document.getElementById('root')!).render(<StrictMode><Guard><App view={view} /></Guard></StrictMode>)

@@ -456,6 +456,15 @@ pub fn volumes() -> Vec<Volume> {
         .collect()
 }
 
+/// Whether Windows reaches the internet right now. A doubt counts as yes, because asking a service costs little.
+pub fn internet() -> bool {
+    use windows::Networking::Connectivity::{NetworkConnectivityLevel, NetworkInformation};
+    if crate::hardware::local_ip().is_none() {
+        return false;
+    }
+    NetworkInformation::GetInternetConnectionProfile().and_then(|p| p.GetNetworkConnectivityLevel()).map_or(true, |l| l == NetworkConnectivityLevel::InternetAccess)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

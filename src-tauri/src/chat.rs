@@ -479,7 +479,7 @@ async fn answer(app: &AppHandle, m: &mut Message, provider: &str, model: &str, c
             let _ = app.emit("chat", json!({"type":"tools","conversationId":m.conversation_id,"id":m.id,"tools":m.tools}));
         }
         let hurry = auto && !now.local;
-        let e = match providers::HURRY.scope(hurry, converse(app, m, &now.provider, &now.model, cancel, t0, Manner { limit: hurry.then_some(FIRST_WORD), helper: now != first })).await {
+        let e = match providers::HURRY.scope(hurry, converse(app, m, &now.provider, &now.model, cancel, t0, Manner { limit: hurry.then(|| if m_kind(&st, &now.provider) == "anthropic" { UNSEEN } else { switch::patience(&now.model) }), helper: now != first })).await {
             Ok(()) => {
                 record_health(&st, &now.provider, true);
                 switch::note_success(&st, &now, &first);
@@ -497,7 +497,7 @@ async fn answer(app: &AppHandle, m: &mut Message, provider: &str, model: &str, c
             return Err(e);
         }
         tracing::warn!("model could not answer: {}", e.code());
-        switch::note_failure(&st, &now, e.code());
+        switch::note_failure(&st, &now, &e);
         walk.failed(&now, e.code());
         // The next model starts with an empty page. Finished actions stay.
         m.tools.iter_mut().filter(|t| t.status == "running" || t.status == "waiting").for_each(|t| t.status = "denied".into());
@@ -518,8 +518,13 @@ async fn answer(app: &AppHandle, m: &mut Message, provider: &str, model: &str, c
         };
     }
 }
-/// An online model that has not begun after this time is treated like one that does not answer.
-const FIRST_WORD: Duration = Duration::from_secs(60);
+/// For services that do not tell when they have begun to think.
+const UNSEEN: Duration = Duration::from_secs(45);
+/// A model that has accepted the question gets this much more time for its first word.
+const THINKING: Duration = Duration::from_secs(40);
+fn m_kind(st: &AppState, provider: &str) -> String {
+    provider_config(st, provider).map(|c| c.kind).unwrap_or_default()
+}
 #[derive(Clone, Copy)]
 struct Manner {
     /// How long the first word may take, if somebody else could answer.
@@ -558,7 +563,8 @@ async fn round(app: &AppHandle, m: &mut Message, s: &mut dyn Session, cancel: &C
             }
         }
     };
-    let run = s.run(&tx);
+    let begun = std::sync::Arc::new(std::sync::atomic::AtomicBool::new(false));
+    let run = providers::BEGUN.scope(begun.clone(), s.run(&tx));
     let late = tokio::time::sleep(limit.unwrap_or_default());
     let mut silent = limit.is_some();
     tokio::pin!(run, late);
@@ -569,7 +575,13 @@ async fn round(app: &AppHandle, m: &mut Message, s: &mut dyn Session, cancel: &C
             Some(d) = rx.recv() => { silent = false; take(d, &mut text, &mut think) }
             _ = tick.tick() => flush(&mut text, &mut think),
             r = &mut run => break r,
-            _ = &mut late, if silent => break Err(Error::provider("timeout", "The service took too long to respond.")),
+            _ = &mut late, if silent => {
+                // The service has accepted the question, so the model is thinking.
+                if !begun.swap(false, std::sync::atomic::Ordering::Relaxed) {
+                    break Err(Error::provider("timeout", "The service took too long to respond."));
+                }
+                late.as_mut().reset(tokio::time::Instant::now() + THINKING);
+            }
         }
     };
     while let Ok(d) = rx.try_recv() {
@@ -777,7 +789,7 @@ pub async fn ask_once(app: &AppHandle, prompt: &str, cancel: &CancellationToken)
             Ok(r) => return Ok(r.0),
             Err(e) if !auto || !switch::worth_it(e.code()) => return Err(e),
             Err(e) => {
-                switch::note_failure(&st, &now, e.code());
+                switch::note_failure(&st, &now, &e);
                 walk.failed(&now, e.code());
                 now = walk.next(app).await.ok_or_else(|| walk.explain())?;
             }

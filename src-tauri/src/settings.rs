@@ -30,6 +30,8 @@ settings! {
     weather_place: String = String::new(),
     /// Cards the user has shown, hidden or folded, by name. The names belong to the interface, see src/lib/cards.ts.
     cards: BTreeMap<String, String> = BTreeMap::new(),
+    /// Where the user has moved cards and sidebars. The names and the form belong to the interface, see src/lib/layout.ts.
+    layout: serde_json::Value = serde_json::Value::Null,
     quick_commands: Vec<String> = ["task", "calendar", "info", "updates", "clear", "workflow"].map(String::from).to_vec(),
     // appearance
     ui_scale: f32 = 1.0,
@@ -90,6 +92,8 @@ settings! {
     tts_engine: String = "auto".into(),
     /// Chosen voice per provider id.
     cloud_voices: BTreeMap<String, String> = BTreeMap::new(),
+    /// Chosen natural online voice per language, such as "fr".
+    natural_voices: BTreeMap<String, String> = BTreeMap::new(),
     tts_voice: String = String::new(),
     tts_rate: f32 = 1.0,
     voice_mode: String = "toggle".into(),
@@ -290,6 +294,11 @@ impl Settings {
         self.weather_place.truncate(floor_char(&self.weather_place, 80));
         self.quick_commands.truncate(12);
         self.cards.retain(|k, v| k.len() <= 40 && matches!(v.as_str(), "on" | "off" | "fold"));
+        self.natural_voices.retain(|k, v| k.len() <= 8 && v.len() <= 120);
+        // The interface checks the content. Here only the size matters, so that a mistake cannot fill the database.
+        if !self.layout.is_object() || self.layout.to_string().len() > 20_000 {
+            self.layout = serde_json::Value::Null;
+        }
         one_of(&mut self.tooltips, &["full", "short", "off"]);
         one_of(&mut self.stt_model, &["base", "tiny", "small"]);
         one_of(&mut self.voice_mode, &["toggle", "hold"]);

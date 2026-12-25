@@ -228,7 +228,7 @@ pub fn http_error(status: u16, body: &str) -> Error {
         429 if low.contains("limit: 0") => Error::provider("billing", with("This model is not part of the free tier of your key. Choose another model.")),
         429 if retry_hint(&full).is_some() => Error::provider(
             "rate_limited",
-            format!("The limit of your key for this model is reached for now. Try again in {} seconds, or choose another model.", retry_hint(&full).unwrap_or(60)),
+            format!("The limit of your key for this model is reached for now. Try again in {}, or choose another model.", span(retry_hint(&full).unwrap_or(60))),
         ),
         429 if low.contains("quota") || low.contains("billing") => Error::provider("billing", with("The provider quota is used up.")),
         429 => Error::provider("rate_limited", with("The provider is limiting requests. Wait a moment and try again.")),
@@ -240,13 +240,35 @@ pub fn http_error(status: u16, body: &str) -> Error {
     }
 }
 
-/// Seconds from texts such as "Please retry in 23.4s."
+/// Seconds from texts such as "Please retry in 23.4s." or "in 5h57m25s", which is how a daily limit looks.
 fn retry_hint(text: &str) -> Option<u64> {
-    let rest = text.split("retry in ").nth(1)?;
-    let n: f64 = rest.split(|c: char| !c.is_ascii_digit() && c != '.').next()?.trim_end_matches('.').parse().ok()?;
-    let unit = rest.trim_start_matches(|c: char| c.is_ascii_digit() || c == '.');
-    let secs = if unit.starts_with("ms") { n / 1000.0 } else if unit.starts_with('s') { n } else { return None };
-    Some(secs.ceil().max(1.0) as u64)
+    let mut rest = text.split("retry in ").nth(1)?;
+    let (mut secs, mut any) = (0f64, false);
+    loop {
+        let len = rest.find(|c: char| !c.is_ascii_digit() && c != '.').unwrap_or(rest.len());
+        let Ok(n) = rest[..len].trim_end_matches('.').parse::<f64>() else { break };
+        let unit = &rest[len..];
+        let (factor, skip) = if unit.starts_with("ms") { (0.001, 2) } else if unit.starts_with('h') { (3600.0, 1) } else if unit.starts_with('m') { (60.0, 1) } else if unit.starts_with('s') { (1.0, 1) } else { break };
+        secs += n * factor;
+        any = true;
+        rest = &unit[skip..];
+    }
+    any.then(|| secs.ceil().max(1.0) as u64)
+}
+fn span(secs: u64) -> String {
+    match secs {
+        0..=119 => format!("{secs} seconds"),
+        120..=7199 => format!("{} minutes", secs.div_ceil(60)),
+        _ => format!("{} hours", secs.div_ceil(3600)),
+    }
+}
+/// How long the service wants to be left alone, read back from the text for the user.
+pub fn wait_of(e: &Error) -> Option<std::time::Duration> {
+    let text = e.to_string();
+    let mut w = text.split("Try again in ").nth(1)?.split_whitespace();
+    let n: u64 = w.next()?.parse().ok()?;
+    let unit = w.next()?;
+    Some(std::time::Duration::from_secs(n * if unit.starts_with("hour") { 3600 } else if unit.starts_with("minute") { 60 } else { 1 }))
 }
 
 /// Some providers echo part of the key in their error text.
@@ -266,6 +288,8 @@ pub fn redact(s: &str) -> String {
 tokio::task_local! {
     /// Set while another model could take over: then a busy service is not waited for.
     pub static HURRY: bool;
+    /// Becomes true when the service has accepted the question.
+    pub static BEGUN: std::sync::Arc<std::sync::atomic::AtomicBool>;
 }
 
 /// Sends a request, retrying a rate limit or overload at most twice and only for short waits.
@@ -277,6 +301,7 @@ pub async fn send(make: impl Fn() -> reqwest::RequestBuilder) -> Result<reqwest:
         let r = make().send().await?;
         let s = r.status().as_u16();
         if r.status().is_success() {
+            let _ = BEGUN.try_with(|b| b.store(true, std::sync::atomic::Ordering::Relaxed));
             return Ok(r);
         }
         let after = r.headers().get("retry-after").and_then(|v| v.to_str().ok()).and_then(|v| v.parse::<u64>().ok());
@@ -359,6 +384,9 @@ mod tests {
     #[test]
     fn waiting_times() {
         assert_eq!((retry_hint("Please retry in 23.4s."), retry_hint("retry in 350.2ms"), retry_hint("retry in a while"), retry_hint("no")), (Some(24), Some(1), None, None));
+        assert_eq!((retry_hint("Please retry in 5h57m25s or upgrade"), retry_hint("retry in 2m3.5s.")), (Some(21_445), Some(124)));
+        let e = http_error(429, r#"{"error":{"message":"Rate limit exceeded (limit: 10 requests per day on Free Tier). Please retry in 5h57m25s."}}"#);
+        assert!(e.to_string().contains("Try again in 6 hours") && wait_of(&e).unwrap().as_secs() == 21_600);
         let long = format!(r#"{{"error":{{"message":"You exceeded your current quota. {} Please retry in 23.4s."}}}}"#, "* Quota exceeded for metric: x, limit: 10 ".repeat(30));
         assert!(http_error(429, &long).to_string().contains("in 24 seconds"));
     }

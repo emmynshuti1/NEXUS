@@ -186,6 +186,7 @@ async function listenAgain() {
 export function startTalk() {
   if (store.getState().talk !== 'off') return stopTalk()
   drop()
+  warmVoice()
   void listenAgain()
 }
 /** How the last spoken conversation ended. The small window closes itself after `user` and stays for a message after `error`. */
@@ -293,39 +294,95 @@ export function segment(raw: string, from: number, done: boolean, first = from =
   if (best > max * 1.4) { const at = region.lastIndexOf(' ', max); best = at > 50 ? at + 1 : Math.round(max) }
   return { end: from + best, text: speakable(region.slice(0, best)) }
 }
-/** A guess that is good enough to choose a Windows voice. Online voices recognise the language themselves. */
-export function guessLanguage(text: string, fallback: string): string {
-  const script: [RegExp, string][] = [[/[\u3040-\u30ff]/, 'ja'], [/[\uac00-\ud7af]/, 'ko'], [/[\u4e00-\u9fff]/, 'zh'], [/[\u0600-\u06ff]/, 'ar'], [/[\u0400-\u04ff]/, 'ru'], [/[\u0900-\u097f]/, 'hi'], [/[\u0590-\u05ff]/, 'he'], [/[\u0370-\u03ff]/, 'el'], [/[\u0e00-\u0e7f]/, 'th'], [/[\u1200-\u137f]/, 'am']]
-  for (const [re, l] of script) if (re.test(text)) return l
-  const common: Record<string, string> = { en: 'the and is of to you that with for are this it', fr: 'le la les des est et une que vous dans pour pas', es: 'el los las es una que por para con del como está', de: 'der die das und ist nicht ein mit für auf sie den', pt: 'os uma não que para com você está mais como em do', it: 'il che di una per non sono con della come è gli', sw: 'na ya wa kwa ni katika hii kama cha za au kuwa', rw: 'ni mu ku na kandi cyangwa ko muri iki uyu kuri ubu' }
-  const words = text.toLowerCase().split(/[^\p{L}]+/u).slice(0, 200)
-  let best = fallback, top = 0
-  for (const [l, list] of Object.entries(common)) { const set = new Set(list.split(' ')), n = words.filter((w) => set.has(w)).length + (l === fallback ? 0.5 : 0); if (n > top) { top = n; best = l } }
-  return best
+const SCRIPTS: [RegExp, string][] = [[/[\u3040-\u30ff]/g, 'ja'], [/[\uac00-\ud7af]/g, 'ko'], [/[\u4e00-\u9fff]/g, 'zh'], [/[\u0600-\u06ff]/g, 'ar'], [/[\u0400-\u04ff]/g, 'ru'], [/[\u0900-\u097f]/g, 'hi'], [/[\u0590-\u05ff]/g, 'he'], [/[\u0370-\u03ff]/g, 'el'], [/[\u0e00-\u0e7f]/g, 'th'], [/[\u1200-\u137f]/g, 'am'], [/[\u0980-\u09ff]/g, 'bn'], [/[\u0b80-\u0bff]/g, 'ta'], [/[\u10a0-\u10ff]/g, 'ka']]
+const COMMON: Record<string, string> = {
+  en: 'the and is of to you that with for are this it have can what how your was will not be on my we do if here hello hi yes thanks please sure',
+  fr: 'le la les des est et une que vous dans pour pas je tu nous il elle ce cette sur avec qui du au aux mais plus tout très bien suis êtes sont peux puis votre mon ma ça oui non bonjour salut merci comment aujourd hui voici alors',
+  es: 'el los las es una que por para con del como está yo tú usted su mi pero más muy bien soy eres son puedo hola gracias sí qué cómo hoy aquí ayudar buenos días',
+  de: 'der die das und ist nicht ein eine mit für auf sie den ich du wir es zu im von wie was kann bin sind haben hallo danke ja nein heute gern bitte guten',
+  pt: 'os uma não que para com você está mais como em do da eu ele ela seu minha mas muito bem sou são posso olá obrigado sim hoje aqui ajudar bom dia',
+  it: 'il che di una per non sono con della come è gli io tu lei mi ti ma più molto bene posso ciao grazie sì oggi qui aiutare buongiorno questo',
+  nl: 'de het een en is niet van voor met ik je jij wij dat die op te zijn kan hallo dank ja nee vandaag hoe wat graag goedemorgen',
+  sw: 'na ya wa kwa ni katika hii kama cha za au kuwa mimi wewe yako habari jambo asante ndiyo hapana leo nini vipi sana karibu rafiki naweza kusaidia',
+  rw: 'ni mu ku na kandi cyangwa ko muri iki uyu kuri ubu muraho mwaramutse murakoze yego oya amakuru neza cyane wowe njye nshobora gufasha uyu munsi',
+  tr: 've bir bu için ile değil ben sen siz çok ne nasıl evet hayır merhaba teşekkürler bugün var daha gibi olarak',
+  pl: 'i w nie jest się na to że z do jak ja ty co czy tak dzień dobry cześć dziękuję dzisiaj mogę jestem bardzo',
+  id: 'dan yang di ini itu untuk dengan tidak saya anda kamu ada apa bagaimana ya halo terima kasih hari bisa akan dari',
+  vi: 'và là của có không cho tôi bạn này được với một những xin chào cảm ơn hôm nay gì như thế nào',
+  sv: 'och att det är en som på för med inte jag du vi har kan hej tack ja nej idag hur vad mycket',
+  ro: 'și este nu un o în la cu pe eu tu că mai foarte bună mulțumesc da astăzi cum ce pentru sunt pot',
 }
+const LISTS = Object.entries(COMMON).map(([l, x]) => [l, new Set(x.split(' '))] as const)
+/** Letters that only some of these languages use. */
+const MARKS: [RegExp, string[]][] = [[/[œçêëîïûùàè]/g, ['fr']], [/[ñ¿¡]/g, ['es']], [/[ßäö]/g, ['de', 'sv']], [/[ãõ]/g, ['pt']], [/[łżźśćę]/g, ['pl']], [/[ğış]/g, ['tr']], [/[ăơưđạảấầậắằặẹẻếềểệịọốồộớờợụủứừựỳỷỹ]/g, ['vi']], [/[șț]/g, ['ro']], [/å/g, ['sv']]]
+/** The language of a text and how sure that is. The wrong language ruins every voice, so short texts lean on `hint`. */
+export function detectLanguage(text: string, hint: string): { lang: string; sure: boolean } {
+  const letters = (text.match(/\p{L}/gu) ?? []).length
+  for (const [re, l] of SCRIPTS) { const n = (text.match(re) ?? []).length; if (n > 1 && n > letters * 0.25) return { lang: l === 'ru' && /[іїєґ]/i.test(text) ? 'uk' : l === 'ar' && /[پچگٹڈ]/.test(text) ? (/[ٹڈں]/.test(text) ? 'ur' : 'fa') : l, sure: true } }
+  const low = text.toLowerCase(), words = low.split(/[^\p{L}]+/u).filter(Boolean).slice(0, 300)
+  const score = LISTS.map(([l, set]) => {
+    let n = words.filter((w) => set.has(w)).length + (l === hint ? 0.6 : 0)
+    for (const [re, of] of MARKS) if (of.includes(l)) n += Math.min(4, (low.match(re) ?? []).length) * 0.7
+    return [l, n] as const
+  }).sort((a, b) => b[1] - a[1])
+  const [best, second] = score
+  if (best[1] < 1) return { lang: hint, sure: false }
+  return { lang: best[0], sure: best[1] >= 2 && best[1] >= second[1] * 1.35 }
+}
+export const guessLanguage = (text: string, fallback: string): string => detectLanguage(text, fallback).lang
 
 export const voices = () => (typeof speechSynthesis === 'undefined' ? [] : speechSynthesis.getVoices().filter((v) => v.localService))
+/** A Windows voice that speaks this language, first the chosen one. A voice never reads a language it does not know. */
+export function windowsVoice<V extends { voiceURI: string; lang: string }>(list: V[], lang: string, chosen: string): V | undefined {
+  const near: Record<string, string> = { rw: 'sw', rn: 'sw', no: 'nb' }
+  const can = (v: V) => { const l = v.lang.toLowerCase().split(/[-_]/)[0]; return l === lang || l === near[lang] }
+  return list.find((x) => x.voiceURI === chosen && can(x)) ?? list.find(can)
+}
 let turn = 0
 let player: HTMLAudioElement | null = null
 let release: (() => void) | null = null
-let warned = false
+let natural = false
+/** What has been told already, so that nobody hears the same remark after every sentence. */
+const told = new Set<string>()
+const once = (key: string, text: string, tone: 'info' | 'error' = 'info') => { if (told.has(key)) return; told.add(key); useApp.getState().toast(text, tone) }
 const pause = (ms: number) => new Promise<void>((ok) => setTimeout(ok, ms))
+const languageName = (l: string) => { try { return new Intl.DisplayNames([document.documentElement.lang || 'en'], { type: 'language' }).of(l) ?? l } catch { return l } }
+
+/** Makes the online voice ready, so that its first word comes at once. */
+let warmed = 0
+export function warmVoice() {
+  if (Date.now() - warmed < 60_000 || useApp.getState().settings.ttsEngine === 'windows') return
+  warmed = Date.now()
+  void call<Speaker[]>('speech_order').then((o) => { if (o.slice(0, 2).some((x) => x.id === 'natural')) return call('natural_voices') }).catch(() => {})
+}
 
 /** A text that may still be growing while it is spoken. */
 interface Source { raw: string; done: boolean; /** Called when more of the text has arrived. */ more: () => void }
 interface Hooks { start?: () => void; shown?: (to: number) => void }
 const source = (raw: string, done: boolean): Source => ({ raw, done, more: () => {} })
+export interface Speaker { id: string; name: string }
 
-/** Speaks a source part by part and resolves when the voice has finished or was stopped. */
-async function run(src: Source, mine: number, hooks: Hooks = {}) {
-  let online = useApp.getState().settings.ttsEngine !== 'windows', at = 0, started = false
-  interface Part { end: number; text: string; wav: Promise<ArrayBuffer> | null }
+/** The language of the last question. An answer usually has the same one. */
+function hintOf(): string {
+  const q = useApp.getState().messages.findLast((m) => m.role === 'user')?.content ?? '', page = document.documentElement.lang || 'en'
+  return q ? detectLanguage(q, page).lang : page
+}
+/** Speaks a source part by part and resolves when the voice has finished or was stopped.
+    The voices are tried in the order of the core: online voices first, the ones of Windows only when nothing else is left. */
+async function run(src: Source, mine: number, hooks: Hooks = {}, known?: string) {
+  const order = await call<Speaker[]>('speech_order').catch(() => [{ id: 'windows', name: 'Windows' }])
+  if (mine !== turn) return
+  let who = 0, at = 0, started = false
+  // Until the text itself is clear, the words of the user tell which language is meant.
+  let tongue = known ?? hintOf()
+  const service = () => { const x = order[who]?.id; return x && x !== 'natural' && x !== 'windows' ? x : null }
+  interface Part { end: number; text: string; engine: string | null; wav: Promise<ArrayBuffer> | null }
   const next = async (from: number): Promise<Part | null> => {
     for (;;) {
       if (mine !== turn) return null
       const p = segment(src.raw, from, src.done)
       // Rules and empty rows have nothing to say. They are shown together with what follows.
-      if (p) { const wav = online && p.text ? speechAudio(p.text) : null; wav?.catch(() => {}); return { ...p, wav } }
+      if (p) { const engine = service(), wav = engine && p.text ? speechAudio(p.text, engine) : null; wav?.catch(() => {}); return { ...p, engine, wav } }
       if (src.done) return null
       await new Promise<void>((ok) => { src.more = ok; setTimeout(ok, 500) })
     }
@@ -334,27 +391,36 @@ async function run(src: Source, mine: number, hooks: Hooks = {}) {
   for (;;) {
     const p = await coming
     if (!p || mine !== turn) break
+    coming = next(p.end)
     const begin = () => { if (!started) { started = true; hooks.start?.() } }
     const from = at, progress = (k: number) => hooks.shown?.(wordEnd(src.raw, from + (p.end - from) * k, p.end))
     let spoken = !p.text
-    if (p.wav && online) {
+    if (p.text && !known) {
+      const own = detectLanguage(p.text, tongue), whole = own.sure ? own : detectLanguage(src.raw.slice(0, 1500), tongue)
+      tongue = whole.lang
+    }
+    while (!spoken && who < order.length) {
+      const engine = order[who].id
       try {
-        const wav = await Promise.race([p.wav, pause(started ? 25_000 : 15_000).then(() => { throw { code: 'timeout', message: t('The online voice takes too long at the moment.') } })])
-        if (mine !== turn) return
-        if (wav.byteLength) {
-          // The next part is requested while this one plays, so there is no gap between them.
-          coming = next(p.end)
+        if (engine === 'natural') await naturally(p.text, tongue, begin, progress)
+        else if (engine === 'windows') await offline(p.text, tongue, mine, begin, progress)
+        else {
+          // A part that was asked for from an earlier voice is asked for again.
+          const wav = await Promise.race([p.engine === engine && p.wav ? p.wav : speechAudio(p.text, engine), pause(started ? 20_000 : 9_000).then(() => { throw { code: 'timeout', message: '' } })])
+          if (mine !== turn) return
+          if (!wav.byteLength) throw { code: 'empty', message: '' }
           await play(wav, useApp.getState().settings.ttsRate, begin, progress)
-          spoken = true
-        } else online = false
-      } catch {
+        }
+        spoken = true
+      } catch (e) {
         if (mine !== turn) return
-        online = false
-        if (!warned) { warned = true; useApp.getState().toast(t('The online voice does not answer at the moment. Windows speaks instead.')) }
+        const limit = toError(e).code === 'rate_limited' || toError(e).code === 'billing', last = order[who], then = order[++who]
+        if (then?.id === 'windows') once('windows', t('No online voice can be reached at the moment. A voice of Windows speaks until one is back.'))
+        else if (limit && then) once(`limit-${last.id}`, t('The voice of {a} has reached the limit of your key for today. The voice of {b} speaks instead.', { a: last.name, b: then.name }))
       }
     }
-    if (!spoken) { if (mine !== turn) return; coming = next(p.end); await offline(p.text, mine, begin, progress) } else if (!p.text) coming = next(p.end)
     if (mine !== turn) return
+    begin()
     at = p.end
     hooks.shown?.(at)
   }
@@ -368,12 +434,12 @@ export function wordEnd(raw: string, at: number, max: number): number {
 }
 
 /** Reads a finished text aloud. */
-export async function speak(text: string): Promise<void> {
+export async function speak(text: string, lang?: string): Promise<void> {
   stopSpeaking()
   const mine = ++turn
   if (!speakable(text)) return
   store.setState({ speaking: true })
-  try { await run(source(text, true), mine) } finally { if (mine === turn) store.setState({ speaking: false }) }
+  try { await run(source(text, true), mine, {}, lang) } finally { if (mine === turn) store.setState({ speaking: false }) }
 }
 
 // ---------- replies: the voice leads, the text is written along with it ----------
@@ -403,6 +469,7 @@ export function onChat(e: ChatEvent) {
   if (e.type === 'start') {
     const mine = askedHere()
     if (!mine) return
+    if (talking || settings.speakReplies) warmVoice()
     if (e.assistant.status === 'streaming') { if (talking || settings.speakReplies) void follow(e.assistant.id, source('', false)) }
     // Answers that need no model, such as the system status, arrive complete.
     else if (talking) void follow(e.assistant.id, source(e.assistant.content, true))
@@ -436,11 +503,26 @@ function play(wav: ArrayBuffer, rate: number, begin: () => void, progress: (k: n
     void Promise.resolve(a.play()).then(begin).catch(done(() => bad({ code: 'audio', message: t('The audio could not be played.') })))
   })
 }
-function offline(text: string, mine: number, begin: () => void, progress: (k: number) => void): Promise<void> {
+/** One of the natural online voices. The core reports each word, so the text can be written along exactly. */
+function naturally(text: string, lang: string, begin: () => void, progress: (k: number) => void): Promise<void> {
+  return new Promise((ok, bad) => {
+    natural = true
+    const off = on<{ k: string; i: number; n: number }>('voice', (x) => { if (x.k === 'start') begin(); if (x.k === 'at') { begin(); progress(Math.min(1, (x.i + (x.n || 6)) / text.length)) } })
+    const done = (f: () => void) => () => { off(); natural = false; if (release === stop) release = null; f() }
+    const stop = done(ok)
+    release = stop
+    call('natural_say', { text, lang }).then(done(ok), (e) => done(() => bad(e))())
+  })
+}
+function offline(text: string, lang: string, mine: number, begin: () => void, progress: (k: number) => void): Promise<void> {
   const { ttsVoice, ttsRate } = useApp.getState().settings
-  const list = voices(), lang = guessLanguage(text, document.documentElement.lang)
-  const v = list.find((x) => x.voiceURI === ttsVoice) ?? list.find((x) => x.lang.toLowerCase().startsWith(lang)) ?? list.find((x) => x.lang.startsWith(document.documentElement.lang)) ?? list[0]
-  if (!v) { begin(); if (!warned) { warned = true; useApp.getState().toast(t('Windows has no speech voice installed.'), 'error') } return Promise.resolve() }
+  const v = windowsVoice(voices(), lang, ttsVoice)
+  if (!v) {
+    begin()
+    if (!voices().length) once('none', t('Windows has no speech voice installed.'), 'error')
+    else once(`lang-${lang}`, t('No voice on this computer speaks {language}. With an internet connection NEXUS reads it aloud.', { language: languageName(lang) }))
+    return Promise.resolve()
+  }
   // Long utterances are cut off by some voices, so sentences are queued one by one.
   const parts = text.match(/[^.!?。！？؟]+[.!?。！？؟]*\s*/g) ?? []
   return new Promise((ok) => {
@@ -463,6 +545,7 @@ function offline(text: string, mine: number, begin: () => void, progress: (k: nu
 }
 export function stopSpeaking() {
   turn++
+  if (natural) void call('natural_hush').catch(() => {})
   if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel()
   player?.pause()
   release?.()
@@ -489,7 +572,7 @@ export function useVoiceServices() {
   const engine = useApp((s) => s.settings.sttEngine)
   const out = useApp((s) => s.settings.ttsEngine)
   useEffect(() => { void syncHandsFree(); return stopHandsFree }, [active, visible, engine])
-  useEffect(() => { warned = false }, [out])
+  useEffect(() => { told.clear(); warmed = 0 }, [out])
   useEffect(() => {
     const h = (e: Event) => onChat((e as CustomEvent<ChatEvent>).detail)
     window.addEventListener('nexus-chat', h)

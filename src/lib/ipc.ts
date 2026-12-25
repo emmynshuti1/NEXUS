@@ -30,10 +30,10 @@ export async function sendAudio(pcm: Int16Array): Promise<string> {
   }
 }
 
-/** WAV audio of a text. Empty when the Windows voice should speak instead. */
-export async function speechAudio(text: string): Promise<ArrayBuffer> {
+/** WAV audio of a text, spoken by a connected service. */
+export async function speechAudio(text: string, engine: string): Promise<ArrayBuffer> {
   try {
-    const r = await invoke<ArrayBuffer | number[] | null>('speech_say', { text })
+    const r = await invoke<ArrayBuffer | number[] | null>('speech_say', { text, engine })
     return r instanceof ArrayBuffer ? r : new Uint8Array(r ?? []).buffer
   } catch (e) {
     throw toError(e)
@@ -44,7 +44,7 @@ export async function speechAudio(text: string): Promise<ArrayBuffer> {
 export function on<T>(event: string, handler: (payload: T) => void): () => void {
   let off: UnlistenFn | null = null
   let gone = false
-  void listen<T>(event, (e) => handler(e.payload)).then((f) => (gone ? f() : (off = f)))
+  void listen<T>(event, (e) => handler(e.payload)).then((f) => (gone ? f() : (off = f))).catch((e) => console.error(`NEXUS cannot hear “${event}” in this window`, e))
   return () => {
     gone = true
     off?.()

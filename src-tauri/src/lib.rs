@@ -22,6 +22,7 @@ mod logging;
 mod media;
 mod monitor;
 mod more;
+mod natural;
 mod office;
 mod overlay;
 mod pdf_text;
@@ -215,7 +216,9 @@ pub fn open_talk(app: &AppHandle) {
     let _ = app.emit_to("main", "talk-elsewhere", ());
     control::watch(3600);
     if let Some(w) = app.get_webview_window("talk") {
-        place_talk(&w);
+        if !shown(&w) {
+            place_talk(&w);
+        }
         show_quietly(&w);
         update_visibility(app);
         let _ = app.emit_to("talk", "run-command", "conversationMode");
@@ -229,12 +232,18 @@ pub fn open_talk(app: &AppHandle) {
         let r = WebviewWindowBuilder::new(&app, "talk", WebviewUrl::App("index.html?view=talk".into()))
             .title("NEXUS")
             .inner_size(TALK.0, TALK.1)
+            .min_inner_size(TALK_BUTTON.0, TALK_BUTTON.1)
             .decorations(false)
-            .resizable(false)
+            .resizable(true)
+            .maximizable(false)
+            .minimizable(false)
             .always_on_top(true)
             .skip_taskbar(true)
             .focused(false)
             .visible(false)
+            // The page draws its own round corners.
+            .transparent(true)
+            .shadow(false)
             .data_directory(st.data_dir.join("webview"))
             .additional_browser_args(&browser_args(st.cfg().hardware_acceleration))
             .build();
@@ -277,20 +286,102 @@ fn keep_front() {
         }
     });
 }
-const TALK: (f64, f64) = (440.0, 330.0);
-fn place_talk(w: &WebviewWindow) {
-    if let Ok(Some(m)) = w.primary_monitor() {
-        let (f, a) = (m.scale_factor(), m.work_area());
-        let (x, y) = (a.position.x + a.size.width as i32 - ((TALK.0 + 18.0) * f) as i32, a.position.y + a.size.height as i32 - ((TALK.1 + 18.0) * f) as i32);
-        let _ = w.set_position(PhysicalPosition::new(x, y));
+/// Small at first sight. It grows with the answer, and the user can give it any size and place.
+const TALK: (f64, f64) = (330.0, 150.0);
+/// Shrunk to the round button.
+const TALK_BUTTON: (f64, f64) = (64.0, 64.0);
+
+/// The place and size the user has chosen, in pixels of the screen: x, y, width, height. Width 0 means the usual size.
+type Spot = [i32; 4];
+fn remembered(app: &AppHandle) -> Option<Spot> {
+    serde_json::from_str(&app.state::<AppState>().db.get_setting("talkSpot").ok()??).ok()
+}
+fn work_areas(w: &WebviewWindow) -> Vec<[i32; 4]> {
+    let area = |m: tauri::Monitor| { let a = m.work_area(); [a.position.x, a.position.y, a.position.x + a.size.width as i32, a.position.y + a.size.height as i32] };
+    let mut v: Vec<_> = w.available_monitors().unwrap_or_default().into_iter().map(area).collect();
+    // The main screen first.
+    if let Some(p) = w.primary_monitor().ok().flatten().map(area) {
+        v.retain(|x| *x != p);
+        v.insert(0, p);
     }
+    v
+}
+/// Moves a window so that all of it can be reached, on the screen it is mostly on.
+pub fn inside(areas: &[[i32; 4]], [x, y, w, h]: Spot) -> (i32, i32) {
+    let common = |a: &[i32; 4]| i64::from((a[2].min(x + w) - a[0].max(x)).max(0)) * i64::from((a[3].min(y + h) - a[1].max(y)).max(0));
+    let Some(a) = areas.iter().rev().max_by_key(|a| common(a)) else { return (x, y) };
+    let a = if common(a) == 0 { &areas[0] } else { a };
+    (x.min(a[2] - w).max(a[0]), y.min(a[3] - h).max(a[1]))
+}
+fn place_talk(w: &WebviewWindow) {
+    let areas = work_areas(w);
+    let f = w.scale_factor().unwrap_or(1.0);
+    let size = w.outer_size().map(|s| (s.width as i32, s.height as i32)).unwrap_or(((TALK.0 * f) as i32, (TALK.1 * f) as i32));
+    let spot = match remembered(w.app_handle()) {
+        Some([x, y, sw, sh]) => {
+            let (sw, sh) = if sw > 0 { (sw, sh) } else { size };
+            let _ = w.set_size(tauri::PhysicalSize::new(sw as u32, sh as u32));
+            [x, y, sw, sh]
+        }
+        None => {
+            let Some(a) = areas.first() else { return };
+            let gap = (18.0 * f) as i32;
+            [a[2] - size.0 - gap, a[3] - size.1 - gap, size.0, size.1]
+        }
+    };
+    let (x, y) = inside(&areas, spot);
+    let _ = w.set_position(PhysicalPosition::new(x, y));
+}
+/// Changes the size of the small window. The corner nearest to the edge of the screen stays where it is, so that a
+/// window at the bottom grows upwards.
+#[tauri::command]
+fn talk_size(window: WebviewWindow, width: f64, height: f64) -> R<()> {
+    if window.label() != "talk" || !(40.0..=1600.0).contains(&width) || !(40.0..=1400.0).contains(&height) {
+        return Err(Error::invalid("Unknown window action."));
+    }
+    let f = window.scale_factor()?;
+    let (p, old) = (window.outer_position()?, window.outer_size()?);
+    let (w, h) = ((width * f).round() as i32, (height * f).round() as i32);
+    let areas = work_areas(&window);
+    let (cx, cy) = (p.x + old.width as i32 / 2, p.y + old.height as i32 / 2);
+    let a = areas.iter().find(|a| (a[0]..a[2]).contains(&cx) && (a[1]..a[3]).contains(&cy)).or(areas.first()).copied().unwrap_or([0, 0, 1920, 1080]);
+    let x = if cx > (a[0] + a[2]) / 2 { p.x + old.width as i32 - w } else { p.x };
+    let y = if cy > (a[1] + a[3]) / 2 { p.y + old.height as i32 - h } else { p.y };
+    let (x, y) = inside(&areas, [x, y, w, h]);
+    window.set_position(PhysicalPosition::new(x, y))?;
+    window.set_size(tauri::PhysicalSize::new(w as u32, h as u32))?;
+    Ok(())
+}
+/// Remembers where the user has put the small window. `own_size` says that its size was chosen by hand.
+#[tauri::command]
+fn talk_keep(app: AppHandle, window: WebviewWindow, own_size: bool) -> R<()> {
+    let (p, s) = (window.outer_position()?, window.outer_size()?);
+    if window.label() == "talk" && p.x > -30_000 {
+        let spot: Spot = [p.x, p.y, if own_size { s.width as i32 } else { 0 }, if own_size { s.height as i32 } else { 0 }];
+        app.state::<AppState>().db.set_setting("talkSpot", &serde_json::to_string(&spot)?)?;
+    }
+    Ok(())
+}
+fn native(w: &WebviewWindow, how: windows::Win32::UI::WindowsAndMessaging::SHOW_WINDOW_CMD) -> bool {
+    use windows::Win32::{Foundation::HWND, UI::WindowsAndMessaging::ShowWindow};
+    w.hwnd().map(|h| { let _ = unsafe { ShowWindow(HWND(h.0), how) }; }).is_ok()
+}
+fn shown(w: &WebviewWindow) -> bool {
+    w.is_visible().unwrap_or(false)
 }
 fn show_quietly(w: &WebviewWindow) {
-    use windows::Win32::UI::WindowsAndMessaging::{ShowWindow, SW_SHOWNOACTIVATE};
-    match w.hwnd() {
-        // `show` would activate the window and take the cursor out of the program the user is working in.
-        Ok(h) => { let _ = unsafe { ShowWindow(windows::Win32::Foundation::HWND(h.0), SW_SHOWNOACTIVATE) }; }
-        Err(_) => { let _ = w.show(); }
+    // `show` would activate the window and take the cursor out of the program the user is working in.
+    if !native(w, windows::Win32::UI::WindowsAndMessaging::SW_SHOWNOACTIVATE) {
+        let _ = w.show();
+    }
+}
+/// The counterpart of `show_quietly`. The window library does not know of windows that were shown that way, takes them
+/// for hidden and would do nothing.
+fn hide_window(w: &WebviewWindow) {
+    let _ = w.hide();
+    native(w, windows::Win32::UI::WindowsAndMessaging::SW_HIDE);
+    if w.label() == "talk" {
+        control::rest();
     }
 }
 
@@ -400,12 +491,7 @@ fn window_action(app: AppHandle, window: WebviewWindow, action: String) -> R<()>
             if window.is_maximized()? { window.unmaximize()? } else { window.maximize()? }
         }
         "close" => window.close()?,
-        "hide" => {
-            window.hide()?;
-            if window.label() == "talk" {
-                control::rest();
-            }
-        }
+        "hide" => hide_window(&window),
         "main" => show_main(&app),
         // The conversation of the small window goes on in the large one.
         a if a.strip_prefix("main/").is_some_and(|n| n.parse::<i64>().is_ok()) => {
@@ -1056,10 +1142,37 @@ async fn voice_transcribe(app: AppHandle, request: tauri::ipc::Request<'_>) -> R
 fn speech_options(st: State<AppState>) -> R<speech::Options> {
     speech::options(&st)
 }
-/// WAV bytes, or nothing when the Windows voice should speak.
+/// Who reads aloud, best voice first.
 #[tauri::command]
-async fn speech_say(app: AppHandle, text: String) -> R<tauri::ipc::Response> {
-    Ok(tauri::ipc::Response::new(speech::speak(&app.state::<AppState>(), &text).await?.unwrap_or_default()))
+fn speech_order(st: State<AppState>) -> Vec<speech::Speaker> {
+    speech::order(&st)
+}
+/// WAV bytes from the voice of a connected service.
+#[tauri::command]
+async fn speech_say(app: AppHandle, text: String, engine: String) -> R<tauri::ipc::Response> {
+    Ok(tauri::ipc::Response::new(speech::speak(&app.state::<AppState>(), &text, &engine).await?))
+}
+/// Starts the natural voices, so that the first word comes without delay.
+#[tauri::command]
+async fn natural_voices(app: AppHandle) -> R<Vec<natural::Voice>> {
+    natural::voices(&app.state::<AppState>()).await
+}
+/// Speaks with a natural online voice. The window hears "voice" events meanwhile. Returns when the voice has finished.
+#[tauri::command]
+async fn natural_say(app: AppHandle, window: WebviewWindow, text: String, lang: String) -> R<()> {
+    if text.trim().is_empty() || text.len() > 6000 || lang.len() > 12 {
+        return Err(Error::invalid("That text cannot be read aloud in one piece."));
+    }
+    let st = app.state::<AppState>();
+    let r = natural::say(&st, st.id(), text, &lang, |x| { let _ = window.emit_to(window.label(), "voice", json!({"k": x.k, "i": x.i, "n": x.n})); }).await;
+    if let Err(e) = &r {
+        tracing::warn!("natural voice: {}", e.code());
+    }
+    r
+}
+#[tauri::command]
+fn natural_hush() {
+    natural::hush();
 }
 
 // data
@@ -1368,7 +1481,9 @@ pub fn run() {
                 WindowEvent::CloseRequested { api, .. } => {
                     if w.label() != "main" {
                         api.prevent_close();
-                        let _ = w.hide();
+                        if let Some(w) = app.get_webview_window(w.label()) {
+                            hide_window(&w);
+                        }
                     } else {
                         if let Some(m) = app.get_webview_window("main") {
                             save_placement(&m);
@@ -1394,7 +1509,7 @@ pub fn run() {
             }
         })
         .invoke_handler(tauri::generate_handler![
-            pending_command, desktop_shortcut, ready, window_action, app_info, settings_get, settings_set, metrics_now, metrics_history, hardware_info, processes, volumes, system_check,
+            pending_command, desktop_shortcut, talk_size, talk_keep, ready, window_action, app_info, settings_get, settings_set, metrics_now, metrics_history, hardware_info, processes, volumes, system_check,
             activity_list, activity_clear, activity_export, conversations_list, conversation_update, conversation_delete, conversation_clear,
             conversation_branch, conversation_export, messages_list, chat_stats, attachments_pick, attachment_drop, chat_send, chat_cancel,
             chat_regenerate, chat_edit, chat_compare, approval_answer, tools_list, providers_list, provider_kinds, provider_save, provider_delete,
@@ -1402,7 +1517,7 @@ pub fn run() {
             tasks_list, task_add, task_set, reminders_list, reminder_add, items_list, item_save, item_delete, workflows_list, workflow_save,
             workflow_run, apps_list, folders_list, folder_add, folder_remove, index, knowledge_search, document_open, model_dir_add, voice_status,
             voice_install, voice_transcribe, data_backup, data_restore, data_export, data_clear, updates_check, update_install, link_open, calendar_open,
-            update_prepare, update_ready, speech_options, speech_say, avatar_get, avatar_choose, avatar_set, message_star, starred_list, insights,
+            update_prepare, update_ready, speech_options, speech_order, speech_say, natural_voices, natural_say, natural_hush, avatar_get, avatar_choose, avatar_set, message_star, starred_list, insights,
             briefing, weather, health, recycle_bin_empty, windows_settings, focus_start, focus_end, screen_attach, clipboard_text
         ])
         .build(tauri::generate_context!());
@@ -1413,6 +1528,7 @@ pub fn run() {
                     for (_, t) in st.jobs.lock().unwrap_or_else(|p| p.into_inner()).drain() {
                         t.cancel();
                     }
+                    natural::close();
                     updates::install_on_exit(&st);
                     let _ = conversations::purge(&st);
                     let _ = st.db.lock().execute_batch("PRAGMA wal_checkpoint(TRUNCATE);");
@@ -1438,6 +1554,28 @@ mod tests {
         assert!(super::lock_folder(d.path()).is_err());
         drop(first);
         assert!(super::lock_folder(d.path()).is_ok());
+    }
+    /// The small window of 1.3 could neither be moved nor closed and heard no answer, because this list did not name it.
+    #[test]
+    fn every_window_has_its_rights() {
+        let c: serde_json::Value = serde_json::from_str(include_str!("../capabilities/main.json")).unwrap();
+        let named: Vec<&str> = c["windows"].as_array().unwrap().iter().filter_map(|w| w.as_str()).collect();
+        let code = concat!(include_str!("lib.rs"), "");
+        let made: Vec<&str> = code.split("WebviewWindowBuilder::new(").skip(1).filter_map(|x| x.split('"').nth(1)).filter(|n| n.chars().all(|c| c.is_ascii_lowercase())).collect();
+        assert!(made.len() >= 3, "{made:?}");
+        assert!(made.iter().all(|m| named.contains(m)), "{made:?} {named:?}");
+        for right in ["core:event:allow-listen", "core:window:allow-start-dragging"] {
+            assert!(c["permissions"].as_array().unwrap().iter().any(|p| p == right));
+        }
+    }
+    #[test]
+    fn the_small_window_can_always_be_reached() {
+        let two = [[0, 0, 1920, 1040], [1920, 0, 3840, 1040]];
+        assert_eq!(super::inside(&two, [100, 100, 330, 150]), (100, 100));
+        assert_eq!(super::inside(&two, [1800, 1000, 330, 150]), (1920, 890));
+        // The second screen was unplugged
+        assert_eq!(super::inside(&two[..1], [3000, 500, 330, 150]), (1590, 500));
+        assert_eq!(super::inside(&two, [-500, -80, 330, 150]), (0, 0));
     }
     #[test]
     fn a_busy_service_is_not_offline() {

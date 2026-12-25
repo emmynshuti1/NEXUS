@@ -307,15 +307,24 @@ mod tests {
         assert_eq!(v, [l(2, false, "Good morning everybody"), l(38, false, "We will start the project on Monday."), l(80, true, "I will write the plan")]);
         assert_eq!(transcript(&v[2..], "Ann"), "[01:20] Ann: I will write the plan");
     }
-    /// Listens to this computer for two seconds: cargo test meeting -- --ignored
+    /// Plays a very quiet tone and listens to this computer, not to the microphone: cargo test meeting -- --ignored
     #[test]
     #[ignore]
     fn the_sound_of_the_computer_can_be_heard() {
+        let d = tempfile::tempdir().unwrap();
+        let p = d.path().join("tone.wav");
+        let pcm: Vec<u8> = (0..RATE * 4).flat_map(|i| (((i as f32 * 0.17).sin() * 700.0) as i16).to_le_bytes()).collect();
+        std::fs::write(&p, voice::wav(&pcm, RATE as u32)).unwrap();
         let stop = Arc::new(AtomicBool::new(false));
         let s = stop.clone();
-        let t = std::thread::spawn(move || listen(true, &s, |_, _| {}));
-        std::thread::sleep(Duration::from_secs(2));
+        let t = std::thread::spawn(move || { let mut got = vec![]; listen(true, &s, |at, p| got.push((at, p))).map(|()| got) });
+        std::thread::sleep(Duration::from_millis(600));
+        let cmd = format!("(New-Object System.Media.SoundPlayer '{}').PlaySync()", p.display());
+        std::process::Command::new("powershell").args(["-NoProfile", "-Command", &cmd]).status().unwrap();
         stop.store(true, Relaxed);
-        t.join().unwrap().unwrap();
+        let got = t.join().unwrap().unwrap();
+        println!("{:?}", got.iter().map(|(at, p)| (at, p.len() / RATE, level(p) as i32)).collect::<Vec<_>>());
+        assert_eq!(got.len(), 1);
+        assert!(got[0].1.len() > RATE * 4 && has_sound(&got[0].1));
     }
 }

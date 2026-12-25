@@ -1,6 +1,6 @@
 # Test report, NEXUS 1.3
 
-Written for 1.3.0. Parts that did not change were checked with earlier versions and are marked so.
+Written for 1.3.1. Parts that did not change were checked with earlier versions and are marked so.
 
 This report says what was checked, how, and what was not. "Live" means the real application against the real service or device. "Mock" means a local stand-in server that speaks the provider's protocol.
 
@@ -39,7 +39,7 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 | Texts far longer than their place | Automated, 47 screens and windows at 8 sizes | Nothing leaves its card, nothing is cut without dots |
 | In a spoken conversation the old answer goes at once, and the new words come first | Automated | Pass |
 | The sidebar button on every screen, opening by pointing | Automated | Pass |
-| Ctrl+Shift+M while NEXUS is closed and another program is open | Clean machine, real key presses | The small window opens, the other program keeps the keyboard |
+| Ctrl+Shift+M while NEXUS is closed and another program is open | Clean machine, real key presses, four cold starts per run | The small window opens, the other program keeps the keyboard. 1.3.0 failed this in one of two runs, which 1.3.1 corrects |
 
 **Not run**: shutting down, restarting, sleeping, hibernating, locking, turning the screen off and emptying the Recycle Bin. They were read through but not triggered. Taking over was tested with key presses sent by another process, not with a hand on a real mouse. Recordings were tested with sound files, not with every video format.
 
@@ -89,6 +89,8 @@ On the clean CI machine (`scripts/test-installer.ps1`), every check passes again
 Self-update (`scripts/test-update.ps1`), also on a clean machine: a build numbered 1.0.9 found the public release, downloaded and verified it within 10 seconds without being asked, left the running program alone, installed the new version when NEXUS closed, started again, and removed the used installer.
 
 The published 1.1.1 also updated itself to the published 1.2.0 on a clean machine: downloaded and verified within 15 seconds, installed on closing, started again.
+
+1.2.0 and 1.3.0 updated themselves to 1.3.1 in the same way, within 13 and 9 seconds. The laptop of the owner also updated itself from 1.2.0 to 1.3.1.
 
 On the laptop: 1.0.0 upgraded in place, data kept, both shortcuts active. Removal was tested only on the CI machine, because the laptop holds real user data.
 

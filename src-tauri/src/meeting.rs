@@ -177,10 +177,10 @@ pub fn start(app: &AppHandle) -> Result<()> {
             }
             let pcm: Vec<u8> = p.iter().flat_map(|v| v.to_le_bytes()).collect();
             // A second try, because these words cannot be said again.
-            let mut r = voice::transcribe(&app, pcm.clone()).await;
+            let mut r = voice::transcribe_live(&app, pcm.clone()).await;
             if r.as_ref().is_err_and(|e| e.code() != "invalid") {
                 tokio::time::sleep(Duration::from_secs(4)).await;
-                r = voice::transcribe(&app, pcm).await;
+                r = voice::transcribe_live(&app, pcm).await;
             }
             match r {
                 Ok(text) => change(&app, |s| add(&mut s.lines, Line { at, me, text })),

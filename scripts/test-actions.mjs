@@ -77,7 +77,7 @@ execFileSync(py, ['-c', 'import sqlite3,sys,re\nc=sqlite3.connect(sys.argv[1]);c
 page = await start()
 const call = (c, a) => page.evaluate(([c, a]) => window.__TAURI_INTERNALS__.invoke(c, a), [c, a])
 const id = await call('provider_save', { config: { id: '', kind: 'compatible', name: 'Stand-in', baseUrl: base }, key: null })
-await call('settings_set', { patch: { firstRunDone: true, seenVersion: 'x', splash: false, defaultProvider: id, defaultModel: 'stand-in', userName: 'Alex', weatherPlace: 'Lisbon', updateCheck: false, notifications: false } })
+await call('settings_set', { patch: { firstRunDone: true, seenVersion: (await call('app_info')).version, splash: false, defaultProvider: id, defaultModel: 'stand-in', userName: 'Alex', weatherPlace: 'Lisbon', updateCheck: false, notifications: false } })
 await page.reload(); await page.waitForSelector('.app main'); await page.waitForTimeout(800)
 if (await page.locator('dialog[open]').count()) await page.keyboard.press('Escape')
 

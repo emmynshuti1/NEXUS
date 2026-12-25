@@ -146,6 +146,15 @@ pub fn clean(s: &str) -> String {
     out.split_whitespace().collect::<Vec<_>>().join(" ")
 }
 
+/// Sound from a microphone or a loudspeaker. Services invent words for noise, so without a voice nothing is sent.
+pub async fn transcribe_live(app: &AppHandle, pcm: Vec<u8>) -> Result<String> {
+    let part = pcm.clone();
+    if !tauri::async_runtime::spawn_blocking(move || crate::ear::anybody(&crate::ear::samples(&part))).await? {
+        return Err(Error::invalid("No speech was recognised."));
+    }
+    transcribe(app, pcm).await
+}
+/// A recording the user has chosen is always tried: it may be a song, or a voice behind a lot of noise.
 pub async fn transcribe(app: &AppHandle, pcm: Vec<u8>) -> Result<String> {
     let st = app.state::<AppState>();
     let s = st.cfg();
@@ -154,11 +163,6 @@ pub async fn transcribe(app: &AppHandle, pcm: Vec<u8>) -> Result<String> {
     }
     if pcm.len() > 32_000 * 600 {
         return Err(Error::invalid("Recordings can be up to ten minutes long."));
-    }
-    // Services invent words for noise, so a recording without a voice is not sent to anybody.
-    let part = pcm.clone();
-    if !tauri::async_runtime::spawn_blocking(move || crate::ear::anybody(&crate::ear::samples(&part))).await? {
-        return Err(Error::invalid("No speech was recognised."));
     }
     let w = wav(&pcm, 16_000);
     let mut first = None;

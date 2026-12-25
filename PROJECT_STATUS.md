@@ -4,7 +4,7 @@ Working notes for whoever continues this project. Results of testing are in [TES
 
 ## Phase
 
-1.3.1 release.
+1.4.0 release.
 
 ## Requirements checklist
 
@@ -15,6 +15,12 @@ Working notes for whoever continues this project. Results of testing are in [TES
 | Local AI with Ollama: discovery, chat, tools, recommendations | Implemented and verified |
 | LM Studio, llama.cpp, vLLM | Implemented, awaiting live verification |
 | Gemini chat | Implemented. The owner confirmed it with a real key |
+| Gemini voice with a free key | Works until the 10 texts a day are used up, confirmed with the owner's key. Then the natural voices speak |
+| Natural online voices | Implemented and verified live |
+| Dictating, help with marked text | Implemented and verified on a clean machine with real keys and a stand-in for the microphone |
+| Meeting notes | Implemented. Cutting, speakers and summary verified, a real meeting awaits the owner |
+| Movable cards and sidebars | Implemented and verified |
+| Preview of files | Implemented and verified with real files |
 | OpenAI, Claude | Implemented, awaiting live verification with valid keys |
 | Conversations, attachments, Markdown, branching, comparison | Implemented and verified |
 | Desktop actions with permissions | Implemented and verified |
@@ -25,7 +31,7 @@ Working notes for whoever continues this project. Results of testing are in [TES
 | Global shortcuts while NEXUS is closed | Implemented and verified |
 | Updates that install themselves | Implemented and verified |
 | Themes, profile picture, guide, tour, opening screen | Implemented and verified |
-| 306 desktop actions | Implemented and run in the real program. Power actions and emptying the Recycle Bin were not triggered |
+| 308 desktop actions | Implemented and run in the real program. Power actions and emptying the Recycle Bin were not triggered |
 | Cards that can be hidden, folded and shown when there is room | Implemented and verified |
 | Layout at every zoom, text and icon size | Implemented and verified |
 | Voice first, text along with it | Implemented and verified with a stand-in voice, awaiting the owner's key |
@@ -58,9 +64,11 @@ Working notes for whoever continues this project. Results of testing are in [TES
 
 | Shortcut helper is the same program without a web view | Windows delivers global shortcuts only to a running process. This one needs about 2 MB |
 | Accents and light theme are formulas of the original colours | One source of colours, equal contrast in every theme |
-| Automatic voice stays offline with local models | Speaking to a private model must not send the voice to a provider |
+| Listening stays offline with local models, reading aloud does not | The owner wants a good voice whenever there is internet. It is stated in the news, in the settings and in the privacy page, and one choice turns it off |
+| Natural voices through an invisible Edge window and its ordinary speech interface | The browser part inside NEXUS does not offer them. No key, no limit, and no imitation of another program |
+| The small window is hidden with the same Windows call that shows it | The window library does not notice windows shown without focus and would do nothing |
 | OpenAI speech uses the speech endpoint while its models exist, then audio chat | OpenAI ends those models on 6 January 2027 |
-| Local models hear of at most 16 actions, online ones of 44 and a search | 306 descriptions would fill the context, cost money with every message, and exceed the limit of some services |
+| Local models hear of at most 16 actions, online ones of 44 and a search | 308 descriptions would fill the context, cost money with every message, and exceed the limit of some services |
 | A local model is never replaced by an online one | People choose it to keep a conversation on their computer |
 | Buttons and fields are found by name through UI Automation, pictures only as a second way | Works with every model, also without image input, and is exact. A live video of the screen, as some assistants use, would need a special model and send much more |
 | NEXUS marks its own key presses | Everything else, also from a remote desktop, counts as the user and stops it |

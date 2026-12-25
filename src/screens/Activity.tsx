@@ -100,7 +100,7 @@ export function Activity() {
   const exp = (format: string) => void call<boolean>('activity_export', { format, query }).then((ok) => ok && toast(t('Activity exported.'), 'ok')).catch(fail)
   const m = w / 2
   return (
-    <Board screen="activity" className={cx('act', (!side || !cards.length) && 'alone', flip && 'flip')} show={show}>
+    <Board screen="activity" className={cx('act', (!side || !cards.length) && 'alone', flip && 'flipped')} show={show}>
       <section className="act-main panel f-cyan" aria-labelledby="act-h">
         <header ref={head} className="screen-head">
           <span className="pulse-orb"><Icon name="pulse" size={34} stroke={1.7} /></span>

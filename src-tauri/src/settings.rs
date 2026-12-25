@@ -97,6 +97,8 @@ settings! {
     tts_voice: String = String::new(),
     tts_rate: f32 = 1.0,
     voice_mode: String = "toggle".into(),
+    /// Dictated words are written without filler words and with punctuation.
+    dictation_clean: bool = true,
     voice_activation: bool = false,
     /// The narrow sidebar opens while the pointer is on it.
     rail_hover: bool = true,
@@ -178,6 +180,8 @@ pub fn default_shortcuts() -> BTreeMap<String, String> {
         ("playPause", "Ctrl+Alt+P"),
         ("keepOnTop", "Ctrl+Alt+H"),
         ("stopVoice", "Ctrl+Alt+X"),
+        ("dictateAnywhere", "Ctrl+Alt+M"),
+        ("writeTools", "Ctrl+Alt+W"),
         // Conversation
         ("pasteCopied", "Alt+V"),
         ("stopReply", "Ctrl+Shift+X"),
@@ -224,6 +228,7 @@ pub fn default_shortcuts() -> BTreeMap<String, String> {
         ("savedMessages", "Alt+S"),
         ("workflows", "Alt+L"),
         ("documents", "Alt+D"),
+        ("meeting", "Alt+Z"),
         // this computer
         ("health", "Ctrl+Shift+H"),
         ("systemCheck", "Alt+X"),
@@ -244,6 +249,9 @@ pub fn default_shortcuts() -> BTreeMap<String, String> {
         ("iconsSmaller", "Alt+PageDown"),
         ("cards", "Alt+A"),
         ("sideColumn", "Alt+\\"),
+        ("sidebarSide", "Alt+Shift+B"),
+        ("sidebarFree", "Alt+Shift+F"),
+        ("resetLayout", "Alt+Shift+R"),
         ("accent", "Alt+Shift+L"),
         ("highContrast", "Alt+Shift+C"),
         // help and window

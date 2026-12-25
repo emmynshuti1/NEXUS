@@ -37,19 +37,25 @@
 
 **Always finds somebody to answer.** When the chosen online model is overloaded, over its limit or gone, up to five others step in, never a dearer kind, and at last a model on your own computer. A local model is only ever replaced by another local one, so a private conversation never goes online. The reply says who wrote it.
 
-**Acts, with permission.** Models can request 306 actions in 17 groups: open programs and arrange their windows, change sound and brightness, find, sort, compare and pack files in folders you allowed, write Word, Excel, PowerPoint and PDF files, change pictures, read a web page, convert money and units, get the weather, draft an email, set timers, reminders and tasks, work on texts and dates, change NEXUS itself, and more. They get no shell. Anything with consequences asks you first, and you decide per action or per group.
+**Looks into files.** Everything you attach has a preview: pages, tables that sort and add up, documents, slides, pictures, code, archives, sound and video. Mark words, also in a scan or a photo, or draw a frame around a chart, and ask about it. Page numbers in an answer open the page.
+
+**Acts, with permission.** Models can request 308 actions in 17 groups: open programs and arrange their windows, change sound and brightness, find, sort, compare and pack files in folders you allowed, write Word, Excel, PowerPoint and PDF files, change pictures, read a web page, convert money and units, get the weather, draft an email, set timers, reminders and tasks, work on texts and dates, change NEXUS itself, and more. They get no shell. Anything with consequences asks you first, and you decide per action or per group.
 
 **Helps inside other programs.** NEXUS can read the window you are working in, press its buttons, fill in fields, choose from lists and menus, scroll, type, rewrite the marked text, and draw a frame around the button you are looking for. You allow it once, for a step or for the conversation. Sending, buying and deleting is asked about every time. Move the mouse to take over, press <kbd>Esc</kbd> twice to stop. It never types into password fields or command windows.
 
 **Watches your system.** Processor, memory, storage, battery, graphics load, network and temperature where the computer offers it, with history, alerts and process and disk views. A sensor that does not exist is shown as unavailable, never guessed.
 
-**Listens and speaks.** Use the voice of a provider you have connected, such as Google Gemini, OpenAI or a compatible service, in more than a hundred languages. Or stay offline with Whisper and the voices of Windows. The voice leads and the text is written along with it. *Talk with NEXUS* is a spoken conversation without touching the keyboard. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> opens it as a small window over any program.
+**Listens and speaks, in your language.** More than 300 natural voices in over 70 languages, free and without a limit, or the voice of a provider you have connected. Each text is read by a voice of its own language. Without internet, Whisper and the voices of Windows take over. *Talk with NEXUS* is a spoken conversation, and <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> opens it as a small window over any program, which you can put anywhere or shrink to a button.
 
-**Looks and reads the way you need.** Dark, midnight and light themes, six accents or your own, your name and picture, and fonts that are easier to read. Hide, show or fold the cards of every screen. Zoom from 50 to 300%: zoomed out, more cards and columns appear, and larger text or icons get the room they need.
+**Writes where you write.** <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>M</kbd> turns speech into tidy text at the cursor of any program. <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>W</kbd> corrects, shortens, translates or answers the text you have marked and puts it back.
+
+**Takes notes in meetings.** NEXUS writes down a call, a lesson or a talk, with who said what, and sums up decisions and tasks. The recording is never saved.
+
+**Looks and reads the way you need.** Dark, midnight and light themes, six accents or your own, your name and picture, and fonts that are easier to read. Drag cards and sidebars wherever you want them, let them float, change their size, or hide them. Zoom from 50 to 300%: zoomed out, more cards and columns appear, and larger text or icons get the room they need.
 
 **Keeps you organised.** Daily briefing, focus sessions, mission timeline, calendar, reminders with Windows notifications, notes, saved prompts, workflows, and search inside your documents.
 
-**Is one key away.** <kbd>Alt</kbd>+<kbd>N</kbd> opens NEXUS and <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> opens the quick assistant from any application, even while NEXUS is closed. Fourteen more keys work everywhere, for example for a screenshot, a note or muting the sound. Point at anything to learn what it does. English and French.
+**Is one key away.** <kbd>Alt</kbd>+<kbd>N</kbd> opens NEXUS and <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> opens the quick assistant from any application, even while NEXUS is closed. Sixteen more keys work everywhere, for example for a screenshot, a note or muting the sound. Point at anything to learn what it does. English and French.
 
 **Keeps itself up to date.** New versions are downloaded, checked and installed when NEXUS closes, or only when you say so.
 
@@ -85,13 +91,14 @@ Model lists always come from the provider, so new models appear without an updat
 
 | Provider | Listens | Speaks |
 |---|---|---|
+| Natural online voices of Microsoft Edge, no key needed | no such service | yes, more than 300 voices |
 | Google Gemini | yes | yes, 30 voices |
 | OpenAI | yes | yes, 10 voices |
 | OpenAI-compatible, such as Groq or a local server | if it offers a model | if it offers a model |
 | Anthropic Claude | no such service | no such service |
 | This computer | Whisper | voices of Windows |
 
-*Automatic* uses your online provider only while your model is online too. With a local model, your voice stays on this computer. A Claude conversation can be spoken with another provider or offline.
+*Automatic* reads aloud with the natural online voices, and the voices of Windows are the backup without internet. It listens through your online provider only while your model is online too, so with a local model your own voice stays on this computer. A Claude conversation can be spoken with another provider or offline.
 
 ## Privacy
 
@@ -110,13 +117,16 @@ No account, no telemetry. Conversations, notes and history stay in a database on
 | <kbd>Ctrl</kbd>+<kbd>,</kbd> | Settings |
 | <kbd>Ctrl</kbd>+<kbd>M</kbd> | Speak |
 | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> | Talk with NEXUS, from any application |
+| <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>M</kbd> | Dictate into any program |
+| <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>W</kbd> | Improve or translate marked text in any program |
+| <kbd>Alt</kbd>+<kbd>Z</kbd> | Meeting notes |
 | <kbd>Esc</kbd> twice | Stop NEXUS while it works in another program |
 | <kbd>Ctrl</kbd>+wheel, <kbd>Ctrl</kbd>+<kbd>+</kbd>, <kbd>Ctrl</kbd>+<kbd>-</kbd>, <kbd>Ctrl</kbd>+<kbd>0</kbd> | Zoom |
 | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>S</kbd> | Save a screenshot, from any application |
 | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd> | Open NEXUS and talk, from any application |
 | <kbd>Alt</kbd>+<kbd>A</kbd> | Choose the cards of a screen |
 | <kbd>Alt</kbd>+<kbd>=</kbd>, <kbd>Alt</kbd>+<kbd>-</kbd> | Larger or smaller text |
-| <kbd>Ctrl</kbd>+<kbd>/</kbd> | All 116 shortcuts |
+| <kbd>Ctrl</kbd>+<kbd>/</kbd> | All 122 shortcuts |
 
 All of them can be changed. Typing `/` in the message field shows commands and your saved prompts.
 

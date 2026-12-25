@@ -2,6 +2,30 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
+## 1.4.0
+
+### New
+- **A natural voice in every language.** More than 300 online voices in over 70 languages, free, without a key and without a daily limit. They come from Microsoft Edge, which is part of Windows. One voice can be chosen for each language
+- **The small window for talking is really small**, can be dragged from anywhere on it, made larger, and shrunk to a round button that goes on listening and speaking. It remembers its place
+- **Dictate into any program** with Ctrl+Alt+M: every pause writes a tidy sentence where the cursor is, without filler words and with punctuation
+- **Help with marked text in any program** with Ctrl+Alt+W: correct, clearer, shorter, friendlier, more formal, translate, reply, explain, or your own wish. One click puts the result back
+- **Meeting notes.** NEXUS listens to the microphone and the sound of the computer, writes down who said what, and sums up decisions and tasks. The recording is never saved
+- **Cards and sidebars go where you want.** Take a card by its title: dropped anywhere it lies there freely and its size can be changed, on another card both change places, at an edge it moves in. The sidebar goes to the right, to the left or lies freely, and can be made wider. Undo, Esc and one button bring everything back. All of it also works from the menu of a card, without a mouse
+- **A preview for every file you attach**: pages of a PDF, sortable tables with sums, Word documents, slides, pictures, code, archives, sound and video. Words in scanned pages and photos can be marked and found. Mark words or draw a frame around a chart and ask about it. Dates, amounts, addresses and links are listed beside it, and NEXUS can read the file aloud
+- **Answers lead to the page.** When a model takes something from an attached document, the page number in the answer opens it
+- 308 actions and 122 shortcuts, eighteen of them everywhere in Windows
+
+### Changed
+- Replies are read by an online voice whenever there is internet, also in conversations with a local model. The voices of Windows are the backup. *Settings, Voice* and local-only mode keep every text on this computer
+- Up to five online models are asked before one on this computer answers. Models that were busy a moment ago get another chance first, and one lost connection no longer ends the search
+- A silent online model is given up after 14 to 45 seconds, depending on its size, instead of a minute
+
+### Fixed
+- The small window for talking could not be moved, showed no answer and spoke nothing, and closing it did nothing
+- An English voice of Windows read texts in other languages. A voice now never reads a language it does not know
+- After ten spoken sentences a free Gemini key was used up for the day, and NEXUS did not say so. The next voice now takes over at once, and used-up limits are remembered
+- Limits that last for hours were shown and treated as seconds
+
 ## 1.3.1
 
 ### Fixed

@@ -3,7 +3,7 @@
 **Windows says it protected my PC.** Releases are not code-signed. Check the file against `SHA256SUMS.txt`, then choose *More info*, *Run anyway*.
 
 ```powershell
-Get-FileHash .\NEXUS-Setup-x64-1.3.1.msi -Algorithm SHA256
+Get-FileHash .\NEXUS-Setup-x64-1.4.0.msi -Algorithm SHA256
 ```
 
 **NEXUS does not start, or the window stays empty.** Install the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Windows 11 includes it. If the window shows display faults, turn off *Settings, Appearance, Use the graphics card for drawing* and restart.
@@ -24,7 +24,11 @@ Get-FileHash .\NEXUS-Setup-x64-1.3.1.msi -Algorithm SHA256
 
 **Alt+N or Ctrl+Alt+Space does nothing.** Another application may own the combination. Change it in *Settings, Keyboard Shortcuts*. If it works only while NEXUS is open, turn on *Also when NEXUS is closed* there.
 
-**The online voice does not work.** NEXUS then uses the Windows voice and shows the reason once. A free Gemini key allows only a few spoken replies per minute and day. *Settings, Voice, Listen to a sample* tries it again.
+**A voice of Windows speaks although there is internet.** The natural voices need Microsoft Edge. NEXUS tells once why it changed, and the log in the data folder has a line that begins with `natural voice` or `online voice`. *Settings, Voice, Listen* tries it again. Local-only mode and the choice *Windows (offline)* turn online voices off.
+
+**A text is not read at all.** No voice on this computer speaks its language, and there is no internet. NEXUS leaves it silent instead of reading it with a wrong voice.
+
+**A card or the sidebar is in the wrong place.** Alt+Shift+R puts everything back, and so does *Settings, Cards, Arrangement*.
 
 **Everything is too large or too small.** Ctrl+0 returns to the normal size.
 

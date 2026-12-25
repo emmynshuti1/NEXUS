@@ -10,7 +10,7 @@ export interface Settings {
   effort: 'default' | 'low' | 'medium' | 'high'; persona: string; assistantName: string; tone: string; memoryEnabled: boolean; toolsEnabled: boolean; knowledgeEnabled: boolean
   toolPermissions: Record<string, Permission>
   autoStartRuntime: boolean; keepAlive: string; gpuLayers: number | null; modelDirs: string[]
-  micId: string; sttEngine: string; sttModel: 'tiny' | 'base' | 'small'; sttLanguage: string; autoSend: boolean; speakReplies: boolean; writeWithVoice: boolean; ttsEngine: string; cloudVoices: Record<string, string>; naturalVoices: Record<string, string>; ttsVoice: string; ttsRate: number
+  micId: string; sttEngine: string; sttModel: 'tiny' | 'base' | 'small'; sttLanguage: string; autoSend: boolean; dictationClean: boolean; speakReplies: boolean; writeWithVoice: boolean; ttsEngine: string; cloudVoices: Record<string, string>; naturalVoices: Record<string, string>; ttsVoice: string; ttsRate: number
   voiceMode: 'toggle' | 'hold'; voiceActivation: boolean; railHover: boolean; autoSwitch: boolean
   localOnly: boolean; saveConversations: boolean; retentionDays: number; diagnostics: boolean
   pollMs: number; historyDays: number; tempUnit: 'C' | 'F'; alerts: boolean; cpuAlert: number; memAlert: number; diskAlert: number; batteryAlert: number

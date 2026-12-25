@@ -212,6 +212,61 @@ export function interruptTalk() {
   const { talk } = store.getState()
   if (talk === 'speaking') { stopSpeaking(); void listenAgain() } else if (talk === 'listening' && mic) void end()
 }
+// ---------- dictating into another program: the microphone stays open, and every pause sends a sentence ----------
+let dictation: { stop: () => void } | null = null
+export const dictating = () => !!dictation
+/** `put` receives the recognised words one part after the other. `end` tells why it is over. */
+export async function dictate(put: (text: string) => Promise<void>, end: (why: 'user' | 'silence' | 'error') => void) {
+  // The last recording may still be on its way.
+  for (let i = 0; i < 40 && store.getState().state !== 'idle'; i++) await pause(100)
+  if (dictation || store.getState().state !== 'idle') return
+  stopSpeaking()
+  stopHandsFree()
+  store.setState({ state: 'listening', level: 0 })
+  let quiet = 0, heard = false, idle = 0, last = 0, over = false, line = Promise.resolve()
+  const loud = detector()
+  const send = (m: Mic) => {
+    const audio = join(m.chunks)
+    m.chunks.length = 0
+    const spoke = heard
+    heard = false
+    quiet = 0
+    if (!spoke || audio.length < m.ctx.sampleRate * 0.4) return
+    // Recognised at the same time, written in the order in which it was said.
+    const text = sendAudio(resample(audio, m.ctx.sampleRate)).catch((e) => { const err = toError(e); if (err.code !== 'invalid') useApp.getState().toast(err.message, 'error'); return '' })
+    line = line.then(async () => { const x = await text; if (x) await put(x) }).catch((e) => useApp.getState().fail(e))
+  }
+  const stop = (why: 'user' | 'silence' | 'error') => {
+    if (over) return
+    over = true
+    dictation = null
+    if (mic) { send(mic); clearTimeout(mic.timer); mic.close(); mic = null }
+    store.setState({ state: 'working', level: 0 })
+    cue('stop')
+    void line.finally(() => { store.setState({ state: 'idle' }); end(why); void syncHandsFree() })
+  }
+  dictation = { stop: () => stop('user') }
+  try {
+    if (!(await canHear())) { useApp.getState().toast(t('Speech recognition needs an online provider with a key, or a one-time offline download. Open Settings, Voice.')); return stop('error') }
+    const m = await open((c, level) => {
+      const now = performance.now(), sec = c.length / m.ctx.sampleRate
+      if (now - last > 60) { last = now; store.setState({ level: Math.min(1, level * 9) }) }
+      if (loud(level)) { heard = true; quiet = 0; idle = 0 } else { quiet += sec; idle += sec }
+      if (heard && (quiet > 0.9 || m.chunks.length * 128 > m.ctx.sampleRate * 45)) send(m)
+      // Before the first word only a short lead-in is kept.
+      if (!heard) { const keep = Math.ceil((m.ctx.sampleRate * 0.5) / 128); if (m.chunks.length > keep) m.chunks.splice(0, m.chunks.length - keep) }
+      if (idle > 20) stop('silence')
+    })
+    if (over) return m.close()
+    mic = m
+    cue('listen')
+  } catch (e) {
+    micError(e)
+    stop('error')
+  }
+}
+export const endDictation = () => dictation?.stop()
+
 // Hands-free: only while the setting is on, always with a visible indicator, always recognised on this computer.
 let ear: Mic | null = null
 export function stopHandsFree() {
@@ -391,7 +446,9 @@ async function run(src: Source, mine: number, hooks: Hooks = {}, known?: string)
   for (;;) {
     const p = await coming
     if (!p || mine !== turn) break
-    coming = next(p.end)
+    // The next part is prepared while this one plays, so there is no gap between them.
+    let asked = false
+    const ahead = () => { if (!asked) { asked = true; coming = next(p.end) } }
     const begin = () => { if (!started) { started = true; hooks.start?.() } }
     const from = at, progress = (k: number) => hooks.shown?.(wordEnd(src.raw, from + (p.end - from) * k, p.end))
     let spoken = !p.text
@@ -409,6 +466,7 @@ async function run(src: Source, mine: number, hooks: Hooks = {}, known?: string)
           const wav = await Promise.race([p.engine === engine && p.wav ? p.wav : speechAudio(p.text, engine), pause(started ? 20_000 : 9_000).then(() => { throw { code: 'timeout', message: '' } })])
           if (mine !== turn) return
           if (!wav.byteLength) throw { code: 'empty', message: '' }
+          ahead()
           await play(wav, useApp.getState().settings.ttsRate, begin, progress)
         }
         spoken = true
@@ -420,6 +478,7 @@ async function run(src: Source, mine: number, hooks: Hooks = {}, known?: string)
       }
     }
     if (mine !== turn) return
+    ahead()
     begin()
     at = p.end
     hooks.shown?.(at)

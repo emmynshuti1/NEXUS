@@ -809,6 +809,59 @@ pub fn selected() -> Result<String> {
     let _ = desktop::set_clipboard(&old);
     if t.trim().is_empty() { Err(Error::NotFound(format!("No text is selected in {}.", w.title))) } else { Ok(t) }
 }
+/// Waits until the keys of a shortcut are up again. Otherwise Ctrl+C would arrive as Ctrl+Alt+C.
+fn hands_off() {
+    use windows::Win32::UI::Input::KeyboardAndMouse::{GetAsyncKeyState, VK_LWIN, VK_MENU, VK_RWIN, VK_SHIFT};
+    let end = Instant::now() + Duration::from_secs(3);
+    while Instant::now() < end && [VK_CONTROL, VK_MENU, VK_SHIFT, VK_LWIN, VK_RWIN].iter().any(|k| unsafe { GetAsyncKeyState(i32::from(k.0)) } < 0) {
+        std::thread::sleep(Duration::from_millis(15));
+    }
+}
+/// The marked text and the window it is in, asked for by the user with a shortcut. The text is empty if nothing is marked.
+pub fn marked() -> Result<(String, Window)> {
+    let w = target("")?;
+    hands_off();
+    if let Ok(Some(t)) = on_worker(|c| Ok(unsafe { c.selected() })) {
+        return Ok((t, w));
+    }
+    if allowed(&w).is_err() || front(&w).is_err() || on_worker(|c| unsafe { c.may_type() }).is_err() {
+        return Ok((String::new(), w));
+    }
+    let old = desktop::clipboard().unwrap_or_default();
+    desktop::set_clipboard("")?;
+    let _ = chord(&[VK_CONTROL, letter('C')]);
+    let mut t = String::new();
+    for _ in 0..12 {
+        std::thread::sleep(Duration::from_millis(30));
+        t = desktop::clipboard().unwrap_or_default();
+        if !t.is_empty() { break }
+    }
+    let _ = desktop::set_clipboard(&old);
+    Ok((t, w))
+}
+/// Puts words of the user into the program the user works in, at the cursor or in place of the marked text.
+/// `window` is 0 for the program in front.
+pub fn put(text: &str, window: isize) -> Result<String> {
+    let w = match window {
+        0 => target("")?,
+        h => desktop::windows().into_iter().find(|w| w.hwnd == h).ok_or_else(|| Error::NotFound("That program has been closed.".into()))?,
+    };
+    allowed(&w)?;
+    hands_off();
+    front(&w)?;
+    on_worker(|c| unsafe { c.may_type() })?;
+    // Short texts are typed, so that a picture or anything else the user has copied stays on the clipboard.
+    if text.chars().count() <= 400 && !text.contains('\n') {
+        write(text)?;
+        return Ok(w.title);
+    }
+    let old = desktop::clipboard().unwrap_or_default();
+    desktop::set_clipboard(text)?;
+    chord(&[VK_CONTROL, letter('V')])?;
+    std::thread::sleep(Duration::from_millis(350));
+    let _ = desktop::set_clipboard(&old);
+    Ok(w.title)
+}
 /// Large texts go through the clipboard, because typing them would take long.
 pub fn insert(a: &Value) -> Result<String> {
     let t = text(a, "text").to_string();

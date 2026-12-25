@@ -41,7 +41,11 @@ Plain `http` is accepted only for this computer and private network addresses.
 
 ## Voice
 
-*Settings, Voice* offers every connected provider that can listen or speak. *Automatic* uses the online provider only while the active model is online too. For Kinyarwanda, Igbo, Luganda and Zulu, choose an online engine, because Whisper does not know them.
+For reading aloud, *Automatic* uses the natural online voices of Microsoft Edge, then your connected providers, then the voices of Windows. *Natural voice* chooses one voice for each language. Voices called *Multilingual* speak many languages with one sound. Kinyarwanda has no voice of its own there and is read by a Swahili one, whose letters sound almost the same.
+
+A free Gemini key allows about 10 spoken texts a day per model. If you choose Gemini as the voice, the natural voices take over after that.
+
+For listening, *Automatic* uses the online provider only while the active model is online too. For Kinyarwanda, Igbo, Luganda and Zulu, choose an online engine, because Whisper does not know them.
 
 For a compatible server, NEXUS looks for models with `whisper` or `transcribe` in their name for listening, and `tts`, `orpheus`, `kokoro` or `speech` for speaking.
 

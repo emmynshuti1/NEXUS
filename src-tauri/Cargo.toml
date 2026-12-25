@@ -1,6 +1,6 @@
 [package]
 name = "nexus-command-center"
-version = "1.3.1"
+version = "1.4.0"
 description = "NEXUS - Digital Command Center"
 authors = ["emmynshuti1"]
 edition = "2021"

@@ -1,6 +1,7 @@
 # Moves the real mouse of Windows, for tests of windows that a page alone cannot test.
 # mouse.ps1 idle                          seconds since the last input of a person
 # mouse.ps1 click x y | drag x y x2 y2    in pixels of the screen
+# mouse.ps1 keys a b c d                presses up to four keys together, by their codes
 # mouse.ps1 windows <pid>                 visible windows of a process: left top right bottom class title
 param([string]$What, [int]$A, [int]$B, [int]$C, [int]$D)
 Add-Type -TypeDefinition @'
@@ -11,6 +12,7 @@ public static class M {
   [DllImport("user32.dll")] public static extern bool SetProcessDpiAwarenessContext(IntPtr v);
   [DllImport("user32.dll")] public static extern bool SetCursorPos(int x, int y);
   [DllImport("user32.dll")] public static extern void mouse_event(uint f, int x, int y, uint d, UIntPtr e);
+  [DllImport("user32.dll")] public static extern void keybd_event(byte k, byte s, uint f, UIntPtr e);
   [DllImport("user32.dll")] public static extern bool GetLastInputInfo(ref I i);
   [DllImport("user32.dll")] public static extern bool GetWindowRect(IntPtr h, out R r);
   [DllImport("user32.dll")] public static extern bool IsWindowVisible(IntPtr h);
@@ -34,6 +36,7 @@ public static class M {
 switch ($What) {
   'idle' { [M]::Idle() }
   'windows' { [M]::Windows([uint32]$A) }
+  'keys' { $all = @($A, $B, $C, $D) | ? { $_ }; foreach ($k in $all) { [M]::keybd_event($k, 0, 0, [UIntPtr]::Zero); Start-Sleep -Milliseconds 30 }; [array]::Reverse($all); foreach ($k in $all) { [M]::keybd_event($k, 0, 2, [UIntPtr]::Zero); Start-Sleep -Milliseconds 20 } }
   'click' { [void][M]::SetCursorPos($A, $B); Start-Sleep -Milliseconds 120; [M]::Step(); Start-Sleep -Milliseconds 80; [M]::Down(); Start-Sleep -Milliseconds 60; [M]::Up() }
   'drag' {
     [void][M]::SetCursorPos($A, $B); Start-Sleep -Milliseconds 150; [M]::Down(); Start-Sleep -Milliseconds 120

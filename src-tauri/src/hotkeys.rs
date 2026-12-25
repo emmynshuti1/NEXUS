@@ -38,7 +38,7 @@ const MSG_RELOAD: u32 = WM_APP + 1;
 const MSG_DO: u32 = WM_APP + 2;
 
 /// Shortcuts of this kind by the name of their command. The order is the number under which Windows reports them.
-pub const GLOBAL: &[&str] = &["openApp", "quickAssistant", "talkAnywhere", "askScreen", "askClipboard", "quickNote", "quickTask", "briefingAnywhere", "focusAnywhere", "systemAnywhere", "saveScreenshot", "muteSound", "playPause", "keepOnTop", "stopVoice", "conversationMode"];
+pub const GLOBAL: &[&str] = &["openApp", "quickAssistant", "talkAnywhere", "askScreen", "askClipboard", "quickNote", "quickTask", "briefingAnywhere", "focusAnywhere", "systemAnywhere", "saveScreenshot", "muteSound", "playPause", "keepOnTop", "stopVoice", "conversationMode", "dictateAnywhere", "writeTools"];
 #[derive(Debug, Clone, Copy, PartialEq)]
 pub enum Do {
     Command(usize),

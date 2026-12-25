@@ -79,7 +79,7 @@ const STOPS: { at: string; title: string; text: string }[] = [
   { at: '.composer .field', title: 'Ask from anywhere', text: 'Type here on any screen. A slash shows commands, and files can simply be dropped.' },
   { at: '.composer .orb', title: 'Speak instead of typing', text: 'Press, speak, and pause. The voice can be your online provider or work offline.' },
   { at: '.quick', title: 'Quick commands', text: 'One click for frequent things. The pencil lets you choose your own six.' },
-  { at: '.cards', title: 'Your computer at a glance', text: 'Live readings. The System screen has the details and tips for a faster computer.' },
+  { at: '.cards', title: 'Your computer at a glance', text: 'Live readings. Take any card by its title to move it, and drop it where you like.' },
   { at: '.search', title: 'Find everything', text: 'Conversations, notes, tasks, documents and every command. Ctrl+K opens it.' },
   { at: '.head-me', title: 'You', text: 'Your picture, name and all settings.' },
 ]
@@ -117,14 +117,14 @@ export function Tour({ done }: { done: () => void }) {
 }
 
 const NEWS: [string, string, string][] = [
-  ['wave', 'Talk from anywhere', 'Ctrl+Shift+M opens a small window over any program. Speak or type, and go on working.'],
-  ['target', 'Help inside other programs', 'NEXUS reads windows, presses buttons, fills in fields and shows you where something is. You allow it first, moving the mouse takes over, and Esc twice stops it.'],
-  ['refresh', 'Somebody always answers', 'When a model is busy or its limit is reached, another one steps in by itself, at last one on this computer.'],
-  ['document', 'Nearly every file', 'Excel, PowerPoint, e-books, emails, archives, scanned pages, photos, and the speech in recordings and videos.'],
-  ['edit', 'Real documents', 'Ask for a Word, Excel, PowerPoint or PDF file, join and split PDFs, or change pictures.'],
-  ['chat', 'Your words first', 'In a spoken conversation the last answer is gone at once, and what you just said appears before the new one.'],
-  ['sidebar', 'A sidebar that makes room', 'The arrow beside the state makes it narrow on every screen, and it opens while you point at it.'],
-  ['bolt', 'More than 300 actions', 'With a list in Settings, Privacy, where you decide what each of them may do.'],
+  ['speaker', 'A natural voice in every language', 'More than 300 online voices, free and without a daily limit. French is read by a French voice. The voices of Windows are only the backup without internet. The text that is read goes to Microsoft, and Settings, Voice changes that.'],
+  ['wave', 'A small window for talking', 'Ctrl+Shift+M opens it over any program. Drag it anywhere, change its size, or shrink it to a round button.'],
+  ['mic', 'Dictate into any program', 'Ctrl+Alt+M: speak, and tidy text appears where your cursor is.'],
+  ['edit', 'Help with marked text', 'Mark text anywhere and press Ctrl+Alt+W: correct, shorten, translate or answer it, and put it back with one click.'],
+  ['grid', 'Your own arrangement', 'Take cards by their title and drop them where you like. The sidebar goes to the right, to the left, or lies freely.'],
+  ['search', 'Look into every file', 'Pages, tables, slides, pictures and recordings, without leaving NEXUS. Mark words or draw a frame and ask about it.'],
+  ['document', 'Meeting notes', 'NEXUS writes down a call or a lesson and sums up decisions and tasks. The recording is never saved.'],
+  ['refresh', 'Online first', 'Five online models are asked before one on this computer answers, and nobody waits a minute for a silent one any more.'],
 ]
 export function News({ onClose }: { onClose: () => void }) {
   const { version, set, go } = useApp()

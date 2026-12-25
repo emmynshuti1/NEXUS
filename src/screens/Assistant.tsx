@@ -124,7 +124,7 @@ function Mine({ m }: { m: Message }) {
             <Button onClick={() => setEdit(null)}>{t('Cancel')}</Button><Button tone="primary" onClick={go}>{t('Resend')}</Button>
           </div>
         ) : <p>{m.content}</p>}
-        {m.attachments.length > 0 && <ul className="attached in">{m.attachments.map((a, i) => <li key={i}><button type="button" className="look" title={t('Look into {name}', { name: a.name })} onClick={() => useApp.getState().open({ kind: 'preview', list: m.attachments.map((x, n) => ({ source: { message: m.id, index: n }, name: x.name })), index: i })}>{a.image ? <img src={`data:${a.image.mime};base64,${a.image.data}`} alt={a.name} /> : <Icon name="document" size={14} />}<span>{a.name}</span><small>{bytes(a.size, 0)}</small></button></li>)}</ul>}
+        {m.attachments.length > 0 && <ul className="attached in">{m.attachments.map((a, i) => <li key={i}><button type="button" className="file-look" title={t('Look into {name}', { name: a.name })} onClick={() => useApp.getState().open({ kind: 'preview', list: m.attachments.map((x, n) => ({ source: { message: m.id, index: n }, name: x.name })), index: i })}>{a.image ? <img src={`data:${a.image.mime};base64,${a.image.data}`} alt={a.name} /> : <Icon name="document" size={14} />}<span>{a.name}</span><small>{bytes(a.size, 0)}</small></button></li>)}</ul>}
       </div>
       <MenuButton items={items} label={t('Message actions')} className="msg-menu round"><Icon name="more" size={16} stroke={2.6} /></MenuButton>
     </article>
@@ -283,7 +283,7 @@ export function Assistant() {
     actionsA: () => <QuickActions frame="main" />, saved: () => <SavedCard />,
   }) as Record<string, () => ReactNode>)[id]?.()
   return (
-    <Board screen="assistant" className={cx('ast', (!side || !cards.length) && 'alone', flip && 'flip')} show={show}>
+    <Board screen="assistant" className={cx('ast', (!side || !cards.length) && 'alone', flip && 'flipped')} show={show}>
       <section className="ast-main panel f-main" aria-labelledby="as-h">
         <header ref={head} className="screen-head">
           <span className="avatar"><Emblem size={42} variant="avatar" /></span>

@@ -49,6 +49,10 @@ src-tauri/src/       core (Rust)
   local.rs           runtime discovery, model recommendations, installs
   knowledge.rs       local document index (SQLite FTS5)
   voice.rs           offline speech recognition
+  natural.rs         the natural voices of Microsoft Edge, spoken by an invisible Edge window
+  helper.rs          dictating and marked text in other programs
+  meeting.rs         notes of a meeting from microphone and computer sound
+  preview.rs         what the preview shows of a file
   speech.rs          online recognition and speech through the connected providers
   hotkeys.rs         global shortcuts and the small listener that works while NEXUS is closed
   updates.rs         release check, verified download, unattended installation
@@ -65,19 +69,25 @@ Colours are written as the hex values of the original design. The build (`script
 
 Breakpoints are classes on the root element, set by `src/lib/fit.ts`, not media queries. They divide the window by how much larger than designed the text and icons are, so larger text gets the layout of a smaller window. `tall` and `wide` mark room to spare, for example after zooming out. Rows and columns of the screens are computed from the visible cards in `src/lib/cards.ts`, and contents grow with their card through container units. At 1678 x 937 with normal text all of this returns the original design.
 
+`src/lib/layout.ts` holds what the user has moved: rows of cards, cards that lie freely as parts of the screen area, the sides of columns and the place of the sidebar. `drop()` is a pure function from one arrangement to the next, and `parse()` repairs whatever is stored, so no card can get lost. While nothing is stored, the screens take the path of the original design. `Board` in `src/components/Board.tsx` moves cards with pointer events, because the drag and drop of web pages belongs to files in this window. In narrow windows free cards return to their rows.
+
 ## Actions
 
 Every action is one line in a registry with its schema, risk and search words. A local model hears of at most 16 that fit the question. An online model hears of at most 44, plus `find_actions` and `use_action`, with which it reaches the rest. Both go through the same checks and permissions.
 
 ## Switching models
 
-`answer()` in `chat.rs` asks the chosen model. If it fails for a reason another model may not have, `switch::Walk` names the next one: up to three of the same service, one of each other service in turn, five in all, then up to three installed ones. A model is never replaced by one of a dearer class, guessed from its name. A refusal is an answer and ends the search. Models that failed rest for 90 seconds or ten minutes, so the next message goes straight to the one that works. Actions already carried out are told to the next model and are not repeated.
+`answer()` in `chat.rs` asks the chosen model. If it fails for a reason another model may not have, `switch::Walk` names the next one: up to three of the same service, one of each other service in turn, five in all, then up to three installed ones. A model is never replaced by one of a dearer class, guessed from its name. A refusal is an answer and ends the search. Models that failed rest for 90 seconds, ten minutes, or as long as the service says, so the next message goes straight to the one that works. Those that were only busy get another chance before a local model is asked. A connection that broke counts against a whole service only when Windows has no internet either. A silent model is given up after 14, 24 or 45 seconds by its class, or 40 seconds after the service has accepted the question. Actions already carried out are told to the next model and are not repeated.
 
 ## Working in other programs
 
 `read_window` lists the controls of a window through UI Automation, `read_screen` recognises words in a picture. Steps use the real pointer and keyboard, so the user sees what happens. Three guards are in the core, below the model: a hook that pauses as soon as the user moves the mouse or types and stops everything after Esc twice, a list of programs that are never operated, and `needs_yes`, which asks again before a button that sends, pays, deletes or publishes, whatever was allowed before. The permission for a conversation lasts until NEXUS closes.
 
 ## Voice and text
+
+`speech_order` names who may read a text: the chosen service, the natural voices, the other connected services, and Windows at last. `run()` in `src/lib/voice.ts` goes down this list and stays with the voice that works. `detectLanguage()` decides the language from the part, the whole reply and the question, and a voice of Windows is used only for its own language.
+
+The natural voices belong to Edge and are offered to web pages there through the ordinary Web Speech interface. `natural.rs` starts Edge without a window, with an empty page and a profile of its own, and talks with that page over two anonymous pipes. Edge reports every word, so the text can be written along exactly. It ends after four minutes without use, and by itself when the pipes close.
 
 `segment()` in `src/lib/voice.ts` cuts a growing reply where a sentence, line or code block ends. The first part is one sentence, so the voice starts early, and the next part is requested while one plays. The bubble shows the text only up to the position of the voice.
 
@@ -104,3 +114,11 @@ Windows sends a global shortcut only to a running program. `NEXUS.exe --shortcut
 | Credential prefix | `NEXUS-CommandCenter/` |
 
 These are deliberately distinct so another application called NEXUS can be installed beside this one.
+
+## The small window
+
+One window serves for talking, dictating and marked text. It is shown without taking the keyboard, with a direct call to Windows, and must be hidden the same way. `capabilities/main.json` has to name every window, because a window that is missing there can neither be moved nor hear an event. A core test compares the list with the code, and `scripts/test-window.mjs` moves, resizes, shrinks and closes the window with the real mouse.
+
+## Files in the preview
+
+`preview.rs` answers for files the user has attached, either waiting in the message field or stored with a message. Pages are drawn by Windows when they come into view. Words in pages and pictures come from the text recognition of Windows and lie invisibly over the picture, which makes scans searchable and markable. If the file is gone, the text that was read from it is shown.

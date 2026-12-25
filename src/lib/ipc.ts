@@ -44,7 +44,7 @@ export async function speechAudio(text: string, engine: string): Promise<ArrayBu
 export function on<T>(event: string, handler: (payload: T) => void): () => void {
   let off: UnlistenFn | null = null
   let gone = false
-  void listen<T>(event, (e) => handler(e.payload)).then((f) => (gone ? f() : (off = f))).catch((e) => console.error(`NEXUS cannot hear “${event}” in this window`, e))
+  void listen<T>(event, (e) => { if (!gone) handler(e.payload) }).then((f) => (gone ? f() : (off = f))).catch((e) => console.error(`NEXUS cannot hear “${event}” in this window`, e))
   return () => {
     gone = true
     off?.()

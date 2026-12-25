@@ -12,7 +12,7 @@ export type Modal =
   | { kind: 'info' } | { kind: 'battery' } | { kind: 'network' } | { kind: 'processes' } | { kind: 'disks' } | { kind: 'temperature' }
   | { kind: 'calendar' } | { kind: 'task' } | { kind: 'workspace'; tab: string } | { kind: 'updates' } | { kind: 'clearData' } | { kind: 'help' }
   | { kind: 'palette'; q?: string } | { kind: 'logs' } | { kind: 'event'; event: ActivityEvent } | { kind: 'conversations' } | { kind: 'compare' } | { kind: 'licenses' }
-  | { kind: 'briefing' } | { kind: 'focus' } | { kind: 'insights' } | { kind: 'cheatSheet' } | { kind: 'health' } | { kind: 'news' } | { kind: 'quickCommands' } | { kind: 'cards'; screen?: Screen } | { kind: 'status' } | { kind: 'picture'; src: string } | { kind: 'preview'; list: { source: { id: number } | { message: number; index: number }; name: string }[]; index: number; page?: number }
+  | { kind: 'briefing' } | { kind: 'focus' } | { kind: 'insights' } | { kind: 'cheatSheet' } | { kind: 'health' } | { kind: 'news' } | { kind: 'quickCommands' } | { kind: 'cards'; screen?: Screen } | { kind: 'status' } | { kind: 'meeting' } | { kind: 'picture'; src: string } | { kind: 'preview'; list: { source: { id: number } | { message: number; index: number }; name: string }[]; index: number; page?: number }
   | { kind: 'confirm'; title: string; body: string; action: string; danger?: boolean; run: () => void | Promise<void> }
   | { kind: 'prompt'; title: string; label: string; value: string; action: string; run: (v: string) => void | Promise<void> }
 export interface Toast { id: number; text: string; tone: 'info' | 'ok' | 'error'; action?: { label: string; run: () => void } }
@@ -381,7 +381,8 @@ function subscribe(set: (p: Partial<State>) => void, get: () => App) {
       const rail = to === 'rail/narrow'
       localStorage.setItem('nexus-rail', rail ? '1' : '0')
       set({ rail })
-    } else if (to === 'calendar') get().open({ kind: 'calendar' })
+    } else if (to.startsWith('arrange/')) window.dispatchEvent(new CustomEvent('nexus-arrange', { detail: to.slice(8) }))
+    else if (to === 'calendar') get().open({ kind: 'calendar' })
     else if (to.startsWith('settings/')) get().go('settings', to.slice(9))
     else if (to.startsWith('view/')) get().open(viewOf(to.slice(5)))
     else if (['dashboard', 'assistant', 'system', 'activity', 'settings'].includes(to)) get().go(to as Screen)

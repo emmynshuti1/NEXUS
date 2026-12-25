@@ -116,6 +116,8 @@ defs! {
     "open_web_app" web Act "Open a web application" "Opens a well-known web application, or a new empty document in one." ["app"] r#"{"app":{"type":"string","enum":["gmail","google_calendar","google_drive","new_google_doc","new_google_sheet","new_google_slides","outlook","onedrive","whatsapp","chatgpt","gemini","claude","github","notion","canva","google_photos","youtube","google_translate","google_meet","zoom"]}}"# "open gmail drive docs calendar outlook web app ouvrir";
     // NEXUS itself
     "talk_with_nexus" nexus Create "Start a spoken conversation" "Opens the small window in which NEXUS listens and answers aloud." [] "{}" "talk speak conversation voice listen parler";
+    "take_meeting_notes" nexus Act "Take meeting notes" "Writes down what is said in a call, meeting or lesson, from the microphone and the sound of the computer, and sums it up when it is stopped. Use stop to end it." ["what"] r#"{"what":{"type":"string","enum":["start","stop"]}}"# "meeting notes record transcribe call lesson teams zoom réunion notes";
+    "arrange_nexus" nexus Create "Arrange the window of NEXUS" "Moves the sidebar to the left, to the right or lets it lie freely, or puts all cards back in their place." ["what"] r#"{"what":{"type":"string","enum":["sidebar_left","sidebar_right","sidebar_free","reset"]}}"# "move sidebar left right cards layout arrange reset déplacer";
     "choose_model" nexus Create "Change the AI model" "Changes the model that answers, by a part of its name." ["name"] r#"{"name":{"type":"string"}}"# "model switch change use gemini claude gpt local modèle";
     "set_model_switching" nexus Create "Turn automatic model switching on or off" "Decides whether another model answers when the chosen one cannot." ["on"] r#"{"on":{"type":"boolean"}}"# "switch automatically model fails fallback another bascule";
     "set_sidebar" nexus Create "Change the sidebar" "Makes the sidebar of NEXUS wide or narrow." ["width"] r#"{"width":{"type":"string","enum":["wide","narrow"]}}"# "sidebar narrow wide hide show left barre latérale";
@@ -522,6 +524,17 @@ pub async fn run(app: &AppHandle, name: &str, a: &Value) -> Result<String> {
         "search_site" => { let u = SITES.iter().find(|x| x.0 == s("site")).ok_or_else(|| Error::invalid("Unknown site."))?.1; tools::open_url(app, &format!("{u}{}", encoded(&s("query"))))? }
         "open_web_app" => tools::open_url(app, APPS.iter().find(|x| x.0 == s("app")).ok_or_else(|| Error::invalid("Unknown application."))?.1)?,
         // NEXUS itself
+        "take_meeting_notes" => {
+            if s("what") == "stop" {
+                if !crate::meeting::active() { return Err(Error::invalid("NEXUS is not taking notes at the moment.")) }
+                crate::meeting::stop(app);
+                "The recording has ended. The notes are being written and will be saved under Notes in a moment.".into()
+            } else {
+                crate::meeting::start(app)?;
+                "NEXUS now writes down what is said. Remind the user to tell the others about it.".into()
+            }
+        }
+        "arrange_nexus" => { app.emit("navigate", format!("arrange/{}", s("what")))?; "Done.".into() }
         "talk_with_nexus" => { crate::open_talk(app); "The conversation window is open.".into() }
         "choose_model" => {
             let w = s("name").to_lowercase();

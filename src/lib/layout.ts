@@ -77,6 +77,14 @@ export function drop(l: Layout, screen: Screen, id: string, to: Drop): Layout {
 /** Rows without cards that are hidden or lie freely. */
 export const docked = (l: Layout, screen: Screen, off: (id: string) => boolean): string[][] => (l.rows?.[screen] ?? DEFAULT_ROWS[screen] ?? []).map((r) => r.filter((id) => !off(id) && !l.floats?.[id])).filter((r) => r.length)
 
+/** What a card needs to show its content without cutting words. */
+const NEED: Record<string, number> = { hero: 430, feed: 290, cpu: 165, memory: 165, storage: 165, battery: 165, timeline: 340, monitor: 420, quick: 330, recent: 290, reminders: 270, notes: 270, healthCard: 270, gauges: 700, live: 440, history: 400, info: 310, hardware: 300, logs: 400, quickS: 470, programs: 310, drives: 310 }
+/** Splits a row that holds more than fits side by side. What the user has arranged stays as it is. */
+export function wrap(rows: string[][], width: number, grow: number): string[][] {
+  if (!width) return rows
+  return rows.flatMap((r) => { const out: string[][] = [[]]; let used = 0; for (const id of r) { const n = (NEED[id] ?? 280) * grow + 14; if (used && used + n > width) { out.push([]); used = 0 } out.at(-1)!.push(id); used += n } return out })
+}
+
 /** Where a pointer over the docked cards would drop a card. */
 export interface Box { id: string; l: number; t: number; r: number; b: number }
 export function zone(boxes: Box[], id: string, x: number, y: number, column: boolean): Drop | null {

@@ -13,6 +13,7 @@ import { News } from './Guide'
 import { look, LogLines } from './feeds'
 import { Icon } from './Icon'
 import { Preview } from './Preview'
+import { MeetingDialog } from './Meeting'
 import { Markdown } from './Markdown'
 import { useModels } from './ModelPicker'
 import { CardsDialog, StatusDialog } from './Panels'
@@ -422,7 +423,7 @@ function Palette({ onClose, start }: { onClose: () => void; start?: string }) {
   const cmds = useMemo((): Cmd[] => {
     const m = (icon: string, label: string, x: Modal): Cmd => ({ icon, label: t(label), run: () => { onClose(); open(x) } })
     const g = (icon: string, label: string, s: Parameters<typeof go>[0], tab?: string): Cmd => ({ icon, label: t(label), run: () => go(s, tab) })
-    const all = Object.entries(COMMANDS).filter(([id]) => !['openApp', 'search', 'quickNote', 'quickTask', 'briefingAnywhere', 'focusAnywhere', 'systemAnywhere', 'askScreen', 'askClipboard', 'talkAnywhere'].includes(id)).map(([id, c]): Cmd => ({ icon: c.icon, label: t(c.label), hint: keys[id], run: () => { onClose(); setTimeout(c.run, 0) } }))
+    const all = Object.entries(COMMANDS).filter(([id]) => !['openApp', 'search', 'quickNote', 'quickTask', 'briefingAnywhere', 'focusAnywhere', 'systemAnywhere', 'askScreen', 'askClipboard', 'talkAnywhere', 'dictateAnywhere', 'writeTools'].includes(id)).map(([id, c]): Cmd => ({ icon: c.icon, label: t(c.label), hint: keys[id], run: () => { onClose(); setTimeout(c.run, 0) } }))
     return [...all, m('trash', 'Clear Data', { kind: 'clearData' }), m('grid', 'Choose quick commands', { kind: 'quickCommands' }), g('sliders', 'General settings', 'settings', 'general'), g('info', 'About NEXUS', 'settings', 'about')]
   }, [go, open, onClose, keys])
   useEffect(() => {
@@ -485,6 +486,7 @@ function One({ m, onClose }: { m: Modal; onClose: () => void }) {
     case 'cheatSheet': return <CheatSheet onClose={onClose} />
     case 'health': return <HealthView onClose={onClose} />
     case 'news': return <News onClose={onClose} />
+    case 'meeting': return <MeetingDialog onClose={onClose} />
     case 'preview': return <Preview list={m.list} index={m.index} page={m.page} onClose={onClose} />
     case 'picture': return <PictureDialog src={m.src} onClose={onClose} />
     case 'cards': return <CardsDialog screen={m.screen} onClose={onClose} />

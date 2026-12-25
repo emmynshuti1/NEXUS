@@ -2,11 +2,11 @@
 // answering, speaking and closing. A page alone cannot show whether a window can be moved or closed.
 // node scripts/test-window.mjs <NEXUS.exe> [--no-mouse]
 // The mouse is touched only when nobody has used the computer for 15 seconds. The microphone is never opened.
-import { execFileSync, spawn } from 'node:child_process'
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync } from 'node:fs'
+import { execFileSync, spawn, spawnSync } from 'node:child_process'
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { createServer } from 'node:http'
 import { tmpdir } from 'node:os'
-import { join } from 'node:path'
+import { join, resolve } from 'node:path'
 import { chromium } from 'playwright-core'
 
 const exe = process.argv[2], dir = mkdtempSync(join(tmpdir(), 'nexus-window-')), out = 'tests/visual/out'
@@ -34,13 +34,39 @@ const server = createServer((req, res) => {
 })
 await new Promise((ok) => server.listen(0, '127.0.0.1', ok))
 
+// ---------- files for the preview: a real PDF of two pages, a table, a picture, a sound and a Word document
+const docs = join(dir, 'files'); mkdirSync(docs)
+const F = (n) => join(docs, n), edge = ['C:/Program Files (x86)', 'C:/Program Files'].map((d) => `${d}/Microsoft/Edge/Application/msedge.exe`).find(existsSync)
+writeFileSync(F('page.html'), '<body style="font:28px Arial"><h1>Quarterly report</h1><p>Revenue was $12,400 on 14 March 2026.</p><div style="break-before:page"></div><h1>Second page</h1><p>Kigali grows fast.</p>')
+if (edge) { spawnSync(edge, ['--headless=new', '--disable-gpu', `--user-data-dir=${join(dir, 'print')}`, '--no-pdf-header-footer', `--print-to-pdf=${F('report.pdf')}`, `file:///${F('page.html').replace(/\\/g, '/')}`], { timeout: 60_000 }) }
+writeFileSync(F('sales.csv'), 'City;Sales\n' + Array.from({ length: 3000 }, (_, i) => `${['Kigali', 'Huye'][i % 2]};${(i * 37) % 1000}`).join('\n'))
+writeFileSync(F('dot.png'), Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAAFklEQVR4nGP8z8DAwMDAxMDAwMDAAAANHQEDasKb6QAAAABJRU5ErkJggg==', 'base64'))
+{ const n = 16000, b = Buffer.alloc(44 + n * 2); b.write('RIFF', 0); b.writeUInt32LE(36 + n * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(16000, 24); b.writeUInt32LE(32000, 28); b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(n * 2, 40); writeFileSync(F('tone.wav'), b) }
+execFileSync('python', ['-c', `import zipfile,sys
+z=zipfile.ZipFile(sys.argv[1],'w')
+z.writestr('word/document.xml','<w:document xmlns:w="x"><w:body><w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t>Our plan</w:t></w:r></w:p><w:p><w:r><w:t>We </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t>must</w:t></w:r><w:r><w:t> go.</w:t></w:r></w:p></w:body></w:document>')
+z.close()`, F('plan.docx')])
+
 const env = { ...process.env, NEXUS_DATA_DIR: dir, NEXUS_TEST_PORT: '9444', NEXUS_TEST_SILENT: '1' }
-const app = spawn(exe, [], { env, stdio: 'ignore' })
-let browser, page
-for (let i = 0; i < 80 && !page; i++) { await sleep(700); try { browser = await chromium.connectOverCDP('http://127.0.0.1:9444'); page = browser.contexts()[0].pages()[0] } catch { /* not yet */ } }
-if (!page) throw new Error('NEXUS did not start')
-await page.waitForFunction(() => document.querySelector('.app main') || document.querySelector('.guide'), null, { timeout: 60_000 })
 const invoke = (p, c, a) => p.evaluate(([c, a]) => window.__TAURI_INTERNALS__.invoke(c, a), [c, a])
+let app, browser, page
+async function start() {
+  app = spawn(exe, [], { env, stdio: 'ignore' }); page = null
+  for (let i = 0; i < 80 && !page; i++) { await sleep(700); try { browser = await chromium.connectOverCDP('http://127.0.0.1:9444'); page = browser.contexts()[0].pages()[0] } catch { /* not yet */ } }
+  if (!page) throw new Error('NEXUS did not start')
+  await page.waitForFunction(() => document.querySelector('.app main') || document.querySelector('.guide'), null, { timeout: 60_000 })
+}
+await start(); await invoke(page, 'window_action', { action: 'quit' }).catch(() => {}); await sleep(3000)
+// Files are normally chosen in a dialog of Windows. Here they are written where the dialog would put them.
+const names = ['report.pdf', 'sales.csv', 'dot.png', 'tone.wav', 'plan.docx'].filter((n) => existsSync(F(n)))
+execFileSync('python', ['-c', `import sqlite3,sys,json,base64
+c=sqlite3.connect(sys.argv[1]);c.execute("insert into conversations(id,title,created_at,updated_at) values(900,'Files',1,9999999999999)")
+a=[{"name":n,"kind":"document","size":100,"text":"[Page 1]\\nQuarterly report. Revenue was $12,400 on 14 March 2026.\\n\\n[Page 2]\\nSecond page. Kigali grows fast.","image":None,"path":sys.argv[2]+"\\\\"+n,"truncated":False} for n in json.loads(sys.argv[3])]
+for x in a:
+  if x["name"]=="dot.png": x["image"]={"mime":"image/png","data":base64.b64encode(open(x["path"],"rb").read()).decode()};x["text"]=None
+c.execute("insert into messages(conversation_id,role,content,attachments,created_at) values(900,'user','Look at these',?,2)",(json.dumps(a),))
+c.execute("insert into messages(conversation_id,role,content,created_at) values(900,'assistant','Kigali grows fast [report.pdf, p. 2].',3)");c.commit()`, join(dir, 'nexus.db'), docs, JSON.stringify(names)])
+await start()
 let pass = 0; const bad = []
 const check = (name, ok, extra = '') => { if (ok) pass++; else bad.push(name); console.log(`${ok ? '  ok ' : 'FAIL '} ${name}${ok && extra === '' ? '' : `  ${typeof extra === 'string' ? extra : JSON.stringify(extra)}`}`) }
 
@@ -113,6 +139,41 @@ await small.press('.talk-win input', 'Escape'); await sleep(1200)
 check('Escape ends the conversation and the window leaves', !(await until(() => win() === null ? false : win(), 1)) || !win(), win())
 check('it can be opened a third time', await open()); await until(() => small.evaluate(() => !!document.querySelector('.talk-win')))
 await small.click('.talk-win [aria-label="Close"]'); await until(() => !win()); check('and closed', !win())
+
+// ---------- real files in the preview
+{
+  await page.evaluate(() => window.__TAURI_INTERNALS__.invoke('window_action', { action: 'main/900' })); await page.waitForSelector('.me .file-look', { timeout: 10_000 })
+  const dlg = page.locator('dialog.looking'), look = async (n) => { await page.locator('.me .file-look').nth(names.indexOf(n)).click(); await dlg.waitFor() }, shut = async () => { await dlg.locator('[aria-label="Close"]').click(); await dlg.waitFor({ state: 'detached' }) }
+  const painted = (sel) => until(() => page.evaluate((sel) => [...document.querySelectorAll(sel)].some((i) => i.complete && i.naturalWidth > 0), sel), 15_000)
+  if (names.includes('report.pdf')) {
+    await page.locator('.cite').click(); await dlg.waitFor(); check('a mark in an answer opens the PDF at page 2', await until(async () => (await page.locator('.pv-num input').inputValue().catch(() => '')) === '2', 12_000)); check('its pages are drawn', await painted('.pv-sheet img')); await sleep(1500); await page.screenshot({ path: `${out}/talk-pdf.png` })
+    const words = await until(() => page.evaluate(() => document.querySelector('.pv-words')?.innerText), 12_000); if (words) check('the words on the page can be marked', /Kigali|report/i.test(words), words.slice(0, 80)); else console.log('     text recognition is not installed on this machine')
+    await shut()
+  }
+  await look('sales.csv'); await until(() => page.locator('.pv-tr').count()); check('a table shows its rows and sums', (await page.locator('.pv-tr').count()) > 10); await page.locator('.pv-tr.head button').nth(1).click(); await sleep(200); check('and its sum', /1[.,  ]?498[.,  ]?500/.test(await page.locator('.pv-data footer').innerText()), await page.locator('.pv-data footer').innerText()); await shut()
+  await look('dot.png'); check('a picture is shown', await painted('.pv-sheet img')); await shut()
+  await look('tone.wav'); check('a recording can be played', await until(() => page.evaluate(() => document.querySelector('.pv-media audio')?.duration > 0.9), 8000)); await shut()
+  await look('plan.docx'); check('a Word document keeps its form', await until(() => page.evaluate(() => document.querySelector('.pv-paper h3')?.innerText === 'Our plan' && document.querySelector('.pv-paper b')?.innerText === 'must'), 8000)); await shut()
+}
+
+// ---------- dictating into another program and correcting marked text there, with the real shortcuts
+if (mouse && process.env.CI) {
+  const csc = 'C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe', prog = join(dir, 'NxTestWindow.exe'), state = join(dir, 'state.txt')
+  execFileSync(csc, ['/nologo', '/target:winexe', `/out:${prog}`, '/r:System.Windows.Forms.dll', '/r:System.Drawing.dll', resolve('scripts/test-window.cs')], { stdio: 'inherit' })
+  await invoke(page, 'settings_set', { patch: { sttEngine: id } }); await invoke(page, 'window_action', { action: 'minimize' })
+  const w = spawn(prog, [state], { stdio: 'ignore' }); await until(() => existsSync(state)); await sleep(1500)
+  const box = () => ps('windows', w.pid).split(/\r?\n/).filter((l) => l.endsWith('Window for tests')).map((l) => l.split(' ').map(Number))[0], now = () => Object.fromEntries(readFileSync(state, 'utf8').split('\n').map((l) => l.split(/=(.*)/s).slice(0, 2)))
+  const b = box(), scale = (b[2] - b[0]) / 536, click = (y) => ps('click', Math.round(b[0] + 300 * scale), Math.round(b[1] + (y + 45) * scale))
+  click(105); await sleep(300); ps('keys', 17, 18, 77)
+  check('Ctrl+Alt+M: spoken words arrive in the other program', await until(() => now().city.startsWith('Parle FRENCH avec moi'), 25_000), now()); await small.screenshot({ path: `${out}/talk-dictate.png` })
+  check('without taking its keyboard', !!(await until(() => small.evaluate(() => !document.hasFocus()))))
+  ps('keys', 17, 18, 77); await until(() => !win(), 9000); await sleep(500)
+  click(105); await sleep(200); ps('keys', 17, 65); await sleep(300); ps('keys', 17, 18, 87)
+  check('Ctrl+Alt+W: the marked text is read', await until(() => small.evaluate(() => /Parle FRENCH/.test(document.querySelector('.talk-write blockquote')?.innerText ?? '')), 12_000)); await small.locator('.talk-wishes button').first().click(); await small.waitForSelector('.talk-out', { timeout: 12_000 }); await small.screenshot({ path: `${out}/talk-write.png` }); await small.locator('.talk-do button').first().click()
+  check('and replaced by the better one', await until(() => now().city === ANSWERS.FRENCH, 9000), now())
+  click(150); await sleep(300); ps('keys', 17, 18, 77); await sleep(9000); check('a password field is never written into', now().secret === '', now()); await small.click('.talk-win [aria-label="Close"]').catch(() => {})
+  try { process.kill(w.pid) } catch { /* it has closed */ }
+}
 await invoke(page, 'window_action', { action: 'quit' }).catch(() => {}); await sleep(2500)
 if (bad.length && existsSync(join(dir, 'nexus.log'))) console.log(readFileSync(join(dir, 'nexus.log'), 'utf8').slice(-2500))
 try { app.kill() } catch { /* it has ended */ }

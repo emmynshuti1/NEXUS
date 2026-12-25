@@ -3,7 +3,11 @@ import { autoZoom } from '../../src/App'
 import { bytes, clock, dayLabel, duration, modelLabel, rate, setHour12, size, temp, tokens } from '../../src/lib/format'
 import { bubbleFrame, panelFrame } from '../../src/lib/frames'
 import { shortcutFrom, sameShortcut } from '../../src/lib/shortcuts'
-import { detector, guessLanguage, resample, segment, speakable, wake, wordEnd } from '../../src/lib/voice'
+import { cited } from '../../src/components/Markdown'
+import { tasksIn } from '../../src/components/Meeting'
+import { facts, numberIn, sortRows, statsOf } from '../../src/lib/facts'
+import { docked, drop, fitSpot, parse, wrap, zone, DEFAULT_ROWS } from '../../src/lib/layout'
+import { detectLanguage, detector, guessLanguage, resample, segment, speakable, wake, windowsVoice, wordEnd } from '../../src/lib/voice'
 import { CARDS, resolve } from '../../src/lib/cards'
 import { measure } from '../../src/lib/fit'
 import { statusOf } from '../../src/lib/status'
@@ -208,4 +212,61 @@ describe('chat events', () => {
     expect(l[1].status).toBe('ok')
     expect(applyChat(l, { type: 'truncate', conversationId: 1, from: 2 })).toHaveLength(1)
   })
+})
+
+describe('the right voice', () => {
+  const win = [['Mark', 'en-US'], ['Zira', 'en-US'], ['Hortense', 'fr-FR']].map(([n, lang]) => ({ voiceURI: n, lang }))
+  it('never lets an English voice read French', () => {
+    expect(windowsVoice(win, 'fr', 'Mark')?.voiceURI).toBe('Hortense')
+    expect(windowsVoice(win, 'en', 'Zira')?.voiceURI).toBe('Zira')
+    expect(windowsVoice(win, 'es', 'Mark')).toBeUndefined()
+  })
+  it.each([
+    ["Bonjour Emmy ! C'est noté, je peux tout à fait parler français avec vous à partir de maintenant.", 'fr'], ['Bonjour !', 'fr'], ['Hola, ¿cómo estás? Puedo ayudarte con eso.', 'es'], ['Guten Morgen! Ich kann dir heute gern helfen.', 'de'], ['Habari yako rafiki, naweza kusaidia leo?', 'sw'],
+    ['Muraho! Nshobora kugufasha uyu munsi, amakuru yawe?', 'rw'], ['Olá! Eu posso ajudar você com isso hoje.', 'pt'], ['Ciao! Come stai oggi? Posso aiutare.', 'it'], ['Привет, как дела?', 'ru'], ['Привіт, як твої справи сьогодні?', 'uk'], ['مرحبا كيف حالك', 'ar'], ['你好，很高兴见到你', 'zh'], ['Merhaba! Bugün nasıl yardımcı olabilirim?', 'tr'], ['Sure! Here is what I can do for you.', 'en'],
+  ])('knows the language of %s', (text, lang) => expect(detectLanguage(text, 'en').lang).toBe(lang))
+  it('leans on the question when a text says too little', () => { expect(detectLanguage('OK 42', 'fr')).toEqual({ lang: 'fr', sure: false }); expect(detectLanguage('The cat is in the house and it is asleep', 'fr').lang).toBe('en') })
+})
+describe('moving cards', () => {
+  const rows = (l: ReturnType<typeof drop>) => (l.rows?.dashboard ?? DEFAULT_ROWS.dashboard!).map((r) => r.join(' '))
+  it('swaps, inserts and makes rows', () => {
+    expect(rows(drop({}, 'dashboard', 'feed', { kind: 'swap', with: 'quick' }))).toEqual(['hero quick', 'cpu memory storage battery timeline', 'monitor feed recent', 'reminders notes healthCard'])
+    expect(rows(drop({}, 'dashboard', 'cpu', { kind: 'beside', of: 'feed', after: true }))[0]).toBe('hero feed cpu')
+    expect(rows(drop({}, 'dashboard', 'hero', { kind: 'row', of: 'monitor', after: false }))).toEqual(['feed', 'cpu memory storage battery timeline', 'hero', 'monitor quick recent', 'reminders notes healthCard'])
+    expect(rows(drop({}, 'dashboard', 'quick', { kind: 'row', of: 'recent', after: true }))[3]).toBe('quick')
+    expect(drop({}, 'assistant', 'core', { kind: 'beside', of: 'stats', after: true }).rows?.assistant).toEqual([['stats'], ['core'], ['actionsA'], ['saved']])
+  })
+  it('never loses a card, whatever is done', () => {
+    const all = DEFAULT_ROWS.dashboard!.flat(), n = all.length
+    let l: ReturnType<typeof drop> = {}, seed = 7
+    const next = (m: number) => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed % m }
+    for (let i = 0; i < 3000; i++) {
+      const id = all[next(n)], of = all[next(n)], after = next(2) === 1
+      l = drop(l, 'dashboard', id, next(9) === 0 ? { kind: 'free', spot: { x: 0.1, y: 0.1, w: 0.3, h: 0.3 } } : next(9) === 0 ? { kind: 'home' } : ([{ kind: 'swap', with: of }, { kind: 'beside', of, after }, { kind: 'row', of, after }] as const)[next(3)])
+      expect(l.rows!.dashboard!.flat().sort()).toEqual([...all].sort())
+      expect(l.rows!.dashboard!.every((r) => r.length)).toBe(true)
+    }
+    expect(parse(JSON.parse(JSON.stringify(l)))).toEqual(l)
+  })
+  it('puts a free card back where it was', () => { const l = drop({}, 'dashboard', 'quick', { kind: 'free', spot: { x: 0, y: 0, w: 0.3, h: 0.3 } }); expect(docked(l, 'dashboard', () => false)[2]).toEqual(['monitor', 'recent']); expect(docked(drop(l, 'dashboard', 'quick', { kind: 'home' }), 'dashboard', () => false)[2]).toEqual(['monitor', 'quick', 'recent']) })
+  it('repairs what is stored', () => {
+    expect(parse(null)).toEqual({}); expect(parse('x')).toEqual({}); expect(parse({ rows: { dashboard: 5 }, floats: { nobody: {}, cpu: { x: 9, y: -1, w: 'a', h: 0.5 } } })).toEqual({ floats: { cpu: { x: 1, y: 0, w: 0.3, h: 0.5 } } })
+    expect(parse({ rows: { system: [['logs', 'logs', 'x'], [], ['gauges']] } }).rows!.system!.flat().sort()).toEqual(DEFAULT_ROWS.system!.flat().sort())
+    expect(parse({ bar: { w: 9999, right: 'yes' } })).toEqual({ bar: { w: 460 } })
+  })
+  it('gives a crowded row a second line', () => { expect(wrap([['timeline', 'storage', 'battery', 'quick', 'recent'], ['hero']], 1400, 1)).toEqual([['timeline', 'storage', 'battery', 'quick', 'recent'], ['hero']]); expect(wrap([['timeline', 'storage', 'battery', 'quick', 'recent']], 1100, 1)).toEqual([['timeline', 'storage', 'battery', 'quick'], ['recent']]); expect(wrap([['hero', 'feed']], 300, 1)).toEqual([['hero'], ['feed']]) })
+  it('knows where a card would go', () => {
+    const b = [{ id: 'a', l: 0, t: 0, r: 400, b: 200 }, { id: 'b', l: 412, t: 0, r: 800, b: 200 }]
+    expect(zone(b, 'x', 200, 100, false)).toEqual({ kind: 'swap', with: 'a' }); expect(zone(b, 'x', 5, 100, false)).toEqual({ kind: 'beside', of: 'a', after: false }); expect(zone(b, 'x', 600, 195, false)).toEqual({ kind: 'row', of: 'b', after: true })
+    expect(zone(b, 'x', 100, 60, false)).toBeNull(); expect(zone(b, 'a', 200, 100, false)).toBeNull(); expect(zone(b, 'x', 5, 100, true)).toBeNull()
+    expect(fitSpot({ x: 900, y: -50, w: 100, h: 300 }, 1000, 500)).toEqual({ x: 0.79, y: 0, w: 0.21, h: 0.6 })
+  })
+})
+describe('looking into files', () => {
+  it('reads numbers in both ways of writing', () => { expect(['1,234.50', '1.234,50', '€ 12', '3,5', '1,000', '12%', '2026-01-02', 'abc', '-7', ''].map(numberIn)).toEqual([1234.5, 1234.5, 12, 3.5, 1000, 12, null, null, -7, null]) })
+  it('sorts numbers as numbers and leaves gaps at the end', () => { const r = [['b', '10'], ['a', '9'], ['c', ''], ['d', '100']]; expect(sortRows(r, 1, false).map((x) => x[0]).join('')).toBe('abdc'); expect(sortRows(r, 1, true).map((x) => x[0]).join('')).toBe('dbac') })
+  it('sums only columns of numbers', () => { expect(statsOf(['1', '2', '', '3'])).toMatchObject({ numbers: 3, sum: 6, min: 1, max: 3 }); expect(statsOf(['a', 'b', 'a', '4'])).toMatchObject({ numbers: 0, different: 3 }) })
+  it('finds what matters in a text', () => { const f = facts('Pay RWF 250,000 to anna@example.org by 14 March 2026 or 3 mai 2026. Call +250 788 123 456. See https://a.example/x.'); const of = (k: string) => f.list.find((x) => x.kind === k)?.items; expect([of('money'), of('mail'), of('date'), of('phone'), of('link')]).toEqual([['RWF 250,000'], ['anna@example.org'], ['14 March 2026', '3 mai 2026'], ['+250 788 123 456'], ['https://a.example/x']]) })
+  it('turns a mark into a way to the page', () => { expect(cited('It grew [my report.pdf, p. 12].')).toContain('(#file/12/my%20report.pdf)'); expect(cited('[a.pdf](x) and [note]')).toBe('[a.pdf](x) and [note]') })
+  it('finds the tasks in meeting notes', () => { expect(tasksIn('# A\n- [ ] **Ann**: send it\n- [x] done\n* [ ] Bob: call')).toEqual(['Ann: send it', 'Bob: call']) })
 })

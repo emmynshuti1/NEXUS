@@ -17,7 +17,10 @@ Conversations, tasks, reminders, notes, workflows, settings, activity and perfor
 | When a conversation uses an online provider **you added** | That provider | The conversation, attached files, results of actions, your remembered facts, instructions and name |
 | When the chosen online model cannot answer and another one steps in | Another service **you added**, or none if a local model helps | The same as above |
 | When speech recognition uses an online provider | That provider | The recording. For an audio or video file you attach, its sound |
-| When an online voice reads something aloud | That provider | The text |
+| When a natural online voice reads something aloud, which is the normal setting for reading aloud | Microsoft, through the Edge browser on your computer | The text that is read, also in conversations with a local model |
+| When the voice of a provider you chose reads something aloud | That provider | The text |
+| When you dictate or work on marked text in another program | The engine for speech and the model you use | Your words, or the marked text |
+| When you take meeting notes | The engine for speech and the model you use | The sound in short parts, and the words for the summary |
 | When the weather, sunrise or air quality is shown, if you named a town | `open-meteo.com` | The name and position of the town |
 | When you or the assistant convert money | `open.er-api.com` | The code of the currency |
 | When public holidays are looked up | `date.nager.at` | The country |
@@ -38,15 +41,23 @@ Export everything as JSON, back up and restore, delete any category permanently,
 
 ## Voice
 
-*Automatic* chooses an online voice only while your active model is online as well. With a local model, recordings and texts stay on this computer unless you choose an online engine yourself. NEXUS asks Google and OpenAI not to store speech requests. With a free Gemini key, Google's terms still allow it to use the content to improve its products.
+**Reading aloud** uses the natural online voices of Microsoft whenever there is an internet connection, also when the model runs on your computer. To keep these texts on your computer, choose *Windows (offline)* under *Settings, Voice*, or turn on local-only mode. NEXUS uses an invisible window of Microsoft Edge with a folder of its own for this, so your browser, its history and your account are not involved.
+
+**Listening** stays on this computer while your model is a local one, unless you choose an online engine yourself. NEXUS asks Google and OpenAI not to store speech requests. With a free Gemini key, Google's terms still allow it to use the content to improve its products.
 
 With on-device recognition, a recording exists as a temporary file only while it is transcribed and is then deleted.
+
+## Files and meetings
+
+The preview draws files on this computer. A file or a part of it reaches a model only when you send a message with it or ask about it. NEXUS remembers where an attached file lies, so that the preview can show it later.
+
+Meeting notes are taken only after you start them, and every screen of NEXUS shows it meanwhile. The sound is kept in memory until its words are written down, and is never saved. Tell the other people that you take notes with a machine. In many countries the law asks for it.
 
 ## Other programs
 
 NEXUS reads a window, the marked text or the screen only when a model asks for it and you allow it, for one step or for the conversation. The result goes to the active model like any other answer, so with an online model it leaves your computer. NEXUS says so when it asks. Recognising words on the screen and in pictures happens on this computer, through Windows.
 
-While NEXUS works in another program or its small window for speaking is open, it notices that you move the mouse or press a key, so that you can take over, and whether Esc was pressed twice. It keeps only the time of that, never which keys. It does not read or type passwords, and does not operate command windows, the registry, password managers or itself.
+While NEXUS works in another program or its small window is open, it notices that you move the mouse or press a key, so that you can take over, and whether Esc was pressed twice. It keeps only the time of that, never which keys. It does not read or type passwords, and does not operate command windows, the registry, password managers or itself.
 
 ## Your name and picture
 

@@ -15,11 +15,13 @@ mod error;
 mod extra;
 mod formats;
 mod hardware;
+mod helper;
 mod hotkeys;
 mod knowledge;
 mod local;
 mod logging;
 mod media;
+mod meeting;
 mod monitor;
 mod more;
 mod natural;
@@ -170,7 +172,7 @@ fn toggle_quick(app: &AppHandle) {
 }
 
 /// Carries out a shortcut that was pressed in another application, once the right window is there.
-fn outside(app: &AppHandle, id: &str) {
+fn outside(app: &AppHandle, id: &'static str) {
     match id {
         "openApp" => show_main(app),
         "quickAssistant" => toggle_quick(app),
@@ -180,6 +182,16 @@ fn outside(app: &AppHandle, id: &str) {
             Some(w) if w.is_focused().unwrap_or(false) => { let _ = app.emit_to("main", "run-command", id); }
             _ => open_talk(app),
         },
+        "dictateAnywhere" => open_small(app, id),
+        // The marked text is read before the small window appears, while the other program still has the keyboard.
+        "writeTools" => {
+            let app = app.clone();
+            std::thread::spawn(move || {
+                helper::remember();
+                let to = app.clone();
+                let _ = app.run_on_main_thread(move || open_small(&to, "writeTools"));
+            });
+        }
         "askScreen" | "askClipboard" => {
             match app.get_webview_window("quick") {
                 Some(w) => {
@@ -212,6 +224,10 @@ async fn desktop_shortcut(id: String) -> R<()> {
 
 /// The small window for speaking, above whatever program is open. It does not take the keyboard away from that program.
 pub fn open_talk(app: &AppHandle) {
+    open_small(app, "conversationMode");
+}
+/// The same window helps with dictating and with marked text. `id` says what it is opened for.
+fn open_small(app: &AppHandle, id: &'static str) {
     keep_front();
     // Two windows must not listen at the same time.
     let _ = app.emit_to("main", "talk-elsewhere", ());
@@ -222,10 +238,10 @@ pub fn open_talk(app: &AppHandle) {
         }
         show_quietly(&w);
         update_visibility(app);
-        let _ = app.emit_to("talk", "run-command", "conversationMode");
+        let _ = app.emit_to("talk", "run-command", id);
         return;
     }
-    later(app, "talk", "conversationMode");
+    later(app, "talk", id);
     let app = app.clone();
     // Windows must be created off the event-loop callback, otherwise WebView2 deadlocks.
     tauri::async_runtime::spawn(async move {
@@ -474,7 +490,12 @@ fn ready(app: AppHandle, window: WebviewWindow) {
         let st = app.state::<AppState>();
         st.quick_only.store(true, Ordering::Relaxed);
         let talk = st.pending.lock().unwrap_or_else(|p| p.into_inner()).contains_key("talk");
-        if talk { open_talk(&app) } else { toggle_quick(&app) }
+        if talk {
+            let id = st.pending.lock().unwrap_or_else(|p| p.into_inner()).get("talk").cloned().unwrap_or_default();
+            outside(&app, hotkeys::GLOBAL.iter().find(|g| **g == id).copied().unwrap_or("conversationMode"));
+        } else {
+            toggle_quick(&app)
+        }
     }
     if window.label() == "talk" {
         show_quietly(&window);
@@ -684,6 +705,42 @@ async fn attachments_pick(app: AppHandle) -> R<Vec<Value>> {
 fn attachment_drop(s: State<Stash>, id: u64) {
     s.0.lock().unwrap_or_else(|p| p.into_inner()).remove(&id);
 }
+// help in other programs
+#[tauri::command]
+fn helper_marked() -> helper::Marked {
+    helper::marked()
+}
+#[tauri::command]
+async fn helper_work(app: AppHandle, wish: String, text: String) -> R<String> {
+    helper::work(&app, &wish, &text).await
+}
+/// Puts the finished text in place of the marked one, or at the cursor.
+#[tauri::command]
+async fn helper_put(text: String, window: isize) -> R<String> {
+    if text.trim().is_empty() || text.len() > 200_000 {
+        return Err(Error::invalid("There is nothing to insert."));
+    }
+    tauri::async_runtime::spawn_blocking(move || control::put(&text, window)).await?
+}
+#[tauri::command]
+async fn dictated(app: AppHandle, text: String) -> R<String> {
+    helper::dictated(&app, &text).await
+}
+#[tauri::command]
+fn meeting_state() -> meeting::State {
+    meeting::state()
+}
+#[tauri::command]
+fn meeting_do(app: AppHandle, what: String) -> R<()> {
+    match what.as_str() {
+        "start" => meeting::start(&app)?,
+        "stop" => meeting::stop(&app),
+        "discard" => meeting::discard(&app),
+        _ => return Err(Error::invalid("Unknown window action.")),
+    }
+    Ok(())
+}
+
 // preview
 async fn attached<T: Send + 'static>(app: AppHandle, source: preview::Source, f: impl FnOnce(conversations::Attachment) -> R<T> + Send + 'static) -> R<T> {
     let a = source.load(&app.state::<AppState>(), |id| app.state::<Stash>().0.lock().unwrap_or_else(|p| p.into_inner()).get(&id).cloned())?;
@@ -1377,7 +1434,7 @@ fn build(app: &mut tauri::App) -> Result<()> {
     updates::tidy(&st);
     if let Some(id) = asked_for(std::env::args()) {
         if !matches!(id, "openApp" | "quickAssistant") {
-            let window = match id { "askScreen" | "askClipboard" => "quick", "conversationMode" => "talk", _ => "main" };
+            let window = match id { "askScreen" | "askClipboard" => "quick", "conversationMode" | "dictateAnywhere" | "writeTools" => "talk", _ => "main" };
             st.pending.lock().unwrap_or_else(|p| p.into_inner()).insert(window.into(), id.into());
         }
     }
@@ -1386,7 +1443,7 @@ fn build(app: &mut tauri::App) -> Result<()> {
 
     // Started for the small window or for the tray, the hidden main window must not ask for the keyboard.
     let quiet = std::env::args().any(|a| a == "--quick" || a == "--minimized");
-    if std::env::args().any(|a| a == "--do=conversationMode") {
+    if std::env::args().any(|a| matches!(a.as_str(), "--do=conversationMode" | "--do=dictateAnywhere" | "--do=writeTools")) {
         keep_front();
     }
     let w = WebviewWindowBuilder::new(app, "main", WebviewUrl::default())
@@ -1490,7 +1547,7 @@ fn background(app: AppHandle) {
             // Started for one question by the quick assistant and no longer looked at: do not keep the memory.
             let idle = st.quick_only.load(Ordering::Relaxed) && !st.cfg().close_to_tray && !st.visible.load(Ordering::Relaxed);
             unseen = if idle { unseen + 1 } else { 0 };
-            if unseen >= 10 && st.jobs.lock().unwrap_or_else(|p| p.into_inner()).is_empty() {
+            if unseen >= 10 && !meeting::active() && st.jobs.lock().unwrap_or_else(|p| p.into_inner()).is_empty() {
                 app.exit(0);
             }
             tokio::time::sleep(std::time::Duration::from_secs(60)).await;
@@ -1568,7 +1625,7 @@ pub fn run() {
             workflow_run, apps_list, folders_list, folder_add, folder_remove, index, knowledge_search, document_open, model_dir_add, voice_status,
             voice_install, voice_transcribe, data_backup, data_restore, data_export, data_clear, updates_check, update_install, link_open, calendar_open,
             update_prepare, update_ready, speech_options, speech_order, speech_say, natural_voices, natural_say, natural_hush, avatar_get, avatar_choose, avatar_set, message_star, starred_list, insights,
-            briefing, weather, health, recycle_bin_empty, windows_settings, focus_start, focus_end, screen_attach, clipboard_text, preview_open, preview_bytes, preview_entry, preview_page, preview_words, preview_outside, preview_cut
+            briefing, weather, health, recycle_bin_empty, windows_settings, focus_start, focus_end, screen_attach, clipboard_text, helper_marked, helper_work, helper_put, dictated, meeting_state, meeting_do, preview_open, preview_bytes, preview_entry, preview_page, preview_words, preview_outside, preview_cut
         ])
         .build(tauri::generate_context!());
     match r {

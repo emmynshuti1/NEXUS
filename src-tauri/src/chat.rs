@@ -790,7 +790,11 @@ pub async fn ask_once(app: &AppHandle, prompt: &str, cancel: &CancellationToken)
     let mut now = switch::choice(&st, &p, &m);
     let mut walk = Walk::new(now.clone(), false);
     loop {
-        match providers::HURRY.scope(auto && !now.local, ask_with(app, &now.provider, &now.model, prompt, 2048, cancel)).await {
+        let hurry = auto && !now.local;
+        let ask = providers::HURRY.scope(hurry, ask_with(app, &now.provider, &now.model, prompt, 4096, cancel));
+        // The whole answer is awaited here, so it gets more time than a first word.
+        let r = if hurry { tokio::time::timeout(switch::patience(&now.model) + THINKING, ask).await.unwrap_or_else(|_| Err(Error::provider("timeout", "The service took too long to respond."))) } else { ask.await };
+        match r {
             Ok(r) => return Ok(r.0),
             Err(e) if !auto || !switch::worth_it(e.code()) => return Err(e),
             Err(e) => {

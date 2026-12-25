@@ -1,12 +1,13 @@
 import { getCurrentWebview } from '@tauri-apps/api/webview'
 import { getCurrentWindow } from '@tauri-apps/api/window'
 import { useCallback, useEffect, useState } from 'react'
-import { useBar } from './components/Board'
+import { placeBar, useBar, type Way } from './components/Board'
 import { Composer } from './components/Composer'
 import { Dialogs } from './components/Dialogs'
 import { Guide, Tour } from './components/Guide'
 import { Emblem, Icon } from './components/Icon'
 import { Markdown } from './components/Markdown'
+import { MeetingBanner } from './components/Meeting'
 import { Header, Sidebar, usePeek } from './components/Shell'
 import { Splash } from './components/Splash'
 import { TalkPanel, TalkView } from './components/Talk'
@@ -14,6 +15,7 @@ import { Tips } from './components/Tips'
 import { cx, IconButton } from './components/ui'
 import { COMMANDS, pasteClipboard } from './lib/commands'
 import { t } from './lib/i18n'
+import { resetLayout } from './lib/layout'
 import { call, on } from './lib/ipc'
 import { shortcutFrom, sameShortcut } from './lib/shortcuts'
 import type { Message, Screen } from './lib/types'
@@ -147,6 +149,7 @@ function Main({ covered: splash }: { covered: boolean }) {
     void save({ firstRunDone: true, seenVersion: version })
     if (to?.tour) { go('dashboard'); set({ tour: true, settingsTab: to.tab ?? 'general' }) } else if (to?.tab) go('settings', to.tab)
   }
+  useEffect(() => { const h = (e: Event) => { const what = (e as CustomEvent<string>).detail; if (what === 'reset') resetLayout(); else placeBar(what.replace('sidebar_', '') as Way) }; window.addEventListener('nexus-arrange', h); return () => window.removeEventListener('nexus-arrange', h) }, [])
   const View = SCREENS[screen], peek = usePeek(), bar = useBar()
   return (
     <>
@@ -156,6 +159,7 @@ function Main({ covered: splash }: { covered: boolean }) {
         <Sidebar peek={peek} />
         <main id="main" key={screen} tabIndex={-1}><View /></main>
         <MicBanner />
+        <MeetingBanner />
         <Dialogs />
         <ZoomHint />
       </div>

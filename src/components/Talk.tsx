@@ -1,9 +1,9 @@
 import { getCurrentWindow } from '@tauri-apps/api/window'
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { t } from '../lib/i18n'
-import { call, on } from '../lib/ipc'
+import { call, on, toError } from '../lib/ipc'
 import { COMMANDS } from '../lib/commands'
-import { ending, interruptTalk, startTalk, stopTalk, typeTalk, useVoiceServices, useVoiceState, type Talk } from '../lib/voice'
+import { dictate, dictating, endDictation, ending, interruptTalk, detectLanguage, startTalk, stopTalk, typeTalk, useVoiceServices, useVoiceState, type Talk } from '../lib/voice'
 import { botName, useApp } from '../store/app'
 import { Emblem, Icon } from './Icon'
 import { Markdown } from './Markdown'
@@ -126,8 +126,53 @@ function useGrab(drag: () => void, all = false) {
   }
 }
 
+/** Spoken words are written into the program in front, sentence by sentence. */
+function Dictate({ done }: { done: (why: string) => void }) {
+  const { level, state } = useVoiceState(), { settings, save, fail } = useApp()
+  const [text, set] = useState(''), [busy, setBusy] = useState(0)
+  const begin = useCallback(() => {
+    set('')
+    void dictate(async (said) => {
+      setBusy((n) => n + 1)
+      try { const x = await call<string>('dictated', { text: said }); set((old) => `${old} ${x}`.trim().slice(-600)) }
+      catch (e) { set((old) => `${old} ${said}`.trim()); void navigator.clipboard?.writeText(said).catch(() => {}); fail({ ...toError(e), message: `${toError(e).message} ${t('Your words are on the clipboard.')}` }); endDictation() }
+      finally { setBusy((n) => n - 1) }
+    }, done)
+  }, [done, fail])
+  useEffect(() => { const first = setTimeout(begin, 30), again = () => { if (dictating()) endDictation(); else begin() }; window.addEventListener('nexus-dictate', again); return () => { clearTimeout(first); window.removeEventListener('nexus-dictate', again); endDictation() } }, [begin])
+  const on = state === 'listening'
+  return <><div className="talk-mid" data-grow=""><button type="button" className="talk-orb" style={{ '--level': level } as React.CSSProperties} aria-label={on ? t('Stop') : t('Dictate')} onClick={() => (on ? endDictation() : begin())}><i /><i /><i /><Icon name={on ? 'mic' : 'edit'} size={20} stroke={1.4} /></button>
+    <div className="talk-log" tabIndex={0} role="log" aria-label={t('Written so far')}>{text ? <p className="talk-me">{text}</p> : <p className="talk-tip">{on ? t('Speak. Every pause writes a sentence where your cursor is.') : t('One moment.')}</p>}{busy > 0 && <p className="talk-act"><span className="spinner" />{t('Writing…')}</p>}</div></div>
+    <footer className="talk-foot"><label><input type="checkbox" checked={settings.dictationClean} onChange={(e) => void save({ dictationClean: e.target.checked })} />{t('Without “um”, with punctuation')}</label></footer></>
+}
+
+const WISHES: [string, string, string][] = [
+  ['Correct', 'check', 'Correct spelling, grammar and punctuation. Change nothing else.'], ['Clearer', 'bolt', 'Rewrite it so that it is clear and easy to read. Keep the meaning and the length.'], ['Shorter', 'chevronUp', 'Make it about half as long and keep what matters.'],
+  ['Friendlier', 'heart', 'Rewrite it in a warm, friendly tone.'], ['More formal', 'document', 'Rewrite it in a polite, professional tone.'], ['Translate', 'globe', ''], ['Reply', 'chat', 'Write a fitting reply to this message, in its language, from the point of view of the person who received it.'], ['Explain', 'info', 'Explain in simple words what this means, in the language of the user of this computer.'], ['Summarise', 'list', 'Summarise it in a few points.'],
+]
+/** Works on the text that was marked in another program and puts the result back. */
+function Write({ shut }: { shut: () => void }) {
+  const { settings, fail, toast } = useApp()
+  const [m, setM] = useState<{ text: string; program: string; window: number } | null>(null), [wish, setWish] = useState(''), [out, setOut] = useState<string | null>(null), [last, setLast] = useState(''), [busy, setBusy] = useState(false)
+  const run = useRef(0)
+  useEffect(() => { const load = () => { run.current++; setOut(null); setWish(''); setBusy(false); void call<typeof m>('helper_marked').then(setM).catch(fail) }; load(); window.addEventListener('nexus-write', load); return () => window.removeEventListener('nexus-write', load) }, [fail])
+  const work = (w: string) => { const mine = ++run.current; setLast(w); setBusy(true); setOut(null); call<string>('helper_work', { wish: w, text: m?.text ?? '' }).then((x) => mine === run.current && setOut(x)).catch((e) => mine === run.current && fail(e)).finally(() => mine === run.current && setBusy(false)) }
+  // A text in the language of the user is translated into English, any other one into theirs.
+  const translate = () => { const own = settings.language, lang = detectLanguage(m!.text, own).lang, to = lang === own ? (own === 'en' ? 'French' : 'English') : new Intl.DisplayNames(['en'], { type: 'language' }).of(own); work(`Translate it into ${to}.`) }
+  const put = () => void call<string>('helper_put', { text: out, window: m?.window ?? 0 }).then(shut).catch((e) => { void navigator.clipboard?.writeText(out ?? ''); fail({ ...toError(e), message: `${toError(e).message} ${t('The text is on the clipboard.')}` }) })
+  if (!m) return <div className="talk-mid" data-grow=""><span className="spinner" /></div>
+  return <div className="talk-write" data-grow="">
+    {m.text ? <blockquote title={m.program}>{m.text.slice(0, 400)}</blockquote> : <p className="talk-tip">{t('Nothing is marked. Say what NEXUS should write, and it appears at your cursor.')}</p>}
+    {busy ? <p className="talk-act"><span className="spinner" />{t('Working on it…')}</p> : out != null ? <><div className="talk-out" tabIndex={0}>{out}</div><div className="talk-do"><Button tone="primary" icon="check" onClick={put}>{m.text ? t('Replace') : t('Insert')}</Button><Button icon="copy" onClick={() => { void navigator.clipboard.writeText(out); toast(t('Copied')) }}>{t('Copy')}</Button><IconButton icon="refresh" size={15} label={t('Again')} onClick={() => work(last)} /><IconButton icon="chevronLeft" size={14} label={t('Back')} onClick={() => setOut(null)} /></div></>
+      : m.text && <div className="talk-wishes">{WISHES.map(([l, icon, w]) => <button key={l} type="button" onClick={() => (w ? work(w) : translate())}><Icon name={icon} size={14} />{t(l)}</button>)}</div>}
+    <form onSubmit={(e) => { e.preventDefault(); if (wish.trim()) work(wish.trim()) }}><input value={wish} onChange={(e) => setWish(e.target.value)} placeholder={m.text ? t('Or say what to change…') : t('For example: a polite email that asks for a day off')} aria-label={t('What NEXUS should do')} /><IconButton icon="send" size={17} type="submit" className="talk-go" label={t('Go')} disabled={!wish.trim()} /></form>
+  </div>
+}
+
+type Mode = 'talk' | 'dictate' | 'write'
 /** The small window for speaking while another program is open. It never takes the keyboard by itself. */
 export function TalkPanel() {
+  const [mode, setMode] = useState<Mode>('talk')
   const { settings, active, approvals } = useApp()
   const turn = useTurn(), { talk } = turn
   const [text, set] = useState('')
@@ -135,17 +180,29 @@ export function TalkPanel() {
   typed.current = text
   useVoiceServices()
   const a = approvals[0]
-  const body = useRef<HTMLDivElement>(null)
-  const need = () => { const b = body.current; if (!b) return 0; const log = b.querySelector<HTMLElement>('.talk-log'); return innerHeight - b.clientHeight + (log ? Math.max(62, log.scrollHeight + 10) : a ? b.scrollHeight : 62) }
-  const win = useWindow(need, [turn.text, turn.heard, turn.wrong, turn.act, turn.writing, a?.id, talk])
+  const body = useRef<HTMLDivElement>(null), [grown, setGrown] = useState(0)
+  const need = () => { const b = body.current ?? document.querySelector<HTMLElement>('[data-grow]'); if (!b) return 0; if (b.classList.contains('talk-write')) return innerHeight - b.clientHeight + b.scrollHeight + 4; const log = b.querySelector<HTMLElement>('.talk-log'); return innerHeight - b.clientHeight + (log ? Math.max(62, log.scrollHeight + 10) : a ? b.scrollHeight : 62) }
+  const win = useWindow(need, [turn.text, turn.heard, turn.wrong, turn.act, turn.writing, a?.id, talk, mode, grown])
   const grab = useGrab(win.drag), whole = useGrab(win.drag, true)
-  const small = useRef(win.mini)
+  const small = useRef(win.mini), current = useRef<Mode>(mode)
+  current.current = mode
   small.current = win.mini
   useEffect(() => {
-    const go = (id: string | null) => { if (id) setTimeout(() => COMMANDS[id]?.run(), 60) }
+    const go = (id: string | null) => {
+      if (!id) return
+      if (small.current) win.shrink(false)
+      if (id === 'dictateAnywhere') { stopTalk(); if (current.current === 'dictate') window.dispatchEvent(new Event('nexus-dictate')); setMode('dictate'); return }
+      if (id === 'writeTools') { stopTalk(); endDictation(); if (current.current === 'write') window.dispatchEvent(new Event('nexus-write')); setMode('write'); return }
+      endDictation()
+      setMode('talk')
+      setTimeout(() => COMMANDS[id]?.run(), 60)
+    }
     void call<string | null>('pending_command').then(go).catch(() => {})
     return on<string>('run-command', go)
-  }, [])
+  }, []) // eslint-disable-line react-hooks/exhaustive-deps
+  // What the other two uses of this window show changes by itself.
+  useEffect(() => { if (mode === 'talk') return; const o = new MutationObserver(() => setGrown((n) => n + 1)), el = document.querySelector('.talk-win'); if (el) o.observe(el, { childList: true, subtree: true, characterData: true }); return () => o.disconnect() }, [mode])
+  const finished = useCallback((why: string) => { if (why !== 'error') setTimeout(() => { if (!dictating() && current.current === 'dictate') { setMode('talk'); hide() } }, 1600) }, [])
   // A question about an action cannot be answered on the round button.
   useEffect(() => { if (a && small.current) win.shrink(false) }, [a]) // eslint-disable-line react-hooks/exhaustive-deps
   // The window leaves with the end of the conversation, unless somebody is still using it or keeps it as a button.
@@ -156,7 +213,7 @@ export function TalkPanel() {
     const h = setTimeout(() => { if (ending.by !== 'error' && !small.current && !(ending.by === 'silence' && over.current) && !typed.current && useVoiceState.getState().talk === 'off') hide() }, 700)
     return () => clearTimeout(h)
   }, [talk])
-  const shut = () => { stopTalk(); if (small.current) win.shrink(false); hide() }
+  const shut = () => { stopTalk(); endDictation(); setMode('talk'); if (small.current) win.shrink(false); hide() }
   useEffect(() => {
     const h = (e: KeyboardEvent) => { if (e.key === 'Escape' && !document.querySelector('dialog[open]')) { if (useVoiceState.getState().talk === 'off') shut(); else stopTalk() } }
     window.addEventListener('keydown', h)
@@ -171,7 +228,7 @@ export function TalkPanel() {
   }
   return (
     <div className={cx('talk-win', talk)} onPointerEnter={() => { over.current = true }} onPointerLeave={() => { over.current = false }} {...grab}>
-      <header onDoubleClick={(e) => { if (!(e.target as HTMLElement).closest('button')) win.usual() }} title={t('Drag to move')}><Emblem size={20} /><em role="status">{talk === 'off' ? botName(settings) : words(talk)}</em><span className="grow" />
+      <header onDoubleClick={(e) => { if (!(e.target as HTMLElement).closest('button')) win.usual() }} title={t('Drag to move')}><Emblem size={20} /><em role="status">{mode === 'dictate' ? t('Dictate') : mode === 'write' ? t('Writing help') : talk === 'off' ? botName(settings) : words(talk)}</em><span className="grow" />
         <IconButton icon="external" size={14} label={t('Open in NEXUS')} onClick={() => { stopTalk(); void call('window_action', { action: active == null ? 'main' : `main/${active}` }); hide() }} />
         <IconButton icon="min" size={13} label={t('Shrink to a button')} tip={t('NEXUS stays on the screen as a small round button and goes on listening and speaking.')} onClick={() => win.shrink(true)} />
         <IconButton icon="close" size={12} label={t('Close')} onClick={shut} /></header>
@@ -182,11 +239,11 @@ export function TalkPanel() {
           {a.reason && <p>{a.reason}</p>}
           <div><Button onClick={() => answer(false)}>{t('Do not allow')}</Button>{a.remember && <Button onClick={() => answer(true, true)}>{a.remember === 'group' ? t('Allow all steps') : t('Allow in this conversation')}</Button>}<Button tone={a.risk === 'danger' ? 'danger' : 'primary'} onClick={() => answer(true)}>{t('Allow once')}</Button></div>
         </div>
-      ) : <div ref={body} className="talk-mid"><Orb talk={talk} size={20} />{turn.heard || turn.text || turn.writing || turn.act || turn.wrong ? <Log turn={turn} /> : <p className="talk-tip">{talk === 'listening' ? t('Speak now. A short pause sends it.') : t('Press the circle and speak, or type below.')}</p>}</div>}
-      <form onSubmit={submit}>
+      ) : mode === 'dictate' ? <Dictate done={finished} /> : mode === 'write' ? <Write shut={shut} /> : <div ref={body} className="talk-mid"><Orb talk={talk} size={20} />{turn.heard || turn.text || turn.writing || turn.act || turn.wrong ? <Log turn={turn} /> : <p className="talk-tip">{talk === 'listening' ? t('Speak now. A short pause sends it.') : t('Press the circle and speak, or type below.')}</p>}</div>}
+      {mode === 'talk' && <form onSubmit={submit}>
         <input value={text} onChange={(e) => set(e.target.value)} placeholder={t('Or type here…')} aria-label={t('Message to NEXUS')} />
         {text.trim() ? <IconButton icon="send" size={17} type="submit" className="talk-go" label={t('Send')} /> : talk !== 'off' && <IconButton icon="stop" size={15} className="talk-go" label={t('Stop')} onClick={() => { if (active != null) void call('chat_cancel', { conversation: active }); stopTalk() }} />}
-      </form>
+      </form>}
       <Dialogs quiet /><Tips />
     </div>
   )

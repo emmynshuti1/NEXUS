@@ -9,7 +9,7 @@ import { Icon } from '../components/Icon'
 import { HealthCard, NotesCard, RemindersCard, useRows } from '../components/Cards'
 import { Button, CardMenu, cx, Empty, IconButton, Panel, Select, Tile, useSize } from '../components/ui'
 import { CARDS, useCards } from '../lib/cards'
-import { DEFAULT_ROWS, useArranged } from '../lib/layout'
+import { DEFAULT_ROWS, useArranged, wrap } from '../lib/layout'
 import { useFit } from '../lib/fit'
 import { hm, pct, rate, startOfDay, when } from '../lib/format'
 import { QUICK } from '../lib/commands'
@@ -202,7 +202,7 @@ export function Dashboard() {
   const { grow, text: letters } = useFit(), icons = useApp((s) => s.settings.iconScale ?? 1), text = Math.max(letters, 1 + (icons - 1) * 0.3)
   const get = useCards()
   const stacked = w > 0 && w < 1080 * grow
-  const { rows: placed, own } = useArranged('dashboard')
+  const { rows: wished, own } = useArranged('dashboard'), placed = own && !stacked ? wrap(wished, w, grow) : wished
   const at = (n: number) => (own ? [] : placed.find((r) => DEFAULT_ROWS.dashboard![n].includes(r[0])) ?? [])
   const top = at(0), mid = at(1), low = at(2), more = at(3)
   const has = (x: string) => [...top, ...mid, ...low, ...more].includes(x)

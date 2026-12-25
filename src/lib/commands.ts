@@ -104,6 +104,9 @@ export const COMMANDS: Record<string, Command> = {
   stopVoice: { group: 'Everywhere in Windows', label: 'Silence NEXUS', icon: 'stop', global: true, run: stopSpeaking },
   conversationMode: { group: 'Everywhere in Windows', label: 'Talk with NEXUS', icon: 'wave', global: true, inside: true, run: startTalk },
 
+  dictateAnywhere: { group: 'Everywhere in Windows', label: 'Dictate into any program', icon: 'mic', global: true, run: () => {} },
+  writeTools: { group: 'Everywhere in Windows', label: 'Improve or translate marked text', icon: 'edit', global: true, run: () => {} },
+
   newConversation: { group: 'Conversation', label: 'New Conversation', icon: 'plus', run: () => newChat() },
   privateChat: { group: 'Conversation', label: 'New private conversation', icon: 'incognito', run: () => newChat(true) },
   focusComposer: { group: 'Conversation', label: 'Go to the message field', icon: 'edit', run: focusComposer },
@@ -171,6 +174,7 @@ export const COMMANDS: Record<string, Command> = {
   savedMessages: { group: 'Tools', label: 'Saved messages', icon: 'star', run: open({ kind: 'workspace', tab: 'saved' }) },
   workflows: { group: 'Tools', label: 'Workflows', icon: 'bolt', run: open({ kind: 'workspace', tab: 'workflows' }) },
   documents: { group: 'Tools', label: 'Search documents', icon: 'folder', run: open({ kind: 'workspace', tab: 'documents' }) },
+  meeting: { group: 'Tools', label: 'Meeting notes', icon: 'mic', run: open({ kind: 'meeting' }) },
   calendar: { group: 'Tools', label: 'Calendar', icon: 'calendar', run: open({ kind: 'calendar' }) },
   workspace: { group: 'Tools', label: 'Workspace', icon: 'layers', run: open({ kind: 'workspace', tab: 'tasks' }) },
   briefing: { group: 'Tools', label: 'Daily briefing', icon: 'sun', run: open({ kind: 'briefing' }) },
@@ -228,6 +232,7 @@ export const QUICK: Record<string, { icon: string; label: string; tip: string; r
   briefing: { icon: 'sun', label: 'Daily briefing', tip: 'Tasks, reminders, weather and the state of the computer on one page.', run: open({ kind: 'briefing' }) },
   focus: { icon: 'target', label: 'Focus session', tip: 'A countdown that holds back notifications while you work.', run: open({ kind: 'focus' }) },
   talk: { icon: 'wave', label: 'Talk with NEXUS', tip: 'A spoken conversation: NEXUS listens, answers aloud and listens again.', run: startTalk },
+  meeting: { icon: 'mic', label: 'Meeting notes', tip: 'Writes down what is said in a call or a lesson and sums it up.', run: open({ kind: 'meeting' }) },
   insights: { icon: 'chart', label: 'Your insights', tip: 'How you use NEXUS, counted on this computer only.', run: open({ kind: 'insights' }) },
   health: { icon: 'heart', label: 'Computer health', tip: 'A score with advice for storage, memory and battery.', run: open({ kind: 'health' }) },
   notes: { icon: 'document', label: 'Notes', tip: 'All your notes.', run: open({ kind: 'workspace', tab: 'notes' }) },

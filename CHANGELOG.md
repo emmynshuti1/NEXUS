@@ -2,6 +2,12 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
+## 1.3.1
+
+### Fixed
+- When Ctrl+Shift+M started NEXUS, the program you were working in sometimes lost the keyboard for a moment
+- Choosing the same model again now asks it at once, even if it was busy a moment ago
+
 ## 1.3.0
 
 ### New

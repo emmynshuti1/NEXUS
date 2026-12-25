@@ -210,6 +210,7 @@ async fn desktop_shortcut(id: String) -> R<()> {
 
 /// The small window for speaking, above whatever program is open. It does not take the keyboard away from that program.
 pub fn open_talk(app: &AppHandle) {
+    keep_front();
     // Two windows must not listen at the same time.
     let _ = app.emit_to("main", "talk-elsewhere", ());
     control::watch(3600);
@@ -240,6 +241,39 @@ pub fn open_talk(app: &AppHandle) {
         match r {
             Ok(w) => place_talk(&w),
             Err(e) => tracing::error!("talk window: {e}"),
+        }
+    });
+}
+/// The program the user is working in keeps the keyboard. Some parts of a new window take it all the same, at moments
+/// nobody can foresee, so NEXUS watches for a while and gives it back. A click of the user into NEXUS is respected.
+fn keep_front() {
+    use windows::Win32::{
+        Foundation::{HWND, POINT},
+        System::SystemInformation::GetTickCount,
+        UI::{Input::KeyboardAndMouse::{GetLastInputInfo, LASTINPUTINFO}, WindowsAndMessaging::{GetCursorPos, GetForegroundWindow, GetWindowThreadProcessId, SetForegroundWindow, WindowFromPoint}},
+    };
+    let mine = |h: HWND| { let mut p = 0; unsafe { GetWindowThreadProcessId(h, Some(&mut p)) }; p == std::process::id() };
+    // The pointer lies on a window of NEXUS and something was pressed just now.
+    let clicked = move || unsafe {
+        let mut l = LASTINPUTINFO { cbSize: std::mem::size_of::<LASTINPUTINFO>() as u32, dwTime: 0 };
+        let mut p = POINT::default();
+        GetLastInputInfo(&mut l).as_bool() && GetCursorPos(&mut p).is_ok() && GetTickCount().wrapping_sub(l.dwTime) < 400 && mine(WindowFromPoint(p))
+    };
+    let user = unsafe { GetForegroundWindow() };
+    if user.is_invalid() || mine(user) {
+        return;
+    }
+    let user = user.0 as isize;
+    std::thread::spawn(move || {
+        for _ in 0..160 {
+            std::thread::sleep(std::time::Duration::from_millis(50));
+            let now = unsafe { GetForegroundWindow() };
+            if mine(now) {
+                if clicked() {
+                    return;
+                }
+                let _ = unsafe { SetForegroundWindow(HWND(user as *mut _)) };
+            }
         }
     });
 }
@@ -406,6 +440,10 @@ fn settings_set(app: AppHandle, patch: Value) -> R<Settings> {
             return Err(Error::invalid(format!("Unknown setting: {k}")));
         }
         o.insert(k.clone(), x.clone());
+    }
+    // Choosing a model, also the same one again, is a wish to hear from it.
+    if p.contains_key("defaultModel") {
+        switch::forget(&app.state::<AppState>());
     }
     apply_settings(&app, serde_json::from_value(v)?)
 }
@@ -1183,7 +1221,13 @@ fn build(app: &mut tauri::App) -> Result<()> {
     app.manage(st);
     app.manage(Stash::default());
 
+    // Started for the small window or for the tray, the hidden main window must not ask for the keyboard.
+    let quiet = std::env::args().any(|a| a == "--quick" || a == "--minimized");
+    if std::env::args().any(|a| a == "--do=conversationMode") {
+        keep_front();
+    }
     let w = WebviewWindowBuilder::new(app, "main", WebviewUrl::default())
+        .focused(!quiet)
         .title("NEXUS")
         .inner_size(1678.0, 937.0)
         .min_inner_size(420.0, 420.0)

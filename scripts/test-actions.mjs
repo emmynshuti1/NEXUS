@@ -120,6 +120,7 @@ if (part('switch') && !voiceOnly) {
     check('no dearer model was asked, and the half answer is gone', !seen.asked.includes('b-huge-pro') && !m.content.includes('HALF') && ['a-limited-flash', 'a-cut-flash', 'a-gone-flash'].every((x) => seen.asked.includes(x)) && seen.asked.at(-1) === 'b-good-flash', seen.asked)
     seen.asked.length = 0; const t0 = Date.now(); m = await reply('And again?', m.conversation); check('the next message goes straight to the model that works', m.model === 'b-good-flash' && seen.asked.join() === 'b-good-flash', [seen.asked, Date.now() - t0])
     const st = await call('ai_status', { provider: a, model: 'a-busy-flash' }); check('the state says who helps out', st.state === 'online' && st.standIn?.model === 'b-good-flash', st)
+    await call('settings_set', { patch: { defaultModel: 'a-busy-flash' } }); seen.asked.length = 0; await reply('Choose it again', m.conversation); check('choosing the same model again asks it again', seen.asked[0] === 'a-busy-flash', seen.asked)
     down = true; await call('settings_set', { patch: { defaultModel: 'a-limited-flash' } }); seen.asked.length = 0; m = await reply('Nobody online?')
     check('at last a model on this computer answers', m.status === 'ok' && m.content.length > 0 && !/^[ab]-/.test(m.model), m); console.log(`the local model that stepped in: ${m.model}, after ${m.latencyMs} ms`)
     down = false; const br = await call('provider_save', { config: { id: '', kind: 'compatible', name: 'Broken local', baseUrl: base.replace('/v1', '/broken/v1') }, key: null })

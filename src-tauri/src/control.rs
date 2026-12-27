@@ -801,13 +801,34 @@ pub fn selected() -> Result<String> {
     }
     // Programs that do not tell are asked to copy it. What was on the clipboard returns afterwards.
     take("")?;
-    let old = desktop::clipboard().unwrap_or_default();
-    desktop::set_clipboard("")?;
-    chord(&[VK_CONTROL, letter('C')])?;
-    std::thread::sleep(Duration::from_millis(250));
-    let t = desktop::clipboard().unwrap_or_default();
-    let _ = desktop::set_clipboard(&old);
+    let t = copied()?;
     if t.trim().is_empty() { Err(Error::NotFound(format!("No text is selected in {}.", w.title))) } else { Ok(t) }
+}
+/// What the program in front copies when it is asked to. Empty if nothing is marked.
+///
+/// Only one program can have the clipboard open, and many give up at the first try. So nothing is emptied beforehand,
+/// which would bring the clipboard history of Windows to it at that very moment, and nobody looks into it before it has
+/// changed. A program that was in the way is asked again.
+fn copied() -> Result<String> {
+    let old = desktop::clipboard().unwrap_or_default();
+    for _ in 0..2 {
+        let before = desktop::clipboard_turn();
+        chord(&[VK_CONTROL, letter('C')])?;
+        let end = Instant::now() + Duration::from_millis(300);
+        while Instant::now() < end {
+            if desktop::clipboard_turn() != before {
+                // The text follows a moment after the clipboard was emptied for it.
+                std::thread::sleep(Duration::from_millis(40));
+                let t = desktop::clipboard().unwrap_or_default();
+                if !t.is_empty() {
+                    let _ = desktop::set_clipboard(&old);
+                    return Ok(t);
+                }
+            }
+            std::thread::sleep(Duration::from_millis(15));
+        }
+    }
+    Ok(String::new())
 }
 /// Waits until the keys of a shortcut are up again. Otherwise Ctrl+C would arrive as Ctrl+Alt+C.
 fn hands_off() {
@@ -827,17 +848,7 @@ pub fn marked() -> Result<(String, Window)> {
     if allowed(&w).is_err() || front(&w).is_err() || on_worker(|c| unsafe { c.may_type() }).is_err() {
         return Ok((String::new(), w));
     }
-    let old = desktop::clipboard().unwrap_or_default();
-    desktop::set_clipboard("")?;
-    let _ = chord(&[VK_CONTROL, letter('C')]);
-    let mut t = String::new();
-    for _ in 0..12 {
-        std::thread::sleep(Duration::from_millis(30));
-        t = desktop::clipboard().unwrap_or_default();
-        if !t.is_empty() { break }
-    }
-    let _ = desktop::set_clipboard(&old);
-    Ok((t, w))
+    Ok((copied()?, w))
 }
 /// Puts words of the user into the program the user works in, at the cursor or in place of the marked text.
 /// `window` is 0 for the program in front.

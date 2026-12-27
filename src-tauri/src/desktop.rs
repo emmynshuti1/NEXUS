@@ -185,6 +185,10 @@ pub fn clipboard() -> Result<String> {
         Ok(t)
     }
 }
+/// Grows with every change of the clipboard. Asking for it does not open the clipboard.
+pub fn clipboard_turn() -> u32 {
+    unsafe { windows::Win32::System::DataExchange::GetClipboardSequenceNumber() }
+}
 pub fn set_clipboard(text: &str) -> Result<()> {
     let w: Vec<u16> = text.encode_utf16().chain([0]).collect();
     let _c = Clipboard::open()?;

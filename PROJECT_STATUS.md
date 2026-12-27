@@ -4,7 +4,7 @@ Working notes for whoever continues this project. Results of testing are in [TES
 
 ## Phase
 
-1.6.0 release.
+1.6.1 release.
 
 ## Requirements checklist
 

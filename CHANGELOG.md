@@ -2,6 +2,15 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
+## 1.6.1
+
+### Fixed
+- **Improving marked text sometimes said that nothing was marked.** NEXUS emptied the clipboard right before it asked the other program to copy, and the copy could get lost. It now waits for the copy and asks once more if nothing arrives. In a test with a simple text window, 1.6.0 missed the text in 5 of 12 tries. The new way found it in all 37
+- The clipboard was emptied when nothing was marked. It now stays as it was
+
+### New
+- *Report this reply* in the menu of a reply opens a form for replies of an AI model that are offensive or dangerous. The reply itself is not sent
+
 ## 1.6.0
 
 ### New

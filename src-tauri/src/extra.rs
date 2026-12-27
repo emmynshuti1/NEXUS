@@ -158,13 +158,13 @@ defs! {
     "delete_conversation" conversations Danger "Delete a conversation" "Permanently deletes a conversation and its messages." ["id"] r#"{"id":{"type":"integer"}}"# "delete conversation remove chat supprimer";
     "save_conversation_as_note" conversations Create "Save a conversation as a note" "Copies all messages of a conversation into a new note." ["id"] r#"{"id":{"type":"integer"}}"# "conversation note save copy archive enregistrer";
     // NEXUS itself
-    "open_nexus_settings" nexus Create "Open the NEXUS settings" "Opens one page of the settings of NEXUS." ["page"] r#"{"page":{"type":"string","enum":["general","providers","local","appearance","cards","accessibility","voice","privacy","monitor","shortcuts","updates","about"]}}"# "nexus settings options voice models appearance réglages";
-    "open_nexus_view" nexus Create "Open a tool of NEXUS" "Opens one of the views of NEXUS." ["view"] r#"{"view":{"type":"string","enum":["tasks","reminders","notes","prompts","workflows","documents","saved","calendar","briefing","focus","insights","health","cheatSheet","help","cards","processes","disks","network","battery","logs"]}}"# "open show view notes calendar briefing insights shortcuts help ouvrir";
+    "open_nexus_settings" nexus Create "Open the NEXUS settings" "Opens one page of the settings of NEXUS." ["page"] r#"{"page":{"type":"string","enum":["general","providers","local","appearance","cards","accessibility","voice","plugins","privacy","monitor","shortcuts","updates","about"]}}"# "nexus settings options voice models appearance réglages";
+    "open_nexus_view" nexus Create "Open a tool of NEXUS" "Opens one of the views of NEXUS." ["view"] r#"{"view":{"type":"string","enum":["tasks","reminders","notes","prompts","workflows","documents","saved","calendar","setup","briefing","focus","insights","health","cheatSheet","help","cards","processes","disks","network","battery","logs"]}}"# "open show view notes calendar briefing insights shortcuts help ouvrir";
     "set_nexus_size" nexus Create "Change the size of NEXUS" "Sets the zoom, the text size or the icon size of NEXUS in percent." [] r#"{"zoom":{"type":"integer","description":"50 to 300"},"text":{"type":"integer","description":"80 to 200"},"icons":{"type":"integer","description":"80 to 160"}}"# "zoom bigger smaller text size icons larger taille agrandir texte";
     "show_or_hide_card" nexus Create "Show or hide a card" "Shows or hides one card of the NEXUS screens." ["card", "visible"] r#"{"card":{"type":"string","enum":["hero","feed","cpu","memory","storage","battery","timeline","monitor","quick","recent","reminders","notes","healthCard","assistantSide","core","stats","saved","gauges","live","history","info","hardware","logs","programs","drives","activitySide","feedL","logsL","kinds"]},"visible":{"type":"boolean"}}"# "card hide show dashboard remove panel carte masquer afficher";
     "set_reading_aloud" nexus Create "Turn reading aloud on or off" "Lets NEXUS speak its replies, or keeps it silent, and sets the speed. Only when the user asks to turn the voice on or off or to change its speed, not when they ask for a language." [] r#"{"on":{"type":"boolean"},"speed_percent":{"type":"integer","description":"50 to 200"}}"# "voice speak read aloud silent speed faster slower voix parler";
     "set_answer_style" nexus Create "Change how NEXUS answers" "Chooses the style of all following answers." ["style"] r#"{"style":{"type":"string","enum":["balanced","concise","friendly","professional","teacher","creative"]}}"# "style tone short friendly professional answers ton réponses";
-    "set_nexus_language" nexus Create "Change the language of NEXUS" "Switches the menus and buttons of the program between English and French. Only when the user asks for the menus or the interface. Never when they want to be answered or spoken to in a language: then just answer in it." ["language"] r#"{"language":{"type":"string","enum":["en","fr"]}}"# "language english french interface langue français anglais";
+    "set_nexus_language" nexus Create "Change the language of NEXUS" "Switches the menus and buttons of the program to another of more than 200 languages. Only when the user asks for the menus or the interface. Never when they want to be answered or spoken to in a language: then just answer in it." ["language"] r#"{"language":{"type":"string","description":"Name of the language in English, or its code"}}"# "language english french interface langue français anglais";
     "set_accessibility" nexus Create "Change an accessibility setting" "Turns one of the accessibility helps of NEXUS on or off." ["option", "on"] r#"{"option":{"type":"string","enum":["high_contrast","large_buttons","plain_surfaces","underline_links","strong_focus","reduce_motion","flash_for_alerts"]},"on":{"type":"boolean"}}"# "accessibility contrast motion buttons focus contraste accessibilité";
     "set_nexus_notifications" nexus Create "Turn NEXUS notifications on or off" "Decides whether NEXUS shows Windows notifications and plays its quiet sounds." [] r#"{"notifications":{"type":"boolean"},"sounds":{"type":"boolean"}}"# "notifications sounds quiet mute nexus silence";
     "set_weather_town" nexus Create "Set the town for the weather" "The town used for the weather in the briefing. Its name is sent to Open-Meteo." ["town"] r#"{"town":{"type":"string"}}"# "weather town city home place ville météo";
@@ -880,7 +880,8 @@ pub async fn run(app: &AppHandle, name: &str, a: &Value) -> Result<String> {
             "The style has changed.".into()
         }
         "set_nexus_language" => {
-            save(Settings { language: s("language"), ..st.cfg() })?;
+            let language = crate::languages::find(&s("language")).ok_or_else(|| Error::invalid("NEXUS does not know that language."))?;
+            save(Settings { language: language.into(), ..st.cfg() })?;
             "The language has changed.".into()
         }
         "set_accessibility" => {
@@ -950,7 +951,7 @@ mod tests {
     #[test]
     fn every_action_is_carried_out() {
         // The name of an action appears in its definition and again where it is carried out.
-        let all = [include_str!("tools.rs"), include_str!("actions.rs"), include_str!("extra.rs"), include_str!("more.rs")].concat();
+        let all = [include_str!("tools.rs"), include_str!("actions.rs"), include_str!("extra.rs"), include_str!("more.rs"), include_str!("calendar.rs")].concat();
         for d in tools::all() {
             let arm = |s: &str| all.contains(&format!("\"{}\"{s}", d.name));
             assert!(arm(" =>") || arm(" | \""), "{} does nothing", d.name);

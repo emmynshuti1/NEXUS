@@ -4,17 +4,18 @@ import { fit } from '../lib/fit'
 import { applyFrames } from '../lib/frames'
 import { look, SIGNAL } from '../lib/theme'
 import { cue } from '../lib/sound'
-import { setLanguage, t } from '../lib/i18n'
+import { forget, knows, setLanguage, t, teach } from '../lib/i18n'
+import { near, twelve } from '../lib/near'
 import { call, on, toError } from '../lib/ipc'
-import type { ActivityEvent, AiStatus, Approval, Attachment, Conversation, InstallProgress, Message, Reminder, Screen, Settings, Snapshot, Stats, Task, ToolRecord } from '../lib/types'
+import type { ActivityEvent, AiStatus, Approval, Attachment, CalFound, Conversation, InstallProgress, Message, Reminder, Screen, Settings, Snapshot, Stats, Task, ToolRecord } from '../lib/types'
 
 export type Modal =
   | { kind: 'info' } | { kind: 'battery' } | { kind: 'network' } | { kind: 'processes' } | { kind: 'disks' } | { kind: 'temperature' }
-  | { kind: 'calendar' } | { kind: 'task' } | { kind: 'workspace'; tab: string } | { kind: 'updates' } | { kind: 'clearData' } | { kind: 'help' }
+  | { kind: 'calendar'; found?: CalFound[]; day?: number } | { kind: 'task' } | { kind: 'workspace'; tab: string } | { kind: 'updates' } | { kind: 'clearData' } | { kind: 'help' }
   | { kind: 'palette'; q?: string } | { kind: 'logs' } | { kind: 'event'; event: ActivityEvent } | { kind: 'conversations' } | { kind: 'compare' } | { kind: 'licenses' }
   | { kind: 'briefing' } | { kind: 'focus' } | { kind: 'insights' } | { kind: 'cheatSheet' } | { kind: 'health' } | { kind: 'news' } | { kind: 'quickCommands' } | { kind: 'cards'; screen?: Screen } | { kind: 'status' } | { kind: 'meeting' } | { kind: 'picture'; src: string } | { kind: 'preview'; list: { source: { id: number } | { message: number; index: number }; name: string }[]; index: number; page?: number }
   | { kind: 'confirm'; title: string; body: string; action: string; danger?: boolean; run: () => void | Promise<void> }
-  | { kind: 'folder'; name: string }
+  | { kind: 'folder'; name: string } | { kind: 'setup' }
   | { kind: 'prompt'; title: string; label: string; value: string; action: string; run: (v: string) => void | Promise<void> }
 export interface Toast { id: number; text: string; tone: 'info' | 'ok' | 'error'; action?: { label: string; run: () => void } }
 
@@ -66,6 +67,8 @@ interface State {
   reading: string | null
   tour: boolean
   zoomAt: number
+  /** Grows when the language changes, so that every text is written anew. */
+  tongue: number
 }
 interface Actions {
   boot(fresh?: boolean): Promise<void>
@@ -84,6 +87,8 @@ interface Actions {
   checkAi(): Promise<void>
   pick(provider: string, model: string): Promise<void>
   loadTasks(): Promise<void>
+  /** Reads the texts of the language again after they have changed. */
+  relearn(): Promise<void>
   set(p: Partial<State>): void
   zoom(to: number): void
 }
@@ -121,6 +126,11 @@ function applyAppearance(s: Settings) {
   applyFrames(glow, s.highContrast, k)
   // The next start can show the right colours before the settings have been read.
   try { localStorage.setItem('nexus-look', JSON.stringify({ vars, theme: d.theme, motion: d.motion, font: s.font, splash: s.splash, lang: s.language })) } catch { /* private storage may be off */ }
+}
+/** Fetches the texts of a language once. Without them everything stays in English, which still works. */
+async function learn(code: string) {
+  if (knows(code)) return
+  await call<string>('language_pack', { code }).then((x) => teach(code, x ?? '')).catch((e) => console.warn('language', e))
 }
 export const nameOf = (s: Settings) => s.userName?.trim() || t('YOU')
 export const botName = (s: Settings) => s.assistantName?.trim() || 'NEXUS'
@@ -167,10 +177,21 @@ export const useApp = create<App>((set, get) => ({
   reading: null,
   tour: false,
   zoomAt: 0,
+  tongue: 0,
 
   set: (p) => set(p),
   async boot(fresh) {
-    const [settings, info] = await Promise.all([call<Settings>('settings_get'), call<{ version: string; repo: string; installed: boolean }>('app_info')])
+    const [stored, info] = await Promise.all([call<Settings>('settings_get'), call<{ version: string; repo: string; installed: boolean }>('app_info')])
+    let settings = stored
+    // The first start speaks the language of Windows. It can be changed on the first page.
+    if (!settings.firstRunDone && settings.language === 'en' && !localStorage.getItem('nexus-spoken')) {
+      localStorage.setItem('nexus-spoken', '1')
+      const l = near()[0]
+      // A language that is hardly translated yet would be a riddle. It can still be chosen.
+      const done = l && l !== 'en' ? (await call<{ code: string; done: number }[]>('language_info').catch(() => []))?.find((x) => x.code === l)?.done ?? 0 : 0
+      if (done >= 50) settings = await call<Settings>('settings_set', { patch: { language: l, hour12: twelve(l) } }).then((x) => x ?? settings).catch(() => settings)
+    }
+    await learn(settings.language)
     applyAppearance(settings)
     set({ settings, version: info.version, repo: info.repo, installed: !!info.installed, screen: settings.startScreen, stage: 1 })
     void call<string | null>('avatar_get').then((avatar) => set({ avatar })).catch(() => {})
@@ -201,12 +222,20 @@ export const useApp = create<App>((set, get) => ({
     cue('error')
     if (err.code !== 'cancelled') get().toast(err.message, 'error')
   },
+  async relearn() {
+    const { language } = get().settings
+    forget(language)
+    await learn(language)
+    setLanguage(language)
+    set({ tongue: get().tongue + 1 })
+  },
   async save(patch) {
     saving++
     try {
       const settings = await call<Settings>('settings_set', { patch })
+      await learn(settings.language)
       // While a later change is on its way, an earlier answer would show the old state for a moment.
-      if (saving === 1) { applyAppearance(settings); set({ settings }) }
+      if (saving === 1) { const other = settings.language !== get().settings.language; applyAppearance(settings); set({ settings, ...(other ? { tongue: get().tongue + 1 } : {}) }) }
     } catch (e) {
       get().fail(e)
     } finally {
@@ -250,8 +279,8 @@ export const useApp = create<App>((set, get) => ({
     } catch (e) {
       const err = toError(e)
       if (err.code === 'no_model') {
-        get().toast(t('Set up an AI model to start chatting.'))
-        get().go('settings', 'local')
+        // The question stays in the field and can be sent from there as soon as a model is ready.
+        get().open({ kind: 'setup' })
       } else get().fail(err)
       return false
     } finally {
@@ -344,10 +373,12 @@ function subscribe(set: (p: Partial<State>) => void, get: () => App) {
   on<boolean>('network', (online) => set({ online }))
   window.addEventListener('online', () => set({ online: true }))
   window.addEventListener('offline', () => set({ online: false }))
-  on<Settings>('settings', (settings) => {
+  on<Settings>('settings', async (settings) => {
     if (saving > 1 || document.documentElement.dataset.sizing) return
+    if (!knows(settings.language)) await learn(settings.language)
+    const other = settings.language !== get().settings.language
     applyAppearance(settings)
-    set({ settings })
+    set({ settings, ...(other ? { tongue: get().tongue + 1 } : {}) })
     void get().refreshAi()
   })
   on<ChatEvent>('chat', (e) => {
@@ -371,11 +402,13 @@ function subscribe(set: (p: Partial<State>) => void, get: () => App) {
     if (p.phase === 'done' || p.phase === 'ended') {
       delete installs[p.model]
       window.dispatchEvent(new CustomEvent('nexus-install', { detail: p }))
+      if (p.model === `language-${get().settings.language}`) void get().relearn()
     } else installs[p.model] = p
     set({ installs })
   })
   // Every window shows it, one of them plays the tone.
   on<Reminder>('reminder', (r) => { if (!new URLSearchParams(location.search).get('view')) cue('done'); get().toast(`${t('Reminder')}: ${r.text}`) })
+  on<CalFound[] | { error: string }>('calendar-files', (f) => ('error' in f ? get().toast(f.error, 'error') : get().open({ kind: 'calendar', found: f })))
   on<Attachment[]>('dropped', (list) => {
     list.filter((a) => a.error).forEach((a) => get().toast(a.error!, 'error'))
     const ok = list.filter((a) => !a.error)

@@ -2,10 +2,10 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { COMMANDS, conversationItems, QUICK, QUICK_MAX } from '../lib/commands'
 import { body } from '../screens/Activity'
 import { shortCpu, shortOs, useHardware, useLogs } from '../screens/System'
-import { bytes, dayLabel, duration, pct, rate, size, startOfDay, temp, time, when } from '../lib/format'
-import { t, locale } from '../lib/i18n'
+import { bytes, dayLabel, duration, pct, rate, size, temp, when } from '../lib/format'
+import { t } from '../lib/i18n'
 import { call, on } from '../lib/ipc'
-import type { ActivityEvent, Conversation, Hit, Item, Proc, Starred, Step, Task, TaskStatus, Updates, Volume, Workflow } from '../lib/types'
+import type { ActivityEvent, CalEvent, Conversation, Hit, Item, Proc, Starred, Step, Task, TaskStatus, Updates, Volume, Workflow } from '../lib/types'
 import { onChanged, useApp, type Modal } from '../store/app'
 import { PictureDialog } from './Avatar'
 import { BriefingView, CheatSheet, FocusView, HealthView, InsightsView } from './Extras'
@@ -16,6 +16,8 @@ import { Preview } from './Preview'
 import { MeetingDialog } from './Meeting'
 import { Markdown } from './Markdown'
 import { useModels } from './ModelPicker'
+import { CalendarView } from './Calendar'
+import { SetupDialog } from './Setup'
 import { CardsDialog, StatusDialog } from './Panels'
 import { Bar, Button, cx, Dialog, Empty, IconButton, MenuButton, Select } from './ui'
 
@@ -112,37 +114,6 @@ function NewTask({ onClose }: { onClose: () => void }) {
         {remind && <label>{t('Repeat')}<Select value={repeat} onChange={setRepeat} label={t('Repeat')} options={[['none', t('Once')], ['daily', t('Every day')], ['weekly', t('Every week')]]} /></label>}
         <button type="submit" hidden />
       </form>
-    </Dialog>
-  )
-}
-
-function Calendar({ onClose }: { onClose: () => void }) {
-  const { tasks, reminders, open, fail, settings } = useApp()
-  const [month, setMonth] = useState(() => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), 1) })
-  const [day, setDay] = useState(startOfDay(Date.now()))
-  const items = useMemo(() => {
-    const m = new Map<number, { at: number; text: string; kind: 'task' | 'reminder'; done: boolean }[]>()
-    const add = (at: number, text: string, kind: 'task' | 'reminder', done: boolean) => { const k = startOfDay(at); m.set(k, [...(m.get(k) ?? []), { at, text, kind, done }]) }
-    tasks.forEach((x) => add(x.dueAt ?? x.finishedAt ?? x.createdAt, x.title, 'task', x.status === 'completed'))
-    reminders.forEach((r) => add(r.dueAt, r.text, 'reminder', r.done))
-    return m
-  }, [tasks, reminders])
-  const start = new Date(month); start.setDate(1 - ((month.getDay() + 6) % 7))
-  const days = Array.from({ length: 42 }, (_, i) => new Date(start.getFullYear(), start.getMonth(), start.getDate() + i))
-  const shift = (n: number) => setMonth(new Date(month.getFullYear(), month.getMonth() + n, 1))
-  const list = (items.get(day) ?? []).sort((a, b) => a.at - b.at)
-  return (
-    <Dialog wide title={t('Calendar')} onClose={onClose} footer={<><Button icon="external" onClick={() => void call('calendar_open').catch(fail)}>{t('Open Windows calendar')}</Button><Button tone="primary" icon="plus" onClick={() => open({ kind: 'task' })}>{t('New task')}</Button></>}>
-      <div className="cal">
-        <div>
-          <div className="cal-head"><IconButton icon="chevronRight" size={14} className="flip" label={t('Previous month')} onClick={() => shift(-1)} /><b aria-live="polite">{month.toLocaleDateString(locale(), { month: 'long', year: 'numeric' })}</b><IconButton icon="chevronRight" size={14} label={t('Next month')} onClick={() => shift(1)} /></div>
-          <div className="cal-grid">
-            {days.slice(0, 7).map((d) => <span key={d.getDay()} className="cal-wd">{d.toLocaleDateString(locale(), { weekday: 'short' })}</span>)}
-            {days.map((d) => { const k = d.getTime(), n = items.get(k)?.length ?? 0; return <button key={k} type="button" className={cx(d.getMonth() !== month.getMonth() && 'dim', k === startOfDay(Date.now()) && 'today', k === day && 'on')} aria-pressed={k === day} aria-label={`${d.toLocaleDateString(locale(), { day: 'numeric', month: 'long' })}${n ? `, ${t('{n} items', { n })}` : ''}`} onClick={() => setDay(k)}>{d.getDate()}{n > 0 && <i />}</button> })}
-          </div>
-        </div>
-        <div className="cal-day"><h3>{dayLabel(day)}</h3>{list.length ? <ul>{list.map((x, i) => <li key={i} className={cx(x.done && 'done')}><Icon name={x.kind === 'task' ? 'checkbox' : 'bell'} size={15} /><time>{settings.hour12 !== undefined && time(x.at)}</time>{x.text}</li>)}</ul> : <p className="hint">{t('Nothing on this day.')}</p>}</div>
-      </div>
     </Dialog>
   )
 }
@@ -322,8 +293,8 @@ export function UpdatesView() {
   )
 }
 
-const DATA: [string, string, string][] = [['conversations', 'Conversations', 'All conversations and messages'], ['activity', 'Activity', 'The event stream and system logs'], ['tasks', 'Tasks and reminders', 'Including finished tasks'], ['notes', 'Notes and prompts', 'Everything saved in the workspace'],
-  ['memories', 'Memories', 'Facts you asked NEXUS to remember'], ['metrics', 'Performance history', 'Charts and availability records'], ['workflows', 'Workflows', 'Your saved workflows'], ['folders', 'Folder permissions', 'Authorised folders and their index. Your files stay.'], ['credentials', 'API keys', 'Keys stored in Windows Credential Manager']]
+const DATA: [string, string, string][] = [['conversations', 'Conversations', 'All conversations and messages'], ['activity', 'Activity', 'The event stream and system logs'], ['tasks', 'Tasks and reminders', 'Including finished tasks'], ['notes', 'Notes and prompts', 'Everything saved in the workspace'], ['calendars', 'Calendars', 'All calendars and events in NEXUS. Originals elsewhere stay.'],
+  ['memories', 'Memories', 'Facts you asked NEXUS to remember'], ['metrics', 'Performance history', 'Charts and availability records'], ['workflows', 'Workflows', 'Your saved workflows'], ['folders', 'Folder permissions', 'Authorised folders and their index. Your files stay.'], ['credentials', 'API keys', 'Keys of AI providers and plugins in Windows Credential Manager']]
 function ClearData({ onClose }: { onClose: () => void }) {
   const { fail, toast } = useApp()
   const [sel, set] = useState<string[]>([]), [sure, setSure] = useState(false)
@@ -424,7 +395,7 @@ function Palette({ onClose, start }: { onClose: () => void; start?: string }) {
     const m = (icon: string, label: string, x: Modal): Cmd => ({ icon, label: t(label), run: () => { onClose(); open(x) } })
     const g = (icon: string, label: string, s: Parameters<typeof go>[0], tab?: string): Cmd => ({ icon, label: t(label), run: () => go(s, tab) })
     const all = Object.entries(COMMANDS).filter(([id]) => !['openApp', 'search', 'quickNote', 'quickTask', 'briefingAnywhere', 'focusAnywhere', 'systemAnywhere', 'askScreen', 'askClipboard', 'talkAnywhere', 'dictateAnywhere', 'writeTools'].includes(id)).map(([id, c]): Cmd => ({ icon: c.icon, label: t(c.label), hint: keys[id], run: () => { onClose(); setTimeout(c.run, 0) } }))
-    return [...all, m('trash', 'Clear Data', { kind: 'clearData' }), m('grid', 'Choose quick commands', { kind: 'quickCommands' }), g('sliders', 'General settings', 'settings', 'general'), g('info', 'About NEXUS', 'settings', 'about')]
+    return [...all, m('trash', 'Clear Data', { kind: 'clearData' }), m('grid', 'Choose quick commands', { kind: 'quickCommands' }), g('sliders', 'General settings', 'settings', 'general'), g('layers', 'Plugins', 'settings', 'plugins'), m('brain', 'Set up the AI', { kind: 'setup' }), g('info', 'About NEXUS', 'settings', 'about')]
   }, [go, open, onClose, keys])
   useEffect(() => {
     setI(0)
@@ -433,12 +404,13 @@ function Palette({ onClose, start }: { onClose: () => void; start?: string }) {
     let gone = false
     const h = setTimeout(async () => {
       const low = s.toLowerCase()
-      const [c, n, a, d] = await Promise.all([call<Conversation[]>('conversations_list', { search: s }).catch(() => []), call<Item[]>('items_list', { kind: 'notes' }).catch(() => []), call<ActivityEvent[]>('activity_list', { query: { text: s, limit: 6 } }).catch(() => []), call<Hit[]>('knowledge_search', { text: s }).catch(() => [])])
+      const [c, n, a, d, v] = await Promise.all([call<Conversation[]>('conversations_list', { search: s }).catch(() => []), call<Item[]>('items_list', { kind: 'notes' }).catch(() => []), call<ActivityEvent[]>('activity_list', { query: { text: s, limit: 6 } }).catch(() => []), call<Hit[]>('knowledge_search', { text: s }).catch(() => []), call<CalEvent[]>('calendar_search', { text: s }).then((x) => x ?? []).catch(() => [])])
       if (gone) return
       set([
         ...c.slice(0, 6).map((x): Cmd => ({ icon: 'chat', label: x.title, hint: `${t('Conversation')} · ${when(x.updatedAt)}`, run: () => { void select(x.id); go('assistant') } })),
         ...tasks.filter((x) => x.title.toLowerCase().includes(low)).slice(0, 4).map((x): Cmd => ({ icon: 'checkbox', label: x.title, hint: t('Task'), run: () => { onClose(); open({ kind: 'workspace', tab: 'tasks' }) } })),
         ...n.filter((x) => `${x.title} ${x.body}`.toLowerCase().includes(low)).slice(0, 4).map((x): Cmd => ({ icon: 'document', label: x.title, hint: t('Note'), run: () => { onClose(); open({ kind: 'workspace', tab: 'notes' }) } })),
+        ...v.slice(0, 4).map((x): Cmd => ({ icon: 'calendar', label: x.title, hint: `${t('Calendar')} · ${x.allDay ? dayLabel(x.start) : when(x.start)}`, run: () => { onClose(); open({ kind: 'calendar', day: x.start }) } })),
         ...d.slice(0, 5).map((x): Cmd => ({ icon: 'folder', label: x.name, hint: x.snippet.slice(0, 80), run: () => { onClose(); void call('document_open', { path: x.path }).catch(useApp.getState().fail) } })),
         ...a.map((x): Cmd => ({ icon: look(x).icon, label: body(x)[0], hint: `${t('Activity')} · ${when(x.ts)}`, run: () => { onClose(); open({ kind: 'event', event: x }) } })),
       ])
@@ -500,7 +472,8 @@ function One({ m, onClose }: { m: Modal; onClose: () => void }) {
     case 'disks': return <Disks onClose={onClose} />
     case 'task': return <NewTask onClose={onClose} />
     case 'folder': return <FolderView name={m.name} onClose={onClose} />
-    case 'calendar': return <Calendar onClose={onClose} />
+    case 'calendar': return <CalendarView found={m.found} day={m.day} onClose={onClose} />
+    case 'setup': return <SetupDialog onClose={onClose} />
     case 'workspace': return <Workspace tab={m.tab} onClose={onClose} />
     case 'updates': return <Dialog title={t('Updates')} onClose={onClose}><UpdatesView /></Dialog>
     case 'clearData': return <ClearData onClose={onClose} />
@@ -547,7 +520,7 @@ function ApprovalDialog() {
 export function Dialogs({ quiet }: { quiet?: boolean }) {
   const { modals, close, toasts, installs, settings } = useApp()
   // An automatic update works quietly. Everything the user started is shown.
-  const p = Object.values(installs).find((x) => x.model !== 'voice' && !(x.model === 'update' && settings.updateMode === 'auto'))
+  const p = Object.values(installs).find((x) => x.model !== 'voice' && !x.model.startsWith('language-') && !(x.model === 'update' && settings.updateMode === 'auto'))
   return (
     <>
       {modals.map((m, i) => <One key={i} m={m} onClose={close} />)}

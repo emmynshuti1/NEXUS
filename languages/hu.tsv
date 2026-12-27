@@ -1,0 +1,3152 @@
+0ac8a560	Átalakítás
+6aa63f4e	A mikrofon nyitva van. Mondja fel „Nexus”-t és kérését.
+cd03e04b	Leállítása
+5f92a369	A mikrofon nyitva van a kis ablakban.
+08278a70	Zárja a mikrofonot
+c7af44e6	Tartalomhoz ugrom
+db430c48	Másolt szöveg
+90d5317c	Új beszélgetés
+cd86acc3	Bezárás
+9a1d0a1f	Kérdezzen bármit. Nyomja meg az Escape-t, hogy elrejtse ezt az ablakot.
+bd4d0faa	A NEXUS nem tudta betölteni az adatait
+213e90fa	Próbáljon újra
+effc114d	A képe megváltozott.
+197736c1	Helyezze ide a képét
+35afca3b	Mégse
+2b439daa	Használja ezt a képet
+f4a33e89	Ez a képet nem lehet megjeleníteni.
+355e5cac	Kép. Húzza el, vagy használja az nyíl mellékleteket.
+d2d4c574	A kép mérete
+5e43ae4a	A kép megmarad ezen a számítógépen.
+1df0eb9f	Képváltás
+7a138429	Kép hozzáadása
+3a0663bd	Az Ön neve
+fdd15019	Opcionális
+21a5901d	Eltávolítás
+f0841f5d	Az Ön neve és képe megjelenik a beszélgetésekben és a tetején. A nevét is elmondja az aktív modellnek.
+3e8c4150	"{name}" mozgatta.
+11364e1c	A oszlop oldalát váltotta.
+828f3e64	Változtassa meg "{name}" méretét
+27769f40	Húzza át a méret megváltoztatásához
+0de154bb	Mozgassa az oszlopot erre az oldalra
+8ae464f2	Cserélje helyet
+954dbe1b	Ide helyezze
+0872da01	Iten hagyja
+89991387	Helyezze bárhová. A kártya közepén mindkettő helyet vált, a szélein bemozog. Esc törli.
+0107f1ed	A mellépár oldalát mozgatta.
+a2e5d767	Mellépár
+045aee3c	Bal oldalon
+fe723009	Jobb oldalon
+11b4fce4	Egyszer
+9b1b9086	Minden nap
+eb96947d	Minden munkanap
+bcb1a2a0	Minden héten
+30c82d87	Hétfőnként
+cb5eaf92	Minden hónapban
+1a1b3f6d	Minden évben
+5b9462e0	Nincs emlékeztető
+2d85d9eb	Kezdődik
+760db551	{n} perc előtt
+312a01f9	1 órával önce
+c95666d5	1 nappal önce
+1a28c026	Minden nap
+9e52653f	Naptár
+c2954bc2	Vissza
+e7c0775e	Ma
+dce2da08	Tovább
+eee8d2fe	Események keresése
+5e4baa18	Megtekintés
+a8761ba5	Hónap
+55f2e27d	Hét
+8d2937a1	Lista
+798afab1	Új esemény
+87b576a4	Naptárak
+e1eb54ff	Feladatok és emlékeztetők
+98870012	Naptár hozzáadása
+84c8d19e	Hozzáadjuk naptárat Google-tól, Outlook-tól vagy Apple-től, vagy az ország ünnepnapjait.
+81bbcfdf	Nem található esemény
+c80631f3	Átnevezés
+0fe07306	Név
+4d2d5d68	Mentés
+96dccdac	Következő szín
+f8bad986	Be kapcsolja az emlékeztetéseket
+9e38cee8	Kikapcsolja az emlékeztetéseket
+e9601784	Frissítés most
+66b4551e	A naptár friss.
+88fb5f3e	Mentés fájlként
+f96d7856	A naptár mentve.
+10e6498b	Törlés {name}?
+efc4d2b6	Az {n} esemény törlődött NEXUS-ból.
+e144a41f	Eltűnik NEXUS-ból. Az eredeti helyén marad.
+8b13d930	Frissítve {when}-kor
+426f93d3	Naptárom
+aacb3c6c	Nem elérhető
+d4d9a89b	{name} opciói
+5f86c1c8	Nincs cím
+a7ac0303	{n} elem
+bde06ffc	{n} további
+66ea2973	Nincs program ez a napon.
+9b40d67a	Heti órák
+0fa52ba0	Nincs tervezett
+6aa11692	A következő 60 nap szabad.
+62fada34	Esemény törölve.
+ccbb4457	Törlés a "{name}"?
+5797ea6a	Törlés
+45d5f89b	Segítsen előkészíteni erre az eseményre.
+3d146927	Minden ismétlés törölve.
+a825d3ad	Az esemény törölve.
+646cadcd	Összes törlése
+939772b4	Csak ez törlődik. A többi ismétlés marad.
+9bf31b38	Csak ez törölve
+bf6f2b9c	Másolva a saját naptárába.
+307ea332	Másolás a naptárumba
+86902dbb	Előkészítés NEXUS-szel
+29569b13	Csak ez egyet változtatja
+051e56c2	Mindet változtat
+a1de2fdd	Módosítás
+f6c490db	Ismétlődő
+1ce08471	ig {date}
+44a7f051	Térkép
+2829a33f	Csatlakozni az üléshez
+8f98dc50	Úgy, mint korábban
+0d15c5a7	Az esemény változott.
+608ff669	Az esemény hozzáadva.
+252a8825	Változtasd az eseményt
+24d471a9	Cím
+c6f86856	Teljes nap
+05122297	Kezdődik
+fe231bbb	Végezik
+e69c70bf	A vég dátuma későbbre kell követni a kezdő dátumot.
+06626d4a	Ismétlés
+ad4f400f	Akkor (üres lehet)
+b367b4af	Emlékeztető
+9ad2489c	Helyszín
+8e08e589	Link
+1440c15d	Megjegyzés
+0610f197	Calendar.google.com-on nyissa meg a Beállításokat, válassza ki a bal oldali kalendáriumot, és másolja ki az „iCal formátumú titkos címet”. Egy fájl esetén válassza a Beállításokat, Importerés és exportálás, Exportálás.
+686ed0d0	Outlook.com-on nyissa meg a Beállításokat, Kalendárium, Megosztott kalendáriumok. Az „Egy kalendárium közzététele” alatt válassza ki a kalendáriumot és az „Összes részlet láthatósága”, közzétegye, és másolja ki az ICS linket.
+9b5eef00	A Kalendárium alkalmazásban nyomja meg a kalendárium mellett lévő ikonot, kapcsolja be a „Nyilvános kalendáriumot”, és másolja ki a linket.
+1373c598	Egy fájlból
+fd095420	Egy .ics fájl, vagy a Google .zip-je. Beillesztheti a ablakba is.
+ef68cfc4	Egy címmel
+d1ff2ad7	Önmagában frissül. Csak olvasásra.
+61133895	Állami ünnepnapok
+c0c353bc	{n} országra.
+ac9fac4c	Üres kalendárium
+385eae7c	Ön magán ünnepségeihez.
+9dc3aa14	Hozzáadás
+8deab04c	A kalendárium hozzáadva.
+a27884bf	A kalendárium címe
+f69d1cc9	A helyi mód aktiválva.
+57d3b2e8	Az cím jelszóként tárolódik Windowsban és óránként újra elolvany.
+2d3b0da7	Hol találom meg {name}-ben?
+c4c6ba8a	Ünnepnapok: {country}
+36007daf	Hozzáadva az ünnepnapokat.
+04f4fe71	Ország
+7fc28d8c	Olvasás Google nyilvános ünnepnaplóiból.
+99fba30d	{a} új esemény, {b} megújult.
+ee0d2c54	Hozzáadva {n} esemény.
+ff6b7f10	{n} esemény
+22221217	{n} ismétlődik
+63df30a4	Melyik naptárba
+024a6e61	Új naptár
+573e0af4	Importálás
+5278978b	KÖZELBEN
+67ef1dc1	Írd meg: „emlékeztess rám 3 óra körül, hogy nyúljam”, vagy add hozzá egy feladatot időponttal.
+4de1b42a	JEGYZETEK
+e7c3d42b	Összes megtekintése
+016b95c5	Írj meg egy jegyzetet és nyomd meg Enter-t
+788c7123	Új jegyzet
+a561003e	GÉP EGÉSZSÉGE
+0ec24245	Részletek
+b2bd6b41	Értéke: {n} / 100
+e7516795	Minden rendben van
+42c980e8	MENTETT ÜZENETEK
+193034eb	Még nem mentett semmit
+65b26725	Nyissa meg egy üzenet menüjét és válassza a „Üzenet mentése” opciót.
+5861c5e6	ESEMÉNYTÍPUSOK
+07cce6a1	Még nincs tevékenység
+a7098989	LEGNÉPSZERŰBB PROGRAMOK
+c4253b6b	Program
+58f879ce	Memória
+53af8357	Betöltés
+77d7f70c	HORDOZÁSCÉLOK
+e968ba80	{free} szabad {total} közül
+d50e04d5	Nem elérhető
+5cb9de83	A NEXUS bezárva volt
+b2ce827b	Nincs adat
+0bdc3965	A NEXUS bezárva volt vagy a számítógép alvó módba került.
+0ead9bf6	Csatolmányok
+c39f2b52	Felírja a beszédt {name}-ben...
+d9084d19	Vizsgálja meg {name}-t
+96b9c4d9	Megjeleníti a fájlt oldalakkal, táblákkal vagy képekkel. Keresni és bármilyen részről kérdezni thểte róla.
+fc29aaec	Csak az első rész
+feab7316	Eltávolítja {name}-t
+70104d76	Megnyitja a mikrofonot.
+0d76b810	Haltszik le a hallgatás
+308a798d	Hangfelismerés
+957f6511	Tartsa lenyomva a beszédhez
+31613029	Beszélés
+971550f3	Parancsok
+06e059f8	Tartsa lenyomva a gombot a beszéd közben, és engedje el, hogy a szavai a üzenetmezőbe kerüljenek.
+b4d3cc6b	Egy alkalommal nyomja meg és beszéljen. A szavai rövid késleltetés után megjelennek az üzenetmezőben.
+f45f85eb	Hallom Önt...
+0441b098	Hallásban...
+40c7c6ff	Kérdezzen bármit: {name}...
+3028f266	Üzenet NEXUS-hez
+6583f403	Szüntesse meg a generálást
+5ec7fe37	Befejezi a választ. Amit írtak, az marad.
+f28e14cf	Küldés
+98b50419	Enter küld, Shift és Enter új sor kezdetét jelenti. Írjon egy / a parancsokhoz.
+2c04fde6	Hangbeállítások
+ab766b3d	Mikrofon, nyelv, hang és sebesség.
+459ab6e8	Asszisztens beállítások
+873c321a	AI szolgáltatók, kulcsok és hogyan válaszol NEXUS.
+5ee2b49c	Új beszélgetés
+1562e49f	Üres beszélgetést indít. Az aktuális megmarad.
+8b242db1	Új
+e099f4b8	Csevegés törlése
+7228d193	Törli az összes üzenetet az nyitott beszélgetésből, után kérdezve.
+04a57fc2	Törlés
+04e932a5	Kérdezz a képernyőmről
+b6fb762a	Képet készít a képernyőről NEXUS nélkül és mellékelheti kérdéséhez.
+01ac02eb	Fájlok mellékelése
+6c79dcd1	Dokumentumok, táblázatok, slide-ok, könyvek, e-mail, archívumok, kód, képek, szkennelések és felvételek. Fájlokat is elhelyezhet a ablakon.
+ad13f1e5	Hangfelismerés beállítása
+1dd4ab8a	Hallgatás
+aed3746f	Megnyitás NEXUS-ben
+64e3a354	Nincs törölteni.
+0c38ccf1	Törlés ennek a chatnek?
+b3a42094	Az összes üzenet e beszélgetésben véglegesen törlődik. A beszélgetés maga megmarad.
+27d1a499	Hang
+5e995876	Olvasd fel a válaszokat hangosan
+799cde92	A NEXUS hangosan válaszol, és írja le is a hanggal.
+263ad98a	Csevegj a NEXUS-szel
+0467bfb7	Hangos beszélgetés: A NEXUS meghallgatja, hangosan válaszol, és újra meghallgatja.
+36a21839	Operációs rendszer
+e045ef67	Processzor
+e789e89f	Magasság és szálak
+590c76e2	Architektúra
+b62b9fa8	Grafika
+34eddf06	Tárhely
+00182f97	{n} szabad
+66f6a78c	Holtneév
+f368a574	IP Cím
+28a1effd	Nem csatlakozott
+42d976f9	Üzemidő
+e97fe308	Rendszerinformációk
+8c3cd259	A rendszerellenőrzés befejeződött.
+7282beff	Futtasd a rendszerellenőrzést
+d95d7a9b	Másolva a vágólapra.
+658f3664	Másolás
+840ae12e	Akkumulátor
+ed90e891	Töltés
+1deca496	Állapot
+238b7be2	Töltődik
+3d70e596	Csatlakoztatva, nem tölt
+2838047d	Akkumulátoron
+bbed1728	Maradék idő
+2a6b050c	Hálózatra csatlakoztatva
+42ef6841	Windows még becsüli
+01ea5f73	Nem érzékelt akkumulátor
+4e3c51a0	Ez a számítógép hálózati árammal működik.
+6974ad65	Hálózat
+005ef20f	Állapot
+7bf69370	Csatlakozva
+f33919a0	Hálózat (Letöltés)
+5be330ff	Hálózat (Feltöltés)
+efd604d5	Hőmérséklet
+a8bb3e7b	Rendszeres hőzóna
+e449a7dd	Windows a legmelegebb ACPI hőzónát jelzi. Követi a processzort, de nem közvetlen magszintű olvasás.
+4e7b9c5d	Nem található hőmérséklet-érzékelő
+c54a16dc	Ez a számítógép nem biztosítja a hőmérséklet-adatokat a normál alkalmazások számára.
+f246563a	Folyamatlista
+c7c6dc23	Lemezhasználat
+71b0d335	Lokális lemez
+4f2e90ce	{a} / {b} használatban
+4240742e	Távolítható
+120ba9e3	A feladat hozzáadva az idővonalhoz.
+7f39354a	Új feladat indítása
+1812b769	Feladat hozzáadása
+76ef3d8c	Feladat
+4d37a6d5	Megkésik
+5c1fb54d	Ekkor emlékeztetjen
+27419f56	Munkahely
+dcb2c5cf	Nincs mentett üzenet
+f5f493c5	Kérem, válassza ki a „Üzenet mentése” opciót a válasz menüjében, hogy megtalálja itt.
+395ad4f0	Eltávolítás a mentettből
+c2c45cd3	Válassza ki a gyors parancsokat
+b5eca605	Alapértelmezett beállítások visszaállítása
+f3d04a30	{n} / {max} kiválasztva. Ezek a sorrendben jelennek meg a műszerfalon.
+29742e5c	Megjelenítés
+538b10e9	Megnyitás
+a7b2cec3	Befejezve
+75afe364	Összes
+662057e2	Új feladat
+c0de4da0	Jelölje be, hogy a {title} elvégezve
+7d78a70f	Megkésik {d}
+2617e173	Törlés {name}
+d56209fe	Nincs feladat itt
+e1ee016b	Emlékeztessen...
+b6813586	Emlékeztető szöveg
+dfe4e404	Idő
+bd972d69	Nincs emlékeztető
+ed11243b	A NEXUS futnia kell, vagy a rendszerküvegben kell lennie, hogy megjelenjenek.
+c646a2c9	Keresés
+c8145bfc	Még nincsenek itt.
+3e142d5e	Szöveg
+d80bd052	A újrahasznosítani kívánt utasítás
+e43732b2	Írja ide
+ba1c5c94	Használat
+99b59fb3	Válasszon vagy hozzon létre egy jegyzetet
+50332a11	Válasszon vagy hozzon létre egy utasítást
+e7c1c62c	{name} befejeződött.
+66de7a09	Leírás
+0b402beb	Lépés {n}
+7e12f48a	Másodperc
+e6379e41	Felsőre
+2b87faa8	Alsóra
+4f981135	Lépés törlése
+7d64a582	Használja {{previous}}-t egy szövegben, hogy beillesztse az előző lépés eredményét.
+3a3160ce	Lépés hozzáadása
+d5897c1c	Egy munkafolyamat sorrendben futtatja saját lépéseit. Semmi benne nem írta egy modell.
+4ac1594a	Új munkafolyamat
+07f1a115	{a} lépés {b} közül
+4193e800	{n} lépés
+3f7f8312	Utolsó futtatás {d}
+4b7f7705	Leállítás
+8d57e66a	Futtatás
+4688b082	Szerkesztés {name}
+881646ee	Még nincs munkafolyamat
+b83802af	Reggeli ellenőrzés
+133575fe	Ellenőrizni a számítógépet és megmutatni az eredményt
+8714c8dd	A NEXUS ellenőrizte a rendszerét.
+b3281865	Adjon hozzá egy példát
+2b40c01b	Nincs engedélyezett mappák
+7e60811f	Válassza ki, mely mappákat olvashat a NEXUS. Ezek csak ezen a számítógépen vannak indexelve.
+45de88b6	Beállítások megnyitása
+f1826f2c	Keresés dokumentumai között
+a20c0841	Nincs találat
+75424172	{n} dokumentum indexelve.
+3dacce70	Ellenőrizni a GitHub kiadások...
+2424aa8c	A {v} verzió telepíthető
+31a2e5cc	Elérhető a {v} verzió.
+8ea472c3	Ez a legfrissebb verzió.
+4f0e0677	Ellenőrizze most
+f4fff886	Újraindítás és telepítés
+1a99173f	Letöltés és telepítés
+1d044433	Kiadási oldal megnyitása
+8eb6a06d	Ez a NEXUS példány nem telepítve, így nem tudja helyettesíteni magát. Az új verziók a kiadási oldalon találhatók.
+eb33e46a	Új verziók
+c796e422	Háttérben letöltésre került, és települ NEXUS bezárása után. Az adatai megmaradnak.
+7c7942be	Beinformálunk, és egy kattintással letölti és telepíti.
+927603f6	Csak egy jelzés a tetején. Semmi nem letöltésre kerül.
+ac4097b9	Automata telepítés
+9052fefa	Kérdezzem meg először
+738985ac	Csak mondd el
+30b9ed9b	Rendszeresen keress új verziókat
+345210c7	Beágyazás előnézéseket
+754fdf1d	Minden letöltést a GitHub által közzétett ellenőrzőösszeggel hasonlítunk össze telepítés előtt.
+9c238977	ELŐNÉZET
+e8b2eeaf	Nincs jegyzet.
+eb656aae	A kiválasztott adatok törlődtek.
+9fc113e6	Adatok törlése
+b283eca6	Igen, véglegesen törlöm
+97a78547	Kiválasztott törlése
+3f80be21	Válassza ki, mit töröl ön itt. Ezt nem lehet visszafordítani. Ha bizonytalan, készítsen biztonsági mentést előtte.
+2a845604	Kattintson újra a gombra a megerősítéshez.
+b89df01a	Segédlet
+12f8f721	Dokumentáció
+51325705	Probléma jelentése
+b71310f9	Indíts el a túrát
+e96abc15	Megmutatja, hol van minden.
+f8d22287	Minden gyorsút
+f7b604e7	Újdonságok
+265898b1	Az utolsó verzió áttekintése.
+47bf133c	Hallgat és beszél, online vagy offline.
+0ae8097f	Indítás
+678a3e96	Írj a képernyő alján lévő sávba. Shift+Enter új sorot képez. Dobd a fájlokat bárhová mellékelni.
+753c893a	Írj / a parancsokért és elmentett utasításaidért. Többsége működik AI modell nélkül.
+27d1a714	Billentyűzet
+861f56b2	Nyisd meg a NEXUS-t
+ca291cd4	Gyors asszisztens
+e2b2a50e	Minden keresése
+304ff7fb	Nincs
+ebfa87e7	Adatvédelem
+26bccc3a	A helyi modellek e gépen válaszolnak, és semmi sem hagyja. Az online szolgáltatókat csak akkor használjuk, ha hozzáadsz egyet és kiválasztod modelljét.
+98e7ee8f	Rendszeri naplók
+d02b533f	Esemlet
+61e2a3f8	Forrás
+afb3e591	Kategória
+4155597d	Szint
+199573cf	Beszélgetések
+2b6b68db	Címek és üzenetek keresése
+a280d269	{n} üzenet
+1eb1155e	Opciók a {title} számára
+79ed1c6f	Nincs találat
+204fdb6e	Modellek összehasonlítása
+d57a0a54	Összehasonlítás
+cfbbef5b	Kérdés
+8c327ee8	Legalább két modell telepítése vagy hozzáadása a összehasonlításhoz.
+205ccf0a	{n} modell
+16ff8b97	{n} token
+356b923a	Háttoldali értesítések
+9d641a26	Ügyfélkapcsolat
+9e75940c	Tevékenység
+84271173	Kérdezz NEXUS-t: „{q}”
+ce1a64ad	Keresés vagy parancs futtatása
+9cf82695	Eredmények
+8a6979e4	Mentett
+2afe0c37	Műholdérző "{name}"
+710ce32b	Törlés a mappát?
+ca52871e	A beszélgetések megmaradnak. Az, amit NEXUS-nak ez a mappáról írt, törlődik.
+3458f736	Törlés a mappát
+3c72b50c	Amit NEXUS-nak tudnia kell itt
+615eb418	Példa: Ez a talajszélességről szóló értekezésemről. Válaszoljon francia nyelven, nevezze meg forrásait, és tartsa magat APA stílusban.
+ef1f86c6	Ez minden kérdéshez ebben a mappában társul, így nem kell újra magyarázni. A mappát törlésével az {n} beszélgetés megmarad.
+483075a5	Frissítések
+3dd221a5	Engedélyezni ezt a műveletet?
+6a7b5b60	Nem engedélyezni
+fc1f469a	Engedélyezni az összes lépést ebben a beszélgetésben
+30a775e2	Engedélyezni ebben a beszélgetésben
+1de36893	Engedélyezni egyszer
+9dd51172	Az AI modell kértette ezt NEXUS-tól. Csak akkor engedélyezze, ha megfelel az Ön vágyának.
+b21654fe	Az összes lépés azt jelenti: NEXUS olvashatja és működtetheti más programokat ebben a beszélgetésben anélkül, hogy minden alkalommal kérne. Még mindig kér before küld, vásárol vagy törl valamit. Mozassa a húr egérrel átvétellezéshez, nyomja meg az Esc-t kétszer leállításhoz.
+3352afdc	Készül
+452925ec	Futtatva
+ec88aab2	Befejezve
+5579c3d4	Hibás
+a62b09bc	Mégrejtve
+fdb25855	Információ
+37c4fc8f	Figyelem
+f38d9cf1	Hiba
+99bf7f3c	Készül
+f4748112	befejezve
+3017562e	Jó éjszakát
+e9461a30	Jó reggelt
+183e60ec	Jó napot
+f1e04bf4	Jó estét
+8c82e9f2	Szabadíts fel helyet
+f7fd1517	Áramellátási beállítások
+9ecf41c9	Programok megjelenítése
+d1571f8e	Üresítés
+f75d96fe	Üresítse a Kosár?
+93c5a1d2	Összes tartalmát véglegesen törli.
+7bbd07a5	A Kosár üres.
+9a634e55	Nincs figyelmeztetni.
+f691d28a	nap
+dafcf969	Egészségügyi pontszám {n} / 100
+3101cf5e	Gép egészsége
+5162fccf	Ellenőrizze újra
+a49cb0af	Ez a számítógép jó állapotban van.
+94ee035e	Néhány dolog segíthet ennek a számítógépnek.
+5182ba4b	Ennek a számítógépnek figyelmet igényel.
+bb725971	Érezhető, hogy {n}
+4409f606	Időjárási adatok Open-Meteo.com-ról
+9ec2cf82	{place}-en {n} fok, {sky}.
+fd0fbc18	Ma várható
+5779b569	Ma nincs feladat.
+e240f62b	Késik
+cf7c064d	Naptárában
+4841b654	Emlékeztetők
+2a5da106	Elolvasás
+63e56357	{a} aktív feladat, {b} elvégezve tegnap.
+05df7b46	Az időjárás helyi módban kikapcsolva.
+718560a5	Adja meg városát a beállításokban, hogy lássa az időjárást itt.
+e3ad061f	A fókusz-szünet befejeződött. Idő a pihenésre.
+3bed1d2b	Fókuszidő
+7ed2622a	Fókusz-szünet, {n} maradt
+71057472	Szoctás befejezése
+e4a965ba	Maradj egy dolognál.
+cc5e1935	Hossz
+0a374e03	{n} perc
+36d9968e	Perc
+153f8a8d	Mire fog dolgozni?
+00f80204	A értesítések a végéig várnak. A emlékeztetők még megérkeznek.
+2f2dd703	Az áttekintések
+8fd4b30a	Még semmit mutat
+d979e1be	A NEXUS használatod itt jelenik meg az első üzenetek után.
+0334df12	Üzenetek 12 hét alatt
+423d554e	Napok sorban
+c7cf1ac5	Írt szavak
+2f4acb90	Elvégzett feladatok
+fc58e38e	Fókuszban
+a299e1c8	Mentett üzenetek
+a9e42092	Az elmúlt 12 hét
+286d8b9d	{n} üzenet az elmúlt 12 hétben
+70a27853	Napidő
+58bb93b7	Legaktívabb körülbelül {h}:00-kor
+01cd0fab	Modellek
+e65fb504	Akciók
+47bb036d	Ez a számítógépen számolt fel, amikor megnyitja ezt a nézetet. Semmit küld át.
+46db8732	Gyakorlati beállítások módosítása
+880c1535	Gyakorlati beállítás megtalálása
+2b1d9b64	Egér
+62399752	Zoom
+1c324cfc	kerék
+ccb0bed0	ESEMÉNYEK
+45424caf	ÉLŐ
+881c63cf	Élő
+35cb555f	GYORS AKCIÓK
+0d9de45c	Processzor, memória, grafika, tárhely és Windows verzió.
+908595bd	Útmutató, tour, gyorsútgombok és válaszok gyakori kérdésekre.
+0c041e6c	Még nem jegyelt fel semmit.
+45570065	Sötét
+fc321421	Éjféli
+8ad2f8cf	Világos
+94a0f307	Mint a Windows
+e9dd1fed	Kék
+2429cabf	Zöldkék
+a953c75c	Zöld
+f03bdf12	Lila
+8bb8038d	Rózsaszín
+15903060	Mézes
+4eaf7c92	Téma
+ac7ce48d	Fókuszszín
+7fa7d2d5	Saját szín
+7ef0ee25	Saját fókuszszín
+47889d0f	Üdvözlünk NEXUS-ban
+780ede26	Az Ön asszisztensa és vezérlőpontja ehhez a számítógéphez. Néhány percen belül beállítjuk.
+9a73db9b	Nyelv
+a9692818	Hogyan gondolkodjon NEXUS?
+a4c06b27	NEXUS egy AI modellre van szüksége, hogy válaszolhasson. Válasszon két módszer közül, és a NEXUS elvégzi a többit.
+20c07483	Mindig egy gombnyomás távolságán
+ca8617c0	Ezek a gyorsatalak minden alkalmazásban működnek.
+f8b0b94a	Egy kis ablak egy kérdéshez, bármit csináljon is.
+512900d7	Beszéljen és hallgasson, anélkül, hogy írná. Működik a NEXUS-ban.
+aec59911	Még ha a NEXUS bezárva is
+a78ed94a	Egy apró segéd, nincs ablakja, Windows-szal indul, és várja az első két gyorsatalat. Néhány megabajt használ, és soha nem kapcsol online.
+2d1d4ed0	Te menjed meg
+7f7080de	Minden egyszerre változik, próbálja ki.
+2c041143	Szövastagság
+069aeeb1	A betűfontok, színlátás, kontraszt és még sok más beállítások a Beállítások, Elérhetőségben.
+0f052b9d	Készen áll, {name}
+0bca3294	Kész
+fe925b4a	Egy rövid tour mutatja, hol van minden. Bármikor újraindíthatja a segítségből.
+0c42b5af	Most állítsa be az AI-t
+48dc7a50	Kezdje el használni NEXUS-t
+c197c7e2	Kihagyás
+19616170	Tour véglegesítése
+8dd31791	Kész
+83c2c3bb	Újdonság NEXUS-ben {v}
+ab43d664	Folytatás
+7ab7cde4	{n} nyelv
+1f17b169	Nyelvkeresés
+29814279	Még nem fordított. Válasszon egyet, és az AI modell fordítja.
+2d107cdd	Nincs megfelelő nyelv.
+6a95eda7	A szám megmutatja, mennyit fordítottak. A többi angolban marad, amíg az AI modellje befejezi, lásd Beállítások, Általános.
+13e38798	{n} szöveget fordítottuk.
+192b48da	Fordítás az AI modelljével?
+67f5f7ea	{model} fordítja a felületet {name}-re. Csak a gombok szövegei kerülnek elküldésre, semmi más. Néhány percet és legfeljebb {n} kérést vesz igénybe.
+78e3e875	Fordítás
+f3cf0edd	Ezt a fordítást emberek gondosan készítették.
+6418c1ef	Ezt a fordítást egy gép készítette, és hibákat tartalmazhat. {n}% fordított.
+4156cadd	{n} szöveg az Öné.
+45534c10	Jobbítsa ki az AI modellemmel
+1b638e95	Helyesítse a szövegeket
+2d1922de	{n} szöveget olvastunk.
+5c395d08	Fájl olvasása
+ae0ab8fe	Mentve.
+f521bb80	Visszafoglal minden korrekciót?
+f3e71992	Az Ön saját szövegei törlődnek ebben a nyelvbben.
+0650c681	Visszafoglalás
+963b3786	Minden visszafoglalás
+2e94d725	Keresse meg egy már látott szöveget, és írja jobban. Az Ön szavai előznek a NEXUS által hozottak előtt. Küldje el a fájlt a GitHub projekthez, ha mindenkinek kell.
+60b1c400	Szöveg keresése
+f9316cf4	kód
+8dc21305	Másolva
+d2477e6f	old. {n}
+b0620e11	Ez a fájl nem mellékelt a beszélgetéshez.
+d3cbf8bb	Megjelenítse ezt az oldalt
+b35135fa	képek
+26f38071	kész
+bfbdbd26	nem felelő
+8e8d7511	A NEXUS felírja, mit mondanak
+2a407f56	A meeting jegyzetek írása...
+dd8654c5	A meeting jegyzetekből
+d82ed17b	{n} feladat hozzáadva.
+5c0043b8	Kezdjen jegyzetelni
+5c6ea712	Elutasítsuk ezeket a jegyzeteket?
+1f533bc3	Az eddig felírtak törlődnek.
+02e429c3	Dobozás
+a0d29314	Futtatódik a háttérben
+b9a8e44c	Állj le és összefoglalj
+7f92cffe	Hozzáad {n} feladatot
+57687af3	Megnyitás a jegyzetemeiben
+35c6ef1b	Meeting jegyzetek
+d6c8e5c1	A NEXUS meghallja a mikrofonját és a számítógép hangját, például egy hívást Teamsben, Zoomban vagy a böngészőben. Felírja, ki mondta mit, és végén összefoglalja a döntéseket és feladatokat.
+b834558b	A felvételt magát soha nem menti, csak a szavakat.
+e949fa59	Senki nem csatódik a hívásához, és mások sem látnak semmit.
+5c241ff6	Égje el másoknak, hogy gép segítségével jegyzetel. Sok országban kötelező.
+14271e58	A szavak felismerése ebben a számítógépen történik.
+394f0f98	A szavak a Beállítások, Hang részben kiválasztott motorral ismertek.
+0583096b	Transzkript
+b5bdd13c	Ön
+69bad712	Más
+6c2388bd	Az első szavak kb. fél perc múlva jelennek meg.
+d1d746ab	képek
+ef46255c	eszközök
+c258fb47	Érzelősség
+395c1d30	{n} kontextus
+ddc97324	Modellváltás
+f605b909	Megjeleníti a szolgáltatói és ennek a számítógépnek minden modelljét.
+68704aed	MODELL KIVÁLASZTÁSA
+13a00924	Keresse meg egy modellt
+ca8edaf5	ebben a számítógépen
+8f73308a	online
+d9867a4a	ONLINE
+2db52a46	Még nincs készenlétben szolgáltató.
+702992c4	Modellek kezelése
+530aa88c	Amikor hely van
+ad4bbd04	Mindig
+b2ff2b29	Soha sem
+77fde519	Húzza be az oldal tetején lévő rövid vonal segítségével, és változtassa meg szélességét a széle.
+1c5c36fb	Szabad
+a5f1c79c	Kártyák a beszélgetés mellett
+ecd3f19a	Kártyák a tevékenység mellett
+2b5e063b	Válasszon bármilyen kártyát a címének. Bármelyhol elhelyezve marad ott, és megváltoztathatja méretét. Egy másik kártya közepén helycserét tesznek, egy szélein behelyeződik.
+b8774cd0	Helyezze vissza mindent helyére
+193f4337	Kártyák kiválasztása
+984019e6	Képernyők
+eda043e5	A többi kártya helyet vesz át egy elrejtett kártya helyén. Elrejtheti egy kártyát is a sarokában lévő három pont segítségével.
+84fc954b	Elrendezés
+09ea4ff9	Kapcsolat
+cc7373e9	Beállítás
+af34335c	Internet
+72e4a209	Ez a számítógép rendelkezik hálózati kapcsolattal.
+70920613	A helyi modellek és minden más ez a számítógépen továbbra is működik.
+0b610402	AI modell
+93eb4cb3	A jobb felső sarokban lévő szó összegzi mindkettőt. Csak akkor mutatja "Online", ha az internet és az AI modell rendben van.
+6403136a	{name} válaszolt {n}%-át az elmúlt hét kéréseiből.
+e094f737	Utolsó kapcsolat: {when}.
+ca01ad2a	Akcióit {host} segítségével kínálja.
+d34ead21	Program elindítása ezen a számítógépen:
+14416cba	Hozzáadás {name}?
+13b8daf1	Ez a bővítmény egy programot indít el ezen a számítógépen. Az internetről töltődik be és mindent megtehet, amit Ön is megtehet.
+fc1467ee	Bővítményei
+29ac3006	A bővítmények további akciókat és parancsokat adnak NEXUS-nak. Csak kérdezzen arról, ami kell: NEXUS maga választja ki a megfelelő programot.
+d6d19f40	Még nincs bővítmény
+0127af9e	Adjon hozzá néhány a következő listából. Mindegyikét újra eltávolíthatja.
+bf9e4949	A helyi mód aktiválva van, így az internetet használó bővítmények pihentetnek.
+5d2a8a05	Hozzáadás további
+a9dbb3b1	Keresés a könyvtárban
+07479d10	Ezer bővítmény mások által az AI programokhoz készítve.
+7589a310	Fájl vagy cím
+51f754b4	Egy bővítményfájl, egy szerver címe vagy egy másik AI program beállításai.
+4e2147ee	Ön maga készítheti
+a513bfd6	Bármilyen web szolgáltatást egy kis űrlap segítségével csatlakoztathat.
+335bbe86	Készen használatra
+cb3f23dc	Keresse meg egy bővítményt
+3ff50c63	Típus
+126913a7	Minden típus
+65798ad2	Kulcsad szükséges
+239b6c0c	Nincs illő bővítmény. Próbálja a fenti könyvtárat.
+68935b7c	Hozzáadta mindet.
+3013116a	Weboldal
+9258e3b8	A szavai ezekhez a műveletekhez küldülnek: {hosts}.
+cf53f195	A bővítmény működik.
+293cb23b	ÖSZEGE
+290bc5a1	ÖSSZEGEZEDETT
+df1ae590	Még szükséges: {what}
+846ecd26	Cselekedjen anélkül, hogy kérne
+a128b402	Más esetben a NEXUS kérdez meg, mielőtt egy bővítmény küldne vagy megváltoztatna valamit, és minden hozzáadott bővítmény művelete előtt.
+05dc6981	Újra csatlakozzon
+d788c7ac	A bővítmény mentve. Megadhatja a fájlt másoknak, kulcsai nem benne.
+a197a3d8	Kevesebb
+820786aa	{name} beállításai
+57734021	Használja {name}-t
+2d66688e	A kulcsai és beállításai is törlődnek.
+f7f62b49	Később
+2e6ade76	üres lehet
+89cee5f4	Mentve, végleges {k}
+f78d2c87	A kulcsok csak a Windows hitelesítő menedzserben tárolódnak ezen a számítógépen.
+b428d9b3	{name} hozzáadva.
+e2e43eb3	Ez a bővítmény egy programot indít ezen a számítógépen. Mindenet megtehet, amit Ön tehet, ezért csak akkor adjon hozzá, ha megbízik a készítőjában.
+82de6cd1	program ezen a számítógépen
+6f9a1161	A NEXUS megérti saját bővítményeinek, MCP szervereknek és a Claude Desktop, VS Code és más AI programok beállításait.
+e714d59a	Döntsön be egy címet vagy egy fájl szövegét
+69960bb6	Nézd meg
+7ccb86d6	Fájl kiválasztása
+44fc4b67	Az MCP nyitott könyvtára, ahol bárki közzéteheti. A NEXUS nem ellenőrizte ezeket a bővítményeket, ezért mindig megkérdez.
+0bc4ca1e	Például naptár, térkép, adatbázis
+3fa341cf	Semmit nem találtam
+3e4f6780	Próbáljon ki egy angol szót.
+adc589d7	Próbáld ki
+ee1cc402	Például busz menetrendek
+03b5cc4a	Mit csinál, és mikor kell a NEXUSnek használnia?
+e1031034	Például: A következő buszok egy megállóban. Használja buszokkal kapcsolatos kérdésekhez.
+0bb6d984	A szolgáltatás címe
+05b27778	Mi az "{name}"?
+f7106c4d	Példa a kísérletezésre
+2c4dbfa9	Küld vagy megváltoztat valamit
+c3eea61f	A NEXUS ezután minden használat előtt megkérdi Önt.
+95708061	Amit küldnek
+20d85316	A kulcsos mező neve, ha van
+cd1ac90c	Kulcs
+b3aa23a3	Előző oldal
+e83d9196	Oldal
+91f21316	Írjon be egy oldalszámot
+6f88c1e3	Következő oldal
+84504ede	Kérdezzen bármit erről a fájlról. A válasz itt jelenik meg, oldalszámokkal ellátva.
+ff73f6e6	A jelölt rész
+8c120710	Mit szeretne tudni róla?
+62625b69	Kérdezzen erről a fájlról…
+c34dc255	Mentve a jegyzetekhez.
+fa553fd0	Mennyibe az egy perc alatt
+6635cbeb	Mintegy egy perc
+227cf047	Mintegy {n} perc
+6ccb18be	Dátumok
+3e8b91ee	Összegek
+b6686383	Címek
+9202088e	Linkek
+37234bd1	Telefonszámok
+7decab7f	Oldalak
+871f67c3	Tartalom
+793b5d6d	Előnézet {name}
+a509e61b	{n} oldal
+856c5927	Keresés ebben a fájlban
+cb88a42b	Előző hely
+2f356e6b	Következő hely
+254b864e	Előző fájl
+e3a48d8e	Következő fájl
+0aadc361	Kleinabb ablak
+d7e1fb19	Teljes ablak
+950196fc	Eszközök
+b4a10f75	Rejtse el a felüteköt
+ad76b35a	Mutassa be a felüteköt
+8570fe3a	Zoom ki
+bb2c0f17	Normál méret
+a3583899	Zoom be
+1f337aa5	Teljes oldal vagy teljes szélesség
+13f2879a	Fordítás
+5c43cbaa	Folytatódik a {n} oldalon.
+97efdde1	Az elejétől
+dfe703f9	Kérdezzen egy részről
+c80d2053	Keretezzen egy ábrát, képletet vagy bármit másot, és kérdezzen NEXUS-tól róla.
+61cbd5dd	Az aktuálisan nyitott oldalon kezdődik. A kiejtelt sor jelölve van.
+35ba2d88	Csak szöveg
+1f0f9d08	Csak a fájl szövegét mutatja, ahogyan az AI modell olvasja.
+5d15ddfa	Megnyitás saját programban
+22d11cb5	Kérdezzen erre a fájlra
+7cfd61b2	Kérdezés
+2b760ced	Áttekintés
+6a494fba	Áttekintés
+ee203226	{n} slide
+e0f82a3c	Nem található semmi.
+419eed08	Írja be, mit keres.
+3cb5f181	Keretezzen arról, amiről többet szeretne tudni.
+0274af2a	Szavak
+a7c3f998	Olvasási idő
+a77b7d32	Ebben a fájlban nincs szöveg. Meg tud kérdezni arról, mit mutat.
+61c56a94	A fájl már nem ott van, ahol korábban volt. A NEXUS mutatja, mit olvasott belőle.
+094d0c01	Mutassa, hol áll
+da85fa8c	Gyakran említett
+4dd870fb	Választott szöveg
+56ae3bfc	Kérdezzen...
+743dd6ef	A jegyzetmeemberekhez
+de3bfdb0	Ezt a képet nem lehetett megjeleníteni.
+1fdaa851	Ezt az oldalt nem lehetett rajzolni.
+f97ba4f6	Oldal {n}
+12172b60	Kép a dokumentumban
+0ff01b6a	Jegyzetek
+021ceae1	Ütemények
+ce11bcc5	Az első {n} sor {m} sorból
+3cba657c	{n} sor
+3fd8d248	Összesen
+48078dc8	Átlag
+5d7dbfdb	Legkisebb
+9487b22f	Legnagyobb
+5a76e068	{n} különböző érték
+0806d7b1	Kattintson egy oszlopra a rendezéshez és a hozzáadott érték megtekintéséhez.
+eba70066	Az {m} fájl első {n}-e. Keresse meg a többit.
+3677e7d2	{n} fájl. Válasszon egyet, hogy megtekintse.
+d7b18b4b	Windows csak más programban játsza ezt a típust. A szavak ebből származnak.
+0a6b8020	Sebesség
+3866cfe2	Kb. {m} perc maradt
+f3da949d	Az {name} csatlakozott és válaszolt.
+a6f54640	Nincs kulcs a másolt elemek között. Másolja először a lapra.
+32bbbab4	Ingyenes, az interneten keresztül
+65a22c65	Google Gemini. Kb. egy percig tart.
+fb79614a	Beengedi a helyi mód, ezért nem használjuk az online modelleket.
+018cf2f8	Kapcsolja ki a helyi módot
+770d4f3e	Nyissa meg a Google lapot és jelentkezzen be.
+7116ab11	Nyissa meg a lapot
+4e1ed06a	Kattintson ott a „API kulcs létrehozása” gombra, majd másolja ki a kulcsot.
+35bf79f1	Vissenyezzen és kattintson Beillesztésre.
+b34a0288	Beillesztés
+a9af06da	Vagy írja be a kulcsot ide
+e9efc6ec	API kulcs
+db89a899	Csatlakozás
+0720e154	Az OpenAI, Claude, Groq, OpenRouter és más kulcsok is itt működnek. Amit ír, azt küldik a szolgáltatásnak, és a Google ingyenes kulcsával javíthatja termékeinek.
+ab3de9f4	Magán, ezen a számítógépen
+58d30561	Internet nélkül működik. A NEXUS mindent magától telepít.
+8a9b2ab6	Tovább használhatja a NEXUS-t. Ha bezárja, a letöltés a következő indításkor folytatódik.
+8285e8fa	Modell
+74fda2ac	Ajánlott
+6f6e8bf2	Ez a számítógép túl kevés memóriát vagy szabad helyet biztosít ehhez a modellhez.
+e055844b	Telepítsd fel nekem ({s})
+cf96dbf3	Egy ingyenes Alibaba modell (Apache 2.0 licenc) és a llama.cpp motor, mindkettő csomagösszehasonlítóval ellenőrzött. Amit írsz, nem hagyja el ezt a számítógépet.
+ef67bdec	Nem csatlakoztatva. A számítógépindeki modellek továbbra is működnek.
+83a3b800	Hangfelismerés
+f1e5ae0f	Telepítve és készenlétben.
+2c9fac75	Szóbeszéd helyett írásra van szüksége. Egy online modell sajátját hozza.
+013d6ddd	Letöltés ({s})
+c7f41969	Mikrofon
+0abaed3f	Megtalált
+c131dc4a	Nem találtak mikrofonot. Az írás is működik.
+d75aad01	Üres hely
+e2e5e671	Csak {s} szabad a lemezen.
+f8a66fd7	A NEXUS készenlétben
+bb8c6c4a	{model} válasz, {where}-en.
+e7e63923	{name} segítségével
+fc9fd0f9	Küldöm a kérdésemet
+6df29b97	Ellenőrizve
+9632c2ee	Készítsük fel a NEXUS-t
+0837a3d6	Beállítás
+1a1d17e8	Ne jelenjen meg a kezdetben
+0c06d73e	Minden modell
+ea76624f	A NEXUS megtalálta {m}-et és használja.
+d846cabe	AI modell telepítése: {p}
+6a4b49dc	A NEXUS még nem tud válaszolni, mert nincs AI modellje.
+98bfff6f	Előkészítés
+98ea969b	Integritás ellenőrzése
+f8f61215	Tesztkérdés felvetése
+c9b37cc8	Telepítés
+dcee83c0	Minimális
+0ff87f71	Újraállít
+74642b7a	Maximális
+6e230e94	Frissítés
+a7c14202	Megtalálja a NEXUS beszélgetéseit, feladatait, jegyzeteit, eseményeit, dokumentumait és minden parancsát.
+19e3186d	Keresés...
+2b54531c	Keresse meg a beszélgetéseket, feladatokat, jegyzeteket, aktivitásokat és parancsokat
+d84134ed	Értesítések, {n} figyelmet igényel
+381d190f	Értesítések
+6838e4de	Megnyitja az aktivitást. A szám jelzi az eddig nem látott figyelmeztetéseket és hibákat.
+4b058728	Beállítások
+b01ecacf	Modellek, hang, megjelenés, hozzáférhetőség, adatvédelem, gyorsatalancsok és frissítések.
+d5430519	Profil: {name}
+cd17328e	Profil
+e53ee0f4	Az Ön neve és képe, ahogy a beszélgetésekben látszik.
+5b0d158c	Minden áttekintésben. Ön választja ki, mely kártyák jelennek meg itt.
+413fe054	Beszélgetései NEXUS-szel, beírva vagy szóban.
+b082350f	Hogyan teljesít ez az ordinateur, élőben és idővel.
+c68d509e	Minden, amit NEXUS tett, idővel és részletekkel.
+d08919c3	Navigáció
+f7e7b262	Húzza el a mellékszínt moztásához
+51707928	Fő
+558413c8	Összes beszélgetés
+0e48355b	Keresés, átnevezés, tűzés, mappákba rendezés, exportálás vagy törlés.
+eaa2bc0f	BESZÉLGETÉSEK
+9b41685b	{name} neve és utasításai
+2f38cfdb	Amit NEXUSnek tudnia kell ebben a mappában minden beszélgetésben.
+0ec36021	Új beszélgetés {name}-ben
+c88fc7cf	A beszélgetései itt jelennek meg.
+3972b995	Ról NEXUS-ról
+a1d697ed	Verzió, licenc, adatvédelem és frissítések.
+b3cc430f	Az AI modell állapota
+660ec0f4	kész
+ef402832	Széles oldalsáv
+27058882	Szűk oldalsáv
+4220c9fe	Összehípzi a bal oldali képernyőket és beszélgetéseket ikonokra, vagy újra megnyitja.
+49815179	Indul
+a3f8077f	Munkahelyének betöltése
+6ef27cbf	Csatlakozás az AI-hoz
+eb9ed0ff	Üdvözlünk vissza, {name}
+11827bdc	NEXUS indul
+cf936b69	Egy pillanat...
+468242dd	Gondolkodik
+3c88b4f7	Beszél
+740baeaf	Leírja, amit mondott...
+a8883ef0	Megszakítás
+24c5991f	Küldés most
+856a85a2	Hallom Önt. Egy rövid szünet küldi el.
+8765c458	Beszéljen most. Egy rövid szünet küldi el.
+d7611801	Egy pillanat.
+dab7d119	Nyomja a köret a megszakításhoz.
+4a5190f5	Meszakítsa be a beszélgetést
+72ea4baf	A szavai a vágólapban vannak.
+650e72a3	Diktálás
+cf348563	Eddig írt
+9f29d8d6	Beszéljen. Minden szünet mondatot ír a kursor helyén.
+b85da36b	Írok...
+aa5b1da8	Nincs "um", pontozással
+4eafbcaf	A szöveg a vágólapban van.
+1f2a18ec	Nincs jelölve. Mondja, mit írjon NEXUS, és megjelenik a kursoron.
+e43cd098	Előkészítem...
+e4d54f63	Helyettesítés
+0f317948	Beillesztés
+58fb56ef	Újra
+be773fd6	Vagy mondja, mit kell megváltoztatni...
+4c9ee9ba	Például: egy udvarlisztást kérő udvarias e-mail
+c42bdd60	Mit kell, hogy NEXUS csináljon
+41d0c56b	Előrehaladás
+8e2f9a9d	Megnyitja a ablakot
+c8e05453	Húzza bárhova. Kattintson, hogy újra megnyissa.
+a9e8c7c5	Húzza mozgatni
+50fab492	Írássegéd
+4b7aa7f2	Minimálissá teszi gombba
+26df2e16	A NEXUS képernyőn egy kis kerek gombként marad, és hallgatni és beszélni kezd.
+5e521e0a	Engedélyez minden lépést
+22cc43ca	Nyomja a köret és beszéljen, vagy írja be az alatta.
+5858a554	Vagy írjon ide…
+975d46f3	Helyezze vissza sorába
+1dab72ed	Mozgjon balra
+7537c526	Mozgjon jobbra
+924a317a	Helyezze szabadon
+d5aae6cc	Osztály más oldalára
+76ba4729	Kinyitás
+85eeaaff	Bukja be címkéhez
+64cb88d2	Nagyobb
+3dfa3cdb	Kleinebb
+7c6c4fef	Elrejtés ennek a kártyának
+cfc8f3c3	Kártyák kiválasztása
+f9a6312b	Opciók a „{name}” kártyához
+bd5eedc9	A „{name}” elrejtve van.
+71fd4acf	Visszavonás
+c63563cd	Magán beszélgetés. Törlődik, amikor a NEXUS bezárul.
+5ed1ad94	Most a szálban vagyön.
+0c5667c2	Beszélgetés átnevezése
+b0b13f81	Lepesztés
+d4479a34	Rögzítés
+0fd3d5fb	Mover a mappába
+7a8f26cf	Mappanev (üres, ha nincs)
+7f2c2a34	Mozgatás
+69a45d3e	Export Markdownként
+d333dd9e	Törlés a beszélgetés?
+c4b2d066	A „{title}” és az {n} üzenete véglegesen törlődik.
+ac259973	Kérjük, nyissa meg először egy beszélgetést.
+0f379f4a	Még nincs válasz.
+bbbba2e1	Ikona mérete
+6e2f0950	Beszerzési sebesség
+145497e5	Megtörténte a mentett üzeneteiből.
+de060bd8	Mentve. Keresd meg a munkaterületen a Mentett alatt.
+a341722a	Az utolsó válasz nem tartalmaz listát.
+b92313e6	Összefoglalja néhány mondatban.
+9b56b3c2	Magyarázza el egyszerű szavakkal, egy példával.
+d8cff534	Meséljen bővebben a legfontosabb pontról.
+d81fd118	Mit csinálnál ezután?
+0694716a	A válaszokat hangosan elolvassa.
+39130352	A válaszokat már nem olvasja fel.
+94364923	A ellenőrzés megtörtént. Az eredmény a tevékenységben.
+02637fb2	Az asszisztensnek és a tevékenységnek van jobb oldala.
+a11fb11c	Élő olvasás ennek a számítógépnek
+7f97e88c	Adjon fel egy feladatot
+f0424499	Mentse el egy jegyzetet
+0d7ebdd2	Emlékeztessen, például 10 perc nyújtás
+42795d36	Tartsa meg egy tényt későbbi beszélgetésekhez
+a22de0a4	Mi fontos ma
+8140bab8	Indítsa el egy fókuszbeli munkameneteket
+7371ed97	Csevegjen {name}-nel anélkül, hogy írná
+a471add7	Kattintson a képernyőképről
+5bac5ef4	Beilleszteni a másolt szöveget
+b13222ac	Nem tárolt beszélgetés
+66ea4a42	Minden parancs
+fde2f81f	Nincs szöveg a vágólapban.
+1c858754	Magyarázza el a kódot
+5549070e	Magyarázza el lépésről lépésre ezt a kódot.
+ab3be7dd	Hosszan csökkentése
+a9f3eb02	Feladatokká alakítása
+1e33456a	Egyszerűen magyarázza el
+94a3b500	Mélyebbre
+1dcca98d	Mit tegyünk tovább?
+951d0cd3	Hozzáadni {n} feladatot?
+ff763dee	Feladatok hozzáadása
+93ae68c7	Tegnap
+4d56d846	Holnap
+8ef401b7	Minden helyén van.
+acec7179	A méret megváltozott.
+90c84d42	Vissza a szokásos méretre.
+8f62103e	A modell válaszolt az utolsó kérésre.
+33558c7e	KÉSZÜLÉK
+d4ca83ad	A modell a következő üzenetével indul.
+cdda2cd4	KÉSZ
+f73d8dd4	{name} beállítva. A következő üzenetével érintkezik vele.
+06b6a1c0	INGYENES
+e131889d	{name} nem válaszolt egy pillmertem. Ez a saját problémája, és általában néhány perc alatt megoldódik. NEXUS önmagában újra ellenőrzi.
+e0819448	OFFLINE
+0f49d818	A helyi modellt futtató program nem válaszol.
+1416f5d5	Nincs internetkapcsolat, és ez a modell az interneten érhető el.
+7e4f83d3	BLOKKOLVA
+a6f68efb	NINCS MODELL
+2c2801fb	Még nem választott AI modellt.
+6b9dd82c	{a} jelenleg nem válaszol, ezért {b} segít. NEXUS önmagában visszatér a választásához.
+bc3b88aa	Online
+c47c37c8	Offline
+ed8f55d4	Nincs internetkapcsolat. A helyi modell továbbra is működik.
+705f79e1	Nincs internetkapcsolat. Az online modellek csak visszatérés után válaszolnak.
+fc161038	AI ingyenes
+758b31c0	AI offline
+f46384d3	Az internetkapcsolat működik, de a helyi modell nem válaszol.
+cfbe93bb	Az AI blokkolva
+d0da6f6d	Az internetkapcsolat működik. Még nem választott AI modell.
+f9dfb89d	Az internetkapcsolat működik és az AI modell készenlétben.
+7fadd481	Blokkolva a mikrofon hozzáférése. Engedélyezze a Windows Beállítások, Magánélet és biztonság, Mikrofon alatt.
+7bcd5d33	Nem található mikrofon.
+8eb7dab4	A hangfelismerés online szolgáltatót igényel kulccsal, vagy egyszeri offline letöltést. Nyissa meg a Beállítások, Hang.
+135e1bcd	Senki nem beszélt, ezért a mikrofon újra bezárult.
+82949488	A kód megjelenik a képernyőn.
+adca3024	Van egy hang {language} nyelvre. Letölthető a Beállítások, Hang alatt.
+af2686d1	Jelenleg nem elérhető online hang. A Windows hangja beszél, amíg egy elérhetővá válik.
+72a2347a	{a} hangja elérte a kulcsod napi limitét. Ehelyett {b} hangja beszél.
+aa4654a4	Nem sikerült lejátszani az hangot.
+381f6ed9	A Windows nem telepített hangot tartalmaz.
+b03407a9	Ez a számítógép nem beszél {language} nyelven. Az internetkapcsolattal NEXUS elolvassa.
+599b0445	Valami hiba történt az interfészben
+1a43a2ac	Újfrissítés
+ca2e3400	A rendszerellenőrzés sikeresen befejeződött.
+3862087d	Esemletfolyamat
+5454ca6a	Nincs esemény, ami illik
+a29bda24	A rendszerellenőrzések, üzenetek, feladatok és figyelmeztetések itt jelennek meg, ahogy előfordulnak.
+ee76844f	RENDSZER NAPLÓZÁSAI
+99244977	A tevékenység exportálva.
+2f9f1aec	TEVÉKENYSÉG
+b31b1024	NEXUS MŰKÖDÉSI ESEMÉNYÁRAM
+2c8a2b36	Keresés és szűrés
+1ec75bec	Keresse meg az eseményeket szavakkal, kategóriával vagy dátummal.
+e86349d3	Exportálás
+ff3c008d	Exportálás CSV-ként
+17cb7691	Exportálás JSON-ként
+c788c586	Rejtse el a jobb oldalt
+cd3bcc0d	Mutassa meg a jobb oldalt
+eb446100	Az új események itt jelennek meg, amint megtörténnek.
+cfa32b9b	Továbboldás a tevékenységen
+1697861c	Törli az események listáját, miután megkérdezi Önt. A beszélgetések és feladatok megmaradnak.
+fab7f0f3	Továbboldam az összes tevékenységet?
+925d1087	Minden rögzített esemény véglegesen törlődik. A beszélgetések és feladatok nem érintettek.
+ff36a250	Összes kategória
+24f5d5d0	Dátumsáv
+77399ff3	Bármilyen dátum
+ba4b8279	7 nap
+49d99847	Kulcsa nem lett elfogadva
+a5d24a33	A kulcsának nincs kvótája
+e09d3847	Nem elérhető többé
+5ba69a11	Túl sok időt tartott
+fcde5a01	A kulcsának korlátja elérve jelenleg
+4ecd182b	Túl terhelve
+e6b5db93	Nem elérhető
+9a5e00f5	A beszélgetés túl hosszú
+66ec757d	Beállított a helyi mód
+b17cf7d8	A program nem telepítve
+3c564bba	Nem fogadta el a kérést
+df54f508	Működik
+539ee895	Várja jóváhagyásod
+56d6cf67	Elutasítva
+72101bbb	{a} nem válaszolt: {why}. Beállítások, AI szolgáltatók alatt kikapcsolhatja.
+bc142250	{b} válaszol {a} helyett
+fea49af5	Halmazkodás leállítása
+ba7aee6f	Üzenet mentése
+d5d8a4cf	Újragenerálás
+066ab176	Ezt a válaszot újra generáljam?
+be2f7302	Ez a válasz és az összes későbbi üzenet helyettesítve lesz. Használjon egy ágat, hogy megőrizze őket.
+869d262f	Idehivatkozás
+af92a0a4	Mentés jegynek
+e0ac523c	{name} {time}-kor
+b1f9eff7	Üzenet műveletek
+1795b591	Gondolkodik...
+8e2e13e7	Érzelmi folyamatok
+3ad2e540	NEXUS gondolkodik
+75405be0	Hang előkészítése...
+ac39ad97	BESZÉDES
+0d34ae95	GENERÁL
+76984918	NINCS VÁLASZ
+d7e8fab4	HIBÁS
+fa51f92e	LEÁLLT
+3306b1a2	GENERÁLT
+04c83daf	Minden megjelölése
+d7dd5338	Megállítja a hangot és egyszerre megnyitja a teljes választ.
+6452aebd	Továbbiak megjelölése
+d6e9bfad	Kevesebb megjelölése
+276ba7f7	Folytatási módok
+e13c8d17	Szerkesztés és újra küldés
+bfeb2eea	Üzenet szerkesztése
+1cdfe80c	A későbbi üzenetek lecserélődnek.
+121c8c1e	Újra küldés
+e9a3961a	Szia {name}! Én {bot}, az AI asszisztensöd. Ittem, hogy segítek kérdésekben, elemzésben, tervezésben, kódolásban és még sok másban.
+c3472c71	Szia! Én {bot}, az AI asszisztensöd. Ittem, hogy segítek kérdésekben, elemzésben, tervezésben, kódolásban és még sok másban.
+45cb6570	Ez a beszélgetés a “{name}” mappában kezdődik.
+cd22d4fc	Állítsa be egy AI modellt a kezdethez. A /help típusú parancsok már működnek.
+81b4a712	Modell beállítása
+df23dd6f	Mivel szeretne foglalkozni ma?
+cbe7b7ea	Keresés ebben a beszélgetésben
+ed054c87	Nincs találat
+ca660309	Előző találat
+2e113a49	Következő találat
+1d3e3ff7	Korábbi üzenetek betöltése
+fdbcfc86	Scrollolás az utolsó üzenethez
+f2394270	NINCS KIVÁLASZTOTT MODELL
+3922c5c0	LOKÁLIS INTELLIGENCIA FELÜLET
+79c6bf2a	FELHŐ INTELLIGENCIA FELÜLET
+edd1876c	AI MAG ÁLLAPOT
+48bea6ce	NEM BEÁLLÍTVA
+53a49a10	LOKÁLIS LLM FELÜLET
+80771cfa	MODELL
+439d86d4	Az, amelyik válaszol üzeneteire. Cservelje ki a státusz mellett lévő gombbal.
+43c06abc	Beállítások
+90bd9f58	KONTEXTUS HOSSZA
+d6c4ad71	Mennyi szöveget képes tárolni egyszerre az erőforrás. Egy token kb. háromnegyed szó. Az idősebb üzenetek elhagyódnak, ha a beszélgetés meghaladja ezt.
+d945d814	Nem publikálva
+fb4932f7	VÁLASZOK
+8f79e623	Az összes beszélgetésben kapott válaszok.
+9f2cd159	ÜZEMIDŐ
+d23e5a32	Hogyan válaszolt ez a szolgáltató az elmúlt hétben. A saját internet problémái is számítanak.
+d810d104	Még nem mérve
+bd304b41	KONVERSÁCIÓS STATISZTIKÁK
+c7555221	Összes beszélgetés
+ef6d2a10	A számítógépen tárolt beszélgetések.
+c69dc346	Cserélődött üzenetek
+9cb953d0	Az Ön üzenetei és a válaszok együtt.
+429eaf67	Átlagos válaszidő
+1cf2e12e	Az elküldés és a teljes válasz közötti idő. A lassú számítógépen futó helyi erőforrások emelik. Az Ön engedélye várása nem számít.
+e89ce9d2	Sikertulási arány
+91462981	A kérések aránya, amelyek válaszral zárultak.
+5848d53a	{name} AI ASSZISZTENS
+6b18eb55	MAGÁN, TÖRLŐDÉS ZÁRÁSKOR
+9aff19c9	Új privát beszélgetés
+cca14405	Beszélgetés, amelyet nem tárolunk. Törlődik, amikor a NEXUS bezáródik.
+76ec545e	Szűk vagy széles oldalsáv
+e686d5b2	A NEXUS offline, és figyeli a rendszerét. A helyi modellek még működnek.
+7295751c	A NEXUS figyeli a rendszerét. Állítsa be egy AI modellt, hogy elkezdeni beszélgetni.
+fc7c69ca	A NEXUS figyeli a rendszerét. Az AI szolgáltató egy pillanatra túlterhelve, és automatikusan újra ellenőrizni.
+13c9974f	A NEXUS online, és figyeli a rendszerét. Készen áll segíteni, válaszolni és elvégezni dolgokat.
+8ea4428e	A NEXUS figyeli a rendszerét. Az AI modell akkor indul el, amikor valamit kér.
+3e53ba9a	AZ ÖN AI IRÁNYÍTÓKÖZPONTJA
+b8b71563	RENDSZER OFFLINE
+843884ef	RENDSZER ONLINE
+22cf4ca0	IDŐVONAL
+bb627aef	Idővonal tartomány
+ed653c72	Nincs tervezett.
+dc102cf9	Feladat elindítása
+496159f1	Lemezaktivitás
+813ebaea	RENDSZERFIGYELŐ
+924010f2	Rendszer megnyitása
+0431087a	Erőforrási előzmény. CPU most {cpu}, memória {mem}, lemez {disk}, hálózat {net}.
+9b6c02ea	GYORSPARANCSOK
+02a0823e	LEGUTÓBBI BESZÉLGETÉSEK
+fc94ca24	Még nincs beszélgetés
+cb8a64fd	Kérdezzen bármit NEXUS-tól az alábbiakban, hogy elindítsen egyet.
+740f2048	Használat
+c33e4eae	MEMÓRIA
+cf150a46	TÁRHELY
+eef6e76e	AKKUMULÁTOR
+54ddeb72	Csatlakoztatva
+dd1d5397	Nincs akkumulátor
+292f32e3	Minden kártya elrejtve
+b6f603d9	Időjárás a városról
+7eef5196	Napi tájékoztatás. A név küldődik az Open-Meteo-hoz, ha megjelenik az időjárás.
+2e4705a5	Például Lisszabon
+508a5841	Nyelv és hely
+00c560ff	Több mint 200 nyelv, Afar-tól Zulu-ig.
+bb8d1b9f	Időformátum
+a9cbac3a	Az asszisztensöd
+2db11ae8	Az asszisztens neve
+6277ad5a	Megjelenik a beszélgetésekben. A hangos aktiválási szó "Nexus" marad.
+7fc37623	Válaszok stílusa
+c0cc603d	Egyensúlyos
+63dd1ab9	Rövid és közvetlen
+1d9e429e	Barátságos
+f838ade2	Professzionális
+931c451c	Kitartó tanár
+a9952b88	Kreatív
+0a8987c5	Javaslatok a folytatásra
+2b11376b	Kisebb gombok az utolsó válasz alatt.
+ab8e924a	Indítás
+bd01d08f	Első képernyő
+11f6d87b	Áttekintés
+da502cc7	Asszisztens
+8f3184bc	Rendszer
+4f5b380d	Indítás animációja
+bf2098b8	Indítás Windows-szel
+42ab5b28	Indítás a rendszerküvegben rejtve
+edc84236	Alkalmazkodik, ha NEXUS Windows-szel indul.
+031cea9e	Folytatja a futást a ablak bezárása után
+6638e314	A NEXUS a rendszerküldényben marad, így a emlékeztetők működnek.
+f6d019f2	Windows értesítések
+ada3127a	Értesítsen, ha egy válasz háttérben befejeződik
+4ef0ddc5	Hangok
+07ca54f5	Csendes hangok üzenetekhez, hallgatáshoz és időzítőkhez.
+478503eb	Útmutató
+e330a337	Csatlakozva. {n} modell elérhető.
+7d1bdd28	LOKÁLIS
+7ce203fe	ALAPÉRTELMEZETT
+99de775b	Az összekapcsolási beállításai és a tárolt API kulcsa törlődik. A beszélgetések megmaradnak.
+6c7ad6ab	Blokkolva a helyi mód miatt.
+27e7d69c	Endpoint
+17e29b94	A Windows hitelesítőkezelőben tárolva, végződik {k}
+967a8349	Kérem, írjon be egy új kulcsot helyettesítéshez
+9dfa5840	Ragadja be kulcsát
+e0f3b6b7	Tesztelje az összekapcsolást
+8be4effe	Törlés kulcsot
+0f070a17	Alapmodell
+a37c3866	Válassz...
+76898de6	Ez a szolgáltató nem publikálja a képességeket. A modellnév alapján becsüljük.
+274f2b7d	Szolgáltatók
+c599a550	Az online szolgáltatók kapják a beszélgetések üzeneteit, fájljait és eszközeredményeit, amelyek őket használják. A helyi szolgáltatók mindent ezen a számítógépen tárolnak.
+dff28088	Ha egy modell nem tud választ adni
+34115895	Automatikus átváltás más modellre
+69218e59	Egy online modell után legfeljebb öt másik online modell a szolgáltatói közül követ, egyik sem drágább, majd a számítógépen lévő modellek. Egy helyi modell csak más helyi modelleket követ, így egy magán beszélgetés soha nem megy online. Minden válasz megmondja, melyik modell írta.
+5afedad7	Generálás
+46808f2f	Gondolkodási erőfeszítés
+75fba398	A gondolkodó modellekhez. Minél magasabb, annál lassabb és alaposabb.
+eca203d3	Modell alapértelmezése
+b1dd9521	Alacsony
+09be5f96	Közepes
+be0a061d	Magas
+47e978a9	Minél alacsonyabb, annál előretekintőbb. Figyelmeződik azok által, amelyek nem fogadják el, beleértve a jelenlegi Claude modelleket.
+68afc509	Leghosszabb válasz
+8b88de0b	Személyiség és utasítások
+95a14352	Minden beszélgetéshez hozzáadva.
+b2f589a8	Például: Válaszolj rövid. Magyarázd el a kódot lépésről lépésre.
+b6e0937b	NEXUS könnyű motorja
+de4b2e45	Egy nyomásra telepíti mindent, ami egy privát modellnek kell. Sokkal kisebb, mint más helyi AI programok.
+543a0e8c	AJÁNLOTT
+315033ef	AKTÍV
+1caf5a04	Bármikor újra telepítheti.
+6b93c9d0	Telepítés ({s})
+b3041acc	Telepítsük be {m}?
+0d692689	Ez letölti kb. {s}-t az hivatalos Ollama könyvtárából.
+37d5b10f	Ez letölti a modellt az hivatalos Ollama könyvtárából.
+9b2951ac	A NEXUS ezután teszteli egy kérdéssel, és aktív modellé teszi. Telepítésével elfogadja a licencét.
+81789fcb	Az Ollama, ami futtatja, még nem itt van. A NEXUS először telepíti (kb. 2 GB-ot több).
+b50cbd40	Telepítés
+d300f7e8	{m} most az aktív modell.
+ff796ccb	KÖNNYŰ
+469a199d	EGYENSÚLYOS
+ca33a2ac	MAGAS MINŐSÉGŰ
+10605a1a	Jó illeszkedés
+31953d77	Szứng jó illeszkedés
+72b219ab	Lassáb lesz
+4e6387ed	Nem elég memória
+fa0d176a	Ez az informatikai gép
+84e9f1ae	memória
+8b702f7d	{n} hely szabad a lemezről
+ab211074	Egyéb programok helyi AI-hoz
+0ca9419a	Fugyol, {n} modell
+8102634d	Telepítve, nem fut
+538c8aac	Nem telepítve
+ee3fbfc3	Telepítsük be az Ollamát?
+18e5cb12	A NEXUS letölti az Ollama hivatalos telepítőjét az Ollama GitHub kiadásokból (kb. 2 GB), ellenőrzi a közzétett ellenőrzőösszegét és aláírását, majd telepíti a felhasználói fiókjához.
+8cbb7b03	Indítsa el helyi szerverét az LM Studio-ban.
+1f01df71	Újra keresés
+a42aa979	Telepített modellek
+53cda880	BETÖLTVE
+3039287f	Frissítés {m}
+e4b332b9	Ez {s} helyet szabadít fel. Az Ollama-t használó más alkalmazások is elveszítik a modellt.
+2c21b76b	Még nincs helyi modell
+51e79839	Válasszon alulról. Működik internet nélkül is.
+d63d793b	A modellek {s} helyet igényelnek a lemezről.
+3cd449ee	Ajánlott ehhez a számítógéphez
+6964bb19	Letöltés
+1206391b	Szükséges memória
+5e828386	Várható sebesség
+5aea8c26	kb. {n} token/másolat/másodperc
+540c172d	Képességek
+bde64e3e	Szöveg
+58c031d4	Licenc
+68a76241	Telepítve
+7f26d281	A sebesség egy becslés a tipikus memória sávszélesség alapján, nem mérés.
+8bdedc96	Csak ajánlásokat mutatni
+8e4ffdf2	Minden javaslatot mutatni
+5e5fd281	Más modell, például qwen3.5:9b
+e7f0c23f	Más modell neve
+8ad6f041	Modell fájlok
+a4868d0a	A GGUF fájlokat ezekben a mappákban hozzáadhatja Ollama-hoz. Az LM Studio mappája automatikusan beépült.
+25cbc9cf	{m} hozzáadva.
+de73bb88	Mappa hozzáadása
+756aa7cb	Ügynökség
+b4b0971e	Ollama automatikus elindítása
+9e9a559e	Csak akkor, ha helyi modell aktív. NEXUS újra leállítja, ha bezárja, hacsak nem futott már.
+3baff198	Kontextus hossza
+34fd903d	Mennyit emlékszik vissza a helyi modell egy beszélgetésből. Több több memóriát igényel.
+efbf31af	Tartsa a modellt emlékezetben
+af943fd0	Együttmossa ki
+acec3801	5 perc
+80e4b47f	30 perc
+dbed26fe	2 óra
+c303739d	Amíg bezárásig
+6a49a9ec	Grafikai gyorsítás
+dd3fdb18	Az automatikus a legtöbb számítógéphez megfelelő.
+616a6784	Automatikus
+0dfb88f7	Csak a processzor
+0fde0947	Minden a grafikus kártyán
+1a29ff2a	Színek
+a6478e7c	Méret
+6be1467a	Ctrl és aegérkerékkel is, Ctrl+Plus és Ctrl+Minus. Ctrl+0 visszatér 100%-ra.
+5a602a59	Csak a betűk. A felosztás helyet ad nekik.
+8f067d51	Csak a szimbólumok, mindenhol a NEXUS-ban.
+cb2d14ec	Üzenetek szélessége
+b89ead86	Kompakt
+77501a0a	Széles
+f0582e90	Teljes szélesség
+e3b6de70	Világítás és mozgás
+fd560de5	Színintenzitás
+47318a8a	Animációk
+a8f2bb22	Globus
+45622416	Egy álló globus szinte semmit nem fogyaszt.
+361987ac	Magas minőség
+6dbf9171	Állandó
+0dc6b4aa	Ki
+d612af87	Használja a grafikus kártyát a rajzoláshoz
+f628ca7b	A újraindítás után lép életbe. Csak akkor kapcsolja ki, ha kijelzőhiba látszik.
+4bdd75bd	Nyissa meg a szűk oldalsávot, ha a mutató rá van
+100f224d	A mutató felett helyezkedik el. Az alsó sarkában lévő nyíl mindig szűkíti vagy szélesíti.
+a7193e70	Magyarázat a mutató helyén
+ac082215	Megmutatja, mit tesz egy gomb vagy kártya, egy pillanat múlva.
+e47e61ec	Név és magyarázat
+25feaf9f	Csak a név
+7ea7cae3	Rejtse el, amit nem használ. A többi kártya helyet foglal. Ügyeljen a kártya sarójában lévő három pontra is.
+5fc82bb3	Mutassa meg az összes kártyát úgy, ahogy tervezve volt
+5ee7339b	Olvasási beállítások
+31025b84	Betűkészlet
+91e722fb	Az Atkinson Hyperlegible és OpenDyslexic könnyebb olvasásra készült.
+18785ad8	A gyors barna róka átugrik a lusta kutyán. 0123456789 Il1 O0
+8ce30f97	Ülletrakás az üzenetekben
+a0514ee8	Látási beállítások
+dc2a9fd1	Magas kontraszt
+d08884fc	Erősebb szöveg és keretek.
+8ad9dc33	Színlátszás
+276dc1a9	Megváltoztatja az értelmet hordozó színeket, például finom, figyelmeztetés és hiba. Egy ikon vagy szó mindig ugyanazt jelenti.
+0016ab68	Standard
+7dc4c36b	Nehéz megkülönböztetni a piros és a zöldet
+49708981	Nehéz megkülönböztetni a kék és a sárgát
+5d8bc8e3	Nincs szín
+54dd77bd	Egyszerű felületek
+3ccbf5b1	Nincs gradiens, mintázat és ragyogás.
+a2f54b86	Aláhúzott linkek
+5bc7ddc7	Erős fókuszkeret
+cf069942	Egy vastag keret az érintővezérlő körül, amely a billentyűzeten található.
+fea805ef	Mozgás és nyomás
+aed7ecc7	Csökkentse a mozgást
+e040873f	Nagyobb gombok
+d5e1f3fd	Könnyebben érhető el rezgő vagy ujjakkal.
+3a94a993	Mikrofon gomb
+9fb4a441	Egyszer kattintás, szünet után leáll
+e2057a1e	Hallás- és képernyőolvasó
+58e14769	Hirdesse a válaszokat a képernyőolvasóknak
+8785ccf3	Villogassa a ablakot válaszok és emlékeztetések esetén
+2912451c	Egy lágy villogás helyett hang.
+2f317917	Tisztítsa meg ezt az oldalt
+25d74f47	Windows hozzáférési beállítások
+8811c2c5	A természetes online hangokhoz Microsoft Edge és internetkapcsolat szükséges.
+1bb24262	Betöltés a természetes hangok...
+71f00434	Természetes hang
+8f034ebf	Minden nyelvének saját hangja van, és a NEXUS magától változik. A „Multilingual” hangok egy hangon sok nyelvet beszélnek.
+6803cec6	Hallgatás
+a9e29342	Nincs hang hallatsz. Ellenőrizze, hogy ez a megfelelő mikrofon, és hogy nem van némítve.
+4d35eae3	Próbálja ki a mikrofonot
+6dc366e1	Ígyen valamit. Csak a hang számít, a zaj nem.
+f3439f53	Megmutatja, mit hallgat a NEXUS, és mely szavakat érti. Semmi nem ír és nem küld.
+1c03065f	Természetes hangok ebben a számítógépen
+089a1e9d	Internet nélkül beszélnek, és a szöveg itt marad.
+a7a0c357	Nincs online hang, ami ezt a nyelvet beszélne, ezért ezt használjuk. A licenc magánhasználatot engedélyezi, nem kereskedelmi.
+3da845b1	Használható, ha nincsen elérhető online hang.
+eff6082b	Egy egyszeri letöltés {s} fájlhoz, ellenőrzve a checksum-nel.
+c7d4240e	Bármikor újra letöltheti ezt a hangot.
+3f50f8aa	{name} (online)
+92b8d84e	{name}, nem csatlakozva
+2ec7f940	Ücretsiz Gemini kulcsalval Google felhasználhatja a felvételeket és szövegeket termékeinek javítására.
+9c17ca94	Csatlakoztassa Gemini-t, OpenAI-t vagy egy kompatibilis szolgáltatást, hogy használhassa az online hangokat sok nyelven. Gemini-nek ingyenes szintje van.
+d66582c3	A Claude nem rendelkezik hallgatási vagy beszéd szolgáltatással. Meg tud válaszolni: egy másik szolgáltató vagy ez a számítógép végzi a hallgatást és olvasást.
+db61155b	Összehangoló
+39e9b73e	Most: {name}.
+7d16e2ca	ez a számítógép
+7f5bc43b	Automata használja az online szolgáltatóját, ha a modell online, és ezt a számítógépet, ha a modell helyi.
+f3863567	A hangja felismerésre kerül ez a számítógépen, és a felvétel azonnal törlődik.
+9ca2ef35	A felvételek az API kulcsával küldülnek {name}-hez.
+1d1df8ac	Ez a számítógépen (Whisper)
+93cb943f	Beszélt nyelv
+c6b73371	Az offline motor nem ismeri ezt a nyelvet. Válasszon online motort ehhez.
+5c6bf62e	Tippszavánt nehéz felvételekhez. Az automata általában helyes.
+c1ba092b	Automatikus felismerés
+c965fc46	Az ismeretek és szavak, amelyeket NEXUSnek tudnia kell
+8ce5b5a4	Emberek, helyek és cégek nevei, vagy speciális kifejezések. A hangfelismerés helyesen írja le őket. Beszerelje őket vesszővel.
+ea63bb18	Például: Uwimana, Nyabihu, Irembo
+33770061	Felismerési minőség
+1609ab70	Gyors (32 MB)
+41159b19	Egyensúlyos (60 MB)
+aec54bc1	Pontos (190 MB)
+62b3b770	Offline hangmotor
+b73b1bf0	Egy egyszeri letöltés {s} a whisper.cpp projektből, amelyet csomagösszehasonlítóval ellenőrizünk.
+380be901	Engedélyezze egyszeri hozzáférést a eszköznevek megtekintéséhez.
+70dc49e3	Windows alapértelmezett
+7551c8f2	Engedélyezze a mikrofonat
+9eba82c1	Küldse, amint leállok beszélni
+fc38d3b2	Más esetben a szöveg a üzenetmezőben vár, így korrigálhatja.
+e19ef2bb	Hallgasson, amint megnyílik a beszédablak
+a43a5a9e	Más esetben az ablak csendben nyílik, és a körüveg gomb megnyitja a mikrofonot.
+33fbe1c9	Rendezse el a diktált szöveget
+2d6908d9	Más programokba diktálás: a töltelékszavak és hibák eltávolításra, a pontozás hozzáadására. A szavak az AI modelljához kerülnek erre.
+a03834a7	Hallgasson "Nexus"-ra
+ab9a485b	Alapértelmezés szerint kikapcsolt. Szükség van a motorra e gépen. Amíg bekapcsolva van, a mikrofon nyitva marad, ha a ablak látható, egy banner jelzi, és a hang csak e gépen ismerhető fel.
+8e562ff4	Megtartva a mikrofonot?
+bf38824d	A NEXUS folyamatosan figyel, amíg ablakban van, és reagál a „Nexus” szóval kezdődő kifejezésekre. Az hang nem hagyja ezt a számítógépet.
+65a0c5a7	Bekapcsolás
+ed85a7d4	Hangkimenet
+42ff2852	Írás a hanggal
+bfe248dd	Először a hang kezdődik, és a szöveg a beszédes közben jelenik meg. Kikapcsolt állapotban a szöveg egyszerre jelenik meg, és a hang követi.
+37d2bc37	Hang forrása
+265ef45c	Természetes online hangok
+609adfd1	Több mint 300 hang több mint 70 nyelven, ingyenesen és korlátlanul. A leolvasott szöveg Microsofthoz kerül.
+1b328b49	A válaszokat {name}-hez küldi beszédes formában.
+6a929997	A letöltött hangok beszélnek. Más nyelvek esetén a Windows hangját használja.
+c5fdb6a6	A Windowsban telepített hangok. Offline működnek.
+ab7fe202	Az ingyenes kulcsok napi kb. 10 beszédes szöveget engednek a modellonként. Ezt követően a természetes online hangok beszélnek.
+4b1642fc	Windows (offline)
+6dbdf7cf	Önállóan beszél a szöveg nyelvét.
+fd7754d7	Windows tartalék hangja
+df9f34c2	Automatikusan követi a szöveg nyelvét.
+0923f971	Csak internet nélkül beszél, és csak saját nyelvű szövegeket.
+7c24525d	Szia, én vagyok NEXUS. Így hangozok.
+60b853ce	Hallgass egy mintát
+4ca14ea5	Mindig kérdezzen
+546d19d2	Engedélyezés
+ae175fb4	Először kérdezzen
+24248a89	Akció keresése
+563782a8	{n} akció
+2ed1652c	Az egész csoport
+b9a8ef98	Kevert
+11d739d5	Nincs megfelelő akció.
+872614fd	Hol tárolódik az adatja
+045c0837	A beszélgetések, feladatok, jegyzetek és a múltadatbázisban maradnek ezen a számítógépen. A NEXUS nem küldi telemetriát és nincs fióka. Csak az internetre csatlakozik a GitHub frissítéseihez, a kért letöltésekhez, az időjáráshoz, ha egy helységet neve, az engedélyezett weboldalakhoz és az hozzáadott online AI szolgáltatókhoz.
+fd36c85c	Csak helyi mód
+20a4ae31	Blokkolja minden online AI szolgáltatót, online nyelvi feldolgozást, az időjárást és a weboldalok olvasását.
+b075ef94	Beszélgetések mentése
+d0fa1eb4	Kikapcsolt állapotban új beszélgetések törlődnek, amint a NEXUS bezárul.
+25267743	Régi beszélgetések és tevékenységek törlése
+badf87cb	A rögzített beszélgetések megmaradnak.
+e2a215ff	7 nap után
+1576b3e3	30 nap után
+4360f3d5	90 nap után
+604b3367	Év után
+5d91b930	Részletes helyi napló
+17d44ecc	Teknikai eseményeket ad hozzá egy naplófájlhoz ezen a számítógépen újraindítás után. Soha nem tartalmaz üzeneteket vagy kulcsokat, és soha nem küld anywhere.
+f999f591	Azt a műveleteket, amelyeket az asszisztens elvégezhet
+1f3fd471	Engedélyezze a desktop műveleteket
+d88a19dd	A modellek csak a itt felsorolt műveleteket kérhetik. Nem tudnak parancsokat futtatni.
+2f3e9195	Azok a műveletek, amelyek olvasnak fájljait, először is megkérdik, ha az aktív modell online, hacsak nem választja az Engedélyezést.
+f276bc66	Engedélyezett mappák
+d5af2699	Az asszisztens csak ezekben a mappákban talál és olvashat dokumentumokat.
+3a50d3b8	Index frissítése
+a963c300	Használja a dokumentumaimat az válaszokhoz
+668a7527	Összehasonlító kivonatokat ad hozzá a kérdésekhez a helyi modellekhez. Az online modelleknek a keresési műveleten keresztül kell kérdezniük.
+f21f8605	Használja a megemlékezett tényeket
+4f8bf5e2	Minden beszélgetésben szerepel, beleértve az online modelleket is.
+3be22f29	Elfelejtse {name}-t
+e7143122	Valami, amit NEXUS meg kell emlékeznie
+d5fd049c	Új emlékezet
+0819f3fe	Adatjai
+6f95eb47	Visszapilsz készült.
+6ca9123b	Visszaküldés
+35d26c51	Visszapilsz helyreállítása?
+ce8ea291	Az aktuális adatok helyettesítése a biztonsági mentéssel. Egy másolat az aktuális adatokból megmarad a adatbázis mellett.
+6862b8cb	A biztonsági mentés visszaállítva.
+f04bbb8e	Adatok exportálva.
+404fa8ca	Az API kulcsok soha nem tartoznak a biztonsági mentéshez vagy exportáláshoz.
+40e02810	Mérések
+db4a474f	Frissítés minden
+57f57877	Lassabb, ha a ablak rejtve van.
+f386ffc0	1 másodperc
+2f1f87cc	2 másodperc
+1c820e4d	5 másodperc
+a339de11	10 másodperc
+41d7390f	Tartsa az előzményeket
+7a572af9	30 nap
+2d8a9817	90 nap
+4d0a98a5	1 év
+32a7a3ed	Hőmérséklet egység
+18996e5e	Értesítések
+0f921e77	Értesítsen magas használatról
+3250426a	Miután több mérés után meghalad egy határt, legfeljebb 15 percenként.
+dd19dd97	A bateria alacsony
+69df60e9	A {keys} már használatos a "{name}" számára.
+8d1cd927	Mindenhol Windowsban
+8162fd5b	Egy kis segédprogram, amelynek nincs ablakja, Windows-szal indul, és várja az első csoport gyorsatalait. Néhány megabajt használ, és soha nem csatlakoz online.
+31eaddb7	Billentyűparancsok
+4df217bf	Válasszon egy gyorsat, majd nyomja meg az új billentyűket. Escape törli, Backspace pedig eltávolítja.
+a654c070	{name}: {keys}. Megváltosıtsa
+ada7afdb	Nincs kiválasztva
+43b9018e	Nyomja meg a billentyűket...
+5773f7ab	Verzió {v}
+63be0742	Ingyenes szoftver az MIT licenc alatt.
+c1d51dea	Tauri, Rust, React és SQLite segítségével épült. Betűtípusok: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible és OpenDyslexic (SIL Open Font License). Földadatok: Natural Earth. Időjárás: Open-Meteo. Értékesítés: Exchange Rate API.
+611eac08	BEÁLLÍTÁSOK
+307810fe	RENDSZERBEÁLLÍTÁSOK
+1f55080b	Szorító és memória az elmúlt percekben
+c5e5225a	Történeti tartomány
+af91da8c	5 perc
+0c43fb4a	1 óra
+27b1b222	6 óra
+42929680	24 óra
+ab3b31c9	RENDSZERAKTIVITÁS
+5d18728d	Rendszeraktivitás. CPU {cpu}, memória {mem}.
+dcf35875	Nem elérhető
+77562bd0	IDŐBELI HARDVER- ÉS RENDSZERTELMÉMETRIA
+25d5553a	CPU HASZNÁLAT
+671654ae	Megmutatja a processzor terhelését, aktuális sebességét és magszámát.
+3a66edf3	{n} Mag
+3dbd7fb5	MEMÓRIA HASZNÁLAT
+775a137e	Használt munkamenetlélem. A programok vagy böngésző lapok bezárása szabadítja meg.
+f7e18aed	TÁROLÓHELY HASZNÁLAT
+02ae0501	Összes beépített meghajtó használt tereme.
+dc1bf35c	A batteria töltöttsége. Az idő Windows-sz általános becslése.
+06bf3609	{t} maradt
+924fa7cf	ÉLŐ RENDSZERTÁMOGATÁSOK
+0f3f0437	CPU Hőmérséklete
+308481eb	Sok számítógép nem közli a hőmérsékletét a programoknak. Ezért "Nem elérhető" jelenik meg.
+cecfab27	GPU Terhelés
+64d891ac	Megmutatja a grafikus processzor terhelését.
+888978d3	Adat, amit ez a számítógép másodpercenként fogad.
+bdbd2202	Adat, amit ez a számítógép másodpercenként küld.
+2cf11bb1	Idő, desde hogy a Windows elindult. Gyorsindítás esetén a leállítás nem törli, csak újraindítás.
+aeba40c4	Lemez
+b6bcc402	RENDSZERINFORMÁCIÓK
+8d7865d4	HARDVER ÁTTEKINTÉS
+c920690f	Értesítés ellenőrzés
+1f67270d	Töltés, állapot és fennmaradó idő.
+04479d2d	Cím, sebesség és kapcsolat.
+98726176	Minden futó program a processzor és memória használatával.
+62318bc5	Minden meghajtó használt terhelésével.
+0226e9e2	A számítógép által jelentett hőmérsékletek.
+956decfc	ÖN
+fcaf67ee	Egy üzenet 10 fájlt tartalmazhat. {n} kiemelt.
+399e986d	Feladatok
+e23d5661	Áramfolyamatok
+a1ce26bb	Minden beszélgetés és üzenet
+81739389	Az eseményáram és a rendszer naplózásai
+5d57dc6c	Befejezett feladatok magában foglalva
+61638f38	Megjegyzések és felkérések
+ad99ce8c	Minden, ami a munkaterületen mentve van
+16819a90	Minden naptár és esemény a NEXUS-ben. A más helyeken lévő eredetiek megmaradnak.
+810db216	Emlékezetek
+e566cca0	Az tények, amiket NEXUS-nak emlékeznie kért
+2c1c9b21	Teljesítménytörténet
+945327be	Áttekintések és elérhetőségi nyilvántartások
+c3fb3b97	Mentett munkafolyamatai
+872b8c91	Mappalevételek
+32c1fbf8	Engedélyezett mappák és indexük. A fájljai megmaradnak.
+e375ac4d	API kulcsok
+fe543d1f	Az AI szolgáltatók és bővítmények kulcsa a Windows hitelesítő-kezelőben
+29c4a44b	Mentett kérések
+5a036285	Dokumentumok
+57c563e8	Mentett üzenetek
+84e32d8d	Ellenőrizze a rendszert
+84fa379e	Nyit egy alkalmazást
+b46d8d1c	Alkalmazás neve
+fd63ae2f	Nyit egy weboldalt
+afeeaa0e	Tüzenet megjelenítése
+ae0ed984	Üzenet
+c1dc4680	Megjegyzésteszt
+0bd501c0	Várás
+4a58cb50	Kérdezze meg az AI modellt
+0f66d0bc	Általános beállítások
+847d7bcb	Bővítmények
+97f872ff	Az AI beállítása
+5561fd0b	Általános
+cf366415	MI-szolgáltatók
+efcebd62	Helyi modellek
+31018b9f	Megjelenés
+2a273ae4	Kártyák
+84b3d09f	Kisegítő lehetőségek
+bfb3269c	Adatvédelem és biztonság
+f0f9fcca	Rendszerfigyelő
+ba51bd57	Billentyűparancsok
+58e096de	Névjegy
+56fc6dd7	Nyissa meg a NEXUS-t és beszéljen
+c26025c3	Kérdezzen arról, mit láthatja a képernyőn
+b5b7e33f	Kérdezzen a másolt szövegről
+f6f67a95	Írjon megjegyzést
+6b49912e	Mutassa be a napi összefoglalót
+1656a1fd	Kezdje a fókuszálást
+b3bce04a	Mutassa be a rendszer monitorot
+4f4db3c5	Mentse el a képernyőképet
+3c50939b	Csendesítse vagy csendesítse fel a számítógépet
+65a889dd	Lejátszás vagy kikapcsolás
+e76273f8	Tartsa a jelenlegi ablakot a tetején
+5465ae9b	Csendesítés a NEXUS-nál
+33c82551	Diktálás bármely programba
+c8419135	Jobbá teheti vagy fordítja a jelölt szöveget
+3e566b14	Menjön a üzenetmezőbe
+43caddd2	Megállítsa a válaszot
+49da178f	Következő beszélgetés
+7b9fb24f	Előző beszélgetés
+25e35b4a	Beszélgetés kezdete
+47217d0b	Beszélgetés vége
+cd8d7208	Átnevezés ennek a beszélgetésnek
+139aca38	Rögzítse vagy rögzítsen ki ezt a beszélgetést
+33489075	Mozgatás ennek a beszélgetésnek egy mappába
+e642f6e8	Exportálás ennek a beszélgetésnek
+14245dc1	Törlés ennek a beszélgetésnek
+fb27c31e	Válasszon egy modellt
+417855e4	Összehasonlítszon két modellt
+bfc5594d	Utolsó válasz
+19c5ce65	Másolja ki az utolsó választ
+c5bc5f87	Válaszoljon újra
+624fea78	Szerkesztse az utolsó üzenetét
+e4d4aba1	Mentse el az utolsó választ
+c25cf78c	Válaszát jegyzetbe mentse
+db4a7269	Válaszát feladatokká alakítsa
+7974ac7c	Ágakozzon az utolsó válaszból
+24a77d97	Kérjen rövidebb verziót
+5a3b6e42	Kérjen egyszerűbb verziót
+87be5867	Kérjen további részleteket
+abf7bb7b	Kérjen, mit tegyen tovább
+f54ca7ea	Fordítsa le az utolsó választ
+897a42e1	Olvasza el az utolsó választ, vagy álljon le
+3447d386	Gyorsabban beszéljen
+fcdf16f4	Lassabban beszéljen
+3130164c	Következő képernyő
+4b3d5e0c	Előző képernyő
+790a7b52	AI szolgáltatók beállításai
+ac9fc4d9	Lokális modellek beállításai
+d448074c	Hang beállításai
+449d1f50	Kezelési beállítások
+ae9f643f	Hozzáféréssézetességi beállítások
+30397bc4	Adatvédelmi és engedélyezési beállítások
+66484de5	Gyakorlati beállítások
+57e2ad87	Dokumentumok keresése
+f5424f0e	Napi összefoglaló
+f4667182	Rendszerellenőrzés futtatása
+c1fd9977	A tevékenység keresése
+0acf4d25	Nagyobb szöveg
+3c9ae792	Kisebb szöveg
+58e87445	Normál szöveg
+eac83670	Nagyobb ikonok
+661db54d	Kisebb ikonok
+a2fb147c	Megjelenítés vagy elrejtés a jobb oszlop
+8c1263ec	A sáv más oldalra
+040f5d20	A sáv szabadon hagyása
+7a636063	Vissza helyére minden kártya
+4edbbee0	Teljes képernyő
+4c3849e8	Világos vagy sötét
+5ff61736	Következő akcent szín
+34adf28d	Segédlet és ablak
+0cc81925	Frissítés ellenőrzése
+eedb922d	Kilépés a NEXUS-ból
+ca646d3d	Egy feladatot ad hozzá az idővonalához, időponttal együtt, ha szeretné.
+070a37e9	Kalendárium megnyitása
+2887b6e6	Havi nézet feladatokkal és emlékeztetésekkel.
+cabd73a1	Keres egy újabb NEXUS-t és telepíti.
+45fd2802	Válassza ki, mely tárolt adatokat törli. Semmit törölés előtt megerősítés nélkül.
+14cc38df	Folyamat futtatása
+ae3fdabb	Néhány lépés egy kattintással, például a munkájához használt programok megnyitása.
+d224f856	Feladatok, emlékeztetések, időjárás és a számítógép állapota egy oldalon.
+5c8ca8c6	Egy visszaszámláló, amely eltolja a értesítéseket a munka közben.
+74649ced	Leírja, amit egy hívásban vagy órában mondanak, és összefoglalja.
+45bd6108	Hogyan használja a NEXUS-t, csak ezen a számítógépen.
+a65ddba7	Értékelés tárolás, memória és akkumulátorra vonatkozó tanácsokkal.
+4ef446ac	Összes jegyzetje.
+bec38742	Összes emlékeztetője, egyszeri vagy ismétlődő.
+00ff0a02	Magán beszélgetés
+5048747d	Egy beszélgetés, amelyet törlünk, ha a NEXUS bezárul.
+c5d04190	Két modellnek ismételt kérdést tesz, és oldalról mutatja a válaszokat.
+02f6f529	Keresi a megengedett mappákban lévő fájlok szövegét.
+3a1f9136	Minden kulắtáblázat egy oldalon.
+791615f3	Megjeleníti vagy elrejti minden képernyő kártyáját.
+0f98b6e9	Egy gondolat megírása egy sorban.
+118cf5ef	Futtatott programok processzor- és memóriahaszonterésével.
+b7bd08ab	Windows beállítások
+d6f966e0	Megnyitja a Windows beállításait.
+c6e978e5	A válaszok a hang beszélté íródik.
+8ac3cc5b	A válaszok egyszerre íródnak, a hang követi.
+842564b8	A „Nexus” figyelése bekapcsolva.
+e36084f2	A „Nexus” figyelése kikapcsolva.
+943157aa	Magas kontraszt bekapcsolva.
+5430565c	Magas kontraszt kikapcsolva.
+3f94851b	Üdvözlés és globus
+263b28f3	Az üdvözlés, a globus és arról, hogy készen áll-e a NEXUS.
+82025830	Események
+4dbc1681	A legfrissebb dolgok, amit a NEXUS és Ön csinált. Kattintson egy sorra részleteinek megtekintéséhez.
+16b8639d	Hogyan terhelte a processzor most. Az alábbi sor az utolsó percet mutatja. Rövid csúcsok normálisak.
+231ee12a	Mennyire van használatban a munkamenetlemény. 85%-onál a számítógép lassulhat.
+60230054	Mennyire vannak megtelt a meghajtók. A Windows körülbelül 10%-ot szabad helyre igényel jó működéshez.
+dc33ec2f	A akkumulátor töltöttsége és hogy a számítógép csatlakoztatva van-e.
+98f1f460	Idővonal
+2cf07fc4	Feladatok időpontjával és állapotával. Kattintson rá egyet a feladatlistához.
+c311652a	Rendszerfigyelő
+5ea19b41	Processzor, memória, lemez és hálózat az elmúlt 24 órában. A pontozott részek az időpontok, amikor a NEXUS bezugart.
+77c3ddea	Gyorsparancsok
+40c0f799	Gombok az általános tevékenységeihez. A ceruza lehetővé teszi, hogy kiválassza, melyek legyenek itt.
+31e5f07e	Legutóbbi beszélgetések
+064d2405	Az utoljára használt beszélgetései. Kattintson rá egyet folytatni.
+19a1e6eb	Közelben
+2bd351f9	Emlékeztetések és feladatok időponttal, a következő először.
+97299e21	Legutóbbi jegyzetei. Írjon egy sorot és nyomja meg az Entert hozzáadni.
+ade796d8	Értékelés a tárhelyről, memóriáról, akkumulátorról és működésről, tanácsadással, ha valami gondozást igényel.
+df3544d0	Üzenetmező
+1c7d3699	Az alján lévő sor, ahol kérdezheti a NEXUS-t.
+1a7da36d	Jobb oszlop
+a235bc87	Minden kártya a beszélgetés mellett. Rejtse el őket, hogy a beszélgetés teljes szélességet kapja.
+cb01996c	AI mag állapot
+2f4fcdb8	A válaszoló modell, a egyszerre feldolgozható szöveg mennyisége és a szolgáltató válaszainak megbízhatósága.
+b01fff81	Üzenetállomány
+9d17972b	Összes beszélgetés száma. A kis vonalak az utóbbi napokat mutatják.
+e9ec213f	Gyors műveletek
+e336b511	A leggyakoribb lépésekhez tartozó gombok.
+146543cd	Csilloggal jelölt üzenetei. Kattintson rá, hogy megnyissa a beszélgetést.
+e02bf3da	E gép élő olvasása, két másodpercenként frissül.
+8c2b352f	Élő rendszerstatisztika
+4d93869d	Hőmérséklet, grafika, hálózati sebesség és a számítógép működési ideje.
+38294329	Rendszeraktivitás
+b17199ff	Processzor és memória időbeli alakulása. A pontozott részek olyan időket jelentenek, amikor a NEXUS bezugart volt vagy a számítógép alvóban volt.
+589d7e42	Rendszerinformációk
+ca864916	Miből áll ez a számítógép.
+ab581834	Hardver áttekintés
+3c81ae0d	A négy fő rész áttekintése.
+3208576f	Rendszerrögzítők
+93dc5ba9	A NEXUS és ez a számítógép technikai eseményei.
+5e4c7441	A számítógép egyes részei részletes megtekintése.
+e4363a49	Legnépszerűbb programok
+7aeb9145	A leginkább memóriát fogyasztó programok, minden tíz másodpercen frissülnek.
+d42b516c	Hordozáscélok
+2e9e9c74	Minden hordozáscél használt és szabad helye.
+096006d6	Minden kártya az eseményáram mellett.
+6448a045	A legfrissebb események rövid formában.
+51646526	Eseménytípusok
+41eb6082	Hogyan oszlik el a legfrissebb események a kategóriák között.
+98107625	Hogyan terhelődik a processzor most.
+90e24aec	Hogyan használatban van a munkamenet most.
+88f4a237	Használt hely a hordozáscélokon. A grafikonban lévő vonal a lemez terhelését mutatja, ami más dolog.
+b9880456	Adat küldése és fogadása másodpercenként. A vonal a megtekintéssben lévő legforgalmasabb pillanathoz viszonyítva van rajzolva.
+3fbad1dc	RENDSZER
+9a301739	MONITOR
+283352d2	PARANCS
+23d5135f	AI
+0d076a45	INFORMÁCIÓ
+f9c9b96c	FELADAT
+7927e7a8	MUNKAFOLYAMAT
+1c3385b4	FRISSÍTÉS
+ef0255cf	FIGYELEM
+df22b531	HIBA
+a3253616	Más programok
+d76345b8	Gép
+8baa99d9	Hang és média
+9bd8c631	Képernyő
+f7f55b38	Programok és ablakok
+68f399b1	Vágólap
+e71d1b30	Fájlok
+77b65199	Feladatok és idő
+df886653	Memória és előzmények
+d63c77c9	Számok
+c5d671c5	Szövegkezelőkészségek
+c03e1a31	Dátumok és időpontok
+2f16973d	Ablak elrendezése
+ff208777	Összefoglalja ezt a fájlt néhány érthető pontban.
+414eb5b3	Összefoglaló
+ac2315c4	Melyek a legfontosabb tények, dátumok és számok ebben a fájlban?
+943e41d3	Kulcsfontosságú tények
+a8ef64f0	Mit kell tennem ez alapján a fájl miatt? Készítsen rövid listát.
+cf2e345d	Mit tegyek
+3b95efe6	Kérdezzem meg öt kérdést, amelyek megvizsgálják, hogy megértettem-e ezt a fájlt, soronként.
+b0de93b2	Kvízeljön
+99127ffc	Magyarázz
+c2691d0c	Ez egyszerű szavakkal.
+09e3934f	Összefoglalj
+2057ce30	Összefoglalj rövidre.
+a66c7023	Fordítsd le ezt. Ha a nyelvemben van, fordítsd le angolra.
+2d3fc191	Korrigálj
+420476b5	Érthetőbb
+397967e6	Rövidebb
+58f93379	Barátságosabb
+f70acc6b	Formálisabb
+d1ca83c7	Válasz
+68cbafe3	A számítógép hangját nem lehet hallani, csak a mikrofonot.
+653e722f	A mikrofonot nem lehet használni, csak a számítógép hangját. Engedélyezze a Windows magánélet beállításainban.
+d20592de	Nincs hang felismerve.
+c2a1ff88	Kinyarwanda
+1b9ae0bb	Angol
+7cbd6ca5	Francia
+f39adbfe	Swahili
+b819825b	Español
+11100833	Deutsch
+e6d67d5c	Português
+f039952b	Olasz
+d7e15c29	Arab
+a2cb55b3	Hindi
+47592386	Orosz
+4fbe5a5d	Ukrán
+b94e7b5b	Török
+aaf50d6c	Lengyel
+8a4d7e60	Négy képernyő
+ed3c0f44	Ülemző, Asszisztens, Rendszer és Tevékenység. Ctrl+1-től Ctrl+4-ig vált.
+ef0c6fa3	Kérdezhet bárhol
+c428afd9	Írj ide bármely képernyőn. A / jelöl commandes-t, és fájlokat egyszerűen elhelyezhetsz.
+6dc624f7	Beszélj helyette írni
+dd638c8f	Nyomj, beszélj, és várj. A hangod online szolgáltató vagy offline lehet.
+047dbc7c	Egy kattintás gyakori dolgokra. A ceruza lehetővé teszi, hogy saját hatad megválassz.
+3386d051	Gondolja át számítógéped
+35faac49	Élő olvasás. Válasszon bármilyen kártyát a címének, mozgatva, és helyezze el, ahova szeretné.
+995ef107	Mindet megtalál
+11371646	Üzenetek, jegyzetek, feladatok, dokumentumok és minden parancs. Ctrl+K megnyitja.
+3a83853c	A képje, neve és az összes beállítás.
+5f1ae8cb	NEXUS előkészül
+e47219f5	Minden indításkor keresi a hiányzó dolgokat, és elvégzi a munkát: egy ingyenes online kulcs három lépésben, vagy egy magánmodell egy nyomásra.
+1549d386	A naptáraod itt van
+2f6ae68c	Hozd be a Google-t, Outlook-ot vagy Apple-t, adj hozzá az országod ünnepjeit, és kérdezz, mikor vagy szabad. Ctrl+Shift+D megnyitja.
+98eb0e13	59 készen használatra, receptektől a Telegramig. Ezeresek még egy könyvtárban, és egy kis űrlap segítségével sajátot készíthetsz.
+d0c150e2	Több mint 200 nyelv
+7ff155b4	Válassz a Beállítások, Általános menüben. Az AI modellje befejezheti, és minden szöveget korrigálhatod.
+0847b779	A magánmodellek gyorsabban és jobban válaszolnak
+ce4663d6	Egy kis modell ez a számítógépen most egyszerűen válaszol. Csak akkor értesül a műveletekről, ha valamit kér az utasításban.
+1fe4d1ba	Könnyű motor
+3c6acdc9	Egy magánmodell most 28 MB-ot igényel motorjához, nem 2 GB-ot.
+1a26577d	Olvasd el a hardver részleteket
+26afd92c	A processzor, grafika, memória, tárolóhely és a gép Windows verziója.
+3adc1895	Olvasd el a hálózati részleteket
+99b18a64	Lokális IP cím, számítógép neve és az aktuális hálózati sebesség.
+721890ce	Listázd a meghajtókat
+abe3e8f0	Minden meghajtó használt és teljes térfogatával.
+3126615d	Ellenőrizze a számítógépet
+75a51f59	Ellenőrizze a tárhelyet, a memóriát, a akkumulátort és az üzemidőt, és ad egy egészségügyi pontszámot tanácsadással.
+9588d32a	Mégse állítsa le a leállításat
+37c1ad87	Mégse állítja le a lelassuló leállításat vagy újraindítást.
+ffe8b876	Zárja el a számítógépet
+75cf8285	Zárja el a Windows munkamenetét.
+ecae7084	Állítsa le az alvó módba a számítógépet
+fab5fbfc	Három másodperc múlva helyezi el az alvó módba a számítógépet.
+df22f16b	Leállítsa a számítógépet
+74d86a07	Egy perc múlva leállítja a Windows-t. Ezt az idő alatt megállíthatja.
+3d38b6c8	Újraindítsa a számítógépet
+798d0818	Egy perc múlva újraindítja a Windows-t. Ezt az idő alatt megállíthatja.
+3a8de3f5	Üresítse a Kosárban lévő fájlokat
+29628081	Örökre törli mindent a Kosárban.
+31638c50	Olvasza a hangerőt
+d3cd04ed	Jelenlegi hangerő százalékban és az, hogy a hang csendes-e.
+050ce5f8	Váltson be a hangerőt
+286463bd	Beállítja a számítógép hangerőjét.
+70a5dced	Csendesítse vagy csendesítse fel
+d35b5832	Be- vagy kikapcsolja a hangot.
+3c1a9e5f	Kontrollálja a zene és videót
+09ee5a7c	Lejátszik, kikapcsolja vagy kihagyja a jelenleg aktív lejátszóban.
+a0b851c5	Olvasza el a fényerőséget
+4d32a568	A beépített képernyő fényerősége százalékban.
+3011b0ad	Változza meg a fényerőséget
+d80530c2	Beállítja a beépített képernyő fényerősségét.
+0ab4a427	Készít képernyőképet
+df8a1f69	Ment egy képet az egész képernyőről a Pictures, NEXUS mappába.
+f4919a73	Megjeleníti a desktopt
+9a44749f	Minimálizálja vagy helyreállítja az összes ablakot.
+7056de46	Listázza a telepített alkalmazásokat
+e74df927	Telepített alkalmazások nevei. Adjon egy részét a lista szűkítéséhez.
+a3cb9352	Listázza az nyitott ablakokat
+293881a8	Az nyitott ablakok címek és programjai.
+332aa3bb	Váltás egy ablakra
+7200ffc6	Előteremeli egy nyitott ablakot.
+022d4944	Zárja egy ablakot
+65962d8b	Kéri egy nyitott ablakot, hogy záródjon, mint a zárógombja. A program még kérheti a mentést.
+5aa4afad	Nyitja meg a Windows beállításait
+deae0a7a	Megnyit egy oldal a Windows beállításokból.
+30c4204c	Weboldal keresése
+6f68ac60	Megnyit egy webkeresést az alapértelmezett böngészőben.
+5268f163	Olvas egy weboldalt
+a8d9fe9c	Letölt egy nyilvános weboldalt, és visszaküldi szövegét.
+4a56b758	Megnézem az időjárást
+8d2fd9eb	Az aktuális időjárás és négy napos előrejelzés egy városra. Ha helyszínt nem ad, a beállításokban lévő helyszínt használja.
+d044a8c8	Megmutat egy helyet egy térképen
+cd86038f	Megnyit egy hely vagy cím térképét a böngészőben.
+61f1ea7b	Írj egy e-mailt
+742a6f58	Megnyit egy új üzenetet az alapértelmezett e-mail alkalmazásban. Az Ön által áttekinthető és elküldhető.
+6a878638	Olvasd a vágólapot
+ff5a7a05	A jelenleg a vágólapon lévő szöveg.
+2cd5a258	Másol a vágólapra
+4b349c88	Behelyez szöveget a vágólapra.
+8a38dd0b	Lépdel egy jelszót létre
+af5d428a	Létrehoz egy erős, véletlenszerű jelszót, és behelyezi a vágólapra. A jelszót maga nem mutatja meg a modellnek.
+ff3bafaa	Listald egy mappát
+1f0fae33	A jogosult mappákban lévő fájlok és mappák. Ha útvonalat nem ad, a jogosult mappákat listázza.
+8cb5fa76	Keresd meg az utóbbi fájlokat
+51a0dbfb	A jogosult mappákban lévő, az elmúlt napokban módosult fájlok.
+3cfbc682	Nézd meg a nagy fájlokat
+df23623e	A jogosult mappák legnagyobb fájlai.
+ee1a4322	Megnyit egy mappát
+2d7f02dd	Megnyit egy ismert vagy jogosult mappát az Explorerben.
+ba44cf06	Létrehoz egy mappát
+1feff17c	Létrehoz egy mappát egy jogosult mappában.
+c70de0d3	Másol egy fájlt
+1e193dd5	Másolja egy fájlt egy másik jogosult mappába. Semmi nem törlődik.
+a298b703	Mozsza el egy fájlt
+8b781a0e	Mozza el egy fájlt egy másik jogosult mappába. Semmi nem törlődik.
+13a800be	Átnevez egy fájlt
+59997894	Átnevez egy fájlt egy jogosult mappában. A fájltípus változatlan marad.
+18190620	Listázza a jegyeket
+10673439	A felhasználó jegyeinek címek és azonosítókat. Adjon keresési szavakat.
+c91ebcaa	Olvasd el egy jegyeket
+ee4589de	Egy jegy teljes szövege.
+4e0739fa	Hozzáadás egy jegyhez
+872824fd	Hozzáad szöveget egy jegy végéhez.
+0bb86a47	Törlés egy jegyről
+bfc8aa2b	Örökre törli egy jegyet.
+295225e0	Újraindíts egy feladatot
+427e33b5	Megjelöli egy befejezett feladatot újra nyitottnak.
+aa9d1c9e	Törlés egy feladatot
+ab0fe750	Eltöri egy feladatot.
+df882556	Listázza a emlékeztetőket
+c453f430	Közel álló emlékeztetők az azonosítóikkal.
+ac1b172d	Törlés egy emlékeztetőt
+4b6ed0f9	Eltöri egy emlékeztetőt.
+8dcfbd2d	Indíts egy időzítőt
+dc114c77	Emlékeztet a felhasználót egy számú perc múlva.
+900cf196	Elindítja a fokus időzítőt a NEXUS-ben és felfüggesztésíti az értesítéseit.
+1731e94e	Készítsen elő a napi összefoglalót
+578e9db1	A mai feladatok, emlékeztetők, időjárás és a számítógép állapota egy szövegben.
+2c04db79	Emlékezz egy tényet
+7a8cd392	Tartja az emlékeztetést a felhasználóról minden jövőbeli beszélgetéshez.
+64118827	Hagyja el egy tényt
+dffec529	Eltöri egy emlékezett tényt. Adja meg a benne szereplő szavakat.
+04a7d38f	Keresse meg korábbi beszélgetéseket
+f8b04800	Megtalálja az korábbi beszélgetéseket a bennük lévő szavakkal.
+d7829b2b	Listázza a munkafolyamatokat
+94a088a9	A felhasználó mentett munkafolyamatai nevei.
+7b098b7c	Megnyitja a NEXUS képernyőjét
+e70872a3	Megjeleníti a NEXUS képernyőinek egyikét.
+cbdd2a14	Változza meg a NEXUS megjelenését
+5829892b	Megváltoztatja a NEXUS témáját vagy kiemelt színét.
+35b0f52b	Megjelenít egy Windows értesítést a megadott szöveggel.
+baab2b9b	Írjon valamit hangosan
+af07bef6	Elolvassa egy bizonyos szöveget, csak akkor, ha a felhasználó pontosan ezt kéri. A válaszokat maguk olvasják, ezért ne használja erre.
+ec0dfecf	Számítás
+7d3fcc91	Pontos aritmetika + - * / ^ % mod, zárójel, sqrt, round, ln, log, sin, cos, tan, pi. Minden számításra használja.
+535897bf	Egységkonverzió
+5585fcf9	Konvertálja a hosszúsági, súly-, hőmérséklet-, térfogat-, sebesség-, adat- és időegységeket.
+1155482e	Számolja ki a dátumok közötti napokat
+79de782c	Napok két dátum között, és a második nap hétköznapja. Ha nincs kezdő dátum, maiktól számol.
+4c5ac445	Szó számlálás
+599e2220	Számolja ki a szavakat, karaktereket, mondatokat és bekezdéseket, valamint az olvasási időt.
+e403c057	Változza meg a nagy és kisbetűket
+f971a454	Újraírja a szöveget nagybetűkkel, kisbetűkkel, címként, mondatként vagy kódnévként.
+5aca648e	Sorrendezés soronként
+db8b3fdd	Rendezés a szöveg sorai az ABC-ben, vagy érték szerint, ha számok.
+d45672de	Összefüggő sorok eltávolítása
+63737d4c	Minden sorot csak egyszer tart meg.
+943841f0	Keresés és helyettesítés szövegben
+33a06770	Helyettesíti egy szövegben bizonyos szavakat, és számolja ki őket.
+49f69c5e	E-mail címek keresése
+cba45fa8	Listázza az e-mail címeket a szövegben.
+e04c51ef	Linkek keresése
+4fe1cfde	Listázza a weboldalakat a szövegben.
+1968b5d8	Számok keresése
+22c4c773	Listázza a számokat a szövegben, és adja meg azok összegét.
+75ea5300	Szöveg rendszerezése
+01d98f2f	Eltávolítja a felesleges részeket, üres sorokat és láthatatlan karaktereket.
+74b372ce	Két szöveg összehasonlítása
+701eea95	Megmutatja, mely sorok kerültek hozzáadva és eltávolítva két szöveg között.
+45bdd6f3	Szöveg kódolása
+7d7a3480	A szöveget Base64, URL, hexadecimális, bináris, HTML vagy Morse kódként írja le.
+0811c9db	Szöveg dekódolása
+4368ca45	Olvasza a Base64, URL, hexadecimális, bináris, HTML vagy Morse kódot.
+d048dc12	Szöveg ellenőrzőösszegének kiszámítása
+f41e6181	A szöveg SHA-256 ellenőrzőösszege.
+c6800e10	JSON formázás
+0584ebd6	Ellenőrzi a JSON-t és tiszta beindeltetéssel írja le.
+4d371e5e	QR-kód létrehozása
+fd5f8dad	Ment egy QR-kódot egy linkhez vagy szöveghez a Pictures, NEXUS mappában, és megnyitja.
+6de6e3bc	Százalék számítása
+b381185c	az: b százaléka. osztás: a b százalékában. változás: növekedés a b-től.
+53201bc5	Számlát osztás
+f37e658f	Osztja el egy összeget emberek között, borraval, ha szeretné.
+ef83affe	Hitelesítés számítása
+bc6bf8e0	Havi fizetés és teljes kamat egy fix kamatú terjedelemben.
+e0ba4e18	Takarékosság számítása
+c8542dc6	Amit a havi fizetésekkel és állandó kamattal ér el a takarékosság.
+19d72ad1	Számok összefoglalása
+f4b581d9	Összeg, átlag, mezszám, legkisebb, legnagyobb és terjedelem a szövegben lévő számokból.
+8ea3eb2d	Számrendszer átalakítása
+d758d670	Átalakítja a teljes számokat bináris, tizedes, hexadecimális és más alapok között.
+e146ca57	Véletlen szám kiválasztása
+ac969f11	Egy egyenlő véletlen teljes szám két határ között, például kocka dobásához.
+eb7814dd	Listából kiválasztás
+090f1dbc	Véletlenszerűen kiválaszt egy vagy több bejegyzést egy listából. A bejegyzések vesszővel vagy sorral vannak elválasztva.
+0f049e29	Szín átalakítása
+70ecc2ca	Szín hex, RGB és HSL formátumban adja.
+6d98d2eb	Ide más helyen olvassa el az időt
+3244d0fe	Jelenlegi idő és dátum egy városban vagy országban, és a különbség itt.
+ff2c06f8	Idő átalakítása helyek között
+e80e31da	Mi az idő egy helyen egy másik helyen. Üres hely itt jelenti.
+99cf65b8	Dátum kiszámítása
+ceb22382	A dátum és a hétnapi szám egy másik dátum előtt vagy után néhány nappal, héttel vagy hónappal.
+becd7523	Olvasza el a hét számát
+c8d0224f	A dátum kalendárhéte és évi napja.
+115cb565	Kor számítása
+037d116b	Kor évben és napokban, valamint a következő születésnapig maradó napok.
+d757c06d	Megjelenítse egy hónapot
+3dcbf8ff	Egy hónap napjai egy kis kalendáriumként.
+133b73fe	Olvasza el a holdfázist
+84deaea7	A holdfázis egy dátumon, internet nélkül kiszámítva.
+f2e4165a	Olvasza el a akkumulátor részleteit
+b3de4e84	A töltési állapot, állapot és a várható maradó idő az akkumulátoron.
+3fea5271	Olvasza el a képernyő részleteit
+2232e44b	Minden csatlakoztatott képernyő mérete és skálázása.
+fdb286ba	Olvasd el az energia tervet
+78558037	Az energia terv, amelyet a Windows használ.
+5124bda2	Változtasd meg az energia tervet
+eefe3ac9	Átváltja a Windows-t a kiegyensúlyozott, magas teljesítményű és energia spóroló állapotok között, ahol a számítógép kínálja.
+9cc662be	Futtatja le a képernyőt
+a0af99db	Két másodperc múlva futtatja le a képernyőt. Bármilyen gombnyomás vagy mozdulat újra bekapcsolja.
+33e3a9b7	Tartsa éber a számítógépet
+42c99b73	Megakadályozza a számítógép álmába menését, amíg a NEXUS fut, vagy engedi meg újra.
+a9b93bc0	Listázza a Windows-szalindó programokat
+e8dc5d2c	A Windows-szalindóként regisztrált programok nevei.
+07961898	Keresd meg, mi használja a számítógépet
+aad0b2c8	A leginkább processzoridőt vagy memóriát használó programok.
+0ffce36f	Olvasd el a számítógép korábbi használatát
+1d1fb8da	Az átlagos és legmagasabb processzor- és memóriahasználat az elmúlt órákban, amit a NEXUS rögzített.
+59cdd939	Befejezd egy programot
+7fecd7e6	Befejezi egy nem reagáló programot. Az ott nem mentett munka elveszik.
+a2c26727	Hibernálja a számítógépet
+aefaccd7	Mindeneket a lemezre ment és három másodperc múlva kikapcsolja a számítógépet, amennyiben a Windows engedi.
+e1e328db	Később kikapcsolás
+4d287c7b	Néhány perc múlva kikapcsolja a számítógépet. Ez idő alatt lemondható.
+14af96ea	Olvasd ki a Kosárban lévő fájlokat
+f7c81f02	A Kosárban lévő elemek száma és mérete.
+256c347f	Nyisd meg egy Windows eszközt
+fae654f5	Megnyit egy Windows mellékelt eszközöket.
+6b8bdc41	Teszteld az internet kapcsolatot
+b94961e0	Méri, milyen gyorsan válaszolnak a jól ismert oldalak.
+c2669503	Csúszd fel vagy le a hangot
+7548a738	Növeli vagy csökkenti a hangot egy százalékkal.
+7139a1aa	Olvasd ki a mikrofonot
+810d154f	A mikrofon szintje és az, hogy kikapcsolt-e.
+2fc54aa1	Csendesítsd el a mikrofonot
+ca2259aa	Be- vagy kikapcsolja a mikrofonot minden program számára.
+68f4c074	Változtasd a mikrofon szintjét
+f7c99fdd	Beállítja, milyen érzékeny a mikrofon.
+ca3f767b	Csúszd fel vagy le a képernyő fényességét
+9c30fe33	Növeli vagy csökkenti a beépített képernyő fényességét egy százalékkal.
+63c398e6	Változtasd a Windows témáját
+0109fe54	Átváltja a Windows-t és programjait világosra vagy sötétre.
+bc0716f0	Változtasd a háttérképet
+b78063c9	Használ egy engedélyezett mappából képet a háttérképpen.
+225c5979	Kisebbíteni a felületet
+e1e5564e	Kisebbíti a nyitott felületet.
+b37e6cb7	Nagyobbítani a felületet
+05d42e02	Engedi a nyitott felületnek kitölteni a képernyőt.
+de899c3e	Újraállítani a felületet
+1c310e7b	Visszaállítja a minimális vagy maximális méretére a felületet.
+cac5e7c5	Elhelyezni a felületet
+8fdfac72	Mozgatja a felületet a képernyő felének egy részére, sarkába vagy középpontjába.
+832481a0	Elhelyezni két felületet egymás mellé
+a0b879ea	Egy felületet helyez a képernyő bal felére, másikat pedig jobb felére.
+2111ad6e	Méretet adni a felületnek
+fe1dbdca	Ad egy méretet pikselben a felületnek és középre helyezi.
+8cb3f0ed	Mozgatni a felületet más képernyőre
+5a9d6f00	Mozgatja a felületet a következő csatlakoztatott képernyőre.
+845c866d	Első helyen tartani a felületet
+579a3731	Tartja egy felületet minden más felület felett, vagy megszakítja ezt.
+d8170dbe	Minimálisálni az összes felületet
+1e02cd78	Minimálisálja minden felületet.
+1431bb18	Megnyitni a feladatnézést
+93edca5c	Megjeleníti az összes felületet és virtuális asztalt.
+64e46425	Létrehoz egy virtuális asztalt
+db2576b5	Létrehoz egy új virtuális asztalt, és átvált a rá.
+8cb2ad09	Átváltoz a virtuális asztalon
+0560e81d	A következő vagy előző virtuális asztalra lép.
+234009ba	Nyitja meg a gyorsbeállításokat
+c45890ad	Nyitja meg a Windows gyorsbeállításait a Wi-Fi, hang és fényerőhez.
+2563d866	Nyitja meg a Windows értesítéseit
+a68976ba	Megjeleníti a Windows értesítési központját és kalendárját.
+76ad5f3c	Nyitja meg a vágólap előzményeit
+0bceebce	Megjeleníti a korábban másolt szövegeket és képeket, ha a Windows tárolja őket.
+398e45c3	Vág ki egy részt a képernyőről
+672db62a	Elindítja a Windows eszközt, amely másolja a kiválasztott képernyő részét.
+2f9ff899	Keresés képek után
+66e68596	Megnyit egy képkeresést a böngészőben.
+8373c956	Keresés videók után
+37c1f81c	Megnyit egy videókeresést a böngészőben YouTube-on.
+2bb56e65	Keresés hírek után
+07ff70e2	Megnyit egy hírkeresést a böngészőben.
+6962e4e9	Keresés zene után
+72dd6c8f	Megnyit egy keresést a böngészőben Spotify-on vagy YouTube Music-on.
+20ccde85	Üzenetelés nyitása
+81af8ee7	Megnyitja a Google Fordítót a böngészőben szöveggel.
+62572e75	Útvonal megnyitása
+6bba7e9b	Megnyitja az útvonalat a Google Mapsben a böngészőben.
+97b6dede	Wikipedia olvasása
+3b729756	Röviden bemutatja egy Wikipedia cikkét. A téma küldésre kerül a Wikipedia-hoz.
+f63606a4	Szókeresés
+f866fc2a	Egy angol szó jelentése egy ingyenes szótárból. A szó küldésre kerül a dictionaryapi.dev-hez.
+bec079fc	Pénz konvertálása
+8de7c654	Konvertálja a valutákat a napi árfolyammal, az exchangerate-api.com-ról.
+c243e51f	Napfelkelés és naplemente olvasása
+645a3125	Napfelkelés, naplemente és napfény órái egy városban.
+44a6e89b	Légszennyezettség olvasása
+4d6408b0	Légszennyezettség mutató, finom por és UV egy városban.
+e39ca6c7	Közemesi ünnepek listázása
+327efdc2	Egy ország jövőbeli közemesi ünnepei.
+252276f1	Weboldal ellenőrzése
+2268aa9f	Megmondja, hogy egy nyilvános weboldal válaszol-e, és milyen gyorsan.
+9e57088f	Híradás olvasása
+be394e73	Az RSS vagy Atom táplálék legfrissebb címekei.
+5b4d7ea8	Hozzáadás a vágólaphoz
+2b7ff015	A szöveget hozzáadja a vágólapban lévőhez.
+871a8fb3	Üresítse a vágólapot
+5ed811e7	Eltávolítja a vágólap tartalmát, például egy jelszót.
+69fdeda6	Rendezse át a másolt szöveget
+c6a7a7f7	Eltávolítja a formázást, a felesleges szóközöket és az üres sorokat a vágólap szövegéből.
+046aff35	Mentse el a másolt szöveget jegynek
+c5bd91e3	Egy jegyet hoz létre a vágólap szövegéből.
+b6b63293	Olvasza el a fájl részleteit
+4239f754	Egy fájl vagy mappát mérete, típusa és dátumai egy engedélyezett mappában.
+f973c238	Mértse meg egy mappát
+0f1054cb	Egy mappát mérete, fájlainak száma és legnagyobabb almafolderei.
+be490628	Számolja meg a fájlokat típus szerint
+edabee43	Megmennyiségben található egy mappában minden típusú fájl, és azok mérete.
+77909548	Keresse meg a duplikat fájlokat
+d9ceae09	A pontosan azonos tartalmú fájlok az engedélyezett mappákban.
+b199a283	Keresse meg egy típusú fájlokat
+dca5f63c	A pdf vagy jpg befejezéssel végződő fájlok az engedélyezett mappákban, legújabb először.
+d4cdabac	Keresse meg az elavult fájlokat
+6b70ea9a	Azok a fájlok, amelyek nem változtak sokáig, legnagyobb először.
+4bf43a1e	Üres mappák keresése
+0577f0d4	Az engedélyezett mappákban üres mappák.
+365d3b77	Keresés egy fájlban
+062607db	Egy szövegs fájl sorai, amelyek tartalmaznak néhány szót.
+255fe0e2	Táblázat olvasása
+a9992c29	CSV fájl oszlopai, sorainak száma és első sorai.
+c1dfc6b5	Két fájl összehasonlítása
+15eb4df3	A két szövegs fájl közötti eltérések.
+7b40c027	Fájl ötszámításának kiszámítása
+cbaa35b8	SHA-256 ötszámítás, letöltés ellenőrzéséhez.
+0ac9c1c3	Hozzáadás egy dokumentumhoz
+01f48c41	A szöveget hozzáadja a Documents mappában lévő dokumentum végéhez, NEXUS.
+97d442d4	Fájl biztonsági másolatként másolása
+242f3afe	Másolatot készít a fájl mellett, dátummal ellátva.
+7fdfaa16	ZIP-be tömörítés
+5b81a6a6	Egy fájlt vagy mappát ZIP-be csomagol a mellette. Semmi nem törlődik.
+4c9ad327	ZIP-feloldás
+9da33b0d	ZIP-et új mappába old ki a mellette. A belső programok nem indulnak el.
+730cc53a	Mappa rendezése
+794b5fe5	A mappában lévő fájlokat alpontos mappákba helyezi képekhez, dokumentumokhoz, zenéhez stb. Semmi nem törlődik vagy átíródik.
+6214a55c	Mutassa meg egy fájlt a mappájában
+c22bc113	Megnyitja az Explorer-t a kiválasztott fájllal.
+0d205d52	Megváltoztat egy jegyet
+68c55fe1	Ad egy jegynek új címet vagy szöveget.
+b3eeda93	Létrehoz több feladatot
+75d272ad	Egy feladatot ad hozzá minden szövegsorra.
+c412472d	Átnevez egy feladatot
+dc8a4c36	Ad egy feladatnak új címet.
+9026cca4	Ad egy feladatnak időpontot
+18f49823	Beállítja vagy törli egy feladat időpontját.
+1a661ebb	Megjelöli egy feladatot, hogy dolgozik rajta.
+d23d6f6d	Listázza, mi várható
+40fc2b76	Nyitja meg az késedelmes vagy ma esedékes feladatokat.
+86e2bf6b	Keresse meg a feladatokat
+081df2bb	Feladatok, amelyek címe vagy részletei tartalmaznak bizonyos szavakat.
+da08f6ae	Összefoglalja a feladatokat
+ad6906af	Hány feladat van nyitva, késedelmes és elvégezve ebben a héten.
+585d8332	Törli a befejezett feladatokat
+7a9c0d72	Örökre törli az összes befejezett és törölt feladatot.
+d8bc094f	Mozgassa egy emlékeztetőt
+5b95bba0	Egy emlékeztetőt néhány perccel későbbre helyezi.
+8c8262dd	Befejezi a fókusz-szessziót
+ae6fb482	Korai befejezi a futó fókusz-szessziót.
+3ac2f201	Megjeleníti a mentett utasításokat
+87feb509	A felhasználó mentett utasításainak címei.
+b59e33cf	Ment egy utasítást
+1c9b8e3d	Megtartja az utasítást későbbi használatra. Ezután megjelenik a üzenetmezőben egy / után.
+27aeac66	Megjeleníti a megemlékezett tényeket
+590835c0	Összes, amit NEXUS megemlékezni kért.
+b8400616	Megjeleníti a mentett üzeneteket
+c9391314	A felhasználó csilloggal jelölt üzenetek.
+3e41fbf9	Olvasd el, hogyan használják a NEXUS-t
+f0783ab7	Üzenetek, napok sorban, szavak, fókuszidő és leggyakrabban használt modellek.
+b3280e2d	Megjeleníti a beszélgetéseket
+6f07b627	A legfrissebb beszélgetések azonosítóikkal.
+b487a6bf	Átnevez egy beszélgetést
+49c5d128	Új címet ad egy beszélgetésnek.
+7670eec6	Rögzíts egy beszélgetést
+25bad7e8	Tartja egy beszélgetést a lista tetején, vagy megszakítja ezt.
+1ad0e010	Mozgat egy beszélgetést egy mappába
+e61d73ea	A beszélgetést egy mappába sorolja a listában. Üres név törli a mappából.
+0c7d3c38	Törli a beszélgetést
+78764321	Örökülten törli a beszélgetést és üzeneteit.
+18235bd7	Ment egy beszélgetést jegynek
+e6b1c575	Másolja ki egy beszélgetés összes üzenetét egy új jegybe.
+afbc50d2	Megnyitja a NEXUS beállításait
+05084212	Megnyitja a NEXUS beállításainak egy oldalt.
+93ba7bde	Megnyit egy NEXUS eszközt
+d6190f2a	Megnyitja a NEXUS nézetek egyikét.
+4278639f	Megváltoztatja a NEXUS méretét
+7a72e62f	Beállítja a NEXUS zoomját, szövegméretét vagy ikonméretét százalékban.
+9cbbf0fe	Megjeleníti vagy elrejti egy kártyát
+07100c49	Megjeleníti vagy elrejti a NEXUS képernyőinek egyik kártyáját.
+3bd1cfde	Beállítja az előolvasás be- vagy kikapcsolását
+01c915d0	Engedi NEXUS-t, hogy beszédesen válaszoljon, vagy csendben maradjon, és beállítja a sebességet. Csak akkor, ha a felhasználó kéri a hang be- vagy kikapcsolását vagy sebességének megváltoztatását, nem pedig akkor, ha nyelvet kér.
+f5c0554f	Megváltoztatja, hogyan válaszol a NEXUS
+00aef3ab	Választja az összes következő válasz stílusát.
+a255680e	Megváltoztatja a NEXUS nyelvét
+77d974c1	Átváltja a program menüit és gombokját több mint 200 nyelvre. Csak akkor, ha a felhasználó a menüeket vagy az interfejset kér. Soha akkor, amikor válaszban vagy beszélgetésben nyelvet kér: akkor csak ebben válaszoljon.
+fa4f8260	Megváltoztat egy hozzáférhetőségi beállítást
+0fb5af4a	Kapcsolja be vagy ki a NEXUS hozzáférhetőségi segédjét.
+bea3b39e	Kapcsolja be vagy ki a NEXUS értesítéseit
+aca15e09	Döntse el, hogy a NEXUS megjelenít-e Windows értesítéseket és lejátssza-e csendes hangjait.
+945c2be4	Állítsa be a helységet az időjárásért
+857424e2	A briefinghez használt helység. A nevét küldi az Open-Meteo-hoz.
+b457ff79	Tartsa abba a beszédet
+48154e2a	Együttese a NEXUS hangját azonnal.
+b11a2886	Ellenőrizze egy új NEXUS-t
+500e38df	Kérdezi meg a GitHub-ot, hogy létezik-e újabb verzió a NEXUS-hez.
+09985d5b	Olvasnia a NEXUS-ról
+eee6c01e	A NEXUS verziója, műveleteinek és gyorsatalnokainak száma, valamint a legfontosabb beállításai.
+c7189025	AI modellek listázása
+1e736de6	A csatlakoztatott szolgáltatók és a számítógépen ismert modellek.
+12537912	Olvas egy ablakot
+a62287fd	Minden, ami egy program ablakában van: szövegei, mezői, gombok és linkei számozással. Olvassa el, mielőtt valamit megnyomna vagy kitöltne, és újra, miután az ablak megváltozott.
+e0ddb2e2	Olvasza az képernyőt
+aa906473	Minden képernyőn látható szó, amely egy képen azonosítva van a számítógépen. A programok esetében, amelyek nem tudnak olvasni ablakot, nem olvashatja.
+dc2c566c	Keresse meg valamit a képernyőn
+a4be05df	Megmondja, hol található egy gomb vagy néhány szó, pikselekre.
+eaaacd0c	Olvasza, melyik ablak van előtérben
+516fc9ac	Cím, program, méret és hely a munkaterület ablakában.
+8596c62e	Olvasd el a kiválasztott szöveget
+79e326e3	A másik programban jelölt szöveg
+dd44254b	Olvasd el a mutató alatt lévő szöveget
+ae982707	A mutató által jelölt elem neve és típusa.
+be3c4ad2	Várjon, amíg valami megjelenik
+5caba048	Vár, amíg egy gomb vagy néhány szó láthatóvá válik egy ablakban.
+cd70a541	Várjon egy pillanatot
+94b05e7b	Nem csinál semmit néhány másodpercig, például egy program elindulásakor.
+febe9c1e	Nyom egy gombot vagy linket
+3a26ffd2	Nyom egy elemet az ablakban neve alapján, vagy száma alapján a read_window-ból.
+24bd83cb	Nyom néhány szót a képernyőn
+f2287bdb	Nyom azokat a helyeket, ahol néhány szó látható, olyan programokban, amelyeket a read_window nem tud olvasni.
+b8e2e8a7	Nyom egy pontot a képernyőn
+ac5ccbeb	Nyom egy pixel helyet, ahogy a find_on_screen mondta.
+8d2ca44d	Mozgasd a egérmutatót
+f837d167	Mozgatja a mutatót egy pixel helyre, például egy tippszöveg megjelenítéséhez.
+3a5ee0ed	Húzd el a mönyűvel
+9891c011	Tartja a mönyű gombját egy helyen és engedi el egy másik helyen, hogy mozdítsa, jelölje be vagy rajzoljon valamit.
+25dca54c	Körülvegesd
+69922f91	Keresés egy ablakban.
+967c9650	Szöveg beírása
+5930fb0d	Szöveg beírása más programban.
+f8e29cac	Szöveg beillesztése vagy lecserélése
+5d5f2ac2	Szöveg behelyezése a kursorhoz, vagy jelölt szöveg helyére. Jobb, mint a mondatnál hosszabb beírás.
+53e7f5c8	Üres mező kitöltése
+249e5c7a	Szöveg beírása egy ablak mezőjébe, amelynek nevét vagy számát adja a read_window.
+f013b212	Űrlap kitöltése
+9517aea6	Néhány mező kitöltése. Egy sor minden mezőre, pl. Név: Ann.
+e24fe528	Gombnyomás
+0917223f	Gomb vagy kombináció nyomása egy ablakban, pl. Enter, Tab, Escape, F5 vagy Ctrl+Shift+T.
+aeb9aa08	Standard parancs használata
+e817700b	Elvégzi egy olyan parancsot, amelyet szinte minden program vagy böngésző rendelkezik: másolás, beillesztés, visszavonás, mentés, keresés, lapok, vissza, frissítés stb.
+0b664035	Választás egy legördülő menüből
+5ca2737b	Megnyit egy legördülő menüt egy ablakban és választ egy bejegyzést.
+bd32aec9	Választómező beállítása
+e3edb3c5	Be- vagy kikapcsol egy választómezőt vagy kapcsolót egy ablakban.
+f90bb5da	Menü használata
+ce6238d9	Áttekinti egy program menüjét, pl. File > Save as.
+c8c8abc9	Megmutatja, hol található valami
+7420b44d	Keretet rajzol egy gomb vagy szavak körül, hogy jelezze a felhasználónak, hol kell kattintani.
+318659d9	Rajzolni a képernyőre
+2e4c8f7b	Keretet, köret, nyíltot, vonalat vagy rövid szöveget rajzol mindenre. Magától eltűnik, és a kattintások általa haladnak.
+ef5d66b1	Törli a rajzokat
+94863504	Törli mindent, amit NEXUS a képernyőre rajzolt.
+0aa7e3dc	Keres a webben a kiválasztott szöveg után
+64a61d08	Megnyit egy webes keresést a felhasználó által jelölt szöveg után.
+ff93f949	Elolvassa a kiválasztott szöveget
+d4eefa80	Elolvassa a felhasználó által jelölt szöveget más programban.
+f5f88c1a	Mentse el a kiválasztott szöveget jegynek
+98586920	Jegyzetet készít a felhasználó által jelölt szövegről.
+e39c6e9d	Mozgat egy ablakot
+713e2a5d	Egy ablak felső bal sarkát egy pixel helyre helyezi.
+62a8a1d9	Rendez minden ablakot
+24bf7d80	Bár minden nyitott ablakot egymás mellett és alatt helyezi.
+d9b07570	Minimálizál minden más ablakot
+79e1f551	Csak egy ablak marad nyitva, és minimálizálja a többit.
+31f4e669	Bezár minden program ablakot
+2624d7c7	Kéri minden program ablakját, hogy záródjon.
+423919c2	Teszi átlátszóvá egy ablakot
+fc2dfffb	Hagyd, hogy a ablak mögötti látható legyen. 0 újra szilárdítja.
+6a00788f	Bezárja a virtuális asztalt
+6d734726	Bezárja az aktuális virtuális asztalt. Ablakai a következőre mozdulnak.
+6be6cb29	Megnyitja a Kezdőmenüt
+e9443a90	Megnyitja vagy bezárja a Kezdőmenüt.
+e9faed76	Megnyitja az emoji választót
+f0529ebe	Megnyitja az emoji, szimbólum és kép ablakot Windows-hoz.
+f451552e	Válassza ki, hogyan használják a képernyőket
+87c01d18	Megnyitja a választást egy, mindkét vagy bővített képernyő között.
+711cff04	Kép készítése egy ablakról
+2c6c821f	Ment egyetlen ablak képét a Pictures, NEXUS-ba.
+f33098be	Listázza a programok hangszintjét
+c8f8333c	A hangszórót használó programok, saját hangszinttel.
+f92a864d	Változza meg egy program hangszintjét
+9ea5d6b0	Hangosítja vagy csökkenti egyetlen programot.
+14b5789c	Csendesíti egy programot
+fee7611d	Csendesíti egyetlen programot vagy újra engedi hallani.
+57e6d1d9	Olvasza, mi játszik
+2b72f118	A lejátszó zene vagy videó címe, művésze és helye.
+70b58de8	Mozgatja a feladatlényegszalag gombjait
+92725ad0	Helyezze a feladatlényegsor gombjait a balra vagy középre.
+c21ae19f	Mutassa meg vagy elrejtse a fájl végződéseit
+30d4d1ad	Döntse el, hogy az Explorer megjeleníti-e a .docx típusú végződéseket.
+97ef5236	Mutassa meg vagy rejtse el a rejtett fájlokat
+33c6ca3b	Döntse el, hogy az Explorer megjeleníti-e a rejtett fájlokat.
+37e5636e	Változtassa aegér sebességét
+abaaa937	Gyorsítja vagy lassítja az egérszintet.
+4cb332b3	Cserélje ki az egérgombokat
+36399abf	Cserezi ki a bal és jobb egérgombot balraélniek, vagy visszaállítja.
+0309dd77	Hozzon egy linket a háttérképerletre
+64bb39c0	Létrehoz egy linket egy weboldalra a háttérképerletre.
+e3e88657	Olvasza a dátumot és az időt
+a654cdfc	Dátum, idő, időzóna és naptári hét.
+9d630e78	Engedje a felhasználónak kiválasztani egy fájlt
+7139b7f1	Megnyitja a Windows fájlablokát. A kiválasztott fájlt elolvassa, és a munkamenet többi részéhez használhatja.
+ef6489ee	Engedje a felhasználónak kiválasztani egy mappát
+1b7e9dfb	Megnyitja a Windows mappablokát. A NEXUS ezután használhatja a kiválasztott mappában lévő fájlokat.
+3db45afb	Létrehoz egy Word dokumentumot
+049fcc92	Ír egy Word fájlt Markdownból, címsorokkal, listákkal és táblázatokkal a Dokumentumok, NEXUS-be.
+111cea19	Létrehoz egy Excel táblázatot
+2b86784b	Ír egy Excel fájlt sorokból, amelyek sorok és pontsémák által vannak elválasztva, vagy Markdown táblázatból. Egy sor # Neve egy új lapot kezd, és = egy képletet kezd.
+52f9dc21	Létrehoz egy PowerPoint prezentációt
+c2e72ab5	Ír be slide-okat Markdownból. Minden # vagy ## cím egy slide-ot kezd.
+7fb986cc	Létrehoz egy PDF-et
+b8dbe64e	Ír egy PDF-et Markdownból címekkel, listákkal és táblázatokkal a Documents, NEXUS-ben.
+411b5491	Létrehoz egy szövegs fájlt
+b3d49354	Ír egy bármilyen ártatlan típusú szövegs fájlt, például json, xml, yaml, svg, tex, ics vagy srt. Programokat és szkripteket nem fogad el.
+0e6f0428	Konvertál egy dokumentumot
+0664171e	Ír újra bármilyen olvasható dokumentumot Word-ként, PDF-ként, HTML-ként, Markdown-ként, szövegként, Excel-ként vagy CSV-ként mellé.
+3c9a29b8	Olvasd el egy táblázatot
+319d38cc	Egy Excel vagy OpenDocument fájl egy lapának sorai, minden lap nevevel.
+4afbf8ee	Összefoglalj egy oszlopot
+f179ee4f	Összesít, átlagozza, megtalálja a legkisebb és a legnagyobb számot egy táblázatban vagy CSV fájlban.
+8d615e58	Cseréld ki szavakat egy fájlban
+13d40b2b	Csereli ki szavakat egy szövegs fájlban másolat készítés után.
+4d3b34b8	Ad hozzá egy fájlhoz
+d7e939ea	Hozzáad szöveget egy engedélyezett mappában lévő szövegs fájl végéhez.
+f556593c	Átnevez több fájlt
+91d9ff43	Csereli ki egy részét a mappában lévő összes fájl nevéből. Semmi nem törlődik.
+8917e50f	Listázd fel, mi van egy archivumban
+99864fbe	A ZIP fájlban lévő fájlok nevei és méretei.
+781bdef8	Olvasás egy archivum fájlja
+e42d9f88	Olvas egy ZIP fájlt anélkül, hogy kipakolná.
+f9d91b4c	PDF fájlok egyesítése
+273c2aca	Néhány PDF fájlt egymás után új fájlba helyez. Egy útvonal soronként.
+d6f9475e	Oldal kiválasztása egy PDF-ből
+f89f7b10	Néhány oldalt ír egy új fájlba egy PDF-ből.
+b8b7fe07	Fordítás egy PDF oldalai
+c43042aa	Fordítja egy PDF összes oldalát és ír egy új fájlt.
+57494299	Számolja meg egy PDF oldalait
+1e55141f	Egy PDF oldalainak száma.
+ecfac3b0	Kép beillesztése egy PDF-be
+0a4ec024	Létrehoz egy PDF-et, amelyen minden oldalon egy kép van. Egy útvonal soronként.
+91f9d2e1	Olvasás egy kép szövege
+fcc92aa7	Megazonosítja a szavakat egy fotón, szkennelésen vagy képernyőképen ezen a számítógépen.
+41595e35	Kép részleteinek olvasása
+df75fc64	Egy kép szélessége, magassága és mérete.
+a1a1dd45	Kép konvertálása
+4033fbbb	Újra ír egy képet png, jpg, bmp, tiff vagy gif formátumban. Olvas HEIC fotókat is, ha a Windows képes.
+c28618c8	Kép méretének módosítása
+0ef818cd	Kisebb vagy nagyobb másolat készítése a képről.
+037e933f	Fordítsa meg a képet
+00540977	Fordított másolat készítése a képről.
+5217723f	Vágja ki egy részt a képről
+06fd4680	Mentse le egy részt a képről új fájlba.
+300f9d70	Nyalék felvételéhez
+be15079e	A hangot szöveggé alakítja audio vagy videó fájlban, a beállításokban kiválasztott hangfelismeréssel.
+132719bc	WhatsApp üzenet elkészítése
+a9ed144e	Megnyitja a WhatsApp-ot üzenettel. A felhasználó küldi el.
+7ea81559	Szöveg üzenet elkészítése
+6b71db07	Megnyitja a szöveg üzenet programját üzenettel. A felhasználó küldi el.
+878c3ec1	Hívás elkészítése
+52c88f3d	Megnyitja a Windows telefon programját számmal. A felhasználó elindítja a hívást.
+766976fb	Esemény átadása más kalendár programhoz
+bd6919df	Megnyitja az eseményt az Outlookban vagy más Windows kalendár programjában, ahol a felhasználó menti. Csak akkor, ha a felhasználó ilyen programot nevezi meg. Más esetben használja create_event-et.
+07286c78	Kapcsolatkártya létrehozása
+24a5d38c	Létrehoz egy kapcsolat fájlt és nyitja meg, hogy menthető legyen.
+e34c3db8	Keresés egy weboldalon
+57cb87e0	Megnyitja egy ismert oldal keresését a böngészőben.
+1aeeee5a	Webalkalmazás megnyitása
+f4ae910e	Megnyit egy ismert webalkalmazást, vagy egy új üres dokumentumot benne.
+31b2a9f9	Indíts egy hangos beszélgetést
+44554e2c	Megnyitja a kis ablakot, ahol a NEXUS meghallgat és hangosan válaszol.
+951488ca	Ülésjegyzőkönyv készítése
+f10a24c4	Felírja, amit egy hívásban, megbeszélésben vagy órában mondanak, a mikrofonról és a számítógép hangjáról, és összefoglalja, amikor leáll. Használja a leállítást a befejezéshez.
+124aecf2	Rendezze át a NEXUS ablakát
+31a9407e	Mozgatja a sávot a balra, a jobbra, vagy hagyja szabadon, vagy visszahelyezi az összes kártyát.
+b6ad6719	Váltson ki AI modellt
+99c37e07	Megváltoztatja a válaszoló modellt, részben a nevét.
+1cfecbb7	Kapcsolja be vagy ki az automatikus modellváltást
+9ad2c23e	Döntse el, hogy más modell válaszol-e, ha a kiválasztott nem tud.
+16a1f6fa	Váltson ki a sávot
+acc606d8	Teszi a NEXUS sávját széles vagy szűk.
+7cf2e5ef	Tiszta égbolt
+82a4ba39	Csömörös idő
+ec159250	Felhős
+047e09df	Köd
+8e2c1e4d	Esőcsepp
+09d001f3	Eső
+04b0f712	Hó
+77b394c8	Zuhany
+e135e0f1	Hócsapadék
+851893f2	Zivatar
+cc200e59	Ismeretlen
+9232fda1	A tárhely szinte tele
+327fa1ae	A tárhely kitöltődik
+03228ef9	A memória szinte tele
+6e363a91	Magas memóriahasználat
+a4346501	A processzor nagyon terheltséget tapasztal
+fd9aa960	Alacsony akkumulátor
+3fca2efb	A számítógép túlmelegszik
+da1824f1	Egy újraindítás segíthet
+190d4dbb	Az éppen törlőkosár üresíthető
+67751f62	Fókusz-szüleség megkezdődött
+884a395f	Fókusz-szüleség befejeződött
+ccb7e1a4	Olvasd a rendszer állapotát
+d6b70e5f	Listázd a futó programokat
+bbcfff6c	Nyisd meg az naptárat
+cd7294c1	Keresd meg a fájlokat
+53c0467c	Nyisd meg egy fájlt
+dba6ac72	Új jegy létrehozása
+ef84df6b	Új feladat létrehozása
+e55b3b13	Feladatok listázása
+040ec436	Feladat elvégzése
+18ad97b8	Emlékeztető létrehozása
+c59f267c	Dokumentum írása
+cfd2091e	Folyamat futtatása
+24453b09	Fájl törlése
+088d7200	A számítógép aktuális CPU, memória, lemez, akkumulátor, hálózati és működés idő adatai. Használja bármilyen kérdéshez a számítógép állapotáról.
+b0d3d4b5	Futtatott programok CPU és memória használatával, a legnagyobb memória elöl.
+8e5d9cdf	Megnyitja az által telepített alkalmazást a Kezdőmenüből.
+706f11c3	Megnyitja egy weboldalt az alapértelmezett böngészőben.
+b52a00e7	Megjeleníti a NEXUS kalendáriumát feladatokkal és emlékeztetésekkel.
+d44af8ec	Keresi a fájlokat a felhasználó engedélyezett mappáiban a név alapján.
+970338bd	Keresi a dokumentum szövegét a felhasználó engedélyezett mappáiban. Visszaadja a megfelelő kivonatokkal.
+ef909075	Olvas egy szöveg-, kód-, PDF vagy Word fájlt egy engedélyezett mappában.
+c2606425	Megnyit egy fájlt az alapértelmezett alkalmazásában. Programok és szkriptek elutasítva.
+c6b41f28	Ment egy jegyeket a NEXUS-ban.
+eb638be6	Hozzáad egy feladatot a küldetés idővonalához.
+7d7d6e57	Listázza a felhasználó feladatait az azonosítóikkal és státuszukkal.
+c45a3cea	Feladat jelölése befejezettnek.
+0903123d	Értesítést hoz létre az adott időpontban.
+0d43e5ee	Új dokumentum létrehozása a NEXUS mappában a Dokumentumokban. Meglévő fájlok soha nem törlődnek.
+66dbddf5	Futtatja az egyik elmentett munkafolyamatot a név alapján.
+0dc54fd8	Fájl elmozdítása az Adatdobozba.
+37ff9bf7	Nagyon kicsi és gyors. Jó rövid kérdésekre.
+9c7bc964	Gyors általános asszisztens, amely használhat asztali eszközöket.
+f4667ea4	Erős élettér és matematika méretéhez képest.
+871e1e70	Kisebb, többnyelvű modell, amely képeket olvas.
+867d7aad	Kompakt asszisztens képbevitellel és eszközökkel.
+691b6c44	Jól kiegyensúlyozott: eszközök, képek, kód és sok nyelv.
+e18d7d5e	Éltérő írás és képbeviteli. Nem használhat asztali eszközöket.
+9a59e38e	Hatékonyabb új Gemma képekkel és eszközökkel.
+52f82a3d	Magasabb minőségű válaszok. Megköveteli egy alkalmas számítógépet.
+9289729f	Erős élettér és kódolás.
+efed2b2c	Magas minőségű írás és képértés.
+328e82ae	Teljesen a grafikus kártyán fut
+d05f0757	A processzoron fut
+7b8865f7	A processzoron fut, sok memóriát használ
+027a3f9c	Több memóriát igényel, mint amennyit ez a számítógép rendelkezik
+623c7f5d	Feladat elvégezve
+9717ae35	Állapot elindítva
+d0504421	Állapot befejezve
+07bcf239	Új beszélgetés indult
+81d72bb9	AI válasz érkezett
+41dd92ae	Válasz leállítva
+1f7b826c	Beszélgetési kontextus frissítve
+4049a6fc	Modell telepítve
+c00ac2bf	Modell letöltése leállítva
+2aacceaa	Modell eltávolítva
+ac15192b	Hang telepítve
+639d1671	Nyelv javítva
+4e52cadc	Feladat létrehozva
+7a16e1d1	Mappát engedélyezve
+74884fd3	Visszapillantás létrehozva
+0f8fcec7	Visszapillantás visszaállítva
+228d76f1	Adatok törölve
+a6757b5d	Kalendárium importálva
+0aa1783f	Lokális AI futtás elindítva
+02e2824a	Modell fájl hozzáadva
+920d5d9c	Lokális AI futtatókörnyezet telepítve
+f26b1a52	Ülés jegyzetek elkezdték
+cc559192	Az ülés jegyzetei készen állnak
+3b99e078	Rendszer monitor aktív
+ef93f211	Álmóból újraindul
+86a1de51	Rendszerinformációk frissítve
+ce0bdf74	Kiegészítő hozzáadva
+ed96531b	AI modell megtalálva és kiválasztva
+40729b73	AI szolgáltató csatlakozva
+ee802df5	Frissítés letöltve
+676409df	Frissítés elérhető
+a41be8c3	Offline hangfelismerés telepítve
+980ac055	Sérült adatok elszigetelve
+3055a4dc	Magas CPU használat
+16728147	Magas memória használat
+55dd3c28	Alacsony lemezterhelés
+e774d890	Alacsony akkumulátor
+32bc0ad0	Olvasd el az naptárt
+d02f0168	A felhasználó időpontjai és eseményei két dátum között, minden naptárban a NEXUS-ben. Használja minden kérdéshez, ami a tervezett dolgokkal kapcsolatos, például ma, holnap vagy jövő héten.
+3e842db9	Keresd meg egy eseményt
+e40d3916	Keresi a felhasználó naptárában a címben, helyen vagy megjegyzésben lévő szavakat.
+980487c5	Szabadidőkeresés
+40a9b6c4	Szabad órák a naptár eseményei között.
+f91f77ab	Esemény hozzáadása
+5b98f10a	Egy eseményt ír be a felhasználó naptárába a NEXUS-ben.
+5d014549	Esemény törlése
+df6437cc	Törli egy eseményt a felhasználó saját naptárából. A ismétlődő események teljesen törlődnek.
+d3ad49bd	Nagyon kicsi és gyakran téves. Csak kevés memóriájú számítógépekhez.
+1707daaa	Gyors válaszok sok nyelven egy zwykori laptopon.
+2d4225e2	Jobb válaszok és jobb műveletek használata. 16 GB memória vagy grafikus kártyával rendelkező számítógépekhez.
+7dda733e	Napi
+ab55c08b	Tudás
+cbf40866	Hírek
+52f50eae	Otthon
+d1d11cf8	Szabadidő
+dbc51e80	Munka
+b34b4bef	Pénz
+7bef93ba	Fejlesztők
+cd0cf113	Szolgáltatók
+de9c06c8	Programok
+a1f3dd10	Wikipedia
+ecfe9578	Keresi a Wikipedia-n bármilyen nyelven, és elmondja, mi történt egy adott dátumon.
+cebbdd9a	Keresés a Wikipedia-n
+78ecd07d	Megtalálja az angol Wikipedia cikkeit rövid kivonattal.
+c379fce1	Mi történt ez a napon
+41720ade	Fontos történelmi események egy év napján.
+d9d036b1	Könyvek
+bc4bcc35	Megtalálja a könyveket, szerzőket és éveket az Open Library-ban, valamint ingyenes hangoskönyveket a LibriVox-ban.
+b0147df0	Könyvkeresés
+b0bffbc6	Megtalálja a könyveket címszav, szerző vagy témája szerint.
+3fbb04e0	Ingyenes hangoskönyvkeresés
+d037fa22	Megtalálja az ingyenes hangoskönyveket, amelyeket önkéntesek olvasottak fel.
+bace9260	Tudományos cikkek
+043ba4c8	Megtalálja a tudományos cikkeket szerzőikkkel és hivatkozásokkal a Crossref-ben és Europe PMC-ben.
+e3dd2009	Cikkkeresés
+b24d4804	Megtalálja a tudományos cikkeket bármilyen témában.
+8fb818f8	Orvosi cikkkeresés
+e85e82e1	Megtalálja az orvosi és biológiai cikkeket összefoglalóikkal.
+3b0abd79	Szavak és rímek
+c5b738e2	Szinkronimák, ellentétek, rímek és szavak, amelyek megfelelnek egy jelentésnek, angolul.
+b92b1078	Szinkronimok keresése
+e2bf4f47	Szavak, amelyek ugyanazt vagy hasonló jelentést viselnek.
+5062452c	Ellenszavak keresése
+4bd58935	Ellenszavak.
+c6914d06	Rímek keresése
+c5fd764a	Rímelődő szavak.
+986cc064	Szó egy jelentéshez
+4fe22f2f	A keresett szó leírás alapján.
+55d54d8f	Fordító
+f8634350	Fordít rövid szövegeket számos nyelvre MyMemory segítségével, még akkor is, ha az AI modell nem ismeri jól a nyelvet.
+a412eafc	Fordítás MyMemory-vel
+ab0a7618	Fordít egy rövid szöveget, legfeljebb 500 karakterig.
+55913b33	Állatok és növények
+bb0a916e	Nevek, családok és képek az iNaturalist-től állatokról és növényekről.
+243b4f99	Állat vagy növény keresése
+57e3c86b	Általános és tudományos nevek, megfigyelési számok és rövid szöveg.
+3436d982	Országok számokban
+61b4af45	Népesség, gazdaság, várható élettartam és még sok más minden országra, a Világbanktól.
+cce100fb	Országok számai
+5a81df50	Egy ország adatának az elmúlt években.
+39b6eb2d	Biblia
+a887b55b	Olvasja a Biblia verse-eit és részeiét több fordításban.
+371c5b8c	Olvasni egy Biblia részeket
+d4a64bf3	Egy vers vagy rész szövege.
+428be4a0	Korán
+781cdd67	Olvasja a Korán verseit arabul és fordításban.
+a9993c80	Olvasni egy Korán verset
+9bfb7719	Egy vers szövege.
+91fb442a	Művészet
+2cb0782a	Művészeti alkotások a Chicago Művészeti Intézetből, művész és évszámgal.
+ed4dd808	Keresni művészeti alkotásokat
+419be4d2	Keresi a festményeket és más alkotásokat művész, cím vagy téma szerint.
+eebe77c0	Technikai hírek
+bc387346	Amit az emberek olvasnak a technológiában: Hacker News és DEV.
+48bd97e0	Olvasni a Hacker News főoldalát
+1c1da77a	Ma leginkább olvasott technológiai történetek.
+9468af8c	Keresni technológiai történeteket
+2f4e6433	Keresi a technológiáról szóló történeteket és vitákat.
+47076a29	Keresni cikkeket fejlesztőknek
+ef2890e6	Új cikkek a DEV-en egy témáról.
+c1c43225	Üjhol csillagok
+7aa5823c	Rakétalindások, térbeli hírek és a térállomás aktuális helye.
+4445ada2	Olvasd el a térbeli híreket
+3190ad23	A legfrissebb cikkek a térbeli repülésekről.
+a732b7fb	Következő rakétalindások
+39740cf4	A világ következő rakétalindásai.
+e2ad92a9	Hol van a térállomás
+dec1b995	Az Nemzetközi Űrállomás helye, magassága és sebessége.
+85232ea9	Meghatározott földrengések
+d9c1a766	A USGS által jelentett legfrissebb földrengések a világon.
+c33ffc5c	Legfrissebb földrengések
+db160344	Az elmúlt napok földrengései, legújabb először.
+1ea50394	Receptek
+f1b16994	Receptek a világ minden tájáról hozzávalóssal és lépésekkel.
+d919c9f1	Keresd meg egy receptet
+600c29ff	Keresi meg a recepteket az étel nevét szerint.
+5131c78e	Javasolj egy ételt
+61d53fd5	Egy véletlenszerű recept azoknak, akik nem tudják, mit főznek.
+1e4b5eb5	Főzz egy hozzávalóval
+866ba05b	Étellek, amelyek egy hozzávalót használnak.
+b557c263	Élelmiszerek
+b9e592d9	Hozzávalók, tápérték és a Nutri-Score csomagolt élelmiszerekhez, a kód alapján, az Open Food Facts-tól.
+942e4bef	Keresse fel egy élelmiszert
+a3d1877c	Egy termék összetétele és tápértéke a kód alapján.
+7eb9f802	Zene és podcastok
+ad34f4a7	Keresi a dalokat, albumokat és podcastokat az Apple katalógusában.
+62a04824	Dalok keresése
+7080a35f	Dalok címmel vagy előadóval, albummal és évvel.
+5a879a33	Podcastok keresése
+0fe713f4	Podcastok egy témáról.
+5675f954	Rádió
+770e0f9f	Több mint 50 000 rádióállomás a világ minden tájából, böngészőben lejátszva.
+7bb91dca	Rádióállomások keresése
+b48ad6a9	Rádióállomások név szerint.
+6fe4297b	Egy ország rádióállomásai
+56e61833	Egy ország legnépszerűbb rádióállomásai.
+aad6b358	TV sorozatok
+a4d8c71e	Sorozatok történetével, állapotával és következő epizódjával, a TVmaze-től.
+ba3d854e	TV sorozat keresése
+d160ec4d	Amit egy sorozat arról szól, mikor läuft és hogyan értékelik.
+9c1f25de	Következő és utolsó rész
+d3733a51	Egy sorozat utolsó és következő része.
+92f82c07	Videójátékok
+1071c3b7	PC-játékok árai és ajánlatjai Steamen és más üzletekben.
+42a6bcf9	Keresd meg egy játék ajánlatát
+93c08837	Egy PC-játék legolcsóbb ára.
+cf29479e	Keresd meg egy játékot Steamen
+7e7c5c88	Keresi meg a Steam üzletében lévő játékokat árával.
+fc920d67	Viccesek és kvízek
+53dc11e6	Tiszták viccek, kvízkérdések, bölcs mondások és értelmetlen tények.
+fe662c3c	Mesélj egy viccet
+c223847e	Egy tiszta vicc.
+ea7aee76	Kérj kvízkérdéseket
+27e1c501	Kvízkérdések helyes és helytelen válaszokkal. Kérdőrizd őket egymás után és ne adj meg a választ.
+f26ab581	Kattints egy bölcs mondást
+832c6010	Egy ismert személy mondása.
+e48e33d7	Mesélj egy értelmetlen tényt
+d0299af0	Egy meglepetéses tény.
+15baa96f	Kriptovaluta árak
+ef43ba35	Aktuális Bitcoin és több ezer más érmének árai CoinGecko-tól. Csak tájékoztató célra.
+03608acc	Olvasd el a kriptóárrakat
+6eeaf09a	Jelenlegi ár és a 24 órás változás.
+b0071a7a	Keresd meg egy kriptót
+bd9ea282	A név, amellyel CoinGecko ismeri a kriptót.
+aacbb2c9	Távmunka
+4d9debc9	Üres pozíciók, amileri bárhol elvégezhetők, Remotive-ról.
+ee00dbac	Keresd meg a távmunka pozíciókat
+8e796455	Üres távmunka pozíciók egy szakmahoz.
+b22dd5f2	GitHub
+e6633d07	Keresi a GitHub-on a projekteket, kiadások és hibákat. Egy tokennel írhat hibákat is.
+7e4e0506	Hozzáférés token
+df148d49	Csak a hibák írásához és a magán projektek megtekintéséhez szükséges. GitHub, Beállítások, Fejlesztői beállítások, Személyes hozzáférési tokenek.
+fbde25ac	Keresd meg a projekteket a GitHub-on
+6bb8c839	Keresi az open-source projekteket.
+6c0a6166	Egy projekt legfrissebb kiadása
+bf30f92b	A legfrissebb kiadás verziója, dátuma és megjegyzései.
+307a610a	Olvasd el egy projekt hibáit
+54a79ba8	Egy projekt üres hibái.
+1c9fa384	Írj egy hibát a GitHub-on
+2d68f728	Létrehoz egy új hibát egy projektben. Token szükséges.
+124f4ba5	Kódcsomagok
+3972c86b	JavaScript, Python és Rust csomagok verziói és leírásai.
+9d92c002	Keres JavaScript csomagokat
+012dc306	Keresi a csomagokat az npm-en.
+2da952d2	Keresse fel egy Python csomagot
+2e26b0e5	A PyPI-n lévő csomag verziója és leírása.
+36ca144d	Keres Rust csomagokat
+b1825707	Keresi a csomagokat a crates.io-n.
+f6ac2f83	Stack Overflow
+63858f9a	Programozók kérdései és válaszai.
+8f3226ed	Keresse meg a Stack Overflow-on
+106a24f7	Keresi a kérdéseket válaszok számával.
+df948dd4	Internetnevek
+78c37503	Ki regisztrált egy internetnevet, mikorig, és melyik címre vezet.
+30e7e1aa	Keresse fel egy internetnevet
+45a667f7	A tartomány regisztrációs dátumai és állapota.
+fb790e2d	Keresse fel egy név címét
+e0de1e64	Egy tartomány DNS bejegyzései.
+be79dfb0	Hengerlinkek
+fc6c4634	Rövidebb címet készít egy hosszú címből az is.gd segítségével.
+66ee3d7b	Link rövidítése
+c32d5b48	Rövid címet generál. A hosszú cím is.gd-re küldődik és nyilvános lesz.
+76aec480	Irányítószámok
+7f5b3fda	Melyik város tartozik egy irányítószámhoz.
+99a7a8b8	Keresse fel egy irányítószámot
+d7346438	Irányítószám város és régiója.
+cb87b431	Magasság és folyók
+5b02fb1b	Magasság a tenger felett, hullámok és folyók áramlása bármely ponton a térképen, Open-Meteo-tól.
+2c64be33	Magasság a tenger felett
+e5fba194	Hely magassága méterekben.
+533b541f	Hullámok egy kiicságon
+ba124cd0	A hullám magassága és iránya most.
+bd7b8ef7	Helyek a térképen
+d086e00b	Keresi az adreseket és helyeket a pozíciójukkal OpenStreetMap-en.
+47ba9456	Hely keresése
+cd06fe54	Hely címe és pozíciója.
+30f020ac	Üzenetek telefonomra
+640085c9	Üzenetküld NEXUS-től telefonodra a ingyenes ntfy alkalmazással. Nem szükséges fiók.
+2b6d6fa5	Az Ön titkos témája
+f65b4450	Telepítse be az ntfy alkalmazást telefonjára, nyomja meg a pluszot és írjon be egy hosszú szót, amit senki nem találhat. Írja be ugyanazt ide.
+82436d4e	Küldj üzenetet a telefonomra
+5f114359	Küld egy rövid üzenetet a felhasználó saját telefonjára.
+888a3b76	Telegram
+5574b4dd	Üzeneteket küldön magához vagy egy csoporthoz saját Telegram böngésződdel.
+c8306daf	Bot kulcsa
+9e2d4838	Írjon @BotFather-hoz a Telegramon, küldjön /newbot-ot és másolja ki a kulcsot.
+2d38b5bc	Csevegő szám
+68ab4f10	Írjon először a böngésződdel. @userinfobot megadja a saját számát.
+2258ed1c	Küldj egy Telegram üzenetet
+748ed404	Üzenetet küld át a felhasználó böngészője keresztül.
+c839636f	Discord
+77f93d68	Beolvaszt üzeneteket egy Discord szerverének csatornájába.
+10370e46	Webhook cím
+355ebf47	Discordban nyissa meg a csatorna beállításait, Integrációk, Webhookok, és másolja ki az címet.
+72ebb7d0	Beolvaszt Discord-ra
+0ef36088	Beolvaszt üzenetet a felhasználó csatornájába.
+90582dc7	Slack
+f830da7c	Beolvaszt üzeneteket egy Slack munkaterületének csatornájába.
+6467ecf4	Menjen az api.slack.com/apps oldalra, hozzon létre egy alkalmazást, kapcsolja be a Beérkező Webhookokat, és másolja ki az címet.
+c906d840	Beolvaszt Slack-ra
+6ac8f76b	Todoist
+3e9e74b0	Olvas és hozzáadja a feladatokat a Todoistban.
+b72c4cb2	API token
+52155fa1	Todoist, Beállítások, Integrációk, Fejlesztő.
+721ae497	Olvasom a Todoist feladataimat
+5fa85de4	Az alany szabad feladatai a Todoistban.
+d5f82efd	Hozzáadok feladatot a Todoistba
+4d4ca234	Hozzáad feladatot a Todoistba.
+ffaa2524	Notion
+054b5bec	Keresi az oldalaidat a Notionban és hozzáad memoakat.
+42e06673	Az integráció titka
+16d43b2d	Létrehoz egy integrációt a notion.so/my-integrations-on, és másold be titkét. Ezután oszt meg oldalaidat vele.
+f31a5da1	Az új memo oldalának azonosítója
+2c8bc1be	Az oldal címének utolsó 32 jele.
+63fe69e9	Keresés a Notionban
+7beb977a	Keresi az oldalakat, amelyeket az alany megosztott ezzel a kapcsolatban.
+3592cdde	Hozzáadok oldalt a Notionba
+6a04f4ca	Hozzáad egy oldalt a kiválasztott oldal alatt szöveggel.
+36a11db6	Home Assistant
+bd0dac70	Otthonod világítása, csatlakozói, fűtése és szenzorai.
+700560f3	Címzés
+942cfdec	Például http://homeassistant.local:8123
+765ca26f	Hosszú távú hozzáférési token
+8c0a7f72	Nyissa meg a Home Assistantban az profilját, Biztonság, Hosszú távú hozzáférési tokenek.
+dda3e6a4	Olvasom egy eszközt otthon
+c2db76e1	Egy lámpa, csatlakozó vagy szenzor állapota a felhasználó otthonában.
+6c6c62b6	Listázom az eszközöket otthon
+2056c922	Minden eszköz az állapotával.
+2a9fd088	Állíthatom egy eszközt otthon
+501556ed	Be- vagy kikapcsolja egy eszközt.
+7c15fe1e	Zapier, Make és IFTTT
+b221856b	Indít saját automatizációkat Zapierben, Make-ben, n8n-ben vagy IFTTT-ben, amelyek ezer más szolgáltatást érnek el.
+126c56ce	Létrehozzon ott egy „Webhook” típusú triggert és másolja be címét.
+7d64200e	Indítsam el az automatizációmat
+1d6d7077	Üzenetet küld az automatizációhoz, amelyet a felhasználó épített.
+ffa34bf9	DeepL
+5452296a	Nagyon jó fordítások saját ingyenes DeepL kulcsával.
+35201ffb	DeepL API Ingyenes kulcs
+082a9440	Regisztráljon ingyenes fiókot a deepl.com/pro-api-n és másolja ki a kulcsot.
+795913e9	Fordítás DeepL-lel
+32dc3442	Szöveg fordítása.
+a33cfafb	Wolfram Alpha
+03b09a4b	Pontos válaszok matematika, fizika és tényekre, saját ingyenes kulcsával.
+df5f2d89	App ID
+c8b1f2d7	Készítsen egy alkalmazást a LLM API-hez a developer.wolframalpha.com-on, és másolja ki az App ID-t.
+c436672e	Kérdezzen Wolfram Alpha-n
+a623d7b0	Számítja és válaszol tényekkel.
+9336685e	Tanulási segéd
+22a8befc	Tanulási parancsok: kérdezzem meg, lapok, magyarázzak tanárként, tanulási terv.
+d5e00d09	Teszteljen egy témában
+b6410212	Lépjen lapokat
+2d93c7fb	Magyarázzon türelmes tanárként
+48308951	Készítsen tanulási tervet
+de5b772a	Összefoglalás egy vizsgahez
+96ffa6e5	Írási segéd
+8ad0583d	Szöveges parancsok: javítás, udvariasítás, rövidítés, e-mail válaszolása.
+ba2df939	Javítsa egy szöveget
+b40f99f0	Udvariasítsa egy szöveget
+4a56b842	Rövidebbítse egy szöveget
+e6bd7a26	Válaszoljon egy e-mailre
+22cf2e68	Álláskeresés
+b64c57a3	Alkalmazásokhoz való parancsok: CV, motivációs levél, gyakorlati interjú.
+d3d0037c	Jobbítsam meg CV-met
+482f1058	Írj egy motivációs levelet
+d61ce834	Gyakorlati interjú
+8ec4b7fe	Programozási segéd
+8608275f	Kódhoz való parancsok: áttekintés, magyarázat, tesztek, hiba megtalálása.
+543d196a	Kód áttekintése
+c8b606d9	Írj teszteket
+04e7f201	Hiba megtalálása
+5bdac40b	Írj keresési mintát
+0aa30322	Munka és tervezés
+eeefc10b	Irodai parancsok: jegyzőkönyv, döntés, terv, ötletek.
+8649ae75	Írj jegyzőkönyvet
+7b63a7a7	Segíts dönteni
+cdda302c	Tervezz egy projektet
+c6ed8519	Összesíts ötleteket
+85d7453a	Nyelvi leckék
+aace47a1	Nyelvtanulási parancsok: beszélgetés, szókincs, korrekciók.
+f4688822	Gyakorlati beszélgetés
+155c54a7	Szóntár tanulása
+ebde1bb3	DeepWiki
+20b746f8	Válaszokat ad a GitHub-on lévő bármilyen nyilvános projektről.
+16c0b535	Microsoft Learn
+6cb9a4a4	A Windows, Office, Azure és .NET hivatalos dokumentációja.
+ffeb30b1	Kontext7
+6d8e194d	Észármillió programozási könyvtár aktuális dokumentációja.
+b0894345	Hugging Face
+b2109eda	Megtalálja az AI modelleket, adatbázisokat és elkönyveket.
+8bd426bf	Exa webkeresés
+92a3810a	Keresi a webet és elolvassa a megkeresett oldalakat.
+6ac2bd16	Kiwi járatok
+95c1daf0	Megtalálja a járatokat árakkal és foglalási linkekkel.
+bd587d20	Trivago szálláshelyek
+0ff3d4df	Megtalálja a szálláshelyeket árakkal a megadott dátumokra.
+f32ff204	AWS dokumentáció
+61ac6c48	Az Amazon Web Services hivatalos dokumentációja.
+9026dadc	Cloudflare dokumentáció
+9e318ba3	A Cloudflare hivatalos dokumentációja.
+c3061116	Playwright böngésző
+7d05583a	Engedélyezi az asszisztensnek, hogy saját böngészővel működjön: nyit páginaszt, kattint és kitölti űrlapokat. Node.js szükséges.
+28fd109e	Fájl szerver
+50fec5a1	Olvas és ír fájlokat egy kiválasztott mappában. Node.js szükséges.
+06357afd	Mappa
+f49fd418	Az asszisztens mindenben olvashat és módosíthat benne.
+4ce8c433	Tudásgraf
+f7add3b5	Emlékezik az emberekre, dolgokra és arról, hogyan kapcsolódnak egymáshoz. Node.js szükséges.
+d4d78d0c	Lépésről lépésre gondolkodás
+12d589f6	Segít egy modellnek nehéz problémák megoldásában apró lépésekben. Node.js szükséges.
+0ac47ed5	Ismeretlen beállítások oldala.
+7795d265	Ezen egységek különböző dolgokat mérnek.
+57164945	Ez az egység ismeretlen. Használjon szimbólumokat, mint km, mi, kg, lb, c, f, l, gb.
+acd29b7d	Használjon dátumokat a 2026-01-31 formátumban.
+beca70a0	Ez nem mappa.
+d64f21a9	Csak egyetlen fájlokat lehet mozni vagy másolni.
+8c3ee828	Ezen névvel már létezik egy fájl. Semmi nem változott.
+96d3227e	Ezt a nevet nem használhatja Windows-on.
+1340a74a	Egy fókusz-szesszió 1 és 240 perc között tart.
+19bb9aa3	Ez a keresés nem érvényes.
+8e4af69c	Ez a hely nem érvényes.
+b49016c1	Nincs ismert hely. Kérje a felhasználót a városáról, vagy engedje megnek beállítani a Beállítások, Általános menüben.
+eeb4bbcb	Windows nem állított fel e-mail alkalmazást.
+99e632bd	Ez a mappát még nem létezik.
+d77a134e	Ez a mappát már létezik.
+983d061f	Adja meg a fájl teljes útvonalát.
+22882aac	A fájltípus nem változtatható.
+a1ac69b7	Ez a feladat már nem létezik.
+5203b890	Ez a emlékeztető már nem létezik.
+a7d07659	A időzítő 1 és 1440 perc között fut.
+854c6549	Nincs emlékeztető, amely tartalmazná ezeket a szavakat.
+bc92d512	Ez a jegy már nem létezik.
+cce2fc02	Ez nem egy érvényes e-mail cím.
+f562ebca	Ismeretlen feladat státusza.
+0f33e947	Válasszon egy jövőbeli időpontot.
+a359f997	Ismeretlen lista.
+f9548a58	Egy munkafolyamat 1 és 30 lépés között van.
+fbbe2354	A várakozás legfeljebb egy órát lehet.
+312fe8a7	Ez a munkafolyamat már nem létezik.
+d9fae5a6	Ez a munkafolyamat már fut.
+8f3deae8	Ez a naptár már nem létezik.
+e6b181ab	Adjon nevet a naptárnak.
+76670775	Ez a naptár más forrásból származik, ezért eseményei ott változnak. Másolhat egy eseményt saját naptárába.
+43e74f9e	Ez az esemény már nem létezik.
+0c83fc28	Az eseménynek címe kell.
+b5f5875d	Ez a ismétlődés nem értelmezhető.
+0dd9577d	Nincs esemény ebben a fájlban. A NEXUS .ics végződésű naptárfájlokat, valamint a Google Kalendár .zip archivumát olvas.
+6b008053	Válassza újra a fájlt.
+72f9855c	Ez nem érvényes weboldal.
+9a5c6c5a	Használjon olyan címet, amely https:// vagy webcal://-val kezdődik.
+bf607b8b	Ez a naptár oldalát mutatja, nem adatait. A Google Kalendárban nyissa meg a naptár beállításait, és másolja ki a „Titkos cím iCal formátumban”.
+bbcd93b7	Ez a naptár túl nagy.
+7c409df1	Nincs naptár ebben a címen. Naptáradatokra kell mutatnia, általában .ics végződésű.
+1e627aa3	Nincs ünnepnapi ebben a országban.
+6af51231	Ezek az ünnepnapiak már a naptárában vannak.
+2e494542	A helyi mód aktiválva, ezért a NEXUS nem olvas az internetről.
+9cd7960b	Hiányzik ennek a naptárnak az adatai. Adja meg újra.
+20002a15	Használjon dátumot, például 2026-01-31.
+4cea2fbb	A végső napnak előbb kell jönnie az elsőnél, egy év alatt.
+62a76378	Használjon időpontot, például 08:30.
+e6dc9376	Ez az AI szolgáltató nem konfigurálva.
+653a0818	Még nincs beállítva AI modell. Nyissa meg a Beállításokat, a Lokális modelleket, hogy telepítsen egyet, vagy adjon hozzá szolgáltatót.
+73c7da7d	Használjon űrlapot, például `/remind 10m Stretch`.
+c3adf12c	Írjon először egy üzenetet.
+092391aa	Ez az üzenet túl hosszú. Küldje el fájlként.
+c483b7bb	Várja a jelenlegi válasz befejezését, vagy állítsa le.
+7301fe81	Csak a válasz generálható újra.
+67d699b8	Csak saját üzeneteit lehet szerkeszteni, és nem lehet üres.
+831b8ed0	A szolgáltatás túl sok időt tartott a válaszhoz.
+ef703d97	A beszélgetésnek nincs modellt.
+7ea1d1b3	Az modell üres választ adott vissza. Próbáljon újra, vagy válasszon másik modellt.
+cd438f70	Az modell üres választ adott vissza.
+9ec63b33	A felhasználó használja az egert vagy a billentyűzetet, ezért nem interferált NEXUS. Kérjen meg, mielőtt folytatja.
+13494758	Windows nem engedi NEXUS-nak olvasni más programokat.
+dfe674b6	Windows nem válaszolt.
+571f13ac	Ez a program nem válaszol.
+23da97ba	Nincs nyitva más program.
+675d18f0	NEXUS nem működik így önmagában.
+425fc107	A felhasználó átvette az egert vagy a billentyűzetet, ezért itt állt le NEXUS. Kérjen meg, hogy folytassa-e.
+3db69ef8	NEXUS ott helyezkedik el. Önmagában nem működik.
+21449e7b	A NEXUS saját műveleteiyle zárja és váltja a ablakokat, nem ezekkel a kulcsokkal.
+d5653ea4	Ez a program nem mutatja tartalmait más programoknak. Próbáljon ki a find_on_screen vagy read_screen helyett.
+5576957e	Ez egy jelszómező. A NEXUS soha nem ír bele. A felhasználónak kell elvégeznie.
+b9cc237c	Ez egy parancsablak. A NEXUS soha nem ír parancsokat.
+4e79de17	Írjon egy sorot minden mezőre, például: Név: Ann.
+41944bc2	Ismeretlen parancs.
+0f90c7d9	Adja meg az útvonalat a menüben, például: File > Save as.
+fafe2ee0	Ez a program bezárásra került.
+9512fc70	A NEXUS nem húz semmit oda.
+2a82134d	Nincs szöveg látható a képernyőn.
+24478930	Nem ismert ez a hely.
+33581776	Tudassa meg, milyen szavak kelljenek megjelenjenek.
+4688ff9d	Ez a beszélgetés már nem létezik.
+a754334f	A beszélgetésnek címe kell.
+4abf55ed	Ez az üzenet már nem létezik.
+63eecac6	Ez nem tűnik érvényes API kulcsnak.
+625f17bb	Ezek az adatok egy újabb NEXUS verziójából származnak. Frissítse a NEXUS-t, hogy megnyissa.
+a52864c7	Ez a fájl nem használható NEXUS biztonsági mentés.
+e5f7b2ad	A Windows nem fogadta el a kulắtartást.
+50665f49	Ismeretlen média művelet.
+6bd8c6dc	Ez a képernyő nem engedi alkalmazásoknak megváltoztatni a fényerejét.
+611192ab	Egy másik alkalmazás használja a vágólapot.
+9cca2896	A vágólap nem elérhető.
+81c81910	A NEXUS nem zárja be magát így.
+90a6da80	Nincs leállítás tervezve.
+d335ce56	Az operációs rendszer elutasította a kérést.
+1d34c696	Az operációs rendszer nem engedélyezte a képernyő képe készítését.
+9b2f29ad	Nem olvasható a monitor.
+92402b28	Az operációs rendszer nem engedi ezt a ablakot mozdítani. Adminisztrátorként futhat.
+5b877b0a	Ismeretlen oldal.
+81a97ff2	Csak egy képernyő van csatlakoztatva.
+1a260dfd	Az operációs rendszer nem engedi ezt az ablakot módosítani.
+54ab3094	Nincs ablak előterében.
+b8e6a300	Ismeretlen Windows része.
+13ae6850	A NEXUS nem zárja be ezt a programot, mert az operációs rendszernek szüksége van rá.
+f4b33e43	Az operációs rendszer nem engedi ezt a programot lezárni.
+2f4213db	Ismeretlen energiaterv.
+cbe51d0c	Ez a számítógép nem kínálja ezt az energiatervet. Sok laptop csak "egyensúlyozott" opciót tartalmaz.
+d00e7ae0	Nem található a Képek mappája.
+7054a998	Ez a fájl nagyobb, mint 100 MB.
+9850a974	Nem található szöveg ebben a képen.
+cd011eeb	Ez a fájl sérült, és nem olvasható.
+b020dbbd	Ez az archivum nem olvasható.
+9bd5f86a	Ez egy bináris fájlnak tűnik, amit NEXUS nem tud olvasni.
+c4f37758	Nem található szöveg ebben a fájlban.
+fa1b4cdd	Csak fájlokat lehet mellékelni.
+4c49837d	A letöltés megszakadt. Próbálja meg újra, hogy folytassa a megszakítás helyétől.
+14b366ae	A letöltött fájl nem egyezik a közzétett ellenőrzőösszeggel, ezért elutasították.
+0f2fd213	A fényerő nem ismer olyan modellt.
+29e8d691	Ez a modell nincs ebben a számítógépen. Instálálhatja a Beállítások, Lokális modellek menüből.
+a9a54177	Az AI motor ebben a számítógépen nem indul el. Zárja néhány programot a memória szabadításához, majd próbálja újra.
+bda0b3cc	Az AI motor ebben a számítógépen nem fut.
+3848ebcc	Ez a modell már telepítés alatt áll.
+f85a4ff4	Az motor nem teljes.
+e2a91dec	Ez a modell nincs ebben a számítógépen.
+772d456c	Windows még használja az motor fájlát. Próbálja újra egy pillanat múlva.
+95d8ee43	Nem tudott csatlakozni a szolgáltatáshoz. Ellenőrizze, hogy fut-e és online-e.
+5cebb2c1	Az lista üres.
+296a5253	Ez a szöveg túl hosszú egy QR kódhoz.
+e67c591e	Ez a fájl túl nagy az olvasáshoz.
+78c974da	Ez az útvonal nem használható.
+3bf884e5	Túl sok fájl van ezzel a névvel.
+8d6489a9	Itt nem lehet tömöríteni 4 GB-nál több adatot.
+96f69f45	Ez nem olvasható ZIP fájl.
+c4962103	Ez az archivum túl sok fájlt tartalmaz.
+89ba9f94	Ez az archivum külső mappába írni próbál. Nem került ki semmit.
+43e524b7	Ez az archivum több mint 4 GB-t old ki, ezért megállt a NEXUS.
+a3267337	Ez a fájl üres.
+7e393777	Ezek a határok túl távol egymástól.
+e9830e58	Válasszon 1 és 1440 perc között.
+4d1cc005	Válasszon JPG, PNG vagy BMP képet.
+9e890e58	Nincs ilyen nevű dokumentum a Documents mappában, NEXUS.
+562ed8b6	Az aktív beszélgetést nem törölheti magától.
+a40329b4	A NEXUS nem ismeri ezt a nyelvet.
+5fa0b188	Ismeretlen opció.
+05c38d17	Írja le, mit kell a NEXUSnek tennie a szöveggel.
+af4fbaff	Nincs hang erre a nyelvre ebben a számítógépen.
+64984114	A hangot nem lehet oldani.
+0bd088a4	A hang hiányos.
+2f6812fc	Ez a nyelvi hang nem telepítve.
+aa847b08	Nincs elolvatható szöveg.
+4e21b493	Túl sok időt tartott a számítógép hangja.
+be2f65a0	A számítógép hangja nem tudta elolvasni ezt a szöveget.
+bb82d3f5	Nem indult el a gyorsút szolgáltatás.
+7dfe9359	Nem válaszolt a gyorsút szolgáltatás.
+9497c965	Válasszon egy mappát.
+7d1db37d	Válasszon egy konkrét mappát, nem teljes meghajtót vagy Windows mappát.
+4006678a	Ez a fájl nem található az Ön által engedélyezett mappákban a Beállítások, Magánéletben.
+c8009bb4	Ez a fájl nem található.
+07ea76f2	Ez nem NEXUS nyelvi fájlja.
+49189d24	Ez a nyelv már fordítás alatt áll.
+e33d7f6f	Ismeretlen ablak művelet.
+4edc8be9	Érvénytelen beállítások.
+79730d82	Nincs beillesztendő.
+f3535622	A fájl eltolt vagy törlődött. NEXUS még mindig rendelkezik az elolvasott szöveggel.
+0edf93ba	Kép várható.
+7afd4702	Írjon egy kérést legfeljebb 20.000 karakterre.
+5533ffae	Válasszon egy 25 MB-nál kisebb képet.
+77ffaa11	Ez a fájl nem kép, amit NEXUS elolvathat.
+b595624b	Ezt a képet nem lehet használni.
+d1b3a6fb	Várható hang.
+35ab5b9b	Ez a szöveg nem olvasható egyszerre.
+441a9224	Ismeretlen adat típusa.
+6522c73c	Ez a fájl túl nagy egy bővítményhez.
+60b950a1	A Windows nem tartalmaz naptáralkalmazást.
+885ef949	Egy másik NEXUS példány használja ezt az adathivatalt.
+af2a8dd5	Az Ollama nincs telepítve. Telepítheti a Beállítások, Lokális modellek alatt.
+422fe594	Az Ollama elindult, de nem lett készenlétes.
+4be1b097	Még nincs modell számítógépen. Telepítheti a Beállítások, Lokális modellek alatt.
+8a42423e	Ez nem egy érvényes modellnév.
+59e16387	A letöltés megszakadt. Indítsa újra, hogy folytassa a megszakítás helyétől.
+68deae7a	Ez a fájl nem egy modellkönyvtárban található.
+007a090f	Ezt a fájlnevet nem használhat modellnévként.
+99b68853	Az Ollama telepítője nem található legfrissebb kiadásban.
+31bf2558	Várható letöltési cím.
+eab58864	A kiadás nem publikál csomagösszehasonlító számot, ezért nem töltött le.
+40e42e39	A telepítő nem megfelelően van aláírva, ezért elutasították.
+9c9a5b25	Az Ollama telepítése nem fejeződött be.
+746b37c7	Ez a bővítmény Node.js-t igényel. Telepítse be nodejs.org-ról, majd próbáljon újra.
+1006812f	Ez a bővítmény uv-t igényel, ami Python programokat futtat. Telepítse be docs.astral.sh/uv-ról, majd próbáljon újra.
+d72b1465	A bővítménynek válaszra vagy bejelentkezésre van szüksége, amit NEXUS nem tud adni.
+0a7755c0	A bővítmény túl sok időt tartott.
+ca97161a	A bővítmény nem küldött választ.
+735e1850	A bővítmény elfelejtette a kapcsolatot.
+ef67562b	A bővítmény válasza túl hosszú.
+bc0c5dec	A bővítménynek nincs programja.
+847cdb37	A bővítmény programját nem lehet elindítani.
+15b11d79	Ebben a fájlban nincs hang, amit Windows lejátszhatna.
+40ae2789	NEXUS már jegyzeteket készít.
+bf755e6a	A mikrofon használatban van.
+eb4a6203	Ez nem telefonszám.
+82eb621d	Az táblázat üres.
+0ea7f758	Kérjük, adjon 1 és 100 közötti fájlt, mindegyik soron.
+8b4df91a	A felhasználó nem választott fájlt.
+1b009558	A felhasználó nem választott mappát.
+64375494	Ezek a fájlok nem így íródnak.
+aebb008a	Ez az oszlop nem tartalmaz számokat.
+e296fb9a	NEXUS nem módosítja programokat, szkripteket vagy nagyon nagy fájlokat.
+d3af8e52	Csak tiszta szöveges fájlokat lehet módosítani.
+a70c00c4	Ezek a szavak nem találhatók a fájlban. Semmi nem változott.
+862cce31	A fájl nem található az archivumban.
+10604c55	Ez a fájl nem olvasható.
+84b1faac	Az oldalt 90, 180 vagy 270 fokkal forgathatja.
+f59f8697	A képet 90, 180 vagy 270 fokkal forgathatja.
+c954157a	Ismeretlen oldal.
+bdbad38f	Ismeretlen alkalmazás.
+7d6bcd62	A NEXUS jelenleg nem jegyzetel.
+21f9813e	Nincs olyan csatlakoztatott modell, amelynek ez a neve lenne.
+1815f140	Az online hang nem válaszol jelenleg.
+43185eeb	Nem telepítve van a Microsoft Edge.
+ab4a94a8	Nincs online hang ez a nyelven.
+06f52963	Nincs sor írni.
+609ede0c	Nincs beilleszteni a slide-ekre.
+cf5259fd	A PDF fájlok írásához szükséges a Microsoft Edge, és nem található.
+48af7ce9	Az oldalt nem lehet előkészíteni.
+5ba8282f	Túl sok időt tartott a PDF írása.
+4b3cfaac	A Microsoft Edge nem írta le a PDF-et.
+c3e144c1	Ez a PDF sérült.
+83770a1e	Ez a PDF nem olvasható. Ez lehet titkosított.
+43a7ddc7	Ez a PDF nem olvasható. Ez lehet sérült.
+c10b1970	Ez a képet nem tudjuk olvasni. Sérült lehet, vagy nincs olvasó erre a típusról Windows-ban.
+74537e27	A képeket png, jpg, bmp, tiff vagy gif formátumban lehet menteni.
+4344b4db	Ez a kép túl nagy.
+92871b28	Ez a rész a kép kerete előtt van.
+7afeacc4	Nincs beállítva szövegfelismerés Windows-ban. Kérem, adjon hozzá egy nyelvet kézírás- és szövegfelismeréssel a Windows beállításain keresztül.
+da10332c	A dokumentumban nincs ilyen oldal.
+3f2415bd	A bővítménynek nincs neve.
+b01b17be	A bővítménynek nincs akciója, parancsai vagy szervere.
+c11c1046	Ez a bővítmény túl nagy.
+eb88c9fd	A bővítmény egy beállítása nincs azonosítója.
+f870adb6	Egy bővítmény minden akciójának neve és leírása kell.
+687cd81a	Egy szervernek címre vagy programra van szüksége.
+2df5b803	A cím https://-el kell, hogy kezdődjön.
+5a6feed8	A szerver neve a címen kell, hogy szerepeljen és nem lehet helyőnév.
+6beeb9e4	Ez a bővítmény nincs telepítve.
+9e8bdf02	Nincs ilyen bővítmény.
+66bf9569	Ez a bővítménynek nincs szervere.
+4f41267f	Kérem, használjon egy https://-el kezdődő címet. Csak a saját hálózati eszközökön érhető el ez anélkül.
+b1b2ddf1	Ez a bővítmény már nem rendelkezik ezzel az akcióval.
+753a2612	Ezen az akcióval nincs kérés.
+31f4060d	A szolgáltatás cím nélkül irányítja tovább.
+af9bac13	Túl sok kérést küldött a szolgáltatás. Kérjük, próbálja meg később.
+cad270f9	A szolgáltatás túl sokszor irányítja tovább.
+73049f7b	A szolgáltatás válasza túl hosszú.
+61fb40de	A bővítménynek nincs végrehajtandó művelete.
+7a469d99	Ez nem bővítmény és nem cím. A bővítmények JSON fájlok.
+dad08b1e	Ebben a beállításokban nincs szerver.
+c59f528d	Ez a szerver nem futhat Windows-on további programok nélkül.
+5c279e2e	Ez a kérés nem érvényes.
+c60adbc1	Ez a melléklet már nem létezik.
+ccec8e1d	Nem olvasható ez a Word dokumentum. Sérült lehet vagy jelszóval védett.
+0b788dae	Nem olvasható ez a prezentáció. Sérült lehet vagy jelszóval védett.
+ebe25940	Kérjük, először ragadja be az kulcsot.
+d7032fc2	NEXUS nem ismeri ezt az kulcsot. Kérjük, másolja be újra teljesen. Más szolgáltatások kulcsait a Beállítások, AI Szolgáltatók alatt hozzáadhatja.
+cc686cd0	Hangszóró nem található.
+5e56682b	Ez a program sem játat semmit. Itt jelenik meg, ha hangot ad.
+800f978c	Nem játszik semmit egy program, amely tájékoztatja a Windows-t róla.
+4c2da662	Be van kapcsolva a helyi mód, ezért blokkolva az online hangszórást.
+5889867c	A kiválasztott hangszóró szolgáltató már nem csatlakozik. Kérjük, válasszon másikat a Beállítások, Hang alatt.
+b35db709	A szolgáltató nem ad szöveget az adott felvételhez.
+8b6982b2	A hangozás kulcsának korlátja elérte most.
+ba4f7d05	A szolgáltató nem adta vissza hangot.
+569f9d15	A szolgáltató sérült hangot adta vissza.
+eb1880d6	Ismeretlen stílus.
+107ed526	Ezen szövegeken túl hosszúak a hasonlításhoz.
+1886933e	Ismeretlen formátum.
+67556042	Ez a szöveg nem ebben a formátumban van.
+8de24339	Ez nullaval nem számítható ki.
+9e50de4a	Ismeretlen számítás.
+81b743f5	Használjon pozitív összeget, 1-től 1000 emberig és 0-tól 100 századig napivállalást.
+19307749	Használjon pozitív összeget, 0-tól 200 századig éves díjat és 1-től 1200 hónapig.
+fac02415	Használjon pozitív összegeket, legfelé 100 századig díjat és 1-től 100 évig.
+1b9898bf	Nincs számok ebben a szövegben.
+17f23785	Az alap 2 és 36 között kell lennie.
+a7b28f42	Ez nem egész szám ebben az alapban.
+f0221663	Adjon egy színt, például #1E9DFF vagy 30, 157, 255.
+3c5349b5	Adjon időt, például 15:30 vagy 2026-01-31T15:30.
+c188f1f3	Ez a dátum túl messze van.
+e52f5a9e	Adjon egy múltbeli dátumot, például 1998-04-23.
+b4e8fefb	Az argumentumok objektumnak kell lenniük.
+c2cb5bf5	Csak szokásos http és https címeket lehet megnyitni.
+8cd88dac	A Windows nem tudta megnyitni ezt az elemet.
+655e7235	A NEXUS nem nyitja meg a programokat vagy szkripteket ezen eszközön keresztül.
+51c990ea	A Windows nem tudta mozgatni ezt a fájlt az Adatdobozba.
+5e6c87c0	Ezt a fájlnevet nem használhatja a Windows.
+d98d0d59	A dokumentumok .md, .txt, .html vagy .csv formátumúak lehetnek.
+ba69e459	Dátumot és időt használjon, például 2026-01-31T09:30.
+2d70d5f3	Ez az idő nem létezik az időzónájában.
+389327af	Nincs ilyen nevű munkafolyamat.
+b008e302	Csak egyetlen fájl törölhető.
+8e271e14	A NEXUS friss.
+be3830f0	Ez a NEXUS kiadás nem frissíti magát. Nyissa meg a kiadási oldalt.
+d92e4182	Ez a kiadás nem tartalmaz telepítőprogramot. Nyissa meg a kiadási oldalt.
+040b2690	A letöltött frissítés a lemezről módosult, ezért nem települt.
+f75ecb82	A hangfeldolgozó hiányos.
+a983c761	A hangfeldolgozó archivuma sérült.
+e0261718	Ez a felvétel túl rövid volt.
+5b5222c0	A felvételek hossza legfeljebb tíz perc lehet.
+36230ab8	Még nincs telepítve az offline hangfelismerés.
+7410fddf	Nincs hang felismerve ebben a felvételben.
+265ccebd	A hangfelismerés túl sok időt tartott.
+9265a529	A hangmotor nem tudta feldolgozni ezt a felvételt.
+196f1493	Ezen a weboldalon nem találtak küldeményt.
+c11af08f	Ez az cím egy privát hálózatra tartozik, ezért a NEXUS nem olvasja.
+6a1b3755	Az oldal cím nélkül átirányít.
+eb4ac28d	Az oldal egy érvénytelen címre irányít.
+28f25b49	Ez az cím nem olvasható oldal.
+709959ad	Ez az oldal nem tartalmaz olvasható szöveget.
+55db4cf1	Az oldal túl sokszor átirányít.
+0b79737e	Névezzen egy várost vagy helységet. A felhasználó a Beállítások, Általános menüben is beállíthatja.
+889a0295	A szolgáltatás váratlan választ küldött.
+f9a2492a	Használjon hárombetűs pénzneműkötőjelet, például USD, EUR vagy JPY.
+8afd13bd	Használjon kétbetűs országkódot, például FR, US vagy ZA.
+9f9c7102	Adjon egy szót.
+37cafe66	Adjon egy témát.
+1b8c33ac	Ez az cím nem RSS vagy Atom feed.
+e1dd2259	Az időjárás szolgáltatás váratlan választ küldött.
+ec8b9928	offline
+5a5d6eb3	blokkolva
+909c7ecf	előkezdenek
+1debb7a7	Letöltés
+5dc9cb34	Ellenőrzés
+eb5f499b	Tesztelés
+dcbbada8	Telepítés
+daabef22	Hálózati kapcsolat elérhető
+23cb2cac	Hálózati kapcsolat megszakadt
+616417e4	Felhasználói parancs végrehajtva
+02c470a2	Üzenet küldve
+ad36dd2c	Rendszerellenőrzés figyelmeztetésekkel befejeződött
+abeeffcd	Rendszerellenőrzés befejeződött
+fbe6cdf7	Valós idejű telemetria elindult.
+0f3845c4	Ollama készen áll.
+2121f4ca	Követés folytatva.
+5fb1d815	A NEXUS olvashat dokumentumokat benne.
+a2da0668	Az API kulcsok nem tartoznak hozzá.
+13413319	Hálózati kapcsolat elérhető.
+d00b3e2f	A hálózati kapcsolat elveszett.

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { COMMANDS, GROUPS } from '../lib/commands'
-import { dayLabel, duration, pct, time } from '../lib/format'
+import { dated, dayLabel, duration, pct, time } from '../lib/format'
 import { locale, t } from '../lib/i18n'
 import { call } from '../lib/ipc'
 import type { Briefing, Finding, Insights, Weather } from '../lib/types'
@@ -44,13 +44,14 @@ export function HealthView({ onClose }: { onClose: () => void }) {
 
 function Sky({ w }: { w: Weather }) {
   return <section className="sky"><header><Icon name={skyIcon(w.code)} size={40} stroke={1.3} /><b>{deg(w.temp)}</b><span>{t(w.text)}<small>{w.place}, {t('feels like {n}', { n: deg(w.feels) })}</small></span></header>
-    <ul>{w.days.slice(1).map((d) => <li key={d.date}><small>{new Date(`${d.date}T12:00`).toLocaleDateString(locale(), { weekday: 'short' })}</small><Icon name={skyIcon(d.code)} size={20} /><span>{deg(d.max)} <small>{deg(d.min)}</small></span></li>)}</ul><small className="hint">{t('Weather data by Open-Meteo.com')}</small></section>
+    <ul>{w.days.slice(1).map((d) => <li key={d.date}><small>{dated(new Date(`${d.date}T12:00`), { weekday: 'short' })}</small><Icon name={skyIcon(d.code)} size={20} /><span>{deg(d.max)} <small>{deg(d.min)}</small></span></li>)}</ul><small className="hint">{t('Weather data by Open-Meteo.com')}</small></section>
 }
 export function briefingText(b: Briefing, name: string): string {
   const s = [`${greeting()}${name ? `, ${name}` : ''}.`]
   if (b.weather) s.push(t('In {place} it is {n} degrees, {sky}.', { place: b.weather.place, n: Math.round(b.weather.temp), sky: t(b.weather.text).toLowerCase() }))
   s.push(b.today.length ? `${t('Due today')}: ${b.today.map((x) => x.title).join(', ')}.` : t('No tasks are due today.'))
   if (b.overdue.length) s.push(`${t('Overdue')}: ${b.overdue.map((x) => x.title).join(', ')}.`)
+  if (b.events?.length) s.push(`${t('In your calendar')}: ${b.events.map((e) => `${e.allDay ? '' : `${time(e.start)} `}${e.title}`).join(', ')}.`)
   if (b.reminders.length) s.push(`${t('Reminders')}: ${b.reminders.map((x) => `${time(x.dueAt)} ${x.text}`).join(', ')}.`)
   if (b.findings.length) s.push(`${b.findings.map((f) => t(f.title)).join('. ')}.`)
   return s.join(' ')
@@ -67,6 +68,7 @@ export function BriefingView({ onClose }: { onClose: () => void }) {
         <div>
           {b.overdue.length > 0 && <><h3 className="late">{t('Overdue')}</h3>{list(b.overdue)}</>}
           <h3>{t('Due today')}</h3>{b.today.length ? list(b.today) : <p className="hint">{t('No tasks are due today.')}</p>}
+          {b.events?.length > 0 && <><h3>{t('In your calendar')}</h3><ul className="rows">{b.events.map((e) => <li key={`${e.id}-${e.start}`}><Icon name="calendar" size={17} /><span className="grow">{e.title}{e.place && <small>{e.place}</small>}</span><small>{e.allDay ? t('all day') : time(e.start)}</small></li>)}</ul></>}
           {b.reminders.length > 0 && <><h3>{t('Reminders')}</h3><ul className="rows">{b.reminders.map((r) => <li key={r.id}><Icon name="bell" size={17} /><span className="grow">{r.text}</span><small>{time(r.dueAt)}</small></li>)}</ul></>}
           <p className="hint">{t('{a} open tasks, {b} completed yesterday.', { a: b.open, b: b.doneYesterday })}</p>
         </div>
@@ -120,7 +122,7 @@ export function InsightsView({ onClose }: { onClose: () => void }) {
   const top = Math.max(1, ...(d?.days ?? [])), peak = Math.max(1, ...(d?.hours ?? []))
   const total = d?.days.reduce((a, b) => a + b, 0) ?? 0
   const best = d ? d.hours.indexOf(peak) : 0
-  const at = (i: number) => new Date(Date.now() - (83 - i) * 86_400_000).toLocaleDateString(locale(), { day: 'numeric', month: 'long' })
+  const at = (i: number) => dated(Date.now() - (83 - i) * 86_400_000, { day: 'numeric', month: 'long' })
   const bars = (l: [string, number][]) => <ul className="ins-bars">{l.map(([n, v]) => <li key={n}><span>{t(n)}</span><i style={{ width: pct((v / l[0][1]) * 100) }} /><b>{v}</b></li>)}</ul>
   return (
     <Dialog wide title={t('Your insights')} onClose={onClose}>

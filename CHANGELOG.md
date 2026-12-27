@@ -2,6 +2,29 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
+## 1.6.0
+
+### New
+- **NEXUS gets itself ready** ([#2](https://github.com/emmynshuti1/NEXUS/issues/2)). At every start it looks for what is missing. A model that is already on the computer or connected is used without a question. Otherwise a window offers two ways and does the work: a free key of Google Gemini in three steps, which is recognised, tried and stored by itself, or a private model with one press. It also checks the internet, the microphone, speech recognition and free space, each with a button that repairs it. A question asked before that stays in the field and can be sent as soon as a model is ready
+- **A light engine for private models.** 28 MB instead of the 2 GB of Ollama, with three sizes of Qwen 3.5, of which the fitting one is recommended. An interrupted download goes on by itself, also after a restart
+- **Calendars.** Month, week and list. Import of `.ics` files and the archive of Google Calendar, also by dropping them on the window, calendars from an address that stay up to date, public holidays of 216 countries, your own events with repetition, reminders and links to meetings, search, and export. The assistant can read the calendar, find free time and add events. The daily briefing and the card *Coming up* show events
+- **Plugins.** 59 ready to use, a search in the open directory of MCP servers, plugin files, the settings of other AI programs, and a form for your own. See [Plugins](docs/PLUGINS.md)
+- **216 languages** for the interface, with a search. English and French are complete and written with care, 50 more are translated completely by a machine, 33 in everything the screens show, and 13 partly. The list says how much. The rest is in English until your AI model translates it. The first start speaks the language of Windows. Every text can be corrected, and corrections can be saved as a file for others. Arabic, Hebrew, Persian, Urdu and others are written from the right
+- Messages of errors appear in the language of the interface
+
+### Changed
+- **Private models answer sooner and far better.** A small model that was shown the actions of NEXUS used them for everything: asked who wrote Hamlet, it wrote a note. NEXUS now decides by itself, in eight languages, whether something has to be done. If not, the model simply answers. If so, it sees only the actions that fit. In a test with 28 everyday questions, asked three times each, the recommended model was right in 94% of the cases, before in fewer than half. There is also a tenth to read, so on a laptop the first word comes after half a second instead of three to forty
+- A model from the Ollama library can be installed without Ollama. NEXUS installs Ollama first
+- A task appears in the calendar only when it has a date
+
+### Fixed
+- Esc in a window that lies in another one closed both
+- **The dashboard used most of a processor core all the time.** A small line beside *System online* was drawn 60 times a second, and the globe drew its orbits anew in every picture. The rings of the gauges glided all the time as well. Now everything moves calmly, on battery and while a private model thinks even less often. Measured on a laptop: 0.8 cores before, 0.2 to 0.3 after, with the same picture
+- Small private models answered English questions in French and repeated the date of the question
+- In languages written from the right, times, sizes and brackets stood in the wrong order, arrows pointed the wrong way, and the list of models opened outside the window
+- A window opened with the keyboard showed the hint *Close* over its own buttons
+- “Write a poem” made a private model think that another program should be operated
+
 ## 1.5.0
 
 ### Fixed

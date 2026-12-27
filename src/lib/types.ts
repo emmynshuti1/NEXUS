@@ -1,6 +1,6 @@
 export type Screen = 'dashboard' | 'assistant' | 'system' | 'activity' | 'settings'
 export interface Settings {
-  language: 'en' | 'fr'; userName: string; startScreen: Screen; autostart: boolean; startMinimized: boolean; closeToTray: boolean; hour12: boolean
+  language: string; userName: string; startScreen: Screen; autostart: boolean; startMinimized: boolean; closeToTray: boolean; hour12: boolean
   notifications: boolean; notifyReplies: boolean; firstRunDone: boolean; seenVersion: string; splash: boolean; sounds: boolean; weatherPlace: string; quickCommands: string[]; cards: Record<string, string>; layout: unknown; tooltips: 'full' | 'short' | 'off'
   uiScale: number; textScale: number; iconScale: number; glow: number; globeQuality: 'high' | 'balanced' | 'static' | 'off'; animations: boolean
   reducedMotion: 'system' | 'on' | 'off'; highContrast: boolean; hardwareAcceleration: boolean
@@ -73,6 +73,16 @@ export interface Recommendation {
   id: string; name: string; maker: string; params: string; size: number; memory: number; vision: boolean; tools: boolean; license: string; note: string
   tier: 'lightweight' | 'balanced' | 'quality'; fit: 'great' | 'good' | 'slow' | 'no'; placement: string; tokensPerSecond: number; recommended: boolean
 }
+export interface Cal { id: number; name: string; hue: number; kind: 'own' | 'file' | 'web' | 'holidays'; host: string; visible: boolean; alert: number; syncedAt: number | null; error: string; events: number }
+export interface CalEvent { id: number; calendar: number; calendarName: string; hue: number; title: string; place: string; note: string; url: string; start: number; end: number; allDay: boolean; rule: string; key: number; alarm: number | null; editable: boolean }
+export interface CalFound { token: number; name: string; file: string; count: number; repeated: number; first: number | null; last: number | null; samples: string[] }
+export interface PluginOption { id: string; label: string; help: string; placeholder: string; default: string; secret: boolean; optional: boolean }
+export interface PluginAction { name: string; title: string; description: string; words: string; parameters: Record<string, { type?: string; description?: string; enum?: string[] }>; required: string[]; request: { method: string; url: string; query: Record<string, string>; headers: Record<string, string>; body: unknown } | null; open: string; result: { path: string; fields: string[]; limit: number }; writes: boolean }
+export interface Manifest { id: string; name: string; description: string; version: string; author: string; homepage: string; icon: string; category: string; options: PluginOption[]; actions: PluginAction[]; commands: { key: string; title: string; prompt: string }[]; server: { url: string; headers: Record<string, string>; command: string; args: string[]; env: Record<string, string> } | null }
+export interface Plugin extends Manifest { source: 'built-in' | 'file' | 'own' | 'server'; enabled: boolean; trusted: boolean; optionsSet: Record<string, string>; missing: string[]; tools: { name: string; title: string; description: string; risk: string }[]; error: string }
+export interface EngineOffer { id: string; name: string; params: string; note: string; size: number; ready: boolean; recommended: boolean; fits: boolean }
+export interface Setup { ready: boolean; model: string | null; service: string | null; local: boolean; internet: boolean; localOnly: boolean; offers: EngineOffer[]; wish: string | null; hears: boolean; hearsSize: number; speaks: boolean; diskFree: number }
+export interface Choice { provider: string; service: string; model: string; local: boolean }
 export interface InstallProgress { model: string; phase: string; done?: number; total?: number; speed?: number; eta?: number | null; error?: string | null }
 export interface ToolInfo { name: string; title: string; description: string; risk: string; group: string; permission: Permission }
 export interface Release { version: string; name: string; notes: string; date: string; url: string; prerelease: boolean; installable: boolean }
@@ -86,6 +96,6 @@ export interface VoicePack { id: string; lang: string; name: string; size: numbe
 export interface SpeechOptions { engines: { id: string; name: string; kind: string; local: boolean; voices: string[] }[]; hears: string | null; speaks: string | null; silent: string[] }
 export interface Weather { place: string; temp: number; feels: number; humidity: number; wind: number; code: number; text: string; days: { date: string; min: number; max: number; rain: number | null; code: number; text: string }[] }
 export interface Finding { id: string; level: 'serious' | 'advice'; title: string; value: string; action: string }
-export interface Briefing { overdue: Task[]; today: Task[]; open: number; doneYesterday: number; reminders: Reminder[]; weather: Weather | null; findings: Finding[]; score: number }
+export interface Briefing { overdue: Task[]; today: Task[]; open: number; doneYesterday: number; reminders: Reminder[]; events: CalEvent[]; weather: Weather | null; findings: Finding[]; score: number }
 export interface Insights { days: number[]; hours: number[]; models: [string, number][]; actions: [string, number][]; streak: number; words: number; tasksDone: number; focusMinutes: number; starred: number }
 export interface Starred { id: number; conversationId: number; conversation: string; role: string; excerpt: string; createdAt: number }

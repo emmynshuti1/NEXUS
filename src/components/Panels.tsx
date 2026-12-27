@@ -57,12 +57,12 @@ export function CardsDialog({ screen, onClose }: { screen?: Screen; onClose: () 
 
 /** What "online" and "offline" mean here: the internet and the AI model, each with its own state. */
 export function StatusDialog({ onClose }: { onClose: () => void }) {
-  const { online, ai, checkAi, go, stats } = useApp()
+  const { online, ai, checkAi, go, stats, open } = useApp()
   const [busy, set] = useState(false)
   const st = statusOf(online, ai)
   const row = (icon: string, title: string, ok: boolean, word: string, text: string) => <li><span className={cx('ring', ok ? 'ok' : 'orange')}><Icon name={icon} size={22} /></span><span className="grow"><b>{title}</b><small>{text}</small></span><span className={cx('pill', !ok && 'off')}><i className="dot" />{word}</span></li>
   return (
-    <Dialog title={t('Connection')} onClose={onClose} footer={<>{ai.state === 'none' ? <Button onClick={() => { onClose(); go('settings', 'local') }}>{t('Set up a model')}</Button> : <Button onClick={() => { onClose(); go('settings', ai.local ? 'local' : 'providers') }}>{t('Open Settings')}</Button>}<Button tone="primary" icon="refresh" data-autofocus="" busy={busy} onClick={() => { set(true); void checkAi().finally(() => set(false)) }}>{t('Check again')}</Button></>}>
+    <Dialog title={t('Connection')} onClose={onClose} footer={<>{ai.state === 'none' ? <Button onClick={() => { onClose(); open({ kind: 'setup' }) }}>{t('Set it up')}</Button> : <Button onClick={() => { onClose(); go('settings', ai.local ? 'local' : 'providers') }}>{t('Open Settings')}</Button>}<Button tone="primary" icon="refresh" data-autofocus="" busy={busy} onClick={() => { set(true); void checkAi().finally(() => set(false)) }}>{t('Check again')}</Button></>}>
       <ul className="rows status-rows">
         {row('wifi', t('Internet'), online, online ? t('Connected') : t('Not connected'), online ? t('This computer has a network connection.') : t('Local models and everything on this computer still work.'))}
         {row('brain', ai.model ? modelLabel(ai.model) : t('AI model'), st.aiOk, st.ai, st.aiTip)}

@@ -2,6 +2,7 @@ mod actions;
 mod activity;
 mod automation;
 mod calc;
+mod calendar;
 mod chat;
 mod control;
 mod conversations;
@@ -12,6 +13,7 @@ mod desktop;
 mod documents;
 mod download;
 mod ear;
+mod engine;
 mod error;
 mod extra;
 mod formats;
@@ -19,9 +21,12 @@ mod hardware;
 mod helper;
 mod here;
 mod hotkeys;
+mod ics;
 mod knowledge;
+mod languages;
 mod local;
 mod logging;
+mod mcp;
 mod media;
 mod meeting;
 mod mic;
@@ -32,9 +37,11 @@ mod office;
 mod overlay;
 mod pdf_text;
 mod pictures;
+mod plugins;
 mod preview;
 mod providers;
 mod settings;
+mod setup;
 mod shell;
 mod speech;
 mod state;
@@ -44,6 +51,7 @@ mod tools;
 mod updates;
 mod voice;
 mod web;
+mod wish;
 
 use error::{Error, Result};
 use serde::Serialize;
@@ -1017,7 +1025,34 @@ async fn runtime_install(app: AppHandle) -> R<()> {
     local::install_runtime(app).await
 }
 #[tauri::command]
+async fn setup_check(app: AppHandle) -> R<setup::Setup> {
+    setup::check(&app).await
+}
+#[tauri::command]
+async fn setup_find(app: AppHandle) -> R<Option<switch::Choice>> {
+    setup::find(&app).await
+}
+#[tauri::command]
+async fn setup_connect(app: AppHandle, key: String) -> R<switch::Choice> {
+    setup::connect(&app, &key).await
+}
+#[tauri::command]
+async fn engine_install(app: AppHandle, model: String) -> R<()> {
+    engine::install(app, model).await
+}
+#[tauri::command]
+fn engine_choose(app: AppHandle, model: String) -> R<()> {
+    engine::choose(&app, &model)
+}
+#[tauri::command]
+async fn engine_remove(app: AppHandle, model: String) -> R<()> {
+    tauri::async_runtime::spawn_blocking(move || engine::remove(&app, &model)).await?
+}
+#[tauri::command]
 fn job_cancel(st: State<AppState>, name: String) -> bool {
+    if engine::wish(&st).is_some_and(|w| name == format!("install-{w}")) {
+        engine::forget(&st);
+    }
     st.cancel_job(&name)
 }
 
@@ -1357,10 +1392,11 @@ async fn data_restore(app: AppHandle) -> R<bool> {
     let Some(p) = p.and_then(|p| p.into_path().ok()) else { return Ok(false) };
     let st = app.state::<AppState>();
     st.db.restore_from(&p)?;
+    plugins::load(&st)?;
     let s = Settings::load(&st.db);
     *st.settings.write().unwrap_or_else(|p| p.into_inner()) = s.clone();
     app.emit("settings", &s)?;
-    for w in ["conversations", "tasks", "notes", "models", "activity", "workflows", "reminders", "folders"] {
+    for w in ["conversations", "tasks", "notes", "models", "activity", "workflows", "reminders", "folders", "calendar", "plugins"] {
         app.emit("changed", w)?;
     }
     activity::info(&app, "user", "info", "refresh", "Backup restored", "");
@@ -1378,7 +1414,7 @@ async fn data_export(app: AppHandle) -> R<bool> {
         "application": "NEXUS", "version": env!("CARGO_PKG_VERSION"), "exportedAt": chrono::Local::now().to_rfc3339(),
         "conversations": conv, "tasks": automation::tasks(&st, None, None)?, "reminders": automation::reminders(&st)?,
         "notes": automation::items(&st, "notes")?, "prompts": automation::items(&st, "prompts")?, "memories": automation::items(&st, "memories")?,
-        "workflows": automation::workflows(&st)?, "settings": st.cfg(),
+        "workflows": automation::workflows(&st)?, "calendars": calendar::list(&st)?.into_iter().map(|c| { let t = calendar::export(&st, c.id).map(|x| x.1).unwrap_or_default(); json!({"name": c.name, "ics": t}) }).collect::<Vec<_>>(), "settings": st.cfg(),
     });
     let Some(p) = save_dialog(&app, "nexus-export.json", ("JSON", &["json"])).await? else { return Ok(false) };
     std::fs::write(p, serde_json::to_string_pretty(&v)?)?;
@@ -1394,6 +1430,13 @@ fn data_clear(app: AppHandle, kinds: Vec<String>) -> R<()> {
             "tasks" => "DELETE FROM tasks; DELETE FROM reminders",
             "notes" => "DELETE FROM notes; DELETE FROM prompts",
             "memories" => "DELETE FROM memories",
+            "calendars" => {
+                for c in calendar::list(&st)? {
+                    calendar::remove(&st, c.id)?;
+                }
+                app.emit("changed", "calendar")?;
+                continue;
+            }
             "metrics" => "DELETE FROM metrics; DELETE FROM health",
             "workflows" => "DELETE FROM workflows",
             "folders" => "DELETE FROM kb_folders",
@@ -1401,6 +1444,8 @@ fn data_clear(app: AppHandle, kinds: Vec<String>) -> R<()> {
                 for c in chat::provider_configs(&st)? {
                     credentials::delete(&c.id)?;
                 }
+                plugins::forget_keys(&st)?;
+                app.emit("changed", "plugins")?;
                 continue;
             }
             _ => return Err(Error::invalid("Unknown kind of data.")),
@@ -1435,6 +1480,199 @@ async fn update_install(app: AppHandle) -> R<()> {
 #[tauri::command]
 fn link_open(app: AppHandle, url: String) -> R<()> {
     tools::open_url(&app, &url).map(|_| ())
+}
+
+// languages
+#[tauri::command]
+async fn language_pack(app: AppHandle, code: String) -> R<String> {
+    Ok(languages::pack(&app.state::<AppState>(), &code))
+}
+#[tauri::command]
+async fn language_info(app: AppHandle) -> R<Vec<languages::Info>> {
+    Ok(languages::info(&app.state::<AppState>()))
+}
+#[tauri::command]
+async fn language_texts(app: AppHandle, code: String, find: String) -> R<Vec<languages::Text>> {
+    Ok(languages::texts(&app.state::<AppState>(), &code, &find))
+}
+#[tauri::command]
+fn language_correct(app: AppHandle, code: String, key: String, text: String) -> R<()> {
+    languages::correct(&app, &code, &key, &text)
+}
+#[tauri::command]
+async fn language_improve(app: AppHandle, code: String, everything: bool) -> R<usize> {
+    languages::improve(app, code, everything).await
+}
+#[tauri::command]
+fn language_reset(app: AppHandle, code: String) -> R<()> {
+    languages::reset(&app, &code)
+}
+#[tauri::command]
+async fn language_save(app: AppHandle, code: String) -> R<bool> {
+    let text = languages::file(&app.state::<AppState>(), &code);
+    let Some(p) = save_dialog(&app, &format!("nexus-{code}.json"), ("Language", &["json"])).await? else { return Ok(false) };
+    std::fs::write(p, text)?;
+    Ok(true)
+}
+#[tauri::command]
+async fn language_read(app: AppHandle) -> R<Option<(String, usize)>> {
+    let Some(p) = pick(&app, "Language", &["json"]).await?.into_iter().next() else { return Ok(None) };
+    if std::fs::metadata(&p)?.len() > 5_000_000 {
+        return Err(Error::invalid("That is not a language file of NEXUS."));
+    }
+    languages::read(&app, &ics::decode(&std::fs::read(p)?)).map(Some)
+}
+
+// calendars
+#[tauri::command]
+fn calendar_list(st: State<AppState>) -> R<Value> {
+    Ok(json!({"calendars": calendar::list(&st)?, "countries": calendar::COUNTRIES.split(' ').collect::<Vec<_>>(), "country": calendar::country()}))
+}
+#[tauri::command]
+async fn calendar_events(app: AppHandle, from: i64, to: i64) -> R<Vec<calendar::Shown>> {
+    tauri::async_runtime::spawn_blocking(move || calendar::between(&app.state::<AppState>(), from, to, false)).await?
+}
+#[tauri::command]
+async fn calendar_search(app: AppHandle, text: String) -> R<Vec<calendar::Shown>> {
+    tauri::async_runtime::spawn_blocking(move || calendar::search(&app.state::<AppState>(), &text)).await?
+}
+fn calendar_changed<T>(app: &AppHandle, r: R<T>) -> R<T> {
+    if r.is_ok() {
+        app.emit("changed", "calendar")?;
+    }
+    r
+}
+#[tauri::command]
+fn calendar_new(app: AppHandle, name: String) -> R<i64> {
+    calendar_changed(&app, calendar::new(&app.state::<AppState>(), &name))
+}
+#[tauri::command]
+fn calendar_change(app: AppHandle, id: i64, patch: calendar::Change) -> R<()> {
+    calendar_changed(&app, calendar::change(&app.state::<AppState>(), id, &patch))
+}
+#[tauri::command]
+fn calendar_remove(app: AppHandle, id: i64) -> R<()> {
+    calendar_changed(&app, calendar::remove(&app.state::<AppState>(), id))
+}
+#[tauri::command]
+fn event_save(app: AppHandle, event: calendar::Draft) -> R<i64> {
+    calendar_changed(&app, calendar::save(&app.state::<AppState>(), &event))
+}
+#[tauri::command]
+fn event_delete(app: AppHandle, id: i64, key: Option<i64>) -> R<String> {
+    calendar_changed(&app, calendar::delete(&app.state::<AppState>(), id, key))
+}
+#[tauri::command]
+fn event_copy(app: AppHandle, id: i64) -> R<i64> {
+    calendar_changed(&app, calendar::copy(&app.state::<AppState>(), id))
+}
+async fn pick(app: &AppHandle, name: &'static str, kinds: &'static [&'static str]) -> R<Vec<PathBuf>> {
+    let d = app.dialog().clone();
+    let files = tauri::async_runtime::spawn_blocking(move || d.file().add_filter(name, kinds).blocking_pick_files()).await?.unwrap_or_default();
+    Ok(files.into_iter().filter_map(|f| f.into_path().ok()).collect())
+}
+#[tauri::command]
+async fn calendar_pick(app: AppHandle) -> R<Vec<calendar::Found>> {
+    let paths = pick(&app, "Calendar", &["ics", "ical", "ifb", "icalendar", "zip"]).await?;
+    if paths.is_empty() {
+        return Ok(vec![]);
+    }
+    tauri::async_runtime::spawn_blocking(move || calendar::read(&app.state::<AppState>(), paths)).await?
+}
+#[tauri::command]
+async fn calendar_import(app: AppHandle, token: u64, name: String, target: Option<i64>) -> R<Value> {
+    let a = app.clone();
+    let r = tauri::async_runtime::spawn_blocking(move || calendar::import(&a.state::<AppState>(), token, &name, target)).await?;
+    let (id, new, renewed) = calendar_changed(&app, r)?;
+    activity::info(&app, "user", "task", "calendar", "Calendar imported", format!("{} events", new + renewed));
+    Ok(json!({"id": id, "new": new, "renewed": renewed}))
+}
+#[tauri::command]
+async fn calendar_subscribe(app: AppHandle, url: String, name: String) -> R<i64> {
+    let r = calendar::subscribe(&app.state::<AppState>(), &url, &name).await;
+    calendar_changed(&app, r)
+}
+#[tauri::command]
+async fn calendar_holidays(app: AppHandle, country: String, name: String) -> R<i64> {
+    let r = calendar::add_holidays(&app.state::<AppState>(), &country, &name).await;
+    calendar_changed(&app, r)
+}
+#[tauri::command]
+async fn calendar_sync(app: AppHandle, id: Option<i64>) -> R<usize> {
+    calendar::sync(&app, id, 0).await
+}
+#[tauri::command]
+async fn calendar_export(app: AppHandle, id: i64) -> R<bool> {
+    let (name, text) = calendar::export(&app.state::<AppState>(), id)?;
+    let name: String = name.chars().filter(|c| c.is_alphanumeric() || " -_".contains(*c)).collect();
+    let Some(p) = save_dialog(&app, &format!("{}.ics", if name.trim().is_empty() { "calendar" } else { name.trim() }), ("Calendar", &["ics"])).await? else { return Ok(false) };
+    std::fs::write(p, text)?;
+    Ok(true)
+}
+
+// plugins
+#[tauri::command]
+async fn plugins_list(app: AppHandle) -> R<Value> {
+    // Looking into the store of keys takes a moment for each plugin.
+    tauri::async_runtime::spawn_blocking(move || Ok(json!({"installed": plugins::list(&app.state::<AppState>())?, "catalog": plugins::catalog()}))).await?
+}
+#[tauri::command]
+async fn plugin_add(app: AppHandle, id: String) -> R<String> {
+    plugins::add_built_in(&app, &id).await
+}
+/// What a file, a text or an address contains. Nothing is added before the user has seen it.
+#[tauri::command]
+fn plugin_read(text: String) -> R<Vec<plugins::Manifest>> {
+    plugins::understand(&text)
+}
+#[tauri::command]
+async fn plugin_pick(app: AppHandle) -> R<Option<String>> {
+    let Some(p) = pick(&app, "Plugin", &["json", "nexusplugin", "txt"]).await?.into_iter().next() else { return Ok(None) };
+    if std::fs::metadata(&p)?.len() > 2_000_000 {
+        return Err(Error::invalid("That file is too large for a plugin."));
+    }
+    Ok(Some(ics::decode(&std::fs::read(p)?)))
+}
+#[tauri::command]
+async fn plugin_install(app: AppHandle, manifest: plugins::Manifest, source: String, text: Option<String>) -> R<String> {
+    let source = if source == "own" { "own" } else if manifest.server.is_some() { "server" } else { "file" };
+    let values = text.map(|t| plugins::foreign_values(&t, &manifest.name)).unwrap_or_default();
+    let id = plugins::add(&app, manifest, source).await?;
+    if !values.is_empty() {
+        let c = serde_json::from_value(json!({"options": values}))?;
+        // The plugin is there. Whether its server answers is shown beside it.
+        let _ = plugins::change(&app, &id, c).await;
+    }
+    Ok(id)
+}
+#[tauri::command]
+async fn plugin_change(app: AppHandle, id: String, patch: plugins::Change) -> R<()> {
+    plugins::change(&app, &id, patch).await
+}
+#[tauri::command]
+async fn plugin_remove(app: AppHandle, id: String) -> R<()> {
+    plugins::remove(&app, &id).await
+}
+#[tauri::command]
+async fn plugin_refresh(app: AppHandle, id: String) -> R<()> {
+    let r = plugins::refresh(&app, &id).await;
+    app.emit("changed", "plugins")?;
+    r
+}
+#[tauri::command]
+async fn plugin_search(app: AppHandle, text: String) -> R<Vec<plugins::Manifest>> {
+    plugins::search(&app.state::<AppState>(), &text).await
+}
+#[tauri::command]
+async fn plugin_try(app: AppHandle, manifest: plugins::Manifest, args: Value, options: std::collections::BTreeMap<String, String>) -> R<String> {
+    plugins::attempt(&app.state::<AppState>(), manifest, &args, &options).await
+}
+#[tauri::command]
+async fn plugin_save(app: AppHandle, id: String) -> R<bool> {
+    let (name, text) = plugins::file(&app.state::<AppState>(), &id)?;
+    let Some(p) = save_dialog(&app, &name, ("Plugin", &["json"])).await? else { return Ok(false) };
+    std::fs::write(p, text)?;
+    Ok(true)
 }
 #[tauri::command]
 fn calendar_open(app: AppHandle) -> R<()> {
@@ -1498,6 +1736,9 @@ fn build(app: &mut tauri::App) -> Result<()> {
         }
     }
     speech::recall(&st);
+    if let Err(e) = plugins::load(&st) {
+        tracing::warn!("plugins: {}", e.code());
+    }
     app.manage(st);
     app.manage(Stash::default());
 
@@ -1577,6 +1818,7 @@ fn build(app: &mut tauri::App) -> Result<()> {
     });
     monitor::start(h.clone());
     automation::start_clock(h.clone());
+    calendar::start(h.clone());
     background(h);
     Ok(())
 }
@@ -1596,7 +1838,7 @@ fn background(app: AppHandle) {
         loop {
             if let Some(c) = st.cfg().default_provider.and_then(|p| chat::provider_config(&st, &p).ok()).filter(|c| c.is_local()) {
                 let url = if c.kind == "ollama" { format!("{}/api/version", c.base_url) } else { format!("{}/v1/models", c.base_url.trim_end_matches("/v1")) };
-                let ok = st.http.get(url).timeout(std::time::Duration::from_secs(4)).send().await.is_ok();
+                let ok = if c.kind == engine::ID { !engine::installed(&st).is_empty() } else { st.http.get(url).timeout(std::time::Duration::from_secs(4)).send().await.is_ok() };
                 chat::record_health(&st, &c.id, ok);
                 let _ = app.emit("changed", "health");
             }
@@ -1669,6 +1911,16 @@ pub fn run() {
                 WindowEvent::Resized(_) | WindowEvent::Focused(_) => update_visibility(app),
                 WindowEvent::DragDrop(DragDropEvent::Drop { paths, .. }) => {
                     let (app, paths, label) = (app.clone(), paths.clone(), w.label().to_string());
+                    // Calendar files are meant for the calendar and not for a question.
+                    if label == "main" && !paths.is_empty() && paths.iter().all(|p| calendar::is_file(p)) {
+                        tauri::async_runtime::spawn_blocking(move || {
+                            let _ = match calendar::read(&app.state::<AppState>(), paths) {
+                                Ok(f) => app.emit_to(label, "calendar-files", f),
+                                Err(e) => app.emit_to(label, "calendar-files", json!({"error": e.to_string()})),
+                            };
+                        });
+                        return;
+                    }
                     tauri::async_runtime::spawn_blocking(move || {
                         let v = stash(&app, paths);
                         let _ = app.emit_to(label, "dropped", v);
@@ -1683,6 +1935,10 @@ pub fn run() {
             conversation_branch, conversation_export, messages_list, chat_stats, attachments_pick, attachment_drop, chat_send, chat_cancel,
             chat_regenerate, chat_edit, chat_compare, approval_answer, tools_list, providers_list, provider_kinds, provider_save, provider_delete,
             provider_models, ai_status, local_discover, local_recommend, local_install, local_remove, local_import, runtime_install, job_cancel,
+            language_pack, language_info, language_texts, language_correct, language_improve, language_reset, language_save, language_read,
+            calendar_list, calendar_events, calendar_search, calendar_new, calendar_change, calendar_remove, event_save, event_delete, event_copy, calendar_pick, calendar_import, calendar_subscribe, calendar_holidays, calendar_sync, calendar_export,
+            plugins_list, plugin_add, plugin_read, plugin_pick, plugin_install, plugin_change, plugin_remove, plugin_refresh, plugin_search, plugin_try, plugin_save,
+            setup_check, setup_find, setup_connect, engine_install, engine_choose, engine_remove,
             tasks_list, task_add, task_set, reminders_list, reminder_add, items_list, item_save, item_delete, workflows_list, workflow_save,
             workflow_run, apps_list, folders_list, folder_add, folder_remove, index, knowledge_search, document_open, model_dir_add, voice_status,
             voice_install, mic_open, mic_feed, mic_close, mic_words, mouth_take, mouth_done, data_backup, data_restore, data_export, data_clear, updates_check, update_install, link_open, calendar_open,
@@ -1698,6 +1954,8 @@ pub fn run() {
                         t.cancel();
                     }
                     natural::close();
+                    engine::stop();
+                    plugins::stop_all();
                     updates::install_on_exit(&st);
                     let _ = conversations::purge(&st);
                     let _ = st.db.lock().execute_batch("PRAGMA wal_checkpoint(TRUNCATE);");

@@ -9,7 +9,11 @@ export const TONES = { cpu: '#1e9dff', memory: '#14e8d4', storage: '#8b5cff', ba
 /** Ring gauge. The large form has an outer hairline and a notch at the top, as in the System screen. */
 export function Gauge({ value, tone, big, label, sub, waiting }: { value: number | null; tone: keyof typeof TONES; big?: boolean; label: string; sub: string; waiting?: boolean }) {
   const S = big ? 172 : 104, c = S / 2, r = big ? 70 : 46, w = big ? 9.5 : 6.6
-  const v = value == null ? 0 : Math.max(0, Math.min(100, value)) / 100
+  // Whole percents, as written inside. The ring glides only when much has changed: gliding draws the glow anew for
+  // every frame of the screen, and with a reading every two seconds that kept the graphics busy all the time.
+  const v = value == null ? 0 : Math.max(0, Math.min(100, Math.round(value))) / 100
+  const [was, setWas] = useState({ v, far: false })
+  if (was.v !== v) setWas({ v, far: Math.abs(was.v - v) >= 0.1 })
   const notch = big ? 13 : 0
   const L = 2 * Math.PI * r, span = (360 - notch * 2) / 360
   return (
@@ -18,9 +22,9 @@ export function Gauge({ value, tone, big, label, sub, waiting }: { value: number
         {big && <circle cx={c} cy={c} r={82} className="g-out" pathLength={360} strokeDasharray="352 8" transform={`rotate(-86 ${c} ${c})`} />}
         <circle cx={c} cy={c} r={r} className="g-track" strokeWidth={w} />
         {big && <circle cx={c} cy={c} r={r} className="g-notch" strokeWidth={w + 0.5} pathLength={360} strokeDasharray={`${notch - 1} 1.5 ${notch - 1} 400`} transform={`rotate(${-90 - notch + 0.6} ${c} ${c})`} />}
-        <circle cx={c} cy={c} r={r} className="g-val" strokeWidth={w} strokeDasharray={`${L * span * v} ${L}`} transform={`rotate(${-90 + notch} ${c} ${c})`} style={{ opacity: v > 0 ? 1 : 0 }} />
+        <circle cx={c} cy={c} r={r} className="g-val" strokeWidth={w} strokeDasharray={`${L * span * v} ${L}`} transform={`rotate(${-90 + notch} ${c} ${c})`} style={{ opacity: v > 0 ? 1 : 0, transition: was.far ? undefined : 'none' }} />
       </svg>
-      <div className="g-text"><b>{waiting ? '…' : value == null ? 'N/A' : `${Math.round(value)}%`}</b><span>{sub}</span></div>
+      <div className="g-text"><b>{waiting ? '…' : value == null ? 'N/A' : `${Math.round(value)}%`}</b><span style={{ '--k': Math.max(0.6, Math.min(1, 10.5 / sub.length)) } as React.CSSProperties}>{sub}</span></div>
     </div>
   )
 }

@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it } from 'vitest'
 import { autoZoom } from '../../src/App'
-import { bytes, clock, dayLabel, duration, modelLabel, rate, setHour12, size, temp, tokens } from '../../src/lib/format'
+import { bytes, clock, dated, dayLabel, duration, modelLabel, rate, setHour12, size, temp, tokens } from '../../src/lib/format'
 import { bubbleFrame, panelFrame } from '../../src/lib/frames'
 import { shortcutFrom, sameShortcut } from '../../src/lib/shortcuts'
 import { cited } from '../../src/components/Markdown'
@@ -21,9 +21,22 @@ import { transformCss } from '../../scripts/theme-plugin.mjs'
 import { findGaps, timeTicks } from '../../src/components/charts'
 import { applyChat } from '../../src/store/app'
 import type { Message } from '../../src/lib/types'
+import { locale, number, setLanguage, t, teach, tongue, TONGUES } from '../../src/lib/i18n'
+import { near } from '../../src/lib/near'
+import { addDays, dateField, fromField, joinRule, monthDays, onDay, place, splitRule, timeField, weekOf } from '../../src/lib/dates'
+import { compose, placeholders } from '../../src/components/Plugins'
 
 afterEach(() => setHour12(true))
 describe('formatting', () => {
+  it('writes dates in Kinyarwanda, which the browser does not know', () => {
+    setLanguage('rw')
+    const d = new Date(2026, 11, 27)
+    expect(dated(d, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })).toMatch(/^Ku cyumweru,? 27 Ukuboza 2026$/)
+    expect(dated(d, { weekday: 'short' })).toBe('cyu.')
+    setLanguage('de')
+    expect(dated(d, { weekday: 'long' })).toBe('Sonntag')
+    setLanguage('en')
+  })
   it('shows midnight and noon correctly', () => {
     expect(clock(new Date(2025, 5, 16, 0, 5, 9))).toBe('12:05:09 AM')
     expect(clock(new Date(2025, 5, 16, 12, 0, 0), false)).toBe('12:00 PM')
@@ -291,4 +304,69 @@ describe('looking into files', () => {
   it('finds what matters in a text', () => { const f = facts('Pay RWF 250,000 to anna@example.org by 14 March 2026 or 3 mai 2026. Call +250 788 123 456. See https://a.example/x.'); const of = (k: string) => f.list.find((x) => x.kind === k)?.items; expect([of('money'), of('mail'), of('date'), of('phone'), of('link')]).toEqual([['RWF 250,000'], ['anna@example.org'], ['14 March 2026', '3 mai 2026'], ['+250 788 123 456'], ['https://a.example/x']]) })
   it('turns a mark into a way to the page', () => { expect(cited('It grew [my report.pdf, p. 12].')).toContain('(#file/12/my%20report.pdf)'); expect(cited('[a.pdf](x) and [note]')).toBe('[a.pdf](x) and [note]') })
   it('finds the tasks in meeting notes', () => { expect(tasksIn('# A\n- [ ] **Ann**: send it\n- [x] done\n* [ ] Bob: call')).toEqual(['Ann: send it', 'Bob: call']) })
+})
+
+describe('languages', () => {
+  it('counts texts like the core does', () => {
+    expect([number('Settings'), number('“{name}” – é')]).toEqual(['4b058728', '4c0fdb3f'])
+  })
+  it('knows every language once, with its own name', () => {
+    expect(TONGUES.length).toBeGreaterThan(200)
+    expect(new Set(TONGUES.map((x) => x.code)).size).toBe(TONGUES.length)
+    expect(tongue('rw')?.own).toBe('Kinyarwanda')
+    expect(TONGUES.filter((x) => x.rtl).map((x) => x.code)).toContain('ar')
+  })
+  it('uses the texts of a language, and English for what is missing', () => {
+    teach('rw', `${number('Settings')}\tIgenamiterere\n${number('Remove {name}')}\tKuraho {name}\nbroken line\n`)
+    setLanguage('rw')
+    expect([t('Settings'), t('Remove {name}', { name: 'X' }), t('Dashboard')]).toEqual(['Igenamiterere', 'Kuraho X', 'Dashboard'])
+    expect(document.documentElement.lang).toBe('rw')
+    setLanguage('nonsense')
+    expect([t('Settings'), locale()]).toEqual(['Settings', 'en-GB'])
+    setLanguage('fr')
+    expect(t('Settings')).toBe('Réglages')
+    setLanguage('en')
+  })
+  it('proposes the languages of the computer', () => {
+    expect(near(['fr-RW', 'rw-RW', 'en-US', 'zh-Hant-TW', 'tl-PH', 'xx'])).toEqual(['fr', 'rw', 'en', 'zh-TW', 'fil'])
+  })
+})
+
+describe('calendar', () => {
+  const at = (d: number, h = 0, m = 0) => new Date(2026, 2, d, h, m).getTime()
+  it('begins a week where people do', () => {
+    expect(new Date(weekOf(at(11, 15), 1)).getDate()).toBe(9)
+    expect(new Date(weekOf(at(11, 15), 7)).getDate()).toBe(8)
+    expect(weekOf(at(8), 7)).toBe(at(8))
+    expect(monthDays(at(20), 1)[0]).toBe(new Date(2026, 1, 23).getTime())
+    expect(monthDays(at(20), 1)).toHaveLength(42)
+  })
+  it('counts days and not hours, also when the clocks change', () => {
+    for (let d = 1; d < 370; d++) expect(new Date(addDays(at(1), d)).getHours()).toBe(0)
+  })
+  it('knows which events touch a day', () => {
+    const e = [{ start: at(9, 23), end: at(10, 1) }, { start: at(10), end: at(11) }, { start: at(11), end: at(11) }]
+    expect([onDay(e, at(9)).length, onDay(e, at(10)).length, onDay(e, at(11)).length, onDay(e, at(12)).length]).toEqual([1, 2, 1, 0])
+  })
+  it('puts events of the same time side by side', () => {
+    const p = place([{ start: at(9, 9), end: at(9, 11) }, { start: at(9, 10), end: at(9, 12) }, { start: at(9, 11), end: at(9, 12) }, { start: at(9, 14), end: at(9, 14) }, { start: at(8, 20), end: at(9, 1) }], at(9))
+    expect(p.map((x) => [x.column, x.columns, x.top])).toEqual([[0, 1, 0], [0, 2, 540], [1, 2, 600], [0, 2, 660], [0, 1, 840]])
+    expect(p[4].height).toBe(25)
+  })
+  it('reads and writes dates and rules', () => {
+    expect([dateField(at(9)), timeField(at(9, 8, 5)), fromField('2026-03-09'), fromField('2026-03-09T08:05')]).toEqual(['2026-03-09', '2026-03-09T08:05', at(9), at(9, 8, 5)])
+    expect(splitRule('FREQ=WEEKLY;UNTIL=20260131T235959Z;BYDAY=MO')).toEqual({ rhythm: 'FREQ=WEEKLY;BYDAY=MO', until: '2026-01-31' })
+    expect([joinRule('FREQ=DAILY', '2026-01-31'), joinRule('', '2026-01-31'), joinRule('FREQ=DAILY', '')]).toEqual(['FREQ=DAILY;UNTIL=20260131', '', 'FREQ=DAILY'])
+  })
+})
+
+describe('own plugins', () => {
+  it('makes a plugin from the form', () => {
+    const m = compose({ name: 'Bus', does: 'Next buses', url: 'https://a.org/x/{line}?q={stop}&k=a%20b', header: 'X-Key', writes: true, body: '{"n": "{count}"}', hints: { stop: 'Name of the stop' } })
+    const a = m.actions![0]
+    expect(a.required).toEqual(['line', 'stop', 'count'])
+    expect([a.request!.url, a.request!.query, a.request!.method, a.request!.body, a.request!.headers]).toEqual(['https://a.org/x/{line}', { q: '{stop}', k: 'a b' }, 'POST', { n: '{count}' }, { 'X-Key': '{option.key}' }])
+    expect([a.parameters.stop.description, a.parameters.line.description]).toEqual(['Name of the stop', 'line'])
+    expect(placeholders('{a} {a} {} {b c}')).toEqual(['a'])
+  })
 })

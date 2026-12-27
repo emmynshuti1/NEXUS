@@ -119,7 +119,8 @@ export function Select<T extends string>({ value, onChange, options, label, clas
   )
 }
 
-export function Dialog({ title, onClose, children, wide, footer }: { title: string; onClose: () => void; children: ReactNode; wide?: boolean; footer?: ReactNode }) {
+/** A window may contain another one. Each of them hears only its own Escape. */
+export function Dialog({ title, onClose, children, wide, footer, className }: { title: string; onClose: () => void; children: ReactNode; wide?: boolean; footer?: ReactNode; className?: string }) {
   const ref = useRef<HTMLDialogElement>(null)
   const id = useId()
   useEffect(() => {
@@ -134,7 +135,7 @@ export function Dialog({ title, onClose, children, wide, footer }: { title: stri
     }
   }, [])
   return (
-    <dialog ref={ref} className={cx('dialog', wide && 'wide')} aria-labelledby={id} onCancel={(e) => { e.preventDefault(); onClose() }} onMouseDown={(e) => e.target === ref.current && onClose()}>
+    <dialog ref={ref} className={cx('dialog', wide && 'wide', className)} aria-labelledby={id} onCancel={(e) => { if (e.target !== ref.current) return; e.preventDefault(); onClose() }} onMouseDown={(e) => e.target === ref.current && onClose()}>
       <div className="panel f-main dialog-in">
         <header className="dialog-head">
           <h2 id={id}>{title}</h2>

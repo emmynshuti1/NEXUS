@@ -1,0 +1,3154 @@
+0ac8a560	Zurücksetzen
+6aa63f4e	Das Mikrofon ist aktiv. Sagen Sie „Nexus“ und Ihre Anfrage.
+cd03e04b	Deaktivieren
+5f92a369	Das Mikrofon ist im kleinen Fenster aktiv.
+08278a70	Mikrofon schließen
+c7af44e6	Zum Inhalt springen
+db430c48	Text kopiert
+90d5317c	Neue Unterhaltung
+cd86acc3	Schließen
+9a1d0a1f	Fragen Sie alles. Drücken Sie Escape, um dieses Fenster zu schließen.
+bd4d0faa	NEXUS konnte seine Daten nicht laden
+213e90fa	Erneut versuchen
+effc114d	Ihr Bild wurde geändert.
+197736c1	Platzieren Sie Ihr Bild
+35afca3b	Abbrechen
+2b439daa	Dieses Bild verwenden
+f4a33e89	Dieses Bild kann nicht angezeigt werden.
+355e5cac	Bild. Ziehen Sie es oder verwenden Sie die Pfeiltasten.
+d2d4c574	Bildgröße
+5e43ae4a	Das Bild bleibt auf diesem Computer.
+1df0eb9f	Bild ändern
+7a138429	Bild hinzufügen
+3a0663bd	Ihr Name
+fdd15019	Optional
+21a5901d	Entfernen
+f0841f5d	Ihr Name und Bild erscheinen in Gesprächen und oben. Der Name wird auch dem aktiven Modell mitgeteilt.
+3e8c4150	„{name}“ wurde verschoben.
+11364e1c	Die Spalte hat die Seite gewechselt.
+828f3e64	Größe von „{name}“ ändern
+27769f40	Ziehen, um die Größe zu ändern
+0de154bb	Spalte auf diese Seite verschieben
+8ae464f2	Platz tauschen
+954dbe1b	Hier platzieren
+0872da01	Hier belassen
+89991387	Überall ablegen. In der Mitte einer Karte tauschen beide den Platz, an einer Kante bewegt es sich hinein. Esc zum Abbrechen.
+0107f1ed	Die Seitenleiste wurde verschoben.
+a2e5d767	Seitenleiste
+045aee3c	Links
+fe723009	Rechts
+11b4fce4	Einmal
+9b1b9086	Jeden Tag
+eb96947d	Jeden Arbeitstag
+bcb1a2a0	Jede Woche
+30c82d87	Alle zwei Wochen
+cb5eaf92	Jeden Monat
+1a1b3f6d	Jeden Jahr
+5b9462e0	Keine Erinnerung
+2d85d9eb	Zu Beginn
+760db551	{n} Minuten vorher
+312a01f9	1 Stunde vorher
+c95666d5	1 Tag vorher
+1a28c026	Den ganzen Tag
+9e52653f	Kalender
+c2954bc2	Zurück
+e7c0775e	Heute
+dce2da08	Weiter
+eee8d2fe	Veranstaltungen suchen
+5e4baa18	Anzeigen
+a8761ba5	Monat
+55f2e27d	Woche
+8d2937a1	Liste
+798afab1	Neuer Termin
+87b576a4	Kalender
+e1eb54ff	Aufgaben und Erinnerungen
+98870012	Kalender hinzufügen
+84c8d19e	Importieren Sie Ihren Kalender von Google, Outlook oder Apple oder die Feiertage Ihres Landes.
+81bbcfdf	Es wurden keine Ereignisse gefunden
+c80631f3	Umbenennen
+0fe07306	Name
+4d2d5d68	Speichern
+96dccdac	Nächste Farbe
+f8bad986	Erinnerungen aktivieren
+9e38cee8	Erinnerungen deaktivieren
+e9601784	Jetzt aktualisieren
+66b4551e	Der Kalender ist aktuell.
+88fb5f3e	Als Datei speichern
+f96d7856	Kalender gespeichert.
+10e6498b	{name} entfernen?
+efc4d2b6	Seine {n} Ereignisse wurden aus NEXUS gelöscht.
+e144a41f	Es verschwindet aus NEXUS. Das Original bleibt dort, wo es ist.
+8b13d930	Aktualisiert {when}
+426f93d3	Mein Kalender
+aacb3c6c	Nicht erreicht
+d4d9a89b	Optionen für {name}
+5f86c1c8	Kein Titel
+a7ac0303	{n} Elemente
+bde06ffc	{n} weitere
+66ea2973	An diesem Tag ist nichts geplant.
+9b40d67a	Wochentage
+0fa52ba0	Es ist nichts geplant
+6aa11692	Die nächsten 60 Tage sind frei.
+62fada34	Veranstaltung gelöscht.
+ccbb4457	„{name}“ löschen?
+5797ea6a	Löschen
+45d5f89b	Hilf mir bei der Vorbereitung auf diese Veranstaltung.
+3d146927	Alle Wiederholungen wurden gelöscht.
+a825d3ad	Die Veranstaltung wurde gelöscht.
+646cadcd	Alles löschen
+939772b4	Nur dieses wird gelöscht. Die anderen Wiederholungen bleiben erhalten.
+9bf31b38	Nur dieses löschen
+bf6f2b9c	In Ihren Kalender kopiert.
+307ea332	In meinen Kalender kopieren
+86902dbb	Mit NEXUS vorbereiten
+29569b13	Nur diesen ändern
+051e56c2	Alle ändern
+a1de2fdd	Ändern
+f6c490db	Wiederholt
+1ce08471	bis {date}
+44a7f051	Karte
+2829a33f	An Meeting teilnehmen
+8f98dc50	Wie zuvor
+0d15c5a7	Veranstaltung geändert.
+608ff669	Veranstaltung hinzugefügt.
+252a8825	Veranstaltung ändern
+24d471a9	Titel
+c6f86856	Ganztägig
+05122297	Beginnt
+fe231bbb	Endet
+e69c70bf	Das Ende muss nach dem Anfang liegen.
+06626d4a	Wiederholen
+ad4f400f	Bis (kann leer bleiben)
+b367b4af	Erinnerung
+9ad2489c	Ort
+8e08e589	Link
+1440c15d	Notiz
+0610f197	Öffnen Sie calendar.google.com, wählen Sie den Kalender links und kopieren Sie die „Geheime Adresse im iCal-Format“. Für eine Datei wählen Sie Einstellungen, Importieren und exportieren, Exportieren.
+686ed0d0	Öffnen Sie outlook.com, Einstellungen, Kalender, Freigegebene Kalender. Wählen Sie unter „Kalender veröffentlichen“ den Kalender und „Alle Details anzeigen“, veröffentlichen Sie ihn und kopieren Sie den ICS-Link.
+9b5eef00	In der Kalender-App tippen Sie auf das Symbol neben dem Kalender, schalten Sie „Öffentlicher Kalender“ ein und kopieren Sie den Link.
+1373c598	Aus einer Datei
+fd095420	Eine .ics-Datei oder die .zip von Google. Sie können sie auch in das Fenster ziehen.
+ef68cfc4	Aus einer Adresse
+d1ff2ad7	Bleibt automatisch aktuell. Nur zum Lesen.
+61133895	Feiertage
+c0c353bc	Für {n} Länder.
+ac9fac4c	Leerer Kalender
+385eae7c	Für von Ihnen erstellte Ereignisse.
+9dc3aa14	Hinzufügen
+8deab04c	Der Kalender wurde hinzugefügt.
+a27884bf	Adresse des Kalenders
+f69d1cc9	Der lokale Modus ist aktiviert.
+57d3b2e8	Die Adresse wird wie ein Passwort in Windows gespeichert und stündlich erneut gelesen.
+2d3b0da7	Wo finde ich es in {name}?
+c4c6ba8a	Feiertage: {country}
+36007daf	Die Feiertage wurden hinzugefügt.
+04f4fe71	Land
+7fc28d8c	Gelesen aus den öffentlichen Feiertagskalendern von Google.
+99fba30d	{a} neue Ereignisse, {b} erneuert.
+ee0d2c54	{n} Ereignisse hinzugefügt.
+ff6b7f10	{n} Ereignisse
+22221217	{n} wiederholt
+63df30a4	In welchen Kalender
+024a6e61	Neuer Kalender
+573e0af4	Importieren
+5278978b	ANSTEHEND
+67ef1dc1	Sagen Sie „Erinnere mich um 15 Uhr, mich zu dehnen“ oder fügen Sie eine Aufgabe mit einer Zeit hinzu.
+4de1b42a	NOTIZEN
+e7c3d42b	Alle anzeigen
+016b95c5	Eine Notiz schreiben und Enter drücken
+788c7123	Neue Notiz
+a561003e	COMPUTERGESUNDHEIT
+0ec24245	Details
+b2bd6b41	Score {n} von 100
+e7516795	Alles in Ordnung
+42c980e8	GESPEICHERTE NACHRICHTEN
+193034eb	Noch nichts gespeichert
+65b26725	Öffnen Sie das Menü einer Nachricht und wählen Sie „Nachricht speichern“.
+5861c5e6	ART DER EREIGNISSE
+07cce6a1	Noch keine Aktivität
+a7098989	TOP-PROGRAMME
+c4253b6b	Programm
+58f879ce	Arbeitsspeicher
+53af8357	Wird geladen
+77d7f70c	LAUFWERKE
+e968ba80	{free} frei von {total}
+d50e04d5	Nicht verfügbar
+5cb9de83	NEXUS wurde geschlossen
+b2ce827b	Keine Messwerte
+0bdc3965	NEXUS wurde geschlossen oder der Computer war im Ruhezustand.
+0ead9bf6	Angehängte Dateien
+c39f2b52	Sprache in {name} wird aufgezeichnet...
+d9084d19	Schauen Sie sich {name} an
+96b9c4d9	Zeigt die Datei mit ihren Seiten, Tabellen oder Bildern an. Sie können sie durchsuchen und nach jedem Teil fragen.
+fc29aaec	Nur erster Teil
+feab7316	Entferne {name}
+70104d76	Das Mikrofon wird geöffnet.
+0d76b810	Aufhören zu hören
+308a798d	Sprache wird erkannt
+957f6511	Halten zum Sprechen
+31613029	Sprechen
+971550f3	Befehle
+06e059f8	Halten Sie die Taste gedrückt, während Sie sprechen, und lassen Sie sie los, um Ihre Worte in das Nachrichtenfeld einzugeben.
+b4d3cc6b	Einmal drücken und sprechen. Ihre Worte erscheinen nach einer kurzen Pause im Nachrichtenfeld.
+f45f85eb	Ich höre Ihnen zu…
+0441b098	Hört...
+40c7c6ff	Frag {name} etwas...
+3028f266	Nachricht an NEXUS
+6583f403	Generierung stoppen
+5ec7fe37	Beendet die Antwort. Was geschrieben wurde, bleibt erhalten.
+f28e14cf	Senden
+98b50419	Enter sendet, Shift und Enter beginnen eine neue Zeile. Geben Sie einen Schrägstrich für Befehle ein.
+2c04fde6	Spracheinstellungen
+ab766b3d	Mikrofon, Sprache, Stimme und Geschwindigkeit.
+459ab6e8	Assistenteneinstellungen
+873c321a	KI-Anbieter, Schlüssel und wie NEXUS antwortet.
+5ee2b49c	Neue Unterhaltung
+1562e49f	Startet ein leeres Gespräch. Das aktuelle Gespräch bleibt erhalten.
+8b242db1	Neu
+e099f4b8	Chat leeren
+7228d193	Löscht alle Nachrichten des geöffneten Gesprächs, nachdem Sie gefragt wurden.
+04a57fc2	Löschen
+04e932a5	Nach meinem Bildschirm fragen
+b6fb762a	Macht ein Bild des Bildschirms ohne NEXUS und fügt es Ihrer Frage hinzu.
+01ac02eb	Dateien anhängen
+6c79dcd1	Dokumente, Tabellen, Folien, Bücher, E-Mails, Archive, Code, Bilder, Scans und Aufnahmen. Sie können auch Dateien auf das Fenster ziehen.
+ad13f1e5	Spracherkennung einrichten
+1dd4ab8a	Zuhören
+aed3746f	In NEXUS öffnen
+64e3a354	Es gibt nichts zu löschen.
+0c38ccf1	Diesen Chat löschen?
+b3a42094	Alle Nachrichten in diesem Gespräch werden dauerhaft gelöscht. Das Gespräch selbst bleibt erhalten.
+27d1a499	Stimme
+5e995876	Antworten vorlesen
+799cde92	NEXUS spricht seine Antworten und schreibt sie gleichzeitig auf.
+263ad98a	Mit NEXUS sprechen
+0467bfb7	Ein gesprochenes Gespräch: NEXUS hört zu, antwortet laut und hört wieder zu.
+36a21839	Betriebssystem
+e045ef67	Prozessor
+e789e89f	Kerne und Threads
+590c76e2	Architektur
+b62b9fa8	Grafik
+34eddf06	Speicherplatz
+00182f97	{n} frei
+66f6a78c	Hostname
+f368a574	IP-Adresse
+28a1effd	Nicht verbunden
+42d976f9	Betriebsdauer
+e97fe308	Systeminformationen
+8c3cd259	Systemprüfung abgeschlossen.
+7282beff	Systemprüfung ausführen
+d95d7a9b	In die Zwischenablage kopiert.
+658f3664	Kopieren
+840ae12e	Akku
+ed90e891	Ladestand
+1deca496	Status
+238b7be2	Wird geladen
+3d70e596	Am Netz, nicht lädt
+2838047d	Am Akku
+bbed1728	Verbleibende Zeit
+2a6b050c	Am Netzteil angeschlossen
+42ef6841	Windows schätzt noch
+01ea5f73	Kein Akku erkannt
+4e3c51a0	Dieser Computer läuft mit Netzstrom.
+6974ad65	Netzwerk
+005ef20f	Status
+7bf69370	Verbunden
+f33919a0	Netzwerk (Download)
+5be330ff	Netzwerk (Upload)
+efd604d5	Temperatur
+a8bb3e7b	System-Wärmezone
+e449a7dd	Windows meldet die heißeste ACPI-Wärmezone. Sie folgt dem Prozessor eng, ist aber kein direkter Kernwert.
+4e7b9c5d	Kein Temperatursensor verfügbar
+c54a16dc	Dieser Computer stellt normalen Anwendungen keine Temperaturwerte zur Verfügung.
+f246563a	Prozessliste
+c7c6dc23	Festplattennutzung
+71b0d335	Lokale Festplatte
+4f2e90ce	{a} von {b} belegt
+4240742e	Entfernbar
+120ba9e3	Auf die Zeitleiste hinzugefügt.
+7f39354a	Neue Aufgabe erstellen
+1812b769	Aufgabe hinzufügen
+76ef3d8c	Aufgabe
+4d37a6d5	Fällig
+5c1fb54d	Erinnern Sie mich zu dieser Zeit
+27419f56	Arbeitsbereich
+dcb2c5cf	Keine gespeicherten Nachrichten
+f5f493c5	Wählen Sie „Nachricht speichern“ im Menü einer Antwort, um sie hier zu finden.
+395ad4f0	Aus gespeichert entfernen
+c2c45cd3	Schnellbefehle auswählen
+b5eca605	Standardeinstellungen wiederherstellen
+f3d04a30	{n} von {max} ausgewählt. Sie erscheinen im Dashboard in dieser Reihenfolge.
+29742e5c	Anzeigen
+538b10e9	Öffnen
+a7b2cec3	Fertiggestellt
+75afe364	Alle
+662057e2	Neue Aufgabe
+c0de4da0	{title} als erledigt markieren
+7d78a70f	Fällig {d}
+2617e173	{name} löschen
+d56209fe	Keine Aufgaben vorhanden
+e1ee016b	Erinnere mich daran, ...
+b6813586	Erinnerungstext
+dfe4e404	Zeit
+bd972d69	Keine Erinnerungen
+ed11243b	NEXUS muss laufen oder in der Taskleiste sein, um sie anzuzeigen.
+c646a2c9	Suchen
+c8145bfc	Noch nichts hier.
+3e142d5e	Text
+d80bd052	Der Prompt, den Sie wiederverwenden möchten
+e43732b2	Hier schreiben
+ba1c5c94	Verwenden
+99b59fb3	Notiz auswählen oder erstellen
+50332a11	Prompt auswählen oder erstellen
+e7c1c62c	{name} abgeschlossen.
+66de7a09	Beschreibung
+0b402beb	Schritt {n}
+7e12f48a	Sekunden
+e6379e41	Nach oben
+2b87faa8	Nach unten
+4f981135	Schritt entfernen
+7d64a582	Verwenden Sie {{previous}} in einem Text, um das Ergebnis des vorherigen Schritts einzufügen.
+3a3160ce	Schritt hinzufügen
+d5897c1c	Ein Workflow führt Ihre eigenen Schritte in der Reihenfolge aus. Nichts darin wurde von einem Modell geschrieben.
+4ac1594a	Neuer Workflow
+07f1a115	Schritt {a} von {b}
+4193e800	{n} Schritte
+3f7f8312	Letzte Ausführung {d}
+4b7f7705	Stopp
+8d57e66a	Ausführen
+4688b082	{name} bearbeiten
+881646ee	Noch keine Workflows
+b83802af	Morgen-Check
+133575fe	Überprüft den Computer und informiert Sie über das Ergebnis
+8714c8dd	NEXUS hat Ihr System überprüft.
+b3281865	Beispiel hinzufügen
+2b40c01b	Keine Ordner autorisiert
+7e60811f	Wählen Sie aus, welche Ordner NEXUS lesen darf. Sie werden nur auf diesem Computer indiziert.
+45de88b6	Einstellungen öffnen
+f1826f2c	In Ihren Dokumenten suchen
+a20c0841	Keine Dokumente gefunden
+75424172	{n} Dokumente indiziert.
+3dacce70	GitHub-Veröffentlichungen werden überprüft...
+2424aa8c	Version {v} ist zum Installieren bereit
+31a2e5cc	Version {v} ist verfügbar.
+8ea472c3	Dies ist die neueste Version.
+4f0e0677	Jetzt prüfen
+f4fff886	Neustart und installieren
+1a99173f	Herunterladen und installieren
+1d044433	Veröffentlichungsseite öffnen
+8eb6a06d	Diese Kopie von NEXUS ist nicht installiert, daher kann sie sich nicht selbst ersetzen. Neue Versionen finden Sie auf der Veröffentlichungsseite.
+eb33e46a	Neue Versionen
+c796e422	Im Hintergrund heruntergeladen und installiert, wenn NEXUS geschlossen wird. Ihre Daten bleiben erhalten.
+7c7942be	Sie werden informiert, und mit einem Klick wird heruntergeladen und installiert.
+927603f6	Nur ein Hinweis oben. Es wird nichts heruntergeladen.
+ac4097b9	Automatisch installieren
+9052fefa	Zuerst fragen
+738985ac	Nur informieren
+30b9ed9b	Regelmäßig nach neuen Versionen suchen
+345210c7	Vorschauversionen einschließen
+754fdf1d	Jeder Download wird mit dem von GitHub veröffentlichten Prüfsummen verglichen, bevor er installiert wird.
+9c238977	VORSCHAU
+e8b2eeaf	Keine Anmerkungen.
+eb656aae	Ausgewählte Daten wurden gelöscht.
+9fc113e6	Daten löschen
+b283eca6	Ja, dauerhaft löschen
+97a78547	Ausgewählt löschen
+3f80be21	Wählen Sie aus, was von diesem Computer gelöscht werden soll. Dies kann nicht rückgängig gemacht werden. Sichern Sie zuerst, wenn Sie unsicher sind.
+2a845604	Bitte drücken Sie die Schaltfläche erneut zum Bestätigen.
+b89df01a	Hilfe
+12f8f721	Dokumentation
+51325705	Problem melden
+b71310f9	Tour starten
+e96abc15	Zeigt Ihnen, wo alles ist.
+f8d22287	Alle Abkürzungen
+f7b604e7	Neuigkeiten
+265898b1	Die neueste Version im Überblick.
+47bf133c	Zuhören und sprechen, online oder offline.
+0ae8097f	Starten
+678a3e96	Geben Sie in die Leiste unten auf jedem Bildschirm ein. Shift+Enter erzeugt eine neue Zeile. Ziehen Sie Dateien überall hin, um sie anzuhängen.
+753c893a	Geben Sie / für Befehle und Ihre gespeicherten Anweisungen ein. Die meisten funktionieren ohne ein KI-Modell.
+27d1a714	Tastatur
+861f56b2	NEXUS öffnen
+ca291cd4	Schnellassistent
+e2b2a50e	Alles suchen
+304ff7fb	Keiner
+ebfa87e7	Datenschutz
+26bccc3a	Lokale Modelle antworten auf diesem Computer und nichts verlässt ihn. Online-Anbieter werden nur verwendet, nachdem Sie einen hinzugefügt und sein Modell ausgewählt haben.
+98e7ee8f	Systemprotokolle
+d02b533f	Ereignis
+61e2a3f8	Quelle
+afb3e591	Kategorie
+4155597d	Priorität
+199573cf	Unterhaltungen
+2b6b68db	Titel und Nachrichten suchen
+a280d269	{n} Nachrichten
+1eb1155e	Optionen für {title}
+79ed1c6f	Keine Konversationen gefunden
+204fdb6e	Modelle vergleichen
+d57a0a54	Vergleichen
+cfbbef5b	Eingabeaufforderung
+8c327ee8	Installieren oder fügen Sie mindestens zwei Modelle hinzu, um sie zu vergleichen.
+205ccf0a	Modell {n}
+16ff8b97	{n} Tokens
+356b923a	Drittanbieterhinweise
+9d641a26	Konversation
+9e75940c	Aktivität
+84271173	Fragen Sie NEXUS: „{q}“
+ce1a64ad	Suchen oder führen Sie einen Befehl aus
+9cf82695	Ergebnisse
+8a6979e4	Gespeichert
+2afe0c37	Ordner „{name}“
+710ce32b	Ordner entfernen?
+ca52871e	Die Konversationen bleiben erhalten. Was Sie für NEXUS zu diesem Ordner geschrieben haben, wird gelöscht.
+3458f736	Ordner entfernen
+3c72b50c	Was NEXUS hier wissen soll
+615eb418	Zum Beispiel: Dies betrifft meine Abschlussarbeit über Bodenerosion. Antworten Sie auf Französisch, nennen Sie Ihre Quellen und halten Sie sich an den APA-Stil.
+ef1f86c6	Dies gilt für jede Frage in diesem Ordner, Sie müssen es also nicht erneut erklären. Das Entfernen des Ordners behält seine {n} Konversationen bei.
+483075a5	Updates
+3dd221a5	Diese Aktion zulassen?
+6a7b5b60	Nicht zulassen
+fc1f469a	Alle Schritte in dieser Konversation zulassen
+30a775e2	In dieser Konversation zulassen
+1de36893	Einmal zulassen
+9dd51172	Das KI-Modell hat NEXUS gebeten, dies zu tun. Erlauben Sie es nur, wenn es mit dem übereinstimmt, was Sie möchten.
+b21654fe	Alle Schritte bedeuten: NEXUS kann für diese Konversation andere Programme lesen und bedienen, ohne jedes Mal zu fragen. Es fragt jedoch immer noch, bevor es etwas sendet, kauft oder löscht. Bewegen Sie die Maus, um die Kontrolle zu übernehmen, drücken Sie Esc zweimal zum Stoppen.
+3352afdc	Ausstehend
+452925ec	Wird ausgeführt
+ec88aab2	Erledigt
+5579c3d4	Fehlgeschlagen
+a62b09bc	Abgebrochen
+fdb25855	Information
+37c4fc8f	Warnung
+f38d9cf1	Fehler
+99bf7f3c	ausstehend
+f4748112	Erledigt
+3017562e	Gute Nacht
+e9461a30	Guten Morgen
+183e60ec	Guten Tag
+f1e04bf4	Guten Abend
+8c82e9f2	Speicherplatz freigeben
+f7fd1517	Energieeinstellungen
+9ecf41c9	Programme anzeigen
+d1571f8e	Leeren
+f75d96fe	Papierkorb leeren?
+93c5a1d2	Alles darin wird dauerhaft gelöscht.
+7bbd07a5	Der Papierkorb ist leer.
+9a634e55	Es gibt nichts zu beachten.
+f691d28a	Tage
+dafcf969	Gesundheitswert {n} von 100
+3101cf5e	Computergesundheit
+5162fccf	Erneut prüfen
+a49cb0af	Dieser Computer ist in gutem Zustand.
+94ee035e	Einige Dinge würden diesem Computer helfen.
+5182ba4b	Dieser Computer benötigt Aufmerksamkeit.
+bb725971	fühlt sich wie {n} an
+4409f606	Wetterdaten von Open-Meteo.com
+9ec2cf82	In {place} sind es {n} Grad, {sky}.
+fd0fbc18	Heute fällig
+5779b569	Heute sind keine Aufgaben fällig.
+e240f62b	Überfällig
+cf7c064d	In Ihrem Kalender
+4841b654	Erinnerungen
+2a5da106	Vorlesen
+63e56357	{a} offene Aufgaben, {b} gestern erledigt.
+05df7b46	Das Wetter ist im lokalen Modus deaktiviert.
+718560a5	Fügen Sie Ihre Stadt in den Einstellungen hinzu, um das Wetter hier anzuzeigen.
+e3ad061f	Fokus-Sitzung beendet. Zeit für eine Pause.
+3bed1d2b	Fokus-Sitzung
+7ed2622a	Fokus-Sitzung, {n} übrig
+71057472	Sitzung beenden
+e4a965ba	Bleiben Sie bei einer Sache.
+cc5e1935	Dauer
+0a374e03	{n} Min
+36d9968e	Minuten
+153f8a8d	Woran möchten Sie arbeiten?
+00f80204	Benachrichtigungen warten bis zum Ende. Erinnerungen kommen trotzdem an.
+2f2dd703	Ihre Einblicke
+8fd4b30a	Noch nichts anzuzeigen
+d979e1be	Ihre Nutzung von NEXUS erscheint hier nach den ersten Nachrichten.
+0334df12	Nachrichten in 12 Wochen
+423d554e	Tage in Folge
+c7cf1ac5	Geschriebene Wörter
+2f4acb90	Abgeschlossene Aufgaben
+fc58e38e	Im Fokus
+a299e1c8	Gespeicherte Nachrichten
+a9e42092	Die letzten 12 Wochen
+286d8b9d	{n} Nachrichten in den letzten 12 Wochen
+70a27853	Uhrzeit
+58bb93b7	Am aktivsten gegen {h}:00
+01cd0fab	Modelle
+e65fb504	Aktionen
+47bb036d	An dieser Computer gezählt, wenn Sie diese Ansicht öffnen. Es wird nichts gesendet.
+46db8732	Verknüpfungen ändern
+880c1535	Verknüpfung finden
+2b1d9b64	Maus
+62399752	Zoomen
+1c324cfc	Rad
+0d154e48	LIVE-AKTIVITÄTS-FEED
+ccb0bed0	AKTIVITÄTEN
+45424caf	LIVE
+881c63cf	Live
+35cb555f	SCHNELLAKTIONEN
+0d9de45c	Prozessor, Speicher, Grafik, Speicher und Windows-Version.
+908595bd	Anleitung, Tour, Verknüpfungen und Antworten auf häufige Fragen.
+0c041e6c	Noch nichts protokolliert.
+45570065	Dunkel
+fc321421	Mitternacht
+8ad2f8cf	Hell
+94a0f307	Wie Windows
+e9dd1fed	Blau
+2429cabf	Türkis
+a953c75c	Grün
+f03bdf12	Violett
+8bb8038d	Rosa
+15903060	Bernstein
+4eaf7c92	Thema
+ac7ce48d	Akzentfarbe
+7fa7d2d5	Eigene Farbe
+7ef0ee25	Eigene Akzentfarbe
+47889d0f	Willkommen bei NEXUS
+780ede26	Ihr Assistent und Kommandozentrale für diesen Computer. Lassen Sie uns ihn in einer Minute einrichten.
+9a73db9b	Sprache
+a9692818	Wie soll NEXUS denken?
+a4c06b27	NEXUS benötigt ein KI-Modell, um antworten zu können. Wählen Sie eine der beiden Optionen, und NEXUS erledigt den Rest.
+20c07483	Immer nur einen Tastendruck entfernt
+ca8617c0	Diese Tastenkombinationen funktionieren in jeder Anwendung.
+f8b0b94a	Ein kleines Fenster für eine Frage, egal was Sie gerade tun.
+512900d7	Sprechen und zuhören, ohne tippen zu müssen. Funktioniert innerhalb von NEXUS.
+aec59911	Auch wenn NEXUS geschlossen ist
+a78ed94a	Ein winziger Helfer ohne Fenster startet mit Windows und wartet auf die ersten beiden Tastenkombinationen. Er benötigt nur wenige Megabyte und ist nie online.
+2d1d4ed0	Machen Sie es zu Ihrem
+7f7080de	Alles ändert sich auf einmal, also probieren Sie es einfach aus.
+2c041143	Schriftgröße
+069aeeb1	Schriften, Farbsehvermögen, Kontrast und mehr finden Sie in Einstellungen, Barrierefreiheit.
+0f052b9d	Bereit, {name}
+0bca3294	Bereit
+fe925b4a	Eine kurze Einführung zeigt Ihnen, wo alles ist. Sie können sie jederzeit in der Hilfe erneut starten.
+0c42b5af	KI jetzt einrichten
+48dc7a50	NEXUS nutzen
+c197c7e2	Überspringen
+19616170	Tour beenden
+8dd31791	Fertig
+83c2c3bb	Neu in NEXUS {v}
+ab43d664	Fortfahren
+7ab7cde4	{n} Sprachen
+1f17b169	Sprache finden
+29814279	Noch nicht übersetzt. Wählen Sie eines, und Ihr KI-Modell kann es übersetzen.
+2d107cdd	Keine Sprache gefunden.
+6a95eda7	Die Zahl gibt an, wie viel übersetzt wurde. Der Rest ist auf Englisch, bis Ihr KI-Modell es fertigstellt, siehe Einstellungen, Allgemein.
+13e38798	{n} Texte wurden übersetzt.
+192b48da	Mit Ihrem KI-Modell übersetzen?
+67f5f7ea	{model} übersetzt die Oberfläche in {name}. Es werden nur die Texte der Schaltflächen gesendet, nichts von Ihnen. Es dauert einige Minuten und bis zu {n} Anfragen.
+78e3e875	Übersetzen
+f3cf0edd	Diese Übersetzung wurde sorgfältig von Menschen erstellt.
+6418c1ef	Diese Übersetzung wurde von einer Maschine erstellt und kann Fehler enthalten. {n}% wurde übersetzt.
+4156cadd	Sie haben {n} Texte.
+45534c10	Mit meinem KI-Modell verbessern
+1b638e95	Texte korrigieren
+2d1922de	{n} Texte wurden gelesen.
+5c395d08	Datei lesen
+ae0ab8fe	Gespeichert.
+f521bb80	Alle Korrekturen rückgängig machen?
+f3e71992	Ihre eigenen Texte für diese Sprache werden gelöscht.
+0650c681	Rückgängig machen
+963b3786	Alles rückgängig machen
+2e94d725	Finden Sie einen Text, den Sie gesehen haben, und schreiben Sie ihn besser. Ihre Worte gehen vor den von NEXUS. Senden Sie die Datei dem GitHub-Projekt, wenn sie für alle sein sollen.
+60b1c400	Text finden
+f9316cf4	Code
+8dc21305	Kopiert
+d2477e6f	S. {n}
+b0620e11	Diese Datei ist nicht dieser Konversation angehängt.
+d3cbf8bb	Diese Seite anzeigen
+b35135fa	Bild
+26f38071	Fertig
+bfbdbd26	Nicht erledigt
+8e8d7511	NEXUS protokolliert, was gesagt wird
+2a407f56	Protokollierung des Meetings...
+dd8654c5	Aus den Meeting-Notizen
+d82ed17b	{n} Aufgaben hinzugefügt.
+5c0043b8	Protokollierung starten
+5c6ea712	Diese Notizen löschen?
+1f533bc3	Was bisher notiert wurde, wird gelöscht.
+02e429c3	Verwerfen
+a0d29314	Im Hintergrund weiterarbeiten
+b9a8e44c	Stoppen und zusammenfassen
+7f92cffe	{n} Aufgaben hinzufügen
+57687af3	In meinen Notizen öffnen
+35c6ef1b	Meeting-Protokoll
+d6c8e5c1	NEXUS hört Ihr Mikrofon und den Ton dieses Computers ab, zum Beispiel einen Anruf in Teams, Zoom oder im Browser. Es protokolliert, wer was gesagt hat, und fasst am Ende Entscheidungen und Aufgaben zusammen.
+b834558b	Die Aufnahme selbst wird nie gespeichert, nur die Worte.
+e949fa59	Niemand nimmt an Ihrem Anruf teil und die anderen sehen nichts.
+5c241ff6	Sagen Sie den anderen, dass Sie mit einer Maschine Protokoll führen. In vielen Ländern müssen Sie das.
+14271e58	Die Wörter werden auf diesem Computer erkannt.
+394f0f98	Die Wörter werden von der in den Einstellungen, Sprache, gewählten Engine erkannt.
+0583096b	Transkript
+b5bdd13c	Sie
+69bad712	Andere
+6c2388bd	Die ersten Wörter erscheinen nach etwa einer halben Minute.
+d1d746ab	Bilder
+ef46255c	Werkzeuge
+c258fb47	Schlussfolgerung
+395c1d30	{n} Kontext
+ddc97324	Modell ändern
+f605b909	Zeigt alle Modelle Ihrer Anbieter und dieses Computers an.
+68704aed	MODELL WÄHLEN
+13a00924	Ein Modell finden
+ca8edaf5	auf diesem Computer
+8f73308a	Online
+d9867a4a	ONLINE
+2db52a46	Kein Anbieter ist noch bereit.
+702992c4	Modelle verwalten
+530aa88c	Wenn Platz ist
+ad4bbd04	Immer
+b2ff2b29	Nie
+77fde519	Sie können es auch mit der kurzen Linie oben ziehen und seine Breite an der Kante ändern.
+1c5c36fb	Frei
+a5f1c79c	Karten neben dem Gespräch
+ecd3f19a	Karten neben der Aktivität
+2b5e063b	Nehmen Sie eine beliebige Karte über ihren Titel. Wenn Sie sie irgendwo ablegen, bleibt sie dort und Sie können ihre Größe ändern. In der Mitte einer anderen Karte tauschen sie die Plätze, an einer Kante bewegt sie sich hinein.
+b8774cd0	Alles an seinen Platz zurücklegen
+193f4337	Karten wählen
+984019e6	Bildschirme
+eda043e5	Die anderen Karten nehmen den Platz einer versteckten Karte ein. Sie können eine Karte auch mit den drei Punkten in ihrer Ecke ausblenden.
+84fc954b	Anordnung
+09ea4ff9	Verbindung
+cc7373e9	Einrichten
+af34335c	Internet
+72e4a209	Dieser Computer hat eine Netzwerkverbindung.
+70920613	Lokale Modelle und alles auf diesem Computer funktionieren weiterhin.
+0b610402	KI-Modell
+93eb4cb3	Das Wort oben rechts fasst beides zusammen. Es zeigt „Online“ an, wenn Internet und KI-Modell funktionieren.
+6403136a	{name} hat {n}% der Anfragen der letzten Woche beantwortet.
+e094f737	Letzter Kontakt: {when}.
+ca01ad2a	Bietet seine Aktionen über {host} an.
+d34ead21	Startet ein Programm auf diesem Computer:
+14416cba	{name} hinzufügen?
+13b8daf1	Dieses Plugin startet ein Programm auf diesem Computer. Es wird aus dem Internet geladen und kann alles tun, was Sie tun können.
+fc1467ee	Ihre Plugins
+29ac3006	Plugins geben NEXUS weitere Aktionen und Befehle. Fragen Sie einfach, was Sie brauchen: NEXUS wählt das Richtige selbst aus.
+d6d19f40	Noch keine Plugins
+0127af9e	Fügen Sie einige aus der untenstehenden Liste hinzu. Jedes davon kann wieder entfernt werden.
+bf9e4949	Der lokale Modus ist aktiviert, daher ruhen Plugins, die das Internet nutzen.
+5d2a8a05	Mehr hinzufügen
+a9dbb3b1	Im Verzeichnis suchen
+07479d10	Tausende von Plugins, die andere für KI-Programme erstellt haben.
+7589a310	Datei oder Adresse
+51f754b4	Eine Plugin-Datei, die Adresse eines Servers oder die Einstellungen eines anderen KI-Programms.
+4e2147ee	Selbst erstellen
+a513bfd6	Verbinden Sie jeden Webdienst mit einem kleinen Formular.
+335bbe86	Bereit zur Nutzung
+cb3f23dc	Ein Plugin finden
+3ff50c63	Art
+126913a7	Alle Arten
+65798ad2	benötigt Ihren Schlüssel
+239b6c0c	Kein Plugin gefunden. Versuchen Sie das Verzeichnis darüber.
+68935b7c	Sie haben sie alle hinzugefügt.
+3013116a	Website
+9258e3b8	Ihre Wörter für diese Aktionen werden an: {hosts} gesendet.
+cf53f195	Das Plugin funktioniert.
+293cb23b	IHRE
+290bc5a1	VON IHNEN HINZUGEFÜGT
+df1ae590	Noch benötigt: {what}
+846ecd26	Ohne Nachfrage handeln
+a128b402	Andernfalls fragt NEXUS, bevor ein Plugin etwas sendet oder ändert, und vor jeder Aktion eines von Ihnen hinzugefügten Plugins.
+05dc6981	Erneut verbinden
+d788c7ac	Plugin gespeichert. Sie können die Datei an andere weitergeben, Ihre Schlüssel sind nicht darin enthalten.
+a197a3d8	Weniger
+820786aa	Einstellungen für {name}
+57734021	Verwenden Sie {name}
+2d66688e	Seine Schlüssel und Einstellungen werden ebenfalls gelöscht.
+f7f62b49	Später
+2e6ade76	kann leer bleiben
+89cee5f4	Gespeichert, endend mit {k}
+f78d2c87	Schlüssel werden nur im Windows Credential Manager auf diesem Computer gespeichert.
+b428d9b3	{name} wurde hinzugefügt.
+e2e43eb3	Dieses Plugin startet ein Programm auf diesem Computer. Es kann alles tun, was Sie tun können, fügen Sie es also nur hinzu, wenn Sie dem Ersteller vertrauen.
+82de6cd1	Programm auf diesem Computer
+6f9a1161	NEXUS versteht seine eigenen Plugin-Dateien, MCP-Server und die Einstellungen von Claude Desktop, VS Code und anderen KI-Programmen.
+e714d59a	Fügen Sie eine Adresse oder den Text einer Datei ein
+69960bb6	Ansehen
+7ccb86d6	Datei auswählen
+44fc4b67	Das freigegebene Verzeichnis von MCP, in dem jeder veröffentlichen kann. NEXUS hat diese Plugins nicht überprüft, daher fragt es immer, bevor es sie verwendet.
+0bc4ca1e	Zum Beispiel Kalender, Karten, Datenbank
+3fa341cf	Nichts gefunden
+3e4f6780	Versuchen Sie ein englisches Wort.
+adc589d7	Ausprobieren
+ee1cc402	Zum Beispiel Busfahrpläne
+03b5cc4a	Was macht es und wann sollte NEXUS es verwenden?
+e1031034	Zum Beispiel: Nächste Busse an einer Haltestelle. Verwenden Sie es für Fragen zu Bussen.
+0bb6d984	Adresse des Dienstes
+05b27778	Was ist „{name}“?
+f7106c4d	Beispiel zum Ausprobieren
+2c4dbfa9	Sendet oder ändert etwas
+c3eea61f	NEXUS fragt Sie vor jeder Nutzung.
+95708061	Was gesendet wird
+20d85316	Name des Schlüsselfelds, falls vorhanden
+cd1ac90c	Schlüssel
+b3aa23a3	Vorherige Seite
+e83d9196	Seite
+91f21316	Geben Sie eine Seitenzahl ein
+6f88c1e3	Nächste Seite
+84504ede	Fragen Sie alles zu dieser Datei. Die Antwort erscheint hier, mit Markierungen, die zur Seite führen.
+ff73f6e6	Der markierte Teil
+8c120710	Was möchten Sie darüber wissen?
+62625b69	Fragen Sie zu dieser Datei...
+c34dc255	Gespeichert in Ihren Notizen.
+fa553fd0	weniger als eine Minute
+6635cbeb	ungefähr eine Minute
+227cf047	ungefähr {n} Minuten
+6ccb18be	Daten
+3e8b91ee	Beträge
+b6686383	Adressen
+9202088e	Links
+37234bd1	Telefonnummern
+7decab7f	Seiten
+871f67c3	Inhaltsverzeichnis
+793b5d6d	Vorschau von {name}
+a509e61b	{n} Seiten
+856c5927	In dieser Datei suchen
+cb88a42b	Vorherige Stelle
+2f356e6b	Nächste Stelle
+254b864e	Vorherige Datei
+e3a48d8e	Nächste Datei
+0aadc361	Kleineres Fenster
+d7e1fb19	Fenster füllen
+950196fc	Werkzeuge
+b4a10f75	Übersicht ausblenden
+ad76b35a	Übersicht anzeigen
+8570fe3a	Herunterskalieren
+bb2c0f17	Normalgröße
+a3583899	Hineinzoomen
+1f337aa5	Gesamte Seite oder volle Breite
+13f2879a	Drehen
+5c43cbaa	Fortgesetzt auf Seite {n}.
+97efdde1	Vom Anfang
+dfe703f9	Nach einem Teil fragen
+c80d2053	Zeichnen Sie einen Rahmen um ein Diagramm, eine Formel oder etwas anderes und fragen Sie NEXUS danach.
+61cbd5dd	Beginnt auf der geöffneten Seite. Die gesprochene Zeile ist markiert.
+35ba2d88	Nur Wörter
+1f0f9d08	Zeigt nur den Text der Datei, wie das KI-Modell ihn liest.
+5d15ddfa	In eigenem Programm öffnen
+22d11cb5	Nach dieser Datei fragen
+7cfd61b2	Fragen
+2b760ced	Auf einen Blick
+6a494fba	Übersicht
+ee203226	Folie {n}
+e0f82a3c	Nichts gefunden.
+419eed08	Geben Sie ein, wonach Sie suchen.
+3cb5f181	Zeichnen Sie einen Rahmen um das, worüber Sie mehr wissen möchten.
+0274af2a	Wörter
+a7c3f998	Lesezeit
+a77b7d32	In dieser Datei sind keine Wörter enthalten. Sie können trotzdem fragen, was sie anzeigt.
+61c56a94	Die Datei befindet sich nicht mehr an diesem Ort. NEXUS zeigt, was er daraus gelesen hat.
+094d0c01	Standort anzeigen
+da85fa8c	Häufig erwähnt
+4dd870fb	Ausgewählter Text
+56ae3bfc	Fragen Sie...
+743dd6ef	Zu meinen Notizen
+de3bfdb0	Dieses Bild konnte nicht angezeigt werden.
+1fdaa851	Diese Seite konnte nicht gezeichnet werden.
+f97ba4f6	Seite {n}
+12172b60	Bild im Dokument
+0ff01b6a	Notizen
+021ceae1	Blätter
+ce11bcc5	Die ersten {n} von {m} Zeilen
+3cba657c	{n} Zeilen
+3fd8d248	Summe
+48078dc8	Durchschnitt
+5d7dbfdb	Niedrigste
+9487b22f	Höchste
+5a76e068	{n} verschiedene Werte
+0806d7b1	Klicken Sie auf eine Spalte, um sie zu sortieren und die Summe anzuzeigen.
+eba70066	Die ersten {n} von {m} Dateien. Suchen Sie, um andere zu sehen.
+3677e7d2	{n} Dateien. Wählen Sie eine aus, um sie anzusehen.
+d7b18b4b	Windows spielt diesen Typ nur in einem anderen Programm ab. Die Wörter stammen daraus.
+0a6b8020	Geschwindigkeit
+3866cfe2	Noch ca. {m} Min. übrig
+f3da949d	{name} ist verbunden und antwortet.
+a6f54640	Es gibt keinen Schlüssel unter den kopierten Elementen. Kopieren Sie ihn zuerst auf die Seite.
+32bbbab4	Kostenlos, über das Internet
+65a22c65	Google Gemini. Dauert etwa eine Minute.
+fb79614a	Der lokale Modus ist aktiviert, daher werden keine Online-Modelle verwendet.
+018cf2f8	Lokalen Modus deaktivieren
+770d4f3e	Öffnen Sie die Google-Seite und melden Sie sich an.
+7116ab11	Seite öffnen
+4e1ed06a	Klicken Sie dort auf „API-Schlüssel erstellen“ und kopieren Sie den Schlüssel.
+35bf79f1	Kehren Sie zurück und drücken Sie Einfügen.
+b34a0288	Einfügen
+a9af06da	Oder geben Sie den Schlüssel hier ein
+e9efc6ec	API-Schlüssel
+db89a899	Verbinden
+0720e154	Schlüssel von OpenAI, Claude, Groq, OpenRouter und anderen funktionieren hier ebenfalls. Was Sie schreiben, wird an den Dienst gesendet, und Google kann es mit einem kostenlosen Schlüssel zur Verbesserung seiner Produkte verwenden.
+ab3de9f4	Privat, auf diesem Computer
+58d30561	Funktioniert ohne Internet. NEXUS installiert alles selbst.
+8a9b2ab6	Sie können NEXUS weiter nutzen. Wenn es geschlossen ist, wird der Download beim nächsten Start fortgesetzt.
+8285e8fa	Modell
+74fda2ac	Empfohlen
+6f6e8bf2	Dieser Computer hat zu wenig Speicher oder freien Platz für dieses Modell.
+e055844b	Für mich installieren ({s})
+cf96dbf3	Ein kostenloses Alibaba-Modell (Apache 2.0 Lizenz) und die Engine llama.cpp, beide mit Prüfsumme verifiziert. Nichts, was Sie schreiben, verlässt diesen Computer.
+ef67bdec	Nicht verbunden. Modelle auf diesem Computer funktionieren weiterhin.
+83a3b800	Spracherkennung
+f1e5ae0f	Installiert und bereit.
+2c9fac75	Benötigt, um zu sprechen statt zu tippen. Ein Online-Modell bringt sein eigenes mit.
+013d6ddd	Herunterladen ({s})
+c7f41969	Mikrofon
+0abaed3f	Gefunden
+c131dc4a	Es wurde kein Mikrofon gefunden. Tippen funktioniert ebenfalls.
+d75aad01	Freier Speicherplatz
+e2e5e671	Nur {s} sind auf der Festplatte frei.
+f8a66fd7	NEXUS ist bereit
+bb8c6c4a	{model} Antworten, {where}.
+e7e63923	über {name}
+fc9fd0f9	Meine Frage senden
+6df29b97	Auch geprüft
+9632c2ee	Bereiten wir NEXUS vor
+0837a3d6	Einrichtung
+1a1d17e8	Nicht beim Start anzeigen
+0c06d73e	Alle Modelle
+ea76624f	NEXUS hat {m} gefunden und verwendet es.
+d846cabe	AI-Modell installieren: {p}
+6a4b49dc	NEXUS kann noch nicht antworten, da es kein AI-Modell hat.
+98bfff6f	Vorbereitung
+98ea969b	Integrität überprüfen
+f8f61215	Testfrage stellen
+c9b37cc8	Installieren
+dcee83c0	Minimieren
+0ff87f71	Wiederherstellen
+74642b7a	Maximieren
+6e230e94	Aktualisieren
+a7c14202	Findet Konversationen, Aufgaben, Notizen, Ereignisse, Dokumente und jeden Befehl von NEXUS.
+19e3186d	Suchen...
+2b54531c	Gespräche, Aufgaben, Notizen, Aktivitäten und Befehle suchen
+d84134ed	Benachrichtigungen, {n} benötigen Aufmerksamkeit
+381d190f	Benachrichtigungen
+6838e4de	Öffnet die Aktivität. Die Zahl zählt Warnungen und Fehler, die Sie noch nicht gesehen haben.
+4b058728	Einstellungen
+b01ecacf	Modelle, Stimme, Erscheinungsbild, Barrierefreiheit, Datenschutz, Abkürzungen und Updates.
+d5430519	Profil: {name}
+cd17328e	Profil
+e53ee0f4	Ihr Name und Bild, wie sie in Gesprächen angezeigt werden.
+5b0d158c	Alles auf einen Blick. Sie wählen aus, welche Karten hier erscheinen.
+413fe054	Ihre Gespräche mit NEXUS, getippt oder gesprochen.
+b082350f	Wie dieser Computer läuft, live und über die Zeit.
+c68d509e	Alles, was NEXUS getan hat, mit Zeit und Details.
+d08919c3	Navigation
+f7e7b262	Ziehen, um die Seitenleiste zu verschieben
+51707928	Hauptbereich
+558413c8	Alle Gespräche
+0e48355b	Suchen, umbenennen, anheften, in Ordner sortieren, exportieren oder löschen.
+eaa2bc0f	UNTERHALTUNGEN
+9b41685b	Name und Anweisungen für „{name}“
+2f38cfdb	Was NEXUS in allen Gesprächen dieses Ordners wissen sollte.
+0ec36021	Neues Gespräch in „{name}“
+c88fc7cf	Ihre Gespräche werden hier angezeigt.
+3972b995	Über NEXUS
+a1d697ed	Version, Lizenz, Datenschutz und Updates.
+b3cc430f	Status des KI-Modells
+660ec0f4	Bereit
+ef402832	Breite Seitenleiste
+27058882	Schmale Seitenleiste
+4220c9fe	Verkleinert die Liste der Bildschirme und Gespräche links zu Symbolen oder öffnet sie wieder.
+49815179	Startet
+a3f8077f	Arbeitsbereich wird geladen
+6ef27cbf	Verbindet sich mit Ihrer KI
+eb9ed0ff	Willkommen zurück, {name}
+11827bdc	NEXUS startet
+cf936b69	Einen Moment bitte…
+468242dd	Denkt nach
+3c88b4f7	Spricht
+740baeaf	Notiert, was Sie gesagt haben…
+a8883ef0	Unterbrechen
+24c5991f	Jetzt senden
+856a85a2	Ich höre Ihnen zu. Eine kurze Pause sendet es.
+8765c458	Sprechen Sie jetzt. Eine kurze Pause sendet es.
+d7611801	Einen Moment bitte.
+dab7d119	Drücken Sie den Kreis zum Unterbrechen.
+4a5190f5	Gespräch beenden
+72ea4baf	Ihre Worte befinden sich in der Zwischenablage.
+650e72a3	Diktieren
+cf348563	Bisherige Texte
+9f29d8d6	Sprechen Sie. Jede Pause schreibt einen Satz an der Cursorposition.
+b85da36b	Wird geschrieben…
+aa5b1da8	Ohne „um“, mit Zeichensetzung
+4eafbcaf	Der Text ist in der Zwischenablage.
+1f2a18ec	Es ist nichts markiert. Sagen Sie, was NEXUS schreiben soll, und es erscheint an Ihrem Cursor.
+e43cd098	Wird bearbeitet…
+e4d54f63	Ersetzen
+0f317948	Einfügen
+58fb56ef	Noch einmal
+be773fd6	Oder sagen Sie, was geändert werden soll…
+4c9ee9ba	Zum Beispiel: eine höfliche E-Mail, in der Sie Urlaub beantragen
+c42bdd60	Was NEXUS tun soll
+41d0c56b	Los
+8e2f9a9d	Fenster anzeigen
+c8e05453	Ziehen Sie es überall hin. Klicken Sie, um es erneut zu öffnen.
+a9e8c7c5	Ziehen zum Bewegen
+50fab492	Schreibhilfe
+4b7aa7f2	Auf einen Button verkleinern
+26df2e16	NEXUS bleibt als kleiner runder Button auf dem Bildschirm und beginnt zuzuhören und zu sprechen.
+5e521e0a	Alle Schritte zulassen
+22cc43ca	Drücken Sie den Kreis und sprechen Sie oder tippen Sie unten.
+5858a554	Oder tippen Sie hier...
+975d46f3	Zurück in die Reihe stellen
+1dab72ed	Nach links bewegen
+7537c526	Nach rechts bewegen
+924a317a	Frei platzieren
+d5aae6cc	Spalte zur anderen Seite
+76ba4729	Entfalten
+85eeaaff	Zum Titel zusammenklappen
+64cb88d2	Größer
+3dfa3cdb	Kleiner
+7c6c4fef	Diese Karte ausblenden
+cfc8f3c3	Karten auswählen…
+f9a6312b	Optionen für die Karte „{name}“
+bd5eedc9	„{name}“ ist ausgeblendet.
+71fd4acf	Rückgängig
+c63563cd	Privates Gespräch. Es wird gelöscht, wenn NEXUS geschlossen wird.
+5ed1ad94	Sie sind nun im Zweig.
+0c5667c2	Gespräch umbenennen
+b0b13f81	Anheften entfernen
+d4479a34	Anheften
+0fd3d5fb	In Ordner verschieben
+7a8f26cf	Ordnername (leer für keinen)
+7f2c2a34	Verschieben
+69a45d3e	Als Markdown exportieren
+d333dd9e	Gespräch löschen?
+c4b2d066	„{title}“ und seine {n} Nachrichten werden dauerhaft gelöscht.
+ac259973	Bitte öffnen Sie zuerst ein Gespräch.
+0f379f4a	Es liegt noch keine Antwort vor.
+bbbba2e1	Symbolgröße
+6e2f0950	Sprechgeschwindigkeit
+145497e5	Aus Ihren gespeicherten Nachrichten entfernt.
+de060bd8	Gespeichert. Finden Sie es im Arbeitsbereich unter Gespeichert.
+a341722a	Die letzte Antwort enthält keine Liste.
+b92313e6	Fassen Sie das in ein paar Sätzen zusammen.
+9b56b3c2	Erklären Sie das in einfachen Worten, mit einem Beispiel.
+d8cff534	Erzählen Sie mir mehr über den wichtigsten Punkt.
+d81fd118	Was würden Sie als Nächstes tun?
+0694716a	Antworten werden vorgelesen.
+39130352	Antworten werden nicht mehr vorgelesen.
+94364923	Die Überprüfung ist abgeschlossen. Das Ergebnis finden Sie in der Aktivität.
+02637fb2	Der Assistent und die Aktivität haben eine rechte Spalte.
+a11fb11c	Live-Lesungen dieses Computers
+7f97e88c	Aufgabe hinzufügen
+f0424499	Notiz speichern
+0d7ebdd2	Erinnern Sie mich, zum Beispiel 10m Dehnen
+42795d36	Fakt für spätere Gespräche speichern
+a22de0a4	Was ist heute wichtig
+8140bab8	Fokus-Sitzung starten
+7371ed97	Sprechen Sie mit {name} ohne zu tippen
+a471add7	Bildschirmfoto anhängen
+5bac5ef4	Gekopierten Text einfügen
+b13222ac	Nicht gespeicherter Verlauf
+66ea4a42	Alle Befehle
+fde2f81f	Im Zwischenablage befindet sich kein Text.
+1c858754	Code erklären
+5549070e	Diesen Code Schritt für Schritt erklären.
+ab3be7dd	Kürzer machen
+a9f3eb02	In Aufgaben umwandeln
+1e33456a	Einfach erklären
+94a3b500	Tiefer gehen
+1dcca98d	Was als Nächstes?
+951d0cd3	{n} Aufgaben hinzufügen?
+ff763dee	Aufgaben hinzufügen
+93ae68c7	Gestern
+4d56d846	Morgen
+8ef401b7	Alles ist wieder an seinem Platz.
+acec7179	Die Größe wurde geändert.
+90c84d42	Die übliche Größe ist wiederhergestellt.
+8f62103e	Das Modell hat die letzte Anfrage beantwortet.
+33558c7e	BEREIT
+d4ca83ad	Das Modell startet mit Ihrer nächsten Nachricht.
+cdda2cd4	BEREIT
+f73d8dd4	{name} ist eingerichtet. Es wird mit Ihrer nächsten Nachricht kontaktiert.
+06b6a1c0	BESCHÄFTIGT
+e131889d	{name} konnte vorhin nicht antworten. Dies ist ein Problem auf seiner Seite und behebt sich normalerweise innerhalb von Minuten. NEXUS prüft dies automatisch erneut.
+e0819448	OFFLINE
+0f49d818	Das Programm, das das lokale Modell ausführt, antwortet nicht.
+1416f5d5	Es gibt keine Internetverbindung, und dieses Modell wird über das Internet erreicht.
+7e4f83d3	BLOCKIERT
+a6f68efb	KEIN MODELL
+2c2801fb	Es wurde noch kein KI-Modell ausgewählt.
+6b9dd82c	{a} kann momentan nicht antworten, daher hilft {b} aus. NEXUS kehrt automatisch zu Ihrer Auswahl zurück.
+bc3b88aa	Online
+c47c37c8	Offline
+ed8f55d4	Keine Internetverbindung. Ihr lokales Modell funktioniert weiterhin.
+705f79e1	Keine Internetverbindung. Online-Modelle können nicht antworten, bis die Verbindung wiederhergestellt ist.
+fc161038	KI ist beschäftigt
+758b31c0	KI ist offline
+f46384d3	Die Internetverbindung funktioniert, aber das lokale Modell antwortet nicht.
+cfbe93bb	KI blockiert
+d0da6f6d	Die Internetverbindung funktioniert. Es wurde noch kein KI-Modell ausgewählt.
+f9dfb89d	Die Internetverbindung funktioniert und das KI-Modell ist bereit.
+7fadd481	Der Mikrofonzugriff ist blockiert. Bitte erlauben Sie ihn in den Windows-Einstellungen unter Datenschutz und Sicherheit, Mikrofon.
+7bcd5d33	Es wurde kein Mikrofon gefunden.
+8eb7dab4	Für die Spracherkennung ist ein Online-Anbieter mit Schlüssel oder ein einmaliger Offline-Download erforderlich. Öffnen Sie Einstellungen, Sprache.
+135e1bcd	Es wurde niemand gesprochen, daher wird das Mikrofon wieder geschlossen.
+82949488	Der Code wird auf dem Bildschirm angezeigt.
+adca3024	Es gibt eine Stimme für {language}. Sie können sie in Einstellungen, Sprache herunterladen.
+af2686d1	Derzeit kann keine Online-Stimme erreicht werden. Eine Windows-Stimme spricht, bis eine verfügbar ist.
+72a2347a	Die Stimme von {a} hat das Limit Ihres Schlüssels für heute erreicht. Stattdessen spricht die Stimme von {b}.
+aa4654a4	Der Ton konnte nicht abgespielt werden.
+381f6ed9	Windows hat keine Sprachstimme installiert.
+b03407a9	Auf diesem Computer spricht keine Stimme {language}. Mit NEXUS und einer Internetverbindung wird es vorgelesen.
+599b0445	In der Benutzeroberfläche ist etwas schiefgelaufen
+1a43a2ac	Neu laden
+ca2e3400	Systemprüfung erfolgreich abgeschlossen.
+3862087d	Ereignisprotokoll
+5454ca6a	Keine Ereignisse gefunden
+a29bda24	Systemprüfungen, Nachrichten, Aufgaben und Warnungen erscheinen hier, sobald sie auftreten.
+ee76844f	SYSTEMPROTOKOLLE
+99244977	Aktivität exportiert.
+2f9f1aec	AKTIVITÄT
+b31b1024	NEXUS BETRIEBSEREIGNIS-STREAM
+2c8a2b36	Suchen und filtern
+1ec75bec	Suchen Sie Ereignisse nach Wörtern, Kategorie oder Datum.
+e86349d3	Exportieren
+ff3c008d	Als CSV exportieren
+17cb7691	Als JSON exportieren
+c788c586	Rechte Spalte ausblenden
+cd3bcc0d	Rechte Spalte anzeigen
+eb446100	Neue Ereignisse erscheinen hier, sobald sie stattfinden.
+cfa32b9b	Aktivität löschen
+1697861c	Löscht die Ereignisliste nach Ihrer Bestätigung. Konversationen und Aufgaben bleiben erhalten.
+fab7f0f3	Alle Aktivitäten löschen?
+925d1087	Jedes aufgezeichnete Ereignis wird dauerhaft gelöscht. Konversationen und Aufgaben sind davon nicht betroffen.
+ff36a250	Alle Kategorien
+24f5d5d0	Datumsbereich
+77399ff3	Beliebiges Datum
+ba4b8279	7 Tage
+49d99847	Ihr Schlüssel wurde nicht akzeptiert
+a5d24a33	Ihr Schlüssel hat keine Quoten mehr
+e09d3847	Es wird nicht mehr angeboten
+5ba69a11	Es hat zu lange gedauert
+fcde5a01	Die Grenze Ihres Schlüssels ist vorerst erreicht
+4ecd182b	Es ist überlastet
+e6b5db93	Es konnte nicht erreicht werden
+9a5e00f5	Der Gesprächsverlauf ist zu lang
+66ec757d	Der lokalen Modus ist aktiviert
+b17cf7d8	Das Programm ist nicht installiert
+3c564bba	Es hat die Anfrage nicht akzeptiert
+df54f508	In Arbeit
+539ee895	Wartet auf Ihre Genehmigung
+56d6cf67	Abgelehnt
+72101bbb	{a} hat nicht geantwortet: {why}. Sie können dies in Einstellungen, KI-Anbieter deaktivieren.
+bc142250	{b} antwortet für {a}
+fea49af5	Lesen stoppen
+ba7aee6f	Nachricht speichern
+d5d8a4cf	Erneuern
+066ab176	Diese Antwort neu generieren?
+be2f7302	Diese Antwort und alle weiteren Nachrichten werden ersetzt. Verwenden Sie einen Zweig, um sie zu behalten.
+869d262f	Hier verzweigen
+af92a0a4	Als Notiz speichern
+e0ac523c	{name} um {time}
+b1f9eff7	Nachrichtenaktionen
+1795b591	Denkt...
+8e2e13e7	Argumentation
+3ad2e540	NEXUS denkt nach
+75405be0	Sprache vorbereiten...
+ac39ad97	SPRICHT
+0d34ae95	GENERIERT
+76984918	KEINE ANTWORT
+d7e8fab4	FEHLER
+fa51f92e	GESTOPPT
+3306b1a2	GENERIERT
+04c83daf	Alle anzeigen
+d7dd5338	Stoppt die Sprache und zeigt die gesamte Antwort auf einmal an.
+6452aebd	Mehr anzeigen
+d6e9bfad	Weniger anzeigen
+276ba7f7	Möglichkeiten zur Fortsetzung
+e13c8d17	Bearbeiten und erneut senden
+bfeb2eea	Nachricht bearbeiten
+1cdfe80c	Neuere Nachrichten werden ersetzt.
+121c8c1e	Erneut senden
+e9a3961a	Hallo {name}! Ich bin {bot}, Ihr KI-Assistent. Ich helfe Ihnen bei Fragen, Analysen, Planungen, Codierung und mehr.
+c3472c71	Hallo! Ich bin {bot}, Ihr KI-Assistent. Ich helfe Ihnen bei Fragen, Analysen, Planungen, Codierung und mehr.
+45cb6570	Dieses Gespräch beginnt im Ordner „{name}“.
+cd22d4fc	Richten Sie ein KI-Modell ein, um zu beginnen. Befehle wie /help funktionieren bereits.
+81b4a712	Modell einrichten
+df23dd6f	Womit möchten Sie heute arbeiten?
+cbe7b7ea	In diesem Gespräch suchen
+ed054c87	Kein Treffer
+ca660309	Vorheriger Treffer
+2e113a49	Nächster Treffer
+1d3e3ff7	Frühere Nachrichten laden
+fdbcfc86	Zum neuesten Nachrichten scrollen
+f2394270	KEIN MODELL AUSGEWÄHLT
+3922c5c0	LOKALE KI-SCHNITTSTELLE
+79c6bf2a	CLOUD-KI-SCHNITTSTELLE
+edd1876c	STATUS DES KI-KERNS
+48bea6ce	NICHT KONFIGURIERT
+53a49a10	LOKALE LLM-SCHNITTSTELLE
+80771cfa	MODELL
+439d86d4	Das Modell, das Ihre Nachrichten beantwortet. Ändern Sie es mit dem Knopf neben dem Status.
+43c06abc	Einrichten
+90bd9f58	KONTEXTLÄNGE
+d6c4ad71	Wie viel Text das Modell gleichzeitig verarbeiten kann. Ein Token entspricht etwa drei Vierteln eines Wortes. Ältere Nachrichten werden weggelassen, wenn ein Gespräch diese Grenze überschreitet.
+d945d814	NICHT VERÖFFENTLICHT
+fb4932f7	ANTWORTEN
+8f79e623	Die Antworten, die Sie in allen Gesprächen erhalten haben.
+9f2cd159	VERFÜGBARKEIT
+d23e5a32	Wie oft dieser Anbieter in den letzten sieben Tagen geantwortet hat. Auch Ihre eigenen Internetprobleme werden berücksichtigt.
+d810d104	NOCH NICHT GEMESSEN
+bd304b41	GESPRÄCHSSTATISTIKEN
+c7555221	Gesamtgespräche
+ef6d2a10	Gespeicherte Gespräche auf diesem Computer.
+c69dc346	Ausgetauschte Nachrichten
+9cb953d0	Ihre Nachrichten und die Antworten zusammen.
+429eaf67	Durchschnittliche Antwortzeit
+1cf2e12e	Zeit von Senden bis zur vollständigen Antwort. Lokale Modelle auf einem langsamen Computer erhöhen diese. Das Warten auf Ihre Erlaubnis wird nicht mitgezählt.
+e89ce9d2	Erfolgsrate
+91462981	Anteil der Anfragen, die mit einer Antwort endeten.
+5848d53a	{name} KI-ASSISTENT
+6b18eb55	PRIVAT, WIRD BEIM SCHLIESSEN GELÖSCHT
+9aff19c9	Neues privates Gespräch
+cca14405	Ein Gespräch, das nicht gespeichert wird. Es wird gelöscht, wenn NEXUS geschlossen wird.
+76ec545e	Schmale oder breite Seitenleiste
+e686d5b2	NEXUS ist offline und überwacht Ihr System. Lokale Modelle funktionieren weiterhin.
+7295751c	NEXUS überwacht Ihr System. Richten Sie ein KI-Modell ein, um zu beginnen.
+fc7c69ca	NEXUS überwacht Ihr System. Der KI-Anbieter ist momentan überlastet und wird automatisch erneut geprüft.
+13c9974f	NEXUS ist online und überwacht Ihr System. Bereit zu helfen, zu antworten und Dinge zu erledigen.
+8ea4428e	NEXUS überwacht Ihr System. Das KI-Modell startet, wenn Sie etwas fragen.
+3e53ba9a	IHR KI-ZENTRUM
+b8b71563	SYSTEM OFFLINE
+843884ef	SYSTEM ONLINE
+22cf4ca0	ZEITLEISTE
+bb627aef	Zeitraum der Linie
+ed653c72	Nichts geplant.
+dc102cf9	Aufgabe starten
+496159f1	Festplattenaktivität
+813ebaea	SYSTEMMONITOR
+924010f2	System öffnen
+0431087a	Ressourcengeschichte. CPU aktuell {cpu}, Speicher {mem}, Festplatte {disk}, Netzwerk {net}.
+9b6c02ea	SCHNELLBEFEHLE
+02a0823e	LETZTE UNTERHALTUNGEN
+fc94ca24	Noch keine Gespräche
+cb8a64fd	Stellen Sie NEXUS unten eine Frage, um ein Gespräch zu beginnen.
+740f2048	Auslastung
+c33e4eae	ARBEITSSPEICHER
+cf150a46	SPEICHERPLATZ
+eef6e76e	AKKU
+54ddeb72	Am Netzteil angeschlossen
+dd1d5397	Keine Batterie
+292f32e3	Alle Karten sind ausgeblendet
+b6f603d9	Stadt für das Wetter
+7eef5196	Für das tägliche Briefing. Der Name wird an Open-Meteo gesendet, wenn das Wetter angezeigt wird.
+2e4705a5	Zum Beispiel Lissabon
+508a5841	Sprache und Ort
+00c560ff	Über 200 Sprachen, von Afar bis Zulu.
+bb8d1b9f	Zeitformat
+a9cbac3a	Ihr Assistent
+2db11ae8	Name des Assistenten
+6277ad5a	Wird in Konversationen angezeigt. Das gesprochene Aktivierungswort bleibt „Nexus“.
+7fc37623	Antwortstil
+c0cc603d	Ausgewogen
+63dd1ab9	Kurz und direkt
+1d9e429e	Freundlich
+f838ade2	Professionell
+931c451c	Geduldiger Lehrer
+a9952b88	Kreativ
+0a8987c5	Vorschläge zur Fortsetzung machen
+2b11376b	Kleine Schaltflächen unter der letzten Antwort.
+ab8e924a	Starten
+bd01d08f	Erster Bildschirm
+11f6d87b	Übersicht
+da502cc7	Assistent
+8f3184bc	System
+4f5b380d	Startanimation
+bf2098b8	Mit Windows starten
+42ab5b28	Im System-Tray versteckt starten
+edc84236	Wird angewendet, wenn NEXUS mit Windows startet.
+031cea9e	Immer laufen lassen, wenn das Fenster geschlossen ist
+6638e314	NEXUS bleibt in der Taskleiste, damit Erinnerungen funktionieren.
+f6d019f2	Windows-Benachrichtigungen
+ada3127a	Benachrichtigen Sie mich, wenn eine Antwort im Hintergrund fertig ist
+4ef0ddc5	Töne
+07ca54f5	Leise Töne für Nachrichten, Zuhören und Timer.
+478503eb	Anleitung
+e330a337	Verbunden. {n} Modelle verfügbar.
+7d1bdd28	LOKAL
+7ce203fe	STANDARD
+99de775b	Die Verbindungseinstellungen und der gespeicherte API-Schlüssel werden gelöscht. Konversationen bleiben erhalten.
+6c7ad6ab	Blockiert durch den lokalen Modus.
+27e7d69c	Endpunkt
+17e29b94	gespeichert im Windows Credential Manager, endet mit {k}
+967a8349	Geben Sie einen neuen Schlüssel ein, um ihn zu ersetzen
+9dfa5840	Schlüssel einfügen
+e0f3b6b7	Verbindung testen
+8be4effe	Schlüssel entfernen
+0f070a17	Standardmodell
+a37c3866	Auswählen...
+76898de6	Dieser Anbieter veröffentlicht keine Fähigkeiten. Diese werden aus dem Modellnamen geschätzt.
+274f2b7d	Anbieter
+c599a550	Online-Anbieter empfangen Nachrichten, Dateien und Tool-Ergebnisse von Konversationen, die sie nutzen. Lokale Anbieter speichern alles auf diesem Computer.
+dff28088	Wenn ein Modell nicht antworten kann
+34115895	Automatisch auf ein anderes Modell umschalten
+69218e59	Ein Online-Modell wird von bis zu fünf anderen Online-Modellen Ihrer Anbieter gefolgt, keines davon teurer, und dann von den Modellen auf diesem Computer. Ein lokales Modell wird nur von anderen lokalen Modellen gefolgt, sodass ein privates Gespräch niemals online geht. Jede Antwort gibt an, welches Modell sie erstellt hat.
+5afedad7	Generierung
+46808f2f	Denkaufwand
+75fba398	Für Modelle, die nachdenken. Je höher, desto langsamer und gründlicher.
+eca203d3	Modellstandard
+b1dd9521	Niedrig
+09be5f96	Mittel
+be0a061d	Hoch
+47e978a9	Niedriger ist vorhersehbarer. Wird von Modellen, die es nicht akzeptieren, ignoriert, einschließlich der aktuellen Claude-Modelle.
+68afc509	Längste Antwort
+8b88de0b	Persönlichkeit und Anweisungen
+95a14352	Wird jeder Konversation hinzugefügt.
+b2f589a8	Zum Beispiel: Kurz antworten. Code Schritt für Schritt erklären.
+b6e0937b	Leichte Engine von NEXUS
+de4b2e45	Ein Klick installiert alles, was ein privates Modell benötigt. Es ist viel kleiner als andere Programme für lokale KI.
+543a0e8c	EMPFOHLEN
+315033ef	AKTIV
+1caf5a04	Sie können es jederzeit erneut installieren.
+6b93c9d0	Installieren ({s})
+b3041acc	Installieren {m}?
+0d692689	Dies lädt etwa {s} aus der offiziellen Ollama-Bibliothek herunter.
+37d5b10f	Dies lädt das Modell aus der offiziellen Ollama-Bibliothek herunter.
+9b2951ac	NEXUS testet es dann mit einer Frage und macht es zu Ihrem aktiven Modell. Mit der Installation akzeptieren Sie dessen Lizenz.
+81789fcb	Ollama, das Programm, das es ausführt, ist noch nicht hier. NEXUS installiert es zuerst (etwa 2 GB mehr).
+b50cbd40	Installieren
+d300f7e8	{m} ist jetzt das aktive Modell.
+ff796ccb	LEICHT
+469a199d	AUSGEWOGEN
+ca33a2ac	HOCHWERTIG
+10605a1a	Perfekte Passung
+31953d77	Gute Passung
+72b219ab	Wird langsam sein
+4e6387ed	Nicht genügend Speicher
+fa0d176a	Dieser Computer
+84e9f1ae	Arbeitsspeicher
+8b702f7d	{n} MB frei auf der Festplatte
+ab211074	Andere Programme für lokale KI
+0ca9419a	Läuft, {n} Modelle
+8102634d	Installiert, nicht aktiv
+538c8aac	Nicht installiert
+ee3fbfc3	Ollama installieren?
+18e5cb12	NEXUS lädt den offiziellen Installer von Ollama's GitHub Releases (ca. 2 GB) herunter, überprüft seinen veröffentlichten Prüfsummen- und Signaturwert und installiert ihn für Ihr Benutzerkonto.
+8cbb7b03	Starten Sie seinen lokalen Server in LM Studio.
+1f01df71	Erneut suchen
+a42aa979	Installierte Modelle
+53cda880	GELADEN
+3039287f	{m} aktualisieren
+e4b332b9	Dadurch werden {s} frei. Andere Anwendungen, die Ollama verwenden, verlieren ebenfalls das Modell.
+2c21b76b	Noch keine lokalen Modelle
+51e79839	Wählen Sie eines unten. Es funktioniert auch ohne Internetverbindung.
+d63d793b	Modelle benötigen {s} auf der Festplatte.
+3cd449ee	Empfohlen für diesen Computer
+6964bb19	Herunterladen
+1206391b	Benötigter Speicher
+5e828386	Erwartete Geschwindigkeit
+5aea8c26	ca. {n} Tokens/s
+540c172d	Fähigkeiten
+bde64e3e	Text
+58c031d4	Lizenz
+68a76241	Installiert
+7f26d281	Die Geschwindigkeit ist eine Schätzung basierend auf der typischen Speicherbandbreite, keine Messung.
+8bdedc96	Nur Empfehlungen anzeigen
+8e4ffdf2	Alle Vorschläge anzeigen
+5e5fd281	Anderes Modell, z.B. qwen3.5:9b
+e7f0c23f	Name des anderen Modells
+8ad6f041	Modelldateien
+a4868d0a	GGUF-Dateien in diesen Ordnern können zu Ollama hinzugefügt werden. Der Ordner von LM Studio ist automatisch enthalten.
+25cbc9cf	{m} wurde hinzugefügt.
+de73bb88	Ordner hinzufügen
+756aa7cb	Ausführung
+b4b0971e	Ollama automatisch starten
+9e9a559e	Nur wenn ein lokales Modell aktiv ist. NEXUS stoppt es erneut beim Schließen, es sei denn, es lief bereits.
+3baff198	Kontextlänge
+34fd903d	Wie viel von einem Gespräch ein lokales Modell sehen kann. Mehr benötigt mehr Speicher.
+efbf31af	Modell im Speicher behalten
+af943fd0	Sofort entladen
+acec3801	5 Minuten
+80e4b47f	30 Minuten
+dbed26fe	2 Stunden
+c303739d	Bis geschlossen
+6a49a9ec	Grafikbeschleunigung
+dd3fdb18	Automatisch ist für die meisten Computer geeignet.
+616a6784	Automatisch
+0dfb88f7	Nur Prozessor
+0fde0947	Alles auf der Grafikkarte
+1a29ff2a	Farben
+a6478e7c	Größe
+6be1467a	Auch mit Strg und Mausrad, Strg+Plus und Strg+Minus. Strg+0 kehrt zu 100% zurück.
+5a602a59	Nur die Buchstaben. Das Layout lässt Platz dafür.
+8f067d51	Nur die Symbole, überall in NEXUS.
+cb2d14ec	Breite der Nachrichten
+b89ead86	Kompakt
+77501a0a	Breit
+f0582e90	Vollbreite
+e3b6de70	Helligkeit und Bewegung
+fd560de5	Glanzintensität
+47318a8a	Animationen
+a8f2bb22	Globus
+45622416	Ein statischer Globus verbraucht fast keine Energie.
+361987ac	Hohe Qualität
+6dbf9171	Still
+0dc6b4aa	Aus
+d612af87	Grafikkarte für das Zeichnen verwenden
+f628ca7b	Tritt nach einem Neustart in Kraft. Schalten Sie es nur aus, wenn Sie Anzeigefehler sehen.
+4bdd75bd	Schmale Seitenleiste öffnen, wenn darauf gezeigt wird
+100f224d	Es liegt über der Seite, solange der Zeiger darauf ist. Der Pfeil an seinem unteren Ende macht es immer schmal oder breit.
+a7193e70	Erklärungen am Zeiger
+ac082215	Was ein Knopf oder eine Karte tut, wird nach einer Weile angezeigt.
+e47e61ec	Name und Erklärung
+25feaf9f	Nur der Name
+7ea7cae3	Verbergen Sie, was Sie nicht benötigen. Die anderen Karten nehmen den Platz ein. Sie können auch die drei Punkte in der Ecke einer Karte verwenden.
+5fc82bb3	Alle Karten wie vorgesehen anzeigen
+5ee7339b	Leseeinstellungen
+31025b84	Schriftart
+91e722fb	Atkinson Hyperlegible und OpenDyslexic sind für eine bessere Lesbarkeit konzipiert.
+18785ad8	Der schnelle braune Fuchs springt über den faulen Hund. 0123456789 Il1 O0
+8ce30f97	Zeilenabstand in Nachrichten
+a0514ee8	Seheneinstellungen
+dc2a9fd1	Hoher Kontrast
+d08884fc	Stärkere Texte und Rahmen.
+8ad9dc33	Farbwahrnehmung
+276dc1a9	Ändert Farben, die eine Bedeutung tragen, wie z. B. fein, Warnung und Fehler. Ein Icon oder Wort bedeutet immer dasselbe.
+0016ab68	Standard
+7dc4c36b	Rot und grün sind schwer zu unterscheiden
+49708981	Blau und gelb sind schwer zu unterscheiden
+5d8bc8e3	Keine Farben
+54dd77bd	Einfache Oberflächen
+3ccbf5b1	Ohne Verläufe, Muster und Leuchten.
+a2f54b86	Links unterstreichen
+5bc7ddc7	Starker Fokusrahmen
+cf069942	Ein dicker Rahmen um die Steuerung, auf der sich die Tastatur befindet.
+fea805ef	Bewegen und drücken
+aed7ecc7	Bewegung reduzieren
+e040873f	Größere Schaltflächen
+d5e1f3fd	Leichter zu treffen mit zittriger Hand oder Finger.
+3a94a993	Mikrofon-Button
+9fb4a441	Einmal drücken, stoppt nach Pause
+e2057a1e	Hör- und Bildschirmlesegeräte
+58e14769	Antworten für Bildschirmlesegeräte ansagen
+8785ccf3	Fenster für Antworten und Erinnerungen aufleuchten lassen
+2912451c	Ein sanftes Aufleuchten statt eines Tons.
+2f317917	Diese Seite zurücksetzen
+25d74f47	Windows-Barrierefreiheits-Einstellungen
+8811c2c5	Die natürlichen Online-Stimmen benötigen Microsoft Edge und eine Internetverbindung.
+1bb24262	Natürliche Stimmen werden geladen…
+71f00434	Natürliche Stimme
+8f034ebf	Jede Sprache hat ihre eigene Stimme, und NEXUS ändert sich automatisch. „Mehrsprachige“ Stimmen sprechen viele Sprachen mit einem Klang.
+6803cec6	Anhören
+a9e29342	Es wurde keine Stimme gehört. Bitte prüfen Sie, ob dies das richtige Mikrofon ist und ob es nicht stummgeschaltet ist.
+4d35eae3	Mikrofon testen
+6dc366e1	Sagen Sie etwas. Nur eine Stimme zählt, kein Lärm.
+f3439f53	Zeigt, was NEXUS hört und welche Wörter es versteht. Es wird nichts geschrieben oder gesendet.
+1c03065f	Natürliche Stimmen auf diesem Computer
+089a1e9d	Sie sprechen ohne Internet, und der Text bleibt hier.
+a7a0c357	Keine Online-Stimme spricht diese Sprache, daher wird diese verwendet. Die Lizenz erlaubt private, nicht kommerzielle Nutzung.
+3da845b1	Wird verwendet, wenn keine Online-Stimme erreichbar ist.
+eff6082b	Einmaliger Download von {s}, verifiziert durch Prüfsumme.
+c7d4240e	Sie können diese Stimme jederzeit erneut herunterladen.
+3f50f8aa	{name} (online)
+92b8d84e	{name}, nicht verbunden
+2ec7f940	Mit einem kostenlosen Gemini-Schlüssel kann Google Aufnahmen und Texte zur Verbesserung seiner Produkte verwenden.
+9c17ca94	Verbinden Sie Gemini, OpenAI oder einen kompatiblen Dienst, um Online-Stimmen in vielen Sprachen zu nutzen. Gemini hat eine kostenlose Stufe.
+d66582c3	Claude hat keinen Dienst zum Hören oder Sprechen. Es kann trotzdem antworten: ein anderer Anbieter oder dieser Computer übernimmt das Zuhören und Lesen.
+db61155b	Engine
+39e9b73e	Jetzt: {name}.
+7d16e2ca	dieser Computer
+7f5bc43b	Verwendet automatisch Ihren Online-Anbieter, wenn Ihr Modell online ist, und diesen Computer, wenn Ihr Modell lokal ist.
+f3863567	Ihre Stimme wird auf diesem Computer erkannt und die Aufnahme wird sofort gelöscht.
+9ca2ef35	Aufnahmen werden mit Ihrem API-Schlüssel an {name} gesendet.
+1d1df8ac	Auf diesem Computer (Whisper)
+93cb943f	Gesprochene Sprache
+c6b73371	Die Offline-Engine kennt diese Sprache nicht. Wählen Sie dafür eine Online-Engine.
+5c6bf62e	Ein Hinweis für schwierige Aufnahmen. Automatisch ist meistens richtig.
+c1ba092b	Automatisch erkennen
+c965fc46	Namen und Wörter, die NEXUS kennen sollte
+8ce5b5a4	Namen von Personen, Orten und Firmen oder Fachbegriffen. Die Spracherkennung schreibt sie dann korrekt. Trennen Sie diese durch Kommas.
+ea63bb18	Zum Beispiel: Uwimana, Nyabihu, Irembo
+33770061	Erkennungsqualität
+1609ab70	Schnell (32 MB)
+41159b19	Ausgewogen (60 MB)
+aec54bc1	Genau (190 MB)
+62b3b770	Offline-Sprachmotor
+b73b1bf0	Einmaliger Download von {s} aus dem whisper.cpp Projekt, verifiziert durch Prüfsumme.
+380be901	Erlauben Sie einmaligen Zugriff, um Gerätenamen anzuzeigen.
+70dc49e3	Windows Standard
+7551c8f2	Mikrofon erlauben
+9eba82c1	Senden, sobald ich aufhöre zu sprechen
+fc38d3b2	Andernfalls wartet der Text im Nachrichtenfeld, damit Sie ihn korrigieren können.
+e19ef2bb	Zuhören, sobald das Sprechfenster geöffnet wird
+a43a5a9e	Andernfalls öffnet sich das Fenster leise und der runde Knopf aktiviert das Mikrofon.
+33fbe1c9	Diktierte Texte bereinigen
+2d6908d9	Diktieren in andere Programme: Füllwörter und Fehler werden entfernt, Satzzeichen werden hinzugefügt. Die Wörter werden für dies an Ihr KI-Modell gesendet.
+a03834a7	Auf „Nexus“ hören
+ab9a485b	Standardmäßig deaktiviert. Benötigt den Motor auf diesem Computer. Während er aktiv ist, bleibt das Mikrofon offen, wenn das Fenster sichtbar ist, ein Banner zeigt dies an und die Sprache wird nur auf diesem Computer erkannt.
+8e562ff4	Mikrofon offen lassen?
+bf38824d	NEXUS hört kontinuierlich zu, solange das Fenster sichtbar ist, und reagiert auf Phrasen, die mit „Nexus“ beginnen. Audio verlässt diesen Computer nie.
+65a0c5a7	Einschalten
+ed85a7d4	Sprachausgabe
+42ff2852	Mit der Stimme tippen
+bfe248dd	Die Stimme beginnt zuerst und der Text erscheint, während er gesprochen wird. Bei Deaktivierung erscheint der Text auf einmal und die Stimme folgt.
+37d2bc37	Stimme von
+265ef45c	Natürliche Online-Stimmen
+609adfd1	Über 300 Stimmen in über 70 Sprachen, kostenlos und ohne Limit. Der gelesene Text geht an Microsoft.
+1b328b49	Antworten werden an {name} gesendet, um sie zu sprechen.
+6a929997	Die von Ihnen heruntergeladenen Stimmen sprechen. Für andere Sprachen wird eine Windows-Stimme verwendet.
+c5fdb6a6	In Windows installierte Stimmen. Sie funktionieren offline.
+ab7fe202	Kostenlose Schlüssel erlauben etwa 10 gesprochene Texte pro Tag pro Modell. Danach sprechen die natürlichen Online-Stimmen.
+4b1642fc	Windows (offline)
+6dbdf7cf	Es spricht automatisch die Sprache des Textes.
+fd7754d7	Backup-Stimme von Windows
+df9f34c2	Folgt automatisch der Sprache des Textes.
+0923f971	Spricht nur ohne Internet und nur Texte in seiner eigenen Sprache.
+7c24525d	Hallo, ich bin NEXUS. So klinge ich.
+60b853ce	Beispiel anhören
+4ca14ea5	Immer fragen
+546d19d2	Zulassen
+ae175fb4	Zuerst fragen
+24248a89	Aktion finden
+563782a8	{n} Aktionen
+2ed1652c	Die gesamte Gruppe
+b9a8ef98	Gemischt
+11d739d5	Keine Aktion gefunden.
+872614fd	Wo Ihre Daten gespeichert werden
+045c0837	Gespräche, Aufgaben, Notizen und Verlauf bleiben in einer Datenbank auf diesem Computer. NEXUS hat keine Telemetrie und kein Konto. Es verbindet sich nur mit dem Internet für Updates von GitHub, heruntergeladene Dateien, das Wetter, wenn Sie eine Stadt nennen, genehmigte Webseiten und hinzugefügte Online-KI-Anbieter.
+fd36c85c	Nur lokaler Modus
+20a4ae31	Blockiert jeden Online-KI-Anbieter, Online-Sprache, das Wetter und das Lesen von Webseiten.
+b075ef94	Gespräche speichern
+d0fa1eb4	Wenn deaktiviert, werden neue Gespräche gelöscht, sobald NEXUS geschlossen wird.
+25267743	Alte Gespräche und Aktivitäten löschen
+badf87cb	Angeheftete Gespräche werden beibehalten.
+e2a215ff	Nach 7 Tagen
+1576b3e3	Nach 30 Tagen
+4360f3d5	Nach 90 Tagen
+604b3367	Nach einem Jahr
+5d91b930	Detailliertes lokales Protokoll
+17d44ecc	Fügt technische Ereignisse in eine Protokolldatei auf diesem Computer nach einem Neustart hinzu. Enthält niemals Nachrichten oder Schlüssel und wird nirgendwo gesendet.
+f999f591	Aktionen, die der Assistent ausführen kann
+1f3fd471	Desktop-Aktionen zulassen
+d88a19dd	Modelle können nur die hier aufgeführten Aktionen anfordern. Sie können keine Befehle ausführen.
+2f3e9195	Aktionen, die Ihre Dateien lesen, fragen auch zuerst, wenn das aktive Modell online ist, es sei denn, Sie wählen Zulassen.
+f276bc66	Autorisierte Ordner
+d5af2699	Der Assistent kann Dokumente nur in diesen Ordnern finden und lesen.
+3a50d3b8	Index aktualisieren
+a963c300	Meine Dokumente in Antworten verwenden
+668a7527	Fügt passende Auszüge zu Fragen für lokale Modelle hinzu. Online-Modelle müssen über die Suchaktion fragen.
+f21f8605	Gespeicherte Fakten verwenden
+4f8bf5e2	In jeder Konversation enthalten, auch mit Online-Modellen.
+3be22f29	{name} vergessen
+e7143122	Etwas, das NEXUS sich merken sollte
+d5fd049c	Neues Gedächtnis
+0819f3fe	Ihre Daten
+6f95eb47	Sicherung erstellt.
+6ca9123b	Sichern
+35d26c51	Sicherung wiederherstellen?
+ce8ea291	Die aktuellen Daten werden durch das Backup ersetzt. Eine Kopie der aktuellen Daten wird neben der Datenbank aufbewahrt.
+6862b8cb	Backup wiederhergestellt.
+f04bbb8e	Daten exportiert.
+404fa8ca	API-Schlüssel sind niemals Teil eines Backups oder Exports.
+40e02810	Messwerte
+57f57877	Langsamer, wenn das Fenster ausgeblendet ist.
+f386ffc0	1 Sekunde
+2f1f87cc	2 Sekunden
+1c820e4d	5 Sekunden
+a339de11	10 Sekunden
+41d7390f	Verlauf für
+7a572af9	30 Tage
+2d8a9817	90 Tage
+4d0a98a5	1 Jahr
+32a7a3ed	Temperatureinheit
+18996e5e	Benachrichtigungen
+0f921e77	Benachrichtigen Sie mich bei hoher Auslastung
+3250426a	Nach Überschreitung eines Limits bei mehreren Messungen, höchstens alle 15 Minuten.
+dd19dd97	Akku unter
+69df60e9	{keys} wird bereits für „{name}“ verwendet.
+8d1cd927	Überall in Windows
+8162fd5b	Ein kleiner Helfer ohne Fenster startet mit Windows und wartet auf die Tastenkombinationen der ersten Gruppe. Er benötigt nur wenige Megabyte und ist nie online.
+31eaddb7	Tastenkürzel
+4df217bf	Wählen Sie eine Tastenkombination und drücken Sie dann die neuen Tasten. Escape löscht und Backspace entfernt sie.
+a654c070	{name}: {keys}. Ändern
+ada7afdb	Keine
+43b9018e	Tasten drücken...
+5773f7ab	Version {v}
+63be0742	Kostenlose Software unter der MIT-Lizenz.
+c1d51dea	Erstellt mit Tauri, Rust, React und SQLite. Schriftarten: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible und OpenDyslexic (SIL Open Font License). Landdaten: Natural Earth. Wetter: Open-Meteo. Wechselkurse: Exchange Rate API.
+611eac08	EINSTELLUNGEN
+307810fe	SYSTEMKONFIGURATION
+1f55080b	Prozessor und Speicher der letzten Minuten
+c5e5225a	Verlaufsbereich
+af91da8c	5 Min
+0c43fb4a	1 Stunde
+27b1b222	6 Stunden
+42929680	24 Stunden
+ab3b31c9	SYSTEMAKTIVITÄT
+5d18728d	Systemaktivität. CPU {cpu}, Speicher {mem}.
+dcf35875	Nicht verfügbar
+77562bd0	ECHTZEIT-HARDWARE- UND SYSTEMTELEMETRIE
+25d5553a	CPU-AUSLASTUNG
+671654ae	Wie stark der Prozessor ausgelastet ist, seine aktuelle Geschwindigkeit und seine Kernanzahl.
+3a66edf3	{n} Kerne
+3dbd7fb5	SPEICHERNUTZUNG
+775a137e	Genutzter Arbeitsspeicher. Das Schließen von Programmen oder Browser-Tabs setzt ihn frei.
+f7e18aed	SPEICHERNUTZUNG
+02ae0501	Genutzter Speicher aller internen Laufwerke zusammen.
+dc1bf35c	Akkuladung. Die verbleibende Zeit ist eine Schätzung von Windows.
+06bf3609	{t} verbleibend
+924fa7cf	LIVE-SYSTEMSTATISTIKEN
+0f3f0437	CPU-Temperatur
+308481eb	Viele Computer melden ihren Anwendungen nicht die Temperatur. Dann wird „Nicht verfügbar“ angezeigt.
+cecfab27	GPU-Auslastung
+64d891ac	Wie stark der Grafikprozessor ausgelastet ist.
+888978d3	Daten, die dieser Computer pro Sekunde empfängt.
+bdbd2202	Daten, die dieser Computer pro Sekunde sendet.
+2cf11bb1	Zeit seit dem Start von Windows. Bei Schnellstart wird dies nicht durch Herunterfahren zurückgesetzt, nur durch einen Neustart.
+aeba40c4	Festplatte
+b6bcc402	SYSTEMINFORMATIONEN
+8d7865d4	HARDWARE-ÜBERSICHT
+c920690f	Gesundheitsprüfung
+1f67270d	Ladung, Zustand und verbleibende Zeit.
+04479d2d	Adresse, Geschwindigkeit und Verbindung.
+98726176	Alle laufenden Programme mit ihrem Prozessor- und Speicherverbrauch.
+62318bc5	Jede Festplatte mit ihrem belegten Speicherplatz.
+0226e9e2	Temperaturen, die dieser Computer meldet.
+956decfc	SIE
+fcaf67ee	Eine Nachricht kann 10 Dateien enthalten. {n} wurden weggelassen.
+399e986d	Aufgaben
+e23d5661	Arbeitsabläufe
+a1ce26bb	Alle Konversationen und Nachrichten
+81739389	Der Ereignisstrom und Systemprotokolle
+5d57dc6c	Einschließlich abgeschlossener Aufgaben
+61638f38	Notizen und Hinweise
+ad99ce8c	Alles, was im Arbeitsbereich gespeichert ist
+16819a90	Alle Kalender und Ereignisse in NEXUS. Originale bleiben an anderer Stelle erhalten.
+810db216	Erinnerungen
+e566cca0	Fakten, die Sie NEXUS speichern wollten
+2c1c9b21	Leistungsverlauf
+945327be	Diagramme und Verfügbarkeitsprotokolle
+c3fb3b97	Ihre gespeicherten Arbeitsabläufe
+872b8c91	Ordnerberechtigungen
+32c1fbf8	Autorisierte Ordner und deren Index. Ihre Dateien bleiben erhalten.
+e375ac4d	API-Schlüssel
+fe543d1f	Schlüssel von KI-Anbietern und Plugins im Windows-Anmeldeinformationsverwaltung
+29c4a44b	Gespeicherte Prompts
+5a036285	Dokumente
+57c563e8	Gespeicherte Nachrichten
+84e32d8d	System prüfen
+84fa379e	Anwendung öffnen
+b46d8d1c	Anwendungsname
+fd63ae2f	Webseite öffnen
+afeeaa0e	Benachrichtigung anzeigen
+ae0ed984	Nachricht
+c1dc4680	Notiztext
+0bd501c0	Warten
+4a58cb50	KI-Modell fragen
+0f66d0bc	Allgemeine Einstellungen
+847d7bcb	Erweiterungen
+97f872ff	KI einrichten
+5561fd0b	Allgemein
+cf366415	KI-Anbieter
+efcebd62	Lokale Modelle
+31018b9f	Darstellung
+2a273ae4	Karten
+84b3d09f	Barrierefreiheit
+bfb3269c	Datenschutz und Sicherheit
+f0f9fcca	Systemmonitor
+ba51bd57	Tastenkürzel
+58e096de	Über
+56fc6dd7	NEXUS öffnen und sprechen
+c26025c3	Fragen Sie nach dem, was auf dem Bildschirm ist
+b5b7e33f	Fragen Sie nach dem kopierten Text
+f6f67a95	Notiz schreiben
+6b49912e	Tagesbriefing anzeigen
+1656a1fd	Fokus starten
+b3bce04a	Systemmonitor anzeigen
+4f4db3c5	Screenshot speichern
+3c50939b	Computer stummschalten oder wieder aktivieren
+65a889dd	Musik abspielen oder pausieren
+e76273f8	Aktuelles Fenster im Vordergrund halten
+5465ae9b	NEXUS stummschalten
+33c82551	In jedes Programm diktieren
+c8419135	Markierten Text verbessern oder übersetzen
+3e566b14	Zum Nachrichtenfeld gehen
+43caddd2	Antwort stoppen
+49da178f	Nächste Konversation
+7b9fb24f	Vorherige Konversation
+25e35b4a	Anfang der Konversation
+47217d0b	Ende der Konversation
+cd8d7208	Diese Konversation umbenennen
+139aca38	Diese Konversation anheften oder entfernen
+33489075	Diese Konversation in einen Ordner verschieben
+e642f6e8	Diese Konversation exportieren
+14245dc1	Diese Konversation löschen
+fb27c31e	Modell auswählen
+417855e4	Zwei Modelle vergleichen
+bfc5594d	Letzte Antwort
+19c5ce65	Letzte Antwort kopieren
+c5bc5f87	Erneut antworten
+624fea78	Meine letzte Nachricht bearbeiten
+e4d4aba1	Letzte Antwort speichern
+c25cf78c	Letzte Antwort in Notiz umwandeln
+db4a7269	Letzte Antwort in Aufgaben umwandeln
+7974ac7c	Von der letzten Antwort abzweigen
+24a77d97	Kürzere Version anfordern
+5a3b6e42	Einfachere Version anfordern
+87be5867	Mehr Details anfordern
+abf7bb7b	Fragen, was als Nächstes zu tun ist
+f54ca7ea	Letzte Antwort übersetzen
+897a42e1	Letzte Antwort lesen oder stoppen
+3447d386	Schneller sprechen
+fcdf16f4	Langsamer sprechen
+3130164c	Nächster Bildschirm
+4b3d5e0c	Vorheriger Bildschirm
+790a7b52	Einstellungen der KI-Anbieter
+ac9fc4d9	Einstellungen der lokalen Modelle
+d448074c	Spracheinstellungen
+449d1f50	Darstellungseinstellungen
+ae9f643f	Barrierefreiheits-Einstellungen
+30397bc4	Datenschutz- und Berechtigungseinstellungen
+66484de5	Kurzbefehlseinstellungen
+57e2ad87	Dokumente suchen
+f5424f0e	Tagesbriefing
+f4667182	Systemprüfung ausführen
+c1fd9977	Aktivität suchen
+0acf4d25	Größere Schrift
+3c9ae792	Kleinere Schrift
+58e87445	Normale Schrift
+eac83670	Größere Symbole
+661db54d	Kleinere Symbole
+a2fb147c	Rechte Spalte anzeigen/ausblenden
+8c1263ec	Seitenleiste auf die andere Seite verschieben
+040f5d20	Seitenleiste frei lassen
+7a636063	Alle Karten an ihren Platz zurücksetzen
+4edbbee0	Vollbild
+4c3849e8	Hell oder dunkel
+5ff61736	Nächste Akzentfarbe
+34adf28d	Hilfe und Fenster
+0cc81925	Updates prüfen
+eedb922d	NEXUS beenden
+ca646d3d	Fügt eine Aufgabe zu Ihrer Zeitleiste hinzu, optional mit Uhrzeit.
+070a37e9	Kalender öffnen
+2887b6e6	Eine Monatsansicht mit Ihren Aufgaben und Erinnerungen.
+cabd73a1	Sucht nach einer neueren NEXUS-Version und installiert sie.
+45fd2802	Wählen Sie aus, welche gespeicherten Daten gelöscht werden sollen. Es wird nichts gelöscht, bevor Sie bestätigen.
+14cc38df	Workflow ausführen
+ae3fdabb	Mehrere Schritte mit einem Klick, z. B. das Öffnen Ihrer Arbeitsprogramme.
+d224f856	Aufgaben, Erinnerungen, Wetter und den Zustand des Computers auf einer Seite.
+5c8ca8c6	Ein Countdown, der Benachrichtigungen unterdrückt, während Sie arbeiten.
+74649ced	Notiert, was in einem Anruf oder einer Lektion gesagt wird, und fasst es zusammen.
+45bd6108	Wie Sie NEXUS verwenden, nur auf diesem Computer gezählt.
+a65ddba7	Eine Bewertung mit Tipps für Speicher, Arbeitsspeicher und Akku.
+4ef446ac	Alle Ihre Notizen.
+bec38742	Alle Ihre Erinnerungen, einmalig oder wiederkehrend.
+00ff0a02	Privater Chat
+5048747d	Ein Gespräch, das gelöscht wird, wenn NEXUS geschlossen wird.
+c5d04190	Stellt zwei Modellen dieselbe Frage und zeigt die Antworten nebeneinander an.
+02f6f529	Durchsucht den Text von Dateien in den von Ihnen erlaubten Ordnern.
+3a1f9136	Alle Tastenkombinationen auf einer Seite.
+791615f3	Zeigt oder blendet die Karten jedes Bildschirms ein.
+0f98b6e9	Notiere einen Gedanken in einer Zeile.
+118cf5ef	Ausführende Programme mit ihrem Prozessor- und Speicherverbrauch.
+b7bd08ab	Windows-Einstellungen
+d6f966e0	Öffnet die Windows-Einstellungen.
+c6e978e5	Antworten werden während der Sprachausgabe geschrieben.
+8ac3cc5b	Antworten werden auf einmal geschrieben, die Stimme folgt.
+842564b8	Auf „Nexus“ lauschen.
+e36084f2	Auf „Nexus“ nicht lauschen.
+943157aa	Hoher Kontrast ist aktiviert.
+5430565c	Hoher Kontrast ist deaktiviert.
+3f94851b	Willkommen und Weltkugel
+263b28f3	Die Begrüßung, die Weltkugel und ob NEXUS bereit ist.
+82025830	Aktivitäten
+4dbc1681	Die neuesten Dinge, die NEXUS und Sie getan haben. Klicken Sie auf eine Zeile für Details.
+16b8639d	Aktuelle Auslastung des Prozessors. Die Linie unten zeigt die letzte Minute. Kurze Spitzen sind normal.
+231ee12a	Auslastung des Arbeitsspeichers. Über 85 % kann der Computer langsam werden.
+60230054	Auslastung der Laufwerke. Windows benötigt etwa 10 % freien Speicherplatz für eine gute Funktion.
+dc33ec2f	Akkuladung und ob der Computer angeschlossen ist.
+98f1f460	Zeitleiste
+2cf07fc4	Ihre Aufgaben mit Zeit und Status. Klicken Sie eine an, um die Aufgabenliste zu öffnen.
+c311652a	Systemmonitor
+5ea19b41	Prozessor, Speicher, Festplatte und Netzwerk der letzten 24 Stunden. Gestrichelte Teile sind Zeiten, in denen NEXUS geschlossen war.
+77c3ddea	Schnellbefehle
+40c0f799	Buttons für häufige Aktionen. Der Stift ermöglicht es Ihnen, auszuwählen, welche hier erscheinen sollen.
+31e5f07e	Letzte Unterhaltungen
+064d2405	Die zuletzt verwendeten Konversationen. Klicken Sie eine an, um fortzufahren.
+19a1e6eb	Anstehend
+2bd351f9	Erinnerungen und Aufgaben mit Zeit, die nächste zuerst.
+97299e21	Ihre neuesten Notizen. Geben Sie eine Zeile ein und drücken Sie Enter, um eine hinzuzufügen.
+ade796d8	Ein Score für Speicher, Speicher, Akku und Betriebszeit mit Ratschlägen, wenn etwas Pflege benötigt.
+df3544d0	Nachrichtenfeld
+1c7d3699	Die Zeile unten, in die Sie NEXUS fragen.
+1a7da36d	Rechte Spalte
+a235bc87	Alle Karten neben der Konversation. Verbergen Sie sie, um der Konversation die volle Breite zu geben.
+cb01996c	KI-Kernstatus
+2f4fcdb8	Das Modell, das antwortet, wie viel Text es gleichzeitig verarbeiten kann und wie zuverlässig der Anbieter geantwortet hat.
+b01fff81	Gesprächsstatistiken
+9d17972b	Zählt über alle Ihre Gespräche. Die kleinen Linien zeigen die letzten Tage.
+e9ec213f	Schnellaktionen
+e336b511	Schaltflächen für die häufigsten Schritte.
+146543cd	Nachrichten, die Sie mit einem Stern markiert haben. Klicken Sie darauf, um das Gespräch zu öffnen.
+e02bf3da	Live-Lesungen dieses Computers, alle zwei Sekunden aktualisiert.
+8c2b352f	Live-Systemstatistiken
+4d93869d	Temperatur, Grafik, Netzwerkgeschwindigkeit und wie lange der Computer läuft.
+38294329	Systemaktivität
+b17199ff	Prozessor und Speicher über die Zeit. Gestrichelte Teile sind Zeiten, in denen NEXUS geschlossen oder der Computer im Ruhezustand war.
+589d7e42	Systeminformationen
+ca864916	Woraus dieser Computer besteht.
+ab581834	Hardware-Übersicht
+3c81ae0d	Die vier Hauptkomponenten auf einen Blick.
+3208576f	Systemprotokolle
+93dc5ba9	Technische Ereignisse von NEXUS und diesem Computer.
+5e4c7441	Detaillierte Ansichten einzelner Computerkomponenten.
+e4363a49	Top-Programme
+7aeb9145	Programme mit dem höchsten Speicherverbrauch, alle zehn Sekunden aktualisiert.
+d42b516c	Laufwerke
+2e9e9c74	Jedes Laufwerk mit seinem belegten und freien Speicherplatz.
+096006d6	Alle Karten neben dem Ereignisstrom.
+d56e8468	Live-Aktivitäts-Feed
+6448a045	Die neuesten Ereignisse in Kurzform.
+51646526	Art der Ereignisse
+41eb6082	Wie die neuesten Ereignisse über die Kategorien verteilt sind.
+98107625	Wie ausgelastet der Prozessor gerade ist.
+90e24aec	Wie viel Arbeitsspeicher gerade verwendet wird.
+88f4a237	Belegter Speicher auf den Laufwerken. Die Linie im Diagramm zeigt die Auslastung der Festplatte, was etwas anderes ist.
+b9880456	Gesendete und empfangene Daten pro Sekunde. Die Linie wird gegen den geschäftigsten Moment in der Ansicht gezeichnet.
+3fbad1dc	SYSTEM
+9a301739	ÜBERWACHEN
+283352d2	BEFEHL
+23d5135f	KI
+0d076a45	INFO
+f9c9b96c	AUFGABE
+7927e7a8	WORKFLOW
+1c3385b4	AKTUALISIEREN
+ef0255cf	WARNUNG
+df22b531	FEHLER
+a3253616	Andere Programme
+d76345b8	Computer
+8baa99d9	Ton und Medien
+9bd8c631	Bildschirm
+f7f55b38	Programme und Fenster
+68f399b1	Zwischenablage
+e71d1b30	Dateien
+77b65199	Aufgaben und Zeit
+df886653	Speicher und Verlauf
+d63c77c9	Zahlen
+c5d671c5	Textwerkzeuge
+c03e1a31	Daten und Zeiten
+2f16973d	Fensterlayout
+ff208777	Fassen Sie diese Datei in wenigen klaren Punkten zusammen.
+414eb5b3	Zusammenfassung
+ac2315c4	Was sind die wichtigsten Fakten, Daten und Zahlen in dieser Datei?
+943e41d3	Schlüsselinformationen
+a8ef64f0	Was soll ich aufgrund dieser Datei als Nächstes tun? Erstellen Sie eine kurze Liste.
+cf2e345d	Was tun?
+3b95efe6	Stellen Sie mir fünf Fragen, um zu testen, ob ich diese Datei verstanden habe, nacheinander.
+b0de93b2	Quiz mich
+99127ffc	Erklären
+c2691d0c	Erklären Sie das in einfachen Worten.
+09e3934f	Zusammenfassen
+2057ce30	Fassen Sie dies kurz zusammen.
+a66c7023	Übersetzen Sie dies. Wenn es in meiner Sprache ist, übersetzen Sie es ins Englische.
+2d3fc191	Korrektur
+420476b5	Klarer
+397967e6	Kürzer
+58f93379	Freundlicher
+f70acc6b	Formeller
+d1ca83c7	Antworten
+68cbafe3	Der Computerlautsprecher kann nicht gehört werden, nur das Mikrofon.
+653e722f	Das Mikrofon kann nicht verwendet werden, nur der Computerlautsprecher. Erlauben Sie dies in den Datenschutzeinstellungen von Windows.
+d20592de	Es wurde keine Sprache erkannt.
+c2a1ff88	Kinyarwanda
+1b9ae0bb	Englisch
+7cbd6ca5	Französisch
+f39adbfe	Swahili
+b819825b	Español
+11100833	Deutsch
+e6d67d5c	Português
+f039952b	Italiano
+d7e15c29	Arabisch
+a2cb55b3	Hindi
+47592386	Russisch
+4fbe5a5d	Türkçe
+b94e7b5b	Polski
+aaf50d6c	Vier Bildschirme
+8a4d7e60	Dashboard, Assistent, System und Aktivität. Strg+1 bis Strg+4 wechseln dazwischen
+ed3c0f44	Fragen Sie von überall
+ef0c6fa3	Von überall fragen
+c428afd9	Sprechen statt tippen
+6dc624f7	Drücken, sprechen und pausieren. Die Stimme kann Ihr Online-Anbieter sein oder offline funktionieren
+dd638c8f	Ein Klick für häufige Aufgaben. Der Stift ermöglicht es Ihnen, Ihre eigenen sechs auszuwählen.
+047dbc7c	Ihr Computer auf einen Blick
+3386d051	Live-Anzeigen. Ziehen Sie jede Karte nach ihrem Titel, um sie zu verschieben, und legen Sie sie dort ab, wo Sie möchten
+35faac49	Live-Lesungen. Nehmen Sie jede Karte nach ihrem Titel, um sie zu verschieben, und legen Sie sie dort ab, wo Sie möchten.
+995ef107	Alles finden
+11371646	Gespräche, Notizen, Aufgaben, Dokumente und jeder Befehl. Strg+K öffnet es.
+3a83853c	Ihr Bild, Ihr Name und alle Einstellungen.
+5f1ae8cb	NEXUS bereitet sich vor
+e47219f5	Es sucht nach fehlenden Elementen bei jedem Start und erledigt die Arbeit: ein kostenloses Online-Schlüssel in drei Schritten oder ein privates Modell mit einem Klick.
+1549d386	Ihr Kalender ist hier
+2f6ae68c	Fügen Sie Google, Outlook oder Apple hinzu, fügen Sie die Feiertage Ihres Landes hinzu und fragen Sie, wann Sie Zeit haben. Strg+Umschalt+D öffnet es.
+98eb0e13	59 sind einsatzbereit, von Rezepten bis Telegram. Tausende weitere sind in einem Verzeichnis, und ein kleines Formular ermöglicht es Ihnen, Ihr eigenes zu erstellen.
+d0c150e2	Über 200 Sprachen
+7ff155b4	Wählen Sie Ihre in Einstellungen, Allgemein. Ihr KI-Modell kann es vervollständigen, und Sie können jeden Text korrigieren.
+0847b779	Private Modelle antworten schneller und besser
+ce4663d6	Ein kleines Modell auf diesem Computer antwortet jetzt einfach. Es erfährt von Aktionen nur, wenn Sie etwas tun lassen.
+1fe4d1ba	Eine leichte Engine
+3c6acdc9	Ein privates Modell benötigt jetzt 28 MB für seine Engine anstelle von 2 GB.
+1a26577d	Hardware-Details lesen
+26afd92c	Prozessor, Grafik, Speicher, Speicherplatz und Windows-Version dieses Computers.
+3adc1895	Netzwerkdetails lesen
+99b18a64	Lokale IP-Adresse, Computernamen und aktuelle Netzwerkgeschwindigkeit.
+721890ce	Laufwerke auflisten
+abe3e8f0	Jedes Laufwerk mit seinem belegten und gesamten Speicherplatz.
+3126615d	Computer prüfen
+75a51f59	Prüft Speicher, Arbeitsspeicher, Batterie und Betriebszeit und gibt einen Gesundheitswert mit Empfehlungen zurück.
+9588d32a	Herunterfahren abbrechen
+37c1ad87	Abbruch eines laufenden Herunterfahrens oder Neustarts.
+ffe8b876	Computer sperren
+75cf8285	Sperrt die Windows-Sitzung.
+ecae7084	Computer in den Ruhezustand versetzen
+fab5fbfc	Versetzt den Computer nach drei Sekunden in den Ruhezustand.
+df22f16b	Computer herunterfahren
+74d86a07	Fährt Windows nach einer Minute herunter. Dies kann während dieser Zeit abgebrochen werden.
+3d38b6c8	Computer neu starten
+798d0818	Startet Windows nach einer Minute neu. Dies kann während dieser Zeit abgebrochen werden.
+3a8de3f5	Papierkorb leeren
+29628081	Löscht alles im Papierkorb dauerhaft.
+31638c50	Lautstärke lesen
+d3cd04ed	Aktuelle Lautstärke in Prozent und ob der Ton stummgeschaltet ist.
+050ce5f8	Lautstärke ändern
+286463bd	Stellt die Lautstärke des Computers ein.
+70a5dced	Stummschalten oder wieder aktivieren
+d35b5832	Schaltet den Ton wieder ein oder aus.
+3c1a9e5f	Musik und Video steuern
+09ee5a7c	Spielt, pausiert oder überspringt im aktuell aktiven Player.
+a0b851c5	Helligkeit vorlesen
+4d32a568	Helligkeit des internen Bildschirms in Prozent.
+3011b0ad	Helligkeit ändern
+d80530c2	Stellt die Helligkeit des internen Bildschirms ein.
+0ab4a427	Screenshot erstellen
+df8a1f69	Speichert ein Bild des gesamten Bildschirms im Ordner Bilder, NEXUS.
+f4919a73	Desktop anzeigen
+9a44749f	Minimiert oder stellt alle Fenster wieder her.
+7056de46	Installierte Anwendungen auflisten
+e74df927	Namen der installierten Anwendungen. Geben Sie einen Teil eines Namens an, um die Liste einzugrenzen.
+a3cb9352	Geöffnete Fenster auflisten
+293881a8	Titel und Programme der geöffneten Fenster.
+332aa3bb	Zu einem Fenster wechseln
+7200ffc6	Bringt ein geöffnetes Fenster nach vorne.
+022d4944	Fenster schließen
+65962d8b	Bittet ein geöffnetes Fenster, sich zu schließen, wie sein Schließen-Button. Das Programm kann Sie trotzdem nach dem Speichern fragen.
+5aa4afad	Windows-Einstellungen öffnen
+deae0a7a	Öffnet eine Seite der Windows-Einstellungen.
+30c4204c	Web suchen
+6f68ac60	Öffnet eine Websuche im Standardbrowser.
+5268f163	Webseite lesen
+a8d9fe9c	Lädt eine öffentliche Webseite herunter und gibt ihren Text zurück.
+4a56b758	Wetter abrufen
+8d2fd9eb	Aktuelles Wetter und eine Voraussage für vier Tage für eine Stadt. Ohne Ort verwendet es den aus den Einstellungen.
+d044a8c8	Ort auf Karte anzeigen
+cd86038f	Öffnet eine Karte eines Ortes oder einer Adresse im Browser.
+61f1ea7b	E-Mail verfassen
+742a6f58	Öffnet eine neue Nachricht in der Standard-Mail-Anwendung. Der Benutzer überprüft und sendet sie.
+6a878638	Zwischenablage lesen
+ff5a7a05	Text, der sich derzeit in der Zwischenablage befindet.
+2cd5a258	In Zwischenablage kopieren
+4b349c88	Legt Text in die Zwischenablage.
+8a38dd0b	Passwort erstellen
+af5d428a	Erstellt ein starkes Zufallspasswort und legt es in die Zwischenablage. Das Passwort wird dem Modell nicht angezeigt.
+ff3bafaa	Ordner auflisten
+1f0fae33	Dateien und Ordner in einem autorisierten Ordner. Ohne Pfad listet es die autorisierten Ordner auf.
+8cb5fa76	Aktuelle Dateien finden
+51a0dbfb	Dateien in den autorisierten Ordnern, die sich in den letzten Tagen geändert haben.
+3cfbc682	Große Dateien finden
+df23623e	Die größten Dateien in den autorisierten Ordnern.
+ee1a4322	Ordner öffnen
+2d7f02dd	Öffnet einen bekannten oder autorisierten Ordner im Explorer.
+ba44cf06	Ordner erstellen
+1feff17c	Erstellt einen Ordner in einem autorisierten Ordner.
+c70de0d3	Datei kopieren
+1e193dd5	Kopiert eine Datei in einen anderen autorisierten Ordner. Nichts wird überschrieben.
+a298b703	Datei verschieben
+8b781a0e	Verschiebt eine Datei in einen anderen autorisierten Ordner. Nichts wird überschrieben.
+13a800be	Datei umbenennen
+59997894	Benennt eine Datei in einem autorisierten Ordner um. Der Dateityp bleibt gleich.
+18190620	Notizen auflisten
+10673439	Titel und IDs der Notizen des Benutzers. Geben Sie Suchbegriffe ein.
+c91ebcaa	Notiz lesen
+ee4589de	Der vollständige Text einer Notiz.
+4e0739fa	Zu einer Notiz hinzufügen
+872824fd	Fügt Text am Ende einer Notiz hinzu.
+0bb86a47	Notiz löschen
+bfc8aa2b	Löscht eine Notiz dauerhaft.
+295225e0	Auf Aufgabe erneut zugreifen
+427e33b5	Markiert eine abgeschlossene Aufgabe als offen.
+aa9d1c9e	Aufgabe löschen
+ab0fe750	Entfernt eine Aufgabe.
+df882556	Erinnerungen auflisten
+c453f430	Bevorstehende Erinnerungen mit ihren IDs.
+ac1b172d	Erinnerung löschen
+4b6ed0f9	Entfernt eine Erinnerung.
+8dcfbd2d	Timer starten
+dc114c77	Erinnert den Benutzer nach einer Anzahl von Minuten.
+900cf196	Startet einen Fokus-Countdown in NEXUS und unterdrückt Benachrichtigungen.
+1731e94e	Tagesbriefing vorbereiten
+578e9db1	Heutige Aufgaben, Erinnerungen, Wetter und den Zustand des Computers in einem Text.
+2c04db79	Fakt speichern
+7a8cd392	Speichert einen Fakt über den Benutzer für alle zukünftigen Gespräche.
+64118827	Fakt vergessen
+dffec529	Löscht einen gespeicherten Fakt. Nenne die Wörter, die darin vorkommen.
+04a7d38f	Vergangene Gespräche suchen
+f8b04800	Findet frühere Gespräche anhand von Wörtern darin.
+d7829b2b	Workflows auflisten
+94a088a9	Namen der gespeicherten Arbeitsabläufe des Benutzers.
+7b098b7c	NEXUS öffnen
+e70872a3	Zeigt einen NEXUS-Bildschirm an.
+cbdd2a14	NEXUS anpassen
+5829892b	Ändert das Thema oder die Akzentfarbe von NEXUS.
+35b0f52b	Zeigt eine Windows-Benachrichtigung mit dem angegebenen Text an.
+baab2b9b	Laut etwas sagen
+af07bef6	Liest einen bestimmten Text vor, nur wenn der Benutzer genau danach fragt. Antworten werden selbst vorgelesen, verwenden Sie es daher nie für Antworten.
+ec0dfecf	Berechnen
+7d3fcc91	Exakte Arithmetik mit + - * / ^ % mod, Klammern, sqrt, round, ln, log, sin, cos, tan, pi. Verwenden Sie es für jede Berechnung.
+535897bf	Einheiten umrechnen
+5585fcf9	Rechnet Längen-, Gewichts-, Temperatur-, Volumen-, Geschwindigkeits-, Daten- und Zeiteinheiten um.
+1155482e	Tage zwischen Daten zählen
+79de782c	Tage zwischen zwei Daten und der Wochentag des zweiten. Ohne Startdatum zählt es ab heute.
+4c5ac445	Wörter zählen
+599e2220	Zählt Wörter, Zeichen, Sätze und Absätze sowie die Lesedauer.
+e403c057	Groß- und Kleinschreibung ändern
+f971a454	Schreibt einen Text in Großbuchstaben, Kleinbuchstaben, als Titel, als Satz oder als Code-Name um.
+5aca648e	Zeilen sortieren
+db8b3fdd	Sortiert die Zeilen eines Textes alphabetisch oder nach Wert, wenn es Zahlen sind.
+d45672de	Doppelte Zeilen entfernen
+63737d4c	Behält jede Zeile eines Textes nur einmal bei.
+943841f0	Suchen und Ersetzen in einem Text
+33a06770	Ersetzt jedes Vorkommen bestimmter Wörter in einem Text und zählt sie.
+49f69c5e	E-Mail-Adressen finden
+cba45fa8	Listet die E-Mail-Adressen in einem Text auf.
+e04c51ef	Links finden
+4fe1cfde	Listet die Webadressen in einem Text auf.
+1968b5d8	Zahlen finden
+22c4c773	Listet die Zahlen in einem Text mit deren Summe auf.
+75ea5300	Text bereinigen
+01d98f2f	Entfernt zusätzliche Leerzeichen, leere Zeilen und unsichtbare Zeichen.
+74b372ce	Zwei Texte vergleichen
+701eea95	Zeigt an, welche Zeilen zwischen zwei Texten hinzugefügt und entfernt wurden.
+45bdd6f3	Text kodieren
+7d7a3480	Schreibt einen Text als Base64, URL, Hexadezimal, Binär, HTML oder Morsecode.
+0811c9db	Text dekodieren
+4368ca45	Liest Base64, URL, Hexadezimal, Binär, HTML oder Morsecode.
+d048dc12	Prüfsumme eines Textes berechnen
+f41e6181	SHA-256-Prüfsumme eines Textes.
+c6800e10	JSON formatieren
+0584ebd6	Prüft JSON und schreibt es mit klarer Einrückung.
+4d371e5e	QR-Code erstellen
+fd5f8dad	Speichert einen QR-Code für einen Link oder Text im Ordner Bilder, NEXUS und öffnet ihn.
+6de6e3bc	Prozentsatz berechnen
+b381185c	von: a Prozent von b. Anteil: a als Prozentsatz von b. Veränderung: Wachstum von a nach b.
+53201bc5	Rechnung aufteilen
+f37e658f	Teilt einen Betrag unter Personen auf, mit Trinkgeld, falls gewünscht.
+ef83affe	Darlehen berechnen
+bc6bf8e0	Monatliche Rate und Gesamtzins eines Darlehens mit festem Zinssatz.
+e0ba4e18	Ersparnis berechnen
+c8542dc6	Was Ersparnisse mit monatlichen Zahlungen und einem konstanten Zinssatz erreichen.
+19d72ad1	Zahlen zusammenfassen
+f4b581d9	Summe, Mittelwert, Median, kleinstes, größtes und Streuung der Zahlen in einem Text.
+8ea3eb2d	Zahlensystem konvertieren
+d758d670	Konvertiert ganze Zahlen zwischen binär, dezimal, hexadecimal und anderen Basen.
+e146ca57	Zufallszahl wählen
+ac969f11	Eine faire zufällige ganze Zahl zwischen zwei Grenzen, zum Beispiel zum Würfeln.
+eb7814dd	Aus einer Liste auswählen
+090f1dbc	Zieht ein oder mehrere Einträge einer Liste zufällig. Einträge sind durch Kommas oder Zeilen getrennt.
+0f049e29	Farbe konvertieren
+70ecc2ca	Gibt eine Farbe als Hex, RGB und HSL aus.
+6d98d2eb	Uhrzeit an einem anderen Ort abrufen
+3244d0fe	Aktuelle Zeit und Datum in einer Stadt oder einem Land und die Differenz zu hier.
+ff2c06f8	Zeit zwischen Orten umrechnen
+e80e31da	Wie spät es an einem Ort im Vergleich zu einem anderen ist. Ein leerer Ort bedeutet hier.
+99cf65b8	Datum berechnen
+ceb22382	Das Datum und der Wochentag einige Tage, Wochen oder Monate vor oder nach einem anderen Datum.
+becd7523	Wochennummer abrufen
+c8d0224f	Kalenderwoche und Tageszahl eines Datums.
+115cb565	Alter berechnen
+037d116b	Alter in Jahren und Tagen sowie die Tage bis zum nächsten Geburtstag.
+d757c06d	Monat anzeigen
+3dcbf8ff	Die Tage eines Monats als kleiner Kalender.
+133b73fe	Mondphase abrufen
+84deaea7	Mondphase an einem Datum, berechnet ohne Internet.
+f2e4165a	Batteriedetails abrufen
+b3de4e84	Ladestatus, Zustand und geschätzte Restlaufzeit des Akkus.
+3fea5271	Bildschirminformationen abrufen
+2232e44b	Größe und Skalierung jedes angeschlossenen Bildschirms.
+fdb286ba	Energiesparplan lesen
+78558037	Der von Windows verwendete Energiesparplan.
+5124bda2	Energiesparplan ändern
+eefe3ac9	Schaltet Windows zwischen Ausgewogen, Hochleistung und Energiesparmodus um, sofern der Computer diese anbietet.
+9cc662be	Bildschirm ausschalten
+a0af99db	Schaltet den Bildschirm nach zwei Sekunden aus. Jede Taste oder Bewegung schaltet ihn wieder ein.
+33e3a9b7	Computer wach halten
+42c99b73	Verhindert, dass der Computer während des NEXUS-Betriebs in den Ruhezustand geht, oder erlaubt dies wieder.
+a9b93bc0	Programme auflisten, die mit Windows starten
+e8dc5d2c	Namen der mit Windows registrierten Programme.
+07961898	Finden, was den Computer nutzt
+aad0b2c8	Die Programme, die die meiste Prozessorzeit oder den meisten Speicher belegen.
+0ffce36f	Vergangene Nutzung des Computers lesen
+1d1fb8da	Durchschnittliche und höchste Nutzung von Prozessor und Speicher in den letzten Stunden, wie von NEXUS erfasst.
+59cdd939	Programm beenden
+7fecd7e6	Beendet ein nicht mehr reagierendes Programm. Nicht gespeicherte Arbeit geht verloren.
+a2c26727	Computer in den Ruhezustand versetzen
+aefaccd7	Speichert alles auf der Festplatte und schaltet den Computer nach drei Sekunden aus, sofern Windows dies zulässt.
+e1e328db	Später herunterfahren
+4d287c7b	Fährt den Computer nach einigen Minuten herunter. Dies kann bis dahin abgebrochen werden.
+14af96ea	Papierkorb lesen
+f7c81f02	Anzahl und Größe der Elemente im Papierkorb.
+256c347f	Windows-Tool öffnen
+fae654f5	Öffnet eines der mit Windows gelieferten Tools.
+6b8bdc41	Internetverbindung testen
+b94961e0	Misst, wie schnell bekannte Seiten antworten.
+c2669503	Lauter oder leiser machen
+7548a738	Erhöht oder senkt die Lautstärke um einen bestimmten Prozentsatz.
+7139a1aa	Mikrofon lesen
+810d154f	Mikrofonpegel und ob es stummgeschaltet ist.
+2fc54aa1	Mikrofon stummschalten
+ca2259aa	Schaltet das Mikrofon für alle Programme ein oder aus.
+68f4c074	Mikrofonpegel ändern
+f7c99fdd	Stellt die Empfindlichkeit des Mikrofons ein.
+ca3f767b	Bildschirm heller oder dunkler machen
+9c30fe33	Erhöht oder senkt die Helligkeit des internen Bildschirms um einen bestimmten Prozentsatz.
+63c398e6	Windows-Thema ändern
+0109fe54	Wechselt Windows und seine Programme zu Hell oder Dunkel.
+bc0716f0	Desktop-Bild ändern
+b78063c9	Verwendet ein Bild aus einem autorisierten Ordner als Desktop-Hintergrund.
+225c5979	Fenster minimieren
+e1e5564e	Minimiert ein geöffnetes Fenster.
+b37e6cb7	Fenster maximieren
+05d42e02	Lässt ein geöffnetes Fenster den gesamten Bildschirm ausfüllen.
+de899c3e	Fenster wiederherstellen
+1c310e7b	Gibt einem minimierten oder maximierten Fenster seine normale Größe zurück.
+cac5e7c5	Fenster positionieren
+8fdfac72	Bewegt ein Fenster auf die Hälfte, eine Ecke oder die Mitte des Bildschirms.
+832481a0	Zwei Fenster nebeneinander platzieren
+a0b879ea	Platziert ein Fenster auf der linken und ein anderes auf der rechten Bildschirmhälfte.
+2111ad6e	Fenstergröße ändern
+fe1dbdca	Gibt einem Fenster eine Größe in Pixeln und zentriert es.
+8cb3f0ed	Fenster auf anderen Bildschirm verschieben
+5a9d6f00	Bewegt ein Fenster auf den nächsten angeschlossenen Bildschirm.
+845c866d	Fenster im Vordergrund halten
+579a3731	Hält ein Fenster über allen anderen oder beendet dies.
+d8170dbe	Alle Fenster minimieren
+1e02cd78	Minimiert alle Fenster.
+1431bb18	Auf die Aufgabenansicht zugreifen
+93edca5c	Zeigt alle Fenster und virtuellen Desktops an.
+64e46425	Virtuellen Desktop erstellen
+db2576b5	Erstellt einen neuen virtuellen Desktop und wechselt dazu.
+8cb2ad09	Virtuellen Desktop wechseln
+0560e81d	Geht zum nächsten oder vorherigen virtuellen Desktop.
+234009ba	Schnelle Einstellungen öffnen
+c45890ad	Öffnet die Schnelleinstellungen von Windows für WLAN, Ton und Helligkeit.
+2563d866	Windows-Benachrichtigungen öffnen
+a68976ba	Zeigt das Benachrichtigungszentrum und den Kalender von Windows an.
+76ad5f3c	Zwischenablageverlauf öffnen
+0bceebce	Zeigt zuvor kopierte Texte und Bilder an, falls Windows diese speichert.
+398e45c3	Bildschirmbereich ausschneiden
+672db62a	Startet das Windows-Tool zum Kopieren eines ausgewählten Bildschirmbereichs.
+2f9ff899	Nach Bildern suchen
+66e68596	Öffnet eine Bildsuche im Browser.
+8373c956	Nach Videos suchen
+37c1f81c	Öffnet eine Videosuche auf YouTube im Browser.
+2bb56e65	Nach Nachrichten suchen
+07ff70e2	Öffnet eine Nachrichtensuche im Browser.
+6962e4e9	Nach Musik suchen
+72dd6c8f	Öffnet eine Suche auf Spotify oder YouTube Music im Browser.
+20ccde85	Übersetzung öffnen
+81af8ee7	Öffnet Google Übersetzer im Browser mit einem Text.
+62572e75	Wegbeschreibung öffnen
+6bba7e9b	Öffnet eine Route in Google Maps im Browser.
+97b6dede	Wikipedia lesen
+3b729756	Kurze Einführung zu einem Wikipedia-Artikel. Das Thema wird an Wikipedia gesendet.
+f63606a4	Wort nachschlagen
+f866fc2a	Bedeutung eines englischen Wortes aus einem kostenlosen Wörterbuch. Das Wort wird an dictionaryapi.dev gesendet.
+bec079fc	Währung umrechnen
+8de7c654	Rechnet zwischen Währungen mit dem Tageskurs von exchangerate-api.com um.
+c243e51f	Sonnenaufgang und Sonnenuntergang lesen
+645a3125	Sonnenaufgang, Sonnenuntergang und Tageslichtstunden in einer Stadt.
+44a6e89b	Luftqualität lesen
+4d6408b0	Luftqualitätsindex, Feinstaub und UV in einer Stadt.
+e39ca6c7	Feiertage auflisten
+327efdc2	Bevorstehende Feiertage eines Landes.
+252276f1	Website prüfen
+2268aa9f	Teilt mit, ob eine öffentliche Website antwortet und wie schnell.
+9e57088f	Nachrichten-Feed lesen
+be394e73	Neueste Schlagzeilen eines RSS- oder Atom-Feeds.
+5b4d7ea8	In Zwischenablage speichern
+2b7ff015	Fügt Text unter dem aktuellen Inhalt der Zwischenablage hinzu.
+871a8fb3	Zwischenablage leeren
+5ed811e7	Löscht den Inhalt der Zwischenablage, z. B. ein Passwort.
+69fdeda6	Kopierten Text bereinigen
+c6a7a7f7	Entfernt Formatierung, Leerzeichen und leere Zeilen aus dem Text in der Zwischenablage.
+046aff35	Kopierten Text als Notiz speichern
+c5bd91e3	Erstellt eine Notiz aus dem Text in der Zwischenablage.
+b6b63293	Dateidetails anzeigen
+4239f754	Größe, Typ und Daten einer Datei oder eines Ordners in einem autorisierten Ordner.
+f973c238	Ordner messen
+0f1054cb	Größe eines Ordners, seine Dateianzahl und seine größten Unterordner.
+be490628	Dateien nach Typ zählen
+edabee43	Wie viele Dateien jedes Typs ein Ordner enthält und deren Größe.
+77909548	Duplikatdateien finden
+d9ceae09	Dateien mit exakt demselben Inhalt in den autorisierten Ordnern.
+b199a283	Dateien nach Typ finden
+dca5f63c	Dateien mit einer Endung wie pdf oder jpg in den autorisierten Ordnern, neueste zuerst.
+d4cdabac	Alte Dateien finden
+6b70ea9a	Dateien, die seit langem unverändert sind, die größten zuerst.
+4bf43a1e	Leere Ordner finden
+0577f0d4	Ordner ohne Inhalt in den autorisierten Ordnern.
+365d3b77	In einer Datei suchen
+062607db	Zeilen einer Textdatei, die bestimmte Wörter enthalten.
+255fe0e2	Eine Tabelle lesen
+a9992c29	Spalten, Anzahl der Zeilen und erste Zeilen einer CSV-Datei.
+c1dfc6b5	Zwei Dateien vergleichen
+15eb4df3	Zeilen, die zwischen zwei Textdateien abweichen.
+7b40c027	Die Prüfsumme einer Datei berechnen
+cbaa35b8	SHA-256-Prüfsumme, um einen Download zu überprüfen.
+0ac9c1c3	Zu einem Dokument hinzufügen
+01f48c41	Fügt Text am Ende eines Dokuments im Ordner Dokumente, NEXUS, hinzu.
+97d442d4	Eine Datei als Sicherung kopieren
+242f3afe	Erstellt eine Kopie neben der Datei mit dem heutigen Datum im Namen.
+7fdfaa16	In ZIP komprimieren
+5b81a6a6	Packt eine Datei oder einen Ordner neben sie in eine ZIP-Datei. Nichts wird überschrieben.
+4c9ad327	ZIP entpacken
+9da33b0d	Entpackt eine ZIP in einen neuen Ordner daneben. Programme darin werden nicht gestartet.
+730cc53a	Einen Ordner sortieren
+794b5fe5	Verschiebt die Dateien eines Ordners in Unterordner für Bilder, Dokumente, Musik usw. Nichts wird gelöscht oder überschrieben.
+6214a55c	Datei im Ordner anzeigen
+c22bc113	Öffnet Explorer mit der ausgewählten Datei.
+0d205d52	Notiz bearbeiten
+68c55fe1	Gibt einer Notiz einen neuen Titel oder Text.
+b3eeda93	Mehrere Aufgaben erstellen
+75d272ad	Fügt für jede Zeile eines Textes eine Aufgabe hinzu.
+c412472d	Aufgabe umbenennen
+dc8a4c36	Gibt einer Aufgabe einen neuen Titel.
+9026cca4	Aufgabe eine Zeit zuweisen
+18f49823	Setzt oder entfernt die Zeit einer Aufgabe.
+1a661ebb	Markiert eine Aufgabe als bearbeitet.
+d23d6f6d	Anzeigen, was fällig ist
+40fc2b76	Öffnet verspätete oder heutige Aufgaben.
+86e2bf6b	Aufgaben suchen
+081df2bb	Aufgaben, deren Titel oder Details bestimmte Wörter enthalten.
+da08f6ae	Aufgaben zusammenfassen
+ad6906af	Wie viele Aufgaben diese Woche offen, verspätet und erledigt sind.
+585d8332	Abgeschlossene Aufgaben löschen
+7a9c0d72	Löscht alle abgeschlossenen und stornierten Aufgaben dauerhaft.
+d8bc094f	Erinnerung verschieben
+5b95bba0	Verschiebt eine Erinnerung um einige Minuten in die Zukunft.
+8c8262dd	Fokus-Sitzung beenden
+ae6fb482	Fokus-Sitzung vorzeitig beenden.
+3ac2f201	Gespeicherte Prompts auflisten
+87feb509	Titel der gespeicherten Prompts des Benutzers.
+b59e33cf	Prompt speichern
+1c9b8e3d	Speichert einen Prompt für später. Er erscheint dann nach einem Schrägstrich im Nachrichtenfeld.
+27aeac66	Erinnerte Fakten auflisten
+590835c0	Alles, was NEXUS sich merken sollte.
+b8400616	Gespeicherte Nachrichten auflisten
+c9391314	Nachrichten, die der Benutzer mit einem Stern markiert hat.
+3e41fbf9	Lesen Sie, wie NEXUS verwendet wird
+f0783ab7	Nachrichten, Tage in Folge, Wörter, Fokuszeit und am häufigsten verwendete Modelle.
+b3280e2d	Konversationen auflisten
+6f07b627	Neueste Konversationen mit ihren IDs.
+b487a6bf	Konversation umbenennen
+49c5d128	Gibt einer Konversation einen neuen Titel.
+7670eec6	Konversation anheften
+25bad7e8	Hält eine Konversation oben in der Liste oder beendet dies.
+1ad0e010	Konversation in einen Ordner verschieben
+e61d73ea	Ordnet einen Chat einem Ordner in der Liste zu. Ein leerer Name entfernt ihn aus seinem Ordner.
+0c7d3c38	Chat löschen
+78764321	Löscht einen Chat und seine Nachrichten dauerhaft.
+18235bd7	Chat als Notiz speichern
+e6b1c575	Kopiert alle Nachrichten eines Chats in eine neue Notiz.
+afbc50d2	NEXUS Einstellungen öffnen
+05084212	Öffnet eine Seite der NEXUS Einstellungen.
+93ba7bde	Ein NEXUS Werkzeug öffnen
+d6190f2a	Eine NEXUS Ansicht öffnen
+4278639f	Größe von NEXUS ändern
+7a72e62f	Stellt den Zoom, die Text- oder Icon-Größe von NEXUS in Prozent ein.
+9cbbf0fe	Karte anzeigen oder ausblenden
+07100c49	Zeigt oder blendet eine Karte der NEXUS Ansichten ein.
+3bd1cfde	Vorlesen einschalten oder ausschalten
+01c915d0	Lässt NEXUS seine Antworten sprechen oder bleibt stumm und stellt die Geschwindigkeit ein. Nur wenn der Benutzer verlangt, die Stimme ein- oder auszuschalten oder die Geschwindigkeit zu ändern, nicht wenn er eine Sprache anfordert.
+f5c0554f	Ändert, wie NEXUS antwortet
+00aef3ab	Wählt den Stil aller folgenden Antworten.
+a255680e	Sprache von NEXUS ändern
+77d974c1	Wechselt die Menüs und Schaltflächen des Programms zu einer weiteren von über 200 Sprachen. Nur wenn der Benutzer die Menüs oder die Benutzeroberfläche anfordert. Niemals, wenn er eine Antwort oder eine Sprache wünscht: dann antworten Sie einfach in dieser Sprache.
+fa4f8260	Barrierefreiheits-Einstellungen ändern
+0fb5af4a	Schaltet einen der Barrierefreiheitshelfer von NEXUS ein oder aus.
+bea3b39e	Schaltet die Benachrichtigungen von NEXUS ein oder aus
+aca15e09	Bestimmt, ob NEXUS Windows-Benachrichtigungen anzeigt und seine leisen Töne abspielt.
+945c2be4	Städte für das Wetter festlegen
+857424e2	Die für das Wetter im Briefing verwendete Stadt. Ihr Name wird an Open-Meteo gesendet.
+b457ff79	Sprache stoppen
+48154e2a	Stellt die Stimme von NEXUS sofort stumm.
+b11a2886	Nach einem neuen NEXUS suchen
+500e38df	Fragt GitHub ab, ob eine neuere Version von NEXUS existiert.
+09985d5b	Mehr über NEXUS lesen
+eee6c01e	Version, Anzahl der Aktionen und Abkürzungen sowie die wichtigsten Einstellungen von NEXUS.
+c7189025	KI-Modelle auflisten
+1e736de6	Die verbundenen Anbieter und die auf diesem Computer bekannten Modelle.
+12537912	Ein Fenster vorlesen
+a62287fd	Alles in einem Programmfenster: seine Texte, Felder, Schaltflächen und Links mit Zahlen. Lesen Sie es, bevor Sie etwas drücken oder ausfüllen, und erneut, nachdem sich das Fenster geändert hat.
+e0ddb2e2	Bildschirm vorlesen
+aa906473	Alle auf dem Bildschirm sichtbaren Wörter, die in einem Bild auf diesem Computer erkannt werden. Für Programme, die read_window nicht lesen können.
+dc2c566c	Etwas auf dem Bildschirm finden
+a4be05df	Gibt an, wo sich eine Schaltfläche oder einige Wörter in Pixeln befinden.
+eaaacd0c	Vorlesen, welches Fenster im Vordergrund ist
+516fc9ac	Titel, Programm, Größe und Position des Fensters, in dem Sie arbeiten.
+8596c62e	Ausgewählten Text vorlesen
+79e326e3	Der Text, den Sie in einem anderen Programm markiert haben.
+dd44254b	Vorlesen, was unter dem Zeiger steht
+ae982707	Name und Art des Objekts, auf das der Mauszeiger zeigt.
+be3c4ad2	Warten, bis etwas erscheint
+5caba048	Wartet, bis in einem Fenster ein Knopf oder einige Wörter sichtbar sind.
+cd70a541	Warten Sie einen Moment
+94b05e7b	Tut für einige Sekunden nichts, z. B. während ein Programm startet.
+febe9c1e	Drücken Sie einen Knopf oder Link
+3a26ffd2	Drückt etwas in einem Fenster nach Name oder Nummer aus read_window.
+24bd83cb	Drückt einige Wörter auf dem Bildschirm
+f2287bdb	Drückt eine Stelle, an der Wörter sichtbar sind, in Programmen, die read_window nicht lesen kann.
+b8e2e8a7	Drückt einen Punkt auf dem Bildschirm
+ac5ccbeb	Drückt eine Stelle in Pixeln, wie von find_on_screen angegeben.
+8d2ca44d	Bewegen Sie den Mauszeiger
+f837d167	Bewegt den Zeiger an eine Stelle in Pixeln, z. B. um einen Tooltip anzuzeigen.
+3a5ee0ed	Ziehen mit der Maus
+9891c011	Hält die Maustaste an einer Stelle gedrückt und lässt sie an einer anderen los, um etwas zu bewegen, zu markieren oder zu zeichnen.
+25dca54c	Scrollen
+69922f91	Scrollt in einem Fenster.
+967c9650	Text eingeben
+5930fb0d	Gibt Text in einem anderen Programm ein.
+f8e29cac	Text einfügen oder ersetzen
+5d5f2ac2	Fügt Text sofort am Cursor ein oder ersetzt markierten Text. Besser als Tippen für mehr als einen Satz.
+53e7f5c8	Feld ausfüllen
+249e5c7a	Gibt in ein Feld eines Fensters ein, das nach Name oder Nummer aus read_window angegeben ist.
+f013b212	Formular ausfüllen
+9517aea6	Füllt mehrere Felder aus. Eine Zeile für jedes Feld, z. B. Name: Ann.
+e24fe528	Tasten drücken
+0917223f	Drückt eine Taste oder eine Kombination in einem Fenster, z. B. Enter, Tab, Escape, F5 oder Strg+Umschalt+T.
+aeb9aa08	Verwendet einen Standardbefehl
+e817700b	Führt einen Befehl aus, den fast jedes Programm oder jeder Browser hat: kopieren, einfügen, rückgängig machen, speichern, suchen, Registerkarten, zurück, aktualisieren usw.
+0b664035	Wählt aus einer Dropdown-Liste
+5ca2737b	Öffnet eine Dropdown-Liste in einem Fenster und wählt einen Eintrag.
+bd32aec9	Setzt ein Kontrollkästchen
+e3edb3c5	Schaltet ein Kontrollkästchen oder Schieberegler in einem Fenster ein oder aus.
+f90bb5da	Verwendet ein Menü
+ce6238d9	Durchläuft die Menüs eines Programms, z. B. Datei > Speichern unter.
+c8c8abc9	Zeigt an, wo etwas ist
+7420b44d	Rahmen um einen Knopf oder Text ziehen, um anzuzeigen, wo gedrückt werden soll.
+318659d9	Auf dem Bildschirm zeichnen
+2e4c8f7b	Zeichnet Rahmen, Kreis, Pfeil, Linie oder kurzen Text über alles. Er verschwindet von selbst und Klicks gehen hindurch.
+ef5d66b1	Zeichnungen entfernen
+94863504	Entfernt alles, was NEXUS auf dem Bildschirm gezeichnet hat.
+0aa7e3dc	Im Web nach dem ausgewählten Text suchen
+64a61d08	Öffnet eine Websuche für den markierten Text.
+ff93f949	Ausgewählten Text vorlesen
+d4eefa80	Spricht den markierten Text in einem anderen Programm aus.
+f5f88c1a	Ausgewählten Text als Notiz speichern
+98586920	Erstellt eine Notiz zu dem markierten Text.
+e39c6e9d	Fenster verschieben
+713e2a5d	Platziert die obere linke Ecke eines Fensters an einer Pixelposition.
+62a8a1d9	Alle Fenster anordnen
+24bf7d80	Stellt alle geöffneten Fenster nebeneinander und untereinander.
+d9b07570	Alle anderen Fenster minimieren
+79e1f551	Lässt nur ein Fenster offen und minimiert den Rest.
+31f4e669	Alle Fenster eines Programms schließen
+2624d7c7	Bittet jedes Fenster eines Programms, sich zu schließen.
+423919c2	Fenster transparent machen
+fc2dfffb	Lassen Sie, was hinter einem Fenster liegt, durchscheinen. 0 macht es wieder fest.
+6a00788f	Virtuellen Desktop schließen
+6d734726	Schließt den aktuellen virtuellen Desktop. Seine Fenster werden zum nächsten verschoben.
+6be6cb29	Startmenü öffnen
+e9443a90	Öffnet oder schließt das Startmenü.
+e9faed76	Emoji-Auswahl öffnen
+f0529ebe	Öffnet das Fenster mit Emojis, Symbolen und Bildern von Windows.
+f451552e	Wählen Sie, wie die Bildschirme genutzt werden
+87c01d18	Öffnet die Auswahl zwischen einem, beiden oder einem erweiterten Bildschirm.
+711cff04	Ein Fenster fotografieren
+2c6c821f	Speichert ein Bild eines einzelnen Fensters in Bilder, NEXUS.
+f33098be	Liste der Programmlautstärken
+c8f8333c	Programme, die den Lautsprecher nutzen, mit ihrer eigenen Lautstärke.
+f92a864d	Lautstärke eines Programms ändern
+9ea5d6b0	Macht ein einzelnes Programm lauter oder leiser.
+14b5789c	Ein Programm stummschalten
+fee7611d	Stellt ein einzelnes Programm stumm oder lässt es wieder hören.
+57e6d1d9	Abspielenes lesen
+2b72f118	Titel, Künstler und Position der abgespielten Musik oder des Videos.
+70b58de8	Taskleisten-Buttons verschieben
+92725ad0	Positioniert die Taskleisten-Buttons links oder in der Mitte.
+c21ae19f	Dateiendungen anzeigen oder ausblenden
+30d4d1ad	Bestimmt, ob Explorer Endungen wie .docx anzeigt.
+97ef5236	Ausgeblendete Dateien anzeigen oder ausblenden
+33c6ca3b	Bestimmt, ob Explorer versteckte Dateien anzeigt.
+37e5636e	Ändert die Mausgeschwindigkeit
+abaaa937	Macht den Mauszeiger schneller oder langsamer.
+4cb332b3	Tauscht die Maustasten
+36399abf	Tauscht die linke und rechte Maustaste für Linkshänder oder stellt sie wieder her.
+0309dd77	Verknüpfung auf dem Desktop erstellen
+64bb39c0	Erstellt eine Verknüpfung zu einer Webseite auf dem Desktop.
+e3e88657	Datum und Uhrzeit lesen
+a654cdfc	Datum, Uhrzeit, Zeitzone und Kalenderwoche.
+9d630e78	Lassen Sie den Benutzer eine Datei auswählen
+7139b7f1	Öffnet das Datei-Fenster von Windows. Die ausgewählte Datei wird dann gelesen und kann für den Rest der Sitzung verwendet werden.
+ef6489ee	Lassen Sie den Benutzer einen Ordner auswählen
+1b7e9dfb	Öffnet das Ordnerfenster von Windows. NEXUS kann dann die Dateien im ausgewählten Ordner verwenden.
+3db45afb	Word-Dokument erstellen
+049fcc92	Erstellt eine Word-Datei aus Markdown mit Überschriften, Listen und Tabellen in Documents, NEXUS.
+111cea19	Excel-Tabelle erstellen
+2b86784b	Erstellt eine Excel-Datei aus Zeilen, getrennt durch Zeilenumbrüche und Semikolons, oder eine Markdown-Tabelle. Eine Zeile # Name beginnt ein neues Blatt, und = beginnt eine Formel.
+52f9dc21	Erstellt eine PowerPoint-Präsentation
+c2e72ab5	Erstellt Folien aus Markdown. Jede Überschrift # oder ## beginnt eine Folie.
+7fb986cc	Erstellt eine PDF
+b8dbe64e	Erstellt eine PDF aus Markdown mit Überschriften, Listen und Tabellen in Documents, NEXUS.
+411b5491	Erstellt eine Textdatei
+b3d49354	Erstellt eine Textdatei jeglicher harmloser Art, wie json, xml, yaml, svg, tex, ics oder srt. Programme und Skripte werden abgelehnt.
+0e6f0428	Konvertiert ein Dokument
+0664171e	Erstellt das lesbare Dokument erneut als Word, PDF, HTML, Markdown, Text, Excel oder CSV daneben.
+3c9a29b8	Liest eine Tabelle
+319d38cc	Zeilen eines Blattes einer Excel- oder OpenDocument-Datei, mit den Namen aller Blätter.
+4afbf8ee	Fasst eine Spalte zusammen
+f179ee4f	Summiert, mittelt, findet die kleinste und größte Zahl einer Spalte in einer Tabellenkalkulations- oder CSV-Datei.
+8d615e58	Ersetzt Wörter in einer Datei
+13d40b2b	Ersetzt Wörter in einer Textdatei, nachdem eine Kopie erstellt wurde.
+4d3b34b8	Fügt zu einer Datei hinzu
+d7e939ea	Fügt Text am Ende einer Textdatei in einem autorisierten Ordner hinzu.
+f556593c	Benennt mehrere Dateien um
+91d9ff43	Ersetzt einen Teil der Namen aller Dateien in einem Ordner. Es wird nichts überschrieben.
+8917e50f	Listet den Inhalt eines Archivs auf
+99864fbe	Namen und Größen der Dateien in einer ZIP.
+781bdef8	Datei in Archiv lesen
+e42d9f88	Eine Datei in einer ZIP ohne Entpacken lesen.
+f9d91b4c	PDF-Dateien zusammenfügen
+273c2aca	Mehrere PDF-Dateien nacheinander in eine neue einfügen. Ein Pfad pro Zeile.
+d6f9475e	Seiten aus einem PDF entfernen
+f89f7b10	Bestimmte Seiten eines PDF in eine neue Datei schreiben.
+b8b7fe07	Seiten eines PDF umblättern
+c43042aa	Alle Seiten eines PDF umblättern und eine neue Datei schreiben.
+57494299	Seitenanzahl eines PDF zählen
+1e55141f	Anzahl der Seiten eines PDF.
+ecfac3b0	Bilder in ein PDF einfügen
+0a4ec024	Erstellt ein PDF mit einem Bild pro Seite. Ein Pfad pro Zeile.
+91f9d2e1	Text in einem Bild lesen
+fcc92aa7	Erkennt Wörter in einem Foto, Scan oder Screenshot auf diesem Computer.
+41595e35	Bilddetails lesen
+df75fc64	Breite, Höhe und Größe eines Bildes.
+a1a1dd45	Bild konvertieren
+4033fbbb	Schreibt ein Bild erneut als png, jpg, bmp, tiff oder gif. Liest auch HEIC-Fotos, falls Windows dies kann.
+c28618c8	Bildgröße ändern
+0ef818cd	Bild verkleinern oder vergrößern
+037e933f	Bild drehen
+00540977	Gedrehte Kopie eines Bildes erstellen
+5217723f	Bildausschnitt erstellen
+06fd4680	Bildausschnitt in neue Datei speichern
+300f9d70	Aufnahme starten
+be15079e	Sprache in Audio- oder Video-Datei in Text umwandeln
+132719bc	WhatsApp-Nachricht vorbereiten
+a9ed144e	WhatsApp mit Nachricht öffnen. Sie senden sie ab.
+7ea81559	Textnachricht vorbereiten
+6b71db07	Textnachrichtenprogramm mit Nachricht öffnen. Sie senden sie ab.
+878c3ec1	Anruf vorbereiten
+52c88f3d	Windows-Telefonprogramm mit Nummer öffnen. Sie starten den Anruf.
+766976fb	Ereignis in anderes Kalenderprogramm übertragen
+bd6919df	Ereignis in Outlook oder anderes Windows-Kalenderprogramm öffnen, wo Sie es speichern. Nur wenn Sie ein solches Programm nennen. Andernfalls create_event verwenden.
+07286c78	Kontaktkarte erstellen
+24a5d38c	Kontaktdatei erstellen und öffnen, damit sie gespeichert werden kann.
+e34c3db8	Auf einer Website suchen
+57cb87e0	Suche einer bekannten Seite im Browser öffnen.
+1aeeee5a	Webanwendung öffnen
+f4ae910e	Öffnet eine bekannte Webanwendung oder ein neues leeres Dokument darin.
+31b2a9f9	Ein gesprochenes Gespräch starten
+44554e2c	Öffnet das kleine Fenster, in dem NEXUS zuhört und laut antwortet.
+951488ca	Meeting-Notizen erstellen
+f10a24c4	Notiert, was in einem Anruf, Meeting oder einer Lektion vom Mikrofon und vom Computerton gesagt wird, und fasst es zusammen, wenn Sie stoppen. Verwenden Sie Stopp, um es zu beenden.
+124aecf2	NEXUS-Fenster anordnen
+31a9407e	Sidebar nach links, nach rechts verschieben oder frei lassen oder alle Karten an ihren Platz zurücksetzen.
+b6ad6719	KI-Modell ändern
+99c37e07	Ändert das antwortende Modell anhand eines Teils seines Namens.
+1cfecbb7	Automatischen Modellwechsel ein- oder ausschalten
+9ad2c23e	Entscheidet, ob ein anderes Modell antwortet, wenn das ausgewählte nicht kann.
+16a1f6fa	Sidebar ändern
+acc606d8	Macht die NEXUS-Sidebar breit oder schmal.
+7cf2e5ef	Klarer Himmel
+82a4ba39	Teilweise bewölkt
+ec159250	Bewölkt
+047e09df	Nebel
+8e2c1e4d	Nieselregen
+09d001f3	Regen
+04b0f712	Schnee
+77b394c8	Duschen
+e135e0f1	Schneeregen
+851893f2	Gewitter
+cc200e59	Unbekannt
+9232fda1	Speicher fast voll
+327fa1ae	Speicher füllt sich
+03228ef9	Speicher fast voll
+6e363a91	Hohe Speichernutzung
+a4346501	Prozessor sehr beschäftigt
+fd9aa960	Akku niedrig
+3fca2efb	Computer läuft heiß
+da1824f1	Ein Neustart würde helfen
+190d4dbb	Papierkorb kann geleert werden
+67751f62	Fokus-Sitzung gestartet
+884a395f	Fokus-Sitzung beendet
+ccb7e1a4	Systemstatus anzeigen
+d6b70e5f	Ausgeführte Programme auflisten
+bbcfff6c	Kalender öffnen
+cd7294c1	Dateien finden
+53c0467c	Datei öffnen
+dba6ac72	Notiz erstellen
+ef84df6b	Aufgabe erstellen
+e55b3b13	Aufgaben auflisten
+040ec436	Aufgabe erledigen
+18ad97b8	Erinnerung erstellen
+c59f267c	Dokument schreiben
+cfd2091e	Workflow ausführen
+24453b09	Datei löschen
+088d7200	Aktuelle CPU-, Speicher-, Festplatten-, Akku-, Netzwerk- und Betriebszeitwerte dieses Computers. Verwenden Sie dies für Fragen zum Zustand des Computers.
+b0d3d4b5	Ausgeführte Programme mit CPU- und Speicherverbrauch, absteigend nach Speicherverbrauch.
+8e5d9cdf	Öffnet eine installierte Anwendung aus dem Startmenü.
+706f11c3	Öffnet eine Webseite im Standardbrowser.
+b52a00e7	Zeigt den NEXUS-Kalender mit Aufgaben und Erinnerungen an.
+d44af8ec	Findet Dateien nach Namen in den vom Benutzer autorisierten Ordnern.
+970338bd	Durchsucht den Text von Dokumenten in den vom Benutzer autorisierten Ordnern. Gibt passende Auszüge zurück.
+ef909075	Liest eine Text-, Code-, PDF- oder Word-Datei in einem autorisierten Ordner.
+c2606425	Öffnet eine Datei in ihrer Standardanwendung. Programme und Skripte werden abgelehnt.
+c6b41f28	Speichert eine Notiz in NEXUS.
+eb638be6	Fügt eine Aufgabe in die Missionszeitleiste ein.
+7d7d6e57	Listet die Aufgaben des Benutzers mit ihren IDs und Status auf.
+c45a3cea	Aufgabe als erledigt markieren.
+0903123d	Erinnerung erstellen, die zu einer Windows-Benachrichtigung zur angegebenen Zeit führt.
+0d43e5ee	Erstellt ein neues Dokument im NEXUS-Ordner unter Dokumente. Bestehende Dateien werden nie überschrieben.
+66dbddf5	Führt einen der gespeicherten Arbeitsabläufe des Benutzers nach Name aus.
+0dc54fd8	Verschiebt eine Datei in den Papierkorb.
+37ff9bf7	Sehr klein und schnell. Gut für kurze Fragen.
+9c7bc964	Schneller Allgemeinassistent, der Desktop-Tools nutzen kann.
+f4667ea4	Starkes Schlussfolgern und Mathematik für seine Größe.
+871e1e70	Kleines mehrsprachiges Modell, das Bilder liest.
+867d7aad	Kompakter Assistent mit Bildeingabe und Tools.
+691b6c44	Gut ausbalanciert: Tools, Bilder, Code und viele Sprachen.
+e18d7d5e	Angenehmes Schreiben und Bildeingabe. Kann keine Desktop-Tools nutzen.
+9a59e38e	Effizienteres neueres Gemma mit Bildern und Tools.
+52f82a3d	Höherwertige Antworten. Benötigt einen leistungsfähigen Computer.
+9289729f	Starkes Schlussfolgern und Codieren.
+efed2b2c	Hochwertiges Schreiben und Bildverständnis.
+328e82ae	Läuft vollständig auf der Grafikkarte
+d05f0757	Läuft auf dem Prozessor
+7b8865f7	Läuft auf dem Prozessor, nutzt viel Speicher
+027a3f9c	Benötigt mehr Speicher als dieser Computer hat
+623c7f5d	Aufgabe abgeschlossen
+9717ae35	Workflow gestartet
+d0504421	Workflow abgeschlossen
+07bcf239	Neues Gespräch begonnen
+81d72bb9	KI-Antwort erhalten
+41dd92ae	Antwort gestoppt
+1f7b826c	Gesprächsverlauf aktualisiert
+4049a6fc	Modell installiert
+c00ac2bf	Modell-Download gestoppt
+2aacceaa	Modell entfernt
+ac15192b	Sprache installiert
+639d1671	Sprache verbessert
+4e52cadc	Aufgabe erstellt
+7a16e1d1	Ordner autorisiert
+74884fd3	Sicherung erstellt
+0f8fcec7	Sicherung wiederhergestellt
+228d76f1	Daten gelöscht
+a6757b5d	Kalender importiert
+0aa1783f	Lokale KI-Laufzeit gestartet
+02e2824a	Modelldatei hinzugefügt
+920d5d9c	Lokale KI-Laufzeitumgebung installiert
+f26b1a52	Besprechungsnotizen begonnen
+cc559192	Besprechungsnotizen sind fertig
+3b99e078	Systemmonitor aktiv
+ef93f211	Aus Schlafmodus wiederhergestellt
+86a1de51	Systeminformationen aktualisiert
+ce0bdf74	Plugin hinzugefügt
+ed96531b	KI-Modell gefunden und ausgewählt
+40729b73	KI-Anbieter verbunden
+ee802df5	Update heruntergeladen
+676409df	Update verfügbar
+a41be8c3	Offline-Spracherkennung installiert
+980ac055	Beschädigte Daten wurden beiseitegelegt
+3055a4dc	Hohe CPU-Auslastung
+16728147	Hohe Speichernutzung
+55dd3c28	Geringer Speicherplatz
+e774d890	Niedriger Batteriestand
+32bc0ad0	Kalender lesen
+d02f0168	Die Termine und Ereignisse des Nutzers zwischen zwei Daten aus allen Kalendern in NEXUS. Verwenden Sie dies für jede Frage zu Plänen, wie heute, morgen oder nächste Woche.
+3e842db9	Ereignis finden
+e40d3916	Durchsucht die Kalender des Nutzers nach Wörtern im Titel, Ort oder Notiz.
+980487c5	Freie Zeit finden
+40a9b6c4	Freie Stunden eines Tages zwischen den Terminen im Kalender.
+f91f77ab	Einen Termin hinzufügen
+5b98f10a	Trägt einen Termin in den Kalender des Nutzers in NEXUS ein.
+5d014549	Einen Termin löschen
+df6437cc	Löscht einen Termin aus dem eigenen Kalender des Nutzers. Wiederholte Termine werden vollständig gelöscht.
+d3ad49bd	Sehr klein und oft fehlerhaft. Nur für Computer mit wenig Speicher.
+1707daaa	Schnelle Antworten in vielen Sprachen auf einem normalen Laptop.
+2d4225e2	Bessere Antworten und bessere Nutzung von Aktionen. Für Computer mit 16 GB Speicher oder einer Grafikkarte.
+7dda733e	Alltag
+ab55c08b	Wissen
+cbf40866	Nachrichten
+52f50eae	Startseite
+d1d11cf8	Freizeit
+dbc51e80	Arbeit
+b34b4bef	Geld
+7bef93ba	Entwickler
+cd0cf113	Server
+de9c06c8	Programme
+a1f3dd10	Wikipedia
+ecfe9578	Durchsucht Wikipedia in jeder Sprache und informiert über historische Ereignisse an einem bestimmten Tag.
+cebbdd9a	Wikipedia durchsuchen
+78ecd07d	Findet Artikel aus der englischen Wikipedia mit einem kurzen Auszug.
+c379fce1	Was geschah an diesem Tag
+41720ade	Wichtige historische Ereignisse an einem Tag des Jahres.
+d9d036b1	Bücher
+bc4bcc35	Findet Bücher, Autoren und Jahre in der Open Library sowie kostenlose Hörbücher von LibriVox.
+b0147df0	Bücher finden
+b0bffbc6	Findet Bücher nach Titel, Autor oder Thema.
+3fbb04e0	Kostenlose Hörbücher finden
+d037fa22	Findet kostenlose Hörbücher, die von Freiwilligen vorgelesen wurden.
+bace9260	Wissenschaftliche Arbeiten
+043ba4c8	Findet wissenschaftliche Arbeiten mit ihren Autoren und Links in Crossref und Europe PMC.
+e3dd2009	Arbeiten finden
+b24d4804	Findet wissenschaftliche Arbeiten zu jedem Thema.
+8fb818f8	Medizinische Arbeiten finden
+e85e82e1	Findet Arbeiten über Medizin und Biologie mit ihren Zusammenfassungen.
+3b0abd79	Wörter und Reime
+c5b738e2	Synonyme, Antonyme, Reime und Wörter, die zu einer Bedeutung passen, auf Englisch.
+b92b1078	Synonyme finden
+e2bf4f47	Wörter mit gleichem oder ähnlichem Sinn.
+5062452c	Gegenteile finden
+4bd58935	Wörter mit entgegengesetztem Sinn.
+c6914d06	Reime finden
+c5fd764a	Wörter, die reimen.
+986cc064	Ein Wort für eine Bedeutung finden
+4fe22f2f	Das gesuchte Wort aus einer Beschreibung.
+55d54d8f	Übersetzer
+f8634350	Übersetzt kurze Texte zwischen vielen Sprachen mit MyMemory, auch wenn das KI-Modell die Sprache nicht gut kennt.
+a412eafc	Mit MyMemory übersetzen
+ab0a7618	Übersetzt einen kurzen Text, bis zu 500 Zeichen.
+55913b33	Tiere und Pflanzen
+bb0a916e	Namen, Familien und Bilder von Tieren und Pflanzen aus iNaturalist.
+243b4f99	Ein Tier oder eine Pflanze finden
+57e3c86b	Gängige und wissenschaftliche Namen, Anzahl der Sichtungen und ein kurzer Text.
+3436d982	Länder in Zahlen
+61b4af45	Bevölkerung, Wirtschaft, Lebenserwartung und mehr für jedes Land, von der Weltbank.
+cce100fb	Zahlen eines Landes
+5a81df50	Eine Kennzahl eines Landes der letzten Jahre.
+39b6eb2d	Bibel
+a887b55b	Liest Bibelverse und -passagen in verschiedenen Übersetzungen.
+371c5b8c	Bibelpassage lesen
+d4a64bf3	Der Text eines Verses oder einer Passage.
+428be4a0	Koran
+781cdd67	Liest Koranverse auf Arabisch und in Übersetzung.
+a9993c80	Koranvers lesen
+9bfb7719	Der Text eines Verses.
+91fb442a	Kunst
+2cb0782a	Kunstwerke mit Künstler und Jahr vom Art Institute of Chicago.
+ed4dd808	Kunstwerke finden
+419be4d2	Findet Gemälde und andere Werke nach Künstler, Titel oder Thema.
+eebe77c0	Tech-Nachrichten
+bc387346	Was Menschen im Technologiebereich lesen: Hacker News und DEV.
+48bd97e0	Hacker News Startseite lesen
+1c1da77a	Die meistgelesenen Technologiegeschichten des Tages.
+9468af8c	Technologiegeschichten suchen
+2f4e6433	Findet Geschichten und Diskussionen zu Technologie.
+47076a29	Artikel für Entwickler finden
+ef2890e6	Neue Artikel auf DEV zu einem Thema.
+c1c43225	Weltraum
+7aa5823c	Raketenstarts, Weltraumnachrichten und aktueller Standort der Raumstation.
+4445ada2	Weltraumnachrichten lesen
+3190ad23	Die neuesten Artikel über Raumflüge.
+a732b7fb	Nächste Raketenstarts
+39740cf4	Die nächsten Raketenstarts weltweit.
+e2ad92a9	Wo ist die Raumstation
+dec1b995	Position, Höhe und Geschwindigkeit der Internationalen Raumstation.
+85232ea9	Erdbeben
+d9c1a766	Die neuesten Erdbeben weltweit, gemeldet vom USGS.
+c33ffc5c	Neueste Erdbeben
+db160344	Erdbeben der letzten Tage, neueste zuerst.
+1ea50394	Rezepte
+f1b16994	Rezepte aus aller Welt mit Zutaten und Schritten.
+d919c9f1	Rezept finden
+600c29ff	Findet Rezepte nach dem Gerichtenamen.
+5131c78e	Gericht vorschlagen
+61d53fd5	Ein zufälliges Rezept für diejenigen, die nicht wissen, was sie kochen sollen.
+1e4b5eb5	Kochen mit einer Zutat
+866ba05b	Gerichte, die eine Zutat verwenden.
+b557c263	Lebensmittel
+b9e592d9	Zutaten, Nährwerte und Nutri-Score von verpackten Lebensmitteln, per Barcode, von Open Food Facts.
+942e4bef	Lebensmittelprodukt suchen
+a3d1877c	Zutaten und Nährwerte eines Produkts anhand seines Barcodes.
+7eb9f802	Musik und Podcasts
+ad34f4a7	Findet Lieder, Alben und Podcasts im Apple-Katalog.
+62a04824	Lieder finden
+7080a35f	Lieder nach Titel oder Künstler, mit Album und Jahr.
+5a879a33	Podcasts finden
+0fe713f4	Podcasts zu einem Thema.
+5675f954	Radio
+770e0f9f	Über 50.000 Radiosender aus der ganzen Welt, direkt in Ihrem Browser.
+7bb91dca	Radiosender finden
+b48ad6a9	Findet Radiosender nach Namen.
+6fe4297b	Radiosender eines Landes
+56e61833	Die beliebtesten Radiosender eines Landes.
+aad6b358	Fernsehserien
+a4d8c71e	Serien mit Handlung, Status und nächster Folge, von TVmaze.
+ba3d854e	Eine Fernsehserie finden
+d160ec4d	Worum es in einer Serie geht, wann sie läuft und wie sie bewertet wird.
+9c1f25de	Nächste und letzte Folge
+d3733a51	Die letzte und die nächste Folge einer Serie.
+92f82c07	Videospiele
+1071c3b7	Preise und Angebote für PC-Spiele auf Steam und anderen Shops.
+42a6bcf9	Angebote für ein Spiel finden
+93c08837	Der günstigste Preis für ein PC-Spiel.
+cf29479e	Ein Spiel auf Steam finden
+7e7c5c88	Findet Spiele im Steam-Shop mit deren Preis.
+fc920d67	Witze und Quizze
+53dc11e6	Saubere Witze, Quizfragen, weise Sprichwörter und nutzlose Fakten.
+fe662c3c	Erzähle einen Witz
+c223847e	Ein harmloser Witz.
+ea7aee76	Quizfragen stellen
+27e1c501	Quizfragen mit richtigen und falschen Antworten. Stelle sie nacheinander und verrate nicht die Antwort.
+f26ab581	Ein weises Sprichwort zitieren
+832c6010	Ein Sprichwort einer bekannten Person.
+e48e33d7	Erzähle einen nutzlosen Fakt
+d0299af0	Ein überraschender Fakt.
+15baa96f	Kryptowährungspreise
+ef43ba35	Aktuelle Preise von Bitcoin und Tausenden anderer Coins von CoinGecko. Nur zur Information.
+03608acc	Coin-Preise abrufen
+6eeaf09a	Aktueller Preis und Veränderung in 24 Stunden.
+b0071a7a	Eine Coin finden
+bd9ea282	Der Name, unter dem CoinGecko eine Coin kennt.
+aacbb2c9	Remote-Jobs
+4d9debc9	Offene Positionen, die von überall erledigt werden können, von Remotive.
+ee00dbac	Remote-Jobs finden
+8e796455	Offene Remote-Positionen für einen Beruf finden.
+b22dd5f2	GitHub
+e6633d07	Findet Projekte, Releases und Issues auf GitHub. Mit einem Token kann es auch Issues erstellen.
+7e4e0506	Zugriffstoken
+df148d49	Nur zum Erstellen von Issues und zum Anzeigen privater Projekte benötigt. GitHub, Einstellungen, Entwickler-Einstellungen, Persönliche Zugriffstoken.
+fbde25ac	Projekte auf GitHub finden
+6bb8c839	Findet Open-Source-Projekte.
+6c0a6166	Neueste Projektversion
+bf30f92b	Version, Datum und Notizen der neuesten Version.
+307a610a	Issues eines Projekts lesen
+54a79ba8	Offene Issues eines Projekts.
+1c9fa384	Ein Issue auf GitHub erstellen
+2d68f728	Erstellt ein neues Issue in einem Projekt. Benötigt ein Token.
+124f4ba5	Code-Pakete
+3972c86b	Versionen und Beschreibungen von Paketen für JavaScript, Python und Rust.
+9d92c002	JavaScript-Pakete suchen
+012dc306	Sucht Pakete auf npm.
+2da952d2	Python-Paket nachschlagen
+2e26b0e5	Version und Beschreibung eines Pakets auf PyPI.
+36ca144d	Rust-Pakete suchen
+b1825707	Sucht Pakete auf crates.io.
+f6ac2f83	Stack Overflow
+63858f9a	Fragen und Antworten von Programmierern.
+8f3226ed	Stack Overflow durchsuchen
+106a24f7	Findet Fragen mit der Anzahl der Antworten.
+df948dd4	Internetnamen
+78c37503	Wer einen Internetnamen registriert hat, bis wann und wohin er führt.
+30e7e1aa	Internetnamen nachschlagen
+45a667f7	Registrierungsdaten und Status einer Domain.
+fb790e2d	Adresse eines Namens nachschlagen
+e0de1e64	DNS-Einträge einer Domain.
+be79dfb0	Kurzlinks
+fc6c4634	Erstellt eine Kurzadresse aus einer langen mit is.gd.
+66ee3d7b	Link kürzen
+c32d5b48	Erstellt eine kurze Adresse. Die lange wird an is.gd gesendet und wird öffentlich.
+76aec480	Postleitzahlen
+7f5b3fda	Welche Stadt gehört zu einer Postleitzahl.
+99a7a8b8	Postleitzahl suchen
+d7346438	Stadt und Region einer Postleitzahl.
+cb87b431	Höhen und Flüsse
+5b02fb1b	Höhe über dem Meer, Wellen und Flussverlauf für jeden Punkt auf der Karte, von Open-Meteo.
+2c64be33	Höhe über dem Meer
+e5fba194	Höhe eines Ortes in Metern.
+533b541f	Wellen an einer Küste
+ba124cd0	Aktuelle Wellenhöhe und -richtung.
+bd7b8ef7	Orte auf der Karte
+d086e00b	Findet Adressen und Orte mit ihrer Position in OpenStreetMap.
+47ba9456	Ort finden
+cd06fe54	Adresse und Position eines Ortes.
+30f020ac	Nachrichten an mein Telefon
+640085c9	Sendet Nachrichten von NEXUS an Ihr Telefon mit der kostenlosen App ntfy. Kein Konto erforderlich.
+2b6d6fa5	Ihr geheimes Thema
+f65b4450	Installieren Sie die App ntfy auf Ihrem Telefon, drücken Sie plus und geben Sie ein Wort ein, das niemand erraten kann. Geben Sie dasselbe Wort hier ein.
+82436d4e	Nachricht an mein Telefon senden
+5f114359	Sendet eine kurze Nachricht an das eigene Telefon des Benutzers.
+888a3b76	Telegram
+5574b4dd	Sendet Nachrichten an Sie selbst oder eine Gruppe über Ihren eigenen Telegram-Bot.
+c8306daf	Token Ihres Bots
+9e2d4838	Schreiben Sie @BotFather in Telegram, senden Sie /newbot und kopieren Sie das Token.
+2d38b5bc	Nummer des Chats
+68ab4f10	Schreiben Sie zuerst Ihrem Bot. @userinfobot zeigt Ihnen Ihre eigene Nummer.
+2258ed1c	Telegram-Nachricht senden
+748ed404	Sendet eine Nachricht über den Bot des Benutzers.
+c839636f	Discord
+77f93d68	Postet Nachrichten in einem Kanal Ihres Discord-Servers.
+10370e46	Webhook-Adresse
+355ebf47	Öffnen Sie in Discord die Einstellungen des Kanals, Integrationen, Webhooks und kopieren Sie die Adresse.
+72ebb7d0	Auf Discord posten
+0ef36088	Postet eine Nachricht in dem Kanal des Benutzers.
+90582dc7	Slack
+f830da7c	Postet Nachrichten in einem Kanal Ihres Slack-Arbeitsbereichs.
+6467ecf4	Erstellen Sie eine App unter api.slack.com/apps, aktivieren Sie eingehende Webhooks und kopieren Sie die Adresse.
+c906d840	Auf Slack posten
+6ac8f76b	Todoist
+3e9e74b0	Liest und fügt Aufgaben in Todoist hinzu.
+b72c4cb2	API-Token
+52155fa1	Todoist, Einstellungen, Integrationen, Entwickler.
+721ae497	Meine Todoist-Aufgaben lesen
+5fa85de4	Die offenen Aufgaben des Benutzers in Todoist.
+d5f82efd	Aufgabe zu Todoist hinzufügen
+4d4ca234	Fügt eine Aufgabe in Todoist hinzu.
+ffaa2524	Notion
+054b5bec	Durchsucht Ihre Seiten in Notion und fügt Notizen hinzu.
+42e06673	Geheimnis der Integration
+16d43b2d	Erstellen Sie eine Integration unter notion.so/my-integrations und kopieren Sie ihr Geheimnis. Teilen Sie dann Ihre Seiten mit ihr.
+f31a5da1	ID der Seite für neue Notizen
+2c8bc1be	Die letzten 32 Zeichen der Seitenadresse.
+63fe69e9	In Notion suchen
+7beb977a	Findet Seiten, die der Benutzer mit dieser Verbindung geteilt hat.
+3592cdde	Seite in Notion hinzufügen
+6a04f4ca	Fügt eine Seite mit einem Text unter der ausgewählten Seite hinzu.
+36a11db6	Home Assistant
+bd0dac70	Lichter, Steckdosen, Heizung und Sensoren Ihres Zuhauses.
+700560f3	Adresse
+942cfdec	Zum Beispiel http://homeassistant.local:8123
+765ca26f	Langfristiger Zugriffstoken
+8c0a7f72	Öffnen Sie in Home Assistant Ihr Profil, Sicherheit, Langfristige Zugriffstoken.
+dda3e6a4	Ein Gerät zu Hause lesen
+c2db76e1	Zustand einer Lampe, Steckdose oder eines Sensors in Ihrem Zuhause.
+6c6c62b6	Geräte zu Hause auflisten
+2056c922	Alle Geräte mit ihrem Zustand.
+2a9fd088	Ein Gerät zu Hause schalten
+501556ed	Schaltet ein Gerät ein oder aus.
+7c15fe1e	Zapier, Make und IFTTT
+b221856b	Starten Sie Ihre eigenen Automatisierungen in Zapier, Make, n8n oder IFTTT, die Tausende anderer Dienste erreichen.
+126c56ce	Erstellen Sie dort einen Trigger vom Typ „Webhook“ und kopieren Sie dessen Adresse.
+7d64200e	Meine Automatisierung starten
+1d6d7077	Sendet einen Text an die von Ihnen erstellte Automatisierung.
+ffa34bf9	DeepL
+5452296a	Sehr gute Übersetzungen mit Ihrem eigenen kostenlosen DeepL-Schlüssel.
+35201ffb	DeepL API Kostenloser Schlüssel
+082a9440	Erstellen Sie ein kostenloses Konto unter deepl.com/pro-api und kopieren Sie den Schlüssel.
+795913e9	Mit DeepL übersetzen
+32dc3442	Text übersetzen
+a33cfafb	Wolfram Alpha
+03b09a4b	Genaue Antworten in Mathematik, Physik und Fakten, mit Ihrem eigenen kostenlosen Schlüssel.
+df5f2d89	App-ID
+c8b1f2d7	Erstellen Sie unter developer.wolframalpha.com eine App für die LLM API und kopieren Sie die App-ID.
+c436672e	Wolfram Alpha fragen
+a623d7b0	Berechnet und beantwortet Fragen mit Fakten.
+9336685e	Lernhilfe
+22a8befc	Lernbefehle: Quiz mich, Karteikarten, wie ein Lehrer erklären, Lernplan.
+d5e00d09	Testen Sie mich zu einem Thema
+b6410212	Karteikarten erstellen
+2d93c7fb	Wie ein geduldiger Lehrer erklären
+48308951	Lernplan erstellen
+de5b772a	Für eine Prüfung zusammenfassen
+96ffa6e5	Schreibhilfe
+8ad0583d	Textbefehle: korrigieren, höflich machen, kürzen, E-Mail beantworten.
+ba2df939	Text korrigieren
+b40f99f0	Text höflich machen
+4a56b842	Text kürzen
+e6bd7a26	E-Mail beantworten
+22cf2e68	Stellenbörse
+b64c57a3	Befehle für Anwendungen: Lebenslauf, Anschreiben, Probeinterview.
+d3d0037c	Lebenslauf verbessern
+482f1058	Anschreiben verfassen
+d61ce834	Interview üben
+8ec4b7fe	Programmierhilfe
+8608275f	Befehle für Code: überprüfen, erklären, Tests, Fehler finden.
+543d196a	Code überprüfen
+c8b606d9	Tests schreiben
+04e7f201	Fehler finden
+5bdac40b	Suchmuster erstellen
+0aa30322	Arbeit und Planung
+eeefc10b	Befehle für Büro: Protokoll, Entscheidung, Plan, Ideen.
+8649ae75	Protokoll erstellen
+7b63a7a7	Hilf mir bei der Entscheidung
+cdda302c	Projekt planen
+c6ed8519	Ideen sammeln
+85d7453a	Sprachkurse
+aace47a1	Befehle zum Sprachenlernen: Konversation, Vokabular, Korrekturen.
+f4688822	Konversation üben
+155c54a7	Vokabular lernen
+ebde1bb3	DeepWiki
+20b746f8	Beantwortet Fragen zu jedem öffentlichen Projekt auf GitHub.
+16c0b535	Microsoft Learn
+6cb9a4a4	Die offizielle Dokumentation von Windows, Office, Azure und .NET.
+ffeb30b1	Kontext7
+6d8e194d	Aktuelle Dokumentation von Tausenden von Programmierbibliotheken.
+b0894345	Hugging Face
+b2109eda	Findet KI-Modelle, Datensätze und Paper.
+8bd426bf	Exa Web-Suche
+92a3810a	Durchsucht das Web und liest die gefundenen Seiten.
+6ac2bd16	Kiwi Flüge
+95c1daf0	Findet Flüge mit Preisen und Buchungslinks.
+bd587d20	Trivago Hotels
+0ff3d4df	Findet Hotels mit Preisen für Ihre Daten.
+f32ff204	AWS Dokumentation
+61ac6c48	Die offizielle Dokumentation von Amazon Web Services.
+9026dadc	Cloudflare Dokumentation
+9e318ba3	Die offizielle Dokumentation von Cloudflare.
+c3061116	Playwright Browser
+7d05583a	Lässt den Assistenten einen eigenen Browser bedienen: Seiten öffnen, klicken und Formulare ausfüllen. Benötigt Node.js.
+28fd109e	Dateiserver
+50fec5a1	Liest und schreibt Dateien in einem von Ihnen gewählten Ordner. Benötigt Node.js.
+06357afd	Ordner
+f49fd418	Der Assistent kann alles darin lesen und ändern.
+4ce8c433	Wissensgraph
+f7add3b5	Erinnert sich an Personen, Dinge und wie sie zusammengehören. Benötigt Node.js.
+d4d78d0c	Schrittweises Denken
+12d589f6	Hilft einem Modell, schwierige Probleme in kleinen Schritten zu bearbeiten. Benötigt Node.js.
+0ac47ed5	Unbekannte Einstellungsseite.
+7795d265	Diese Einheiten messen unterschiedliche Dinge.
+57164945	Diese Einheit ist unbekannt. Verwenden Sie Symbole wie km, mi, kg, lb, c, f, l, gb.
+acd29b7d	Verwenden Sie Datumsangaben wie 2026-01-31.
+beca70a0	Das ist kein Ordner.
+d64f21a9	Nur einzelne Dateien können verschoben oder kopiert werden.
+8c3ee828	Eine Datei mit diesem Namen existiert bereits. Es wurde nichts geändert.
+96d3227e	Dieser Name kann unter Windows nicht verwendet werden.
+1340a74a	Eine Fokus-Sitzung dauert zwischen 1 und 240 Minuten.
+19bb9aa3	Diese Suche ist ungültig.
+8e4af69c	Dieser Ort ist ungültig.
+b49016c1	Kein Ort ist bekannt. Bitte geben Sie Ihre Stadt an oder legen Sie diese in Einstellungen > Allgemein fest.
+eeb4bbcb	Windows hat keine E-Mail-Anwendung eingerichtet.
+99e632bd	Dieser Ordner existiert noch nicht.
+d77a134e	Dieser Ordner existiert bereits.
+983d061f	Geben Sie den vollständigen Pfad zu einer Datei an.
+22882aac	Der Dateityp kann nicht geändert werden.
+a1ac69b7	Diese Aufgabe existiert nicht mehr.
+5203b890	Diese Erinnerung existiert nicht mehr.
+a7d07659	Ein Timer läuft zwischen 1 und 1440 Minuten.
+854c6549	Keine Erinnerung enthält diese Wörter.
+bc92d512	Diese Notiz existiert nicht mehr.
+cce2fc02	Das ist keine gültige E-Mail-Adresse.
+f562ebca	Unbekannter Aufgabenstatus.
+0f33e947	Wählen Sie eine zukünftige Zeit.
+a359f997	Unbekliche Liste.
+f9548a58	Ein Workflow benötigt zwischen 1 und 30 Schritte.
+fbbe2354	Ein Wartezeitraum kann maximal eine Stunde betragen.
+312fe8a7	Dieser Workflow existiert nicht mehr.
+d9fae5a6	Dieser Workflow läuft bereits.
+8f3deae8	Dieser Kalender existiert nicht mehr.
+e6b181ab	Geben Sie dem Kalender einen Namen.
+76670775	Dieser Kalender stammt von einer anderen Quelle, daher werden seine Termine dort geändert. Sie können einen Termin in Ihren eigenen Kalender kopieren.
+43e74f9e	Dieser Termin existiert nicht mehr.
+0c83fc28	Ein Termin benötigt einen Titel.
+b5f5875d	Diese Wiederholung konnte nicht verstanden werden.
+0dd9577d	In dieser Datei sind keine Termine. NEXUS liest Kalenderdateien, die auf .ics enden, und das .zip-Archiv von Google Kalender.
+6b008053	Wählen Sie die Datei erneut aus.
+72f9855c	Das ist keine gültige Webadresse.
+9a5c6c5a	Verwenden Sie eine Adresse, die mit https:// oder webcal:// beginnt.
+bf607b8b	Dies ist die Seite des Kalenders, nicht seine Daten. Öffnen Sie in Google Kalender die Einstellungen des Kalenders und kopieren Sie die „Geheime Adresse im iCal-Format“.
+bbcd93b7	Dieser Kalender ist zu groß.
+7c409df1	An dieser Adresse gibt es keinen Kalender. Es muss zu Kalenderdaten führen, normalerweise endend auf .ics.
+1e627aa3	Für dieses Land gibt es keine Feiertage.
+6af51231	Diese Feiertage sind bereits in Ihrem Kalender.
+2e494542	Der lokale Modus ist aktiviert, daher liest NEXUS nicht aus dem Internet.
+9cd7960b	Die Adresse dieses Kalenders fehlt. Fügen Sie sie erneut hinzu.
+20002a15	Verwenden Sie ein Datum wie 2026-01-31.
+4cea2fbb	Der letzte Tag muss nach dem ersten innerhalb eines Jahres liegen.
+62a76378	Verwenden Sie eine Zeit wie 08:30.
+e6dc9376	Dieser KI-Anbieter ist nicht konfiguriert.
+653a0818	Es ist noch kein KI-Modell eingerichtet. Öffnen Sie Einstellungen, Lokale Modelle, um eines zu installieren, oder fügen Sie einen Anbieter hinzu.
+73c7da7d	Verwenden Sie ein Format wie `/remind 10m Stretch`.
+c3adf12c	Bitte schreiben Sie zuerst eine Nachricht.
+092391aa	Diese Nachricht ist zu lang. Fügen Sie sie stattdessen als Datei bei.
+c483b7bb	Warten Sie, bis die aktuelle Antwort fertig ist, oder stoppen Sie sie zuerst.
+7301fe81	Nur eine Antwort kann neu generiert werden.
+67d699b8	Nur Ihre eigenen Nachrichten können bearbeitet werden, und sie dürfen nicht leer sein.
+831b8ed0	Der Dienst hat zu lange gebraucht, um zu antworten.
+ef703d97	Das Gespräch hat kein Modell.
+7ea1d1b3	Das Modell hat eine leere Antwort zurückgegeben. Versuchen Sie es erneut oder wählen Sie ein anderes Modell.
+cd438f70	Das Modell hat eine leere Antwort zurückgegeben.
+9ec63b33	Der Benutzer verwendet die Maus oder Tastatur, daher hat NEXUS nicht eingegriffen. Fragen Sie, bevor Sie fortfahren.
+13494758	Windows erlaubt es NEXUS nicht, andere Programme zu lesen.
+dfe674b6	Windows hat nicht geantwortet.
+571f13ac	Dieses Programm antwortet nicht.
+23da97ba	Es ist kein anderes Programm geöffnet.
+675d18f0	NEXUS funktioniert nicht auf diese Weise selbstständig.
+f538dc1b	Windows hat die Eingabe nicht akzeptiert. Das Programm kann möglicherweise als Administrator ausgeführt werden.
+425fc107	Der Benutzer hat die Maus oder Tastatur übernommen, daher hat NEXUS hier angehalten. Fragen Sie, ob fortgefahren werden soll.
+3db69ef8	NEXUS liegt über diesem Bereich. Es funktioniert nicht selbstständig.
+21449e7b	NEXUS schließt und wechselt Fenster durch eigene Aktionen, nicht durch diese Tasten.
+d5653ea4	Dieses Programm zeigt seinen Inhalt nicht anderen Programmen an. Versuchen Sie stattdessen find_on_screen oder read_screen.
+5576957e	Das ist ein Passwortfeld. NEXUS gibt dort niemals etwas ein. Der Benutzer muss dies tun.
+b9cc237c	Das ist ein Befehlsfenster. NEXUS gibt niemals Befehle ein.
+4e79de17	Geben Sie eine Zeile für jedes Feld ein, z. B. Name: Ann.
+41944bc2	Unbekannter Befehl.
+0f90c7d9	Geben Sie den Weg über das Menü an, z. B. Datei > Speichern unter.
+fafe2ee0	Dieses Programm wurde geschlossen.
+9512fc70	NEXUS zieht nichts dorthin.
+2a82134d	Auf dem Bildschirm kann kein Text gesehen werden.
+24478930	Über diesen Ort ist nichts bekannt.
+33581776	Sagen Sie, welche Wörter erscheinen sollen.
+4688ff9d	Dieses Gespräch existiert nicht mehr.
+a754334f	Ein Gespräch benötigt einen Titel.
+4abf55ed	Diese Nachricht existiert nicht mehr.
+63eecac6	Das sieht nicht wie ein gültiger API-Schlüssel aus.
+625f17bb	Diese Daten wurden von einer neueren Version von NEXUS erstellt. Aktualisieren Sie NEXUS, um sie zu öffnen.
+a52864c7	Diese Datei ist kein verwendbares NEXUS-Backup.
+e5f7b2ad	Windows hat den Tastendruck nicht akzeptiert.
+50665f49	Unbekannte Medienaktion.
+6bd8c6dc	Dieser Bildschirm erlaubt es Anwendungen nicht, die Helligkeit zu ändern.
+611192ab	Eine andere Anwendung verwendet die Zwischenablage.
+9cca2896	Die Zwischenablage ist nicht verfügbar.
+81c81910	NEXUS schließt sich nicht auf diese Weise.
+90a6da80	Es ist kein Herunterfahren geplant.
+d335ce56	Windows hat die Anfrage abgelehnt.
+1d34c696	Windows hat ein Bild des Bildschirms nicht zulassen.
+9b2f29ad	Der Monitor konnte nicht gelesen werden.
+92402b28	Windows erlaubt nicht, dieses Fenster zu verschieben. Es kann als Administrator ausgeführt werden.
+5b877b0a	Unbeklite Seite.
+81a97ff2	Es ist nur ein Bildschirm angeschlossen.
+1a260dfd	Windows erlaubt nicht, dieses Fenster zu ändern.
+54ab3094	Kein Fenster ist im Vordergrund.
+b8e6a300	Unbekannter Teil von Windows.
+13ae6850	NEXUS beendet dieses Programm nicht, da Windows es benötigt.
+f4b33e43	Windows erlaubt nicht, dieses Programm zu beenden.
+2f4213db	Unbekannter Energieplan.
+cbe51d0c	Dieser Computer bietet diesen Energieplan nicht an. Viele Laptops haben nur „Ausgewogen“.
+d00e7ae0	Der Ordner Bilder konnte nicht gefunden werden.
+7054a998	Diese Datei ist größer als 100 MB.
+9850a974	In diesem Bild wurde kein Text gefunden.
+cd011eeb	Diese Datei ist beschädigt und konnte nicht gelesen werden.
+b020dbbd	Dieses Archiv konnte nicht gelesen werden.
+9bd5f86a	Das sieht nach einer Binärdatei aus, die NEXUS nicht lesen kann.
+c4f37758	In dieser Datei wurde kein Text gefunden.
+fa1b4cdd	Nur Dateien können angehängt werden.
+4c49837d	Der Download wurde unterbrochen. Versuchen Sie es erneut, um dort fortzufahren, wo Sie aufgehört haben.
+14b366ae	Die heruntergeladene Datei entsprach nicht der veröffentlichten Prüfsumme und wurde daher verworfen.
+0f2fd213	Die Lichtmaschine kennt dieses Modell nicht.
+29e8d691	Dieses Modell ist nicht auf diesem Computer. Sie können es unter Einstellungen, Lokale Modelle installieren.
+a9a54177	Die KI-Engine auf diesem Computer konnte nicht gestartet werden. Schließen Sie einige Programme, um Speicher freizugeben, und versuchen Sie es erneut.
+bda0b3cc	Die KI-Engine auf diesem Computer läuft nicht.
+3848ebcc	Dieses Modell wird bereits installiert.
+f85a4ff4	Die Engine ist unvollständig.
+e2a91dec	Dieses Modell ist nicht auf diesem Computer.
+772d456c	Windows verwendet noch eine Engine-Datei. Versuchen Sie es in einem Moment erneut.
+95d8ee43	Verbindung zum Dienst konnte nicht hergestellt werden. Überprüfen Sie, ob dieser läuft und ob Sie online sind.
+5cebb2c1	Die Liste ist leer.
+296a5253	Dieser Text ist zu lang für einen QR-Code.
+e67c591e	Diese Datei ist zu groß zum Lesen.
+78c974da	Dieser Pfad kann nicht verwendet werden.
+3bf884e5	Zu viele Dateien mit diesem Namen.
+8d6489a9	Mehr als 4 GB können hier nicht komprimiert werden.
+96f69f45	Das ist keine lesbare ZIP-Datei.
+c4962103	Dieses Archiv enthält zu viele Dateien.
+89ba9f94	Dieses Archiv versucht, außerhalb seines Ordners zu schreiben. Es wurde nichts entpackt.
+43e524b7	Dieses Archiv entpackt zu mehr als 4 GB, daher hat NEXUS aufgehört.
+a3267337	Diese Datei ist leer.
+7e393777	Diese Grenzen sind zu weit auseinander.
+e9830e58	Wählen Sie zwischen 1 und 1440 Minuten.
+4d1cc005	Wählen Sie ein JPG-, PNG- oder BMP-Bild.
+9e890e58	Es gibt kein Dokument mit diesem Namen im Ordner Dokumente, NEXUS.
+562ed8b6	Das geöffnete Gespräch kann sich nicht löschen.
+a40329b4	NEXUS kennt diese Sprache nicht.
+5fa0b188	Unbekannte Option.
+05c38d17	Geben Sie ein, was NEXUS mit dem Text tun soll.
+af4fbaff	Es gibt keine Stimme für diese Sprache auf diesem Computer.
+64984114	Die Stimme konnte nicht entpackt werden.
+0bd088a4	Die Stimme ist unvollständig.
+2f6812fc	Die Stimme für diese Sprache ist nicht installiert.
+aa847b08	Es gibt nichts vorzulesen.
+4e21b493	Die Stimme auf diesem Computer hat zu lange gebraucht.
+be2f65a0	Die Stimme auf diesem Computer konnte diesen Text nicht lesen.
+bb82d3f5	Der Verknüpfungsdienst wurde nicht gestartet.
+7dfe9359	Der Verknüpfungsdienst hat nicht geantwortet.
+9497c965	Bitte wählen Sie einen Ordner.
+7d1db37d	Bitte wählen Sie einen bestimmten Ordner, nicht ein gesamtes Laufwerk oder einen Windows-Ordner.
+4006678a	Diese Datei befindet sich außerhalb der in Einstellungen, Datenschutz autorisierten Ordner.
+c8009bb4	Diese Datei wurde nicht gefunden.
+07ea76f2	Das ist keine NEXUS-Sprachdatei.
+49189d24	Diese Sprache wird bereits übersetzt.
+e33d7f6f	Unbekannte Fensteraktion.
+4edc8be9	Ungültige Einstellungen.
+79730d82	Es gibt nichts einzufügen.
+f3535622	Die Datei wurde verschoben oder gelöscht. NEXUS hat den Text, den es daraus gelesen hat.
+0edf93ba	Ein Bild wurde erwartet.
+7afd4702	Geben Sie einen Prompt von bis zu 20.000 Zeichen ein.
+5533ffae	Wählen Sie ein Bild kleiner als 25 MB.
+77ffaa11	Diese Datei ist kein Bild, das NEXUS lesen kann.
+b595624b	Dieses Bild kann nicht verwendet werden.
+d1b3a6fb	Erwarteter Ton.
+35ab5b9b	Dieser Text kann nicht als Ganzes vorgelesen werden.
+441a9224	Unbekannte Datentyp.
+6522c73c	Diese Datei ist zu groß für ein Plugin.
+60b950a1	Windows hat keine Kalenderanwendung installiert.
+885ef949	Eine andere Kopie von NEXUS verwendet bereits diesen Datenordner.
+af2a8dd5	Ollama ist nicht installiert. Sie können es unter Einstellungen, Lokale Modelle installieren.
+422fe594	Ollama wurde gestartet, ist aber nicht bereit geworden.
+4be1b097	Auf diesem Computer ist noch kein Modell vorhanden. Sie können eines unter Einstellungen, Lokale Modelle installieren.
+8a42423e	Das ist kein gültiger Modellname.
+59e16387	Der Download wurde unterbrochen. Starten Sie ihn erneut, um dort fortzufahren, wo er aufgehört hat.
+68deae7a	Diese Datei befindet sich nicht in einem Modellordner.
+007a090f	Dieser Dateiname kann nicht als Modellname verwendet werden.
+99b68853	Der Ollama-Installer wurde in seiner neuesten Version nicht gefunden.
+31bf2558	Unerwartete Download-Adresse.
+eab58864	Die Version veröffentlicht keinen Prüfsummenwert, daher wurde sie nicht heruntergeladen.
+40e42e39	Der Installer ist nicht korrekt signiert, daher wurde er verworfen.
+9c9a5b25	Der Ollama-Installer wurde nicht abgeschlossen.
+746b37c7	Dieses Plugin benötigt Node.js. Installieren Sie es von nodejs.org und versuchen Sie es dann erneut.
+1006812f	Dieses Plugin benötigt uv, welches Python-Programme ausführt. Installieren Sie es von docs.astral.sh/uv und versuchen Sie es dann erneut.
+d72b1465	Das Plugin benötigt eine Antwort oder eine Anmeldung, die NEXUS nicht geben kann.
+0a7755c0	Das Plugin hat zu lange gebraucht.
+ca97161a	Das Plugin hat keine Antwort gesendet.
+735e1850	Das Plugin hat die Verbindung vergessen.
+ef67562b	Die Antwort des Plugins ist zu lang.
+bc0c5dec	Das Plugin hat kein Programm.
+847cdb37	Das Programm des Plugins konnte nicht gestartet werden.
+15b11d79	In dieser Datei gibt es keinen Ton, den Windows abspielen kann.
+40ae2789	NEXUS macht bereits Notizen.
+bf755e6a	Das Mikrofon wird verwendet.
+eb4a6203	Das ist keine Telefonnummer.
+82eb621d	Die Tabelle ist leer.
+0ea7f758	Geben Sie zwischen 1 und 100 Dateien an, jeweils eine pro Zeile.
+8b4df91a	Der Benutzer hat keine Datei ausgewählt.
+1b009558	Der Benutzer hat keinen Ordner ausgewählt.
+64375494	Dateien dieser Art werden nicht so geschrieben.
+aebb008a	Diese Spalte enthält keine Zahlen.
+e296fb9a	NEXUS ändert keine Programme, Skripte oder sehr große Dateien.
+d3af8e52	Nur einfache Textdateien können geändert werden.
+a70c00c4	Diese Wörter sind nicht in der Datei. Es wurde nichts geändert.
+862cce31	In dem Archiv wurde keine solche Datei gefunden.
+10604c55	Diese Datei konnte nicht gelesen werden.
+84b1faac	Seiten können um 90, 180 oder 270 Grad gedreht werden.
+f59f8697	Bilder können um 90, 180 oder 270 Grad gedreht werden.
+c954157a	Unbekannter Standort.
+bdbad38f	Unbekannte Anwendung.
+7d6bcd62	NEXUS macht momentan keine Notizen.
+21f9813e	Kein verbundenes Modell mit diesem Namen gefunden.
+1815f140	Die natürliche Online-Stimme antwortet momentan nicht.
+43185eeb	Microsoft Edge ist nicht installiert.
+ab4a94a8	Es gibt keine Online-Stimme für diese Sprache.
+06f52963	Es gibt keine Zeilen zum Schreiben.
+609ede0c	Es gibt nichts, was auf die Folien gesetzt werden kann.
+cf5259fd	Microsoft Edge ist zum Schreiben von PDF-Dateien erforderlich und wurde nicht gefunden.
+48af7ce9	Die Seite konnte nicht vorbereitet werden.
+5ba8282f	Das Schreiben der PDF-Datei dauerte zu lange.
+4b3cfaac	Microsoft Edge hat die PDF-Datei nicht geschrieben.
+c3e144c1	Dieses PDF ist beschädigt.
+83770a1e	Dieses PDF konnte nicht gelesen werden. Es könnte verschlüsselt sein.
+43a7ddc7	Dieses PDF konnte nicht gelesen werden. Es könnte beschädigt sein.
+c10b1970	Dieses Bild konnte nicht gelesen werden. Es ist möglicherweise beschädigt oder Windows hat keinen Reader für diesen Typ.
+74537e27	Bilder können als png, jpg, bmp, tiff oder gif gespeichert werden.
+4344b4db	Dieses Bild ist zu groß.
+92871b28	Dieser Teil liegt außerhalb des Bildes.
+7afeacc4	Windows hat keine Texterkennung installiert. Fügen Sie in den Windows-Einstellungen eine Sprache mit Handschrifterkennung und Texterkennung hinzu.
+da10332c	Das Dokument enthält keine solche Seite.
+3f2415bd	Das Plugin hat keinen Namen.
+b01b17be	Das Plugin enthält keine Aktionen, keine Befehle und keinen Server.
+c11c1046	Das Plugin ist zu groß.
+eb88c9fd	Eine Einstellung des Plugins hat keine ID.
+f870adb6	Jede Aktion eines Plugins benötigt einen Namen und eine Beschreibung.
+687cd81a	Ein Server benötigt entweder eine Adresse oder ein Programm.
+2df5b803	Die Adresse muss mit https:// beginnen.
+5a6feed8	Der Name des Servers muss in der Adresse stehen und darf kein Platzhalter sein.
+6beeb9e4	Dieses Plugin ist nicht installiert.
+9e8bdf02	Es gibt kein solches Plugin.
+66bf9569	Dieses Plugin hat keinen Server.
+4f41267f	Verwenden Sie eine Adresse, die mit https:// beginnt. Ohne diese kann nur auf Geräte in Ihrem eigenen Netzwerk zugegriffen werden.
+b1b2ddf1	Dieses Plugin hat diese Aktion nicht mehr.
+753a2612	Diese Aktion hat keine Anfrage.
+31f4060d	Der Dienst leitet ohne Adresse weiter.
+af9bac13	Der Dienst hat zu viele Anfragen erhalten. Bitte versuchen Sie es später erneut.
+cad270f9	Der Dienst leitet zu oft weiter.
+73049f7b	Die Antwort des Dienstes ist zu lang.
+61fb40de	Das Plugin hat keine Aktion zum Ausführen.
+7a469d99	Dies ist weder ein Plugin noch eine Adresse. Plugins sind JSON-Dateien.
+dad08b1e	In diesen Einstellungen ist kein Server vorhanden.
+c59f528d	Dieser Server kann ohne weitere Programme nicht unter Windows ausgeführt werden.
+5c279e2e	Diese Anfrage ist ungültig.
+c60adbc1	Diese Anlage ist nicht mehr vorhanden.
+ccec8e1d	Das Word-Dokument konnte nicht gelesen werden. Es könnte beschädigt oder mit einem Passwort geschützt sein.
+0b788dae	Die Präsentation konnte nicht gelesen werden. Es könnte beschädigt oder mit einem Passwort geschützt sein.
+ebe25940	Bitte fügen Sie zuerst den Schlüssel ein.
+d7032fc2	NEXUS erkennt diesen Schlüssel nicht. Kopieren Sie ihn bitte erneut vollständig. Schlüssel anderer Dienste können in Einstellungen, KI-Anbieter hinzugefügt werden.
+cc686cd0	Es wurde kein Lautsprecher gefunden.
+5e56682b	Dieses Programm spielt nichts ab. Es erscheint hier, sobald es einen Ton erzeugt.
+800f978c	In einem Programm, das Windows darüber informiert, wird nichts abgespielt.
+4c2da662	Der lokale Modus ist aktiviert, daher ist Online-Sprache blockiert.
+5889867c	Der ausgewählte Sprachdienst ist nicht mehr verbunden. Wählen Sie in Einstellungen, Sprache einen anderen aus.
+b35db709	Der Anbieter hat für diese Aufnahme keinen Text zurückgegeben.
+8b6982b2	Die Grenze Ihres Schlüssels für diese Stimme ist vorerst erreicht.
+ba4f7d05	Der Anbieter hat kein Audio zurückgegeben.
+569f9d15	Der Anbieter hat beschädigtes Audio zurückgegeben.
+eb1880d6	Unbekulter Stil.
+107ed526	Diese Texte sind zu lang zum Vergleichen.
+1886933e	Unbekanntes Format.
+67556042	Dieser Text ist nicht in diesem Format.
+8de24339	Dies kann mit Null nicht berechnet werden.
+9e50de4a	Unbekannte Berechnung.
+81b743f5	Bitte geben Sie einen positiven Betrag, 1 bis 1000 Personen und einen Trinkgeldwert von 0 bis 100 Prozent an.
+19307749	Bitte geben Sie einen positiven Betrag, eine jährliche Rate von 0 bis 200 Prozent und 1 bis 1200 Monate an.
+fac02415	Bitte geben Sie positive Beträge, eine Rate von bis zu 100 Prozent und 1 bis 100 Jahre an.
+1b9898bf	In diesem Text sind keine Zahlen enthalten.
+17f23785	Die Basis muss zwischen 2 und 36 liegen.
+a7b28f42	Das ist keine ganze Zahl in dieser Basis.
+f0221663	Geben Sie eine Farbe an, wie z.B. #1E9DFF oder 30, 157, 255.
+3c5349b5	Geben Sie eine Zeit an, wie z.B. 15:30 oder 2026-01-31T15:30.
+c188f1f3	Dieses Datum ist zu weit entfernt.
+e52f5a9e	Geben Sie ein vergangenes Datum an, wie z.B. 1998-04-23.
+b4e8fefb	Die Argumente müssen ein Objekt sein.
+c2cb5bf5	Nur normale http- und https-Adressen können geöffnet werden.
+8cd88dac	Windows konnte diesen Eintrag nicht öffnen.
+655e7235	NEXUS öffnet Programme oder Skripte nicht über dieses Tool.
+51c990ea	Windows konnte diese Datei nicht in den Papierkorb verschieben.
+5e6c87c0	Dieser Dateiname kann unter Windows nicht verwendet werden.
+d98d0d59	Dokumente können .md, .txt, .html oder .csv sein.
+ba69e459	Bitte verwenden Sie ein Datum und eine Uhrzeit wie 2026-01-31T09:30.
+2d70d5f3	Diese Zeit existiert nicht in Ihrer Zeitzone.
+389327af	Es gibt keinen Workflow mit diesem Namen.
+b008e302	Nur einzelne Dateien können gelöscht werden.
+8e271e14	NEXUS ist aktuell.
+be3830f0	Diese Version von NEXUS aktualisiert sich nicht selbst. Bitte öffnen Sie stattdessen die Release-Seite.
+d92e4182	Diese Version hat keinen Installer. Bitte öffnen Sie stattdessen die Release-Seite.
+040b2690	Das heruntergeladene Update wurde auf der Festplatte geändert und konnte daher nicht installiert werden.
+f75ecb82	Die Spracherkennungs-Engine ist unvollständig.
+a983c761	Das Archiv der Spracherkennungs-Engine ist beschädigt.
+e0261718	Diese Aufnahme war zu kurz.
+5b5222c0	Aufnahmen können bis zu zehn Minuten lang sein.
+36230ab8	Die Offline-Spracherkennung ist noch nicht installiert.
+7410fddf	In dieser Aufnahme wurde keine Sprache erkannt.
+265ccebd	Spracherkennung dauerte zu lange.
+9265a529	Die Spracherkennung konnte diese Aufnahme nicht verarbeiten.
+196f1493	Diese Webadresse konnte nicht gefunden werden.
+c11af08f	Diese Adresse gehört zu einem privaten Netzwerk, daher liest NEXUS sie nicht.
+6a1b3755	Die Seite leitet ohne Adresse um.
+eb4ac28d	Die Seite leitet auf eine ungültige Adresse um.
+28f25b49	Diese Adresse ist keine lesbare Seite.
+709959ad	Diese Seite enthält keinen lesbaren Text.
+55db4cf1	Die Seite leitet zu oft um.
+0b79737e	Nennen Sie eine Stadt. Sie können dies auch in Einstellungen, Allgemein festlegen.
+889a0295	Der Dienst hat eine unerwartete Antwort gesendet.
+f9a2492a	Verwenden Sie dreibuchstabige Währungscodes wie USD, EUR oder JPY.
+8afd13bd	Verwenden Sie einen zweibuchstabigen Ländercode wie FR, US oder ZA.
+9f9c7102	Geben Sie ein Wort ein.
+37cafe66	Geben Sie ein Thema an.
+1b8c33ac	Diese Adresse ist kein RSS- oder Atom-Feed.
+e1dd2259	Der Wetterdienst hat eine unerwartete Antwort gesendet.
+ec8b9928	Offline
+5a5d6eb3	blockiert
+909c7ecf	wird vorbereitet
+1debb7a7	Wird heruntergeladen
+5dc9cb34	Wird überprüft
+eb5f499b	Wird getestet
+dcbbada8	Wird installiert
+daabef22	Netzwerk verbunden
+23cb2cac	Netzwerk getrennt
+616417e4	Benutzerbefehl ausgeführt
+02c470a2	Nachricht gesendet
+ad36dd2c	Systemprüfung mit Warnungen abgeschlossen
+abeeffcd	Systemprüfung abgeschlossen
+fbe6cdf7	Echtzeit-Telemetrie gestartet.
+0f3845c4	Ollama ist bereit.
+2121f4ca	Überwachung fortgesetzt.
+5fb1d815	NEXUS kann Dokumente darin lesen.
+a2da0668	API-Schlüssel sind nicht enthalten.
+13413319	Eine Netzwerkverbindung ist verfügbar.
+d00b3e2f	Die Netzwerkverbindung wurde unterbrochen.

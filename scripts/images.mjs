@@ -1,6 +1,6 @@
 // Renders the README screenshots, the banner and the social preview from the running interface with demonstration data.
 // Needs `npm run dev`. Usage: node scripts/images.mjs
-import { readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { chromium } from 'playwright-core'
 import { installFixture } from '../tests/visual/fixture.js'
 const version = JSON.parse(readFileSync('package.json', 'utf8')).version, url = 'http://localhost:5317', out = 'docs/images'
@@ -8,6 +8,15 @@ const b = await chromium.launch({ channel: 'msedge', args: ['--ignore-gpu-blockl
 const open = async (o, w = 1678, h = 937, s = 1) => { const p = await b.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: s }); await p.addInitScript(installFixture, { version, ...o }); await p.goto(url); await p.waitForSelector('.app main'); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(700); return p }
 for (const screen of ['dashboard', 'assistant', 'system', 'activity']) { const p = await open({ screen }); await p.screenshot({ path: `${out}/${screen}.png` }); await p.close() }
 { const p = await open({}); await p.keyboard.press('Control+,'); await p.locator('#st-local').click(); await p.waitForTimeout(400); await p.screenshot({ path: `${out}/local-models.png` }); await p.close() }
+{ // what 1.6 brought: the first minutes, the calendar, plugins and languages
+  const alex = { settings: { userName: 'Alex' } }, take = async (p, name) => { await p.mouse.move(2, 930); await p.waitForTimeout(500); await p.screenshot({ path: `${out}/${name}.png` }); await p.close() }
+  await take(await open({ ...alex, noModel: true }), 'setup')
+  { const p = await open(alex); await p.keyboard.press('Control+Shift+D'); await p.getByRole('tab', { name: 'Week' }).click(); await take(p, 'calendar') }
+  const catalog = JSON.parse(readFileSync('src-tauri/plugins/catalog.json', 'utf8')), total = readFileSync('languages/keys.txt', 'utf8').split('\n').filter(Boolean).length
+  const tongues = [{ code: 'en', done: 100, own: 0 }, { code: 'fr', done: 100, own: 0 }, ...readdirSync('languages').filter((f) => f.endsWith('.tsv')).map((f) => ({ code: f.slice(0, -4), own: 0, done: Math.floor(readFileSync(`languages/${f}`, 'utf8').split('\n').filter(Boolean).length * 100 / total) }))]
+  { const p = await open({ ...alex, catalog }); await p.keyboard.press('Control+,'); await p.locator('#st-plugins').click(); await take(p, 'plugins') }
+  { const p = await open({ ...alex, tongues }); await p.keyboard.press('Control+,'); await p.locator('#st-general').click(); await p.getByRole('button', { name: /^Language/ }).click(); await take(p, 'languages') }
+}
 { const p = await open({ settings: { userName: 'Alex', theme: 'light' } }); await p.screenshot({ path: `${out}/light.png` }); await p.close() }
 { const p = await open({ settings: { userName: 'Alex', theme: 'midnight', accent: 'violet' } }); await p.keyboard.press('Control+b'); await p.waitForTimeout(400); await p.screenshot({ path: `${out}/briefing.png` }); await p.close() }
 { const p = await open({ screen: 'dashboard' }, 2397, 1339); await p.screenshot({ path: `${out}/zoomed-out.png` }); await p.close() }

@@ -106,7 +106,7 @@ export const hasIcon = (n: string) => n in P
 
 export function Icon({ name, size = 24, stroke = 1.6, className, style, fill }: { name: string; size?: number; stroke?: number; className?: string; style?: CSSProperties; fill?: boolean }) {
   return (
-    <svg className={className ? `ic ${className}` : 'ic'} style={style} width={size} height={size} viewBox="0 0 24 24" fill={fill ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth={stroke} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+    <svg className={className ? `ic ${className}` : 'ic'} style={style} width={size} height={size} viewBox="0 0 24 24" fill={fill ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth={stroke} strokeLinecap="round" strokeLinejoin="round" data-flip={name === 'chevronLeft' || name === 'chevronRight' ? '' : undefined} aria-hidden="true" focusable="false">
       <path d={P[name] ?? P.info} />
     </svg>
   )

@@ -1,0 +1,3155 @@
+0ac8a560	Reiniciar
+6aa63f4e	El microfònic està obert. Diteu "Nexus" i la vostra petició.
+cd03e04b	Desactivar
+5f92a369	El microfònic està obert a la finestra petita.
+08278a70	Tancar el microfònic
+c7af44e6	Saltar al contingut
+db430c48	Text copiat
+90d5317c	Conversa nova
+cd86acc3	Tanca
+9a1d0a1f	Pregunteu-hi qualsevol cosa. Premeu Escapa per ocultar aquesta finestra.
+bd4d0faa	NEXUS no va poder carregar els seus dades
+213e90fa	Intentar de nou
+effc114d	S'ha canviat la vostra imatge.
+197736c1	Col·loqueu la vostra imatge
+35afca3b	Cancel·la
+2b439daa	Utilitzar aquesta imatge
+f4a33e89	No es pot mostrar aquesta imatge.
+355e5cac	Imatge. Arrastreu-la o utilitzeu les tecles de fletge.
+d2d4c574	Talla de la imatge
+5e43ae4a	La imatge es manté en aquest ordinador.
+1df0eb9f	Canviar imatge
+7a138429	Afegir imatge
+3a0663bd	El vostre nom
+fdd15019	Opcional
+21a5901d	Treu
+f0841f5d	El vostre nom i imatge apareixen en les converses i en la part superior. El nom també es diu al model actiu.
+3e8c4150	"{name}" s'ha descomptat.
+11364e1c	La columna ha canviat de lloc.
+828f3e64	Canvia la mida de "{name}"
+27769f40	Arrasca per canviar la mida
+0de154bb	Mova la columna a aquest costat
+8ae464f2	Intercanviar llocs
+954dbe1b	Posar-ho aquí
+0872da01	Deixar-ho aquí
+89991387	Deixeu-ho en qualsevol lloc. Al centre d'una carta es canvien de lloc, en un bord es mou. Esc cancela.
+0107f1ed	La barra lateral s'ha descomptat.
+a2e5d767	Barra lateral
+045aee3c	A l'esquerra
+fe723009	A la dreta
+11b4fce4	Una vegada
+9b1b9086	Cada dia
+eb96947d	Cada dia laborable
+bcb1a2a0	Cada setmana
+30c82d87	Cada dues setmanes
+cb5eaf92	Cada mes
+1a1b3f6d	Cada any
+5b9462e0	Sense recordatori
+2d85d9eb	A l'inici
+760db551	{n} minuts abans
+312a01f9	1 hora abans
+c95666d5	1 dia abans
+1a28c026	Tot el dia
+9e52653f	Calendari
+c2954bc2	Enrere
+e7c0775e	Avui
+dce2da08	Següent
+eee8d2fe	Cercar esdeveniments
+5e4baa18	Veure
+a8761ba5	Mes
+55f2e27d	Setmana
+8d2937a1	Llista
+798afab1	Esdeveniment nou
+87b576a4	Calendaris
+e1eb54ff	Tarefes i recordatoris
+98870012	Afegir calendari
+84c8d19e	Importegeu el vostre calendari de Google, Outlook o Apple, o els festius públics del vostre país.
+81bbcfdf	No s'ha trobat cap esdeveniment
+c80631f3	Renomar
+0fe07306	Nom
+4d2d5d68	Desa
+96dccdac	Color següent
+f8bad986	Activar recordatoris
+9e38cee8	Desactivar recordatoris
+e9601784	Actualitzar ara
+66b4551e	El calendari està actualitzat.
+88fb5f3e	Guardar com a fitxer
+f96d7856	Calendari guardat.
+10e6498b	Eliminar {name}?
+efc4d2b6	Els {n} esdeveniments s'han eliminat de NEXUS.
+e144a41f	Desapareix de NEXUS. L'original es manté on està.
+8b13d930	Actualitzat {when}
+426f93d3	El meu calendari
+aacb3c6c	No s'ha aconseguit
+d4d9a89b	Opcions de {name}
+5f86c1c8	Sense títol
+a7ac0303	{n} elements
+bde06ffc	{n} més
+66ea2973	No hi ha res programat per aquest dia.
+9b40d67a	Hores de la setmana
+0fa52ba0	No hi ha res planificat
+6aa11692	Els pròxims 60 dies estan lliures.
+62fada34	Es va eliminar l'esdeveniment.
+ccbb4457	Escullir eliminar "{name}"?
+5797ea6a	Suprimeix
+45d5f89b	Ajuda'm a preparar-me per aquest esdeveniment.
+3d146927	S'han eliminat totes les repeticions.
+a825d3ad	S'ha eliminat l'esdeveniment.
+646cadcd	Eliminar-ho tot
+939772b4	Només s'ha eliminat aquest. Les altres repeticions es mantenen.
+9bf31b38	Eliminar només aquest
+bf6f2b9c	Copiat al teu calendari.
+307ea332	Copiar al meu calendari
+86902dbb	Preparar amb NEXUS
+29569b13	Canviar només aquest
+051e56c2	Canviar tots
+a1de2fdd	Canvia
+f6c490db	Repetit
+1ce08471	fins a {date}
+44a7f051	Mapa
+2829a33f	Unir-se a la reunió
+8f98dc50	Com abans
+0d15c5a7	Es canvia l'esdeveniment.
+608ff669	S'ha afegit l'esdeveniment.
+252a8825	Canviar esdeveniment
+24d471a9	Títol
+c6f86856	Dia complet
+05122297	Comença
+fe231bbb	Acaba
+e69c70bf	La fi ha de ser posterior al començament.
+06626d4a	Repetir
+ad4f400f	Fins (pot quedar buit)
+b367b4af	Recordatori
+9ad2489c	Lloc
+8e08e589	Enllaç
+1440c15d	Nota
+0610f197	A calendar.google.com, obriu Configuració, trieu el calendari a l'esquerre i copieu l'"Adreça secreta en format iCal". Per a un fitxer, trieu Configuració, Importar i exportar, Exportar.
+686ed0d0	A outlook.com, obriu Configuració, Calendari, Calendaris compartits. Sota "Publicar un calendari" trieu el calendari i "Puc veure tots els detalls", publiqueu-lo i copieu el enllaç ICS.
+9b5eef00	A l'aplicació de Calendari, premeu l'icona al costat del calendari, activeu "Calendari públic" i copieu l'enllaç.
+1373c598	Des d'un fitxer
+fd095420	Un fitxer .ics, o el .zip de Google. També podeu arrossegar-lo a la finestra.
+ef68cfc4	Des d'una adreça
+d1ff2ad7	S'actualitza per si mateix. Només lectura.
+61133895	Festes públiques
+c0c353bc	Per a {n} països.
+ac9fac4c	Calendari buit
+385eae7c	Per a esdeveniments que vostè escriu.
+9dc3aa14	Afegeix
+8deab04c	El calendari s'ha afegit.
+a27884bf	Adreça del calendari
+f69d1cc9	El mode local només està actiu.
+57d3b2e8	L'adreça s'emmagatzema com una contrasenya a Windows i es llegeix cada hora.
+2d3b0da7	On el trobo a {name}?
+c4c6ba8a	Festes: {country}
+36007daf	Les festes han estat afegides.
+04f4fe71	País
+7fc28d8c	Llegeix dels calendaris de festes públiques de Google.
+99fba30d	{a} esdeveniments nous, {b} renovats.
+ee0d2c54	{n} esdeveniments afegits.
+ff6b7f10	{n} esdeveniments
+22221217	{n} repetits
+63df30a4	A quin calendari
+024a6e61	Calendari nou
+573e0af4	Importar
+5278978b	PRÒXIMS
+67ef1dc1	Digueu "recorda'm a les 15h que estiri", o afegiu una tasca amb hora.
+4de1b42a	NOTES
+e7c3d42b	Mostra-ho tot
+016b95c5	Escriviu una nota i premeu Entrar
+788c7123	Nota nova
+a561003e	SALUT DEL NETBOOK
+0ec24245	Detalls
+b2bd6b41	Puntuació {n} de 100
+e7516795	Tot està bé
+42c980e8	MISSATGES GUARDATS
+193034eb	No hi ha res guardat encara
+65b26725	Obreu el menú d'un missatge i trieu "Guardar missatge".
+5861c5e6	TIPUS D'ESDEVENIMENTS
+07cce6a1	No hi ha activitat encara
+a7098989	PROGRAMES PRINCIPALS
+c4253b6b	Programa
+58f879ce	Memòria
+53af8357	Carregant
+77d7f70c	UNITATS
+e968ba80	{free} de {total}
+d50e04d5	No disponible
+5cb9de83	NEXUS s'ha tancat
+b2ce827b	Cap lectura
+0bdc3965	NEXUS s'ha tancat o l'ordinador estava en repòs.
+0ead9bf6	Fitxers adjunts
+c39f2b52	Escrivint el discurs en {name}...
+d9084d19	Consulta {name}
+96b9c4d9	Mostra el fitxer amb les seves pàgines, taules o imatges. Pots buscar-lo i preguntar sobre qualsevol part.
+fc29aaec	Només la primera part
+feab7316	Eliminar {name}
+70104d76	S'està obrint el micro.
+0d76b810	Parar d'escoltar
+308a798d	Reconeixent la parla
+957f6511	Mantén per parlar
+31613029	Parlar
+971550f3	Comandos
+06e059f8	Mantén el botó mentre parles i suïlla per enviar les teves paraules al camp de missatge.
+b4d3cc6b	Premes una vegada i parla. Les teves paraules apareixen al camp de missatge després d'una breu pausa.
+f45f85eb	Et dicto...
+0441b098	Escoltant...
+40c7c6ff	Pregunta el que vulguis a {name}...
+3028f266	Missatge a NEXUS
+6583f403	Parar de generar
+5ec7fe37	Acaba la resposta. El que s'ha escrit es manté.
+f28e14cf	Envia
+98b50419	Entrar envia, Shift i Entrar comencen una nova línia. Escriu una barra per als comandos.
+2c04fde6	Configuració de veu
+ab766b3d	Micrófon, idioma, veu i velocitat.
+459ab6e8	Configuració de l'assistents
+873c321a	Provedors d'IA, clau i com NEXUS respon.
+5ee2b49c	Conversa nova
+1562e49f	Inicia una conversa buida. La corrent es manté.
+8b242db1	Nou
+e099f4b8	Buida el xat
+7228d193	Elimina tots els missatges de la conversa oberta, després de preguntar-li.
+04a57fc2	Borrar
+04e932a5	Preguntar sobre la meva pantalla
+b6fb762a	Fes una foto de la pantalla sense NEXUS i l'adjunta a la teva pregunta.
+01ac02eb	Adjuntar fitxers
+6c79dcd1	Documents, taules, diapositives, llibres, correus electrònics, arxius, codi, imatges, escanejos i gravacions. També podeu deixar fitxers a la finestra.
+ad13f1e5	Configurar el reconeixement de veu
+1dd4ab8a	Escoltant
+aed3746f	Obrir en NEXUS
+64e3a354	No hi ha res que borrar.
+0c38ccf1	Borrar aquesta conversa?
+b3a42094	Tots els missatges d'aquesta conversa esborraran permanentment. La conversa en si es manté.
+27d1a499	Veu
+5e995876	Llegir les respostes amb veu
+799cde92	NEXUS parla les seves respostes i les escriu juntament amb la veu.
+263ad98a	Parla amb NEXUS
+0467bfb7	Una conversa oral: NEXUS escolta, respon amb veu i escolta de nou.
+36a21839	Sistema operatiu
+e045ef67	Processador
+e789e89f	Núcleus i hilos
+590c76e2	Arquitectura
+b62b9fa8	Gràfics
+34eddf06	Emmagatzematge
+00182f97	{n} lliure
+66f6a78c	Nom del màquin
+f368a574	Adreça IP
+28a1effd	No connectat
+42d976f9	Temps d'activitat
+e97fe308	Informació del sistema
+8c3cd259	Comprovació del sistema acabada.
+7282beff	Executar comprovació del sistema
+d95d7a9b	Copiat al portapapeles.
+658f3664	Copia
+840ae12e	Bateria
+ed90e891	Càrrega
+1deca496	Estat
+238b7be2	S’està carregant
+3d70e596	Connectat, no carrega
+2838047d	Amb bateria
+bbed1728	Temps restant
+2a6b050c	Connectat a la corrent
+42ef6841	Windows encara està estimant
+01ea5f73	No s'ha detectat bateria
+4e3c51a0	Aquest ordinador funciona amb corrent de xarxa.
+6974ad65	Xarxa
+005ef20f	Estat
+7bf69370	Connectat
+f33919a0	Xarxa (Descarregue)
+5be330ff	Xarxa (Càrrega)
+efd604d5	Temperatura
+a8bb3e7b	Zona tèrmica del sistema
+e449a7dd	Windows informa la zona tèrmica ACPI més alta. Segueix el processador de proximitat, però no és una lectura directa del núvol.
+4e7b9c5d	No hi ha sensor de temperatura disponible
+c54a16dc	Aquest ordinador no ofereix lectures de temperatura a aplicacions normals.
+f246563a	Llista de processos
+c7c6dc23	Ús del disc
+71b0d335	Disc local
+4f2e90ce	{a} de {b} utilitzat
+4240742e	Desplaçable
+120ba9e3	Tarefa afegida a la cronologia.
+7f39354a	Crear nova tarefa
+1812b769	Afegir tasca
+76ef3d8c	Tarefa
+4d37a6d5	Vence
+5c1fb54d	Recorda'm a aquesta hora
+27419f56	Espai de treball
+dcb2c5cf	No hi ha missatges guardats
+f5f493c5	Escollir "Guardar missatge" al menú d'una resposta per trobar-lo aquí.
+395ad4f0	Eliminar de guardats
+c2c45cd3	Escollir comandes ràpides
+b5eca605	Restaurar valors preemts
+f3d04a30	S'han triat {n} de {max}. Appeereixen al panell de control en aquest ordre.
+29742e5c	Mostrar
+538b10e9	Obre
+a7b2cec3	Terminat
+75afe364	Tot
+662057e2	Nova tasca
+c0de4da0	Marcar {title} com acabat
+7d78a70f	Venceu {d}
+2617e173	Eliminar {name}
+d56209fe	No hi ha tasques
+e1ee016b	Recordar-me a...
+b6813586	Text de recordatori
+dfe4e404	Hora
+bd972d69	Cap recordatoris
+ed11243b	NEXUS ha de estar en executió, o a la bandeja del sistema, per mostrar-los.
+c646a2c9	Cercar
+c8145bfc	No hi ha res encara.
+3e142d5e	Text
+d80bd052	L'indicació que voleu reutilitzar
+e43732b2	Escriviu aquí
+ba1c5c94	Utilitzar
+99b59fb3	Seleccionar o crear una nota
+50332a11	Seleccionar o crear un prompt
+e7c1c62c	{name} acabat.
+66de7a09	Descripció
+0b402beb	Pas {n}
+7e12f48a	Segons
+e6379e41	Mover arriba
+2b87faa8	Mover avall
+4f981135	Eliminar pas
+7d64a582	Utilitzeu {{previous}} en un text per inserir el resultat del pas anterior.
+3a3160ce	Afegir pas
+d5897c1c	Un flux de treball executa els vostres pas en ordre. Res cap cosa hi ha escrit per un model.
+4ac1594a	Nou flux de treball
+07f1a115	Pas {a} de {b}
+4193e800	{n} pas
+3f7f8312	Última execució {d}
+4b7f7705	Atura
+8d57e66a	Executar
+4688b082	Editar {name}
+881646ee	Encara no hi ha fluxos de treball
+b83802af	Revisió matinal
+133575fe	Revisa l'ordinador i et diu el resultat
+8714c8dd	NEXUS ha revisat el vostre sistema.
+b3281865	Afegir un exemple
+2b40c01b	Cap carpetes autoritzades
+7e60811f	Escollir quines carpetes pot llegir NEXUS. Són indexades només en aquest ordinador.
+45de88b6	Obrir Configuració
+f1826f2c	Cercar dins dels vostres documents
+a20c0841	Cap document coincideix
+75424172	{n} documents indexats.
+3dacce70	Revisant les versions de GitHub...
+2424aa8c	La versió {v} està preparada per instal·lar
+31a2e5cc	La versió {v} està disponible.
+8ea472c3	Aquesta és la versió més recent.
+4f0e0677	Comprovar ara
+f4fff886	Reiniciar i instal·lar
+1a99173f	Descarregar i instal·lar
+1d044433	Obrir pàgina de llançament
+8eb6a06d	Aquesta còpia de NEXUS no està instal·lada, per tant no pot substituir-se. Les noves versions estan a la pàgina de llançament.
+eb33e46a	Noves versions
+c796e422	Descarregat en secundari i instal·lat quan NEXUS es tanca. Els vostres dades es mantenen.
+7c7942be	Es vius, i amb un clic es descarrega i instal·la.
+927603f6	Només una marca en la part superior. No es descarrega res.
+ac4097b9	Instal·lar automàticament
+9052fefa	Pregunta'm primer
+738985ac	Només digues-me
+30b9ed9b	Busca versions noves regularment
+345210c7	Incloure les versions de prova
+754fdf1d	Cada descàrrega es compara amb el checksum que GitHub publica abans de ser instal·lat.
+9c238977	PREVISUALITZACIÓ
+e8b2eeaf	Sense notes.
+eb656aae	S'han eliminat les dades seleccionades.
+9fc113e6	Borrar dades
+b283eca6	Sí, eliminar permanentment
+97a78547	Eliminar seleccionat
+3f80be21	Escollegeu què eliminar d'aquest ordinador. Això no es pot desfer. Feu una còpia de seguretat abans si no soueureu.
+2a845604	Pressioneu el botó de nou per confirmar.
+b89df01a	Ajuda
+12f8f721	Documentació
+51325705	Informar d'un problema
+b71310f9	Fes el tour
+e96abc15	Mostra on hi ha tot.
+f8d22287	Tots els atal·lament
+f7b604e7	Novedats
+265898b1	La última versió de un ull.
+47bf133c	Escoltant i parlant, en línia o fora de línia.
+0ae8097f	Començar
+678a3e96	Escriu a la barra del fons de qualsevol pantalla. Shift+Enter crea una nova línia. Arrossega fitxers en qualsevol lloc per adjuntar-los.
+753c893a	Escriu / per a comandes i els teus *prompts* guardats. La majoria funcionen sense un model d'IA.
+27d1a714	Teclat
+861f56b2	Obrir NEXUS
+ca291cd4	Assistència ràpida
+e2b2a50e	Cerca tot
+304ff7fb	Cap
+ebfa87e7	Privacitat
+26bccc3a	Els models locals responen en aquest ordinador i res no surt d'ell. Els proveïdors en línia es fan servir només després de que n'afegeu un i triegeu el seu model.
+98e7ee8f	Diaris del sistema
+d02b533f	Esdeveniment
+61e2a3f8	Font
+afb3e591	Categoria
+4155597d	Nivell
+199573cf	Converses
+2b6b68db	Cercar títols i missatges
+a280d269	{n} missatges
+1eb1155e	Opcions per a {title}
+79ed1c6f	Cap conversa coincideix
+204fdb6e	Comparar models
+d57a0a54	Comparar
+cfbbef5b	Instrucció
+8c327ee8	Instal·leu o afegeu almenys dos models per comparar-los.
+205ccf0a	Model {n}
+16ff8b97	{n} tokens
+356b923a	Avís de tercers
+9d641a26	Conversació
+9e75940c	Activitat
+84271173	Preguntau a NEXUS: “{q}”
+ce1a64ad	Cercar o executar un comand
+9cf82695	Resultats
+8a6979e4	Guardat
+2afe0c37	Carpeta “{name}”
+710ce32b	Eliminar la carpeta?
+ca52871e	Les seves converses es mantenen. El que heu escrit per a NEXUS sobre aquesta carpeta s'elimina.
+3458f736	Eliminar la carpeta
+3c72b50c	El que NEXUS ha de saber aquí
+615eb418	Per exemple: Aquest és sobre la meva tesi sobre erosió del sòl. Respondeix en francès, nomina les teves fonts i manté't al estil APA.
+ef1f86c6	Això es manté amb cada pregunta d'aquesta carpeta, així que no necessiteu explicar-ho de nou. Eliminar la carpeta manté les seves {n} converses.
+483075a5	Actualitzacions
+3dd221a5	Permetre aquesta acció?
+6a7b5b60	No permetre
+fc1f469a	Permetre tots els passos en aquesta conversa
+30a775e2	Permetre en aquesta conversa
+1de36893	Permetre una vegada
+9dd51172	El model d'IA ha demanat a NEXUS que faci això. Permeteu-ho només si coincideix amb el que voleu.
+b21654fe	Tots els passos significa: NEXUS pot llegir i operar altres programes per a aquesta conversa sense preguntar cada vegada. Encara pregunta abans de enviar, comprar o eliminar alguna cosa. Mou el ratolí per assumir el control, pressiona Esc dues vegades per aturar.
+3352afdc	Pendent
+452925ec	En execució
+ec88aab2	Completat
+5579c3d4	Fallat
+a62b09bc	Cancel·lat
+fdb25855	Informació
+37c4fc8f	Advertiment
+f38d9cf1	Error
+99bf7f3c	En suspens
+f4748112	completat
+3017562e	Bona nit
+e9461a30	Bon dia
+183e60ec	Bona tarda
+f1e04bf4	Bon vespre
+8c82e9f2	Liberar espai
+f7fd1517	Configuració d'energia
+9ecf41c9	Mostrar programes
+d1571f8e	Borrar
+f75d96fe	Escendre la Papelera de Reciclatge?
+93c5a1d2	Tot el que hi ha es suprimeix permanentment.
+7bbd07a5	La Papelera de Reciclatge està buida.
+9a634e55	No cal atenció.
+f691d28a	dies
+dafcf969	Puntuació de salut {n} de 100
+3101cf5e	Salut de l'ordinador
+5162fccf	Verifiquar de nou
+a49cb0af	Aquest ordinador està en bon estat.
+94ee035e	Algunes coses millorarien aquest ordinador.
+5182ba4b	Aquest ordinador necessita atenció.
+bb725971	Pareix que {n}
+4409f606	Dades meteorològiques de Open-Meteo.com
+9ec2cf82	A {place} fa {n} graus, {sky}.
+fd0fbc18	Vencut avui
+5779b569	No hi ha tasques vencudes avui.
+e240f62b	Venceut
+cf7c064d	Al teu calendari
+4841b654	Recordatoris
+2a5da106	Lectura alta
+63e56357	{a} tasques obertes, {b} completades ahir.
+05df7b46	El temps és desactivat en mode local només.
+718560a5	Afegiu la vostra ciutat a la configuració per veure el temps aquí.
+e3ad061f	Sesió de concentració finalitzada. Hora d'una pausa.
+3bed1d2b	Sesió de concentració
+7ed2622a	Sesió de concentració, {n} restant
+71057472	Finalitzar sessió
+e4a965ba	Centra't en una cosa.
+cc5e1935	Durada
+0a374e03	{n} min
+36d9968e	Minuts
+153f8a8d	En què treballareu?
+00f80204	Les notificacions esperen fins al final. Els recordatoris encara arriben.
+2f2dd703	Les vostres intuïcions
+8fd4b30a	No hi ha res que mostrar encara
+d979e1be	L'ús de NEXUS apareix aquí després dels primers missatges.
+0334df12	missatges en 12 setmanes
+423d554e	dies seguitos
+c7cf1ac5	paraules escrites
+2f4acb90	tasques completades
+fc58e38e	En enfocament
+a299e1c8	missatges guardats
+a9e42092	Les 12 setmanes passades
+286d8b9d	{n} missatges durant les últimes 12 setmanes
+70a27853	Hora del dia
+58bb93b7	Més actiu al voltant de les {h}:00
+01cd0fab	Models
+e65fb504	Accions
+47bb036d	Contat en aquest ordinador quan obre aquesta vista. No s'envia res.
+46db8732	Canviar atal·dins
+880c1535	Trobar un atal·din
+2b1d9b64	Ratolí
+62399752	Zoom
+1c324cfc	Roda
+0d154e48	FLUX D'ACTIVITAT EN TEMPS REAL
+ccb0bed0	ACTIVITAT RECENT
+45424caf	EN DIRECTE
+881c63cf	En directe
+35cb555f	ACCIONS RÀPIDES
+0d9de45c	Processador, memòria, gràfics, emmagatzematge i versió de Windows.
+908595bd	Guia, tour, atal·dins i respostes a preguntes freqüents.
+0c041e6c	No s'ha registrat res encara.
+45570065	Oscur
+fc321421	Mitjanit
+8ad2f8cf	Clar
+94a0f307	Com a Windows
+e9dd1fed	Blau
+2429cabf	Verde-azul
+a953c75c	Verd
+f03bdf12	Violeta
+8bb8038d	Rosa
+15903060	Âmbar
+4eaf7c92	Tema
+ac7ce48d	Color d'accent
+7fa7d2d5	Color propi
+7ef0ee25	Color d'accent propi
+47889d0f	Benvingut a NEXUS
+780ede26	El vostre assistent i centre de control per a aquest ordinador. Permeteu-nos configurar-lo en un minut.
+9a73db9b	Llengua
+a9692818	Com ha de pensar NEXUS?
+a4c06b27	NEXUS necessita un model d'IA abans de poder respondre. Escolliu un dels dos modes i NEXUS farà el reste.
+20c07483	A un botó de distància
+ca8617c0	Aquests atalts funcionen en totes les aplicacions.
+f8b0b94a	Una petita finestra per a una pregunta, sobre el que estiguis fent.
+512900d7	Parla i escolta, sense escriure. Funciona dins de NEXUS.
+aec59911	També quan NEXUS està tancat
+a78ed94a	Un ajudant diminut sense finestra s'inicia amb Windows i espera els dos primers atalts. Utilitza uns megabytes i mai es connecta a internet.
+2d1d4ed0	Fes-ho teu
+7f7080de	Tot canvia a la vegada, així que proveu.
+2c041143	Talla de text
+069aeeb1	Fonts, visió del color, contrast i més es troben a Configuració, Accessibilitat.
+0f052b9d	Preparat, {name}
+0bca3294	A punt
+fe925b4a	Un tour ràpid mostra on hi ha tot. Podeu començar-lo de nou en qualsevol moment des de l'ajuda.
+0c42b5af	Configureu l'IA ara
+48dc7a50	Comenceu a utilitzar NEXUS
+c197c7e2	Omet
+19616170	Finalitzar tour
+8dd31791	Fet
+83c2c3bb	Nou a NEXUS {v}
+ab43d664	Continua
+7ab7cde4	{n} llengües
+1f17b169	Trobar un idioma
+29814279	No traduït encara. Escolliu-ne un i el vostre model d'IA pot traduïr-ho.
+2d107cdd	No hi ha cap idioma que coincideixi.
+6a95eda7	El número indica quant s'ha traduït. El resta és en anglès fins que el vostre model d'IA ho termini, mireu Configuració, General.
+13e38798	S'han traduït {n} textos.
+192b48da	Traduir amb el vostre model d'IA?
+67f5f7ea	{model} tradueix la interfície a {name}. Només s'envien els textos dels botons, res del vostre. Trada uns minuts i fins a {n} sol·licituds.
+78e3e875	Traduir
+f3cf0edd	Aquesta traducció ha estat feta amb cura per persones.
+6418c1ef	Aquesta traducció ha estat feta per una màquina i pot contenir errors. S'ha traduït un {n}%.
+4156cadd	Teniu {n} textos.
+45534c10	Millora amb el meu model d'IA
+1b638e95	Corregir textos
+2d1922de	S'han llegit {n} textos.
+5c395d08	Llegir un fitxer
+ae0ab8fe	Guardat.
+f521bb80	Revertir totes les correccions?
+f3e71992	Els vostres textos per a aquest idioma es suprimeixen.
+0650c681	Revertir
+963b3786	Revertir tot
+2e94d725	Trobeu un text que heu vist i escriviu-ho millor. Les vostres paraules van abans de les que porta NEXUS. Envieu el fitxer al projecte de GitHub si tots han de tenir-lo.
+60b1c400	Trobar un text
+f9316cf4	codi
+8dc21305	Copiat
+d2477e6f	p. {n}
+b0620e11	Aquest fitxer no està adjuntat a aquesta conversa.
+d3cbf8bb	Mostrar aquesta pàgina
+b35135fa	imatge
+26f38071	fet
+bfbdbd26	No fet
+8e8d7511	NEXUS registra el que es diu
+2a407f56	Escrivint les notes de la reunió...
+dd8654c5	Des de les notes de la reunió
+d82ed17b	S'han afegit {n} tasques.
+5c0043b8	Comença a prendre notes
+5c6ea712	Eliminar aquestes notes?
+1f533bc3	Es suprimeix el que s'ha escrit fins ara.
+02e429c3	Eliminar
+a0d29314	Funcionar en segon plan
+b9a8e44c	Parar i resumir
+7f92cffe	Afegir {n} tasques
+57687af3	Obrir a les meves notes
+35c6ef1b	Notes de la reunió
+d6c8e5c1	NEXUS escolta el vostre micròfon i el so d'aquest ordinador, per exemple una trucada a Teams, Zoom o el navegador. Registra qui va dir què i resumeix les decisions i les tasques al final.
+b834558b	La gravació en si mai es guarda, només les paraules.
+e949fa59	Ningú es junta a la vostra trucada i els altres no veuen res.
+5c241ff6	Diu als altres que noteu amb una màquina. En molts països és obligatori.
+14271e58	Les paraules es reconeixen en aquest ordinador.
+394f0f98	Les paraules són reconegudes pel motor triat a Configuració, Vora.
+0583096b	Transcripció
+b5bdd13c	Vostè
+69bad712	Altres
+6c2388bd	Les primeres paraules apareixen després d'aproximadament mitja minut.
+d1d746ab	Imatges
+ef46255c	Eines
+c258fb47	Raciocinatge
+395c1d30	Context de {n}
+ddc97324	Canviar model
+f605b909	Mostra tots els models dels vostres proveïdors i d'aquest ordinador.
+68704aed	ESCOLLIR MODEL
+13a00924	Trobar un model
+ca8edaf5	en aquest ordinador
+8f73308a	en línia
+d9867a4a	EN LÍNIA
+2db52a46	Cap proveïdor està preparat encara.
+702992c4	Gestionar models
+530aa88c	Quan hi hagi espai
+ad4bbd04	Sempre
+b2ff2b29	Nunca
+77fde519	També podeu arrastrar-lo per la línia curta de la seva part superior i canviar la seva amplitud a la seva arista.
+1c5c36fb	Lliure
+a5f1c79c	Targetes al costat de la conversa
+ecd3f19a	Targetes al costat de l'activitat
+2b5e063b	Toure qualsevol targeta pel seu títol. Si la deixeu en qualsevol lloc, es queda allà i podeu canviar-ne la mida. En el centre d'una altra targeta, es canvien de lloc, en una arista es mou endavant.
+b8774cd0	Poteu tornar-ho tot al seu lloc
+193f4337	Escollir targetes
+984019e6	Pantalles
+eda043e5	Les altres targetes ocupen l'espai d'una oculta. També podeu ocultar una targeta amb els tres punts a la seva cantonada.
+84fc954b	Disposició
+09ea4ff9	Connexió
+cc7373e9	Configurar
+af34335c	Internet
+72e4a209	Aquest ordinador té una connexió de xarxa.
+70920613	Els models locals i tot en aquest ordinador encara funcionen.
+0b610402	Model d'IA
+93eb4cb3	La paraula en la part superior dreta resumeix els dos. Diu "Online" només quan internet i el model d'IA estan bé.
+6403136a	{name} va respondre al {n}% de les sol·licituds de la setmana passada.
+e094f737	Últ contacte: {when}.
+ca01ad2a	Ofereix les seves accions a través de {host}.
+d34ead21	Inicia un programa en aquest ordinador:
+14416cba	Afegir {name}?
+13b8daf1	Aquest plugin inicia un programa en aquest ordinador. S'ha càrregat des de la internet i pot fer tot el que pugueu fer.
+fc1467ee	Els vostres plugins
+29ac3006	Els plugins donen a NEXUS més accions i comandes. Només demaneu el que necessiteu: NEXUS tria el adequat per si mateix.
+d6d19f40	Encara sense plugins
+0127af9e	Afegiu alguns de la llista de més avall. Cada un es pot eliminar de nou.
+bf9e4949	El mode local només està activat, per tant, els plugins que utilitzen internet estan en repòs.
+5d2a8a05	Afegir més
+a9dbb3b1	Trobar al directori
+07479d10	Milers de plugins que altres han creat per a programes d'IA.
+7589a310	Fitxer o adreça
+51f754b4	Un fitxer de plugin, l'adreça d'un servidor o la configuració d'un altre programa d'IA.
+4e2147ee	Crea el vostre propi
+a513bfd6	Conecteu qualsevol servei web amb un petit formulari.
+335bbe86	Preparat per a l'ús
+cb3f23dc	Trobar un plugin
+3ff50c63	Tipus
+126913a7	Tots els tipus
+65798ad2	necessita la vostra clau
+239b6c0c	Cap plugin coincideix. Proeu el directori superior.
+68935b7c	Heu afegit tots.
+3013116a	Web
+9258e3b8	Les vostres paraules per a aquestes accions es fan a: {hosts}.
+cf53f195	El plugin funciona.
+293cb23b	ELS TEUS
+290bc5a1	AFEGITS PER TU
+df1ae590	Aún necessita: {what}
+846ecd26	Actuar sense preguntar
+a128b402	Si no, NEXUS pregunta abans que un plugin envï o canvi alguna cosa, i abans de qualsevol acció d'un plugin que heu afegit vosaltres.
+05dc6981	Conectar de nou
+d788c7ac	Plugin guardat. Podeu donar el fitxer a altres, les vostres claues no hi estan.
+a197a3d8	Menys
+820786aa	Configuració de {name}
+57734021	Utilitzar {name}
+2d66688e	També es suprimeixen les seves claues i configuració.
+f7f62b49	Més tard
+2e6ade76	pot quedar buit
+89cee5f4	Emmagatzemat, acabant en {k}
+f78d2c87	Les claues es mantenen al Gestor de Credencials de Windows només en aquest ordinador.
+b428d9b3	S'ha afegit {name}.
+e2e43eb3	Aquest plugin inicia un programa en aquest ordinador. Pot fer tot el que tu pots fer, així que afegeu-ho només si confieu en el seu creador.
+82de6cd1	programa en aquest ordinador
+6f9a1161	NEXUS entén els seus propis fitxers de plugin, els serveis MCP i la configuració de Claude Desktop, VS Code i altres programes d'IA.
+e714d59a	Pasteu una adreça o el text d'un fitxer
+69960bb6	Veure
+7ccb86d6	Escullir fitxer
+44fc4b67	El directori obert de MCP, en el qual qualsevol pot publicar. NEXUS no ha revisat aquests plugins, per tant sempre pregunta abans d'utilitzar-los.
+0bc4ca1e	Per exemple, calendari, mapes, base de dades
+3fa341cf	No s'ha trobat res
+3e4f6780	Prova una paraula en anglès.
+adc589d7	Prova-ho
+ee1cc402	Per exemple, horaris d'autobús
+03b5cc4a	Què fa i quan hauria d'utilitzar-ho NEXUS?
+e1031034	Per exemple: Pròxims autobusos en una parada. Utilitza-ho per a preguntes sobre autobusos.
+0bb6d984	Adreça del servei
+05b27778	Què és "{name}"?
+f7106c4d	Exemple per provar
+2c4dbfa9	Envía o canvia alguna cosa
+c3eea61f	NEXUS et pregunta abans de cada ús.
+95708061	El que s'envia
+20d85316	Nom del camp clau, si hi ha
+cd1ac90c	Clau
+b3aa23a3	Pàgina anterior
+e83d9196	Pàgina
+91f21316	Escriviu un número de pàgina
+6f88c1e3	Pàgina següent
+84504ede	Pregunteu qualsevol cosa sobre aquest fitxer. La resposta apareix aquí, amb marques que conduuen a la pàgina.
+ff73f6e6	La part que heu marcat
+8c120710	Què voleu saber-hi?
+62625b69	Preguntar sobre aquest fitxer...
+c34dc255	Guardat a les vostres notes.
+fa553fd0	Menys d'un minut
+6635cbeb	Un minut més o menys
+227cf047	Unes {n} minuts
+6ccb18be	Dates
+3e8b91ee	Quantitats
+b6686383	Adreces
+9202088e	Enllaços
+37234bd1	Números de telèfon
+7decab7f	Pàgines
+871f67c3	Índex
+793b5d6d	Previsualització de {name}
+a509e61b	{n} pàgines
+856c5927	Trobar en aquest fitxer
+cb88a42b	Lloc anterior
+2f356e6b	Lloc següent
+254b864e	Fitxer anterior
+e3a48d8e	Fitxer següent
+0aadc361	Finestra més petita
+d7e1fb19	Omplir la finestra
+950196fc	Utilitats
+b4a10f75	Ocultar la visió general
+ad76b35a	Mostrar la visió general
+8570fe3a	Reduir
+bb2c0f17	Talla normal
+a3583899	Augmentar
+1f337aa5	Tota pàgina o ampla
+13f2879a	Girar
+5c43cbaa	Continuat a la pàgina {n}.
+97efdde1	Des de l'inici
+dfe703f9	Preguntar sobre una part
+c80d2053	Dibuixi un marc al voltant d'un gràfic, una fórmula o qualsevol altra cosa i pregunti a NEXUS sobre això.
+61cbd5dd	Comença a la pàgina que està oberta. La línia que s'ha dit està marcada.
+35ba2d88	Només paraules
+1f0f9d08	Mostra només el text del fitxer, de la manera que el model d'IA el llegeix.
+5d15ddfa	Obrir en el seu propi programa
+22d11cb5	Preguntar sobre aquest fitxer
+7cfd61b2	Preguntar
+2b760ced	De un ull d'oliada
+6a494fba	Resum
+ee203226	Diapositiva {n}
+e0f82a3c	No s'ha trobat res.
+419eed08	Escriviu el que voleu buscar.
+3cb5f181	Dibuixi un marc al voltant de què voleu saber més.
+0274af2a	Paraules
+a7c3f998	Temps de lectura
+a77b7d32	No hi ha paraules en aquest fitxer. Pot preguntar encara sobre el que mostra.
+61c56a94	El fitxer ja no és on estava. NEXUS mostra el que va llegir-hi.
+094d0c01	Mostra on està
+da85fa8c	Mencionat sovint
+4dd870fb	Text seleccionat
+56ae3bfc	Pregunta...
+743dd6ef	A les meves notes
+de3bfdb0	No es va poder mostrar aquesta imatge.
+1fdaa851	No es va poder dibuixar aquesta pàgina.
+f97ba4f6	Pàgina {n}
+12172b60	Imatge al document
+0ff01b6a	Notes
+021ceae1	Fitxes
+ce11bcc5	Les {n} primeres de {m} files
+3cba657c	{n} files
+3fd8d248	Total
+48078dc8	Mitjana
+5d7dbfdb	Mínim
+9487b22f	Màxim
+5a76e068	{n} valors diferents
+0806d7b1	Cliqueu en una columna per triar-la i veure la seva suma.
+eba70066	Els {n} primers de {m} fitxers. Cerca per veure els altres.
+3677e7d2	{n} fitxers. Escolliu-ne un per consultar-lo.
+d7b18b4b	Windows reproduïu aquest tipus només en un altre programa. Les paraules de sota s'han triat d'ell.
+0a6b8020	Velocitat
+3866cfe2	Faturen uns {m} minuts
+f3da949d	{name} està connectat i ha respondut.
+a6f54640	No hi ha cap clau entre les coses copiatades. Copieu-la a la pàgina abans.
+32bbbab4	Gratuït, a través d'Internet
+65a22c65	Google Gemini. Trànsa uns minuts.
+fb79614a	El mode només local està activat, per tant, no s'utilitzen models en línia.
+018cf2f8	Desactivar el mode només local
+770d4f3e	Obreu la pàgina de Google i formateu-vos.
+7116ab11	Obreu la pàgina
+4e1ed06a	Premeu "Crear clau d'API" allà, i després copieu la clau.
+35bf79f1	Torneu-vos i premeu Col·lular.
+b34a0288	Enganxa
+a9af06da	O escribeu la clau aquí
+e9efc6ec	Clau API
+db89a899	Connecta
+0720e154	Les clau de OpenAI, Claude, Groq, OpenRouter i altres també funcionen aquí. El que escriviu s'envia al servei i, amb una clau gratuïta, Google pot utilitzar-ho per millorar els seus productes.
+ab3de9f4	Privat, en aquest ordinador
+58d30561	Funciona sense internet. NEXUS instal·la tot per si mateix.
+8a9b2ab6	Podeu continuar utilitzant NEXUS. Si està tancat, el descàrrega continua al pròxim inici.
+8285e8fa	Model
+74fda2ac	Recomanat
+6f6e8bf2	Aquest ordinador té massa poca memòria o espai lliure per a aquest model.
+e055844b	Instal·la per mi ({s})
+cf96dbf3	Un model gratuït d'Alibaba (licència Apache 2.0) i el motor llama.cpp, tots verificats per checksum. Res no us queda en aquest ordinador.
+ef67bdec	No connectat. Els models en aquest ordinador encara funcionen.
+83a3b800	Reconeixement de veu
+f1e5ae0f	Instal·lat i preparat.
+2c9fac75	Necessari per parlar en lloc de teure. Un model en línia porta el seu propi.
+013d6ddd	Descarregar ({s})
+c7f41969	Micròfon
+0abaed3f	Trobat
+c131dc4a	No s'ha trobat micròfon. Teure també funciona.
+d75aad01	Espai lliure
+e2e5e671	Només hi ha {s} lliurs al disc.
+f8a66fd7	NEXUS està preparat
+bb8c6c4a	Respostes de {model}, {where}.
+e7e63923	a través de {name}
+fc9fd0f9	Enviar la meva pregunta
+6df29b97	També revisat
+9632c2ee	Preparats NEXUS
+0837a3d6	Configuració
+1a1d17e8	No mostrar al començament
+0c06d73e	Tots els models
+ea76624f	NEXUS ha trobat {m} i l'utilitza.
+d846cabe	Instal·lant el model d'IA: {p}
+6a4b49dc	NEXUS encara no pot respondre, ja que no té model d'IA.
+98bfff6f	Preparant
+98ea969b	Verificant l'integritat
+f8f61215	Preguntant una pregunta de prova
+c9b37cc8	Instal·lant
+dcee83c0	Minimitzar
+0ff87f71	Restaurar
+74642b7a	Maximitzar
+6e230e94	Actualitzar
+a7c14202	Troba converses, tasques, notes, esdeveniments, documents i tots els comands de NEXUS.
+19e3186d	Cerca...
+2b54531c	Cerca converses, tasques, notes, activitat i comandes
+d84134ed	Notificacions, {n} necessiten atenció
+381d190f	Notificacions
+6838e4de	Obre l'activitat. El número compta advertències i errors que encara no heu vist.
+4b058728	Configuració
+b01ecacf	Models, veu, aspecte, accessibilitat, privadesa, atal·lament i actualitzacions.
+d5430519	Perfil: {name}
+cd17328e	Perfil
+e53ee0f4	El vostre nom i imatge, tal com apareixen en les converses.
+5b0d158c	Tot a la vista. Voleu triar quines targetes apareixen aquí.
+413fe054	Les vostres converses amb NEXUS, escrites o parlades.
+b082350f	Com va el vostre ordinador, en temps real i amb el temps.
+c68d509e	Tot el que ha fet NEXUS, amb temps i detalls.
+d08919c3	Navegació
+f7e7b262	Arrascaureu per moure la barra lateral
+51707928	Principal
+558413c8	Totes les converses
+0e48355b	Cerca, renommeja, fixa, organitza en carpetes, exporta o elimina.
+eaa2bc0f	CONVERSES
+9b41685b	Nom i instruccions de “{name}”
+2f38cfdb	Què NEXUS ha de saber en totes les converses d'aquest carpeta.
+0ec36021	Nova conversa en “{name}”
+c88fc7cf	Les teves converses apareixeran aquí.
+3972b995	Sobre NEXUS
+a1d697ed	Versió, llicència, privadesa i actualitzacions.
+b3cc430f	Estat del model d'IA
+660ec0f4	a punt
+ef402832	Barra lateral ampla
+27058882	Barra lateral estreta
+4220c9fe	Redueix la llista de pantalles i converses a l'esquerra a íconos, o l'obre de nou.
+49815179	Iniciant
+a3f8077f	Càrregant el teu espai de treball
+6ef27cbf	Connectant-se al teu IA
+eb9ed0ff	Benvingut de nou, {name}
+11827bdc	NEXUS està iniciant
+cf936b69	Un moment...
+468242dd	Pensant
+3c88b4f7	Parlant
+740baeaf	Escriu el que has dit...
+a8883ef0	Interrompre
+24c5991f	Enviar ara
+856a85a2	Et dic. Una breu pausa l'envia.
+8765c458	Parla ara. Una breu pausa l'envia.
+d7611801	Un moment.
+dab7d119	Prem el cercle per interrompre.
+4a5190f5	Finalitzar conversa
+72ea4baf	Les teves paraules estan a la xarxaos.
+650e72a3	Dictar
+cf348563	Escrit fins ara
+9f29d8d6	Parla. Cada pausa escriu una frase on estigui el teu cursor.
+b85da36b	Escrivint...
+aa5b1da8	Sense "um", amb puntuació
+4eafbcaf	El text està a la xarxaos.
+1f2a18ec	No hi ha res marcat. Di què ha de fer NEXUS, i apareixerà al teu cursor.
+e43cd098	Estic treballant-hi...
+e4d54f63	Substituir
+0f317948	Inserir
+58fb56ef	Novament
+be773fd6	O di què has de canviar...
+4c9ee9ba	Per exemple: un correu electrònic educat que demana un dia de descans
+c42bdd60	Què ha de fer NEXUS
+41d0c56b	Anar
+8e2f9a9d	Mostrar la finestra
+c8e05453	Arràstreu-la a qualsevol lloc. Cliqueu per obrir-la de nou.
+a9e8c7c5	Arràstreu per moure
+50fab492	Ajuda per a escriure
+4b7aa7f2	Reduir a un botó
+26df2e16	NEXUS es manté a la pantalla com un petit botó circular i comença a escoltar i parlar.
+5e521e0a	Permetre tots els passos
+22cc43ca	Pressioneu el cercle i parleu, o escribeu a continuació.
+5858a554	O escribeu aquí...
+975d46f3	Poteu-la tornar a la seva fila
+1dab72ed	Moure a l'esquerra
+7537c526	Moure a la dreta
+924a317a	Col·locar-la lliurement
+d5aae6cc	Columna a l'altre costat
+76ba4729	Desplegar
+85eeaaff	Plegar al seu títol
+64cb88d2	Més gran
+3dfa3cdb	Més petit
+7c6c4fef	Ocultar aquesta carta
+cfc8f3c3	Escullir targetes...
+f9a6312b	Opcions per a la carta "{name}"
+bd5eedc9	"{name}" està ocult.
+71fd4acf	Desfés
+c63563cd	Conversació privada. S'elimina quan NEXUS es tanca.
+5ed1ad94	Ara estàs a la branca.
+0c5667c2	Renomar conversa
+b0b13f81	Desenganchar
+d4479a34	Enganxar
+0fd3d5fb	Mover a carpeta
+7a8f26cf	Nom de la carpeta (empty per cap)
+7f2c2a34	Mover
+69a45d3e	Exportar com a Markdown
+d333dd9e	Eliminar conversa?
+c4b2d066	"{title}" i els seus {n} missatges s'eliminaran permanentment.
+ac259973	Obert una conversa primer.
+0f379f4a	Aún no hi ha resposta.
+bbbba2e1	Talla d'icona
+6e2f0950	Velocitat de parla
+145497e5	Eliminat dels vostres missatges guardats.
+de060bd8	Guardat. Trobeu-ho a l'espai de treball sota Guardats.
+a341722a	La última resposta no conté llista.
+b92313e6	Resumeix-ho en unes frases.
+9b56b3c2	Explica-ho amb paraules senzilles, amb un exemple.
+d8cff534	Dimeu més sobre el punt més important.
+d81fd118	Què faríeu a continuació?
+0694716a	Les respostes es leuen en veu alta.
+39130352	Les respostes ja no es leuen en veu alta.
+94364923	La revisió s'ha fet. El resultat és a l'activitat.
+02637fb2	L'assistents i l'activitat tenen una columna dret.
+a11fb11c	Lectures en directe d'aquest ordinador
+7f97e88c	Afegir una tasca
+f0424499	Guardar una nota
+0d7ebdd2	Recorda'm, per exemple 10m Estirament
+42795d36	Conservar un fet per a converses posteriors
+a22de0a4	Què és important avui
+8140bab8	Començar una sessió de concentració
+7371ed97	Parla amb {name} sense escriure
+a471add7	Adjuntar una imatge de la pantalla
+5bac5ef4	Inserir el text copiat
+b13222ac	Conversació no guardada
+66ea4a42	Tots els comandos
+fde2f81f	No hi ha text a la xarxa de paisro.
+1c858754	Explicar el codi
+5549070e	Explicar aquest codi pas a pas.
+ab3be7dd	Fes-ho més curt
+a9f3eb02	Transformar en tasques
+1e33456a	Explicar de manera senzilla
+94a3b500	Aprofundir
+1dcca98d	Què és el següent?
+951d0cd3	Afegir {n} tasques?
+ff763dee	Afegir tasques
+93ae68c7	Ahir
+4d56d846	Demà
+8ef401b7	Tot està tornat al seu lloc.
+acec7179	S'ha canviat la mida.
+90c84d42	La mida habitual ha tornat.
+8f62103e	El model ha respondut a la última sol·licitud.
+33558c7e	EN ESPERA
+d4ca83ad	El model s'inicia amb el vostre missatge següent.
+cdda2cd4	A PUNT
+f73d8dd4	{name} està configurat. S'interactua amb el vostre missatge següent.
+06b6a1c0	OCUPAT
+e131889d	{name} no va poder respondre fa poc. És un problema del seu costat i normalment passa en minuts. NEXUS revisa automàticament.
+e0819448	SENSE CONNEXIÓ
+0f49d818	El programa que executa el model local no respon.
+1416f5d5	No hi ha connexió a internet, i aquest model s'accedeix per internet.
+7e4f83d3	BLOQUEJAT
+a6f68efb	CAP MODEL
+2c2801fb	Aún no s'ha triat cap model d'IA.
+6b9dd82c	{a} no pot respondre en aquest moment, així que {b} ajuda. NEXUS torna a la vostra elecció automàticament.
+bc3b88aa	En línia
+c47c37c8	Sense connexió
+ed8f55d4	No hi ha connexió a internet. El vostre model local encara funciona.
+705f79e1	No hi ha connexió a internet. Els models en línia no poden respondre fins que torni.
+fc161038	IA ocupada
+758b31c0	IA desconnectada
+f46384d3	La connexió a internet funciona, però el model local no respon.
+cfbe93bb	AI bloquejat
+d0da6f6d	La connexió a internet funciona. No s'ha triat cap model d'AI encara.
+f9dfb89d	La connexió a internet funciona i el model d'AI està preparat.
+7fadd481	L'accés al micròfon està bloquejat. Permeteu-ho a la configuració de Windows, Privacitat i seguretat, Micròfon.
+7bcd5d33	No s'ha trobat cap micròfon.
+8eb7dab4	El reconeixement de la veu necessita un proveïdor en línia amb una clau, o un descàrrega offline de una vegada. Obreu Configuració, Veu.
+135e1bcd	Ningués va parlar, així que el micròfon es tanca de nou.
+82949488	El codi s'mostra a la pantalla.
+adca3024	Hi ha una veu per a {language}. Podeu descarregar-la a Configuració, Veu.
+af2686d1	No es pot accedir a cap veu en línia en aquest moment. La veu de Windows parla fins que n'hi torni una.
+72a2347a	La veu de {a} ha arribat al límit de la vostra clau per avui. La veu de {b} parla en canvi.
+aa4654a4	No s'ha pogut reproduir l'àudio.
+381f6ed9	Windows no té cap veu de parla instal·lada.
+b03407a9	Cap veu en aquest ordinador parla {language}. Amb una connexió a internet, NEXUS la leeu en veu alta.
+599b0445	Alguna cosa ha funcionat mal a la interfície
+1a43a2ac	Recarregar
+ca2e3400	La verificació del sistema s'ha completat amb èxit.
+3862087d	Flux d'esdeveniments
+5454ca6a	No hi ha esdeveniments que corresponguin
+a29bda24	Les verificacions del sistema, missatges, tasques i advertències apareixen aquí a mesura que succeeixen.
+ee76844f	DIARIS DEL SISTEMA
+99244977	Activitat exportada.
+2f9f1aec	ACTIVITAT
+b31b1024	FLUX D'EVENTS OPERACIONAL DE NEXUS
+2c8a2b36	Cercar i filtrar
+1ec75bec	Trobeu esdeveniments per paraules, categoria o data.
+e86349d3	Exportar
+ff3c008d	Exportar com a CSV
+17cb7691	Exportar com a JSON
+c788c586	Ocultar la columna dret
+cd3bcc0d	Mostrar la columna dret
+eb446100	Els nous esdeveniments apareixen aquí en el moment que succeeixen.
+cfa32b9b	Netejar Activitat
+1697861c	Elimina la llista d'esdeveniments, després de preguntar-li. Les converses i les tasques es mantenen.
+fab7f0f3	Netejar tota l'activitat?
+925d1087	Cada esdeveniment registrat s'eliminarà permanentment. Les converses i les tasques no es veuen afectades.
+ff36a250	Totes les categories
+24f5d5d0	Rang de dates
+77399ff3	Qualsevol data
+ba4b8279	7 dies
+49d99847	La seva clau no ha estat acceptada
+a5d24a33	La seva clau no té quota disponible
+e09d3847	Ja no es ofereix
+5ba69a11	Va trigar massa
+fcde5a01	S'ha arribat al límit de la seva clau per ara
+4ecd182b	Està sobrecarregat
+e6b5db93	No s'ha pogut accedir
+9a5e00f5	La conversa és massa llarga per a ell/ella
+66ec757d	El mode local només està activat
+b17cf7d8	El seu programa no està instal·lat
+3c564bba	No va acceptar la sol·licitud
+df54f508	En feina
+539ee895	Esperant la seva aprovació
+56d6cf67	Rebutjat
+72101bbb	{a} no ha respondut: {why}. Pot desactivar-ho a Configuració, Proveïdors d'IA.
+bc142250	{b} respon per a {a}
+fea49af5	Parar de llegir
+ba7aee6f	Guardar missatge
+d5d8a4cf	Regenerar
+066ab176	Regenerar aquesta resposta?
+be2f7302	Aquesta resposta i tots els missatges posteriors es substituiran. Utilitzeu una branca per conservar-los.
+869d262f	Ramificar d'aquí
+af92a0a4	Guardar com a nota
+e0ac523c	{name} a {time}
+b1f9eff7	Accions del missatge
+1795b591	Pensant...
+8e2e13e7	Raciocinat
+3ad2e540	NEXUS està pensant
+75405be0	Preparant la veu...
+ac39ad97	PARLANT
+0d34ae95	GENERANT
+76984918	CAP RESPOSTA
+d7e8fab4	FALLAT
+fa51f92e	PARAT
+3306b1a2	GENERAT
+04c83daf	Mostrar-ho tot
+d7dd5338	Deté la veu i mostra la resposta completa a la vegada.
+6452aebd	Mostrar més
+d6e9bfad	Mostrar menys
+276ba7f7	Maneres de continuar
+e13c8d17	Editar i reenviar
+bfeb2eea	Editar missatge
+1cdfe80c	Els missatges posteriors seran substituïts.
+121c8c1e	Reenviar
+e9a3961a	Hola {name}! Sóc {bot}, el vostre assistent d'IA. Estic aquí per ajudar-vos amb preguntes, anàlisi, planificació, codificació i més.
+c3472c71	Hola! Sóc {bot}, el vostre assistent d'IA. Estic aquí per ajudar-vos amb preguntes, anàlisi, planificació, codificació i més.
+45cb6570	Aquesta conversa comença a la carpeta “{name}”.
+cd22d4fc	Configureu un model d'IA per començar. Comandos com /help ja funcionen.
+81b4a712	Configurar un model
+df23dd6f	Què us gustaría fer avui?
+cbe7b7ea	Trobar en aquesta conversa
+ed054c87	Cap coincidència
+ca660309	Coincidència anterior
+2e113a49	Coincidència següent
+1d3e3ff7	Carregar missatges anteriors
+fdbcfc86	Deslitzar fins al darrer missatge
+f2394270	CAP MODEL SELECCIONAT
+3922c5c0	INTERFACE D'INTEL·LIGÈNCIA LOCAL
+79c6bf2a	INTERFACE D'INTEL·LIGÈNCIA DE LA NÚVOL
+edd1876c	ESTAT DEL NUCLI D'IA
+48bea6ce	NO CONFIGURAT
+53a49a10	INTERFACE LLM LOCAL
+80771cfa	MODEL
+439d86d4	El model que respon a les vostres missatges. Canvi-lo amb el botó al costat de l'estat.
+43c06abc	Configurar
+90bd9f58	LONGITUD DEL CONTEXT
+d6c4ad71	Quant text pot retenir el model a la vegada. Un token és aproximadament tres quart d'una paraula. Els missatges més antics es pengen quan una conversa ultrapassa aquest límit.
+d945d814	No publicat
+fb4932f7	RESPOSTES
+8f79e623	Les respostes que heu rebut en totes les converses.
+9f2cd159	TEMPS DE FUNCIONAMENT
+d23e5a32	Quanta freqüència va respondre aquest proveïdor en els últims set dies. Els vostres problemes d'internet també s'inclouen.
+d810d104	No mesurat encara
+bd304b41	ESTADÍSTIQUES DE CONVERSA
+c7555221	Converses Totals
+ef6d2a10	Converses emmagatzemades en aquest ordinador.
+c69dc346	Missatges Intercanviats
+9cb953d0	Els vostres missatges i les respostes junts.
+429eaf67	Temps de Resposta Mitjà
+1cf2e12e	Temps des de l'enviament fins a la resposta completa. Els models locals en un ordinador lent l'augmenten. L'espera de la vostra permís no s'inclou.
+e89ce9d2	Tasa de èxit
+91462981	Part de les sol·licituds que van acabar amb una resposta.
+5848d53a	ASSISTENT AI {name}
+6b18eb55	PRIVADA, ELIMINADA AL TANCAR
+9aff19c9	Nova conversa privada
+cca14405	Una conversa que no es guardada. S'elimina quan NEXUS es tanca.
+76ec545e	Barra lateral estreta o ampla
+e686d5b2	NEXUS està offline i monitoritzant el vostre sistema. Els models locals encara funcionen.
+7295751c	NEXUS està monitoritzant el vostre sistema. Configureu un model d'IA per començar a parlar.
+fc7c69ca	NEXUS està monitoritzant el vostre sistema. El proveïdor d'IA està sobrecarregat un moment i es comprueba de nou automàticament.
+13c9974f	NEXUS està online i monitoritzant el vostre sistema. Preparat per ajudar, respondre i fer les coses.
+8ea4428e	NEXUS està monitoritzant el vostre sistema. El model d'IA començarà quan pregunti alguna cosa.
+3e53ba9a	EL VOSTRE CENTRE DE CONTROL D'IA
+b8b71563	SISTEMA OFFLINE
+843884ef	SISTEMA EN LÍNIA
+22cf4ca0	CRONOLOGIA
+bb627aef	Rang de cronologia
+ed653c72	No hi ha res planificat.
+dc102cf9	Començar una tasca
+496159f1	Activitat del disc
+813ebaea	MONITOR DEL SISTEMA
+924010f2	Obrir Sistema
+0431087a	Historial de recursos. CPU ara {cpu}, memòria {mem}, disc {disk}, xarxa {net}.
+9b6c02ea	ORDRES RÀPIDES
+02a0823e	CONVERSES RECENTS
+fc94ca24	Encara no hi ha converses
+cb8a64fd	Pregunteu-li a NEXUS qualsevol cosa a continuació per començar-ne una.
+740f2048	Ús
+c33e4eae	MEMÒRIA
+cf150a46	EMMAGATZEMATGE
+eef6e76e	BATERIA
+54ddeb72	Connectat
+dd1d5397	Sense bateria
+292f32e3	Totes les targetes estan ocultes
+b6f603d9	Ciutat per al clima
+7eef5196	Per al resum diari. El nom s'envia a Open-Meteo quan s'mostra el clima.
+2e4705a5	Per exemple, Lisboa
+508a5841	Idioma i lloc
+00c560ff	Més de 200 idiomes, de Afar a Zulu.
+bb8d1b9f	Format de data i hora
+a9cbac3a	El vostre assistent
+2db11ae8	Nom de l'assistent
+6277ad5a	Mostrat en les converses. La paraula de despertar oral es manté "Nexus".
+7fc37623	Estil de les respostes
+c0cc603d	Equilibrat
+63dd1ab9	Breu i direct
+1d9e429e	Amable
+f838ade2	Professional
+931c451c	Professor pacient
+a9952b88	Creatiu
+0a8987c5	Suggerir maneres de continuar
+2b11376b	Botons petits sota la última resposta.
+ab8e924a	Arranquil
+bd01d08f	Primera pantalla
+11f6d87b	Tauler
+da502cc7	Assistent
+8f3184bc	Sistema
+4f5b380d	Animació d'obertura
+bf2098b8	Arrancar amb Windows
+42ab5b28	Arrancar ocult al barre de sistema
+edc84236	S'aplica quan NEXUS s'inicia amb Windows.
+031cea9e	Continuar executant quan es tanca la finestra
+6638e314	NEXUS es manté a la bandeja del sistema, així que els recordatoris continuen funcionant.
+f6d019f2	Notificacions de Windows
+ada3127a	Digu-me quan es finalitza una resposta en secundari
+4ef0ddc5	Sons
+07ca54f5	Tons silenciosos per a missatges, escolta i temporitzadors.
+478503eb	Guia
+e330a337	Connectat. {n} models disponibles.
+7d1bdd28	LOCAL
+7ce203fe	PREDEFINIT
+99de775b	Es suprimeixen les seves configuracions de connexió i la clau API emmagatzemada. Les converses es mantenen.
+6c7ad6ab	Bloquejat pel mode només local.
+27e7d69c	Punt d'acess
+17e29b94	emmagatzemada al Gestor de Credencials de Windows, acabant per {k}
+967a8349	Introduïu una nova clau per substituir-la
+9dfa5840	Pasteu la vostra clau
+e0f3b6b7	Probar connexió
+8be4effe	Eliminar clau
+0f070a17	Model per defecte
+a37c3866	Escullir...
+76898de6	Aquest proveïdor no publica capacitats. Es respecten del nom del model.
+274f2b7d	Proveïdors
+c599a550	Els proveïdors en línia reben els missatges, fitxers i resultats d'eines de les converses que els utilitzen. Els proveïdors locals mantenen tot en aquest ordinador.
+dff28088	Quan un model no pot respondre
+34115895	Canviar a un altre model automàticament
+69218e59	Un model en línia és seguit per fins a cinc altres models en línia dels vostres proveïdors, cap d'ells més car, i després pels models d'aquest ordinador. Un model local només és seguit per altres locals, així que una conversa privada mai es mou en línia. Cada resposta indica quin model l'ha escrit.
+5afedad7	Generació
+46808f2f	Esforç de raonament
+75fba398	Per als models que raonen. Més és més lent i més exhaustiu.
+eca203d3	Valorda per defecte del model
+b1dd9521	Baix
+09be5f96	Mitjà
+be0a061d	Alt
+47e978a9	Menys és més previsible. Ignorat per als models que no l'accepten, incloent els models actuals de Claude.
+68afc509	Resposta més llarga
+8b88de0b	Personalitat i instruccions
+95a14352	Afegit a cada conversa.
+b2f589a8	Per exemple: Respondeu breument. Expliqueu el codi pas a pas.
+b6e0937b	Motor lleuger de NEXUS
+de4b2e45	Un clic instal·la tot el que necessita un model privat. És molt més petit que altres programes per a IA local.
+543a0e8c	RECOMANAT
+315033ef	ACTIU
+1caf5a04	Podeu instal·lar-lo de nou en qualsevol moment.
+6b93c9d0	Instal·lar ({s})
+b3041acc	Instal·lar {m}?
+0d692689	Això descarrega uns {s} de la biblioteca oficial d'Ollama.
+37d5b10f	Això descarrega el model de la biblioteca oficial d'Ollama.
+9b2951ac	NEXUS ho prova amb una pregunta i el fa el vostre model actiu. Al instal·lar-lo, acceptes la seva llicència.
+81789fcb	Ollama, el programa que l'executa, encara no està aquí. NEXUS l'instal·la primer (uns 2 GB més).
+b50cbd40	Instal·la
+d300f7e8	{m} és ara el model actiu.
+ff796ccb	LLIGET
+469a199d	EQUILIBRAT
+ca33a2ac	ALTA QUALITAT
+10605a1a	Ajust perfecte
+31953d77	Bon ajust
+72b219ab	Serà lent
+4e6387ed	Memòria insuficient
+fa0d176a	Aquest ordinador
+84e9f1ae	memòria
+8b702f7d	{n} lliures en disc
+ab211074	Altres programes per a IA local
+0ca9419a	En execució, {n} models
+8102634d	Instalats, no en execució
+538c8aac	No instalat
+ee3fbfc3	Instal·lar Ollama?
+18e5cb12	NEXUS descarrega l'instal·lador oficial de Ollama des dels *releases* de GitHub d'Ollama (uns 2 GB), verifica el *checksum* i la signatura publicats i l'instal·la per a la teva compte d'usuari.
+8cbb7b03	Inicia el seu servidor local a LM Studio.
+1f01df71	Cerca de nou
+a42aa979	Models instal·lats
+53cda880	CARREGAT
+3039287f	Actualitzar {m}
+e4b332b9	Això allibera {s}. Altres aplicacions que utilitzin Ollama també perdran el model.
+2c21b76b	Encara no hi ha models locals
+51e79839	Escollix-ne un de la llista. Continua funcionant sense connexió a internet.
+d63d793b	Els models utilitzen {s} en disc.
+3cd449ee	Recomanat per a aquest ordinador
+6964bb19	Baixa
+1206391b	Memòria necessària
+5e828386	Velocitat esperada
+5aea8c26	aproximadament {n} tokens/s
+540c172d	Capacitats
+bde64e3e	Text
+58c031d4	Llicència
+68a76241	Instal·lat
+7f26d281	La velocitat és una estimació basada en la banda passava típica de la memòria, no una mesura.
+8bdedc96	Mostrar recomanacions només
+8e4ffdf2	Mostrar totes les suggeriments
+5e5fd281	Altres models, per exemple qwen3.5:9b
+e7f0c23f	Nom d'altre model
+8ad6f041	Fitxers del model
+a4868d0a	Els fitxers GGUF en aquestes carpetes es poden afegir a Ollama. La carpeta de LM Studio s'inclou automàticament.
+25cbc9cf	S'ha afegit {m}.
+de73bb88	Afegir carpeta
+756aa7cb	Temps d'execució
+b4b0971e	Iniciar Ollama automàticament
+9e9a559e	Només quan hi ha un model local actiu. NEXUS l'atura quan es tanca, a menys que ja estigués executant.
+3baff198	Longitud del context
+34fd903d	Quant de conversa pot veure un model local. Més necessita més memòria.
+efbf31af	Conservar el model a memòria
+af943fd0	Descarregar a la vegada
+acec3801	5 minuts
+80e4b47f	30 minuts
+dbed26fe	2 hores
+c303739d	Fins que es tancin
+6a49a9ec	Acceleració gràfica
+dd3fdb18	Automàtic és adequat per a la majoria dels ordinadors.
+616a6784	Automàtic
+0dfb88f7	Només el processador
+0fde0947	Tot a la targeta gràfica
+1a29ff2a	Colors
+a6478e7c	Talla
+6be1467a	També amb Ctrl i la roda del màchu, Ctrl+Plus i Ctrl+Minus. Ctrl+0 torna al 100%.
+5a602a59	Només les lletres. La disposició deixa espai per a elles.
+8f067d51	Només els símbols, a tot l'NEXUS.
+cb2d14ec	Amplitud dels missatges
+b89ead86	Compact
+77501a0a	Ampl
+f0582e90	Amplitud completa
+e3b6de70	Llum i moviment
+fd560de5	Intensitat de brillada
+47318a8a	Animacions
+a8f2bb22	Globi
+45622416	Un globi immoble utilitza pràcticament zero energia.
+361987ac	Alta qualitat
+6dbf9171	Quiet
+0dc6b4aa	Desactivat
+d612af87	Utilitzar la targeta gràfica per al dibuix
+f628ca7b	Entra en vigor després d'un reinici. Desactíva-ho només si veus fallades d'afichage.
+4bdd75bd	Obreu la barra lateral estreta quan es apunta
+100f224d	Es sovèn la pàgina mentre el punter està sobre ella. La fletxa a la seva part inferior sempre la fa estreta o ampla.
+a7193e70	Explicacions al punter
+ac082215	El que fa un botó o una carta, mostrat després d'un moment.
+e47e61ec	Nom i explicació
+25feaf9f	Nom només
+7ea7cae3	Esforça el que no necessiteu. Les altres cartes ocupen l'espai. També podeu utilitzar els tres punts a l'esquina d'una carta.
+5fc82bb3	Mostra totes les cartes com està dissenyada
+5ee7339b	Lectura
+31025b84	Tipografia
+91e722fb	Atkinson Hyperlegible i OpenDyslexic estan dissenyats per ser més fàcils de llegir.
+18785ad8	El veló brunit ràpid salta sobre el gos perezós. 0123456789 Il1 O0
+8ce30f97	Espai entre línies en missatges
+a0514ee8	Visió
+dc2a9fd1	Contraste elevat
+d08884fc	Text i fronteres més fortes.
+8ad9dc33	Visió de colors
+276dc1a9	Canvia els colors que porten un significat, com ara fina, advertència i error. Un ícone o paraula sempre diuen el mateix.
+0016ab68	Estàndard
+7dc4c36b	És difícil distingir el vermell i el verd
+49708981	És difícil distingir el blau i el groc
+5d8bc8e3	Sense colors
+54dd77bd	Superfícies senzilles
+3ccbf5b1	Sense gradients, patrons i brillades.
+a2f54b86	Subrayar enllaços
+5bc7ddc7	Cornix de focalització fort
+cf069942	Una cornix tancada al control del teclat.
+fea805ef	Moure i premureu
+aed7ecc7	Reduir moviment
+e040873f	Botons més grans
+d5e1f3fd	Més fàcil de tocar amb una mà amb tremol o amb el dits.
+3a94a993	Botó del micro
+9fb4a441	Premar una vegada, s'atura després d'una pausa
+e2057a1e	Lectores de pantalla i auditius
+58e14769	Anunciar les respostes als lectors de pantalla
+8785ccf3	Parpadjar la finestra per a respostes i recordatoris
+2912451c	Un parpadeig suau en lloc d'un so.
+2f317917	Restaurar aquesta pàgina
+25d74f47	Configuracions d'accessibilitat de Windows
+8811c2c5	Les veus naturals en línia necessiten Microsoft Edge i una connexió a internet.
+1bb24262	Càrregant les veus naturals...
+71f00434	Veu natural
+8f034ebf	Cada idioma té la seva pròpia veu, i NEXUS canvia per si mateix. Les veus "multilingües" parlen molts idiomes amb un so.
+6803cec6	Escolta
+a9e29342	No s'ha escoltat cap veu. Comproui que aquest és el micro correcte i que no està silenci.
+4d35eae3	Probar el micro
+6dc366e1	Digueu alguna cosa. Només una veu conta, el soroll no.
+f3439f53	Mostra el que NEXUS escolta i quins mots entén. No s'escriu ni s'envia res.
+1c03065f	Veus naturals en aquest ordinador
+089a1e9d	Parlen sense internet, i el text es manté aquí.
+a7a0c357	No hi ha una veu en línia que parli aquest idioma, per tant s'utilitza aquesta. La seva llicència permet ús privat, no comercial.
+3da845b1	S'utilitza quan no s'és pogut arribar a una veu en línia.
+eff6082b	Descarregueu una vegada {s}, verificat per checksum.
+c7d4240e	Podeu descarregar aquesta veu de nou en qualsevol moment.
+3f50f8aa	{name} (en línia)
+92b8d84e	{name}, no connectat
+2ec7f940	Amb una clau Gemini gratuïta, Google pot utilitzar les gravacions i els textos per millorar els seus productes.
+9c17ca94	Conecteu Gemini, OpenAI o un servei compatible per utilitzar veus en línia en molts idiomes. Gemini té un nivell gratuït.
+d66582c3	Claude no té servei per escoltar o parlar. Pot seguir respondent: un altre proveïdor o aquest ordinador fa l'escolta i la lectura.
+db61155b	Motor
+39e9b73e	Ara: {name}.
+7d16e2ca	aquest ordinador
+7f5bc43b	Automàtic utilitza el vostre proveïdor en línia quan el vostre model està en línia, i aquest ordinador quan el vostre model és local.
+f3863567	La vostra veu és reconeguda en aquest ordinador i la gravació es suprimeix immediatament.
+9ca2ef35	Les gravacions s'envien a {name} amb la vostra clau API.
+1d1df8ac	En aquest ordinador (Whisper)
+93cb943f	Idioma parlat
+c6b73371	El motor offline no coneix aquest idioma. Escolliu un motor en línia per a ell.
+5c6bf62e	Un suggeriment per a gravacions difícils. Automàticment és normalment correcte.
+c1ba092b	Detectar automàticament
+c965fc46	Noms i paraules que NEXUS hauria de conèixer
+8ce5b5a4	Noms de persones, llocs i empreses, o termes especials. El reconeixement de la parla els escriu correctament. Separeu-los amb comas.
+ea63bb18	Per exemple: Uwimana, Nyabihu, Irembo
+33770061	Qualitat de reconeixement
+1609ab70	Ràpid (32 MB)
+41159b19	Equilibrat (60 MB)
+aec54bc1	Precís (190 MB)
+62b3b770	Motor de parla offline
+b73b1bf0	Descarregueu una vegada {s} del projecte whisper.cpp, verificat per checksum.
+380be901	Permetre l'accés una vegada per veure els noms dels dispositius.
+70dc49e3	Predefinit de Windows
+7551c8f2	Permetre el microfònic
+9eba82c1	Enviar tan aviat com aturi de parlar
+fc38d3b2	Si no, el text espera al camp de missatge, així que podeu corregir-lo.
+e19ef2bb	Escoltar tan aviat com s'obre la finestra de parla
+a43a5a9e	Si no, la finestra s'obre silenciosament i el botó circular obre el microfònic.
+33fbe1c9	Organitzar el text dictat
+2d6908d9	Dictar en altres programes: es suprimeixen les paraules de riens i els errors, s'afegeix la puntuació. Les paraules van al vostre model d'IA per això.
+a03834a7	Escoltar "Nexus"
+ab9a485b	Desactivat per defecte. Necessita el motor en aquest ordinador. Quan està activat, el microfònic està obert quan la finestra és visible, un banner ho indica i la parla es reconeix només en aquest ordinador.
+8e562ff4	Mantenir el micro òbert?
+bf38824d	NEXUS escoltarà contínuament mentre la seva finestra sigui visible i actuarà sobre frases que comencin per "Nexus". L'àudio mai surt d'aquest ordinador.
+65a0c5a7	Activar
+ed85a7d4	Vui de parla
+42ff2852	Escriure amb la veu
+bfe248dd	La veu comença primer i el text apareix mentre es parla. Desactivat, el text apareix de cop i la veu segueix.
+37d2bc37	Veu de
+265ef45c	Veus naturals en línia
+609adfd1	Més de 300 veus en més de 70 llengües, gratuït i sense límit. El text que es llegeix anomena a Microsoft.
+1b328b49	Les respostes es fan a {name} per ser parlades.
+6a929997	Les veus que heu descarregat parlen. Per a altres llengües s'utilitza una veu de Windows.
+c5fdb6a6	Veus instal·lades a Windows. Funcionen offline.
+ab7fe202	Les claues gratuïtes permeten uns 10 textos parlats al dia per model. Després, les veus naturals en línia parlen.
+4b1642fc	Windows (offline)
+6dbdf7cf	Parla la llengua del text per si mateix.
+fd7754d7	Veu de reserva de Windows
+df9f34c2	Automàticament segueix la llengua del text.
+0923f971	Parla només sense internet, i només textos en la seva pròpia llengua.
+7c24525d	Hola, sóc NEXUS. Així sona.
+60b853ce	Escoltar una mostra
+4ca14ea5	Preguntar sempre
+546d19d2	Permetre
+ae175fb4	Preguntar primer
+24248a89	Trobar una acció
+563782a8	{n} accions
+2ed1652c	Tot el grup
+b9a8ef98	Mixt
+11d739d5	Cap acció coincideix.
+872614fd	On es va el vostre dade
+045c0837	Les converses, tasques, notes i l'historial es mantenen en una base de dades en aquest ordinador. NEXUS no té telemetria ni compte. Es connecta a internet només per a actualitzacions de GitHub, descarregues que sol·liciteu, el clima si nomineu una ciutat, pàgines web que aprova, i proveïdors d'IA en línia que afegeu.
+fd36c85c	Mode local només
+20a4ae31	Bloqueja tots els proveïdors d'IA en línia, la parla en línia, el clima i la lectura de pàgines web.
+b075ef94	Guardar converses
+d0fa1eb4	Quan està desactivat, les converses noves es suprimeixen tan aviat com NEXUS es tanca.
+25267743	Suprimir converses i activitat antigues
+badf87cb	Les converses fixades es mantenen.
+e2a215ff	Després de 7 dies
+1576b3e3	Després de 30 dies
+4360f3d5	Després de 90 dies
+604b3367	Després d'un any
+5d91b930	Registre local detallat
+17d44ecc	Afegeix esdeveniments tècnics a un fitxer de registre en aquest ordinador després d'un reinici. Mai conté missatges o clau i mai s'envia a nulle part.
+f999f591	Accions que pot realitzar l'assistents
+1f3fd471	Permetre accions de l'escriptori
+d88a19dd	Els models només poden sol·licitar les accions enumerades aquí. No poden executar comandes.
+2f3e9195	Les accions que llegiran els vostres fitxers també demanen primer quan el model actiu està en línia, a menys que triatgiu Permetre.
+f276bc66	Carpters autoritzades
+d5af2699	L'assistents pot trobar i llegir documents només en aquestes carpetes.
+3a50d3b8	Actualitzar index
+a963c300	Utilitzar els meus documents en les respostes
+668a7527	Afegeix extractes que coincideixen a les preguntes per als models locals. Els models en línia han de preguntar a través de l'acció de cerca.
+f21f8605	Utilitzar fets recordats
+4f8bf5e2	Inclus en cada conversa, també amb models en línia.
+3be22f29	Oblidar {name}
+e7143122	Alguna cosa que NEXUS hauria de recordar
+d5fd049c	Memòria nova
+0819f3fe	Els vostres dades
+6f95eb47	Copia de segureta creada.
+6ca9123b	Copia de seguretat
+35d26c51	Restaurar una còpia de segureta?
+ce8ea291	Les dades actuals són substituïdes per la còpia de seguretat. Es manté una còpia de les dades actuals al costat de la base de dades.
+6862b8cb	Còpia de seguretat restaurada.
+f04bbb8e	Dades exportades.
+404fa8ca	Les clau d'API mai formen part d'una còpia de seguretat o d'una exportació.
+40e02810	Mesures
+db4a474f	Actualitzar cada
+57f57877	Més lent quan la finestra està ocultada.
+f386ffc0	1 segon
+2f1f87cc	2 segons
+1c820e4d	5 segons
+a339de11	10 segons
+41d7390f	Conservar història durant
+7a572af9	30 dies
+2d8a9817	90 dies
+4d0a98a5	1 any
+32a7a3ed	Unitat de temperatura
+18996e5e	Altres avisos
+0f921e77	Avís-me sobre l'ús elevat
+3250426a	Després que s'hagi superat un límit en diverses lectures, un màximament cada 15 minuts.
+dd19dd97	Bateria per sota de
+69df60e9	{keys} ja s'utilitza per "{name}".
+8d1cd927	En tot Windows
+8162fd5b	Un ajudant diminutiu sense finestra que comença amb Windows i espera els atal·lament del primer grup. Utilitza uns megabytes i mai es connecta a internet.
+31eaddb7	Dreceres de teclat
+4df217bf	Seleccioneu un atal·lament i després premeu les noves tecles. Escap cancel·la i Backspace l'elimina.
+a654c070	{name}: {keys}. Canviar
+ada7afdb	Cap
+43b9018e	Premeu les tecles...
+5773f7ab	Versió {v}
+63be0742	Programari lliure sota la llicència MIT.
+c1d51dea	Desenviat amb Tauri, Rust, React i SQLite. Tipografies: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible i OpenDyslexic (SIL Open Font License). Dades de terrà: Natural Earth. Meteorologia: Open-Meteo. Taux de canvi: Exchange Rate API.
+611eac08	CONFIGURACIÓ
+307810fe	CONFIGURACIÓ DEL SISTEMA
+1f55080b	Processador i memòria durant els últims minuts
+c5e5225a	Rang d'historial
+af91da8c	5 min
+0c43fb4a	1 hora
+27b1b222	6 hores
+42929680	24 hores
+ab3b31c9	ACTIVITAT DEL SISTEMA
+5d18728d	Activitat del sistema. CPU {cpu}, memòria {mem}.
+dcf35875	No disponible
+77562bd0	TELEMETRIA DE HARDWARE I SISTEMA EN TEMPS REAL
+25d5553a	ÚS DEL CPU
+671654ae	Com ocupat està el processador, la seva velocitat actual i el seu nombre de nuclei.
+3a66edf3	{n} Nucleus
+3dbd7fb5	ÚS DE LA MEMÒRIA
+775a137e	Memòria de treball en ús. Tancar programes o pestanyes del navegador la libera.
+f7e18aed	ÚS DE L'EMMAGATZEMATGE
+02ae0501	Espai utilitzat de tots els discos integrats junts.
+dc1bf35c	Càrrega de la bateria. El temps restant és una estimació de Windows.
+06bf3609	{t} restant
+924fa7cf	ESTADÍSTIQUES DEL SISTEMA EN TEMPS REAL
+0f3f0437	Temperatura del CPU
+308481eb	Molts ordinadors no indiquen la seva temperatura a les aplicacions. Enllàs, apareix "No disponible".
+cecfab27	Càrrega de la GPU
+64d891ac	Com ocupat està el processador gràfic.
+888978d3	Dades que rep aquest ordinador per segon.
+bdbd2202	Dades que envia aquest ordinador per segon.
+2cf11bb1	Temps des de que es va iniciar Windows. Amb arranquetge ràpid, tancar no el reinicia, només un reinici.
+aeba40c4	Disc
+b6bcc402	INFORMACIÓ DEL SISTEMA
+8d7865d4	RESUM DEL HARDWARE
+c920690f	Comprovació de salut
+1f67270d	Càrrega, estat i temps restant.
+04479d2d	Adreça, velocitat i connexió.
+98726176	Tots els programes executats amb el seu ús de processador i memòria.
+62318bc5	Cada unitat amb l'espai utilitzat.
+0226e9e2	Temperatures que reporta aquest ordinador.
+956decfc	VOTRE
+fcaf67ee	Un missatge pot contenir 10 fitxers. S'han omès {n}.
+399e986d	Tasques
+e23d5661	Fluxos de treball
+a1ce26bb	Toutes les converses i missatges
+81739389	El flux d'esdeveniments i els registres del sistema
+5d57dc6c	Inclou les tares finalitzades
+61638f38	Notes i recordatoris
+ad99ce8c	Tot el que s'ha guardat en l'espai de treball
+16819a90	Tots els calendaris i esdeveniments en NEXUS. Els originals en altres llocs es mantenen.
+810db216	Memòries
+e566cca0	Fets que heu demanat a NEXUS que recordés
+2c1c9b21	Historial de rendiment
+945327be	Gràfics i registres de disponibilitat
+c3fb3b97	Fluxos de treball guardats
+872b8c91	Permisos de carpetes
+32c1fbf8	Carpetes autoritzades i el seu index. Els vostres fitxers es mantenen.
+e375ac4d	Claues API
+fe543d1f	Claues de proveïdors d'IA i plugins al Gestor de credencials de Windows
+29c4a44b	Indicacions guardades
+5a036285	Documents
+57c563e8	Missatges guardats
+84e32d8d	Comprovar el sistema
+84fa379e	Obrir una aplicació
+b46d8d1c	Nom de l'aplicació
+fd63ae2f	Obrir una pàgina web
+afeeaa0e	Mostrar una notificació
+ae0ed984	Missatge
+c1dc4680	Text de nota
+0bd501c0	Esperar
+4a58cb50	Preguntar al model d'IA
+0f66d0bc	Configuració general
+847d7bcb	Connectors
+97f872ff	Configurar l'IA
+5561fd0b	General
+cf366415	Proveïdors d’IA
+efcebd62	Models locals
+31018b9f	Aparença
+2a273ae4	Targetes
+84b3d09f	Accessibilitat
+bfb3269c	Privadesa i seguretat
+f0f9fcca	Monitor del sistema
+ba51bd57	Dreceres de teclat
+58e096de	Quant a
+56fc6dd7	Obreu NEXUS i parleu
+c26025c3	Pregunteu sobre el que hi ha a la pantalla
+b5b7e33f	Pregunteu sobre el text copiat
+f6f67a95	Escriu una nota
+6b49912e	Mostra el resum diari
+1656a1fd	Comença a centrar-te
+b3bce04a	Mostra el monitor del sistema
+4f4db3c5	Guarda una captura de pantalla
+3c50939b	Silencia o dessilencia l'ordinador
+65a889dd	Reproduir o posar en pausa la música
+e76273f8	Mantenir la finestra actual en primer pla
+5465ae9b	Silenciar NEXUS
+33c82551	Dictar en qualsevol programa
+c8419135	Millorar o traduir el text marcat
+3e566b14	Anar al camp de missatge
+43caddd2	Aturar la resposta
+49da178f	Conversació següent
+7b9fb24f	Conversació anterior
+25e35b4a	Inici de la conversa
+47217d0b	Final de la conversa
+cd8d7208	Renomar aquesta conversa
+139aca38	Anclar o desanclar aquesta conversa
+33489075	Mover aquesta conversa a una carpeta
+e642f6e8	Exportar aquesta conversa
+14245dc1	Eliminar aquesta conversa
+fb27c31e	Escollir un model
+417855e4	Comparar dos models
+bfc5594d	Últa resposta
+19c5ce65	Copiar l'última resposta
+c5bc5f87	Respondre de nou
+624fea78	Editar el meu últim missatge
+e4d4aba1	Guardar l'última resposta
+c25cf78c	Transformar l'última resposta en nota
+db4a7269	Transformar l'última resposta en tasques
+7974ac7c	Ramificar des de l'última resposta
+24a77d97	Pedir una versió més curta
+5a3b6e42	Pedir una versió més senzilla
+87be5867	Pedir més detall
+abf7bb7b	Preguntar què fer a continuació
+f54ca7ea	Traduir l'última resposta
+897a42e1	Llegir l'última resposta, o parar
+3447d386	Parlar més ràpid
+fcdf16f4	Parlar més lentament
+3130164c	Pantalla següent
+4b3d5e0c	Pantalla anterior
+790a7b52	Configuració dels proveïdors d'IA
+ac9fc4d9	Configuració dels models locals
+d448074c	Configuració de la veu
+449d1f50	Configuració de l'aparença
+ae9f643f	Configuració d'accessibilitat
+30397bc4	Configuració de privadesa i permisos
+66484de5	Configuració de les atmeshores
+57e2ad87	Cercar documents
+f5424f0e	Resum diari
+f4667182	Executar una revisió del sistema
+c1fd9977	Cercar activitat
+0acf4d25	Text més gran
+3c9ae792	Text més petit
+58e87445	Text normal
+eac83670	Ícones més grans
+661db54d	Ícones més petits
+a2fb147c	Mostrar o ocultar la columna dret
+8c1263ec	Barra lateral a l'altre costat
+040f5d20	Deixar la barra lateral lliure
+7a636063	Col·locar totes les targetes al seu lloc
+4edbbee0	Pantalla completa
+4c3849e8	Llum o fosca
+5ff61736	Color d'accent següent
+34adf28d	Ajuda i finestra
+0cc81925	Comprovar actualitzacions
+eedb922d	Tancar NEXUS
+ca646d3d	Afegeix una tasca a la teva cronologia, amb hora si vols.
+070a37e9	Obrir Calendari
+2887b6e6	Una vista mensual amb les teves tasques i recordatoris.
+cabd73a1	Busca una versió més nova de NEXUS i l'instal·la.
+45fd2802	Escull quins dades emmagatzemades eliminar. Res cap dades abans de confirmar.
+14cc38df	Executar Flux de treball
+ae3fdabb	Varis passos amb un clic, com obrir els programes amb què treballes.
+d224f856	Tasques, recordatoris, clima i l'estat de l'ordinador en una pàgina.
+5c8ca8c6	Un cronometratge que posponeix les notificacions mentre treballes.
+74649ced	Escriu el que es diu en una trucada o una aula i el resumeix.
+45bd6108	Com utilitzeu NEXUS, comptat només en aquest ordinador.
+a65ddba7	Una puntuació amb consells per al magatzematge, memòria i bateria.
+4ef446ac	Totes les teves notes.
+bec38742	Tots els teus recordatoris, una vegada o repetits.
+00ff0a02	Xat privat
+5048747d	Una conversa que s'elimina quan NEXUS es tanca.
+c5d04190	Pregunta a dos models la mateixa pregunta i mostra les respostes paral·litzades.
+02f6f529	Busca el text dels fitxers a les carpetes que has permès.
+3a1f9136	Totes les combinacions de teclat en una pàgina.
+791615f3	Mostrar o amagar les targetes de cada pantalla.
+0f98b6e9	Escriu un pensament en una línia.
+118cf5ef	Programes en executió amb el seu ús de processador i memòria.
+b7bd08ab	Configuració de Windows
+d6f966e0	Obre les configuracions de Windows.
+c6e978e5	Les respostes s'escriven mentre parla la veu.
+8ac3cc5b	Les respostes s'escriven a la vegada, la veu segueix.
+842564b8	L'escolta de "Nexus" està activada.
+e36084f2	L'escolta de "Nexus" està desactivada.
+943157aa	El contrast elevat està activat.
+5430565c	El contrast elevat està desactivat.
+3f94851b	Benvingut i globo
+263b28f3	El salutació, el globo i si NEXUS està preparat.
+82025830	Activitat recent
+4dbc1681	Les últimes coses que NEXUS i tu heu fet. Clica en una línia per als detalls.
+16b8639d	Quanta activitat té el processador ara. La línia inferior mostra el minut d'abans. Els pics curts són normals.
+231ee12a	Quanta memòria de treball està en ús. Per sobre del 85%, l'ordinador pot ralentitzar-se.
+60230054	Quanta capacitat tenen els discos. Windows necessita un 10% d'espai lliure per funcionar bé.
+dc33ec2f	Càrrega de la bateria i si l'ordinador està connectat.
+98f1f460	Cronologia
+2cf07fc4	Les teves tasques amb el seu temps i estat. Fes clic a una per obrir la llista de tasques.
+c311652a	Monitor del sistema
+5ea19b41	Processador, memòria, disc i xarxa durant les últimes 24 hores. Les parts tracemates són els moments en què NEXUS estava tancat.
+77c3ddea	Ordres ràpides
+40c0f799	Botons per a les coses que fas sovint. El lápis et permet triar quins són aquí.
+31e5f07e	Converses recents
+064d2405	Les converses que has utilitzat últimament. Fes clic a una per continuar-la.
+19a1e6eb	Pròximament
+2bd351f9	Recordatoris i tasques amb hora, el següent primer.
+97299e21	Les teves últimes notes. Escriu una línia i prem el Enter per afegir-ne una.
+ade796d8	Una puntuació de l'emmagatzematge, memòria, bateria i temps d'activitat, amb consells quan cal atenció.
+df3544d0	Campos de missatge
+1c7d3699	La línia inferior on preguntes a NEXUS.
+1a7da36d	Columna dretangular
+a235bc87	Toutes les targetes al costat de la conversa. Amaga-les per donar tota l'amplitud a la conversa.
+cb01996c	Estat del nucli d'IA
+2f4fcdb8	El model que respon, la quantitat de text que pot retenir a la vegada i la fiabilitat de la resposta del seu proveïdor.
+b01fff81	Estadístiques de conversa
+9d17972b	Compta sobre totes les vostres converses. Les petites línies mostren els últims dies.
+e9ec213f	Accions ràpides
+e336b511	Botons per als passos més comuns.
+146543cd	Missatges que heu marcat amb una estrella. Cliqueu en un per obrir la seva conversa.
+e02bf3da	Lectures en temps real d'aquest ordinador, renovades cada dos segons.
+8c2b352f	Estadístiques del sistema en temps real
+4d93869d	Temperatura, gràfics, velocitat de xarxa i temps de funcionament de l'ordinador.
+38294329	Activitat del sistema
+b17199ff	Processador i memòria en el temps. Les parts trencades són moments en què NEXUS estava tancat o l'ordinador estava en repòs.
+589d7e42	Informació del sistema
+ca864916	De què està fabricat aquest ordinador.
+ab581834	Resum del hardware
+3c81ae0d	Les quatre parts principals de un ullada.
+3208576f	Diaris del sistema
+93dc5ba9	Esdeveniments tècnics de NEXUS i aquest ordinador.
+5e4c7441	Vistes detallades de parts individuals de l'ordinador.
+e4363a49	Programes més usats
+7aeb9145	Els programes que utilitzen més memòria, actualitzat cada deu segons.
+d42b516c	Unitats
+2e9e9c74	Cada unitat amb l'espai utilitzat i lliure.
+096006d6	Totes les cartes al costat del flux d'esdeveniments.
+d56e8468	Flux d'activitat en temps real
+6448a045	Els darrers esdeveniments en forma concisa.
+51646526	Tipus d'esdeveniments
+41eb6082	Com es distribueixen els darrers esdeveniments per categories.
+98107625	Quanta activitat té el processador ara mateix.
+90e24aec	Quanta memòria de treball s'està utilitzant ara mateix.
+88f4a237	Espai utilitzat en les unitats. La línia del gràfic mostra quina activitat té el disc, que és una altra cosa.
+b9880456	Dades enviades i rebudes per segon. La línia es dibuixa contra el moment més intensiu de vista.
+3fbad1dc	SISTEMA
+9a301739	MONITOR
+283352d2	COMAND
+23d5135f	AI
+0d076a45	INFORMACIÓ
+f9c9b96c	TAREFA
+7927e7a8	FLUX DE TREBALL
+1c3385b4	ACTUALITZAR
+ef0255cf	ADVERTIMENT
+df22b531	ERROR
+a3253616	Altres programes
+d76345b8	Ordinador
+8baa99d9	Àudio i multimèdia
+9bd8c631	Pantalla
+f7f55b38	Programes i finestres
+68f399b1	Portapapeles
+e71d1b30	Fitxers
+77b65199	Tares i temps
+df886653	Memòria i història
+d63c77c9	Númers
+c5d671c5	Utilitats de text
+c03e1a31	Dates i hores
+2f16973d	Disposició de la finestra
+ff208777	Resumeix aquest fitxer en uns punts clars.
+414eb5b3	Resum
+ac2315c4	Quins són els fets, dates i números més importants d'aquest fitxer?
+943e41d3	Fets clau
+a8ef64f0	Què he de fer a continuació a causa d'aquest fitxer? Crea una llista curta.
+cf2e345d	Què fer
+3b95efe6	Pregunta'm cinc qüestions que avaluin si he entès aquest fitxer, una per una.
+b0de93b2	Provém-ho
+99127ffc	Explicar
+c2691d0c	Explicar-ho amb paraules senzilles.
+09e3934f	Resumir
+2057ce30	Resumir-ho breument.
+a66c7023	Tradueix-ho. Si està en el meu idioma, tradueix-ho a anglès.
+2d3fc191	Corregir
+420476b5	Més clar
+397967e6	Més curt
+58f93379	Més amigable
+f70acc6b	Més formal
+d1ca83c7	Respondre
+68cbafe3	No s'escolta el so de l'ordinador, només el micro.
+653e722f	No es pot utilitzar el micro, només el so de l'ordinador. Permeteu-ho a la configuració de privadesa de Windows.
+d20592de	No s'ha reconegut cap parla.
+c2a1ff88	Kinyarwanda
+1b9ae0bb	Anglès
+7cbd6ca5	Francès
+f39adbfe	Swahili
+b819825b	Espanyol
+11100833	Alemany
+e6d67d5c	Português
+f039952b	Italiano
+d7e15c29	Arabi
+a2cb55b3	Hindi
+47592386	Russe
+4fbe5a5d	Ucraïnes
+b94e7b5b	Turc
+aaf50d6c	Polski
+8a4d7e60	Quatre écrans
+ed3c0f44	Panell, Assistent, Sistema i Activitat. Ctrl+1 a Ctrl+4 per canviar-hi.
+ef0c6fa3	Pregunta des de qualsevol lloc
+c428afd9	Escriviu aquí en qualsevol pantalla. Una barra mostra els comands, i els fitxers es poden deixar simplement.
+6dc624f7	Parla en lloc de teclear
+dd638c8f	Premeu, parli i pauseu. La veu pot ser el vostre proveïdor en línia o funcionar offline.
+047dbc7c	Un clic per a coses freqüents. El lápis us permet triar els vostres sis.
+3386d051	El vostre ordinador d'un ullat
+35faac49	Lectures en temps real. Agafei qualsevol carta pel seu títol per moure-la i deixeu-la on desitgeu.
+995ef107	Troba tot
+11371646	Conversacions, notes, tasques, documents i tots els comandos. Ctrl+K l'obre.
+3a83853c	La teva imatge, nom i totes les configuracions.
+5f1ae8cb	NEXUS s'està preparant
+e47219f5	Busca el que falta a cada inici i fa el treball: una clau en línia gratuïta en tres passos, o un model privat amb un clic.
+1549d386	El teu calendari és aquí
+2f6ae68c	Importa Google, Outlook o Apple, afegeix les festes del teu país i pregunta quan estàs lliure. Ctrl+Shift+D l'obre.
+98eb0e13	59 estan preparats per a l'ús, des de receptes fins a Telegram. Milos més hi ha en un directori, i un petit formulatari permet crear el teu.
+d0c150e2	Més de 200 llengües
+7ff155b4	Escull la teva a Configuració, General. El teu model d'IA pot completarla, i pots corregir qualsevol text.
+0847b779	Els models privats responen més ràpid i millor
+ce4663d6	Un model petit en aquest ordinador ara només respon. Detecta accions només quan demanes que es faci alguna cosa.
+1fe4d1ba	Un motor lleuger
+3c6acdc9	Un model privat ara necessita 28 MB per al seu motor en lloc de 2 GB.
+1a26577d	Llegeix els detalls del hardware
+26afd92c	Processador, gràfics, memòria, emmagatzematge i versió de Windows d'aquest ordinador.
+3adc1895	Llegeix els detalls de la xarxa
+99b18a64	Adreça IP local, nom de l'ordinador i velocitat de xarxa actual.
+721890ce	Llista de unitats
+abe3e8f0	Cada unitat amb l'espai utilitzat i el total.
+3126615d	Comprovar l'ordinador
+75a51f59	Comprova l'emmagatzematge, la memòria, la bateria i el temps d'activitat, i retorna una puntuació de salut amb consells.
+9588d32a	Anular apagada
+37c1ad87	Anula un apagada o reinici que està comptant.
+ffe8b876	Bloquejar l'ordinador
+75cf8285	Bloqueja la sessió de Windows.
+ecae7084	Poner l'ordinador en suspensió
+fab5fbfc	Poneix l'ordinador en suspensió després de tres segons.
+df22f16b	Apagar l'ordinador
+74d86a07	Apaga Windows després d'un minut. Es pot anular durant aquest temps.
+3d38b6c8	Reiniciar l'ordinador
+798d0818	Reinicia Windows després d'un minut. Es pot anular durant aquest temps.
+3a8de3f5	Trucar la Papelera de Reciclatge
+29628081	Elimina permanentment tot de la Papelera de Reciclatge.
+31638c50	Lectura del volum
+d3cd04ed	Volum actual en percentatge i si el so està silenci.
+050ce5f8	Canviar el volum
+286463bd	Estableix la intensitat del so de l'ordinador.
+70a5dced	Silenciar o dessilenciar
+d35b5832	Enciende o apaga el so de nou.
+3c1a9e5f	Controlem la música i el vídeo
+09ee5a7c	Reproduïu, posa en pausa o salta a l'espectador activat.
+a0b851c5	Llegeix la il·luminació
+4d32a568	Il·luminació de l'eix pantalla integrada en percentatge.
+3011b0ad	Cambia la il·luminació
+d80530c2	Estableix la il·luminació de l'eix pantalla integrada.
+0ab4a427	Fes una captura de pantalla
+df8a1f69	Guarda una imatge de tota l'eix pantalla a la carpeta Pictures, NEXUS.
+f4919a73	Mostra l'eix escriptori
+9a44749f	Minimitza o restaura totes les finestres.
+7056de46	Llista les aplicacions instal·lades
+e74df927	Noms de les aplicacions instal·lades. Dona una part d'un nom per restringir la llista.
+a3cb9352	Llista les finestres obertes
+293881a8	Titols i programes de les finestres obertes.
+332aa3bb	Canvia a una finestra
+7200ffc6	Porta una finestra oberta al primer pla.
+022d4944	Tanca una finestra
+65962d8b	Sol·licita a una finestra oberta que es tancin, com el seu botó de tancament. El programa pot demanar encara guardar.
+5aa4afad	Obre les configuracions de Windows
+deae0a7a	Obre una pàgina de les configuracions de Windows.
+30c4204c	Cercar a la web
+6f68ac60	Obre una cerca web al navegador preull.
+5268f163	Llegir una pàgina web
+a8d9fe9c	Descarrega una pàgina web pública i retorna el seu text.
+4a56b758	Obtenir el temps
+8d2fd9eb	Temps actual i previsió de quatre dies per a una ciutat. Sense lloc, utilitza el de la configuració.
+d044a8c8	Mostrar un lloc en un mapa
+cd86038f	Obre un mapa d'un lloc o adreça al navegador.
+61f1ea7b	Escriure un correu electrònic
+742a6f58	Obre un missatge nou a l'aplicació de correu preull. L'usuari el revisa i l'envia.
+6a878638	Llegir el portapapeles
+ff5a7a05	El text que hi ha ara al portapapeles.
+2cd5a258	Copiar al portapapeles
+4b349c88	Posa text al portapapeles.
+8a38dd0b	Crear una contrasenya
+af5d428a	Crea una contrasenya aleatòria i forta i la posa al portapapeles. La contrasenya en si no es mostra al model.
+ff3bafaa	Llistar una carpeta
+1f0fae33	Fitxers i carpetes dins d'una carpeta autoritzada. Sense camí, llista les carpetes autoritzades.
+8cb5fa76	Trobar fitxers recents
+51a0dbfb	Fitxers a les carpetes autoritzades que han canviat els últims dies.
+3cfbc682	Trobar fitxers grans
+df23623e	Els fitxers més grans a les carpetes autoritzades.
+ee1a4322	Obrir una carpeta
+2d7f02dd	Obre una carpeta coneguda o autoritzada a Explorer.
+ba44cf06	Crear una carpeta
+1feff17c	Crea una carpeta dins d'una carpeta autoritzada.
+c70de0d3	Copiar un fitxer
+1e193dd5	Copia un fitxer a una altra carpeta autoritzada. Res no s'sovrep.
+a298b703	Mover un fitxer
+8b781a0e	Mova un fitxer a una altra carpeta autoritzada. Res no s'sovrep.
+13a800be	Renomenejar un fitxer
+59997894	Renommeja un fitxer dins d'una carpeta autoritzada. El tipus de fitxer es manté.
+18190620	Llistar notes
+10673439	Titols i IDs de les notes de l'usuari. Doni paraules per buscar.
+c91ebcaa	Llegir una nota
+ee4589de	Text complet d'una nota.
+4e0739fa	Afegir a una nota
+872824fd	Afegir text a la final d'una nota.
+0bb86a47	Eliminar una nota
+bfc8aa2b	Elimina permanentment una nota.
+295225e0	Reobrir una tasca
+427e33b5	Marca una tasca acabada com a oberta de nou.
+aa9d1c9e	Eliminar una tasca
+ab0fe750	Elimina una tasca.
+df882556	Llistar recordatoris
+c453f430	Recordatoris pròxims amb els seus IDs.
+ac1b172d	Eliminar un recordatori
+4b6ed0f9	Elimina un recordatori.
+8dcfbd2d	Iniciar un cronòmetres
+dc114c77	Recorda l'usuari després d'un nombre de minuts.
+900cf196	Inicia un compte regressiu de concentració a NEXUS i reprimeix les seves notificacions.
+1731e94e	Preparar el resum diari
+578e9db1	Les tasques, recordatoris, el temps i l'estat de l'ordinador d'avui en un text.
+2c04db79	Recordar un fet
+7a8cd392	Guarda un fet sobre l'usuari per a totes les converses futures.
+64118827	Oblidar un fet
+dffec529	Elimina un fet recordat. Dóna les paraules que apareixen en ell.
+04a7d38f	Cercar converses passades
+f8b04800	Troba converses anteriors per paraules en elles.
+d7829b2b	Llistar fluxos de treball
+94a088a9	Noms dels fluxos de treball guardats de l'usuari.
+7b098b7c	Obrir una pantalla de NEXUS
+e70872a3	Mostra una de les pantalles de NEXUS.
+cbdd2a14	Canviar l'aspecte de NEXUS
+5829892b	Canvia el tema o el color d'accent de NEXUS.
+35b0f52b	Mostra una notificació de Windows amb el text donat.
+baab2b9b	Digu algo en veu alta
+af07bef6	Llegeix un text concret en veu alta, només quan l'usuari ho demana exactament. Les respostes es legen per si sol, així que mai l'utilitzeu per a la resposta.
+ec0dfecf	Calcular
+7d3fcc91	Aritmètica exacta amb + - * / ^ % mod, parèntesis, sqrt, round, ln, log, sin, cos, tan, pi. Utilitzeu-ho per a qualsevol càlcul.
+535897bf	Convertir unitats
+5585fcf9	Converteix unitats de longitud, pes, temperatura, volum, velocitat, dades i temps.
+1155482e	Contar dies entre dates
+79de782c	Dies entre dues dates, i el dia de la setmana de la segona. Sense inici, compta des d'avui.
+4c5ac445	Contar paraules
+599e2220	Compta paraules, caràcters, frases i paràgrafs, amb el temps de lectura.
+e403c057	Canviar majúscules i minúscules
+f971a454	Reescreu un text en majúscules, minúscules, com a títol, frase o com a nom per a codi.
+5aca648e	Ordenar línies
+db8b3fdd	Ordena les línies d'un text per alfabet, o per valor si són nombres.
+d45672de	Eliminar línies repetides
+63737d4c	Manté cada línia de text una sola vegada.
+943841f0	Trocar i substituir en un text
+33a06770	Substitueix totes les ocorrències d'algunes paraules en un text i les compta.
+49f69c5e	Trocar adreces de correu electrònic
+cba45fa8	Mostra les adreces de correu electrònic en un text.
+e04c51ef	Trocar enllaços
+4fe1cfde	Mostra les adreces web en un text.
+1968b5d8	Trocar nombres
+22c4c773	Mostra els nombres en un text amb la seva suma.
+75ea5300	Organitzar un text
+01d98f2f	Elimina espais extras, línies buides i caràcters invisibles.
+74b372ce	Comparar dos texts
+701eea95	Mostra quines línies s'han afegit i eliminat entre dos texts.
+45bdd6f3	Codificar un text
+7d7a3480	Escriu un text com a Base64, URL, hexadecimal, binari, HTML o codi Morse.
+0811c9db	Descodificar un text
+4368ca45	Llegeix Base64, URL, hexadecimal, binari, HTML o codi Morse.
+d048dc12	Calcular una suma de control d'un text
+f41e6181	Suma de control SHA-256 d'un text.
+c6800e10	Format JSON
+0584ebd6	Comprova JSON i l'escriu amb indentació clara.
+4d371e5e	Crea un codi QR
+fd5f8dad	Guarda un codi QR per a un enllaç o text a la carpeta Pictures, NEXUS i l'obre.
+6de6e3bc	Calcula un percentatge
+b381185c	de: un percentatge de b. quota: a com a percentatge de b. canvi: creixement de a a b.
+53201bc5	Parte una factura
+f37e658f	Divideix una quantitat entre persones, amb propina si es vol.
+ef83affe	Calcula un préstec
+bc6bf8e0	Pagament mensual i interès total d'un préstec amb taxa fixa.
+e0ba4e18	Calcula l'estalvi
+c8542dc6	A què creix l'estalvi amb pagaments mensuals i una taxa constant.
+19d72ad1	Resumeix números
+f4b581d9	Suma, mitjana, mediana, mínim, màxim i dispersió dels números en un text.
+8ea3eb2d	Converteix un sistema de nombres
+d758d670	Converteix nombres enteres entre binari, decimal, hexadecimal i altres bases.
+e146ca57	Tria un nombre aleatori
+ac969f11	Un nombre enter aleatori just entre dos límits, per exemple per lançar un dadrí.
+eb7814dd	Tria d'una llista
+090f1dbc	Tria una o més entrades d'una llista al hasard. Les entrades estan separades per comas o línies.
+0f049e29	Convertir un color
+70ecc2ca	Dóna un color en hex, RGB i HSL.
+6d98d2eb	Llegir l'hora en un altre lloc
+3244d0fe	Hora i data actuals en una ciutat o país, i la diferència amb aquí.
+ff2c06f8	Convertir una hora entre llocs
+e80e31da	Quina hora és en un lloc en un altre. Un lloc buit significa aquí.
+99cf65b8	Calcular una data
+ceb22382	La data i el dia de la setmana alguns dies, setmanes o mesos abans o després d'una altra data.
+becd7523	Llegir el número de setmana
+c8d0224f	Setmana del calendari i dia de l'any d'una data.
+115cb565	Calcular una edat
+037d116b	Edat en anys i dies, i els dies fins al pròxim aniversari.
+d757c06d	Mostrar un mes
+3dcbf8ff	Els dies d'un mes com a petit calendari.
+133b73fe	Llegir la fase de la lluna
+84deaea7	Fase de la lluna en una data, calculada sense internet.
+f2e4165a	Llegir detalls de la bateria
+b3de4e84	Càrrega, estat i temps estimat restant de la bateria.
+3fea5271	Llegir detalls de l'e pantalla
+2232e44b	Talla i escalat de cada pantalla connectada.
+fdb286ba	Veure el pla d'energia
+78558037	El pla d'energia que utilitza Windows.
+5124bda2	Canviar el pla d'energia
+eefe3ac9	Canvia Windows entre equilibrat, rendiment elevat i economia d'energia, on l'ordinador els ofereixi.
+9cc662be	Desactivar l'e pantalla
+a0af99db	Desactiva l'e pantalla després de dos segons. Qualsevol tecla o moviment la reactiva.
+33e3a9b7	Mantenir l'ordinador activat
+42c99b73	Impedeix que l'ordinador s'endormi mentre NEXUS està en execució, o permet-ho de nou.
+a9b93bc0	Llista de programes que s'inicièn amb Windows
+e8dc5d2c	Noms dels programes registrats per iniciar amb Windows.
+07961898	Trobar què utilitza l'ordinador
+aad0b2c8	Els programes que utilitzen més temps de processador o memòria.
+0ffce36f	Veure l'ús passat de l'ordinador
+1d1fb8da	Ús mitjà i màxim de processador i memòria en les últimes hores, segon NEXUS.
+59cdd939	Tancar un programa
+7fecd7e6	Tanca un programa que ja no reacciona. El treball no guardat en ell es perd.
+a2c26727	Hibernar l'ordinador
+aefaccd7	Guarda tot al disc i desactiva l'ordinador després de tres segons, on Windows ho permet.
+e1e328db	Desactivar més tard
+4d287c7b	Desactiva l'ordinador després de alguns minuts. Es pot cancel·lar fins aleshores.
+14af96ea	Veure la Papera de Reciclatge
+f7c81f02	Número i mida dels elements de la Papera de Reciclatge.
+256c347f	Obrir una eina de Windows
+fae654f5	Obre una de les eines que inclou Windows.
+6b8bdc41	Probar la connexió a Internet
+b94961e0	Mideix la velocitat de resposta dels llocs coneguts.
+c2669503	Augmentar o disminuir el volum
+7548a738	Augmenta o disminueix el volum en un percentatge.
+7139a1aa	Lectura del microfònic
+810d154f	Nivell del microfònic i si està silenci.
+2fc54aa1	Silenciar el microfònic
+ca2259aa	Habilita o desactiva el microfònic per a tots els programes.
+68f4c074	Canviar el nivell del microfònic
+f7c99fdd	Estableix la sensibilitat del microfònic.
+ca3f767b	Augmentar o disminuir la llum de l'e pantalla
+9c30fe33	Augmenta o disminueix la llum de la pantalla integrada en un percentatge.
+63c398e6	Canviar el tema de Windows
+0109fe54	Cambia Windows i els seus programes a mode clar o fosc.
+bc0716f0	Canviar la imatge del fons de pantalla
+b78063c9	Utilitza una imatge d'una carpeta autoritzada com a fons de pantalla.
+225c5979	Minimitzar finestra
+e1e5564e	Minimitza una finestra oberta.
+b37e6cb7	Maximitzar finestra
+05d42e02	Permet que una finestra oberta ompli l'e pantalla.
+de899c3e	Restaurar finestra
+1c310e7b	Dóna a una finestra minimitzada o maximitzada el seu dimésion normal.
+cac5e7c5	Col·locar finestra
+8fdfac72	Mova una finestra a la meitat, una cantonada o el centre de l'e pantalla.
+832481a0	Posar dues finestres juntes
+a0b879ea	Col·loca una finestra a la meitat esquerra i una altra a la meitat dreta de l'e pantalla.
+2111ad6e	Redimensionar finestra
+fe1dbdca	Dóna a una finestra un dimésion en píxels i la centra.
+8cb3f0ed	Mover finestra a l'altra e pantalla
+5a9d6f00	Mova una finestra a la pròxima e pantalla connectada.
+845c866d	Mantenir finestra en cima
+579a3731	Manten la finestra per sobre de totes les altres, o acaba-ho.
+d8170dbe	Minimitzar totes les finestres
+1e02cd78	Minimitza totes les finestres.
+1431bb18	Obrir la vista de tasques
+93edca5c	Mostra totes les finestres i les e pantalles virtuals.
+64e46425	Crear una pantalla virtual
+db2576b5	Crea una nova pantalla virtual i hi canvia.
+8cb2ad09	Canviar de pantalla virtual
+0560e81d	Va a la pròxima o anterior pantalla virtual.
+234009ba	Obrir configuració ràpida
+c45890ad	Obre la configuració ràpida de Windows per a Wi-Fi, so i brillantor.
+2563d866	Obrir notificacions de Windows
+a68976ba	Mostra el centre de notificacions i el calendari de Windows.
+76ad5f3c	Obrir històric del portapapeles
+0bceebce	Mostra els textos i imatges copiats abans, si Windows els conserva.
+398e45c3	Recortar una part de la pantalla
+672db62a	Inicia l'eina de Windows que copia una part seleccionada de la pantalla.
+2f9ff899	Cercar imatges
+66e68596	Obre una cerca d'imatges al navegador.
+8373c956	Cercar vídeos
+37c1f81c	Obre una cerca de vídeos a YouTube al navegador.
+2bb56e65	Cercar notícies
+07ff70e2	Obre una cerca de notícies al navegador.
+6962e4e9	Cercar música
+72dd6c8f	Obre una cerca a Spotify o YouTube Music al navegador.
+20ccde85	Obrir una traducció
+81af8ee7	Obre Google Translate al navegador amb un text.
+62572e75	Obrir direccions
+6bba7e9b	Obre una ruta a Google Maps al navegador.
+97b6dede	Llegir Wikipedia
+3b729756	Breu introducció d'un article de Wikipedia. El tema s'envia a Wikipedia.
+f63606a4	Cercar una paraula
+f866fc2a	Significat d'una paraula en anglès d'un diccionari gratuït. La paraula s'envia a dictionaryapi.dev.
+bec079fc	Convertir diners
+8de7c654	Converteix entre monedes amb el tipus de canvi del dia, des de exchangerate-api.com.
+c243e51f	Llegir l'alba i el creixent
+645a3125	Alba, creixent i hores de llum diurna en una ciutat.
+44a6e89b	Llegir la qualitat de l'aire
+4d6408b0	Índex de qualitat de l'aire, pols fin i UV en una ciutat.
+e39ca6c7	Llistar festius públics
+327efdc2	Festius públics venents d'un país.
+252276f1	Comprovar un web
+2268aa9f	Indica si un web públic respon, i amb quina velocitat.
+9e57088f	Llegir un flux de notícies
+be394e73	Últims titulars d'un flux RSS o Atom.
+5b4d7ea8	Afegir a la xarxa de copia
+2b7ff015	Afegir text per sota del que ja hi ha a la xarxa de copia.
+871a8fb3	Borrar la xarxa de copia
+5ed811e7	Eliminar el que hi ha a la xarxa de copia, per exemple una contrasenya.
+69fdeda6	Organitzar el text copiat
+c6a7a7f7	Eliminar el formatatge, espais addicionals i línies buides del text a la xarxa de copia.
+046aff35	Guardar el text copiat com a nota
+c5bd91e3	Crear una nota a partir del text a la xarxa de copia.
+b6b63293	Veure detalls del fitxer
+4239f754	Talla, tipus i dates d'un fitxer o carpeta dins d'una carpeta autoritzada.
+f973c238	Mesurar una carpeta
+0f1054cb	Talla d'una carpeta, el seu nombre de fitxers i les seves subcarpetes més grans.
+be490628	Contar fitxers per tipus
+edabee43	Quant fitxers de cada tipus conté una carpeta i la seva talla.
+77909548	Trobar fitxers duplicats
+d9ceae09	Fitxers amb exactament el mateix contingut a les carpetes autoritzades.
+b199a283	Trobar fitxers d'un tipus
+dca5f63c	Fitxers amb una extensió com pdf o jpg a les carpetes autoritzades, del més nou al més antic.
+d4cdabac	Trobar fitxers antics
+6b70ea9a	Fitxers que no han canviat en molt de temps, del més gran al més petit.
+4bf43a1e	Trobar carpetes buides
+0577f0d4	Carpetes sense contingut a les carpetes autoritzades.
+365d3b77	Cercar en un fitxer
+062607db	Línies d'un fitxer de text que contenen algunes paraules.
+255fe0e2	Llegir una taula
+a9992c29	Columnes, nombre de línies i les primeres línies d'un fitxer CSV.
+c1dfc6b5	Comparar dos fitxers
+15eb4df3	Línies que differencien entre dos fitxers de text.
+7b40c027	Calcular el checksum d'un fitxer
+cbaa35b8	Checksum SHA-256, per verificar una descàrrega.
+0ac9c1c3	Afegir a un document
+01f48c41	Afegir text a la final d'un document a la carpeta Documents, NEXUS.
+97d442d4	Copiar un fitxer com a còpia de seguretat
+242f3afe	Crea una còpia al costat del fitxer amb la data d'avui al seu nom.
+7fdfaa16	Comprimir a ZIP
+5b81a6a6	Empaquetar un fitxer o carpeta en un ZIP al costat. No s'sovrepesc.
+4c9ad327	Descomprimir un ZIP
+9da33b0d	Descomprimir un ZIP en una nova carpeta al costat. Els programes interiors no es comencen.
+730cc53a	Ordenar una carpeta
+794b5fe5	Desplaça els fitxers d'una carpeta a subcarpetes per a imatges, documents, música, etc. No es suprimeix ni s'sovrepesc.
+6214a55c	Mostrar un fitxer a la seva carpeta
+c22bc113	Obre l'Explorer amb el fitxer seleccionat.
+0d205d52	Modificar una nota
+68c55fe1	Dóna un nou títol o text a una nota.
+b3eeda93	Crear diverses tasques
+75d272ad	Afegeix una tasca per a cada línia d'un text.
+c412472d	Renomenejar una tasca
+dc8a4c36	Dóna un nou títol a una tasca.
+9026cca4	Assignar una hora a una tasca
+18f49823	Estableix o elimina l'hora d'una tasca.
+1a661ebb	Marcar una tasca com a en curs
+d23d6f6d	Listar les tasques pendents
+40fc2b76	Obre les tasques tardanes o de avui.
+86e2bf6b	Cercar tasques
+081df2bb	Tasques que contenen algunes paraules al títol o detall.
+da08f6ae	Resumir les tasques
+ad6906af	Quant tasques estan obertes, tardanes i acabades aquesta setmana.
+585d8332	Eliminar tasques acabades
+7a9c0d72	Elimina permanentment totes les tasques acabades i cancelades.
+d8bc094f	Moure un recordatori
+5b95bba0	Desplaça un recordatori per alguns minuts.
+8c8262dd	Finalitzar la sessió de concentració
+ae6fb482	Finalitza la sessió de concentració abans del temps.
+3ac2f201	Llistar prompts guardats
+87feb509	Titols dels prompts guardats de l'usuari.
+b59e33cf	Guardar un prompt
+1c9b8e3d	Guarda un prompt per a més tard. Apareixerà després d'una barra en el camp de missatge.
+27aeac66	Llistar fets recordats
+590835c0	Tot el que s'ha demanat a NEXUS recordar.
+b8400616	Llistar missatges guardats
+c9391314	Missatges marcats amb una estrella.
+3e41fbf9	Llegeix com s'utilitza NEXUS
+f0783ab7	Missatges, dies seguitos, paraules, temps de concentració i models més utilitzats.
+b3280e2d	Llistar converses
+6f07b627	Les converses més recents amb els seus IDs.
+b487a6bf	Renomés una conversa
+49c5d128	Dóna un nou títol a una conversa.
+7670eec6	Anclar una conversa
+25bad7e8	Mantenir una conversa al darrere de la llista, o acabar-ho.
+1ad0e010	Mover una conversa a una carpeta
+e61d73ea	Classifiqueu una conversa en una carpeta de la llista. Un nom buit la elimina de la seva carpeta.
+0c7d3c38	Eliminar una conversa
+78764321	Elimina permanentment una conversa i els seus missatges.
+18235bd7	Guardar una conversa com a nota
+e6b1c575	Copia tots els missatges d'una conversa a una nova nota.
+afbc50d2	Obrir la configuració de NEXUS
+05084212	Obre una pàgina de la configuració de NEXUS.
+93ba7bde	Obrir una eina de NEXUS
+d6190f2a	Obre una de les vistes de NEXUS.
+4278639f	Canviar la mida de NEXUS
+7a72e62f	Estableix el zoom, la mida del text o la mida de l'icona de NEXUS en percentatge.
+9cbbf0fe	Mostrar o ocultar una carta
+07100c49	Mostra o oculta una carta de les pantalles de NEXUS.
+3bd1cfde	Activar o desactivar la lectura en veu alta
+01c915d0	Permet que NEXUS parli les seves respostes, o manté-la silenciosa, i estableix la velocitat. Només quan l'usuari demana activar o desactivar la veu o canviar la seva velocitat, no quan demana un idioma.
+f5c0554f	Canviar com respon NEXUS
+00aef3ab	Escull el estil de totes les respostes posteriors.
+a255680e	Canviar el idioma de NEXUS
+77d974c1	Canvia els menús i botons del programa a un altre de més de 200 idiomes. Només quan l'usuari demana els menús o la interfície. Mai quan vol ser respondut o parlat en un idioma: aleshores només respondeix en ell.
+fa4f8260	Canviar una configuració d'accessibilitat
+0fb5af4a	Activa o desactiva una ajuda d'accessibilitat de NEXUS.
+bea3b39e	Activa o desactiva les notificacions de NEXUS
+aca15e09	Decideix si NEXUS mostra notificacions de Windows i reproduï les seves sons subtils.
+945c2be4	Estableix la ciutat per al clima
+857424e2	La ciutat utilitzada per al clima en el resum. El seu nom s'envia a Open-Meteo.
+b457ff79	Parar de parlar
+48154e2a	Silencia la veu de NEXUS de forma immediata.
+b11a2886	Comprova si hi ha un nou NEXUS
+500e38df	Pregunta a GitHub si existeix una versió més nova de NEXUS.
+09985d5b	Llegeix sobre NEXUS
+eee6c01e	Versió, nombre d'accions i atmeshores, i les configuracions més importants de NEXUS.
+c7189025	Llista de models d'IA
+1e736de6	Els proveïdors connectats i els models coneguts en aquest ordinador.
+12537912	Llegeix una finestra
+a62287fd	Tot en la finestra d'un programa: els seus textos, camps, botons i enllaços amb números. Llegeix-ho abans de premere o omplir alguna cosa, i de nou després que la finestra hagi canviat.
+e0ddb2e2	Llegeix la pantalla
+aa906473	Toutes les paraules visibles a la pantalla, reconegudes en una imatge en aquest ordinador. Per als programes que no poden llegir_finestra, no es poden llegir.
+dc2c566c	Troba alguna cosa a la pantalla
+a4be05df	Indica on es troba un botó o algunes paraules, en pixels.
+eaaacd0c	Llegeix quina finestra està al davant
+516fc9ac	Títol, programa, mida i lloc de la finestra en la qual està treballant.
+8596c62e	Llegeix el text seleccionat
+79e326e3	El text que l'usuari ha marcat en un altre programa.
+dd44254b	Llegeix el que hi ha sota el punter
+ae982707	Nom i tipus de la cosa a la qual apunta el ratolí.
+be3c4ad2	Espera fins que aparegui algun
+5caba048	Espera fins que es pugui veure un botó o algunes paraules en una finestra.
+cd70a541	Espera un moment
+94b05e7b	No fa res durant alguns segons, per exemple mentre s'inicia un programa.
+febe9c1e	Premar un botó o un enllaç
+3a26ffd2	Premar alguna cosa en una finestra pel seu nom, o pel seu número de read_window.
+24bd83cb	Premar algunes paraules a la pantalla
+f2287bdb	Premar el lloc on es poden veure algunes paraules, en programes que read_window no pot llegir.
+b8e2e8a7	Premar un punt a la pantalla
+ac5ccbeb	Premar un lloc donat en pixels, com ho indica find_on_screen.
+8d2ca44d	Moure el punter del ratolí
+f837d167	Mover el punter a un lloc en pixels, per exemple per mostrar un *tooltip*.
+3a5ee0ed	Arrastrar amb el ratolí
+9891c011	Manté el botó del ratolí en un lloc i el deixa a un altre, per moure, marcar o dibuixar alguna cosa.
+25dca54c	Deslizar
+69922f91	Deslizar en una finestra.
+967c9650	Escrivir text
+5930fb0d	Escrivir text on altre programa.
+f8e29cac	Inserir o substituir text
+5d5f2ac2	Insereix un text al cursor o en lloc del text marcat. Millor que escriure per més d'una frase.
+53e7f5c8	Omplir un camp
+249e5c7a	Escrivir en un camp d'una finestra, donat pel seu nom o número de read_window.
+f013b212	Omplir un formulari
+9517aea6	Omplir diversos camps. Una línia per cada un, com Nom: Ann.
+e24fe528	Premar teipes
+0917223f	Premar una tecla o una combinació en una finestra, com Entrar, Tab, Escape, F5 o Ctrl+Shift+T.
+aeb9aa08	Utilitzar un comandament habitual
+e817700b	Executar un comandament que gairebé tots els programes o navegadors tenen: copiar, enganxar, desfer, guardar, buscar, pestanyes, enrutar, actualitzar, etc.
+0b664035	Elegir d'una llista desplegable
+5ca2737b	Obre una llista desplegable en una finestra i tria una entrada.
+bd32aec9	Marcar una casella de selecció
+e3edb3c5	Activar o desactivar una casella de selecció o interruptor en una finestra.
+f90bb5da	Utilitzar un menú
+ce6238d9	Navigar per els menús d'un programa, com Fitxer > Guardar com.
+c8c8abc9	Mostrar on es troba alguna cosa
+7420b44d	Dibuixa un marc al voltant d'un botó o algunes paraules, per indicar a l'usuari on premer.
+318659d9	Dibujar a la pantalla
+2e4c8f7b	Dibuja un marc, cercle, fletxa, línia o text curt sobre tot. Desapareix per si mateix i els clics passen per ell.
+ef5d66b1	Eliminar els dibuixos
+94863504	Elimina tot el que NEXUS ha dibuixat a la pantalla.
+0aa7e3dc	Cercar a la web el text seleccionat
+64a61d08	Obre una cerca web per al text que l'usuari ha marcat.
+ff93f949	Llegeix el text seleccionat amb veu alta
+d4eefa80	Diu el text que l'usuari ha marcat en un altre programa.
+f5f88c1a	Guardar el text seleccionat com a nota
+98586920	Fes una nota del text que l'usuari ha marcat.
+e39c6e9d	Moure una finestra
+713e2a5d	Col·loca l'esquina superior esquerra d'una finestra en una posició en píxels.
+62a8a1d9	Organitzar totes les finestres
+24bf7d80	Col·loca totes les finestres obertes al costat i per sota les unes de les altres.
+d9b07570	Minimitzar totes les altres finestres
+79e1f551	Deixa oberta només una finestra i minimitza el reste.
+31f4e669	Tancar totes les finestres d'un programa
+2624d7c7	Pedeix a cada finestra d'un programa que es tancin.
+423919c2	Fer una finestra transparent
+fc2dfffb	Deixa que el que hi ha darrere brilli. 0 el torna sòlid.
+6a00788f	Tancar el tram digital
+6d734726	Tanca el tram digital actual. Les seves finestres es mouen al següent.
+6be6cb29	Obrir el menú de Començar
+e9443a90	Obre o tanca el menú de Començar.
+e9faed76	Obrir el selector d'emojis
+f0529ebe	Obre la finestra amb emojis, símbols i imatges de Windows.
+f451552e	Escollir com es fan servir les pantalles
+87c01d18	Obre la elecció entre una, totes o una pantalla estesa.
+711cff04	Fes una foto d'una finestra
+2c6c821f	Guarda una foto d'una única finestra a Pictures, NEXUS.
+f33098be	Llistar el volum dels programes
+c8f8333c	Programes que utilitzen l'altàvar, amb el seu propi volum.
+f92a864d	Canviar el volum d'un programa
+9ea5d6b0	Fa més fort o més suau un únic programa.
+14b5789c	Silenciar un programa
+fee7611d	Silencia un únic programa o el deixa escoltar de nou.
+57e6d1d9	Llegir el que es reproduïu
+2b72f118	Títol, artista i posició de la música o vídeo que es reproduïu.
+70b58de8	Moure els botons de la barra de tasques
+92725ad0	Col·loca els botons de la barra de tasques a l'esquerra o al centre.
+c21ae19f	Mostrar o amagar les extensions de fitxer
+30d4d1ad	Decideix si Explorer mostra extensions com .docx.
+97ef5236	Mostrar o amagar fitxers ocults
+33c6ca3b	Decideix si Explorer mostra fitxers ocults.
+37e5636e	Canvia la velocitat del ratolí
+abaaa937	Fa el punter del ratolí més ràpid o més lent.
+4cb332b3	Canvia els botons del ratolí
+36399abf	Intercanvia el botó esquerre i el dret per a persones amb mà dret, o els torna a la posició original.
+0309dd77	Col·locar un enllaç al cercadors
+64bb39c0	Crea un enllaç a una pàgina web al cercadors.
+e3e88657	Llegir data i hora
+a654cdfc	Data, hora, zona horària i setmana del calendari.
+9d630e78	Permetre a l'usuari triar un fitxer
+7139b7f1	Obre la finestra de fitxers de Windows. El fitxer triat es legint i es pot utilitzar per al rest del sessió.
+ef6489ee	Permetre a l'usuari una carpeta
+1b7e9dfb	Obre la finestra de carpetes de Windows. NEXUS pot utilitzar després els fitxers de la carpeta triada.
+3db45afb	Crear un document de Word
+049fcc92	Escriu un fitxer de Word des de Markdown amb títols, llistes i taules a Documents, NEXUS.
+111cea19	Crear una hoja de càlcul d'Excel
+2b86784b	Escriu un fitxer Excel amb files de línies i semicorones, o una taula Markdown. Una línia # Nom comença una nova fitxa, i = comença una fórmula.
+52f9dc21	Crea una presentació de PowerPoint
+c2e72ab5	Escriu diapositives a partir de Markdown. Cada títol # o ## comença una diapositiva.
+7fb986cc	Crea un PDF
+b8dbe64e	Escriu un PDF a partir de Markdown amb títols, llistes i taules a Documents, NEXUS.
+411b5491	Crea un fitxer de text
+b3d49354	Escriu un fitxer de text de qualsevol tipus inofensiu, com json, xml, yaml, svg, tex, ics o srt. Es rebut programes i scripts.
+0e6f0428	Converteix un document
+0664171e	Escriu qualsevol document legible de nou com a Word, PDF, HTML, Markdown, text, Excel o CSV al costat.
+3c9a29b8	Llegeix una fitxa de càlcul
+319d38cc	Files de una fitxa d'un fitxer Excel o OpenDocument, amb els noms de totes les files.
+4afbf8ee	Resumeix una columna
+f179ee4f	Suma, mitjana, número més petit i més gran d'una columna en una fitxa de càlcul o fitxer CSV.
+8d615e58	Substitueix paraules en un fitxer
+13d40b2b	Substitueix paraules en un fitxer de text després de fer-ne una còpia.
+4d3b34b8	Afegir a un fitxer
+d7e939ea	Afegir text a la final d'un fitxer de text en una carpeta autoritzada.
+f556593c	Renomenejar diversos fitxers
+91d9ff43	Substitueix una part dels noms de tots els fitxers d'una carpeta. No s'sobreescriu res.
+8917e50f	Llista el contingut d'un arxiu d'àrchivols
+99864fbe	Noms i dimensions dels fitxers en un ZIP.
+781bdef8	Llegir un fitxer en un arxiu
+e42d9f88	Llegeix un fitxer en un ZIP sense descompactar-lo.
+f9d91b4c	Unir fitxers PDF
+273c2aca	Col·loca diversos fitxers PDF uns després dels altres en un nou. Una ruta per línia.
+d6f9475e	Extreu pàgines d'un PDF
+f89f7b10	Escriu algunes pàgines d'un PDF en un nou fitxer.
+b8b7fe07	Girar les pàgines d'un PDF
+c43042aa	Gira totes les pàgines d'un PDF i escriu un nou fitxer.
+57494299	Compta les pàgines d'un PDF
+1e55141f	Nombre de pàgines d'un PDF.
+ecfac3b0	Inserta imatges en un PDF
+0a4ec024	Crea un PDF amb una imatge per pàgina. Una ruta per línia.
+91f9d2e1	Llegeix el text en una imatge
+fcc92aa7	Reconeix les paraules en una foto, escaneig o captura de pantalla en aquest ordinador.
+41595e35	Llegeix els detalls de la imatge
+df75fc64	Amplitud, altura i mida d'una imatge.
+a1a1dd45	Convertir una imatge
+4033fbbb	Escriu una imatge de nou com a png, jpg, bmp, tiff o gif. També llegeix fotos HEIC si Windows ho pot.
+c28618c8	Redimensionar una imatge
+0ef818cd	Escriure una còpia més petita o més gran d'una imatge.
+037e933f	Girar una imatge
+00540977	Escriure una còpia girada d'una imatge.
+5217723f	Recortar una part d'una imatge
+06fd4680	Escriure una part d'una imatge en un nou fitxer.
+300f9d70	Fer una gravació
+be15079e	Transformar el discurs d'un fitxer de àudio o vídeo en text, amb el reconeixement de la veu seleccionat a les configuracions.
+132719bc	Preparar un missatge de WhatsApp
+a9ed144e	Obre WhatsApp amb un missatge. L'usuari l'envia.
+7ea81559	Preparar un missatge de text
+6b71db07	Obre el programa de missatges de text amb un missatge. L'usuari l'envia.
+878c3ec1	Preparar una trucada
+52c88f3d	Obre el programa de telèfon de Windows amb un número. L'usuari inicia la trucada.
+766976fb	Passar un esdeveniment a un altre programa de calendari
+bd6919df	Obre un esdeveniment a Outlook o a un altre programa de calendari de Windows, on l'usuari el guarda. Només quan l'usuari només tal programa. Si no, utilitza create_event.
+07286c78	Crear una targeta de contacte
+24a5d38c	Crea un fitxer de contacte i l'obreix, perquè es pugui guardar.
+e34c3db8	Cercar en un lloc web
+57cb87e0	Obre la cerca d'un lloc conegut al navegador.
+1aeeee5a	Obrir una aplicació web
+f4ae910e	Obre una aplicació web coneguda, o un document nou buit en ella.
+31b2a9f9	Comença una conversa oral
+44554e2c	Obre la finestra petita on NEXUS escolta i respon en veu alta.
+951488ca	Pren apuntes de la reunió
+f10a24c4	Escriu el que es diu en una trucada, reunió o aula, del microfònic i del so de l'ordinador, i el resumeix quan s'atura. Utilitza "aturar" per acabar.
+124aecf2	Organitza la finestra de NEXUS
+31a9407e	Desplaça la barra lateral a l'esquerra, a la dreta o deixa que es movi lliurement, o posa totes les targetes al seu lloc.
+b6ad6719	Cambia el model d'IA
+99c37e07	Cambia el model que respon, per una part del seu nom.
+1cfecbb7	Activa o desactiva el canvi automàtic de models
+9ad2c23e	Decideix si un altre model respon quan el seleccionat no pot.
+16a1f6fa	Cambia la barra lateral
+acc606d8	Fa la barra lateral de NEXUS ampla o estreta.
+7cf2e5ef	Ciel claret
+82a4ba39	Parcialment nubós
+ec159250	Nubositat
+047e09df	Borruna
+8e2c1e4d	Pluja lleugera
+09d001f3	Pluja
+04b0f712	Neig
+77b394c8	Duxes
+e135e0f1	Duxes de neu
+851893f2	Tormenta
+cc200e59	Desconegut
+9232fda1	L'espai de magatzematge està gairebé ple
+327fa1ae	L'espai de magatzematge s'està encrementant
+03228ef9	La memòria està gairebé plena
+6e363a91	L'ús de la memòria és elevat
+a4346501	El processador està molt ocupat
+fd9aa960	La bateria està baixa
+3fca2efb	L'ordinador està calent
+da1824f1	Un reinici ajudaria
+190d4dbb	Es pot vaciar la Papelera de reciclatge
+67751f62	Sesió de concentració iniciada
+884a395f	Sesió de concentració finalitzada
+ccb7e1a4	Veure l'estat del sistema
+d6b70e5f	Llistar programes executats
+bbcfff6c	Obrir el calendari
+cd7294c1	Trobar fitxers
+53c0467c	Obrir un fitxer
+dba6ac72	Crear una nota
+ef84df6b	Crear una tasca
+e55b3b13	Llista de tasques
+040ec436	Completar una tasca
+18ad97b8	Crear un recordatori
+c59f267c	Escriure un document
+cfd2091e	Executar un flux de treball
+24453b09	Eliminar un fitxer
+088d7200	Lectures actuals de CPU, memòria, disc, bateria, xarxa i temps d'activitat d'aquest ordinador. Utilitzeu-ho per a qualsevol pregunta sobre com està funcionant l'ordinador.
+b0d3d4b5	Programes en execució amb el seu ús de CPU i memòria, del més gran al més petit.
+8e5d9cdf	Obre una aplicació instal·lada del menú de Començar.
+706f11c3	Obre una pàgina web al navegador preull.
+b52a00e7	Mostra el calendari de NEXUS amb tasques i recordatoris.
+d44af8ec	Troba fitxers per nom dins de les carpetes que l'usuari ha autoritzat.
+970338bd	Busca el text de documents dins de les carpetes que l'usuari ha autoritzat. Retorna els extreups que coincideixen.
+ef909075	Llegeix un fitxer de text, codi, PDF o Word dins d'una carpeta autoritzada.
+c2606425	Obre un fitxer en la seva aplicació preull. Els programes i scripts són rebutjats.
+c6b41f28	Guarda una nota a NEXUS.
+eb638be6	Afegeix una tasca a la cronologia de missió.
+7d7d6e57	Mostra les tasques de l'usuari amb els seus IDs i estat.
+c45a3cea	Marcar com a completat.
+0903123d	Crea un recordatori que mostra una notificació de Windows a l'hora indicada.
+0d43e5ee	Crea un nou document a la carpeta NEXUS dins de Documents. Els fitxers existents mai es sobrescreveu.
+66dbddf5	Executa un dels fluxos de treball guardats de l'usuari per nom.
+0dc54fd8	Mova un fitxer a la Papelera de reciclatge.
+37ff9bf7	Molt petit i ràpid. Bo per a preguntes breus.
+9c7bc964	Assistència general ràpida que pot utilitzar eines de l'escriptori.
+f4667ea4	Raciociniament i matemàtiques sòlids per la seva mida.
+871e1e70	Model petit multilingüe que reconeix imatges.
+867d7aad	Assistència compacta amb entrada d'imatges i eines.
+691b6c44	Ben equilibrat: eines, imatges, codi i molts idiomes.
+e18d7d5e	Escritura agradable i entrada d'imatges. No pot utilitzar eines de l'escriptori.
+9a59e38e	Gemma més recent i eficient amb imatges i eines.
+52f82a3d	Respostes de major qualitat. Necessita un ordinador competent.
+9289729f	Raciociniament i codificació sòlids.
+efed2b2c	Escritura i comprensió d'imatges de alta qualitat.
+328e82ae	Funciona completament a la càrrega gràfica
+d05f0757	Funciona amb el processador
+7b8865f7	Funciona amb el processador, utilitzant molta memòria
+027a3f9c	Necessita més memòria de la que té aquest ordinador
+623c7f5d	Tasca completada
+9717ae35	Flux de treball iniciat
+d0504421	Flux de treball completat
+07bcf239	Nova conversa iniciada
+81d72bb9	Resposta de l'IA rebutada
+41dd92ae	Resposta aturada
+1f7b826c	Context de conversa actualitzat
+4049a6fc	Model instal·lat
+c00ac2bf	Descàrrega de model aturada
+2aacceaa	Model eliminat
+ac15192b	Veu instal·lada
+639d1671	Idioma millorat
+4e52cadc	Tasca creada
+7a16e1d1	Pasta autoritzada
+74884fd3	Copia de seguretat creada
+0f8fcec7	Copia de seguretat restaurada
+228d76f1	Dades netejats
+a6757b5d	Calendari importat
+0aa1783f	Execució local de l'IA iniciada
+02e2824a	Fitxer de model afegit
+920d5d9c	Execució local d'AI instalada
+f26b1a52	Notes de reunió iniciades
+cc559192	Notes de reunió prêtes
+3b99e078	Monitor del sistema actiu
+ef93f211	Reactivat del dormitge
+86a1de51	Informació del sistema actualitzada
+ce0bdf74	Plugin afegit
+ed96531b	Model d'AI trobat i triat
+40729b73	Provedor d'AI connectat
+ee802df5	Actualització descarregada
+676409df	Actualització disponible
+a41be8c3	Reconeixement de veu offline instal·lat
+980ac055	Dades corruptes allotades
+3055a4dc	Alt ús de CPU
+16728147	Alt ús de memòria
+55dd3c28	Espai de disc insuficient
+e774d890	Bateria baixa
+32bc0ad0	Llegeix el calendari
+d02f0168	Citapes i esdeveniments de l'usuari entre dues dates, de tots els calendaris de NEXUS. Utilitzeu-ho per a qualsevol pregunta sobre què està planificat, com avui, demà o la setmana vinent.
+3e842db9	Troba un esdeveniment
+e40d3916	Busca a les calandriers de l'usuari per paraules al títol, lloc o nota.
+980487c5	Trobar temps lliure
+40a9b6c4	Hores libres d'un dia entre els esdeveniments del calendari.
+f91f77ab	Afegir un esdeveniment
+5b98f10a	Escrit un esdeveniment al calendari de l'usuari en NEXUS.
+5d014549	Eliminar un esdeveniment
+df6437cc	Elimina un esdeveniment del calendari de l'usuari. Els esdeveniments repetits es canvien completament.
+d3ad49bd	Molt petit i sovint errat. Només per a ordinadors amb poca memòria.
+1707daaa	Respostes ràpides en molts idiomes en un ordinador portàtil normal.
+2d4225e2	Respostes millors i millor ús d'accions. Per a ordinadors amb 16 GB de memòria o una targeta gràfica.
+7dda733e	Diari
+ab55c08b	Coneixement
+cbf40866	Notícies
+52f50eae	Inici
+d1d11cf8	Temps lliure
+dbc51e80	Treball
+b34b4bef	Dinari
+7bef93ba	Desenvolutores
+cd0cf113	Servers
+de9c06c8	Programes
+a1f3dd10	Wikipedia
+ecfe9578	Busca a Wikipedia en qualsevol idioma i et diu què va passar en un dia de la història.
+cebbdd9a	Cercar a Wikipedia
+78ecd07d	Troba articles de la Wikipedia en anglès amb un resum.
+c379fce1	Què va passar en aquest dia
+41720ade	Esdeveniments importants de la història en un dia de l'any.
+d9d036b1	Llibres
+bc4bcc35	Troba llibres, autors i anys a Open Library, i llibres de l'audiollibri gratuïts de LibriVox.
+b0147df0	Trobar llibres
+b0bffbc6	Troba llibres per títol, autor o tema.
+3fbb04e0	Trobar llibres de l'audiollibri gratuïts
+d037fa22	Troba llibres de l'audiollibri gratuïts que voluntaris han llegit.
+bace9260	Articles científics
+043ba4c8	Troba articles científics amb els seus autors i enllaços a Crossref i Europe PMC.
+e3dd2009	Trobar articles
+b24d4804	Troba articles científics sobre qualsevol tema.
+8fb818f8	Trobar articles mèdics
+e85e82e1	Troba articles sobre medicina i biologia amb els seus resums.
+3b0abd79	Paraules i rimes
+c5b738e2	Sinònims, antònims, rimes i paraules que passen amb un significat, en anglès.
+b92b1078	Trobar sinònims
+e2bf4f47	Paraules amb el mateix o un significat similar.
+5062452c	Trobar antonims
+4bd58935	Paraules amb significat oposat.
+c6914d06	Trobar rimes
+c5fd764a	Paraules que rimen.
+986cc064	Trobar una paraula per a un significat
+4fe22f2f	La paraula que busca algú, a partir d'una descripció.
+55d54d8f	Traductor
+f8634350	Traduïu textos curts entre molts idiomes amb MyMemory, també quan el model d'IA no coneix bé l'idioma.
+a412eafc	Traduir amb MyMemory
+ab0a7618	Traduïu un text curt, fins a 500 lletres.
+55913b33	Animals i plantes
+bb0a916e	Noms, famílies i imatges d'animals i plantes de iNaturalist.
+243b4f99	Trobar un animal o planta
+57e3c86b	Noms comuns i científics, nombre de detectades i un text breu.
+3436d982	Països en xifres
+61b4af45	Població, economia, esperança de vida i més per a cada país, del World Bank.
+cce100fb	Xifres d'un país
+5a81df50	Una dada d'un país durant els últims anys.
+39b6eb2d	Bíblia
+a887b55b	Llegeix versos i passatges de la Bíblia en diverses traduccions.
+371c5b8c	Llegeix un passatge de la Bíblia
+d4a64bf3	El text d'un vers o passatge.
+428be4a0	Coràn
+781cdd67	Llegeix versos del Coràn en àrab i en traducció.
+a9993c80	Llegeix un vers del Coràn
+9bfb7719	El text d'un vers.
+91fb442a	Art
+2cb0782a	Obres d'art amb l'artista i l'any de l'Art Institute of Chicago.
+ed4dd808	Troba obres d'art
+419be4d2	Troba pintures i altres obres per artista, títol o tema.
+eebe77c0	Notícies de tecnologia
+bc387346	El que la gent de la tecnologia està llegint: Hacker News i DEV.
+48bd97e0	Llegeix la pàgina principal de Hacker News
+1c1da77a	Les històries de tecnologia més llectes d'avui.
+9468af8c	Cerca històries de tecnologia
+2f4e6433	Troba històries i discussions sobre tecnologia.
+47076a29	Troba articles per a desenvolupadors
+ef2890e6	Articles nous a DEV sobre un tema.
+c1c43225	Espai
+7aa5823c	Llançaments de coètics, notícies de l'espai i on es troba la estació espacial.
+4445ada2	Llegir notícies de l'espai
+3190ad23	Els últims articles sobre vols espacials.
+a732b7fb	Pròxims llançaments de coètics
+39740cf4	Els pròxims llançaments de coètics al món.
+e2ad92a9	On és la estació espacial
+dec1b995	Posició, altor i velocitat de la Estació Espacial Internacional.
+85232ea9	Terremots
+d9c1a766	Els últims terremots del món, informats per l'USGS.
+c33ffc5c	Últims terremots
+db160344	Terremots dels últims dies, els més nous primer.
+1ea50394	Receptes
+f1b16994	Receptes de tot el món amb ingredients i passos.
+d919c9f1	Trobar una recepta
+600c29ff	Troba receptes pel nom del plat.
+5131c78e	Suggerir un plat
+61d53fd5	Una recepta al·làntomic per a qui no sap què cuinar.
+1e4b5eb5	Cuina amb un ingredient
+866ba05b	Plats que utilitzen un ingredient.
+b557c263	Productes alimentaris
+b9e592d9	Ingredients, nutrició i Nutri-Score dels aliments en paquet, per codi-barres, de Open Food Facts.
+942e4bef	Cercar un producte alimentari
+a3d1877c	Ingredients i nutrició d'un producte per codi-barres.
+7eb9f802	Música i podcasts
+ad34f4a7	Troba cançons, àlbums i podcasts al càtalogui d'Apple.
+62a04824	Cercar cançons
+7080a35f	Cançons per títol o artista, amb àlbum i any.
+5a879a33	Cercar podcasts
+0fe713f4	Podcasts sobre un tema.
+5675f954	Radio
+770e0f9f	Més de 50.000 emissions de ràdio del món, reproduïdes al seu navegador.
+7bb91dca	Cercar emissions de ràdio
+b48ad6a9	Troba emissions de ràdio per nom.
+6fe4297b	Emissions de ràdio d'un país
+56e61833	Les emissions de ràdio més populars d'un país.
+aad6b358	Sèries de TV
+a4d8c71e	Sèries amb la seva trama, estat i pròxima episodis, de TVmaze.
+ba3d854e	Cercar una sèrie de TV
+d160ec4d	De què trita una sèrie, quan es difon i com es valora.
+9c1f25de	Pròxima i últim episodi
+d3733a51	L'últim i el pròxim episodi d'una sèrie.
+92f82c07	Jocs de vídeo
+1071c3b7	Preus i ofertes de jocs de PC a Steam i altres botigues.
+42a6bcf9	Trobar ofertes per a un joc
+93c08837	El preu més barat d'un joc de PC.
+cf29479e	Trobar un joc a Steam
+7e7c5c88	Troba jocs a la botiga de Steam amb el seu preu.
+fc920d67	Bromades i qüestionaris
+53dc11e6	Bromades suaus, qüestions de qüestionari, refranes i fets inútils.
+fe662c3c	Di una broma
+c223847e	Una broma suau.
+ea7aee76	Preguntar qüestions de qüestionari
+27e1c501	Qüestions de qüestionari amb les respostes correctes i incorrectes. Pregúnteles unes després de les altres i no donis la resposta.
+f26ab581	Citar un refran
+832c6010	Un refran d'una persona coneguda.
+e48e33d7	Di un fet inútil
+d0299af0	Un fet sorprenent.
+15baa96f	Preus de criptomonedes
+ef43ba35	Preus actuals de Bitcoin i mil altres monedes, de CoinGecko. Només per informació.
+03608acc	Consultar preus de monedes
+6eeaf09a	Preu actual i canvi en 24 hores.
+b0071a7a	Trobar una moneda
+bd9ea282	El nom per al qual CoinGecko reconeix una moneda.
+aacbb2c9	Ofertes de feina a distància
+4d9debc9	Posicions obertes que es poden fer des de qualsevol lloc, de Remotive.
+ee00dbac	Trobar feines a distància
+8e796455	Posicions obertes a distància per a una professió.
+b22dd5f2	GitHub
+e6633d07	Troba projectes, llançaments i problemes a GitHub. Amb un token també pot escriure problemes.
+7e4e0506	Token d'accés
+df148d49	Només necessari per escriure problemes i veure projectes privats. GitHub, Configuració, Configuració de desenvolupador, Tokens d'accés personalitzats.
+fbde25ac	Trobar projectes a GitHub
+6bb8c839	Troba projectes de font obert.
+6c0a6166	Últim llançament d'un projecte
+bf30f92b	Versió, data i notes del darrer llançament.
+307a610a	Consultar problemes d'un projecte
+54a79ba8	Problemes oberts d'un projecte.
+1c9fa384	Escriure un problema a GitHub
+2d68f728	Crea un nou problema en un projecte. Necessita un token.
+124f4ba5	Paquets de codi
+3972c86b	Versió i descripcions de paquets per a JavaScript, Python i Rust.
+9d92c002	Trobar paquets de JavaScript
+012dc306	Troba paquets a npm.
+2da952d2	Cerca un paquet de Python
+2e26b0e5	Versió i descripció d'un paquet a PyPI.
+36ca144d	Trobar paquets de Rust
+b1825707	Troba paquets a crates.io.
+f6ac2f83	Stack Overflow
+63858f9a	Preguntes i respostes de programadors.
+8f3226ed	Cerca a Stack Overflow
+106a24f7	Troba preguntes amb el seu nombre de respostes.
+df948dd4	Noms d'internet
+78c37503	Qui ha registrat un nom d'internet, fins a quan i a quina adreça porta.
+30e7e1aa	Cerca un nom d'internet
+45a667f7	Dates de registre i estat d'un domini.
+fb790e2d	Cerca l'adreça d'un nom
+e0de1e64	Entrades DNS d'un domini.
+be79dfb0	Enllaços curts
+fc6c4634	Crea una adreça curta d'una llarga amb is.gd.
+66ee3d7b	Artesar un enllaç
+c32d5b48	Crea una adreça curta. L'llarg s'envia a is.gd i es fa públic.
+76aec480	Códigos postal
+7f5b3fda	Quin municipi pertany a un codi postal.
+99a7a8b8	Cercar un codi postal
+d7346438	Municipi i regió d'un codi postal.
+cb87b431	Alteses i rius
+5b02fb1b	Alteura sobre el mar, ondes i flux de rius per a qualsevol punt del mapa, des de Open-Meteo.
+2c64be33	Alteura sobre el mar
+e5fba194	Alteura d'un lloc en metres.
+533b541f	Ondes en una costa
+ba124cd0	Alteura i direcció de les ondes ara.
+bd7b8ef7	Llocs al mapa
+d086e00b	Troba adreces i llocs amb la seva posició en OpenStreetMap.
+47ba9456	Trobar un lloc
+cd06fe54	Adreça i posició d'un lloc.
+30f020ac	Missatges al meu telèfon
+640085c9	Envía missatges de NEXUS al seu telèfon amb l'aplicació gratuïta ntfy. No cal compte.
+2b6d6fa5	El seu tema secret
+f65b4450	Instaleu l'aplicació ntfy al seu telèfon, premeu més i introdueu una paraula llarga que ningú pugui adivinar. Introdueu la mateixa paraula aquí.
+82436d4e	Enviar un missatge al meu telèfon
+5f114359	Envía un missatge curt al telèfon de l'usuari.
+888a3b76	Telegram
+5574b4dd	Envía missatges a tu mateix o a un grup a través del teu bot de Telegram.
+c8306daf	Token del teu bot
+9e2d4838	Escriviu a @BotFather a Telegram, envieu /newbot i copieu el token.
+2d38b5bc	Número del xat
+68ab4f10	Escriviu al teu bot primer. @userinfobot et diu el teu número.
+2258ed1c	Enviar un missatge de Telegram
+748ed404	Envía un missatge a través del bot de l'usuari.
+c839636f	Discord
+77f93d68	Publica missatges en un canal del teu servidor de Discord.
+10370e46	Adreça del webhook
+355ebf47	A Discord, obre la configuració del canal, Integracions, Webhooks i copia l'adreça.
+72ebb7d0	Publicar a Discord
+0ef36088	Publica un missatge al canal de l'usuari.
+90582dc7	Slack
+f830da7c	Publica missatges en un canal de l'espai de treball de Slack.
+6467ecf4	A api.slack.com/apps crea una aplicació, activa Incoming Webhooks i copia l'adreça.
+c906d840	Publicar a Slack
+6ac8f76b	Todoist
+3e9e74b0	Llegeix i afegeix tasques a Todoist.
+b72c4cb2	Token d'API
+52155fa1	Todoist, Configuració, Integracions, Desenvolupador.
+721ae497	Llegeix les meves tasques de Todoist
+5fa85de4	Les tasques obertes de l'usuari a Todoist.
+d5f82efd	Afegir una tasca a Todoist
+4d4ca234	Afegeix una tasca a Todoist.
+ffaa2524	Notion
+054b5bec	Busca les teves pàgines a Notion i afegeix notes.
+42e06673	Secret de l'integració
+16d43b2d	A notion.so/my-integrations crea una integració i copia el seu secret. Després, comparteix les teves pàgines amb ella.
+f31a5da1	ID de la pàgina per a noves notes
+2c8bc1be	Els últims 32 signes de l'adreça de la pàgina.
+63fe69e9	Cercar a Notion
+7beb977a	Troba les pàgines que l'usuari ha compartit amb aquesta connexió.
+3592cdde	Afegir una pàgina a Notion
+6a04f4ca	Afegeix una pàgina amb un text sota la pàgina seleccionada.
+36a11db6	Home Assistant
+bd0dac70	Les llums, els enchuifs, el calefac i els sensors de la teva casa.
+700560f3	Adreça
+942cfdec	Per exemple http://homeassistant.local:8123
+765ca26f	Token d'accés de llarga vida
+8c0a7f72	A Home Assistant, obriu el seu perfil, Seguretat, Tokens d'accés de llarga vida.
+dda3e6a4	Llegir un dispositiu a casa
+c2db76e1	Estat d'una llum, enchuif o sensor a casa de l'usuari.
+6c6c62b6	Llistar dispositius a casa
+2056c922	Tots els dispositius amb el seu estat.
+2a9fd088	Cambiar un dispositiu a casa
+501556ed	Enciende o apaga un dispositiu.
+7c15fe1e	Zapier, Make i IFTTT
+b221856b	Inicia les teves automatitzacions a Zapier, Make, n8n o IFTTT, que arriben a milers d'altres serveis.
+126c56ce	Crea un desencadenador del tipus "Webhook" allà i copia la seva adreça.
+7d64200e	Iniciar la meva automatització
+1d6d7077	Envía un text a l'automatització que l'usuari ha construït.
+ffa34bf9	DeepL
+5452296a	Traduccions molt bones amb la seva pròpia clau gratuïta de DeepL.
+35201ffb	Clau de DeepL API Gratuïta
+082a9440	A deepl.com/pro-api crea un compte gratuït i copia la clau.
+795913e9	Tradueix amb DeepL
+32dc3442	Traduir text
+a33cfafb	Wolfram Alpha
+03b09a4b	Respostes exactes en matemàtiques, física i fets, amb la vostra clau gratuïta.
+df5f2d89	ID de l'aplicació
+c8b1f2d7	A developer.wolframalpha.com creeu una aplicació per a l'API de LLM i copieu l'ID de l'aplicació.
+c436672e	Pregunteu a Wolfram Alpha
+a623d7b0	Calcula i respon a preguntes amb fets.
+9336685e	Ajutador d'estudi
+22a8befc	Comandos per a l'aprenentatge: prova-me, targetes de memòria, explica com un professor, pla d'aprenentatge.
+d5e00d09	Prova-me sobre un tema
+b6410212	Crear targetes de memòria
+2d93c7fb	Explica com un professor pacient
+48308951	Crear un pla d'aprenentatge
+de5b772a	Resumir per a un examen
+96ffa6e5	Ajutador d'escritura
+8ad0583d	Comandos per a textos: corregir, fer educat, abreviar, respondre un correu electrònic.
+ba2df939	Corregir un text
+b40f99f0	Fer un text educat
+4a56b842	Fer un text més curt
+e6bd7a26	Respondre un correu electrònic
+22cf2e68	Cerca d'unitats de treball
+b64c57a3	Comandos per aplicacions: CV, carta de presentació, simulació d'entrevista.
+d3d0037c	Millora el meu CV
+482f1058	Escriu una carta de presentació
+d61ce834	Practica una entrevista
+8ec4b7fe	Ajutador de programació
+8608275f	Comandos per al codi: revisar, explicar, tests, trobar l'error.
+543d196a	Revisa el codi
+c8b606d9	Escriu tests
+04e7f201	Troba l'error
+5bdac40b	Escriu un patró de cerca
+0aa30322	Treball i planificació
+eeefc10b	Comandos per a l'oficina: acta, decisió, plan, idees.
+8649ae75	Escriu l'acta
+7b63a7a7	Ajuda'm a decidir
+cdda302c	Planifica un projecte
+c6ed8519	Recollecta idees
+85d7453a	Classes de llengua
+aace47a1	Comandos per a l'aprenentatge d'una llengua: conversa, vocabulari, correccions.
+f4688822	Practica una conversa
+155c54a7	Aprendre vocabulari
+ebde1bb3	DeepWiki
+20b746f8	Respon a preguntes sobre qualsevol projecte públic de GitHub.
+16c0b535	Microsoft Learn
+6cb9a4a4	La documentació oficial de Windows, Office, Azure i .NET.
+ffeb30b1	Context7
+6d8e194d	Documentació actual de milers de biblioteques de programació.
+b0894345	Hugging Face
+b2109eda	Troba models d'IA, conjunts de dades i articles.
+8bd426bf	Cerca web Exa
+92a3810a	Busca a la web i llegeix les pàgines que troba.
+6ac2bd16	Vols com Kiwi
+95c1daf0	Troba vols amb preus i enllaços per reservar.
+bd587d20	Hotels Trivago
+0ff3d4df	Troba hotels amb preus per a les teves dates.
+f32ff204	Documentació AWS
+61ac6c48	La documentació oficial de Amazon Web Services.
+9026dadc	Documentació Cloudflare
+9e318ba3	La documentació oficial de Cloudflare.
+c3061116	Navegador Playwright
+7d05583a	Permet a l'assistents operar un navegador propi: obrir pàgines, clicar i omplir formularis. Necessita Node.js.
+28fd109e	Servei de fitxers
+50fec5a1	Llegeix i escriu fitxers en una carpeta que triïs. Necessita Node.js.
+06357afd	Carpeta
+f49fd418	L'assistents pot llegir i canviar tot el seu contingut.
+4ce8c433	Grau de coneixement
+f7add3b5	Recorda persones, coses i com estan connectades. Necessita Node.js.
+d4d78d0c	Pensament pas a pas
+12d589f6	Ajuda a un model a treballar en problemes difícils en petits passos. Necessita Node.js.
+0ac47ed5	Pàgina de configuració desconeguda.
+7795d265	Aquestes unitats mesuren coses diferents.
+57164945	No s'ull dequesta unitat. Utilitzeu símbols com km, mi, kg, lb, c, f, l, gb.
+acd29b7d	Utilitzeu dates com 2026-01-31.
+beca70a0	Això no és una carpeta.
+d64f21a9	Només es poden moure o copiar fitxers singulars.
+8c3ee828	Hi ha ja un fitxer amb aquest nom. No s'ha canviat res.
+96d3227e	No es pot utilitzar aquest nom a Windows.
+1340a74a	Una sessió de concentració dura entre 1 i 240 minuts.
+19bb9aa3	Aquesta cerca no és vàlida.
+8e4af69c	Aquest lloc no és vàlid.
+b49016c1	No es coneix lloc. Pregunteu a l'usuari la seva ciutat, o permeteu-li que la configureixi a Configuració, General.
+eeb4bbcb	Windows no té aplicació de correu electrònic configurada.
+99e632bd	Aquesta carpeta encara no existeix.
+d77a134e	Aquesta carpeta ja existeix.
+983d061f	Doni el camí complet d'un fitxer.
+22882aac	No es pot canviar el tipus de fitxer.
+a1ac69b7	Aquesta tasca ja no existeix.
+5203b890	Aquest recordatori ja no existeix.
+a7d07659	Un cronòmetre correu entre 1 i 1440 minuts.
+854c6549	Cap recordatori conté aquestes paraules.
+bc92d512	Aquesta nota ja no existeix.
+cce2fc02	Aquest no és un correu electrònic vàlid.
+f562ebca	Estat de tasca desconegut.
+0f33e947	Escolliu una hora futura.
+a359f997	Llista desconeguda.
+f9548a58	Un flux de treball necessita entre 1 i 30 passos.
+fbbe2354	Una espera pot ser un hora com a màxim.
+312fe8a7	Aquest flux de treball ja no existeix.
+d9fae5a6	Aquest flux de treball ja està executant.
+8f3deae8	Aquest calendari ja no existeix.
+e6b181ab	Donat un nom al calendari.
+76670775	Aquest calendari és d'un altre lloc, per tant, els seus esdeveniments es modifiquen allà. Podeu copiar un esdeveniment al vostre propi calendari.
+43e74f9e	Aquest esdeveniment ja no existeix.
+0c83fc28	Un esdeveniment necessita un títol.
+b5f5875d	No es reconeix aquesta repetició.
+0dd9577d	No hi ha esdeveniments en aquest fitxer. NEXUS legiu fitxers de calendari que acaben en .ics, i l'arxiu .zip de Google Calendar.
+6b008053	Escollir el fitxer de nou.
+72f9855c	Aquesta no és una adreça web vàlida.
+9a5c6c5a	Utilitzeu una adreça que comenci per https:// o webcal://.
+bf607b8b	Aquesta és la pàgina del calendari, no els seus dades. En Google Calendar, obriu els configuracions del calendari i copieu l'"Adreça secreta en format iCal".
+bbcd93b7	Aquest calendari és massa gran.
+7c409df1	No hi ha calendari en aquesta adreça. Ha de conduir a dades de calendari, normalment acabant en .ics.
+1e627aa3	No hi ha festius per a aquest país.
+6af51231	Aquests festius ja estan al vostre calendari.
+2e494542	El mode local sol està activat, per tant, NEXUS no legiu des de la internet.
+9cd7960b	Falta l'adreça d'aquest calendari. Afegueu-la de nou.
+20002a15	Utilitzeu una data com 2026-01-31.
+4cea2fbb	El darrer dia ha de ser posterior al primer, en un període d'un any.
+62a76378	Utilitzeu una hora com 08:30.
+e6dc9376	Aquest proveïdor d'IA no està configurat.
+653a0818	No hi ha cap model d'IA configurat. Obreu Configuració, Models Locals per instal'n-ne un, o afegeu un proveïdor.
+73c7da7d	Utilitzeu un format com `/recordar 10m Estirament`.
+c3adf12c	Escriviu un missatge abans.
+092391aa	Aquest missatge és massa llarg. Adjunteu-lo com a fitxer en lloc.
+c483b7bb	Esperau que la resposta actual es termini, o atureu-la primer.
+7301fe81	Només es pot regenerar una resposta.
+67d699b8	Només es poden editar els vostres missatges, i no poden estar buits.
+831b8ed0	El servei va trigar massa a respondre.
+ef703d97	La conversa no té model.
+7ea1d1b3	El model ha retornat una resposta buida. Inteneu de nou, o trieu un altre model.
+cd438f70	El model ha retornat una resposta buida.
+9ec63b33	L'usuari està utilitzant el ratolí o el teclat, per tant, NEXUS no va interferir. Pregunteu abans de continuar.
+13494758	Windows no permet a NEXUS llegir altres programes.
+dfe674b6	Windows no ha respondut.
+571f13ac	Aquest programa no respon.
+23da97ba	No hi ha cap altre programa obert.
+675d18f0	NEXUS no funciona d'aquesta manera per si mateix.
+f538dc1b	Windows no va acceptar l'entrada. El programa pot funcionar com a administrador.
+425fc107	L'usuari va assumir el ratolí o el teclat, per tant, NEXUS s'ha aturat aquí. Pregunteu si voleu continuar.
+3db69ef8	NEXUS està sobre aquest lloc. No funciona per si mateix.
+21449e7b	NEXUS tanca i canvia finestres per les seves pròpies accions, no amb aquestes tecles.
+d5653ea4	Aquest programa no mostra el seu contingut a altres programes. Proui utilitzar find_on_screen o read_screen en lloc.
+5576957e	Aquest és un camp de contrasenya. NEXUS mai escriu en aquests. L'usuari ha de fer-ho.
+b9cc237c	Aquest és una finestra de comandes. NEXUS mai escriu comandes.
+4e79de17	Escriviu una línia per a cada camp, com Nom: Ann.
+41944bc2	Comanda desconeguda.
+0f90c7d9	Indiqueu el camí a través del menú, com Fitxer > Guardar com.
+fafe2ee0	Aquest programa s'ha tancat.
+9512fc70	NEXUS no arrastra res allà.
+2a82134d	No es pot veure text a la pantalla.
+24478930	No s'ull de res sobre aquest lloc.
+33581776	Digueu quins mots han de apareixer.
+4688ff9d	Aquesta conversa ja no existeix.
+a754334f	Una conversa necessita un títol.
+4abf55ed	Aquest missatge ja no existeix.
+63eecac6	Aquest no sembla una clau API vàlida.
+625f17bb	Aquests dades han estat creades per una versió més nova de NEXUS. Actualitzeu NEXUS per obrir-los.
+a52864c7	Aquest fitxer no és una còpia de seguretat usable de NEXUS.
+e5f7b2ad	Windows no va acceptar la premsa de la tecla.
+50665f49	Acció de medi desconeguda.
+6bd8c6dc	Aquesta pantalla no permet que les aplicacions canvi la seva llum.
+611192ab	Una altra aplicació està utilitzant el portapapeles.
+9cca2896	El portapapeles no està disponible.
+81c81910	NEXUS no es tanca d'aquesta manera.
+90a6da80	No s'ha planificat cap tancament.
+d335ce56	Windows ha rebutjat la sol·licitud.
+1d34c696	Windows no ha permès una imatge de la pantalla.
+9b2f29ad	No s'ha pués llegir el monitor.
+92402b28	Windows no permet moure aquesta finestra. Pot executar-se com a administrador.
+5b877b0a	Lla estura.
+81a97ff2	Només hi ha un écran connectat.
+1a260dfd	Windows no permet canviar aquesta finestra.
+54ab3094	No hi ha cap finestra a la vista.
+b8e6a300	Part desconeguda de Windows.
+13ae6850	NEXUS no acaba aquest programa, ja que Windows ho necessita.
+f4b33e43	Windows no permet acabar aquest programa.
+2f4213db	Plan d'energia desconegut.
+cbe51d0c	Aquest ordinador no ofereix aquest plan d'energia. Molts portàtils només tenen "equilibrat".
+d00e7ae0	No s'ha pués trobar la carpeta Pictures.
+7054a998	Aquest fitxer és més gran de 100 MB.
+9850a974	No s'ha trobat text en aquesta imatge.
+cd011eeb	Aquest fitxer està corrompt i no es pot llegir.
+b020dbbd	No s'ha pogut llegir aquest arxiu.
+9bd5f86a	Aquest sembla ser un fitxer binari, que NEXUS no pot llegir.
+c4f37758	No s'ha trobat text en aquest fitxer.
+fa1b4cdd	Només es poden adjuntar fitxers.
+4c49837d	La descàrrega s'ha interromput. Intenat de nou per continuar on s'ha aturat.
+14b366ae	El fitxer descarregat no coincideix amb el seu checksum publicat, per tant s'ha descartat.
+0f2fd213	El motor de llum no coneix aquest model.
+29e8d691	Aquest model no està en aquest ordinador. Podeu instal·lar-lo des de Configuració, Models Locals.
+a9a54177	El motor d'IA en aquest ordinador no s'ha pogut iniciar. Tancat algun programa per alliberar memòria i després intenteu de nou.
+bda0b3cc	El motor d'IA en aquest ordinador no està en execució.
+3848ebcc	Aquest model ja s'està instal·lant.
+f85a4ff4	El motor està incomplet.
+e2a91dec	Aquest model no està en aquest ordinador.
+772d456c	Windows encara utilitza un fitxer del motor. Intenteu de nou en un moment.
+95d8ee43	No s'ha pogut connectar al servei. Comproveu que està en execució i que esteu en línia.
+5cebb2c1	La llista està buida.
+296a5253	Aquest text és massa llarg per a un codi QR.
+e67c591e	Aquest fitxer és massa gran per llegir-lo.
+78c974da	No es pot utilitzar aquest camí.
+3bf884e5	Trops fitxers amb aquest nom.
+8d6489a9	No es pot comprimir més de 4 GB aquí.
+96f69f45	Aquest no és un fitxer ZIP legible.
+c4962103	Aquest arxiu conté massa fitxers.
+89ba9f94	Aquest arxiu intenta escriure fora de la seva carpeta. No s'ha descompactat res més.
+43e524b7	Aquest arxiu es descompacta a més de 4 GB, per tant NEXUS s'ha aturat.
+a3267337	Aquest fitxer està buit.
+7e393777	Aquests límits estan massa distants.
+e9830e58	Escollir entre 1 i 1440 minuts.
+4d1cc005	Escollir una imatge JPG, PNG o BMP.
+9e890e58	No hi ha document amb aquest nom a la carpeta Documents, NEXUS.
+562ed8b6	La conversa oberta no pot eliminar-se sola.
+a40329b4	NEXUS no coneix aquest idioma.
+5fa0b188	Opció desconeguda.
+05c38d17	Escriviu què ha de fer NEXUS amb el text.
+af4fbaff	No hi ha una veu per a aquest idioma en aquest ordinador.
+64984114	No s'ha pogut descompactar la veu.
+0bd088a4	La veu està incompleta.
+2f6812fc	No està instalada la veu per a aquest idioma.
+aa847b08	No hi ha res per llegir.
+4e21b493	La veu d'aquest ordinador va trigar massa.
+be2f65a0	La veu d'aquest ordinador no va poder llegir aquest text.
+bb82d3f5	El servei de aturatge no s'ha iniciat.
+7dfe9359	El servei d'aturatge no ha respondut.
+9497c965	Escollir una carpeta.
+7d1db37d	Escollir una carpeta específica, no una unitat o una carpeta de Windows.
+4006678a	Aquest fitxer està fora de les carpetes que heu autoritzat a Configuració, Privacitat.
+c8009bb4	No s'ha trobat aquest fitxer.
+07ea76f2	Aquest no és un fitxer de llengua de NEXUS.
+49189d24	Aquesta llengua ja s'està traduint.
+e33d7f6f	Acció de finestra desconeguda.
+4edc8be9	Configuració no vàlida.
+79730d82	No hi ha res per inserir.
+f3535622	El fitxer s'ha descomptat o eliminat. NEXUS encara té el text que va llegir-hi.
+0edf93ba	Es va esperar una imatge.
+7afd4702	Escriviu una instrucció de fins a 20.000 caràcters.
+5533ffae	Escollir una imatge inferior a 25 MB.
+77ffaa11	Aquest fitxer no és una imatge que NEXUS pugui llegir.
+b595624b	Aquesta imatge no pot ser utilitzada.
+d1b3a6fb	S'espera àudio.
+35ab5b9b	Aquest text no es pot llegir en una sola peça.
+441a9224	Tipus de dades desconegut.
+6522c73c	Aquest fitxer és massa gran per a un plugin.
+60b950a1	Windows no té aplicació de calendari instal·lada.
+885ef949	Una altra còpia de NEXUS ja està utilitzant aquesta carpeta de dades.
+af2a8dd5	Ollama no està instal·lat. Podeu instal·larl des de Configuració, Models Locals.
+422fe594	Ollama s'ha iniciat però no s'ha tornat disponible.
+4be1b097	Aquest ordinador encara no té cap model. Podeu instal·lar-ne un des de Configuració, Models Locals.
+8a42423e	Aquest no és un nom de model vàlid.
+59e16387	La descàrrega s'ha interromput. Rebegueu-la per continuar on s'ha aturat.
+68deae7a	Aquest fitxer no està en una carpeta de models.
+007a090f	No es pot utilitzar aquest nom de fitxer com a nom de model.
+99b68853	No s'ha trobat l'instal·lador d'Ollama en la seva darrera publicació.
+31bf2558	Adreça de descàrrega inesperada.
+eab58864	La publicació no publica un checksum, per tant no s'ha descàrregat.
+40e42e39	L'instal·lador no està correctament signat, per tant s'ha descartat.
+9c9a5b25	L'instal·lador d'Ollama no s'ha acabat.
+746b37c7	Aquest plugin necessita Node.js. Instal·leu-lo des de nodejs.org i després intenteu de nou.
+1006812f	Aquest plugin necessita uv, que executa programes Python. Instal·leu-lo des de docs.astral.sh/uv i després intenteu de nou.
+d72b1465	El plugin necessita una resposta o un iniciar sessió que NEXUS no pot donar-li.
+0a7755c0	El plugin va trigar massa.
+ca97161a	El plugin no va enviar resposta.
+735e1850	El plugin ha oblidat la connexió.
+ef67562b	La resposta del plugin és massa llarga.
+bc0c5dec	El plugin no té programa.
+847cdb37	No s'ha pu poder iniciar el programa del plugin.
+15b11d79	No hi ha so en aquest fitxer que Windows pugui reproduir.
+40ae2789	NEXUS ja està prenant notes.
+bf755e6a	El microfònic està en ús.
+eb4a6203	Això no és un número de telèfon.
+82eb621d	La taula està buida.
+0ea7f758	Doni entre 1 i 100 fitxers, un per cada línia.
+8b4df91a	L'usuari no va triar cap fitxer.
+1b009558	L'usuari no va triar cap carpeta.
+64375494	Els fitxers d'aquest tipus no s'escriven així.
+aebb008a	Aquesta columna no conté números.
+e296fb9a	NEXUS no modifica programes, scripts o fitxers molt grans.
+d3af8e52	Només es poden modificar fitxers de text senzill.
+a70c00c4	Aquestes paraules no estan al fitxer. No s'ha canviat res.
+862cce31	No hi ha aquest fitxer a l'arxiu.
+10604c55	No s'ha pogut llegir aquest fitxer.
+84b1faac	Les pàgines es poden girar 90, 180 o 270 graus.
+f59f8697	Les imatges es poden girar 90, 180 o 270 graus.
+c954157a	Lloc desconegut.
+bdbad38f	Aplicació desconeguda.
+7d6bcd62	NEXUS no està prenant notes en aquest moment.
+21f9813e	Cap model connectat té aquest nom.
+1815f140	La veu natural en línia no respon en aquest moment.
+43185eeb	No està instal·lat Microsoft Edge.
+ab4a94a8	No hi ha veu en línia per a aquesta llengua.
+06f52963	No hi ha files per escriure.
+609ede0c	No hi ha res per posar a les diapositives.
+cf5259fd	S'exige Microsoft Edge per escriure fitxers PDF i no s'ha trobat.
+48af7ce9	No s'ha pogut preparar la pàgina.
+5ba8282f	Escriure el PDF va trigar massa.
+4b3cfaac	Microsoft Edge no va escriure el PDF.
+c3e144c1	Aquest PDF està corrupt.
+83770a1e	No s'ha pogut llegir aquest PDF. Pot estar cripto.
+43a7ddc7	No s'ha pogut llegir aquest PDF. Pot estar corrupt.
+c10b1970	No s'ha pogut llegir aquesta imatge. Pot estar corrupta, o Windows no té lector per a aquest tipus.
+74537e27	Les imatges es poden escriure com png, jpg, bmp, tiff o gif.
+4344b4db	Aquesta imatge és massa gran.
+92871b28	Aquesta part està fora de la imatge.
+7afeacc4	Windows no té reconeixement de text instal·lat. Afegiu un idioma amb reconeixement de màscrita i text a les configuracions de Windows.
+da10332c	El document no té aquesta pàgina.
+3f2415bd	El plugin no té nom.
+b01b17be	El plugin no conté accions, ni comandes, ni servidor.
+c11c1046	El plugin és massa gran.
+eb88c9fd	Una configuració del plugin no té ID.
+f870adb6	Cada acció d'un plugin necessita un nom i una descripció.
+687cd81a	Un servidor necessita una adreça o un programa.
+2df5b803	L'adreça ha de començar per https://.
+5a6feed8	El nom del servidor ha de figurar a l'adreça i no pot ser un marcador de posició.
+6beeb9e4	Aquest plugin no està instal·lat.
+9e8bdf02	No hi ha aquest plugin.
+66bf9569	Aquest plugin no té servidor.
+4f41267f	Utilitzeu una adreça que comenci per https://. Només els dispositius de la vostra pròpia xarxa poden ser arribats sense ella.
+b1b2ddf1	Aquest plugin ja no té aquesta acció.
+753a2612	Aquesta acció no té petició.
+31f4060d	El servei redirigeix sense adreça.
+af9bac13	El servei ha tingut massa sol·licituds. Intenteu de nou més tard.
+cad270f9	El servei redirigeix massa vegades.
+73049f7b	La resposta del servei és massa llarga.
+61fb40de	El plugin no té cap acció per intentar.
+7a469d99	Això no és un plugin ni una adreça. Els plugins són fitxers JSON.
+dad08b1e	No hi ha servidor en aquestes configuracions.
+c59f528d	Aquest servidor no pot funcionar a Windows sense programes addicionals.
+5c279e2e	Aquesta sol·licitud no és vàlida.
+c60adbc1	Aquest adjunt ja no existeix.
+ccec8e1d	No s'ha pogut llegir aquest document de Word. Pot estar corrupte o protegit amb contrasenya.
+0b788dae	No s'ha pogut llegir aquesta presentació. Pot estar corrupta o protegida amb contrasenya.
+ebe25940	Per favor, poseu la clau abans.
+d7032fc2	NEXUS no reconeix aquesta clau. Copieu-la de nou completament. Les clau d'altres serveis es poden afegir a Configuració, Proveïdors d'IA.
+cc686cd0	No s'ha trobat altàvar.
+5e56682b	Aquest programa no està reproduint res. Apareixerà aquí quan hagi emès un so.
+800f978c	No hi ha res reproduint en un programa que ho informa a Windows.
+4c2da662	El mode local només està activat, per tant, la parla en línia està bloquejada.
+5889867c	El proveïdor de parla triat ja no està connectat. Trieu-ne un altre a Configuració, Vora.
+b35db709	El proveïdor no ha retornat text per a aquesta grabació.
+8b6982b2	El límit de la teva clau per a aquesta veu s'ha arribat per ara.
+ba4f7d05	El proveïdor no ha retornat àudio.
+569f9d15	El proveïdor ha retornat àudio corrupt.
+eb1880d6	Estil desconegut.
+107ed526	Aquests textos són massa llargs per comparar.
+1886933e	Format desconegut.
+67556042	Aquest text no està en aquest format.
+8de24339	No es pot calcular amb zero.
+9e50de4a	Càlcul desconegut.
+81b743f5	Utilitzeu una quantitat positiva, de 1 a 1000 persones i una propina de 0 a 100 percent.
+19307749	Utilitzeu quantitats positives, una taxa anual de 0 a 200 percent i de 1 a 1200 mesos.
+fac02415	Utilitzeu quantitats positives, una taxa fins al 100 percent i de 1 a 100 anys.
+1b9898bf	No hi ha nombres en aquest text.
+17f23785	La base ha de ser entre 2 i 36.
+a7b28f42	Això no és un nombre enter en aquesta base.
+f0221663	Donau un color com #1E9DFF o 30, 157, 255.
+3c5349b5	Utilitzeu una hora com 15:30 o 2026-01-31T15:30.
+c188f1f3	Aquesta data està massa allunyada.
+e52f5a9e	Donau una data passada, com 1998-04-23.
+b4e8fefb	Els arguments han de ser un objecte.
+c2cb5bf5	Només es poden obrir adreces http i https ordinàries.
+8cd88dac	Windows no va poder obrir aquest element.
+655e7235	NEXUS no obre programes o scripts mitjançant aquesta eina.
+51c990ea	Windows no va poder moure aquest fitxer a la Papelera de reciclatge.
+5e6c87c0	No es pot utilitzar aquest nom de fitxer a Windows.
+d98d0d59	Els documents poden ser .md, .txt, .html o .csv.
+ba69e459	Utilitzeu una data i hora com 2026-01-31T09:30.
+2d70d5f3	Aquesta hora no existeix en la seva zona horària.
+389327af	No hi ha cap flux de treball amb aquest nom.
+b008e302	Només es poden eliminar fitxers singulars.
+8e271e14	NEXUS està actualitzat.
+be3830f0	Aquesta edició de NEXUS no s'actualitza sola. Obreu la pàgina de l'arxivament.
+d92e4182	Aquest llançament no té instal·lador. Obreu la pàgina de l'arxivament.
+040b2690	L'actualització descarregada va canviar-se al disc, per tant, no s'ha instal·lat.
+f75ecb82	El motor de veu és incompleu.
+a983c761	L'arxiu del motor de veu està corrupt.
+e0261718	Aquesta grabació era massa curta.
+5b5222c0	Les grabacions poden durar fins a deu minuts.
+36230ab8	Aún no s'ha instal·lat el reconeixement de veu offline.
+7410fddf	No s'ha reconegut cap veu en aquesta grabació.
+265ccebd	El reconeixement de veu va trigar massa.
+9265a529	El motor de veu no va poder processar aquesta gravació.
+196f1493	No s'ha pogut trobar aquesta adreça web.
+c11af08f	Aquesta adreça pertany a una xarxa privada, per tant, NEXUS no la pot llegir.
+6a1b3755	La pàgina redirigeix sense adreça.
+eb4ac28d	La pàgina redirigeix a una adreça no vàlida.
+28f25b49	Aquesta adreça no és una pàgina legible.
+709959ad	Aquesta pàgina no té text legible.
+55db4cf1	La pàgina redirigeix massa vegades.
+0b79737e	Indiqui una ciutat o població. L'usuari també pot configurar-la a Configuració, General.
+889a0295	El servei ha enviat una resposta inesperada.
+f9a2492a	Utilitzeu codis de moneda de tres lletres, com USD, EUR o JPY.
+8afd13bd	Utilitzeu un codi de país de dues lletres, com FR, US o ZA.
+9f9c7102	Doni una paraula.
+37cafe66	Doni un tema.
+1b8c33ac	Aquesta adreça no és un flux RSS o Atom.
+e1dd2259	El servei meteorològic ha enviat una resposta inesperada.
+ec8b9928	sense connexió
+5a5d6eb3	bloquejat
+909c7ecf	preparant
+1debb7a7	Descarregant
+5dc9cb34	Verificant
+eb5f499b	Provingut
+dcbbada8	Installant
+daabef22	Connectat a la xarxa
+23cb2cac	Desconnectat de la xarxa
+616417e4	Comand de l'usuari executada
+02c470a2	Missatge enviat
+ad36dd2c	Comprovació del sistema acabada amb advertències
+abeeffcd	Comprovació del sistema acabada
+fbe6cdf7	Telemetria en temps real iniciada.
+0f3845c4	Ollama està preparat.
+2121f4ca	La monitorització continua.
+5fb1d815	NEXUS pot llegir documents en ella.
+a2da0668	Les clau d'API no estan incloses.
+13413319	Hi ha una connexió de xarxa disponible.
+d00b3e2f	S'ha perdut la connexió de xarxa.

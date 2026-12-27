@@ -1,19 +1,22 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { PluginsView } from '../components/Plugins'
 import { ProfileEditor } from '../components/Avatar'
 import { UpdatesView } from '../components/Dialogs'
 import { LookPicker } from '../components/Guide'
 import { Emblem, Icon } from '../components/Icon'
+import { LanguageButton, LanguageCare } from '../components/Languages'
 import { capText } from '../components/ModelPicker'
 import { Arrange, CardList } from '../components/Panels'
 import { resetCards } from '../lib/cards'
 import { Button, cx, Empty, IconButton, Panel, Select, Switch } from '../components/ui'
 import { bytes, pct, size } from '../lib/format'
-import { t } from '../lib/i18n'
+import { locale, t } from '../lib/i18n'
 import { call, toError } from '../lib/ipc'
 import { COMMANDS, GROUPS } from '../lib/commands'
 import { LANGUAGES, OFFLINE_MISSING } from '../lib/languages'
 import { shortcutFrom, sameShortcut } from '../lib/shortcuts'
-import type { Screen, Discovery, Folder, Hardware, Item, ModelInfo, Permission, Provider, Recommendation, Settings as S, SpeechOptions, ToolInfo, VoicePack, VoiceStatus, Weather } from '../lib/types'
+import { installEngine, progressText } from '../components/Setup'
+import type { Setup, Screen, Discovery, Folder, Hardware, Item, ModelInfo, Permission, Provider, Recommendation, Settings as S, SpeechOptions, ToolInfo, VoicePack, VoiceStatus, Weather } from '../lib/types'
 import { endTry, speak, stopSpeaking, tryMic, useVoiceState, voices } from '../lib/voice'
 import { onChanged, useApp } from '../store/app'
 
@@ -67,7 +70,7 @@ function WeatherPlace() {
 function General() {
   const { set, go } = useApp()
   return <><H>{t('Profile')}</H><ProfileEditor />
-    <H>{t('Language and place')}</H><Choice k="language" label={t('Language')} options={[['en', 'English'], ['fr', 'Français']]} /><Choice k="hour12" label={t('Time format')} options={[['true', '11:18 AM'], ['false', '11:18']]} /><WeatherPlace />
+    <H>{t('Language and place')}</H><Row label={t('Language')} hint={t('More than 200 languages, from Afar to Zulu.')}><LanguageButton /></Row><LanguageCare /><Choice k="hour12" label={t('Time format')} options={[['true', '11:18 AM'], ['false', '11:18']]} /><WeatherPlace />
     <H>{t('Your assistant')}</H><Text k="assistantName" label={t('Name of the assistant')} hint={t('Shown in conversations. The spoken wake word stays “Nexus”.')} placeholder="NEXUS" />
     <Choice k="tone" label={t('Style of the answers')} options={[['balanced', t('Balanced')], ['concise', t('Short and direct')], ['friendly', t('Friendly')], ['professional', t('Professional')], ['teacher', t('Patient teacher')], ['creative', t('Creative')]]} />
     <Toggle k="suggestions" label={t('Suggest ways to continue')} hint={t('Small buttons under the latest reply.')} />
@@ -114,7 +117,7 @@ function Providers() {
   useEffect(() => { load(); void call<typeof kinds>('provider_kinds').then(setKinds); return onChanged(['models'], load) }, [load])
   const opt = (v: number | null) => (v == null ? '' : String(v))
   return <><H>{t('Providers')}</H><p className="hint">{t('Online providers receive the messages, files and tool results of conversations that use them. Local providers keep everything on this computer.')}</p>
-    {list?.map((p) => <ProviderCard key={p.id + p.baseUrl + p.name} p={p} reload={load} />)}
+    {list?.filter((p) => p.kind !== 'engine').map((p) => <ProviderCard key={p.id + p.baseUrl + p.name} p={p} reload={load} />)}
     <div className="add-prov">{kinds.filter((k) => k.kind === 'compatible' || !list?.some((p) => p.kind === k.kind)).map((k) => <Button key={k.kind} icon="plus" onClick={() => void call('provider_save', { config: { id: '', kind: k.kind, name: k.name, baseUrl: k.baseUrl }, key: null }).then(load).catch(fail)}>{k.name}</Button>)}</div>
     <H>{t('When a model cannot answer')}</H><Toggle k="autoSwitch" label={t('Switch to another model automatically')} hint={t('An online model is followed by up to five other online models of your providers, none of them dearer, and then by the models on this computer. A local model is followed only by other local ones, so a private conversation never goes online. Each reply says which model wrote it.')} />
     <H>{t('Generation')}</H><Choice k="effort" label={t('Reasoning effort')} hint={t('For models that reason. Higher is slower and more thorough.')} options={[['default', t('Model default')], ['low', t('Low')], ['medium', t('Medium')], ['high', t('High')]]} />
@@ -123,6 +126,17 @@ function Providers() {
     <Text k="persona" area label={t('Personality and instructions')} hint={t('Added to every conversation.')} placeholder={t('For example: Answer briefly. Explain code step by step.')} /></>
 }
 
+/** The engine NEXUS brings itself, with its three models. */
+function LightEngine() {
+  const { installs, settings, fail, open } = useApp(), [s, set] = useState<Setup | null>(null)
+  const load = useCallback(() => void call<Setup>('setup_check').then((x) => set(x ?? null)).catch(fail), [fail])
+  useEffect(() => { load(); window.addEventListener('nexus-install', load); const off = onChanged(['models'], load); return () => { window.removeEventListener('nexus-install', load); off() } }, [load])
+  return <><H>{t('Light engine of NEXUS')}</H><p className="hint">{t('One press installs everything a private model needs. It is much smaller than other programs for local AI.')}</p>
+    <ul className="rows">{s?.offers.map((o) => { const p = installs[o.id]; return <li key={o.id}><Icon name="cpu" size={18} /><span className="grow"><b>{o.name}{o.recommended && <i className="tag green">{t('RECOMMENDED')}</i>}</b><small>{p ? progressText(p) : `${t(o.note)}${o.fits ? '' : ` ${t('This computer has too little memory or free space for this model.')}`}`}</small></span>
+      {p ? <Button onClick={() => void call('job_cancel', { name: `install-${o.id}` })}>{t('Cancel')}</Button> : o.ready ? <>{settings.defaultProvider === 'engine' && settings.defaultModel === o.id ? <i className="tag blue">{t('ACTIVE')}</i> : <Button onClick={() => void call('engine_choose', { model: o.id }).catch(fail)}>{t('Use')}</Button>}
+        <IconButton icon="trash" size={16} label={t('Remove {name}', { name: o.name })} onClick={() => open({ kind: 'confirm', title: t('Remove {name}?', { name: o.name }), body: t('You can install it again at any time.'), action: t('Remove'), danger: true, run: () => call('engine_remove', { model: o.id }).then(load).catch(fail) })} /></>
+        : <Button icon="download" disabled={!o.fits} onClick={() => installEngine(o.id)}>{t('Install ({s})', { s: size(o.size) })}</Button>}</li> }) ?? <li><div className="skeleton" /></li>}</ul></>
+}
 function Local() {
   const { fail, installs, settings, save, open, toast, pick } = useApp()
   const [d, setD] = useState<Discovery | null>(null), [r, setR] = useState<{ models: Recommendation[]; hardware: Hardware } | null>(null)
@@ -131,7 +145,7 @@ function Local() {
   useEffect(() => { void load(); void call<typeof r>('local_recommend').then(setR).catch(fail); const off = onChanged(['models'], () => void load(false)); return off }, [load, fail])
   const ollama = d?.runtimes.find((x) => x.kind === 'ollama')
   const has = (id: string) => ollama?.models.some((m) => m.id === id)
-  const install = (id: string, bytesNeeded?: number) => open({ kind: 'confirm', title: t('Install {m}?', { m: id }), body: `${bytesNeeded ? t('This downloads about {s} from the official Ollama library.', { s: size(bytesNeeded) }) : t('This downloads the model from the official Ollama library.')} ${t('NEXUS then tests it with a question and makes it your active model. By installing it you accept its licence.')}`, action: t('Install'), run: () => { void call('local_install', { model: id, activate: true }).catch(fail) } })
+  const install = (id: string, bytesNeeded?: number) => open({ kind: 'confirm', title: t('Install {m}?', { m: id }), body: `${bytesNeeded ? t('This downloads about {s} from the official Ollama library.', { s: size(bytesNeeded) }) : t('This downloads the model from the official Ollama library.')} ${t('NEXUS then tests it with a question and makes it your active model. By installing it you accept its licence.')}${ollama?.installed ? '' : ` ${t('Ollama, the program that runs it, is not here yet. NEXUS installs it first (about 2 GB more).')}`}`, action: t('Install'), run: () => { void call('local_install', { model: id, activate: true }).catch(fail) } })
   const use = async (kind: string, name: string, base: string, m: ModelInfo) => {
     try {
       const ps = await call<Provider[]>('providers_list')
@@ -143,11 +157,12 @@ function Local() {
   const hw = r?.hardware
   const shown = r?.models.filter((m) => all || m.recommended)
   const tier = { lightweight: t('LIGHTWEIGHT'), balanced: t('BALANCED'), quality: t('HIGH QUALITY') }, fit = { great: t('Excellent fit'), good: t('Good fit'), slow: t('Will be slow'), no: t('Not enough memory') }
-  const prog = (id: string) => { const p = installs[id]; return p && <div className="inst"><div className="bar cpu"><i style={{ width: p.total ? pct((p.done! / p.total) * 100) : '3%' }} /></div><small>{p.phase === 'downloading' && p.total ? [`${size(p.done!)} / ${size(p.total)}`, p.speed ? `${size(p.speed)}/s` : '', p.eta ? t('about {m} min left', { m: Math.max(1, Math.round(p.eta / 60)) }) : ''].filter(Boolean).join(' · ') : t({ preparing: 'Preparing', verifying: 'Verifying integrity', testing: 'Asking a test question', installing: 'Installing' }[p.phase] ?? p.phase)}</small><Button onClick={() => void call('job_cancel', { name: `install-${id}` })}>{t('Cancel')}</Button></div> }
+  const prog = (id: string) => { const p = installs[id]; return p && <div className="inst"><div className="bar cpu"><i style={{ width: p.total ? pct((p.done! / p.total) * 100) : '3%' }} /></div><small>{progressText(p)}</small><Button onClick={() => void call('job_cancel', { name: `install-${id}` })}>{t('Cancel')}</Button></div> }
   return <>
     <H>{t('This computer')}</H>
     {hw ? <p className="hw-line">{[`${bytes(hw.ramTotal)} ${t('memory')} (${t('{n} free', { n: bytes(hw.ramAvailable) })})`, ...hw.gpus.map((g) => `${g.name}${g.vram > 2 ** 28 ? ` ${bytes(g.vram)}` : ''}`), t('{n} free on disk', { n: bytes(hw.storageFree) })].join(' · ')}</p> : <div className="skeleton" />}
-    <H>{t('Runtimes')}</H>
+    <LightEngine />
+    <H>{t('Other programs for local AI')}</H>
     <ul className="rows">{d?.runtimes.map((x) => <li key={x.baseUrl}><i className={cx('dot', !x.running && 'warn')} /><span className="grow"><b>{x.name}{x.version && ` ${x.version}`}</b><small>{x.running ? t('Running, {n} models', { n: x.models.length }) : x.installed ? t('Installed, not running') : t('Not installed')}</small></span>
       {x.kind === 'ollama' && !x.installed && (installs.runtime ? prog('runtime') : <Button tone="primary" icon="download" onClick={() => open({ kind: 'confirm', title: t('Install Ollama?'), body: t('NEXUS downloads the official installer from Ollama\'s GitHub releases (about 2 GB), checks its published checksum and signature, and installs it for your user account.'), action: t('Install'), run: () => { void call('runtime_install').catch(fail) } })}>{t('Install')}</Button>)}
       {x.kind === 'lmstudio' && x.installed && !x.running && <small className="hint">{t('Start its local server in LM Studio.')}</small>}</li>) ?? <li><div className="skeleton" /></li>}</ul>
@@ -161,9 +176,9 @@ function Local() {
     <H>{t('Recommended for this computer')}</H>
     <div className="recs">{shown?.map((m) => <section key={m.id} className={cx('rec', m.fit)}><header><i className="tag blue">{tier[m.tier]}</i>{m.recommended && <i className="tag green">{t('RECOMMENDED')}</i>}</header><b>{m.name}</b><small>{m.maker} · {m.params}</small><p>{t(m.note)}</p>
       <dl><div><dt>{t('Download')}</dt><dd>{size(m.size)}</dd></div><div><dt>{t('Memory needed')}</dt><dd>{size(m.memory)}</dd></div><div><dt>{t('Expected speed')}</dt><dd>{m.fit === 'no' ? '—' : t('about {n} tokens/s', { n: m.tokensPerSecond })}</dd></div><div><dt>{t('Abilities')}</dt><dd>{[t('text'), m.vision && t('images'), m.tools && t('tools')].filter(Boolean).join(', ')}</dd></div><div><dt>{t('Licence')}</dt><dd>{m.license}</dd></div></dl>
-      <small className={cx('fit', m.fit)}>{fit[m.fit]}. {t(m.placement)}.</small>{installs[m.id] ? prog(m.id) : has(m.id) ? <span className="ok-tx"><Icon name="check" size={14} stroke={2.4} /> {t('Installed')}</span> : <Button tone="primary" icon="download" disabled={m.fit === 'no' || !ollama?.installed} onClick={() => install(m.id, m.size)}>{t('Install')}</Button>}</section>)}</div>
+      <small className={cx('fit', m.fit)}>{fit[m.fit]}. {t(m.placement)}.</small>{installs[m.id] ? prog(m.id) : has(m.id) ? <span className="ok-tx"><Icon name="check" size={14} stroke={2.4} /> {t('Installed')}</span> : <Button tone="primary" icon="download" disabled={m.fit === 'no'} onClick={() => install(m.id, m.size)}>{t('Install')}</Button>}</section>)}</div>
     <p className="hint">{t('Speed is an estimate from typical memory bandwidth, not a measurement.')}</p>
-    <div className="bar-row"><Button onClick={() => setAll(!all)}>{all ? t('Show recommendations only') : t('Show all suggestions')}</Button><span className="grow" /><input value={custom} spellCheck={false} placeholder={t('Other model, for example qwen3.5:9b')} aria-label={t('Other model name')} onChange={(e) => setCustom(e.target.value)} /><Button icon="download" disabled={!custom.trim() || !ollama?.installed} onClick={() => install(custom.trim())}>{t('Install')}</Button></div>
+    <div className="bar-row"><Button onClick={() => setAll(!all)}>{all ? t('Show recommendations only') : t('Show all suggestions')}</Button><span className="grow" /><input value={custom} spellCheck={false} placeholder={t('Other model, for example qwen3.5:9b')} aria-label={t('Other model name')} onChange={(e) => setCustom(e.target.value)} /><Button icon="download" disabled={!custom.trim()} onClick={() => install(custom.trim())}>{t('Install')}</Button></div>
     {custom && installs[custom] && prog(custom)}
     <H>{t('Model files')}</H><p className="hint">{t('GGUF files in these folders can be added to Ollama. LM Studio\'s folder is included automatically.')}</p>
     <ul className="rows">{settings.modelDirs.map((p) => <li key={p}><Icon name="folder" size={18} /><span className="grow">{p}</span><IconButton icon="close" size={14} label={t('Remove {name}', { name: p })} onClick={() => void save({ modelDirs: settings.modelDirs.filter((x) => x !== p) })} /></li>)}
@@ -213,7 +228,7 @@ function NaturalVoices() {
   const { settings, save } = useApp()
   const [list, set] = useState<{ name: string; lang: string }[] | null>(null), [bad, setBad] = useState(false), [lang, setLang] = useState<string>(settings.language)
   useEffect(() => { let on = true; call<{ name: string; lang: string }[]>('natural_voices').then((l) => on && set(l ?? [])).catch(() => on && setBad(true)); return () => { on = false } }, [])
-  const names = useMemo(() => new Intl.DisplayNames([settings.language], { type: 'language' }), [settings.language]), places = useMemo(() => new Intl.DisplayNames([settings.language], { type: 'region' }), [settings.language])
+  const names = useMemo(() => new Intl.DisplayNames([locale(), 'en'], { type: 'language' }), []), places = useMemo(() => new Intl.DisplayNames([locale(), 'en'], { type: 'region' }), [])
   const base = (l: string) => l.split('-')[0], word = (l: string) => { const n = names.of(l) ?? l; return n[0].toUpperCase() + n.slice(1) }
   const place = (l: string) => { const r = l.split('-').at(-1)!; try { return /^[A-Z]{2}$/.test(r) ? places.of(r) ?? r : r } catch { return r } }
   const short = (n: string) => n.replace(/^Microsoft /, '').replace(/ Online \(Natural\).*$/, '')
@@ -293,7 +308,7 @@ function Voice() {
     <Range k="ttsRate" label={t('Speed')} min={0.5} max={2} step={0.1} show={(x) => `${x.toFixed(1)}×`} /><div className="bar-row"><Button icon={speaking ? 'stop' : 'speaker'} onClick={() => (speaking ? stopSpeaking() : void speak(t('Hello, I am NEXUS. This is how I sound.')))}>{speaking ? t('Stop') : t('Listen to a sample')}</Button></div></>
 }
 
-const TOOL_GROUPS: Record<string, [string, string]> = { control: ['target', 'Other programs'], computer: ['monitor', 'Computer'], sound: ['speaker', 'Sound and media'], screen: ['sun', 'Screen'], programs: ['process', 'Programs and windows'], web: ['globe', 'Internet'], clipboard: ['copy', 'Clipboard'], files: ['folder', 'Files'], notes: ['document', 'Notes'], tasks: ['checkbox', 'Tasks and time'], memory: ['brain', 'Memory and history'], nexus: ['hexNut', 'NEXUS'], numbers: ['chart', 'Numbers'], text: ['edit', 'Text tools'], dates: ['calendar', 'Dates and times'], windows: ['layers', 'Window layout'], conversations: ['chat', 'Conversations'] }
+const TOOL_GROUPS: Record<string, [string, string]> = { control: ['target', 'Other programs'], computer: ['monitor', 'Computer'], sound: ['speaker', 'Sound and media'], screen: ['sun', 'Screen'], programs: ['process', 'Programs and windows'], web: ['globe', 'Internet'], clipboard: ['copy', 'Clipboard'], files: ['folder', 'Files'], notes: ['document', 'Notes'], tasks: ['checkbox', 'Tasks and time'], memory: ['brain', 'Memory and history'], nexus: ['hexNut', 'NEXUS'], numbers: ['chart', 'Numbers'], text: ['edit', 'Text tools'], dates: ['calendar', 'Dates and times'], windows: ['layers', 'Window layout'], conversations: ['chat', 'Conversations'], plugins: ['layers', 'Plugins'] }
 /** Every action in its group, with one choice for the whole group. */
 function Actions({ tools }: { tools: ToolInfo[] }) {
   const { settings, save } = useApp()
@@ -372,7 +387,7 @@ function About() {
     <p className="hint">{t('Built with Tauri, Rust, React and SQLite. Typefaces: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible and OpenDyslexic (SIL Open Font License). Land data: Natural Earth. Weather: Open-Meteo. Exchange rates: Exchange Rate API.')}</p></div>
 }
 
-const TABS: [string, string, string, () => ReactNode][] = [['general', 'sliders', 'General', General], ['providers', 'key', 'AI Providers', Providers], ['local', 'cpu', 'Local Models', Local], ['appearance', 'palette', 'Appearance', Appearance], ['cards', 'grid', 'Cards', Cards], ['accessibility', 'person', 'Accessibility', Accessibility], ['voice', 'mic', 'Voice', Voice], ['privacy', 'shield', 'Privacy and Security', Privacy], ['monitor', 'pulse', 'System Monitor', Monitoring], ['shortcuts', 'keyboard', 'Keyboard Shortcuts', Shortcuts], ['updates', 'download', 'Updates', () => <><H>{t('Updates')}</H><UpdatesView /></>], ['about', 'info', 'About', About]]
+const TABS: [string, string, string, () => ReactNode][] = [['general', 'sliders', 'General', General], ['providers', 'key', 'AI Providers', Providers], ['local', 'cpu', 'Local Models', Local], ['appearance', 'palette', 'Appearance', Appearance], ['cards', 'grid', 'Cards', Cards], ['accessibility', 'person', 'Accessibility', Accessibility], ['voice', 'mic', 'Voice', Voice], ['plugins', 'layers', 'Plugins', PluginsView], ['privacy', 'shield', 'Privacy and Security', Privacy], ['monitor', 'pulse', 'System Monitor', Monitoring], ['shortcuts', 'keyboard', 'Keyboard Shortcuts', Shortcuts], ['updates', 'download', 'Updates', () => <><H>{t('Updates')}</H><UpdatesView /></>], ['about', 'info', 'About', About]]
 export function Settings() {
   const { settingsTab, set } = useApp()
   const cur = TABS.find((x) => x[0] === settingsTab) ?? TABS[0]

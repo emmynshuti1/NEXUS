@@ -4,7 +4,7 @@ import { confirmClear, grabScreen, pickFiles } from '../components/Composer'
 import { toggleCard } from './cards'
 import type { Conversation, Message, Screen } from './types'
 import { botName, useApp, type Modal } from '../store/app'
-import { t } from './i18n'
+import { englishName, t } from './i18n'
 import { call } from './ipc'
 import { speak, startTalk, stopSpeaking, toggleVoice, useVoiceState } from './voice'
 
@@ -142,7 +142,7 @@ export const COMMANDS: Record<string, Command> = {
   simpler: { group: 'Last reply', label: 'Ask for a simpler version', icon: 'person', run: follow(() => t('Explain that in simple words, with an example.')) },
   deeper: { group: 'Last reply', label: 'Ask for more detail', icon: 'zoomIn', run: follow(() => t('Tell me more about the most important point.')) },
   whatNext: { group: 'Last reply', label: 'Ask what to do next', icon: 'chevronRight', run: follow(() => t('What would you do next?')) },
-  translateLast: { group: 'Last reply', label: 'Translate the last reply', icon: 'globe', run: follow(() => (app().settings.language === 'fr' ? 'Translate your last reply into English.' : 'Traduis ta dernière réponse en français.')) },
+  translateLast: { group: 'Last reply', label: 'Translate the last reply', icon: 'globe', run: follow(() => `Translate your last reply into ${app().settings.language === 'en' ? 'French' : 'English'}, or into ${englishName(app().settings.language)} if it already is in that language.`) },
 
   voice: { group: 'Voice', label: 'Speak', icon: 'mic', run: toggleVoice },
   speakReplies: { group: 'Voice', label: 'Read replies aloud', icon: 'speaker', run: () => { const v = !app().settings.speakReplies; if (!v) stopSpeaking(); void app().save({ speakReplies: v }); app().toast(v ? t('Replies are read aloud.') : t('Replies are no longer read aloud.')) } },

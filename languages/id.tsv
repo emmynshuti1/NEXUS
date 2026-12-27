@@ -1,0 +1,3155 @@
+0ac8a560	Atur Ulang
+6aa63f4e	Mikrofon terbuka. Ucapkan “Nexus” dan permintaan Anda.
+cd03e04b	Matikan
+5f92a369	Mikrofon terbuka di jendela kecil.
+08278a70	Tutup mikrofon
+c7af44e6	Lewati ke konten
+db430c48	Teks disalin
+90d5317c	Percakapan baru
+cd86acc3	Tutup
+9a1d0a1f	Tanyakan apa saja. Tekan Escape untuk menyembunyikan jendela ini.
+bd4d0faa	NEXUS tidak dapat memuat datanya
+213e90fa	Coba lagi
+effc114d	Foto Anda telah diubah.
+197736c1	Letakkan foto Anda
+35afca3b	Batal
+2b439daa	Gunakan foto ini
+f4a33e89	Foto tersebut tidak dapat ditampilkan.
+355e5cac	Foto. Seret, atau gunakan tombol panah.
+d2d4c574	Ukuran foto
+5e43ae4a	Foto tersimpan di komputer ini.
+1df0eb9f	Ubah gambar
+7a138429	Tambahkan gambar
+3a0663bd	Nama Anda
+fdd15019	Opsional
+21a5901d	Buang
+f0841f5d	Nama dan gambar Anda akan muncul dalam percakapan dan di bagian atas. Nama juga akan diberitahukan kepada model aktif.
+3e8c4150	"{name}" telah dipindahkan.
+11364e1c	Kolom telah berubah sisi.
+828f3e64	Ubah ukuran "{name}"
+27769f40	Seret untuk mengubah ukuran
+0de154bb	Pindahkan kolom ke sisi ini
+8ae464f2	Tukar tempat
+954dbe1b	Letakkan di sini
+0872da01	Biarkan di sini
+89991387	Lepaskan di mana saja. Di tengah kartu keduanya bertukar tempat, di tepi ia bergerak masuk. Esc membatalkan.
+0107f1ed	Bilah sisi telah dipindahkan.
+a2e5d767	Bilah sisi
+045aee3c	Di kiri
+fe723009	Di kanan
+11b4fce4	Sekali
+9b1b9086	Setiap hari
+eb96947d	Setiap hari kerja
+bcb1a2a0	Setiap minggu
+30c82d87	Setiap dua minggu
+cb5eaf92	Setiap bulan
+1a1b3f6d	Setiap tahun
+5b9462e0	Tidak ada pengingat
+2d85d9eb	Saat mulai
+760db551	{n} menit sebelumnya
+312a01f9	1 jam sebelumnya
+c95666d5	1 hari sebelumnya
+1a28c026	Sepanjang hari
+9e52653f	Kalender
+c2954bc2	Kembali
+e7c0775e	Hari ini
+dce2da08	Berikutnya
+eee8d2fe	Cari acara
+5e4baa18	Lihat
+a8761ba5	Bulan
+55f2e27d	Minggu
+8d2937a1	Daftar
+798afab1	Acara baru
+87b576a4	Kalender
+e1eb54ff	Tugas dan pengingat
+98870012	Tambahkan kalender
+84c8d19e	Impor kalender Anda dari Google, Outlook atau Apple, atau hari libur nasional negara Anda.
+81bbcfdf	Tidak ada acara yang ditemukan
+c80631f3	Ganti nama
+0fe07306	Nama
+4d2d5d68	Simpan
+96dccdac	Warna berikutnya
+f8bad986	Aktifkan pengingat
+9e38cee8	Matikan pengingat
+e9601784	Perbarui sekarang
+66b4551e	Kalender sudah diperbarui.
+88fb5f3e	Simpan sebagai berkas
+f96d7856	Kalender tersimpan.
+10e6498b	Hapus {name}?
+efc4d2b6	{n} acara telah dihapus dari NEXUS.
+e144a41f	Akan hilang dari NEXUS. Aslinya tetap di tempatnya.
+8b13d930	Diperbarui {when}
+426f93d3	Kalender saya
+aacb3c6c	Tidak tercapai
+d4d9a89b	Opsi {name}
+5f86c1c8	Tanpa judul
+a7ac0303	{n} item
+bde06ffc	{n} lagi
+66ea2973	Tidak ada jadwal hari ini.
+9b40d67a	Jam dalam seminggu
+0fa52ba0	Tidak ada yang dijadwalkan
+6aa11692	60 hari ke depan kosong.
+62fada34	Acara telah dihapus.
+ccbb4457	Hapus “{name}”?
+5797ea6a	Hapus
+45d5f89b	Bantu saya mempersiapkan acara ini.
+3d146927	Semua pengulangan telah dihapus.
+a825d3ad	Acara telah dihapus.
+646cadcd	Hapus semua
+939772b4	Hanya yang ini yang dihapus. Pengulangan lainnya tetap ada.
+9bf31b38	Hapus hanya yang ini
+bf6f2b9c	Tersalin ke kalender Anda.
+307ea332	Salin ke kalender saya
+86902dbb	Siapkan dengan NEXUS
+29569b13	Ubah hanya ini
+051e56c2	Ubah semua
+a1de2fdd	Ubah
+f6c490db	Berulang
+1ce08471	sampai {date}
+44a7f051	Peta
+2829a33f	Gabung rapat
+8f98dc50	Seperti sebelumnya
+0d15c5a7	Acara telah diubah.
+608ff669	Acara ditambahkan.
+252a8825	Ubah acara
+24d471a9	Judul
+c6f86856	Sepanjang hari
+05122297	Dimulai
+fe231bbb	Selesai
+e69c70bf	Akhir harus setelah awal.
+06626d4a	Ulangi
+ad4f400f	Sampai (bisa dibiarkan kosong)
+b367b4af	Pengingat
+9ad2489c	Tempat
+8e08e589	Tautan
+1440c15d	Catatan
+0610f197	Di calendar.google.com buka Pengaturan, pilih kalender di sebelah kiri, dan salin “Alamat rahasia dalam format iCal”. Untuk berkas pilih Pengaturan, Impor dan ekspor, Ekspor.
+686ed0d0	Di outlook.com buka Pengaturan, Kalender, Kalender bersama. Di bawah “Publikasikan kalender” pilih kalender dan “Dapat melihat semua detail”, publikasikan, dan salin tautan ICS.
+9b5eef00	Di aplikasi Kalender tekan ikon di samping kalender, aktifkan “Kalender publik”, dan salin tautannya.
+1373c598	Dari berkas
+fd095420	Berkas .ics, atau .zip dari Google. Anda juga bisa menyeretnya ke jendela.
+ef68cfc4	Dari alamat
+d1ff2ad7	Tetap diperbarui secara otomatis. Hanya baca.
+61133895	Hari libur nasional
+c0c353bc	Untuk {n} negara.
+ac9fac4c	Kalender kosong
+385eae7c	Untuk acara yang Anda buat sendiri.
+9dc3aa14	Tambah
+8deab04c	Kalender telah ditambahkan.
+a27884bf	Alamat kalender
+f69d1cc9	Mode lokal saja aktif.
+57d3b2e8	Alamat disimpan seperti kata sandi di Windows dan dibaca lagi setiap jam.
+2d3b0da7	Di mana saya menemukannya di {name}?
+c4c6ba8a	Hari libur: {country}
+36007daf	Hari libur telah ditambahkan.
+04f4fe71	Negara
+7fc28d8c	Dibaca dari kalender hari libur publik Google.
+99fba30d	{a} acara baru, {b} diperbarui.
+ee0d2c54	{n} acara ditambahkan.
+ff6b7f10	{n} acara
+22221217	{n} berulang
+63df30a4	Ke kalender mana
+024a6e61	Kalender baru
+573e0af4	Impor
+5278978b	AKAN DATANG
+67ef1dc1	Katakan “ingatkan saya jam 3 sore untuk peregangan”, atau tambahkan tugas dengan waktu.
+4de1b42a	CATATAN
+e7c3d42b	Lihat semua
+016b95c5	Tulis catatan dan tekan Enter
+788c7123	Catatan baru
+a561003e	KESEHATAN KOMPUTER
+0ec24245	Detail
+b2bd6b41	Skor {n} dari 100
+e7516795	Semuanya baik-baik saja
+42c980e8	PESAN TERSIMPAN
+193034eb	Belum ada yang disimpan
+65b26725	Buka menu pesan dan pilih “Simpan pesan”.
+5861c5e6	JENIS ACARA
+07cce6a1	Belum ada aktivitas
+a7098989	PROGRAM TERATAS
+c4253b6b	Program
+58f879ce	Memori
+53af8357	Memuat
+77d7f70c	DRIVE
+e968ba80	{free} dari {total}
+d50e04d5	tidak tersedia
+5cb9de83	NEXUS telah ditutup
+b2ce827b	Tidak ada pembacaan
+0bdc3965	NEXUS telah ditutup atau komputer sedang tidur.
+0ead9bf6	Berkas terlampir
+c39f2b52	Mencatat ucapan di {name}…
+d9084d19	Lihat {name}
+96b9c4d9	Menampilkan berkas beserta halaman, tabel, atau gambarnya. Anda dapat mencarinya dan bertanya tentang bagian mana pun.
+fc29aaec	Bagian pertama saja
+feab7316	Hapus {name}
+70104d76	Mikrofon sedang dibuka.
+0d76b810	Berhenti mendengarkan
+308a798d	Mengenali ucapan
+957f6511	Tahan untuk berbicara
+31613029	Bicara
+971550f3	Perintah
+06e059f8	Tahan tombol saat Anda berbicara, dan lepaskan untuk mengirim kata-kata Anda ke kolom pesan.
+b4d3cc6b	Tekan sekali dan bicara. Kata-kata Anda akan muncul di kolom pesan setelah jeda singkat.
+f45f85eb	Saya mendengarkan Anda…
+0441b098	Mendengarkan...
+40c7c6ff	Tanyakan apa saja kepada {name}...
+3028f266	Pesan untuk NEXUS
+6583f403	Hentikan pembuatan
+5ec7fe37	Mengakhiri balasan. Apa yang telah ditulis akan tetap ada.
+f28e14cf	Kirim
+98b50419	Enter mengirim, Shift dan Enter memulai baris baru. Ketik garis miring untuk perintah.
+2c04fde6	Pengaturan Suara
+ab766b3d	Mikrofon, bahasa, suara, dan kecepatan.
+459ab6e8	Pengaturan Asisten
+873c321a	Penyedia AI, kunci, dan cara NEXUS menjawab.
+5ee2b49c	Percakapan baru
+1562e49f	Memulai percakapan kosong. Percakapan saat ini akan dipertahankan.
+8b242db1	Baru
+e099f4b8	Bersihkan obrolan
+7228d193	Menghapus semua pesan percakapan yang terbuka, setelah meminta izin Anda.
+04a57fc2	Hapus
+04e932a5	Tanyakan tentang layar saya
+b6fb762a	Mengambil gambar layar tanpa NEXUS dan melampirkannya ke pertanyaan Anda.
+01ac02eb	Lampirkan berkas
+6c79dcd1	Dokumen, tabel, slide, buku, email, arsip, kode, gambar, pemindaian, dan rekaman. Anda juga dapat menjatuhkan berkas ke jendela.
+ad13f1e5	Atur pengenalan suara
+1dd4ab8a	Mendengarkan
+aed3746f	Buka di NEXUS
+64e3a354	Tidak ada yang perlu dihapus.
+0c38ccf1	Hapus obrolan ini?
+b3a42094	Semua pesan dalam percakapan ini akan dihapus secara permanen. Percakapan itu sendiri tetap ada.
+27d1a499	Suara
+5e995876	Baca balasan dengan suara
+799cde92	NEXUS mengucapkan balasannya dan menuliskannya bersama suara.
+263ad98a	Bicara dengan NEXUS
+0467bfb7	Percakapan lisan: NEXUS mendengarkan, menjawab dengan suara, dan mendengarkan lagi.
+36a21839	Sistem operasi
+e045ef67	Prosesor
+e789e89f	Inti dan utas
+590c76e2	Arsitektur
+b62b9fa8	Grafis
+34eddf06	Penyimpanan
+00182f97	{n} kosong
+66f6a78c	Nama host
+f368a574	Alamat IP
+28a1effd	Tidak terhubung
+42d976f9	Waktu Aktif
+e97fe308	Info sistem
+8c3cd259	Pemeriksaan sistem selesai.
+7282beff	Jalankan pemeriksaan sistem
+d95d7a9b	Disalin ke papan klip.
+658f3664	Salin
+840ae12e	Baterai
+ed90e891	Pengisian Daya
+1deca496	Status
+238b7be2	Mengisi daya
+3d70e596	Tersambung, tidak mengisi daya
+2838047d	Menggunakan baterai
+bbed1728	Sisa waktu
+2a6b050c	Tersambung ke daya
+42ef6841	Windows masih memperkirakan
+01ea5f73	Tidak ada baterai terdeteksi
+4e3c51a0	Komputer ini berjalan menggunakan daya utama.
+6974ad65	Jaringan
+005ef20f	Status
+7bf69370	Terkoneksi
+f33919a0	Jaringan (Unduh)
+5be330ff	Jaringan (Unggah)
+efd604d5	Suhu
+a8bb3e7b	Zona termal sistem
+e449a7dd	Windows melaporkan zona termal ACPI terpanas. Ini mengikuti prosesor dengan dekat tetapi bukan pembacaan inti langsung.
+4e7b9c5d	Tidak ada sensor suhu yang tersedia
+c54a16dc	Komputer ini tidak menyediakan pembacaan suhu untuk aplikasi biasa.
+f246563a	Daftar Proses
+c7c6dc23	Penggunaan Disk
+71b0d335	Disk lokal
+4f2e90ce	{a} dari {b} telah digunakan
+4240742e	Dapat dilepas
+120ba9e3	Tugas ditambahkan ke linimasa.
+7f39354a	Mulai Tugas Baru
+1812b769	Tambahkan tugas
+76ef3d8c	Tugas
+4d37a6d5	Jatuh Tempo
+5c1fb54d	Ingatkan saya pada waktu itu
+27419f56	Ruang kerja
+dcb2c5cf	Tidak ada pesan tersimpan
+f5f493c5	Pilih “Simpan pesan” di menu balasan untuk menemukannya di sini.
+395ad4f0	Hapus dari tersimpan
+c2c45cd3	Pilih perintah cepat
+b5eca605	Pulihkan pengaturan default
+f3d04a30	{n} dari {max} dipilih. Mereka muncul di dasbor dalam urutan ini.
+29742e5c	Tampilkan
+538b10e9	Buka
+a7b2cec3	Selesai
+75afe364	Semua
+662057e2	Tugas baru
+c0de4da0	Tandai {title} sebagai selesai
+7d78a70f	Jatuh tempo {d}
+2617e173	Hapus {name}
+d56209fe	Tidak ada tugas di sini
+e1ee016b	Ingatkan saya untuk...
+b6813586	Teks pengingat
+dfe4e404	Waktu
+bd972d69	Tidak ada pengingat
+ed11243b	NEXUS harus berjalan, atau di baki sistem, untuk menampilkannya.
+c646a2c9	Cari
+c8145bfc	Belum ada di sini.
+3e142d5e	Teks
+d80bd052	Prompt yang ingin Anda gunakan kembali
+e43732b2	Ketik di sini
+ba1c5c94	Gunakan
+99b59fb3	Pilih atau buat catatan
+50332a11	Pilih atau buat perintah
+e7c1c62c	{name} selesai.
+66de7a09	Deskripsi
+0b402beb	Langkah {n}
+7e12f48a	Detik
+e6379e41	Pindah ke atas
+2b87faa8	Pindah ke bawah
+4f981135	Hapus langkah
+7d64a582	Gunakan {{previous}} dalam teks untuk menyisipkan hasil langkah sebelumnya.
+3a3160ce	Tambahkan langkah
+d5897c1c	Alur kerja menjalankan langkah Anda secara berurutan. Tidak ada yang ditulis oleh model di dalamnya.
+4ac1594a	Alur kerja baru
+07f1a115	Langkah {a} dari {b}
+4193e800	{n} langkah
+3f7f8312	Jalankan terakhir {d}
+4b7f7705	Berhenti
+8d57e66a	Jalankan
+4688b082	Edit {name}
+881646ee	Belum ada alur kerja
+b83802af	Pengecekan Pagi
+133575fe	Memeriksa komputer dan memberi tahu Anda hasilnya
+8714c8dd	NEXUS telah memeriksa sistem Anda.
+b3281865	Tambahkan contoh
+2b40c01b	Tidak ada folder yang diizinkan
+7e60811f	Pilih folder mana yang dapat dibaca NEXUS. Folder ini hanya diindeks di komputer ini.
+45de88b6	Buka Pengaturan
+f1826f2c	Cari di dalam dokumen Anda
+a20c0841	Tidak ada dokumen yang cocok
+75424172	{n} dokumen telah diindeks.
+3dacce70	Memeriksa rilis GitHub...
+2424aa8c	Versi {v} siap diinstal
+31a2e5cc	Versi {v} tersedia.
+8ea472c3	Ini adalah versi terbaru.
+4f0e0677	Periksa sekarang
+f4fff886	Mulai ulang dan instal
+1a99173f	Unduh dan instal
+1d044433	Buka halaman rilis
+8eb6a06d	Salinan NEXUS ini tidak terinstal, jadi tidak dapat mengganti dirinya sendiri. Versi baru ada di halaman rilis.
+eb33e46a	Versi baru
+c796e422	Diunduh di latar belakang dan terinstal saat NEXUS ditutup. Data Anda tetap aman.
+7c7942be	Anda diberitahu, dan satu klik mengunduh dan menginstal.
+927603f6	Hanya tanda di bagian atas. Tidak ada yang diunduh.
+ac4097b9	Instal otomatis
+9052fefa	Tanyakan kepada saya dulu
+738985ac	Hanya beri tahu saya
+30b9ed9b	Periksa versi baru secara berkala
+345210c7	Sertakan rilis pratinjau
+754fdf1d	Setiap unduhan dibandingkan dengan checksum yang dipublikasikan GitHub sebelum diinstal.
+9c238977	PRATINJAU
+e8b2eeaf	Tanpa catatan.
+eb656aae	Data terpilih telah dihapus.
+9fc113e6	Hapus Data
+b283eca6	Ya, hapus secara permanen
+97a78547	Hapus terpilih
+3f80be21	Pilih apa yang akan dihapus dari komputer ini. Ini tidak dapat dibatalkan. Buat cadangan terlebih dahulu jika Anda ragu.
+2a845604	Tekan tombol lagi untuk mengonfirmasi.
+b89df01a	Bantuan
+12f8f721	Dokumentasi
+51325705	Laporkan masalah
+b71310f9	Mulai tur
+e96abc15	Menunjukkan letak semuanya.
+f8d22287	Semua pintasan
+f7b604e7	Apa yang baru
+265898b1	Versi terbaru dalam sekejap.
+47bf133c	Mendengarkan dan berbicara, online atau offline.
+0ae8097f	Mulai
+678a3e96	Ketik di bilah di bagian bawah layar mana pun. Shift+Enter membuat baris baru. Seret file ke mana saja untuk melampirkannya.
+753c893a	Ketik / untuk perintah dan prompt tersimpan Anda. Sebagian besar berfungsi tanpa model AI.
+27d1a714	Keyboard
+861f56b2	Buka NEXUS
+ca291cd4	Asisten cepat
+e2b2a50e	Cari semuanya
+304ff7fb	Tidak Ada
+ebfa87e7	Privasi
+26bccc3a	Model lokal menjawab di komputer ini dan tidak ada yang keluar. Penyedia online hanya digunakan setelah Anda menambahkannya dan memilih modelnya.
+98e7ee8f	Log Sistem
+d02b533f	Peristiwa
+61e2a3f8	Sumber
+afb3e591	Kategori
+4155597d	Tingkat
+199573cf	Percakapan
+2b6b68db	Cari judul dan pesan
+a280d269	{n} pesan
+1eb1155e	Opsi untuk {title}
+79ed1c6f	Tidak ada percakapan yang cocok
+204fdb6e	Bandingkan model
+d57a0a54	Bandingkan
+cfbbef5b	Perintah
+8c327ee8	Instal atau tambahkan setidaknya dua model untuk membandingkannya.
+205ccf0a	Model {n}
+16ff8b97	{n} token
+356b923a	Pemberitahuan pihak ketiga
+9d641a26	Percakapan
+9e75940c	Aktivitas
+84271173	Tanyakan NEXUS: “{q}”
+ce1a64ad	Cari atau jalankan perintah
+9cf82695	Hasil
+8a6979e4	Tersimpan
+2afe0c37	Folder “{name}”
+710ce32b	Hapus folder?
+ca52871e	Percakapan tetap ada. Apa yang Anda tulis untuk NEXUS tentang folder ini akan dihapus.
+3458f736	Hapus folder
+3c72b50c	Apa yang perlu diketahui NEXUS di sini
+615eb418	Contoh: Ini tentang tesis saya tentang erosi tanah. Jawab dalam bahasa Prancis, sebutkan sumber Anda, dan ikuti gaya APA.
+ef1f86c6	Ini berlaku untuk setiap pertanyaan di folder ini, jadi Anda tidak perlu menjelaskannya lagi. Menghapus folder akan menyimpan {n} percakapannya.
+483075a5	Pembaruan
+3dd221a5	Izinkan tindakan ini?
+6a7b5b60	Jangan izinkan
+fc1f469a	Izinkan semua langkah dalam percakapan ini
+30a775e2	Izinkan dalam percakapan ini
+1de36893	Izinkan sekali
+9dd51172	Model AI meminta NEXUS untuk melakukan ini. Izinkan hanya jika sesuai dengan keinginan Anda.
+b21654fe	Semua langkah berarti: NEXUS dapat membaca dan mengoperasikan program lain untuk percakapan ini tanpa bertanya setiap saat. Ia tetap bertanya sebelum mengirim, membeli, atau menghapus sesuatu. Gerakkan mouse untuk mengambil alih, tekan Esc dua kali untuk berhenti.
+3352afdc	Tertunda
+452925ec	Berjalan
+ec88aab2	Selesai
+5579c3d4	Gagal
+a62b09bc	Dibatalkan
+fdb25855	Informasi
+37c4fc8f	Peringatan
+f38d9cf1	Kesalahan
+99bf7f3c	tertunda
+f4748112	selesai
+3017562e	Selamat tidur
+e9461a30	Selamat pagi
+183e60ec	Selamat siang
+f1e04bf4	Selamat malam
+8c82e9f2	Kosongkan ruang
+f7fd1517	Pengaturan daya
+9ecf41c9	Tampilkan program
+d1571f8e	Kosongkan
+f75d96fe	Kosongkan Recycle Bin?
+93c5a1d2	Semua di dalamnya dihapus secara permanen.
+7bbd07a5	Recycle Bin kosong.
+9a634e55	Tidak ada yang perlu diperhatikan.
+f691d28a	hari
+dafcf969	Skor kesehatan {n} dari 100
+3101cf5e	Kesehatan komputer
+5162fccf	Periksa lagi
+a49cb0af	Komputer ini dalam kondisi baik.
+94ee035e	Beberapa hal akan membantu komputer ini.
+5182ba4b	Komputer ini memerlukan perhatian.
+bb725971	terasa seperti {n}
+4409f606	Data cuaca dari Open-Meteo.com
+9ec2cf82	Di {place} suhu {n} derajat, {sky}.
+fd0fbc18	Jatuh tempo hari ini
+5779b569	Tidak ada tugas yang jatuh tempo hari ini.
+e240f62b	Terlambat
+cf7c064d	Di kalender Anda
+4841b654	Pengingat
+2a5da106	Baca dengan suara keras
+63e56357	{a} tugas terbuka, {b} selesai kemarin.
+05df7b46	Cuaca mati dalam mode lokal saja.
+718560a5	Tambahkan kota Anda di pengaturan untuk melihat cuaca di sini.
+e3ad061f	Sesi fokus selesai. Waktunya istirahat.
+3bed1d2b	Sesi Fokus
+7ed2622a	Sesi fokus, {n} tersisa
+71057472	Akhiri sesi
+e4a965ba	Fokus pada satu hal.
+cc5e1935	Durasi
+0a374e03	{n} mnt
+36d9968e	Menit
+153f8a8d	Apa yang akan Anda kerjakan?
+00f80204	Notifikasi menunggu hingga akhir. Pengingat tetap masuk.
+2f2dd703	Wawasan Anda
+8fd4b30a	Belum ada yang ditampilkan
+d979e1be	Penggunaan NEXUS Anda muncul di sini setelah pesan pertama.
+0334df12	pesan dalam 12 minggu
+423d554e	hari berturut-turut
+c7cf1ac5	kata yang ditulis
+2f4acb90	tugas yang diselesaikan
+fc58e38e	Fokus
+a299e1c8	pesan tersimpan
+a9e42092	12 minggu terakhir
+286d8b9d	{n} pesan dalam 12 minggu terakhir
+70a27853	Waktu dalam sehari
+58bb93b7	Paling aktif sekitar pukul {h}:00
+01cd0fab	Model
+e65fb504	Aksi
+47bb036d	Dihitung di komputer ini saat Anda membuka tampilan ini. Tidak ada yang dikirim ke mana pun.
+46db8732	Ubah pintasan
+880c1535	Temukan pintasan
+2b1d9b64	Mouse
+62399752	Perbesar
+1c324cfc	Roda
+0d154e48	UMPAN AKTIVITAS LANGSUNG
+ccb0bed0	UMPAN AKTIVITAS
+45424caf	LANGSUNG
+881c63cf	Langsung
+35cb555f	AKSI CEPAT
+0d9de45c	Prosesor, memori, grafis, penyimpanan, dan versi Windows.
+908595bd	Panduan, tur, pintasan, dan jawaban atas pertanyaan umum.
+0c041e6c	Belum ada yang dicatat.
+45570065	Gelap
+fc321421	Tengah malam
+8ad2f8cf	Terang
+94a0f307	Seperti Windows
+e9dd1fed	Biru
+2429cabf	Hijau kebiruan
+a953c75c	Hijau
+f03bdf12	Ungu
+8bb8038d	Merah muda
+15903060	Kuning kecokelatan
+4eaf7c92	Tema
+ac7ce48d	Warna aksen
+7fa7d2d5	Warna sendiri
+7ef0ee25	Warna aksen sendiri
+47889d0f	Selamat datang di NEXUS
+780ede26	Asisten dan pusat kendali Anda untuk komputer ini. Mari kita atur dalam satu menit.
+9a73db9b	Bahasa
+a9692818	Bagaimana NEXUS harus berpikir?
+a4c06b27	NEXUS memerlukan model AI sebelum dapat menjawab. Pilih salah satu dari dua cara, dan NEXUS akan mengurus sisanya.
+20c07483	Selalu satu tombol jauhnya
+ca8617c0	Pintasan ini berfungsi di setiap aplikasi.
+f8b0b94a	Jendela kecil untuk satu pertanyaan, di atas apa pun yang sedang Anda lakukan.
+512900d7	Bicara dan dengarkan, tanpa mengetik. Berfungsi di dalam NEXUS.
+aec59911	Juga saat NEXUS ditutup
+a78ed94a	Asisten kecil tanpa jendela dimulai bersama Windows dan menunggu dua pintasan pertama. Ini menggunakan beberapa megabyte dan tidak pernah online.
+2d1d4ed0	Jadikan milik Anda
+7f7080de	Semuanya berubah sekaligus, jadi coba saja.
+2c041143	Ukuran teks
+069aeeb1	Font, penglihatan warna, kontras, dan lainnya ada di Pengaturan, Aksesibilitas.
+0f052b9d	Siap, {name}
+0bca3294	Siap
+fe925b4a	Tur singkat menunjukkan di mana segalanya berada. Anda dapat memulainya lagi kapan saja dari bantuan.
+0c42b5af	Atur AI sekarang
+48dc7a50	Mulai gunakan NEXUS
+c197c7e2	Lewati
+19616170	Akhiri tur
+8dd31791	Selesai
+83c2c3bb	Baru di NEXUS {v}
+ab43d664	Lanjutkan
+7ab7cde4	{n} bahasa
+1f17b169	Cari bahasa
+29814279	Belum diterjemahkan. Pilih salah satu, dan model AI Anda dapat menerjemahkannya.
+2d107cdd	Tidak ada bahasa yang cocok.
+6a95eda7	Angka menunjukkan berapa banyak yang diterjemahkan. Sisanya dalam bahasa Inggris sampai model AI Anda menyelesaikannya, lihat Pengaturan, Umum.
+13e38798	{n} teks telah diterjemahkan.
+192b48da	Terjemahkan dengan model AI Anda?
+67f5f7ea	{model} menerjemahkan antarmuka ke dalam {name}. Hanya teks tombol yang dikirim, bukan milik Anda. Membutuhkan beberapa menit dan hingga {n} permintaan.
+78e3e875	Terjemahkan
+f3cf0edd	Terjemahan ini dibuat dengan saksama oleh manusia.
+6418c1ef	Terjemahan ini dibuat oleh mesin dan mungkin mengandung kesalahan. {n}% telah diterjemahkan.
+4156cadd	Anda memiliki {n} teks.
+45534c10	Tingkatkan dengan model AI saya
+1b638e95	Koreksi teks
+2d1922de	{n} teks telah dibaca.
+5c395d08	Baca berkas
+ae0ab8fe	Tersimpan.
+f521bb80	Batalkan semua koreksi?
+f3e71992	Teks Anda sendiri untuk bahasa ini telah dihapus.
+0650c681	Batalkan
+963b3786	Batalkan semua
+2e94d725	Temukan teks yang pernah Anda lihat dan tulis lebih baik. Kata-kata Anda lebih utama daripada yang dibawa NEXUS. Kirim berkas ke proyek di GitHub jika semua orang harus memilikinya.
+60b1c400	Temukan teks
+f9316cf4	kode
+8dc21305	Tersalin
+d2477e6f	halaman {n}
+b0620e11	Berkas tersebut tidak dilampirkan ke percakapan ini.
+d3cbf8bb	Tampilkan halaman ini
+b35135fa	gambar
+26f38071	selesai
+bfbdbd26	belum selesai
+8e8d7511	NEXUS mencatat apa yang dikatakan
+2a407f56	Menulis catatan rapat…
+dd8654c5	Dari catatan rapat
+d82ed17b	{n} tugas telah ditambahkan.
+5c0043b8	Mulai mencatat
+5c6ea712	Buang catatan ini?
+1f533bc3	Apa yang telah ditulis akan dihapus.
+02e429c3	Buang
+a0d29314	Jalankan di latar belakang
+b9a8e44c	Hentikan dan rangkum
+7f92cffe	Tambahkan {n} tugas
+57687af3	Buka di catatan saya
+35c6ef1b	Catatan rapat
+d6c8e5c1	NEXUS mendengarkan mikrofon Anda dan suara komputer ini, misalnya panggilan di Teams, Zoom, atau browser. Ia mencatat siapa mengatakan apa, dan merangkum keputusan serta tugas di akhir.
+b834558b	Rekaman itu sendiri tidak pernah disimpan, hanya kata-katanya.
+e949fa59	Tidak ada yang bergabung dalam panggilan Anda, dan yang lain tidak melihat apa pun.
+5c241ff6	Beri tahu yang lain bahwa Anda mencatat dengan mesin. Di banyak negara Anda harus melakukannya.
+14271e58	Kata-kata dikenali di komputer ini.
+394f0f98	Kata-kata dikenali oleh mesin yang dipilih di Pengaturan, Suara.
+0583096b	Transkrip
+b5bdd13c	Anda
+69bad712	Lainnya
+6c2388bd	Kata-kata pertama muncul setelah sekitar setengah menit.
+d1d746ab	Gambar
+ef46255c	Alat
+c258fb47	Penalaran
+395c1d30	{n} konteks
+ddc97324	Ubah model
+f605b909	Menampilkan semua model dari penyedia Anda dan dari komputer ini.
+68704aed	PILIH MODEL
+13a00924	Temukan model
+ca8edaf5	di komputer ini
+8f73308a	online
+d9867a4a	ONLINE
+2db52a46	Belum ada penyedia yang siap.
+702992c4	Kelola model
+530aa88c	Ketika ada ruang
+ad4bbd04	Selalu
+b2ff2b29	Tidak Pernah
+77fde519	Anda juga dapat menyeretnya menggunakan garis pendek di atasnya, dan mengubah lebarnya di tepinya.
+1c5c36fb	Kosong
+a5f1c79c	Kartu di samping percakapan
+ecd3f19a	Kartu di samping aktivitas
+2b5e063b	Ambil kartu apa pun berdasarkan judulnya. Jika dijatuhkan di mana pun, ia akan tetap di sana dan Anda dapat mengubah ukurannya. Di tengah kartu lain, keduanya bertukar tempat, di tepinya ia bergerak masuk.
+b8774cd0	Kembalikan semuanya ke tempatnya
+193f4337	Pilih kartu
+984019e6	Layar
+eda043e5	Kartu lainnya menempati ruang kartu tersembunyi. Anda juga dapat menyembunyikan kartu dengan tiga titik di sudutnya.
+84fc954b	Tata letak
+09ea4ff9	Koneksi
+cc7373e9	Siapkan
+af34335c	Internet
+72e4a209	Komputer ini memiliki koneksi jaringan.
+70920613	Model lokal dan semua yang ada di komputer ini masih berfungsi.
+0b610402	Model AI
+93eb4cb3	Kata di kanan atas merangkum keduanya. Ia hanya mengatakan "Online" ketika internet dan model AI berfungsi dengan baik.
+6403136a	{name} menjawab {n}% dari permintaan minggu lalu.
+e094f737	Kontak terakhir: {when}.
+ca01ad2a	Menawarkan tindakannya melalui {host}.
+d34ead21	Memulai program di komputer ini:
+14416cba	Tambahkan {name}?
+13b8daf1	Plugin ini memulai program di komputer ini. Dimuat dari internet dan dapat melakukan semua yang bisa Anda lakukan.
+fc1467ee	Plugin Anda
+29ac3006	Plugin memberikan tindakan dan perintah lebih lanjut untuk NEXUS. Cukup minta apa yang Anda butuhkan: NEXUS memilih yang tepat sendiri.
+d6d19f40	Belum ada plugin
+0127af9e	Tambahkan beberapa dari daftar di bawah. Setiap satu dapat dihapus lagi.
+bf9e4949	Mode lokal saja aktif, jadi plugin yang menggunakan internet istirahat.
+5d2a8a05	Tambahkan lebih banyak
+a9dbb3b1	Cari di direktori
+07479d10	Ribuan plugin yang dibuat orang lain untuk program AI.
+7589a310	Berkas atau alamat
+51f754b4	Berkas plugin, alamat server, atau pengaturan program AI lainnya.
+4e2147ee	Buat sendiri
+a513bfd6	Hubungkan layanan web apa pun dengan formulir kecil.
+335bbe86	Siap digunakan
+cb3f23dc	Cari plugin
+3ff50c63	Jenis
+126913a7	Semua jenis
+65798ad2	membutuhkan kunci Anda
+239b6c0c	Tidak ada plugin yang cocok. Coba direktori di atas.
+68935b7c	Anda telah menambahkan semuanya.
+3013116a	Situs web
+9258e3b8	Kata-kata Anda untuk tindakan ini dikirim ke: {hosts}.
+cf53f195	Plugin berfungsi.
+293cb23b	MILIK ANDA
+290bc5a1	DITAMBAHKAN OLEH ANDA
+df1ae590	Masih membutuhkan: {what}
+846ecd26	Bertindak tanpa bertanya
+a128b402	Jika tidak, NEXUS akan bertanya sebelum plugin mengirim atau mengubah sesuatu, dan sebelum setiap tindakan plugin yang Anda tambahkan sendiri.
+05dc6981	Sambungkan lagi
+d788c7ac	Plugin tersimpan. Anda dapat memberikan file ini kepada orang lain, kunci Anda tidak ada di dalamnya.
+a197a3d8	Kurang
+820786aa	Pengaturan {name}
+57734021	Gunakan {name}
+2d66688e	Kunci dan pengaturannya juga dihapus.
+f7f62b49	Nanti
+2e6ade76	mungkin tetap kosong
+89cee5f4	Tersimpan, berakhir {k}
+f78d2c87	Kunci disimpan di Pengelola Kredensial Windows di komputer ini saja.
+b428d9b3	{name} telah ditambahkan.
+e2e43eb3	Plugin ini menjalankan program di komputer ini. Ia bisa melakukan semua yang bisa Anda lakukan, jadi tambahkan hanya jika Anda memercayai pembuatnya.
+82de6cd1	program di komputer ini
+6f9a1161	NEXUS memahami file pluginnya sendiri, server MCP, dan pengaturan Claude Desktop, VS Code, dan program AI lainnya.
+e714d59a	Tempelkan alamat atau teks dari sebuah berkas
+69960bb6	Lihat
+7ccb86d6	Pilih berkas
+44fc4b67	Direktori terbuka MCP, di mana siapa pun dapat memublikasikan. NEXUS belum memeriksa plugin ini, jadi ia selalu bertanya sebelum menggunakannya.
+0bc4ca1e	Contoh kalender, peta, basis data
+3fa341cf	Tidak ditemukan apa pun
+3e4f6780	Coba satu kata dalam bahasa Inggris.
+adc589d7	Coba
+ee1cc402	Contoh jam bus
+03b5cc4a	Apa fungsinya, dan kapan NEXUS harus menggunakannya?
+e1031034	Contoh: Bus berikutnya di halte. Gunakan untuk pertanyaan tentang bus.
+0bb6d984	Alamat layanan
+05b27778	Apa itu "{name}"?
+f7106c4d	Contoh untuk dicoba
+2c4dbfa9	Mengirim atau mengubah sesuatu
+c3eea61f	NEXUS akan bertanya kepada Anda sebelum setiap penggunaan.
+95708061	Apa yang dikirim
+20d85316	Nama kolom kunci, jika ada
+cd1ac90c	Kunci
+b3aa23a3	Halaman sebelumnya
+e83d9196	Halaman
+91f21316	Ketik nomor halaman
+6f88c1e3	Halaman berikutnya
+84504ede	Tanyakan apa saja tentang berkas ini. Jawabannya akan muncul di sini, dengan penanda yang mengarah ke halaman.
+ff73f6e6	Bagian yang Anda tandai
+8c120710	Apa yang ingin Anda ketahui tentangnya?
+62625b69	Tanyakan tentang berkas ini…
+c34dc255	Tersimpan di catatan Anda.
+fa553fd0	kurang dari satu menit
+6635cbeb	sekitar satu menit
+227cf047	sekitar {n} menit
+6ccb18be	Tanggal
+3e8b91ee	Jumlah
+b6686383	Alamat
+9202088e	Tautan
+37234bd1	Nomor telepon
+7decab7f	Halaman
+871f67c3	Daftar isi
+793b5d6d	Pratinjau {name}
+a509e61b	{n} halaman
+856c5927	Cari di berkas ini
+cb88a42b	Tempat sebelumnya
+2f356e6b	Tempat berikutnya
+254b864e	Berkas sebelumnya
+e3a48d8e	Berkas berikutnya
+0aadc361	Jendela lebih kecil
+d7e1fb19	Isi jendela
+950196fc	Alat
+b4a10f75	Sembunyikan tampilan umum
+ad76b35a	Tampilkan tampilan umum
+8570fe3a	Perkecil
+bb2c0f17	Ukuran normal
+a3583899	Perbesar
+1f337aa5	Seluruh halaman atau lebar penuh
+13f2879a	Putar
+5c43cbaa	Lanjutan di halaman {n}.
+97efdde1	Dari awal
+dfe703f9	Tanyakan tentang bagian
+c80d2053	Gambarkan bingkai di sekitar bagan, rumus, atau apa pun, dan tanyakan kepada NEXUS tentangnya.
+61cbd5dd	Dimulai dari halaman yang terbuka. Baris yang diucapkan ditandai.
+35ba2d88	Hanya kata-kata
+1f0f9d08	Menampilkan hanya teks file, seperti yang dibaca model AI.
+5d15ddfa	Buka di programnya sendiri
+22d11cb5	Tanyakan tentang file ini
+7cfd61b2	Tanya
+2b760ced	Sekilas pandang
+6a494fba	Ikhtisar
+ee203226	Slide {n}
+e0f82a3c	Tidak ditemukan.
+419eed08	Ketik apa yang Anda cari.
+3cb5f181	Gambarkan bingkai di sekitar apa yang ingin Anda ketahui lebih lanjut.
+0274af2a	Kata-kata
+a7c3f998	Waktu baca
+a77b7d32	Tidak ada kata dalam berkas ini. Anda tetap bisa bertanya tentang isinya.
+61c56a94	Berkas sudah tidak berada di tempat semula. NEXUS menunjukkan apa yang dibacanya dari berkas tersebut.
+094d0c01	Tampilkan lokasinya
+da85fa8c	Sering disebutkan
+4dd870fb	Teks terpilih
+56ae3bfc	Tanyakan…
+743dd6ef	Ke catatan saya
+de3bfdb0	Gambar tersebut tidak dapat ditampilkan.
+1fdaa851	Halaman ini tidak dapat digambar.
+f97ba4f6	Halaman {n}
+12172b60	Gambar dalam dokumen
+0ff01b6a	Catatan
+021ceae1	Lembar
+ce11bcc5	{n} baris pertama dari {m} baris
+3cba657c	{n} baris
+3fd8d248	Total
+48078dc8	Rata-rata
+5d7dbfdb	Terendah
+9487b22f	Tertinggi
+5a76e068	{n} nilai berbeda
+0806d7b1	Klik kolom untuk mengurutkan dan melihat jumlahnya.
+eba70066	{n} dari {m} file pertama. Cari untuk melihat yang lain.
+3677e7d2	{n} file. Pilih salah satu untuk dilihat.
+d7b18b4b	Windows hanya memutar jenis ini di program lain. Kata-kata di bawah diambil dari sana.
+0a6b8020	Kecepatan
+3866cfe2	Sekitar {m} menit tersisa
+f3da949d	{name} terhubung dan merespons.
+a6f54640	Tidak ada kunci di antara yang disalin. Salin dulu di halaman.
+32bbbab4	Gratis, melalui internet
+65a22c65	Google Gemini. Membutuhkan sekitar satu menit.
+fb79614a	Mode lokal saja aktif, jadi model online tidak digunakan.
+018cf2f8	Matikan mode lokal saja
+770d4f3e	Buka halaman Google dan masuk.
+7116ab11	Buka halaman
+4e1ed06a	Tekan "Buat kunci API" di sana, lalu salin kuncinya.
+35bf79f1	Kembali dan tekan Tempel.
+b34a0288	Tempel
+a9af06da	Atau ketik kuncinya di sini
+e9efc6ec	Kunci API
+db89a899	Hubungkan
+0720e154	Kunci OpenAI, Claude, Groq, OpenRouter, dan lainnya juga berfungsi di sini. Apa yang Anda tulis akan dikirim ke layanan, dan dengan kunci gratis Google dapat menggunakannya untuk meningkatkan produknya.
+ab3de9f4	Pribadi, di komputer ini
+58d30561	Berfungsi tanpa internet. NEXUS menginstal semuanya sendiri.
+8a9b2ab6	Anda dapat terus menggunakan NEXUS. Jika ditutup, unduhan akan dilanjutkan saat mulai berikutnya.
+8285e8fa	Model
+74fda2ac	Direkomendasikan
+6f6e8bf2	Komputer ini memiliki memori atau ruang kosong yang terlalu sedikit untuk model ini.
+e055844b	Instal untuk saya ({s})
+cf96dbf3	Model gratis dari Alibaba (lisensi Apache 2.0) dan mesin llama.cpp, keduanya diverifikasi oleh checksum. Tidak ada yang Anda tulis yang meninggalkan komputer ini.
+ef67bdec	Tidak terhubung. Model di komputer ini masih berfungsi.
+83a3b800	Pengenalan suara
+f1e5ae0f	Sudah terinstal dan siap.
+2c9fac75	Diperlukan untuk berbicara daripada mengetik. Model online membawa miliknya sendiri.
+013d6ddd	Unduh ({s})
+c7f41969	Mikrofon
+0abaed3f	Ditemukan
+c131dc4a	Tidak ditemukan mikrofon. Mengetik juga berfungsi.
+d75aad01	Ruang kosong
+e2e5e671	Hanya {s} yang tersedia di disk.
+f8a66fd7	NEXUS siap
+bb8c6c4a	{model} jawaban, {where}.
+e7e63923	melalui {name}
+fc9fd0f9	Kirim pertanyaan saya
+6df29b97	Sudah diperiksa juga
+9632c2ee	Mari siapkan NEXUS
+0837a3d6	Pengaturan
+1a1d17e8	Jangan tampilkan saat memulai
+0c06d73e	Semua model
+ea76624f	NEXUS menemukan {m} dan menggunakannya.
+d846cabe	Menginstal model AI: {p}
+6a4b49dc	NEXUS belum bisa menjawab, karena belum memiliki model AI.
+98bfff6f	Mempersiapkan
+98ea969b	Memverifikasi integritas
+f8f61215	Mengajukan pertanyaan uji
+c9b37cc8	Menginstal
+dcee83c0	Minimalkan
+0ff87f71	Pulihkan
+74642b7a	Maksimalkan
+6e230e94	Perbarui
+a7c14202	Menemukan percakapan, tugas, catatan, acara, dokumen, dan setiap perintah NEXUS.
+19e3186d	Cari...
+2b54531c	Cari percakapan, tugas, catatan, aktivitas, dan perintah
+d84134ed	Notifikasi, {n} perlu perhatian
+381d190f	Notifikasi
+6838e4de	Membuka aktivitas. Angka menghitung peringatan dan kesalahan yang belum Anda lihat.
+4b058728	Pengaturan
+b01ecacf	Model, suara, tampilan, aksesibilitas, privasi, pintasan, dan pembaruan.
+d5430519	Profil: {name}
+cd17328e	Profil
+e53ee0f4	Nama dan gambar Anda, seperti yang ditampilkan dalam percakapan.
+5b0d158c	Semuanya dalam satu pandangan. Anda memilih kartu mana yang ada di sini.
+413fe054	Percakapan Anda dengan NEXUS, diketik atau diucapkan.
+b082350f	Bagaimana kondisi komputer ini, secara langsung dan dari waktu ke waktu.
+c68d509e	Semua yang dilakukan NEXUS, beserta waktu dan detailnya.
+d08919c3	Navigasi
+f7e7b262	Seret untuk memindahkan bilah sisi
+51707928	Utama
+558413c8	Semua percakapan
+0e48355b	Cari, ganti nama, sematkan, urutkan ke folder, ekspor, atau hapus.
+eaa2bc0f	PERCAKAPAN
+9b41685b	Nama dan instruksi untuk “{name}”
+2f38cfdb	Apa yang harus diketahui NEXUS dalam semua percakapan di folder ini.
+0ec36021	Percakapan baru di “{name}”
+c88fc7cf	Percakapan Anda akan muncul di sini.
+3972b995	Tentang NEXUS
+a1d697ed	Versi, lisensi, privasi, dan pembaruan.
+b3cc430f	Status model AI
+660ec0f4	siap
+ef402832	Bilah sisi lebar
+27058882	Bilah sisi sempit
+4220c9fe	Mengecilkan daftar layar dan percakapan di kiri menjadi ikon, atau membukanya kembali.
+49815179	Memulai
+a3f8077f	Memuat ruang kerja Anda
+6ef27cbf	Menghubungkan ke AI Anda
+eb9ed0ff	Selamat datang kembali, {name}
+11827bdc	NEXUS sedang dimulai
+cf936b69	Sebentar…
+468242dd	Berpikir
+3c88b4f7	Sedang berbicara
+740baeaf	Mencatat apa yang Anda katakan…
+a8883ef0	Interupsi
+24c5991f	Kirim sekarang
+856a85a2	Saya dengar. Jeda singkat akan mengirimkannya.
+8765c458	Bicara sekarang. Jeda singkat akan mengirimkannya.
+d7611801	Sebentar.
+dab7d119	Tekan lingkaran untuk menginterupsi.
+4a5190f5	Akhiri percakapan
+72ea4baf	Kata-kata Anda ada di papan klip.
+650e72a3	Dikte
+cf348563	Yang tertulis sejauh ini
+9f29d8d6	Bicara. Setiap jeda menulis kalimat di tempat kursor Anda.
+b85da36b	Mengetik…
+aa5b1da8	Tanpa "um", dengan tanda baca
+4eafbcaf	Teksnya ada di papan klip.
+1f2a18ec	Tidak ada yang ditandai. Katakan apa yang harus ditulis NEXUS, dan itu akan muncul di kursor Anda.
+e43cd098	Sedang mengerjakannya…
+e4d54f63	Ganti
+0f317948	Sisipkan
+58fb56ef	Lagi
+be773fd6	Atau katakan apa yang harus diubah…
+4c9ee9ba	Contoh: email sopan untuk meminta izin tidak masuk
+c42bdd60	Apa yang harus dilakukan NEXUS
+41d0c56b	Lanjut
+8e2f9a9d	Tampilkan jendela
+c8e05453	Seret ke mana saja. Klik untuk membukanya lagi.
+a9e8c7c5	Seret untuk memindahkan
+50fab492	Bantuan penulisan
+4b7aa7f2	Kecilkan menjadi tombol
+26df2e16	NEXUS tetap di layar sebagai tombol bulat kecil dan mulai mendengarkan dan berbicara.
+5e521e0a	Izinkan semua langkah
+22cc43ca	Tekan lingkaran dan bicara, atau ketik di bawah.
+5858a554	Atau ketik di sini…
+975d46f3	Kembalikan ke barisnya
+1dab72ed	Pindah ke kiri
+7537c526	Pindah ke kanan
+924a317a	Letakkan secara bebas
+d5aae6cc	Kolom ke sisi lain
+76ba4729	Buka kembali
+85eeaaff	Lipat ke judulnya
+64cb88d2	Lebih besar
+3dfa3cdb	Lebih kecil
+7c6c4fef	Sembunyikan kartu ini
+cfc8f3c3	Pilih kartu…
+f9a6312b	Opsi untuk kartu “{name}”
+bd5eedc9	“{name}” disembunyikan.
+71fd4acf	Urungkan
+c63563cd	Percakapan pribadi. Akan dihapus saat NEXUS ditutup.
+5ed1ad94	Anda sekarang berada di cabang.
+0c5667c2	Ganti nama percakapan
+b0b13f81	Lepas pin
+d4479a34	Sematkan
+0fd3d5fb	Pindahkan ke folder
+7a8f26cf	Nama folder (kosong untuk tidak ada)
+7f2c2a34	Pindahkan
+69a45d3e	Ekspor sebagai Markdown
+d333dd9e	Hapus percakapan?
+c4b2d066	“{title}” dan {n} pesannya akan dihapus secara permanen.
+ac259973	Buka percakapan terlebih dahulu.
+0f379f4a	Belum ada balasan.
+bbbba2e1	Ukuran ikon
+6e2f0950	Kecepatan bicara
+145497e5	Dihapus dari pesan tersimpan Anda.
+de060bd8	Tersimpan. Temukan di ruang kerja di bawah Tersimpan.
+a341722a	Balasan terakhir tidak berisi daftar.
+b92313e6	Ringkas itu dalam beberapa kalimat.
+9b56b3c2	Jelaskan itu dengan kata-kata sederhana, dengan contoh.
+d8cff534	Beri tahu saya lebih lanjut tentang poin terpenting.
+d81fd118	Apa yang akan Anda lakukan selanjutnya?
+0694716a	Balasan dibacakan.
+39130352	Balasan tidak lagi dibacakan.
+94364923	Pemeriksaan selesai. Hasilnya ada di aktivitas.
+02637fb2	Asisten dan aktivitas memiliki kolom kanan.
+a11fb11c	Pembacaan langsung komputer ini
+7f97e88c	Tambahkan tugas
+f0424499	Simpan catatan
+0d7ebdd2	Ingatkan saya, misalnya 10m Peregangan
+42795d36	Simpan fakta untuk percakapan mendatang
+a22de0a4	Apa yang penting hari ini
+8140bab8	Mulai sesi fokus
+7371ed97	Bicara dengan {name} tanpa mengetik
+a471add7	Lampirkan gambar layar
+5bac5ef4	Sisipkan teks yang disalin
+b13222ac	Percakapan yang tidak tersimpan
+66ea4a42	Semua perintah
+fde2f81f	Tidak ada teks di clipboard.
+1c858754	Jelaskan kode
+5549070e	Jelaskan kode ini langkah demi langkah.
+ab3be7dd	Buat lebih singkat
+a9f3eb02	Ubah menjadi tugas
+1e33456a	Jelaskan secara sederhana
+94a3b500	Lebih mendalam
+1dcca98d	Apa selanjutnya?
+951d0cd3	Tambahkan {n} tugas?
+ff763dee	Tambahkan tugas
+93ae68c7	Kemarin
+4d56d846	Besok
+8ef401b7	Semuanya kembali ke tempatnya.
+acec7179	Ukuran telah diubah.
+90c84d42	Ukuran normal kembali.
+8f62103e	Model telah menjawab permintaan terakhir.
+33558c7e	SIAGA
+d4ca83ad	Model akan mulai dengan pesan Anda berikutnya.
+cdda2cd4	SIAP
+f73d8dd4	{name} telah siap. Akan dihubungi dengan pesan Anda berikutnya.
+06b6a1c0	SIBUK
+e131889d	{name} tidak dapat merespons beberapa saat yang lalu. Ini masalah di pihaknya dan biasanya akan teratasi dalam beberapa menit. NEXUS akan memeriksa lagi sendiri.
+e0819448	OFFLINE
+0f49d818	Program yang menjalankan model lokal tidak merespons.
+1416f5d5	Tidak ada koneksi internet, dan model ini diakses melalui internet.
+7e4f83d3	TERBLOKIR
+a6f68efb	TIDAK ADA MODEL
+2c2801fb	Belum ada model AI yang dipilih.
+6b9dd82c	{a} tidak dapat merespons saat ini, jadi {b} membantu. NEXUS akan kembali ke pilihan Anda sendiri.
+bc3b88aa	Online
+c47c37c8	Offline
+ed8f55d4	Tidak ada koneksi internet. Model lokal Anda masih berfungsi.
+705f79e1	Tidak ada koneksi internet. Model online tidak dapat merespons sampai kembali.
+fc161038	AI sedang sibuk
+758b31c0	AI tidak online
+f46384d3	Koneksi internet berfungsi, tetapi model lokal tidak merespons.
+cfbe93bb	AI diblokir
+d0da6f6d	Koneksi internet berfungsi. Belum ada model AI yang dipilih.
+f9dfb89d	Koneksi internet berfungsi dan model AI siap.
+7fadd481	Akses mikrofon diblokir. Izinkan di Pengaturan Windows, Privasi dan keamanan, Mikrofon.
+7bcd5d33	Tidak ditemukan mikrofon.
+8eb7dab4	Pengenalan suara memerlukan penyedia online dengan kunci, atau unduhan offline sekali pakai. Buka Pengaturan, Suara.
+135e1bcd	Tidak ada yang berbicara, jadi mikrofon ditutup kembali.
+82949488	Kode ditampilkan di layar.
+adca3024	Tersedia suara untuk {language}. Anda dapat mengunduhnya di Pengaturan, Suara.
+af2686d1	Saat ini tidak ada suara online yang dapat dijangkau. Suara Windows akan berbicara sampai ada yang kembali.
+72a2347a	Suara {a} telah mencapai batas kunci Anda untuk hari ini. Suara {b} berbicara sebagai gantinya.
+aa4654a4	Audio tidak dapat diputar.
+381f6ed9	Windows tidak memiliki suara ucapan yang terinstal.
+b03407a9	Tidak ada suara di komputer ini yang berbicara {language}. Dengan koneksi internet, NEXUS membacakannya.
+599b0445	Terjadi kesalahan pada antarmuka
+1a43a2ac	Muat Ulang
+ca2e3400	Pemeriksaan sistem selesai dengan sukses.
+3862087d	Aliran peristiwa
+5454ca6a	Tidak ada peristiwa yang cocok
+a29bda24	Pemeriksaan sistem, pesan, tugas, dan peringatan muncul di sini saat terjadi.
+ee76844f	LOG SISTEM
+99244977	Aktivitas telah diekspor.
+2f9f1aec	AKTIVITAS
+b31b1024	ALIRAN PERISTIWA OPERASIONAL NEXUS
+2c8a2b36	Cari dan filter
+1ec75bec	Temukan peristiwa berdasarkan kata, kategori, atau tanggal.
+e86349d3	Ekspor
+ff3c008d	Ekspor sebagai CSV
+17cb7691	Ekspor sebagai JSON
+c788c586	Sembunyikan kolom kanan
+cd3bcc0d	Tampilkan kolom kanan
+eb446100	Peristiwa baru akan muncul di sini saat terjadi.
+cfa32b9b	Hapus Aktivitas
+1697861c	Menghapus daftar peristiwa, setelah meminta konfirmasi. Percakapan dan tugas tetap ada.
+fab7f0f3	Hapus semua aktivitas?
+925d1087	Semua peristiwa yang tercatat akan dihapus secara permanen. Percakapan dan tugas tidak terpengaruh.
+ff36a250	Semua kategori
+24f5d5d0	Rentang tanggal
+77399ff3	Tanggal apa pun
+ba4b8279	7 hari
+49d99847	Kunci Anda tidak diterima
+a5d24a33	Kunci Anda tidak memiliki kuota tersisa
+e09d3847	Sudah tidak ditawarkan lagi
+5ba69a11	Terlalu lama
+fcde5a01	Batas kunci Anda telah tercapai untuk saat ini
+4ecd182b	Terlalu banyak beban
+e6b5db93	Tidak dapat dijangkau
+9a5e00f5	Percakapan terlalu panjang untuknya
+66ec757d	Mode lokal saja aktif
+b17cf7d8	Programnya belum terinstal
+3c564bba	Tidak menerima permintaan
+df54f508	Sedang bekerja
+539ee895	Menunggu persetujuan Anda
+56d6cf67	Ditolak
+72101bbb	{a} tidak menjawab: {why}. Anda dapat mematikan ini di Pengaturan, Penyedia AI.
+bc142250	{b} menjawab untuk {a}
+fea49af5	Berhenti membaca
+ba7aee6f	Simpan pesan
+d5d8a4cf	Hasilkan ulang
+066ab176	Hasilkan ulang balasan ini?
+be2f7302	Balasan dan semua pesan selanjutnya akan diganti. Gunakan cabang untuk menyimpannya.
+869d262f	Cabang dari sini
+af92a0a4	Simpan sebagai catatan
+e0ac523c	{name} pada {time}
+b1f9eff7	Tindakan pesan
+1795b591	Sedang berpikir...
+8e2e13e7	Penalaran
+3ad2e540	NEXUS sedang berpikir
+75405be0	Mempersiapkan suara...
+ac39ad97	BERBICARA
+0d34ae95	MENGHASILKAN
+76984918	TIDAK ADA JAWABAN
+d7e8fab4	GAGAL
+fa51f92e	DIHENTIKAN
+3306b1a2	TELAH DIHASILKAN
+04c83daf	Tampilkan semua
+d7dd5338	Menghentikan suara dan menampilkan seluruh balasan sekaligus.
+6452aebd	Tampilkan Lebih Banyak
+d6e9bfad	Tampilkan Lebih Sedikit
+276ba7f7	Cara melanjutkan
+e13c8d17	Edit dan kirim ulang
+bfeb2eea	Edit pesan
+1cdfe80c	Pesan selanjutnya akan diganti.
+121c8c1e	Kirim ulang
+e9a3961a	Halo {name}! Saya {bot}, asisten AI Anda. Saya siap membantu Anda dengan pertanyaan, analisis, perencanaan, pengkodean, dan lainnya.
+c3472c71	Halo! Saya {bot}, asisten AI Anda. Saya siap membantu Anda dengan pertanyaan, analisis, perencanaan, pengkodean, dan lainnya.
+45cb6570	Percakapan ini dimulai di folder “{name}”.
+cd22d4fc	Atur model AI untuk memulai. Perintah seperti /help sudah berfungsi.
+81b4a712	Siapkan model
+df23dd6f	Apa yang ingin Anda kerjakan hari ini?
+cbe7b7ea	Cari dalam percakapan ini
+ed054c87	Tidak ada kecocokan
+ca660309	Kecocokan sebelumnya
+2e113a49	Kecocokan berikutnya
+1d3e3ff7	Muat pesan sebelumnya
+fdbcfc86	Gulir ke pesan terbaru
+f2394270	TIDAK ADA MODEL YANG DIPILIH
+3922c5c0	ANTARMUKA KECERDASAN LOKAL
+79c6bf2a	ANTARMUKA KECERDASAN CLOUD
+edd1876c	STATUS INTI AI
+48bea6ce	BELUM DIKONFIGURASI
+53a49a10	ANTARMUKA LLM LOKAL
+80771cfa	MODEL
+439d86d4	Model yang menjawab pesan Anda. Ubah dengan tombol di samping status.
+43c06abc	Siapkan
+90bd9f58	PANJANG KONTEKS
+d6c4ad71	Berapa banyak teks yang dapat ditampung model sekaligus. Satu token kira-kira tiga perempat kata. Pesan lama akan dihilangkan ketika percakapan melebihi batasnya.
+d945d814	Belum dipublikasikan
+fb4932f7	RESPONS
+8f79e623	Balasan yang Anda terima di semua percakapan.
+9f2cd159	WAKTU AKTIF
+d23e5a32	Seberapa sering penyedia ini merespons dalam tujuh hari terakhir. Masalah internet Anda juga dihitung.
+d810d104	Belum diukur
+bd304b41	STATISTIK PERCAKAPAN
+c7555221	Total Percakapan
+ef6d2a10	Percakapan yang tersimpan di komputer ini.
+c69dc346	Pesan yang Dipertukarkan
+9cb953d0	Pesan Anda dan balasannya secara keseluruhan.
+429eaf67	Rata-rata Waktu Respons
+1cf2e12e	Waktu dari pengiriman hingga balasan lengkap. Model lokal pada komputer lambat akan meningkatkannya. Menunggu izin Anda tidak dihitung.
+e89ce9d2	Tingkat Keberhasilan
+91462981	Proporsi permintaan yang berakhir dengan balasan.
+5848d53a	ASISTEN AI {name}
+6b18eb55	PRIBADI, TERHAPUS SAAT DITUTUP
+9aff19c9	Percakapan pribadi baru
+cca14405	Percakapan yang tidak disimpan. Akan dihapus saat NEXUS ditutup.
+76ec545e	Sidebar sempit atau lebar
+e686d5b2	NEXUS sedang offline dan memantau sistem Anda. Model lokal masih berfungsi.
+7295751c	NEXUS sedang memantau sistem Anda. Siapkan model AI untuk mulai berbicara.
+fc7c69ca	NEXUS sedang memantau sistem Anda. Penyedia AI kelebihan beban sesaat dan akan diperiksa lagi secara otomatis.
+13c9974f	NEXUS online dan memantau sistem Anda. Siap membantu, menjawab, dan menyelesaikan tugas.
+8ea4428e	NEXUS sedang memantau sistem Anda. Model AI akan mulai saat Anda bertanya sesuatu.
+3e53ba9a	PUSAT PERINTAH AI ANDA
+b8b71563	SISTEM OFFLINE
+843884ef	SISTEM ONLINE
+22cf4ca0	LINI MASA
+bb627aef	Rentang garis waktu
+ed653c72	Tidak ada yang direncanakan.
+dc102cf9	Mulai tugas
+496159f1	Aktivitas disk
+813ebaea	PEMANTAU SISTEM
+924010f2	Buka Sistem
+0431087a	Riwayat sumber daya. CPU saat ini {cpu}, memori {mem}, disk {disk}, jaringan {net}.
+9b6c02ea	PERINTAH CEPAT
+02a0823e	PERCAKAPAN TERBARU
+fc94ca24	Belum ada percakapan
+cb8a64fd	Tanyakan apa saja pada NEXUS di bawah untuk memulai.
+740f2048	Penggunaan
+c33e4eae	MEMORI
+cf150a46	PENYIMPANAN
+eef6e76e	BATERAI
+54ddeb72	Tersambung
+dd1d5397	Tidak ada baterai
+292f32e3	Semua kartu tersembunyi
+b6f603d9	Kota untuk cuaca
+7eef5196	Untuk ringkasan harian. Nama dikirim ke Open-Meteo saat cuaca ditampilkan.
+2e4705a5	Contoh Lisbon
+508a5841	Bahasa dan tempat
+00c560ff	Lebih dari 200 bahasa, dari Afar hingga Zulu.
+bb8d1b9f	Format waktu
+a9cbac3a	Asisten Anda
+2db11ae8	Nama asisten
+6277ad5a	Ditampilkan dalam percakapan. Kata kunci bangun yang diucapkan tetap “Nexus”.
+7fc37623	Gaya jawaban
+c0cc603d	Seimbang
+63dd1ab9	Singkat dan langsung
+1d9e429e	Ramah
+f838ade2	Profesional
+931c451c	Guru sabar
+a9952b88	Kreatif
+0a8987c5	Sarankan cara untuk melanjutkan
+2b11376b	Tombol kecil di bawah balasan terbaru.
+ab8e924a	Mulai
+bd01d08f	Layar pertama
+11f6d87b	Dasbor
+da502cc7	Asisten
+8f3184bc	Sistem
+4f5b380d	Animasi pembukaan
+bf2098b8	Mulai dengan Windows
+42ab5b28	Mulai tersembunyi di baki sistem
+edc84236	Berlaku saat NEXUS dimulai bersama Windows.
+031cea9e	Tetap berjalan saat jendela ditutup
+6638e314	NEXUS tetap berada di baki sistem, sehingga pengingat tetap berfungsi.
+f6d019f2	Notifikasi Windows
+ada3127a	Beri tahu saya saat balasan selesai di latar belakang
+4ef0ddc5	Suara
+07ca54f5	Nada tenang untuk pesan, mendengarkan, dan pengatur waktu.
+478503eb	Panduan
+e330a337	Terkoneksi. {n} model tersedia.
+7d1bdd28	LOKAL
+7ce203fe	BAWAAN
+99de775b	Pengaturan koneksi dan kunci API tersimpan dihapus. Percakapan tetap ada.
+6c7ad6ab	Diblokir oleh mode lokal saja.
+27e7d69c	Titik akhir
+17e29b94	tersimpan di Pengelola Kredensial Windows, berakhiran {k}
+967a8349	Masukkan kunci baru untuk menggantikannya
+9dfa5840	Tempel kunci Anda
+e0f3b6b7	Uji koneksi
+8be4effe	Hapus kunci
+0f070a17	Model default
+a37c3866	Pilih...
+76898de6	Penyedia ini tidak memublikasikan kemampuan. Kemampuan diperkirakan dari nama model.
+274f2b7d	Penyedia
+c599a550	Penyedia daring menerima pesan, berkas, dan hasil alat dari percakapan yang menggunakannya. Penyedia lokal menyimpan semuanya di komputer ini.
+dff28088	Ketika model tidak dapat menjawab
+34115895	Beralih ke model lain secara otomatis
+69218e59	Model daring diikuti oleh hingga lima model daring lain dari penyedia Anda, tidak ada yang lebih mahal, dan kemudian oleh model di komputer ini. Model lokal hanya diikuti oleh model lokal lainnya, sehingga percakapan pribadi tidak pernah menjadi daring. Setiap balasan menunjukkan model mana yang menuliskannya.
+5afedad7	Generasi
+46808f2f	Upaya penalaran
+75fba398	Untuk model yang bernalar. Semakin tinggi semakin lambat dan lebih menyeluruh.
+eca203d3	Bawaan model
+b1dd9521	Rendah
+09be5f96	Sedang
+be0a061d	Tinggi
+47e978a9	Semakin rendah semakin dapat diprediksi. Diabaikan oleh model yang tidak menerimanya, termasuk model Claude saat ini.
+68afc509	Balasan terpanjang
+8b88de0b	Kepribadian dan instruksi
+95a14352	Ditambahkan ke setiap percakapan.
+b2f589a8	Contoh: Jawab secara singkat. Jelaskan kode langkah demi langkah.
+b6e0937b	Mesin ringan NEXUS
+de4b2e45	Satu kali tekan sudah menginstal semua yang dibutuhkan model pribadi. Jauh lebih kecil dari program AI lokal lainnya.
+543a0e8c	DIREKOMENDASIKAN
+315033ef	AKTIF
+1caf5a04	Anda dapat menginstalnya lagi kapan saja.
+6b93c9d0	Instal ({s})
+b3041acc	Instal {m}?
+0d692689	Ini mengunduh sekitar {s} dari pustaka Ollama resmi.
+37d5b10f	Ini mengunduh model dari pustaka Ollama resmi.
+9b2951ac	NEXUS kemudian mengujinya dengan pertanyaan dan menjadikannya model aktif Anda. Dengan menginstalnya, Anda menerima lisensinya.
+81789fcb	Ollama, program yang menjalankannya, belum ada. NEXUS menginstalnya terlebih dahulu (sekitar 2 GB lebih).
+b50cbd40	Pasang
+d300f7e8	{m} sekarang adalah model aktif.
+ff796ccb	RINGAN
+469a199d	SEIMBANG
+ca33a2ac	KUALITAS TINGGI
+10605a1a	Cocok sekali
+31953d77	Cocok
+72b219ab	Akan lambat
+4e6387ed	Memori tidak cukup
+fa0d176a	Komputer ini
+84e9f1ae	memori
+8b702f7d	{n} sisa di disk
+ab211074	Program lain untuk AI lokal
+0ca9419a	Berjalan, {n} model
+8102634d	Terinstal, tidak berjalan
+538c8aac	Belum terinstal
+ee3fbfc3	Instal Ollama?
+18e5cb12	NEXUS mengunduh installer resmi dari rilis GitHub Ollama (sekitar 2 GB), memeriksa checksum dan tanda tangannya, lalu menginstalnya untuk akun pengguna Anda.
+8cbb7b03	Mulai server lokalnya di LM Studio.
+1f01df71	Cari lagi
+a42aa979	Model terinstal
+53cda880	DIMUAT
+3039287f	Perbarui {m}
+e4b332b9	Ini membebaskan {s}. Aplikasi lain yang menggunakan Ollama juga akan kehilangan model tersebut.
+2c21b76b	Belum ada model lokal
+51e79839	Pilih salah satu di bawah. Tetap berfungsi tanpa koneksi internet.
+d63d793b	Model menggunakan {s} di disk.
+3cd449ee	Direkomendasikan untuk komputer ini
+6964bb19	Unduh
+1206391b	Memori yang dibutuhkan
+5e828386	Kecepatan yang diharapkan
+5aea8c26	sekitar {n} token/d
+540c172d	Kemampuan
+bde64e3e	Teks
+58c031d4	Lisensi
+68a76241	Terinstal
+7f26d281	Kecepatan adalah perkiraan dari bandwidth memori tipikal, bukan pengukuran.
+8bdedc96	Tampilkan rekomendasi saja
+8e4ffdf2	Tampilkan semua saran
+5e5fd281	Model lain, misalnya qwen3.5:9b
+e7f0c23f	Nama model lain
+8ad6f041	File model
+a4868d0a	File GGUF di folder ini dapat ditambahkan ke Ollama. Folder LM Studio disertakan secara otomatis.
+25cbc9cf	{m} telah ditambahkan.
+de73bb88	Tambahkan folder
+756aa7cb	Waktu berjalan
+b4b0971e	Mulai Ollama secara otomatis
+9e9a559e	Hanya ketika model lokal aktif. NEXUS akan menghentikannya lagi saat ditutup, kecuali sudah berjalan.
+3baff198	Panjang konteks
+34fd903d	Seberapa banyak percakapan yang dapat dilihat model lokal. Lebih banyak membutuhkan lebih banyak memori.
+efbf31af	Simpan model dalam memori
+af943fd0	Bongkar sekaligus
+acec3801	5 menit
+80e4b47f	30 menit
+dbed26fe	2 jam
+c303739d	Sampai ditutup
+6a49a9ec	Akselerasi grafis
+dd3fdb18	Otomatis cocok untuk sebagian besar komputer.
+616a6784	Otomatis
+0dfb88f7	Prosesor saja
+0fde0947	Semua di kartu grafis
+1a29ff2a	Warna
+a6478e7c	Ukuran
+6be1467a	Juga dengan Ctrl dan roda mouse, Ctrl+Plus dan Ctrl+Minus. Ctrl+0 kembali ke 100%.
+5a602a59	Hanya huruf. Tata letak memberi ruang untuknya.
+8f067d51	Hanya simbol, di mana-mana di NEXUS.
+cb2d14ec	Lebar pesan
+b89ead86	Ramping
+77501a0a	Lebar
+f0582e90	Lebar penuh
+e3b6de70	Cahaya dan gerakan
+fd560de5	Intensitas cahaya
+47318a8a	Animasi
+a8f2bb22	Globe
+45622416	Globe diam hampir tidak menggunakan energi.
+361987ac	Kualitas tinggi
+6dbf9171	Diam
+0dc6b4aa	Mati
+d612af87	Gunakan kartu grafis untuk menggambar
+f628ca7b	Berlaku setelah memulai ulang. Matikan hanya jika Anda melihat kesalahan tampilan.
+4bdd75bd	Buka bilah sisi sempit saat diarahkan
+100f224d	Ia menutupi halaman saat penunjuk berada di atasnya. Panah di ujung bawahnya selalu membuatnya sempit atau lebar.
+a7193e70	Penjelasan saat diarahkan
+ac082215	Apa yang dilakukan tombol atau kartu, ditampilkan setelah beberapa saat.
+e47e61ec	Nama dan penjelasan
+25feaf9f	Hanya nama
+7ea7cae3	Sembunyikan yang tidak Anda perlukan. Kartu lainnya mengambil ruang. Anda juga dapat menggunakan tiga titik di sudut kartu.
+5fc82bb3	Tampilkan semua kartu seperti yang dirancang
+5ee7339b	Membaca
+31025b84	Jenis huruf
+91e722fb	Atkinson Hyperlegible dan OpenDyslexic dibuat agar lebih mudah dibaca.
+18785ad8	Rubah cokelat yang cepat melompati anjing malas. 0123456789 Il1 O0
+8ce30f97	Jarak baris dalam pesan
+a0514ee8	Melihat
+dc2a9fd1	Kontras tinggi
+d08884fc	Teks dan batas yang lebih kuat.
+8ad9dc33	Penglihatan warna
+276dc1a9	Mengubah warna yang memiliki arti, seperti halus, peringatan, dan kesalahan. Ikon atau kata selalu sama.
+0016ab68	Standar
+7dc4c36b	Merah dan hijau sulit dibedakan
+49708981	Biru dan kuning sulit dibedakan
+5d8bc8e3	Tanpa warna
+54dd77bd	Permukaan polos
+3ccbf5b1	Tanpa gradien, pola, dan cahaya.
+a2f54b86	Garis bawah tautan
+5bc7ddc7	Bingkai fokus yang kuat
+cf069942	Bingkai tebal di sekitar kontrol keyboard.
+fea805ef	Menggerakkan dan menekan
+aed7ecc7	Kurangi gerakan
+e040873f	Tombol yang lebih besar
+d5e1f3fd	Lebih mudah disentuh dengan tangan gemetar atau jari.
+3a94a993	Tombol mikrofon
+9fb4a441	Tekan sekali, berhenti setelah jeda
+e2057a1e	Pembaca layar dan pendengaran
+58e14769	Ucapkan balasan untuk pembaca layar
+8785ccf3	Kilatkan jendela untuk balasan dan pengingat
+2912451c	Satu kilatan lembut alih-alih suara.
+2f317917	Atur ulang halaman ini
+25d74f47	Pengaturan aksesibilitas Windows
+8811c2c5	Suara daring alami memerlukan Microsoft Edge dan koneksi internet.
+1bb24262	Memuat suara alami…
+71f00434	Suara alami
+8f034ebf	Setiap bahasa memiliki suaranya sendiri, dan NEXUS berubah sendiri. Suara "Multilingual" berbicara banyak bahasa dengan satu suara.
+6803cec6	Dengarkan
+a9e29342	Tidak ada suara yang terdengar. Periksa apakah ini mikrofon yang benar dan apakah tidak dibisukan.
+4d35eae3	Coba mikrofon
+6dc366e1	Katakan sesuatu. Hanya suara yang dihitung, bukan kebisingan.
+f3439f53	Menunjukkan apa yang didengar NEXUS dan kata-kata apa yang dipahaminya. Tidak ada yang ditulis atau dikirim.
+1c03065f	Suara alami di komputer ini
+089a1e9d	Mereka berbicara tanpa internet, dan teks tetap di sini.
+a7a0c357	Tidak ada suara daring yang berbicara bahasa ini, jadi suara ini digunakan. Lisensinya mengizinkan penggunaan pribadi, bukan komersial.
+3da845b1	Digunakan ketika tidak ada suara daring yang dapat dijangkau.
+eff6082b	Unduhan satu kali untuk {s}, diverifikasi dengan checksum.
+c7d4240e	Anda dapat mengunduh suara ini lagi kapan saja.
+3f50f8aa	{name} (daring)
+92b8d84e	{name}, tidak terhubung
+2ec7f940	Dengan kunci Gemini gratis, Google dapat menggunakan rekaman dan teks untuk meningkatkan produknya.
+9c17ca94	Hubungkan Gemini, OpenAI, atau layanan yang kompatibel untuk menggunakan suara daring dalam banyak bahasa. Gemini memiliki tingkatan gratis.
+d66582c3	Claude tidak memiliki layanan untuk mendengar atau berbicara. Ia masih dapat menjawab: penyedia lain atau komputer ini yang melakukan mendengarkan dan membaca.
+db61155b	Mesin
+39e9b73e	Sekarang: {name}.
+7d16e2ca	komputer ini
+7f5bc43b	Secara otomatis menggunakan penyedia daring Anda ketika model Anda daring, dan komputer ini ketika model Anda lokal.
+f3863567	Suara Anda dikenali di komputer ini dan rekaman dihapus segera.
+9ca2ef35	Rekaman dikirim ke {name} dengan kunci API Anda.
+1d1df8ac	Di komputer ini (Whisper)
+93cb943f	Bahasa yang diucapkan
+c6b73371	Mesin luring tidak mengetahui bahasa ini. Pilih mesin daring untuk bahasa tersebut.
+5c6bf62e	Petunjuk untuk rekaman yang sulit. Otomatis biasanya benar.
+c1ba092b	Deteksi otomatis
+c965fc46	Nama dan kata yang harus diketahui NEXUS
+8ce5b5a4	Nama orang, tempat, dan perusahaan, atau istilah khusus. Pengenalan ucapan akan menuliskannya dengan benar. Pisahkan dengan koma.
+ea63bb18	Contoh: Uwimana, Nyabihu, Irembo
+33770061	Kualitas pengenalan
+1609ab70	Cepat (32 MB)
+41159b19	Seimbang (60 MB)
+aec54bc1	Akurat (190 MB)
+62b3b770	Mesin ucapan luring
+b73b1bf0	Unduhan satu kali {s} dari proyek whisper.cpp, diverifikasi dengan checksum.
+380be901	Izinkan akses sekali untuk melihat nama perangkat.
+70dc49e3	Bawaan Windows
+7551c8f2	Izinkan mikrofon
+9eba82c1	Kirim segera setelah saya berhenti berbicara
+fc38d3b2	Jika tidak, teks akan menunggu di kolom pesan, sehingga Anda dapat memperbaikinya.
+e19ef2bb	Dengarkan segera setelah jendela bicara terbuka
+a43a5a9e	Jika tidak, jendela terbuka secara diam-diam, dan tombol bulat membuka mikrofon.
+33fbe1c9	Rapikan teks yang didiktekan
+2d6908d9	Mendikte ke program lain: kata pengisi dan kesalahan dihilangkan, tanda baca ditambahkan. Kata-kata tersebut masuk ke model AI Anda untuk ini.
+a03834a7	Dengarkan "Nexus"
+ab9a485b	Mati secara default. Membutuhkan mesin di komputer ini. Saat aktif, mikrofon tetap terbuka kapan pun jendela terlihat, spanduk akan menunjukkannya, dan ucapan hanya dikenali di komputer ini.
+8e562ff4	Tetap buka mikrofon?
+bf38824d	NEXUS akan mendengarkan terus menerus selama jendela aktif dan merespons frasa yang diawali dengan “Nexus”. Audio tidak pernah meninggalkan komputer ini.
+65a0c5a7	Aktifkan
+ed85a7d4	Output suara
+42ff2852	Menulis bersama suara
+bfe248dd	Suara dimulai lebih dulu dan teks muncul saat diucapkan. Saat mati, teks muncul sekaligus dan suara mengikutinya.
+37d2bc37	Suara dari
+265ef45c	Suara daring alami
+609adfd1	Lebih dari 300 suara dalam lebih dari 70 bahasa, gratis dan tanpa batas. Teks yang dibacakan dikirim ke Microsoft.
+1b328b49	Balasan dikirim ke {name} untuk diucapkan.
+6a929997	Suara yang Anda unduh yang berbicara. Untuk bahasa lain, suara Windows digunakan.
+c5fdb6a6	Suara yang terinstal di Windows. Berfungsi secara luring.
+ab7fe202	Kunci gratis memungkinkan sekitar 10 teks yang diucapkan per hari per model. Setelah itu, suara daring alami yang berbicara.
+4b1642fc	Windows (luring)
+6dbdf7cf	Ia berbicara bahasa teks itu sendiri.
+fd7754d7	Suara cadangan Windows
+df9f34c2	Otomatis mengikuti bahasa teks.
+0923f971	Hanya berbicara tanpa internet, dan hanya teks dalam bahasanya sendiri.
+7c24525d	Halo, saya NEXUS. Begini suara saya.
+60b853ce	Dengarkan sampel
+4ca14ea5	Selalu tanyakan
+546d19d2	Izinkan
+ae175fb4	Tanyakan dulu
+24248a89	Temukan tindakan
+563782a8	{n} tindakan
+2ed1652c	Seluruh grup
+b9a8ef98	Campuran
+11d739d5	Tidak ada tindakan yang cocok.
+872614fd	Ke mana data Anda pergi
+045c0837	Percakapan, tugas, catatan, dan riwayat tersimpan dalam basis data di komputer ini. NEXUS tidak memiliki telemetri dan tidak memiliki akun. Ini hanya terhubung ke internet untuk pembaruan dari GitHub, mengunduh yang Anda minta, cuaca jika Anda menyebutkan kota, halaman web yang Anda setujui, dan penyedia AI online yang Anda tambahkan.
+fd36c85c	Mode lokal saja
+20a4ae31	Memblokir setiap penyedia AI online, ucapan online, cuaca, dan membaca halaman web.
+b075ef94	Simpan percakapan
+d0fa1eb4	Saat dimatikan, percakapan baru akan dihapus segera setelah NEXUS ditutup.
+25267743	Hapus percakapan dan aktivitas lama
+badf87cb	Percakapan yang disematkan akan dipertahankan.
+e2a215ff	Setelah 7 hari
+1576b3e3	Setelah 30 hari
+4360f3d5	Setelah 90 hari
+604b3367	Setelah satu tahun
+5d91b930	Log lokal terperinci
+17d44ecc	Menambahkan peristiwa teknis ke berkas log di komputer ini setelah memulai ulang. Ini tidak pernah berisi pesan atau kunci dan tidak pernah dikirim ke mana pun.
+f999f591	Tindakan yang dapat dilakukan asisten
+1f3fd471	Izinkan tindakan desktop
+d88a19dd	Model hanya dapat meminta tindakan yang terdaftar di sini. Mereka tidak dapat menjalankan perintah.
+2f3e9195	Tindakan yang membaca berkas Anda juga bertanya terlebih dahulu saat model aktif daring, kecuali Anda memilih Izinkan.
+f276bc66	Folder yang diizinkan
+d5af2699	Asisten hanya dapat menemukan dan membaca dokumen di folder ini.
+3a50d3b8	Perbarui indeks
+a963c300	Gunakan dokumen saya dalam jawaban
+668a7527	Menambahkan kutipan yang cocok ke pertanyaan untuk model lokal. Model daring harus bertanya melalui tindakan pencarian.
+f21f8605	Gunakan fakta yang diingat
+4f8bf5e2	Termasuk dalam setiap percakapan, juga dengan model daring.
+3be22f29	Lupakan {name}
+e7143122	Sesuatu yang harus diingat NEXUS
+d5fd049c	Memori baru
+0819f3fe	Data Anda
+6f95eb47	Cadangan telah dibuat.
+6ca9123b	Cadangkan
+35d26c51	Pulihkan cadangan?
+ce8ea291	Data saat ini diganti dengan cadangan. Salinan data saat ini disimpan di samping basis data.
+6862b8cb	Cadangan telah dipulihkan.
+f04bbb8e	Data telah diekspor.
+404fa8ca	Kunci API tidak pernah menjadi bagian dari cadangan atau ekspor.
+40e02810	Pengukuran
+db4a474f	Segarkan setiap
+57f57877	Lebih lambat saat jendela disembunyikan.
+f386ffc0	1 detik
+2f1f87cc	2 detik
+1c820e4d	5 detik
+a339de11	10 detik
+41d7390f	Simpan riwayat selama
+7a572af9	30 hari
+2d8a9817	90 hari
+4d0a98a5	1 tahun
+32a7a3ed	Satuan suhu
+18996e5e	Peringatan
+0f921e77	Beri tahu saya tentang penggunaan tinggi
+3250426a	Setelah batas terlampaui untuk beberapa pembacaan, paling banyak setiap 15 menit.
+dd19dd97	Baterai di bawah
+69df60e9	{keys} sudah digunakan untuk “{name}”.
+8d1cd927	Di mana saja di Windows
+8162fd5b	Asisten kecil tanpa jendela yang dimulai dengan Windows dan menunggu pintasan grup pertama. Menggunakan beberapa megabyte dan tidak pernah online.
+31eaddb7	Pintasan keyboard
+4df217bf	Pilih pintasan, lalu tekan tombol baru. Escape membatalkan dan Backspace menghapusnya.
+a654c070	{name}: {keys}. Ubah
+ada7afdb	Tidak ada kunci yang dipilih
+43b9018e	Tekan tombol...
+5773f7ab	Versi {v}
+63be0742	Perangkat lunak gratis di bawah lisensi MIT.
+c1d51dea	Dibangun dengan Tauri, Rust, React, dan SQLite. Jenis huruf: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible, dan OpenDyslexic (SIL Open Font License). Data daratan: Natural Earth. Cuaca: Open-Meteo. Nilai tukar: Exchange Rate API.
+611eac08	PENGATURAN
+307810fe	KONFIGURASI SISTEM
+1f55080b	Prosesor dan memori dalam beberapa menit terakhir
+c5e5225a	Rentang riwayat
+af91da8c	5 menit
+0c43fb4a	1 jam
+27b1b222	6 jam
+42929680	24 jam
+ab3b31c9	AKTIVITAS SISTEM
+5d18728d	Aktivitas sistem. CPU {cpu}, memori {mem}.
+dcf35875	Tidak tersedia
+77562bd0	TELEMETRI PERANGKAT KERAS DAN SISTEM WAKTU NYATA
+25d5553a	PENGGUNAAN CPU
+671654ae	Seberapa sibuk prosesor, kecepatan saat ini, dan jumlah intinya.
+3a66edf3	{n} Inti
+3dbd7fb5	PENGGUNAAN MEMORI
+775a137e	Memori kerja yang digunakan. Menutup program atau tab browser akan membebaskannya.
+f7e18aed	PENGGUNAAN PENYIMPANAN
+02ae0501	Ruang yang digunakan dari semua drive bawaan secara bersamaan.
+dc1bf35c	Muatan baterai. Sisa waktu adalah perkiraan oleh Windows.
+06bf3609	{t} tersisa
+924fa7cf	STATISTIK SISTEM LANGSUNG
+0f3f0437	Suhu CPU
+308481eb	Banyak komputer tidak memberi tahu aplikasi suhu mereka. Maka tertulis "Tidak tersedia".
+cecfab27	Beban GPU
+64d891ac	Seberapa sibuk prosesor grafis.
+888978d3	Data yang diterima komputer ini per detik.
+bdbd2202	Data yang dikirim komputer ini per detik.
+2cf11bb1	Waktu sejak Windows dimulai. Dengan startup cepat, mematikan tidak meresetnya, hanya restart.
+aeba40c4	Disk
+b6bcc402	INFORMASI SISTEM
+8d7865d4	IKHTISAR PERANGKAT KERAS
+c920690f	Pemeriksaan kesehatan
+1f67270d	Pengisian daya, status, dan sisa waktu.
+04479d2d	Alamat, kecepatan, dan koneksi.
+98726176	Semua program yang berjalan beserta penggunaan prosesor dan memori.
+62318bc5	Setiap drive beserta ruang yang terpakai.
+0226e9e2	Suhu yang dilaporkan komputer ini.
+956decfc	ANDA
+fcaf67ee	Sebuah pesan dapat menampung 10 berkas. {n} terlewat.
+399e986d	Tugas
+e23d5661	Alur kerja
+a1ce26bb	Semua percakapan dan pesan
+81739389	Aliran peristiwa dan log sistem
+5d57dc6c	Termasuk tugas yang selesai
+61638f38	Catatan dan pengingat
+ad99ce8c	Semua yang tersimpan di ruang kerja
+16819a90	Semua kalender dan acara di NEXUS. Aslinya tetap di tempat lain.
+810db216	Memori
+e566cca0	Fakta yang Anda minta NEXUS untuk ingat
+2c1c9b21	Riwayat Kinerja
+945327be	Catatan Grafik dan Ketersediaan
+c3fb3b97	Alur Kerja Tersimpan Anda
+872b8c91	Izin Folder
+32c1fbf8	Folder yang Diizinkan dan Indeksnya. File Anda Tetap Ada.
+e375ac4d	Kunci API
+fe543d1f	Kunci penyedia AI dan plugin di Pengelola Kredensial Windows
+29c4a44b	Prompt tersimpan
+5a036285	Dokumen
+57c563e8	Pesan Tersimpan
+84e32d8d	Periksa Sistem
+84fa379e	Buka Aplikasi
+b46d8d1c	Nama Aplikasi
+fd63ae2f	Buka Halaman Web
+afeeaa0e	Tampilkan Notifikasi
+ae0ed984	Pesan
+c1dc4680	Teks Catatan
+0bd501c0	Tunggu
+4a58cb50	Tanyakan Model AI
+0f66d0bc	Pengaturan Umum
+847d7bcb	Plugin
+97f872ff	Atur AI
+5561fd0b	Umum
+cf366415	Penyedia AI
+efcebd62	Model lokal
+31018b9f	Tampilan
+2a273ae4	Kartu
+84b3d09f	Aksesibilitas
+bfb3269c	Privasi dan keamanan
+f0f9fcca	Pemantau sistem
+ba51bd57	Pintasan keyboard
+58e096de	Tentang
+56fc6dd7	Buka NEXUS dan berbincang
+c26025c3	Tanyakan tentang apa yang ada di layar
+b5b7e33f	Tanyakan tentang teks yang disalin
+f6f67a95	Buat catatan
+6b49912e	Tampilkan ringkasan harian
+1656a1fd	Mulai fokus
+b3bce04a	Tampilkan pemantau sistem
+4f4db3c5	Simpan tangkapan layar
+3c50939b	Bisukan atau buka suara komputer
+65a889dd	Putar atau jeda musik
+e76273f8	Jaga jendela saat ini di atas
+5465ae9b	Bisukan NEXUS
+33c82551	Dikte ke program apa pun
+c8419135	Perbaiki atau terjemahkan teks yang ditandai
+3e566b14	Pergi ke kolom pesan
+43caddd2	Hentikan balasan
+49da178f	Percakapan berikutnya
+7b9fb24f	Percakapan sebelumnya
+25e35b4a	Awal percakapan
+47217d0b	Akhir percakapan
+cd8d7208	Ganti nama percakapan ini
+139aca38	Sematkan atau hapus sematan percakapan ini
+33489075	Pindahkan percakapan ini ke folder
+e642f6e8	Ekspor percakapan ini
+14245dc1	Hapus percakapan ini
+fb27c31e	Pilih model
+417855e4	Bandingkan dua model
+bfc5594d	Balasan terakhir
+19c5ce65	Salin balasan terakhir
+c5bc5f87	Jawab lagi
+624fea78	Edit pesan terakhir saya
+e4d4aba1	Simpan balasan terakhir
+c25cf78c	Ubah balasan terakhir menjadi catatan
+db4a7269	Ubah balasan terakhir menjadi tugas
+7974ac7c	Cabang dari balasan terakhir
+24a77d97	Minta versi yang lebih singkat
+5a3b6e42	Minta versi yang lebih sederhana
+87be5867	Minta detail lebih lanjut
+abf7bb7b	Tanyakan apa yang harus dilakukan selanjutnya
+f54ca7ea	Terjemahkan balasan terakhir
+897a42e1	Baca balasan terakhir, atau berhenti
+3447d386	Bicara lebih cepat
+fcdf16f4	Bicara lebih lambat
+3130164c	Layar berikutnya
+4b3d5e0c	Layar sebelumnya
+790a7b52	Pengaturan penyedia AI
+ac9fc4d9	Pengaturan model lokal
+d448074c	Pengaturan suara
+449d1f50	Pengaturan tampilan
+ae9f643f	Pengaturan aksesibilitas
+30397bc4	Pengaturan privasi dan izin
+66484de5	Pengaturan pintasan
+57e2ad87	Cari dokumen
+f5424f0e	Ringkasan harian
+f4667182	Jalankan pemeriksaan sistem
+c1fd9977	Cari aktivitas
+0acf4d25	Teks lebih besar
+3c9ae792	Teks lebih kecil
+58e87445	Teks normal
+eac83670	Ikon lebih besar
+661db54d	Ikon lebih kecil
+a2fb147c	Tampilkan atau sembunyikan kolom kanan
+8c1263ec	Bilah sisi ke sisi lain
+040f5d20	Biarkan bilah sisi bebas
+7a636063	Kembalikan semua kartu ke tempatnya
+4edbbee0	Layar penuh
+4c3849e8	Terang atau gelap
+5ff61736	Warna aksen berikutnya
+34adf28d	Bantuan dan jendela
+0cc81925	Periksa Pembaruan
+eedb922d	Keluar NEXUS
+ca646d3d	Menambahkan tugas ke linimasa Anda, dengan waktu jika Anda mau.
+070a37e9	Buka Kalender
+2887b6e6	Tampilan bulanan dengan tugas dan pengingat Anda.
+cabd73a1	Mencari NEXUS yang lebih baru dan menginstalnya.
+45fd2802	Pilih data tersimpan mana yang akan dihapus. Tidak ada yang dihapus sebelum Anda mengonfirmasi.
+14cc38df	Jalankan Alur Kerja
+ae3fdabb	Beberapa langkah dengan satu klik, seperti membuka program yang Anda gunakan.
+d224f856	Tugas, pengingat, cuaca, dan kondisi komputer dalam satu halaman.
+5c8ca8c6	Penghitung waktu mundur yang menahan notifikasi saat Anda bekerja.
+74649ced	Mencatat apa yang dikatakan dalam panggilan atau pelajaran dan merangkumnya.
+45bd6108	Cara Anda menggunakan NEXUS, hanya di komputer ini.
+a65ddba7	Skor dengan saran untuk penyimpanan, memori, dan baterai.
+4ef446ac	Semua catatan Anda.
+bec38742	Semua pengingat Anda, sekali atau berulang.
+00ff0a02	Obrolan pribadi
+5048747d	Percakapan yang dihapus saat NEXUS ditutup.
+c5d04190	Menanyakan pertanyaan yang sama ke dua model dan menampilkan jawabannya berdampingan.
+02f6f529	Mencari teks dari file di folder yang telah Anda izinkan.
+3a1f9136	Semua kombinasi tombol dalam satu halaman.
+791615f3	Tampilkan atau sembunyikan kartu setiap layar.
+0f98b6e9	Tuliskan sebuah pemikiran dalam satu baris.
+118cf5ef	Program yang berjalan beserta penggunaan prosesor dan memori-nya.
+b7bd08ab	Pengaturan Windows
+d6f966e0	Membuka pengaturan Windows.
+c6e978e5	Jawaban ditulis saat suara berbicara.
+8ac3cc5b	Jawaban ditulis sekaligus, suara mengikutinya.
+842564b8	Mendengarkan "Nexus" aktif.
+e36084f2	Mendengarkan "Nexus" tidak aktif.
+943157aa	Kontras tinggi aktif.
+5430565c	Kontras tinggi tidak aktif.
+3f94851b	Selamat datang dan globe
+263b28f3	Salam, globe, dan apakah NEXUS siap.
+82025830	Umpan aktivitas
+4dbc1681	Hal terbaru yang telah dilakukan NEXUS dan Anda. Klik baris untuk detailnya.
+16b8639d	Seberapa sibuk prosesor saat ini. Baris di bawah menunjukkan satu menit terakhir. Lonjakan singkat adalah normal.
+231ee12a	Berapa banyak memori kerja yang digunakan. Di atas 85% komputer mungkin menjadi lambat.
+60230054	Seberapa penuh drive. Windows membutuhkan sekitar 10% ruang kosong untuk berfungsi dengan baik.
+dc33ec2f	Status baterai dan apakah komputer terhubung ke daya.
+98f1f460	Lini masa
+2cf07fc4	Tugas Anda beserta waktu dan statusnya. Klik salah satu untuk membuka daftar tugas.
+c311652a	Pemantau sistem
+5ea19b41	Prosesor, memori, disk, dan jaringan selama 24 jam terakhir. Bagian yang terputus adalah waktu saat NEXUS ditutup.
+77c3ddea	Perintah cepat
+40c0f799	Tombol untuk hal yang sering Anda lakukan. Pensil memungkinkan Anda memilih yang mana yang ditampilkan.
+31e5f07e	Percakapan terbaru
+064d2405	Percakapan terakhir yang Anda gunakan. Klik salah satu untuk melanjutkannya.
+19a1e6eb	Akan datang
+2bd351f9	Pengingat dan tugas dengan waktu, yang berikutnya ditampilkan lebih dulu.
+97299e21	Catatan terbaru Anda. Ketik satu baris dan tekan Enter untuk menambahkannya.
+ade796d8	Skor dari penyimpanan, memori, baterai, dan waktu aktif, dengan saran jika ada yang perlu diperhatikan.
+df3544d0	Kolom pesan
+1c7d3699	Baris di bagian bawah tempat Anda bertanya kepada NEXUS.
+1a7da36d	Kolom kanan
+a235bc87	Semua kartu di samping percakapan. Sembunyikan untuk memberikan lebar penuh pada percakapan.
+cb01996c	Status inti AI
+2f4fcdb8	Model yang menjawab, seberapa banyak teks yang dapat ditampungnya sekaligus, dan seberapa andal penyedianya dalam menjawab.
+b01fff81	Statistik percakapan
+9d17972b	Hitungan dari semua percakapan Anda. Garis kecil menunjukkan hari-hari terakhir.
+e9ec213f	Tindakan cepat
+e336b511	Tombol untuk langkah-langkah yang paling umum.
+146543cd	Pesan yang Anda tandai dengan bintang. Klik salah satu untuk membuka percakapannya.
+e02bf3da	Pembacaan langsung komputer ini, diperbarui setiap dua detik.
+8c2b352f	Statistik sistem langsung
+4d93869d	Suhu, grafis, kecepatan jaringan, dan berapa lama komputer telah berjalan.
+38294329	Aktivitas sistem
+b17199ff	Prosesor dan memori dari waktu ke waktu. Bagian yang terputus adalah saat NEXUS ditutup atau komputer tidur.
+589d7e42	Informasi sistem
+ca864916	Komponen komputer ini.
+ab581834	Tinjauan perangkat keras
+3c81ae0d	Empat bagian utama sekilas.
+3208576f	Log sistem
+93dc5ba9	Peristiwa teknis NEXUS dan komputer ini.
+5e4c7441	Tampilan rinci dari bagian tunggal komputer.
+e4363a49	Program teratas
+7aeb9145	Program yang paling banyak menggunakan memori, diperbarui setiap sepuluh detik.
+d42b516c	Drive
+2e9e9c74	Setiap drive dengan ruang terpakai dan kosongnya.
+096006d6	Semua kartu di samping aliran peristiwa.
+d56e8468	Umpan aktivitas langsung
+6448a045	Peristiwa terbaru dalam bentuk singkat.
+51646526	Jenis-jenis peristiwa
+41eb6082	Cara peristiwa terbaru tersebar di kategori.
+98107625	Seberapa sibuk prosesor saat ini.
+90e24aec	Berapa banyak memori kerja yang sedang digunakan saat ini.
+88f4a237	Ruang yang digunakan pada drive. Garis pada bagan menunjukkan seberapa sibuk disk, yang merupakan hal lain.
+b9880456	Data yang dikirim dan diterima per detik. Garis digambar terhadap momen tersibuk dalam tampilan.
+3fbad1dc	SISTEM
+9a301739	MONITOR
+283352d2	PERINTAH
+23d5135f	AI
+0d076a45	INFO
+f9c9b96c	TUGAS
+7927e7a8	ALUR KERJA
+1c3385b4	PEMBARUAN
+ef0255cf	PERINGATAN
+df22b531	KESALAHAN
+a3253616	Program lain
+d76345b8	Komputer
+8baa99d9	Suara dan media
+9bd8c631	Layar
+f7f55b38	Program dan jendela
+68f399b1	Papan klip
+e71d1b30	Berkas
+77b65199	Tugas dan waktu
+df886653	Memori dan riwayat
+d63c77c9	Angka
+c5d671c5	Alat teks
+c03e1a31	Tanggal dan waktu
+2f16973d	Tata letak jendela
+ff208777	Ringkas berkas ini dalam beberapa poin jelas.
+414eb5b3	Ringkasan
+ac2315c4	Apa fakta, tanggal, dan angka terpenting dalam berkas ini?
+943e41d3	Fakta utama
+a8ef64f0	Apa yang harus saya lakukan selanjutnya berdasarkan berkas ini? Buat daftar singkat.
+cf2e345d	Apa yang harus dilakukan
+3b95efe6	Ajukan lima pertanyaan kepada saya untuk menguji apakah saya telah memahami berkas ini, satu per satu.
+b0de93b2	Uji saya
+99127ffc	Jelaskan
+c2691d0c	Jelaskan ini dengan kata-kata sederhana.
+09e3934f	Ringkas
+2057ce30	Ringkas ini secara singkat.
+a66c7023	Terjemahkan ini. Jika dalam bahasa saya, terjemahkan ke dalam bahasa Inggris.
+2d3fc191	Benar
+420476b5	Lebih jelas
+397967e6	Lebih singkat
+58f93379	Lebih ramah
+f70acc6b	Lebih formal
+d1ca83c7	Balas
+68cbafe3	Suara komputer tidak terdengar, hanya mikrofon.
+653e722f	Mikrofon tidak dapat digunakan, hanya suara komputer. Izinkan di pengaturan privasi Windows.
+d20592de	Tidak ada ucapan yang dikenali.
+c2a1ff88	Kinyarwanda
+1b9ae0bb	Inggris
+7cbd6ca5	Prancis
+f39adbfe	Swahili
+b819825b	Spanyol
+11100833	Jerman
+e6d67d5c	Portugis
+f039952b	Italia
+d7e15c29	Arab
+a2cb55b3	Hindi
+47592386	Rusia
+4fbe5a5d	Ukraina
+b94e7b5b	Türkçe
+aaf50d6c	Polski
+8a4d7e60	Empat layar
+ed3c0f44	Dasbor, Asisten, Sistem, dan Aktivitas. Ctrl+1 hingga Ctrl+4 untuk beralih di antaranya.
+ef0c6fa3	Tanyakan dari mana saja
+c428afd9	Ketik di sini di layar mana pun. Garis miring menunjukkan perintah, dan berkas dapat dijatuhkan saja.
+6dc624f7	Bicaralah daripada mengetik
+dd638c8f	Tekan, bicaralah, dan jeda. Suara dapat dari penyedia online Anda atau bekerja secara offline.
+047dbc7c	Satu klik untuk hal yang sering dilakukan. Pensil memungkinkan Anda memilih enam milik Anda sendiri.
+3386d051	Komputer Anda dalam sekejap
+35faac49	Bacaan langsung. Ambil kartu apa pun berdasarkan judulnya untuk memindahkannya, dan jatuhkan di mana pun Anda suka.
+995ef107	Temukan segalanya
+11371646	Percakapan, catatan, tugas, dokumen, dan setiap perintah. Ctrl+K membukanya.
+3a83853c	Foto Anda, nama, dan semua pengaturan.
+5f1ae8cb	NEXUS bersiap
+e47219f5	Ia mencari apa yang hilang di setiap awal dan melakukan pekerjaan: kunci online gratis dalam tiga langkah, atau model pribadi dengan satu kali tekan.
+1549d386	Kalender Anda ada di sini
+2f6ae68c	Bawa Google, Outlook, atau Apple, tambahkan hari libur negara Anda, dan tanyakan kapan Anda luang. Ctrl+Shift+D membukanya.
+98eb0e13	59 siap digunakan, mulai dari resep hingga Telegram. Ribuan lainnya ada di direktori, dan formulir kecil membuat milik Anda sendiri.
+d0c150e2	Lebih dari 200 bahasa
+7ff155b4	Pilih bahasa Anda di Pengaturan, Umum. Model AI Anda dapat menyelesaikannya, dan Anda dapat mengoreksi setiap teks.
+0847b779	Model pribadi merespons lebih cepat dan lebih baik
+ce4663d6	Model kecil di komputer ini sekarang hanya menjawab. Ia mengetahui tindakan hanya ketika Anda meminta sesuatu untuk dilakukan.
+1fe4d1ba	Mesin ringan
+3c6acdc9	Model pribadi sekarang membutuhkan 28 MB untuk mesinnya alih-alih 2 GB.
+1a26577d	Baca detail perangkat keras
+26afd92c	Prosesor, grafis, memori, penyimpanan, dan versi Windows komputer ini.
+3adc1895	Baca detail jaringan
+99b18a64	Alamat IP lokal, nama komputer, dan kecepatan jaringan saat ini.
+721890ce	Daftar drive
+abe3e8f0	Setiap drive dengan ruang terpakai dan totalnya.
+3126615d	Periksa komputer
+75a51f59	Memeriksa penyimpanan, memori, baterai, dan waktu aktif, dan mengembalikan skor kesehatan dengan saran.
+9588d32a	Batalkan pematian
+37c1ad87	Membatalkan pematian atau mulai ulang yang sedang dihitung mundur.
+ffe8b876	Kunci komputer
+75cf8285	Mengunci sesi Windows.
+ecae7084	Tidurkan komputer
+fab5fbfc	Menidurkan komputer setelah tiga detik.
+df22f16b	Matikan komputer
+74d86a07	Mematikan Windows setelah satu menit. Dapat dibatalkan selama waktu tersebut.
+3d38b6c8	Mulai ulang komputer
+798d0818	Memulai ulang Windows setelah satu menit. Dapat dibatalkan selama waktu tersebut.
+3a8de3f5	Kosongkan Recycle Bin
+29628081	Menghapus semua yang ada di Recycle Bin secara permanen.
+31638c50	Baca volume
+d3cd04ed	Kenyaringan saat ini dalam persen dan apakah suara dibisukan.
+050ce5f8	Ubah volume
+286463bd	Mengatur kenyaringan komputer.
+70a5dced	Bisukan atau buka bisu
+d35b5832	Mematikan atau menyalakan kembali suara.
+3c1a9e5f	Kontrol musik dan video
+09ee5a7c	Memutar, menjeda, atau melewati di pemutar yang sedang aktif.
+a0b851c5	Baca kecerahan
+4d32a568	Kecerahan layar bawaan dalam persen.
+3011b0ad	Ubah kecerahan
+d80530c2	Mengatur kecerahan layar bawaan.
+0ab4a427	Ambil tangkapan layar
+df8a1f69	Menyimpan gambar seluruh layar di folder Pictures, NEXUS.
+f4919a73	Tampilkan desktop
+9a44749f	Meminimalkan atau mengembalikan semua jendela.
+7056de46	Daftar aplikasi terinstal
+e74df927	Nama aplikasi terinstal. Berikan sebagian nama untuk mempersempit daftar.
+a3cb9352	Daftar jendela terbuka
+293881a8	Judul dan program jendela yang terbuka.
+332aa3bb	Beralih ke jendela
+7200ffc6	Membawa jendela terbuka ke depan.
+022d4944	Tutup jendela
+65962d8b	Meminta jendela terbuka untuk ditutup, seperti tombol tutupnya. Program mungkin masih meminta untuk menyimpan.
+5aa4afad	Buka pengaturan Windows
+deae0a7a	Membuka halaman pengaturan Windows.
+30c4204c	Cari di web
+6f68ac60	Membuka pencarian web di browser default.
+5268f163	Baca halaman web
+a8d9fe9c	Mengunduh halaman web publik dan mengembalikan teksnya.
+4a56b758	Dapatkan cuaca
+8d2fd9eb	Cuaca saat ini dan prakiraan empat hari untuk sebuah kota. Tanpa lokasi, ia menggunakan yang ada di pengaturan.
+d044a8c8	Tampilkan lokasi di peta
+cd86038f	Membuka peta suatu tempat atau alamat di browser.
+61f1ea7b	Tulis email
+742a6f58	Membuka pesan baru di aplikasi email default. Pengguna meninjau dan mengirimkannya.
+6a878638	Baca clipboard
+ff5a7a05	Teks yang saat ini ada di clipboard.
+2cd5a258	Salin ke clipboard
+4b349c88	Menempatkan teks di clipboard.
+8a38dd0b	Buat kata sandi
+af5d428a	Membuat kata sandi acak yang kuat dan menempatkannya di clipboard. Kata sandi itu sendiri tidak ditampilkan kepada model.
+ff3bafaa	Daftar folder
+1f0fae33	File dan folder di dalam folder yang diizinkan. Tanpa path, ia mendaftar folder yang diizinkan.
+8cb5fa76	Cari file terbaru
+51a0dbfb	File di folder yang diizinkan yang berubah dalam beberapa hari terakhir.
+3cfbc682	Cari file besar
+df23623e	File terbesar di folder yang diizinkan.
+ee1a4322	Buka folder
+2d7f02dd	Membuka folder yang dikenal atau folder yang diizinkan di Explorer.
+ba44cf06	Buat folder
+1feff17c	Membuat folder di dalam folder yang diizinkan.
+c70de0d3	Salin file
+1e193dd5	Menyalin file ke folder yang diizinkan lainnya. Tidak ada yang ditimpa.
+a298b703	Pindahkan berkas
+8b781a0e	Memindahkan berkas ke folder terotorisasi lain. Tidak ada yang ditimpa.
+13a800be	Ganti nama berkas
+59997894	Mengganti nama berkas di dalam folder terotorisasi. Jenis berkas tetap sama.
+18190620	Daftar catatan
+10673439	Judul dan ID catatan pengguna. Berikan kata kunci untuk dicari.
+c91ebcaa	Baca catatan
+ee4589de	Teks lengkap dari satu catatan.
+4e0739fa	Tambahkan ke catatan
+872824fd	Menambahkan teks di akhir catatan.
+0bb86a47	Hapus catatan
+bfc8aa2b	Menghapus catatan secara permanen.
+295225e0	Buka kembali tugas
+427e33b5	Menandai tugas yang selesai sebagai terbuka kembali.
+aa9d1c9e	Hapus tugas
+ab0fe750	Menghapus tugas.
+df882556	Daftar pengingat
+c453f430	Pengingat mendatang beserta ID-nya.
+ac1b172d	Hapus pengingat
+4b6ed0f9	Menghapus pengingat.
+8dcfbd2d	Mulai penghitung waktu
+dc114c77	Mengingatkan pengguna setelah sejumlah menit.
+900cf196	Memulai hitungan mundur fokus di NEXUS dan menahan notifikasinya.
+1731e94e	Siapkan ringkasan harian
+578e9db1	Tugas hari ini, pengingat, cuaca, dan kondisi komputer dalam satu teks.
+2c04db79	Ingat fakta
+7a8cd392	Menyimpan fakta tentang pengguna untuk semua percakapan di masa mendatang.
+64118827	Lupakan fakta
+dffec529	Menghapus fakta yang diingat. Berikan kata-kata yang ada di dalamnya.
+04a7d38f	Cari percakapan sebelumnya
+f8b04800	Menemukan percakapan sebelumnya berdasarkan kata-kata di dalamnya.
+d7829b2b	Daftar alur kerja
+94a088a9	Nama alur kerja yang disimpan pengguna.
+7b098b7c	Buka layar NEXUS
+e70872a3	Menampilkan salah satu layar NEXUS.
+cbdd2a14	Ubah tampilan NEXUS
+5829892b	Mengubah tema atau warna aksen NEXUS.
+35b0f52b	Menampilkan notifikasi Windows dengan teks yang diberikan.
+baab2b9b	Ucapkan sesuatu dengan lantang
+af07bef6	Membacakan teks tertentu dengan lantang, hanya ketika pengguna meminta persis seperti itu. Balasan dibacakan sendiri, jadi jangan pernah menggunakannya untuk balasan.
+ec0dfecf	Hitung
+7d3fcc91	Aritmatika presisi dengan + - * / ^ % mod, kurung, sqrt, round, ln, log, sin, cos, tan, pi. Gunakan untuk setiap perhitungan.
+535897bf	Konversi satuan
+5585fcf9	Mengonversi satuan panjang, berat, suhu, volume, kecepatan, data, dan waktu.
+1155482e	Hitung hari antar tanggal
+79de782c	Jumlah hari antara dua tanggal, dan hari dalam seminggu tanggal kedua. Tanpa tanggal mulai, dihitung dari hari ini.
+4c5ac445	Hitung kata
+599e2220	Menghitung kata, karakter, kalimat, dan paragraf, beserta waktu baca.
+e403c057	Ubah huruf besar dan kecil
+f971a454	Menulis ulang teks dalam huruf kapital, huruf kecil, sebagai judul, kalimat, atau nama kode.
+5aca648e	Urutkan baris
+db8b3fdd	Mengurutkan baris teks berdasarkan abjad, atau berdasarkan nilai jika berupa angka.
+d45672de	Hapus baris berulang
+63737d4c	Mempertahankan setiap baris teks hanya sekali.
+943841f0	Cari dan ganti dalam teks
+33a06770	Mengganti setiap kemunculan kata tertentu dalam teks dan menghitungnya.
+49f69c5e	Cari alamat email
+cba45fa8	Mendaftar alamat email dalam teks.
+e04c51ef	Cari tautan
+4fe1cfde	Mendaftar alamat web dalam teks.
+1968b5d8	Temukan angka
+22c4c773	Mendaftar angka dalam teks beserta jumlahnya.
+75ea5300	Rapikan teks
+01d98f2f	Menghapus spasi berlebih, baris kosong, dan karakter tak terlihat.
+74b372ce	Bandingkan dua teks
+701eea95	Menunjukkan baris mana yang ditambahkan dan dihapus di antara dua teks.
+45bdd6f3	Enkode teks
+7d7a3480	Menulis teks sebagai Base64, URL, heksadesimal, biner, HTML, atau kode Morse.
+0811c9db	Dekode teks
+4368ca45	Membaca Base64, URL, heksadesimal, biner, HTML, atau kode Morse.
+d048dc12	Hitung checksum teks
+f41e6181	Checksum SHA-256 dari teks.
+c6800e10	Format JSON
+0584ebd6	Memeriksa JSON dan menuliskannya dengan inden yang jelas.
+4d371e5e	Buat kode QR
+fd5f8dad	Menyimpan kode QR untuk tautan atau teks di folder Pictures, NEXUS, dan membukanya.
+6de6e3bc	Hitung persentase
+b381185c	dari: a persen dari b. bagi: a sebagai persentase dari b. perubahan: pertumbuhan dari a ke b.
+53201bc5	Bagi tagihan
+f37e658f	Membagi jumlah di antara orang-orang, dengan tip jika diinginkan.
+ef83affe	Hitung pinjaman
+bc6bf8e0	Pembayaran bulanan dan total bunga pinjaman dengan suku bunga tetap.
+e0ba4e18	Hitung tabungan
+c8542dc6	Berapa tabungan akan tumbuh dengan pembayaran bulanan dan suku bunga konstan.
+19d72ad1	Rangkum angka
+f4b581d9	Jumlah, rata-rata, median, terkecil, terbesar, dan sebaran angka dalam teks.
+8ea3eb2d	Konversi sistem angka
+d758d670	Mengonversi bilangan bulat antara biner, desimal, heksadesimal, dan basis lainnya.
+e146ca57	Pilih angka acak
+ac969f11	Bilangan bulat acak yang adil antara dua batas, misalnya untuk melempar dadu.
+eb7814dd	Pilih dari daftar
+090f1dbc	Mengambil satu atau lebih entri dari daftar secara acak. Entri dipisahkan oleh koma atau baris.
+0f049e29	Konversi warna
+70ecc2ca	Memberikan warna dalam format hex, RGB, dan HSL.
+6d98d2eb	Baca waktu di tempat lain
+3244d0fe	Waktu dan tanggal saat ini di kota atau negara, serta perbedaannya dengan di sini.
+ff2c06f8	Konversi waktu antar tempat
+e80e31da	Waktu di satu tempat di tempat lain. Tempat kosong berarti di sini.
+99cf65b8	Hitung tanggal
+ceb22382	Tanggal dan hari dalam seminggu beberapa hari, minggu, atau bulan sebelum atau sesudah tanggal lain.
+becd7523	Baca nomor minggu
+c8d0224f	Minggu kalender dan hari dalam setahun dari suatu tanggal.
+115cb565	Hitung usia
+037d116b	Usia dalam tahun dan hari, serta hari hingga ulang tahun berikutnya.
+d757c06d	Tampilkan bulan
+3dcbf8ff	Hari dalam sebulan sebagai kalender kecil.
+133b73fe	Baca fase bulan
+84deaea7	Fase bulan pada suatu tanggal, dihitung tanpa internet.
+f2e4165a	Baca detail baterai
+b3de4e84	Pengisian daya, status, dan perkiraan sisa baterai.
+3fea5271	Baca detail layar
+2232e44b	Ukuran dan penskalaan setiap layar yang terhubung.
+fdb286ba	Ubah rencana daya
+78558037	Rencana daya yang digunakan Windows.
+5124bda2	Ubah rencana daya
+eefe3ac9	Mengalihkan Windows antara seimbang, kinerja tinggi, dan hemat daya, jika komputer menawarkannya.
+9cc662be	Matikan layar
+a0af99db	Mematikan layar setelah dua detik. Tombol atau gerakan apa pun akan menyalakannya kembali.
+33e3a9b7	Jaga komputer tetap aktif
+42c99b73	Menghentikan komputer dari tidur saat NEXUS berjalan, atau mengizinkannya lagi.
+a9b93bc0	Daftar program yang dimulai dengan Windows
+e8dc5d2c	Nama program yang terdaftar untuk dimulai dengan Windows.
+07961898	Temukan apa yang menggunakan komputer
+aad0b2c8	Program yang paling banyak menggunakan waktu prosesor atau memori.
+0ffce36f	Baca penggunaan komputer sebelumnya
+1d1fb8da	Rata-rata dan penggunaan tertinggi prosesor dan memori dalam beberapa jam terakhir, seperti yang dicatat oleh NEXUS.
+59cdd939	Tutup program
+7fecd7e6	Menutup program yang tidak lagi merespons. Pekerjaan yang belum disimpan di dalamnya akan hilang.
+a2c26727	Hibernasi komputer
+aefaccd7	Menyimpan semuanya ke disk dan mematikan komputer setelah tiga detik, jika Windows mengizinkan.
+e1e328db	Matikan nanti
+4d287c7b	Mematikan komputer setelah beberapa menit. Dapat dibatalkan sampai saat itu.
+14af96ea	Baca Recycle Bin
+f7c81f02	Jumlah dan ukuran item di Recycle Bin.
+256c347f	Buka alat Windows
+fae654f5	Membuka salah satu alat yang disertakan dengan Windows.
+6b8bdc41	Uji koneksi internet
+b94961e0	Mengukur seberapa cepat situs terkenal merespons.
+c2669503	Perbesar atau perkecil suara
+7548a738	Menaikkan atau menurunkan volume sebesar persentase tertentu.
+7139a1aa	Dengarkan mikrofon
+810d154f	Tingkat dan status mikrofon.
+2fc54aa1	Bisukan mikrofon
+ca2259aa	Mematikan atau menyalakan mikrofon untuk semua program.
+68f4c074	Ubah tingkat mikrofon
+f7c99fdd	Mengatur sensitivitas mikrofon.
+ca3f767b	Jadikan layar lebih terang atau lebih gelap
+9c30fe33	Menaikkan atau menurunkan kecerahan layar bawaan sebesar persentase tertentu.
+63c398e6	Ubah tema Windows
+0109fe54	Mengubah Windows dan programnya menjadi terang atau gelap.
+bc0716f0	Ubah gambar desktop
+b78063c9	Menggunakan gambar dari folder yang diizinkan sebagai latar belakang desktop.
+225c5979	Minimalkan jendela
+e1e5564e	Meminimalkan jendela yang terbuka.
+b37e6cb7	Maksimalkan jendela
+05d42e02	Membiarkan jendela yang terbuka memenuhi layar.
+de899c3e	Pulihkan jendela
+1c310e7b	Mengembalikan ukuran jendela yang diminimalkan atau dimaksimalkan ke ukuran normalnya.
+cac5e7c5	Posisikan jendela
+8fdfac72	Memindahkan jendela ke setengah, sudut, atau tengah layar.
+832481a0	Tata dua jendela berdampingan
+a0b879ea	Menempatkan satu jendela di setengah kiri dan satu lagi di setengah kanan layar.
+2111ad6e	Ubah ukuran jendela
+fe1dbdca	Memberikan ukuran jendela dalam piksel dan menempatkannya di tengah.
+8cb3f0ed	Pindahkan jendela ke layar lain
+5a9d6f00	Memindahkan jendela ke layar yang terhubung berikutnya.
+845c866d	Jaga jendela tetap di atas
+579a3731	Menjaga jendela di atas semua jendela lain, atau mengakhirinya.
+d8170dbe	Minimalkan semua jendela
+1e02cd78	Meminimalkan setiap jendela.
+1431bb18	Buka tampilan tugas
+93edca5c	Menampilkan semua jendela dan desktop virtual.
+64e46425	Buat desktop virtual
+db2576b5	Membuat desktop virtual baru dan beralih ke sana.
+8cb2ad09	Beralih desktop virtual
+0560e81d	Pergi ke desktop virtual berikutnya atau sebelumnya.
+234009ba	Buka pengaturan cepat
+c45890ad	Membuka pengaturan cepat Windows untuk Wi-Fi, suara, dan kecerahan.
+2563d866	Buka notifikasi Windows
+a68976ba	Menampilkan pusat notifikasi dan kalender Windows.
+76ad5f3c	Buka riwayat papan klip
+0bceebce	Menampilkan teks dan gambar yang disalin sebelumnya, jika Windows menyimpannya.
+398e45c3	Potong sebagian layar
+672db62a	Memulai alat Windows yang menyalin bagian layar yang dipilih.
+2f9ff899	Cari gambar
+66e68596	Membuka pencarian gambar di peramban.
+8373c956	Cari video
+37c1f81c	Membuka pencarian video di YouTube di peramban.
+2bb56e65	Cari berita
+07ff70e2	Membuka pencarian berita di peramban.
+6962e4e9	Cari musik
+72dd6c8f	Membuka pencarian di Spotify atau YouTube Music di peramban.
+20ccde85	Buka terjemahan
+81af8ee7	Membuka Google Translate di peramban dengan teks.
+62572e75	Buka petunjuk arah
+6bba7e9b	Membuka rute di Google Maps di peramban.
+97b6dede	Baca Wikipedia
+3b729756	Pengantar singkat artikel Wikipedia. Topik dikirim ke Wikipedia.
+f63606a4	Cari kata
+f866fc2a	Arti kata bahasa Inggris dari kamus gratis. Kata dikirim ke dictionaryapi.dev.
+bec079fc	Konversi mata uang
+8de7c654	Mengonversi antar mata uang dengan kurs hari ini, dari exchangerate-api.com.
+c243e51f	Baca waktu matahari terbit dan terbenam
+645a3125	Waktu matahari terbit, terbenam, dan jam siang di suatu kota.
+44a6e89b	Baca kualitas udara
+4d6408b0	Indeks kualitas udara, debu halus, dan UV di suatu kota.
+e39ca6c7	Daftar hari libur nasional
+327efdc2	Hari libur nasional mendatang di suatu negara.
+252276f1	Periksa situs web
+2268aa9f	Memberi tahu apakah situs web publik merespons, dan seberapa cepat.
+9e57088f	Baca umpan berita
+be394e73	Berita terbaru dari umpan RSS atau Atom.
+5b4d7ea8	Tambahkan ke papan klip
+2b7ff015	Menambahkan teks di bawah yang sudah ada di papan klip.
+871a8fb3	Kosongkan papan klip
+5ed811e7	Menghapus isi papan klip, misalnya kata sandi.
+69fdeda6	Rapikan teks yang disalin
+c6a7a7f7	Menghapus pemformatan, spasi ekstra, dan baris kosong dari teks di papan klip.
+046aff35	Simpan teks yang disalin sebagai catatan
+c5bd91e3	Membuat catatan dari teks di papan klip.
+b6b63293	Baca detail berkas
+4239f754	Ukuran, tipe, dan tanggal berkas atau folder di dalam folder yang diizinkan.
+f973c238	Ukur folder
+0f1054cb	Ukuran folder, jumlah berkas, dan subfolder terbesar.
+be490628	Hitung berkas berdasarkan tipe
+edabee43	Berapa banyak berkas setiap tipe yang ada di folder, dan ukurannya.
+77909548	Temukan berkas duplikat
+d9ceae09	Berkas dengan konten yang sama persis di folder yang diizinkan.
+b199a283	Temukan berkas berdasarkan tipe
+dca5f63c	Berkas dengan akhiran seperti pdf atau jpg di folder yang diizinkan, terbaru dahulu.
+d4cdabac	Temukan berkas lama
+6b70ea9a	Berkas yang tidak berubah dalam waktu lama, terbesar dahulu.
+4bf43a1e	Temukan folder kosong
+0577f0d4	Folder tanpa konten di folder yang diizinkan.
+365d3b77	Cari di dalam berkas
+062607db	Baris dari berkas teks yang berisi kata-kata tertentu.
+255fe0e2	Baca tabel
+a9992c29	Kolom, jumlah baris, dan baris pertama dari berkas CSV.
+c1dfc6b5	Bandingkan dua berkas
+15eb4df3	Baris yang berbeda antara dua berkas teks.
+7b40c027	Hitung checksum file
+cbaa35b8	Checksum SHA-256, untuk memeriksa unduhan.
+0ac9c1c3	Tambahkan ke dokumen
+01f48c41	Menambahkan teks ke akhir dokumen di folder Documents, NEXUS.
+97d442d4	Salin file sebagai cadangan
+242f3afe	Membuat salinan di samping file dengan tanggal hari ini di namanya.
+7fdfaa16	Kompres ke ZIP
+5b81a6a6	Mengemas file atau folder ke dalam ZIP di sampingnya. Tidak ada yang ditimpa.
+4c9ad327	Buka paket ZIP
+9da33b0d	Membuka paket ZIP ke folder baru di sampingnya. Program di dalamnya tidak dijalankan.
+730cc53a	Urutkan folder
+794b5fe5	Memindahkan file folder ke subfolder untuk gambar, dokumen, musik, dan sebagainya. Tidak ada yang dihapus atau ditimpa.
+6214a55c	Tampilkan file di foldernya
+c22bc113	Membuka Explorer dengan file yang dipilih.
+0d205d52	Ubah catatan
+68c55fe1	Memberikan judul atau teks baru pada catatan.
+b3eeda93	Buat beberapa tugas
+75d272ad	Menambahkan satu tugas untuk setiap baris teks.
+c412472d	Ganti nama tugas
+dc8a4c36	Memberikan judul baru pada tugas.
+9026cca4	Tetapkan waktu untuk tugas
+18f49823	Mengatur atau menghapus waktu tugas.
+1a661ebb	Menandai tugas sedang dikerjakan.
+d23d6f6d	Daftar yang jatuh tempo
+40fc2b76	Buka tugas yang terlambat atau jatuh tempo hari ini.
+86e2bf6b	Cari tugas
+081df2bb	Tugas yang judul atau detailnya mengandung kata-kata tertentu.
+da08f6ae	Ringkas tugas
+ad6906af	Berapa banyak tugas yang terbuka, terlambat, dan selesai minggu ini.
+585d8332	Hapus tugas selesai
+7a9c0d72	Menghapus semua tugas yang selesai dan dibatalkan secara permanen.
+d8bc094f	Pindahkan pengingat
+5b95bba0	Memindahkan pengingat beberapa menit dari sekarang.
+8c8262dd	Akhiri sesi fokus
+ae6fb482	Mengakhiri sesi fokus yang sedang berjalan lebih awal.
+3ac2f201	Daftar prompt tersimpan
+87feb509	Judul prompt tersimpan pengguna.
+b59e33cf	Simpan prompt
+1c9b8e3d	Menyimpan prompt untuk digunakan nanti. Kemudian muncul setelah garis miring di kolom pesan.
+27aeac66	Daftar fakta yang diingat
+590835c0	Semua yang diminta NEXUS untuk diingat.
+b8400616	Daftar pesan tersimpan
+c9391314	Pesan yang ditandai pengguna dengan bintang.
+3e41fbf9	Baca cara menggunakan NEXUS
+f0783ab7	Pesan, hari berturut-turut, kata, waktu fokus, dan model yang paling sering digunakan.
+b3280e2d	Daftar percakapan
+6f07b627	Percakapan terbaru beserta ID-nya.
+b487a6bf	Ganti nama percakapan
+49c5d128	Memberi judul baru pada percakapan.
+7670eec6	Sematkan percakapan
+25bad7e8	Menjaga percakapan di bagian atas daftar, atau menghilangkannya.
+1ad0e010	Pindahkan percakapan ke folder
+e61d73ea	Mengurutkan percakapan ke dalam folder daftar. Nama kosong akan menghapusnya dari foldernya.
+0c7d3c38	Hapus percakapan
+78764321	Menghapus percakapan dan pesannya secara permanen.
+18235bd7	Simpan percakapan sebagai catatan
+e6b1c575	Menyalin semua pesan dari percakapan ke catatan baru.
+afbc50d2	Buka pengaturan NEXUS
+05084212	Membuka satu halaman pengaturan NEXUS.
+93ba7bde	Buka alat NEXUS
+d6190f2a	Buka salah satu tampilan NEXUS.
+4278639f	Ubah ukuran NEXUS
+7a72e62f	Atur zoom, ukuran teks, atau ukuran ikon NEXUS dalam persen.
+9cbbf0fe	Tampilkan atau sembunyikan kartu
+07100c49	Menampilkan atau menyembunyikan satu kartu dari layar NEXUS.
+3bd1cfde	Nyalakan atau matikan pembacaan suara
+01c915d0	Membiarkan NEXUS mengucapkan jawabannya, atau menjaganya diam, dan mengatur kecepatannya. Hanya ketika pengguna meminta untuk menyalakan atau mematikan suara atau mengubah kecepatannya, bukan ketika mereka meminta bahasa.
+f5c0554f	Ubah cara NEXUS menjawab
+00aef3ab	Memilih gaya dari semua jawaban berikutnya.
+a255680e	Ubah bahasa NEXUS
+77d974c1	Mengganti menu dan tombol program ke bahasa lain dari lebih dari 200 bahasa. Hanya ketika pengguna meminta menu atau antarmuka. Jangan pernah ketika mereka ingin dijawab atau diajak bicara dalam bahasa: cukup jawab dalam bahasa itu.
+fa4f8260	Ubah pengaturan aksesibilitas
+0fb5af4a	Menyalakan atau mematikan salah satu bantuan aksesibilitas NEXUS.
+bea3b39e	Nyalakan atau matikan notifikasi NEXUS
+aca15e09	Memutuskan apakah NEXUS menampilkan notifikasi Windows dan memutar suara senyapnya.
+945c2be4	Atur kota untuk cuaca
+857424e2	Kota yang digunakan untuk cuaca dalam ringkasan. Namanya dikirim ke Open-Meteo.
+b457ff79	Berhenti berbicara
+48154e2a	Membisukan suara NEXUS seketika.
+b11a2886	Periksa pembaruan NEXUS
+500e38df	Tanyakan ke GitHub apakah ada versi NEXUS yang lebih baru.
+09985d5b	Baca tentang NEXUS
+eee6c01e	Versi, jumlah tindakan dan pintasan, serta pengaturan terpenting NEXUS.
+c7189025	Daftar model AI
+1e736de6	Penyedia yang terhubung dan model yang diketahui di komputer ini.
+12537912	Baca jendela
+a62287fd	Semua yang ada di jendela program: teks, kolom, tombol, dan tautan dengan nomor. Baca sebelum Anda menekan atau mengisi sesuatu, dan lagi setelah jendela berubah.
+e0ddb2e2	Baca layar
+aa906473	Semua kata yang terlihat di layar, dikenali dalam gambar di komputer ini. Untuk program yang tidak dapat membaca_jendela tidak dapat membaca.
+dc2c566c	Temukan sesuatu di layar
+a4be05df	Memberi tahu di mana tombol atau beberapa kata berada, dalam piksel.
+eaaacd0c	Baca jendela mana yang berada di depan
+516fc9ac	Judul, program, ukuran, dan lokasi jendela yang sedang dikerjakan pengguna.
+8596c62e	Baca teks yang dipilih
+79e326e3	Teks yang telah ditandai pengguna di program lain.
+dd44254b	Baca apa yang ada di bawah penunjuk
+ae982707	Nama dan jenis benda yang ditunjuk mouse.
+be3c4ad2	Tunggu sampai sesuatu muncul
+5caba048	Menunggu sampai tombol atau beberapa kata dapat dilihat di jendela.
+cd70a541	Tunggu sebentar
+94b05e7b	Tidak melakukan apa-apa selama beberapa detik, misalnya saat program dimulai.
+febe9c1e	Tekan tombol atau tautan
+3a26ffd2	Menekan sesuatu di jendela berdasarkan namanya, atau berdasarkan nomornya dari read_window.
+24bd83cb	Menekan beberapa kata di layar
+f2287bdb	Menekan tempat di mana beberapa kata dapat dilihat, di program yang tidak dapat dibaca oleh read_window.
+b8e2e8a7	Menekan titik di layar
+ac5ccbeb	Menekan lokasi dalam piksel, seperti yang diberitahukan oleh find_on_screen.
+8d2ca44d	Menggerakkan penunjuk mouse
+f837d167	Memindahkan penunjuk ke lokasi dalam piksel, misalnya untuk menampilkan tooltip.
+3a5ee0ed	Menyeret dengan mouse
+9891c011	Menahan tombol mouse di satu tempat dan melepaskannya di tempat lain, untuk memindahkan, menandai, atau menggambar sesuatu.
+25dca54c	Menggulir
+69922f91	Menggulir di dalam jendela.
+967c9650	Mengetik teks
+5930fb0d	Mengetik teks di tempat kursor di program lain.
+f8e29cac	Memasukkan atau mengganti teks
+5d5f2ac2	Menempatkan teks di kursor sekaligus, atau menggantikan teks yang ditandai. Lebih baik daripada mengetik untuk lebih dari satu kalimat.
+53e7f5c8	Mengisi kolom
+249e5c7a	Menulis ke kolom jendela, yang diberikan berdasarkan namanya atau nomornya dari read_window.
+f013b212	Mengisi formulir
+9517aea6	Mengisi beberapa kolom. Satu baris untuk setiap kolom, seperti Nama: Ann.
+e24fe528	Tekan tombol
+0917223f	Menekan tombol atau kombinasi di jendela, seperti Enter, Tab, Escape, F5 atau Ctrl+Shift+T.
+aeb9aa08	Menggunakan perintah biasa
+e817700b	Melakukan perintah yang hampir ada di setiap program atau peramban: salin, tempel, batal, simpan, cari, tab, kembali, muat ulang, dan sebagainya.
+0b664035	Memilih dari daftar tarik-turun
+5ca2737b	Membuka daftar tarik-turun di jendela dan memilih entri.
+bd32aec9	Mengatur kotak centang
+e3edb3c5	Menghidupkan atau mematikan kotak centang atau sakelar di jendela.
+f90bb5da	Menggunakan menu
+ce6238d9	Menelusuri menu program, seperti File > Simpan sebagai.
+c8c8abc9	Menunjukkan lokasi sesuatu
+7420b44d	Menggambar bingkai di sekitar tombol atau beberapa kata, untuk menunjukkan kepada pengguna tempat untuk menekan.
+318659d9	Menggambar di layar
+2e4c8f7b	Menggambar bingkai, lingkaran, panah, garis atau teks singkat di atas segalanya. Ini menghilang sendiri dan klik melewatinya.
+ef5d66b1	Menghapus gambar
+94863504	Menghapus semua yang telah digambar NEXUS di layar.
+0aa7e3dc	Mencari teks yang dipilih di web
+64a61d08	Membuka pencarian web untuk teks yang ditandai pengguna.
+ff93f949	Membacakan teks yang dipilih dengan suara
+d4eefa80	Bacakan teks yang Anda sorot di program lain.
+f5f88c1a	Simpan teks yang dipilih sebagai catatan
+98586920	Buat catatan dari teks yang Anda sorot.
+e39c6e9d	Pindahkan jendela
+713e2a5d	Letakkan sudut kiri atas jendela pada posisi piksel.
+62a8a1d9	Susun semua jendela
+24bf7d80	Letakkan semua jendela terbuka berdampingan dan di bawah satu sama lain.
+d9b07570	Minimalkan semua jendela lainnya
+79e1f551	Meninggalkan satu jendela terbuka dan meminimalkan sisanya.
+31f4e669	Tutup semua jendela dari sebuah program
+2624d7c7	Meminta setiap jendela dari sebuah program untuk ditutup.
+423919c2	Jadikan jendela transparan
+fc2dfffb	Membiarkan apa yang ada di belakang jendela terlihat. 0 membuatnya solid kembali.
+6a00788f	Tutup desktop virtual
+6d734726	Menutup desktop virtual saat ini. Jendelanya berpindah ke yang berikutnya.
+6be6cb29	Buka menu Mulai
+e9443a90	Membuka atau menutup menu Mulai.
+e9faed76	Buka pemilih emoji
+f0529ebe	Membuka jendela dengan emoji, simbol, dan gambar Windows.
+f451552e	Pilih cara layar digunakan
+87c01d18	Buka pilihan antara satu layar, keduanya, atau layar diperluas.
+711cff04	Ambil gambar satu jendela
+2c6c821f	Menyimpan gambar satu jendela di Pictures, NEXUS.
+f33098be	Daftar volume program
+c8f8333c	Program yang menggunakan pengeras suara, dengan volumenya masing-masing.
+f92a864d	Ubah volume satu program
+9ea5d6b0	Membuat satu program lebih keras atau lebih pelan.
+14b5789c	Bisukan satu program
+fee7611d	Membisukan satu program atau membiarkannya terdengar lagi.
+57e6d1d9	Baca apa yang sedang diputar
+2b72f118	Judul, artis, dan posisi musik atau video yang sedang diputar.
+70b58de8	Pindahkan tombol taskbar
+92725ad0	Menempatkan tombol taskbar di kiri atau di tengah.
+c21ae19f	Tampilkan atau sembunyikan ekstensi file
+30d4d1ad	Menentukan apakah Explorer menampilkan ekstensi seperti .docx.
+97ef5236	Tampilkan atau sembunyikan file tersembunyi
+33c6ca3b	Menentukan apakah Explorer menampilkan file tersembunyi.
+37e5636e	Ubah kecepatan mouse
+abaaa937	Membuat penunjuk mouse lebih cepat atau lebih lambat.
+4cb332b3	Tukar tombol mouse
+36399abf	Tukar tombol mouse kiri dan kanan untuk pengguna kidal, atau kembalikan.
+0309dd77	Letakkan tautan di desktop
+64bb39c0	Membuat tautan ke halaman web di desktop.
+e3e88657	Baca tanggal dan waktu
+a654cdfc	Tanggal, waktu, zona waktu, dan minggu kalender.
+9d630e78	Izinkan pengguna memilih berkas
+7139b7f1	Membuka jendela berkas Windows. Berkas yang dipilih kemudian dibaca dan dapat digunakan untuk sisa sesi.
+ef6489ee	Izinkan pengguna memilih folder
+1b7e9dfb	Membuka jendela folder Windows. NEXUS kemudian dapat menggunakan berkas di folder yang dipilih.
+3db45afb	Buat dokumen Word
+049fcc92	Menulis berkas Word dari Markdown dengan judul, daftar, dan tabel ke Documents, NEXUS.
+111cea19	Buat spreadsheet Excel
+2b86784b	Menulis berkas Excel dari baris yang dipisahkan oleh baris dan titik koma, atau tabel Markdown. Baris # Nama memulai lembar kerja baru, dan = memulai rumus.
+52f9dc21	Buat presentasi PowerPoint
+c2e72ab5	Menulis slide dari Markdown. Setiap judul # atau ## memulai slide.
+7fb986cc	Buat PDF
+b8dbe64e	Menulis PDF dari Markdown dengan judul, daftar, dan tabel ke Documents, NEXUS.
+411b5491	Buat berkas teks
+b3d49354	Menulis berkas teks jenis apa pun yang tidak berbahaya, seperti json, xml, yaml, svg, tex, ics, atau srt. Program dan skrip ditolak.
+0e6f0428	Konversi dokumen
+0664171e	Tulis dokumen yang dapat dibaca dalam format Word, PDF, HTML, Markdown, teks, Excel, atau CSV di sebelahnya.
+3c9a29b8	Baca spreadsheet
+319d38cc	Baris dari satu lembar file Excel atau OpenDocument, beserta nama semua lembar.
+4afbf8ee	Ringkas sebuah kolom
+f179ee4f	Jumlahkan, rata-rata, terkecil, dan terbesar dari angka dalam spreadsheet atau file CSV.
+8d615e58	Ganti kata dalam sebuah file
+13d40b2b	Mengganti kata dalam file teks setelah membuat salinannya.
+4d3b34b8	Tambahkan ke file
+d7e939ea	Menambahkan teks di akhir file teks di folder yang diizinkan.
+f556593c	Ganti nama beberapa file
+91d9ff43	Mengganti sebagian nama semua file dalam folder. Tidak ada yang ditimpa.
+8917e50f	Daftar isi arsip
+99864fbe	Nama dan ukuran file dalam ZIP.
+781bdef8	Baca file dalam arsip
+e42d9f88	Membaca satu file dalam ZIP tanpa mengekstraknya.
+f9d91b4c	Gabungkan file PDF
+273c2aca	Menyusun beberapa file PDF secara berurutan menjadi satu file baru. Satu jalur per baris.
+d6f9475e	Ambil halaman dari PDF
+f89f7b10	Menulis beberapa halaman PDF ke dalam file baru.
+b8b7fe07	Putar halaman PDF
+c43042aa	Membalik semua halaman PDF dan membuat berkas baru.
+57494299	Hitung halaman PDF
+1e55141f	Jumlah halaman PDF.
+ecfac3b0	Masukkan gambar ke PDF
+0a4ec024	Membuat PDF dengan satu gambar per halaman. Satu jalur per baris.
+91f9d2e1	Baca teks dalam gambar
+fcc92aa7	Mengenali kata-kata dalam foto, pemindaian, atau tangkapan layar di komputer ini.
+41595e35	Baca detail gambar
+df75fc64	Lebar, tinggi, dan ukuran gambar.
+a1a1dd45	Konversi gambar
+4033fbbb	Menyimpan gambar lagi sebagai png, jpg, bmp, tiff, atau gif. Juga membaca foto HEIC jika Windows dapat.
+c28618c8	Ubah ukuran gambar
+0ef818cd	Menyimpan salinan gambar yang lebih kecil atau lebih besar.
+037e933f	Putar gambar
+00540977	Menyimpan salinan gambar yang diputar.
+5217723f	Potong bagian dari gambar
+06fd4680	Menyimpan bagian dari gambar ke berkas baru.
+300f9d70	Rekam suara
+be15079e	Mengubah ucapan dalam berkas audio atau video menjadi teks, dengan pengenalan ucapan yang dipilih di pengaturan.
+132719bc	Siapkan pesan WhatsApp
+a9ed144e	Buka WhatsApp dengan pesan. Anda kirim.
+7ea81559	Siapkan pesan teks
+6b71db07	Buka program pesan teks dengan pesan. Anda kirim.
+878c3ec1	Siapkan panggilan
+52c88f3d	Buka program telepon Windows dengan nomor. Anda mulai panggilan.
+766976fb	Serahkan acara ke program kalender lain
+bd6919df	Buka acara di Outlook atau program kalender Windows lain, di mana Anda menyimpannya. Hanya jika Anda menamai program tersebut. Jika tidak, gunakan create_event.
+07286c78	Buat kartu kontak
+24a5d38c	Membuat dan membuka berkas kontak, sehingga dapat disimpan.
+e34c3db8	Cari di situs web
+57cb87e0	Membuka pencarian situs terkenal di peramban.
+1aeeee5a	Buka aplikasi web
+f4ae910e	Membuka aplikasi web terkenal, atau dokumen kosong baru di dalamnya.
+31b2a9f9	Mulai percakapan lisan
+44554e2c	Membuka jendela kecil tempat NEXUS mendengarkan dan menjawab dengan suara.
+951488ca	Buat catatan rapat
+f10a24c4	Mencatat apa yang dikatakan dalam panggilan, rapat, atau pelajaran, dari mikrofon dan suara komputer, dan merangkumnya saat dihentikan. Gunakan stop untuk mengakhirinya.
+124aecf2	Atur jendela NEXUS
+31a9407e	Pindahkan bilah sisi ke kiri, ke kanan, biarkan bebas, atau kembalikan semua kartu ke tempatnya.
+b6ad6719	Ubah model AI
+99c37e07	Ubah model yang menjawab, berdasarkan sebagian namanya.
+1cfecbb7	Aktifkan atau nonaktifkan peralihan model otomatis
+9ad2c23e	Menentukan apakah model lain menjawab jika yang dipilih tidak bisa.
+16a1f6fa	Ubah bilah sisi
+acc606d8	Membuat bilah sisi NEXUS lebar atau sempit.
+7cf2e5ef	Cerah
+82a4ba39	Sebagian berawan
+ec159250	Berawan tebal
+047e09df	Berkabut
+8e2c1e4d	Gerimis
+09d001f3	Hujan
+04b0f712	Salju
+77b394c8	Gerimis
+e135e0f1	Gerimis salju
+851893f2	Badai petir
+cc200e59	Tidak diketahui
+9232fda1	Penyimpanan hampir penuh
+327fa1ae	Penyimpanan sedang terisi
+03228ef9	Memori hampir penuh
+6e363a91	Penggunaan memori tinggi
+a4346501	Prosesor sangat sibuk
+fd9aa960	Baterai lemah
+3fca2efb	Komputer terlalu panas
+da1824f1	Mulai ulang akan membantu
+190d4dbb	Tempat Sampah dapat dikosongkan
+67751f62	Sesi fokus dimulai
+884a395f	Sesi fokus selesai
+ccb7e1a4	Baca status sistem
+d6b70e5f	Daftar program yang berjalan
+bbcfff6c	Buka kalender
+cd7294c1	Cari berkas
+53c0467c	Buka berkas
+dba6ac72	Buat catatan
+ef84df6b	Buat tugas
+e55b3b13	Daftar tugas
+040ec436	Selesaikan tugas
+18ad97b8	Buat pengingat
+c59f267c	Tulis dokumen
+cfd2091e	Jalankan alur kerja
+24453b09	Hapus berkas
+088d7200	Bacaan CPU, memori, disk, baterai, jaringan, dan waktu aktif komputer ini. Gunakan untuk pertanyaan tentang kondisi komputer.
+b0d3d4b5	Program yang berjalan beserta penggunaan CPU dan memorinya, dari memori terbesar.
+8e5d9cdf	Membuka aplikasi terinstal dari menu Mulai.
+706f11c3	Membuka halaman web di peramban default.
+b52a00e7	Menampilkan kalender NEXUS dengan tugas dan pengingat.
+d44af8ec	Mencari berkas berdasarkan nama di folder yang telah diizinkan pengguna.
+970338bd	Mencari teks dokumen di folder yang telah diizinkan pengguna. Mengembalikan kutipan yang cocok.
+ef909075	Membaca berkas teks, kode, PDF, atau Word di folder yang diizinkan.
+c2606425	Membuka berkas di aplikasi defaultnya. Program dan skrip ditolak.
+c6b41f28	Menyimpan catatan di NEXUS.
+eb638be6	Menambahkan tugas ke linimasa misi.
+7d7d6e57	Mendaftar tugas pengguna beserta ID dan statusnya.
+c45a3cea	Menandai tugas sebagai selesai.
+0903123d	Membuat pengingat yang menampilkan notifikasi Windows pada waktu yang ditentukan.
+0d43e5ee	Membuat dokumen baru di folder NEXUS di dalam Dokumen. Berkas yang sudah ada tidak akan pernah ditimpa.
+66dbddf5	Menjalankan salah satu alur kerja yang disimpan pengguna berdasarkan nama.
+0dc54fd8	Memindahkan berkas ke Recycle Bin.
+37ff9bf7	Sangat kecil dan cepat. Baik untuk pertanyaan singkat.
+9c7bc964	Asisten umum cepat yang dapat menggunakan alat desktop.
+f4667ea4	Penalaran dan matematika yang kuat untuk ukurannya.
+871e1e70	Model multibahasa kecil yang membaca gambar.
+867d7aad	Asisten ringkas dengan input gambar dan alat.
+691b6c44	Seimbang: alat, gambar, kode, dan banyak bahasa.
+e18d7d5e	Penulisan dan input gambar yang menyenangkan. Tidak dapat menggunakan alat desktop.
+9a59e38e	Gemma yang lebih efisien dengan gambar dan alat.
+52f82a3d	Jawaban berkualitas lebih tinggi. Membutuhkan komputer yang mumpuni.
+9289729f	Penalaran dan pengkodean yang kuat.
+efed2b2c	Penulisan dan pemahaman gambar berkualitas tinggi.
+328e82ae	Berjalan sepenuhnya di kartu grafis
+d05f0757	Berjalan di prosesor
+7b8865f7	Berjalan di prosesor, menggunakan banyak memori
+027a3f9c	Membutuhkan memori lebih dari yang dimiliki komputer ini
+623c7f5d	Tugas selesai
+9717ae35	Alur kerja dimulai
+d0504421	Alur kerja selesai
+07bcf239	Percakapan baru dimulai
+81d72bb9	Respons AI diterima
+41dd92ae	Balasan dihentikan
+1f7b826c	Konteks percakapan diperbarui
+4049a6fc	Model terinstal
+c00ac2bf	Pengunduhan model dihentikan
+2aacceaa	Model dihapus
+ac15192b	Suara terinstal
+639d1671	Bahasa ditingkatkan
+4e52cadc	Tugas dibuat
+7a16e1d1	Folder diizinkan
+74884fd3	Cadangan dibuat
+0f8fcec7	Cadangan dipulihkan
+228d76f1	Data dibersihkan
+a6757b5d	Kalender diimpor
+0aa1783f	Runtime AI lokal dimulai
+02e2824a	File model ditambahkan
+920d5d9c	Runtime AI lokal terinstal
+f26b1a52	Catatan rapat dimulai
+cc559192	Catatan rapat siap
+3b99e078	Pemantau sistem aktif
+ef93f211	Dilanjutkan dari tidur
+86a1de51	Informasi sistem diperbarui
+ce0bdf74	Plugin ditambahkan
+ed96531b	Model AI ditemukan dan dipilih
+40729b73	Penyedia AI terhubung
+ee802df5	Pembaruan telah diunduh
+676409df	Pembaruan tersedia
+a41be8c3	Pengenalan ucapan offline terinstal
+980ac055	Data rusak telah disisihkan
+3055a4dc	Penggunaan CPU tinggi
+16728147	Penggunaan memori tinggi
+55dd3c28	Ruang disk rendah
+e774d890	Baterai lemah
+32bc0ad0	Baca kalender
+d02f0168	Janji temu dan acara pengguna antara dua tanggal, dari semua kalender di NEXUS. Gunakan untuk setiap pertanyaan tentang apa yang direncanakan, seperti hari ini, besok, atau minggu depan.
+3e842db9	Temukan acara
+e40d3916	Mencari kalender pengguna untuk kata-kata dalam judul, tempat, atau catatan.
+980487c5	Temukan waktu luang
+40a9b6c4	Jam luang dalam sehari di antara acara dalam kalender.
+f91f77ab	Tambahkan acara
+5b98f10a	Menulis acara ke kalender pengguna di NEXUS.
+5d014549	Hapus acara
+df6437cc	Menghapus acara dari kalender pengguna sendiri. Acara berulang dihapus sepenuhnya.
+d3ad49bd	Sangat kecil dan sering salah. Hanya untuk komputer dengan memori sedikit.
+1707daaa	Jawaban cepat dalam berbagai bahasa di laptop biasa.
+2d4225e2	Jawaban lebih baik dan penggunaan aksi yang lebih baik. Untuk komputer dengan memori 16 GB atau kartu grafis.
+7dda733e	Sehari-hari
+ab55c08b	Pengetahuan
+cbf40866	Berita
+52f50eae	Beranda
+d1d11cf8	Waktu luang
+dbc51e80	Pekerjaan
+b34b4bef	Keuangan
+7bef93ba	Pengembang
+cd0cf113	Server
+de9c06c8	Program
+a1f3dd10	Wikipedia
+ecfe9578	Mencari Wikipedia dalam bahasa apa pun dan memberi tahu apa yang terjadi pada hari tertentu dalam sejarah.
+cebbdd9a	Cari Wikipedia
+78ecd07d	Menemukan artikel Wikipedia bahasa Inggris dengan ringkasan singkat.
+c379fce1	Apa yang terjadi hari ini
+41720ade	Peristiwa penting dalam sejarah pada hari tertentu dalam setahun.
+d9d036b1	Buku
+bc4bcc35	Menemukan buku, penulis, dan tahun di Open Library, serta buku audio gratis dari LibriVox.
+b0147df0	Cari buku
+b0bffbc6	Mencari buku berdasarkan judul, penulis, atau subjek.
+3fbb04e0	Cari buku audio gratis
+d037fa22	Mencari buku audio gratis yang dibacakan oleh relawan.
+bace9260	Makalah ilmiah
+043ba4c8	Mencari makalah ilmiah beserta penulis dan tautan di Crossref dan Europe PMC.
+e3dd2009	Cari makalah
+b24d4804	Mencari makalah ilmiah tentang subjek apa pun.
+8fb818f8	Cari makalah medis
+e85e82e1	Mencari makalah tentang kedokteran dan biologi beserta ringkasannya.
+3b0abd79	Kata dan rima
+c5b738e2	Sinonim, antonim, rima, dan kata yang sesuai makna, dalam bahasa Inggris.
+b92b1078	Cari sinonim
+e2bf4f47	Kata-kata dengan arti yang sama atau serupa.
+5062452c	Cari antonim
+4bd58935	Kata-kata dengan arti berlawanan.
+c6914d06	Cari rima
+c5fd764a	Kata-kata yang berima.
+986cc064	Cari kata untuk suatu makna
+4fe22f2f	Kata yang dicari seseorang, dari deskripsi.
+55d54d8f	Penerjemah
+f8634350	Menerjemahkan teks singkat antar banyak bahasa dengan MyMemory, juga saat model AI kurang memahami bahasa tersebut.
+a412eafc	Terjemahkan dengan MyMemory
+ab0a7618	Menerjemahkan teks singkat, hingga 500 huruf.
+55913b33	Hewan dan tumbuhan
+bb0a916e	Nama, keluarga, dan gambar hewan serta tumbuhan dari iNaturalist.
+243b4f99	Temukan hewan atau tumbuhan
+57e3c86b	Nama umum dan ilmiah, jumlah penampakan, dan teks singkat.
+3436d982	Negara dalam angka
+61b4af45	Populasi, ekonomi, harapan hidup, dan lainnya untuk setiap negara, dari World Bank.
+cce100fb	Angka suatu negara
+5a81df50	Satu data suatu negara selama bertahun-tahun.
+39b6eb2d	Alkitab
+a887b55b	Membaca ayat dan pasal Alkitab dalam beberapa terjemahan.
+371c5b8c	Baca pasal Alkitab
+d4a64bf3	Teks dari sebuah ayat atau pasal.
+428be4a0	Al-Qur'an
+781cdd67	Membaca ayat Al-Qur'an dalam bahasa Arab dan terjemahan.
+a9993c80	Baca ayat Al-Qur'an
+9bfb7719	Teks dari satu ayat.
+91fb442a	Seni
+2cb0782a	Karya seni dengan seniman dan tahun dari Art Institute of Chicago.
+ed4dd808	Cari karya seni
+419be4d2	Menemukan lukisan dan karya lain berdasarkan seniman, judul, atau subjek.
+eebe77c0	Berita teknologi
+bc387346	Apa yang dibaca orang di bidang teknologi: Hacker News dan DEV.
+48bd97e0	Baca halaman depan Hacker News
+1c1da77a	Kisah teknologi yang paling banyak dibaca hari ini.
+9468af8c	Cari berita teknologi
+2f4e6433	Menemukan kisah dan diskusi tentang teknologi.
+47076a29	Temukan artikel untuk pengembang
+ef2890e6	Artikel baru di DEV tentang suatu subjek.
+c1c43225	Antariksa
+7aa5823c	Peluncuran roket, berita dari luar angkasa, dan posisi stasiun luar angkasa saat ini.
+4445ada2	Baca berita dari luar angkasa
+3190ad23	Artikel terbaru tentang penerbangan antariksa.
+a732b7fb	Peluncuran roket berikutnya
+39740cf4	Peluncuran roket berikutnya di dunia.
+e2ad92a9	Di mana stasiun luar angkasa
+dec1b995	Posisi, ketinggian, dan kecepatan Stasiun Luar Angkasa Internasional.
+85232ea9	Gempa Bumi
+d9c1a766	Gempa bumi terbaru di dunia, dilaporkan oleh USGS.
+c33ffc5c	Gempa Terbaru
+db160344	Gempa beberapa hari terakhir, terbaru di atas.
+1ea50394	Resep
+f1b16994	Resep dari seluruh dunia dengan bahan dan langkah-langkah.
+d919c9f1	Cari Resep
+600c29ff	Mencari resep berdasarkan nama hidangan.
+5131c78e	Sarankan Hidangan
+61d53fd5	Resep acak untuk Anda yang bingung mau masak apa.
+1e4b5eb5	Masak dengan Bahan
+866ba05b	Hidangan yang menggunakan bahan tertentu.
+b557c263	Produk Makanan
+b9e592d9	Bahan, nutrisi, dan Nutri-Score makanan kemasan, berdasarkan barcode, dari Open Food Facts.
+942e4bef	Cari Produk Makanan
+a3d1877c	Bahan dan nutrisi produk berdasarkan barcode-nya.
+7eb9f802	Musik dan Podcast
+ad34f4a7	Mencari lagu, album, dan podcast di katalog Apple.
+62a04824	Cari Lagu
+7080a35f	Lagu berdasarkan judul atau artis, beserta album dan tahunnya.
+5a879a33	Cari podcast
+0fe713f4	Podcast tentang suatu topik.
+5675f954	Radio
+770e0f9f	Lebih dari 50.000 stasiun radio dunia, diputar di browser Anda.
+7bb91dca	Cari stasiun radio
+b48ad6a9	Mencari stasiun radio berdasarkan nama.
+6fe4297b	Stasiun radio suatu negara
+56e61833	Stasiun radio paling populer di suatu negara.
+aad6b358	Serial TV
+a4d8c71e	Serial beserta alur cerita, status, dan episode berikutnya, dari TVmaze.
+ba3d854e	Cari serial TV
+d160ec4d	Tentang apa serial tersebut, kapan tayang, dan bagaimana peringkatnya.
+9c1f25de	Episode berikutnya dan terakhir
+d3733a51	Episode terakhir dan episode berikutnya dari sebuah serial.
+92f82c07	Video game
+1071c3b7	Harga dan penawaran game PC di Steam dan toko lainnya.
+42a6bcf9	Cari penawaran untuk game
+93c08837	Harga termurah untuk game PC.
+cf29479e	Cari game di Steam
+7e7c5c88	Mencari game di toko Steam beserta harganya.
+fc920d67	Lelucon dan kuis
+53dc11e6	Lelucon bersih, pertanyaan kuis, kata-kata bijak, dan fakta tak berguna.
+fe662c3c	Ceritakan lelucon
+c223847e	Sebuah lelucon bersih.
+ea7aee76	Ajukan pertanyaan kuis
+27e1c501	Pertanyaan kuis dengan jawaban benar dan salah. Ajukan satu per satu dan jangan berikan jawabannya.
+f26ab581	Kutipan kata bijak
+832c6010	Sebuah ucapan dari tokoh terkenal.
+e48e33d7	Ceritakan fakta tak berguna
+d0299af0	Sebuah fakta mengejutkan.
+15baa96f	Harga mata uang kripto
+ef43ba35	Harga Bitcoin dan ribuan koin lainnya saat ini, dari CoinGecko. Hanya untuk informasi.
+03608acc	Baca harga koin
+6eeaf09a	Harga saat ini dan perubahan selama 24 jam.
+b0071a7a	Cari koin
+bd9ea282	Nama yang diketahui CoinGecko untuk sebuah koin.
+aacbb2c9	Pekerjaan jarak jauh
+4d9debc9	Posisi terbuka yang dapat dilakukan dari mana saja, dari Remotive.
+ee00dbac	Cari pekerjaan jarak jauh
+8e796455	Posisi jarak jauh terbuka untuk suatu profesi.
+b22dd5f2	GitHub
+e6633d07	Menemukan proyek, rilis, dan isu di GitHub. Dengan token, ia juga dapat menulis isu.
+7e4e0506	Token akses
+df148d49	Hanya diperlukan untuk menulis isu dan melihat proyek pribadi. GitHub, Pengaturan, Pengaturan pengembang, Token akses pribadi.
+fbde25ac	Cari proyek di GitHub
+6bb8c839	Menemukan proyek sumber terbuka.
+6c0a6166	Rilis terbaru sebuah proyek
+bf30f92b	Versi, tanggal, dan catatan rilis terbaru.
+307a610a	Baca isu sebuah proyek
+54a79ba8	Isu terbuka dari sebuah proyek.
+1c9fa384	Buat isu di GitHub
+2d68f728	Membuat isu baru dalam sebuah proyek. Memerlukan token.
+124f4ba5	Paket kode
+3972c86b	Versi dan deskripsi paket untuk JavaScript, Python, dan Rust.
+9d92c002	Cari paket JavaScript
+012dc306	Menemukan paket di npm.
+2da952d2	Cari paket Python
+2e26b0e5	Versi dan deskripsi paket di PyPI.
+36ca144d	Cari paket Rust
+b1825707	Menemukan paket di crates.io.
+f6ac2f83	Stack Overflow
+63858f9a	Pertanyaan dan jawaban para programmer.
+8f3226ed	Cari di Stack Overflow
+106a24f7	Temukan pertanyaan beserta jumlah jawabannya.
+df948dd4	Nama internet
+78c37503	Siapa yang mendaftarkan nama internet, sampai kapan, dan ke alamat mana nama tersebut mengarah.
+30e7e1aa	Cari nama internet
+45a667f7	Tanggal pendaftaran dan status domain.
+fb790e2d	Cari alamat sebuah nama
+e0de1e64	Entri DNS sebuah domain.
+be79dfb0	Tautan pendek
+fc6c4634	Membuat alamat pendek dari yang panjang dengan is.gd.
+66ee3d7b	Persingkat tautan
+c32d5b48	Membuat alamat pendek. Yang panjang dikirim ke is.gd dan menjadi publik.
+76aec480	Kode pos
+7f5b3fda	Kota mana yang termasuk dalam kode pos.
+99a7a8b8	Cari kode pos
+d7346438	Kota dan wilayah dari kode pos.
+cb87b431	Ketinggian dan sungai
+5b02fb1b	Ketinggian di atas laut, gelombang, dan aliran sungai untuk setiap titik di peta, dari Open-Meteo.
+2c64be33	Ketinggian di atas permukaan laut
+e5fba194	Ketinggian suatu tempat dalam meter.
+533b541f	Gelombang di pantai
+ba124cd0	Ketinggian dan arah gelombang saat ini.
+bd7b8ef7	Tempat di peta
+d086e00b	Menemukan alamat dan tempat beserta posisinya di OpenStreetMap.
+47ba9456	Cari tempat
+cd06fe54	Alamat dan posisi suatu tempat.
+30f020ac	Pesan ke ponsel saya
+640085c9	Mengirim pesan dari NEXUS ke ponsel Anda dengan aplikasi gratis ntfy. Tidak perlu akun.
+2b6d6fa5	Topik rahasia Anda
+f65b4450	Instal aplikasi ntfy di ponsel Anda, tekan tambah dan masukkan kata panjang yang tidak bisa ditebak siapa pun. Masukkan kata yang sama di sini.
+82436d4e	Kirim pesan ke ponsel saya
+5f114359	Mengirim pesan singkat ke ponsel pengguna sendiri.
+888a3b76	Telegram
+5574b4dd	Mengirim pesan ke diri sendiri atau grup melalui bot Telegram Anda sendiri.
+c8306daf	Token bot Anda
+9e2d4838	Tulis ke @BotFather di Telegram, kirim /newbot dan salin tokennya.
+2d38b5bc	Nomor obrolan
+68ab4f10	Tulis ke bot Anda terlebih dahulu. @userinfobot memberi tahu Anda nomor Anda sendiri.
+2258ed1c	Kirim pesan Telegram
+748ed404	Mengirim pesan melalui bot pengguna.
+c839636f	Discord
+77f93d68	Memposting pesan di saluran server Discord Anda.
+10370e46	Alamat webhook
+355ebf47	Di Discord, buka pengaturan saluran, Integrasi, Webhook, dan salin alamatnya.
+72ebb7d0	Posting di Discord
+0ef36088	Memposting pesan di saluran pengguna.
+90582dc7	Slack
+f830da7c	Memposting pesan di saluran ruang kerja Slack Anda.
+6467ecf4	Di api.slack.com/apps, buat aplikasi, aktifkan Incoming Webhooks, dan salin alamatnya.
+c906d840	Posting di Slack
+6ac8f76b	Todoist
+3e9e74b0	Membaca dan menambahkan tugas di Todoist.
+b72c4cb2	Token API
+52155fa1	Todoist, Pengaturan, Integrasi, Pengembang.
+721ae497	Baca tugas Todoist saya
+5fa85de4	Tugas terbuka pengguna di Todoist.
+d5f82efd	Tambahkan tugas ke Todoist
+4d4ca234	Menambahkan tugas di Todoist.
+ffaa2524	Notion
+054b5bec	Mencari halaman Anda di Notion dan menambahkan catatan.
+42e06673	Rahasia integrasi
+16d43b2d	Di notion.so/my-integrations buat integrasi dan salin rahasianya. Kemudian bagikan halaman Anda dengannya.
+f31a5da1	ID halaman untuk catatan baru
+2c8bc1be	32 karakter terakhir di alamat halaman.
+63fe69e9	Cari di Notion
+7beb977a	Menemukan halaman yang dibagikan pengguna dengan koneksi ini.
+3592cdde	Tambahkan halaman di Notion
+6a04f4ca	Menambahkan halaman dengan teks di bawah halaman yang dipilih.
+36a11db6	Home Assistant
+bd0dac70	Lampu, colokan, pemanas, dan sensor rumah Anda.
+700560f3	Alamat
+942cfdec	Contoh: http://homeassistant.local:8123
+765ca26f	Token akses jangka panjang
+8c0a7f72	Di Home Assistant buka profil Anda, Keamanan, Token akses jangka panjang.
+dda3e6a4	Baca perangkat di rumah
+c2db76e1	Status lampu, colokan, atau sensor di rumah pengguna.
+6c6c62b6	Daftar perangkat di rumah
+2056c922	Semua perangkat beserta statusnya.
+2a9fd088	Ganti perangkat di rumah
+501556ed	Menghidupkan atau mematikan perangkat.
+7c15fe1e	Zapier, Make dan IFTTT
+b221856b	Memulai otomatisasi Anda sendiri di Zapier, Make, n8n atau IFTTT, yang menjangkau ribuan layanan lainnya.
+126c56ce	Buat pemicu jenis "Webhook" di sana dan salin alamatnya.
+7d64200e	Mulai otomatisasi saya
+1d6d7077	Mengirim teks ke otomatisasi yang telah dibuat pengguna.
+ffa34bf9	DeepL
+5452296a	Terjemahan yang sangat baik dengan kunci DeepL gratis Anda sendiri.
+35201ffb	Kunci API DeepL Gratis
+082a9440	Buat akun gratis di deepl.com/pro-api dan salin kuncinya.
+795913e9	Terjemahkan dengan DeepL
+32dc3442	Menerjemahkan teks.
+a33cfafb	Wolfram Alpha
+03b09a4b	Jawaban pasti dalam matematika, fisika, dan fakta, dengan kunci gratis Anda sendiri.
+df5f2d89	ID Aplikasi
+c8b1f2d7	Buat aplikasi untuk LLM API di developer.wolframalpha.com dan salin ID Aplikasi.
+c436672e	Tanyakan Wolfram Alpha
+a623d7b0	Menghitung dan menjawab pertanyaan dengan fakta.
+9336685e	Asisten belajar
+22a8befc	Perintah belajar: uji saya, kartu kilas, jelaskan seperti guru, rencana belajar.
+d5e00d09	Uji saya tentang suatu subjek
+b6410212	Buat kartu kilas
+2d93c7fb	Jelaskan seperti guru yang sabar
+48308951	Buat rencana belajar
+de5b772a	Ringkas untuk ujian
+96ffa6e5	Asisten penulisan
+8ad0583d	Perintah untuk teks: koreksi, buat sopan, perpendek, balas email.
+ba2df939	Koreksi teks
+b40f99f0	Buat teks menjadi sopan
+4a56b842	Perpendek teks
+e6bd7a26	Balas email
+22cf2e68	Pencarian kerja
+b64c57a3	Perintah untuk aplikasi: CV, surat lamaran, latihan wawancara.
+d3d0037c	Tingkatkan CV saya
+482f1058	Tulis surat lamaran
+d61ce834	Latih wawancara
+8ec4b7fe	Asisten pemrograman
+8608275f	Perintah untuk kode: tinjau, jelaskan, tes, temukan kesalahan.
+543d196a	Tinjau kode
+c8b606d9	Buat tes
+04e7f201	Temukan kesalahan
+5bdac40b	Buat pola pencarian
+0aa30322	Kerja dan perencanaan
+eeefc10b	Perintah untuk kantor: notulen, keputusan, rencana, ide.
+8649ae75	Buat notulen
+7b63a7a7	Bantu saya memutuskan
+cdda302c	Rencanakan proyek
+c6ed8519	Kumpulkan ide
+85d7453a	Pelajaran bahasa
+aace47a1	Perintah untuk belajar bahasa: percakapan, kosakata, koreksi.
+f4688822	Latih percakapan
+155c54a7	Pelajari kosakata
+ebde1bb3	DeepWiki
+20b746f8	Menjawab pertanyaan tentang proyek publik apa pun di GitHub.
+16c0b535	Microsoft Learn
+6cb9a4a4	Dokumentasi resmi Windows, Office, Azure, dan .NET.
+ffeb30b1	Context7
+6d8e194d	Dokumentasi terkini ribuan pustaka pemrograman.
+b0894345	Hugging Face
+b2109eda	Mencari model AI, kumpulan data, dan makalah.
+8bd426bf	Pencarian web Exa
+92a3810a	Mencari di web dan membaca halaman yang ditemukan.
+6ac2bd16	Penerbangan Kiwi
+95c1daf0	Menemukan penerbangan dengan harga dan tautan pemesanan.
+bd587d20	Hotel Trivago
+0ff3d4df	Menemukan hotel dengan harga untuk tanggal Anda.
+f32ff204	Dokumentasi AWS
+61ac6c48	Dokumentasi resmi Amazon Web Services.
+9026dadc	Dokumentasi Cloudflare
+9e318ba3	Dokumentasi resmi Cloudflare.
+c3061116	Browser Playwright
+7d05583a	Memungkinkan asisten mengoperasikan browser sendiri: membuka halaman, mengklik, dan mengisi formulir. Membutuhkan Node.js.
+28fd109e	Server berkas
+50fec5a1	Membaca dan menulis berkas di satu folder yang Anda pilih. Membutuhkan Node.js.
+06357afd	Folder
+f49fd418	Asisten dapat membaca dan mengubah semua isinya.
+4ce8c433	Graf pengetahuan
+f7add3b5	Mengingat orang, hal, dan bagaimana mereka saling berhubungan. Membutuhkan Node.js.
+d4d78d0c	Pemikiran langkah demi langkah
+12d589f6	Membantu model mengerjakan masalah sulit dalam langkah-langkah kecil. Memerlukan Node.js.
+0ac47ed5	Halaman pengaturan tidak dikenal.
+7795d265	Unit tersebut mengukur hal yang berbeda.
+57164945	Unit tersebut tidak dikenal. Gunakan simbol seperti km, mi, kg, lb, c, f, l, gb.
+acd29b7d	Gunakan tanggal seperti 2026-01-31.
+beca70a0	Itu bukan folder.
+d64f21a9	Hanya file tunggal yang dapat dipindahkan atau disalin.
+8c3ee828	File dengan nama tersebut sudah ada. Tidak ada yang berubah.
+96d3227e	Nama tersebut tidak dapat digunakan di Windows.
+1340a74a	Sesi fokus berlangsung antara 1 hingga 240 menit.
+19bb9aa3	Pencarian tersebut tidak valid.
+8e4af69c	Tempat tersebut tidak valid.
+b49016c1	Tidak ada tempat yang diketahui. Tanyakan kota pengguna, atau biarkan mereka mengaturnya di Pengaturan, Umum.
+eeb4bbcb	Windows belum memiliki aplikasi surat yang diatur.
+99e632bd	Folder tersebut belum ada.
+d77a134e	Folder tersebut sudah ada.
+983d061f	Berikan jalur lengkap sebuah file.
+22882aac	Jenis file tidak dapat diubah.
+a1ac69b7	Tugas tersebut tidak ada lagi.
+5203b890	Pengingat tersebut tidak ada lagi.
+a7d07659	Pengatur waktu berjalan antara 1 dan 1440 menit.
+854c6549	Tidak ada catatan yang berisi kata-kata tersebut.
+bc92d512	Catatan tersebut tidak ada lagi.
+cce2fc02	Itu bukan alamat email yang valid.
+f562ebca	Status tugas tidak diketahui.
+0f33e947	Pilih waktu di masa depan.
+a359f997	Daftar tidak diketahui.
+f9548a58	Alur kerja memerlukan antara 1 dan 30 langkah.
+fbbe2354	Penantian maksimal adalah satu jam.
+312fe8a7	Alur kerja tersebut tidak ada lagi.
+d9fae5a6	Alur kerja tersebut sedang berjalan.
+8f3deae8	Kalender tersebut tidak ada lagi.
+e6b181ab	Beri nama pada kalender.
+76670775	Kalender ini berasal dari tempat lain, jadi acaranya diubah di sana. Anda dapat menyalin acara ke kalender Anda sendiri.
+43e74f9e	Acara tersebut tidak ada lagi.
+0c83fc28	Acara memerlukan judul.
+b5f5875d	Pengulangan tersebut tidak dipahami.
+0dd9577d	Tidak ada acara di berkas tersebut. NEXUS membaca berkas kalender yang berakhiran .ics, dan arsip .zip Google Calendar.
+6b008053	Pilih berkas lagi.
+72f9855c	Itu bukan alamat web yang valid.
+9a5c6c5a	Gunakan alamat yang diawali dengan https:// atau webcal://.
+bf607b8b	Ini adalah halaman kalender, bukan datanya. Di Google Calendar, buka pengaturan kalender dan salin “Secret address in iCal format”.
+bbcd93b7	Kalender tersebut terlalu besar.
+7c409df1	Tidak ada kalender di alamat ini. Harus mengarah ke data kalender, biasanya berakhiran .ics.
+1e627aa3	Tidak ada hari libur untuk negara tersebut.
+6af51231	Hari libur ini sudah ada di kalender Anda.
+2e494542	Mode lokal saja aktif, jadi NEXUS tidak membaca dari internet.
+9cd7960b	Alamat kalender ini hilang. Tambahkan kembali.
+20002a15	Gunakan tanggal seperti 2026-01-31.
+4cea2fbb	Hari terakhir harus setelah hari pertama, dalam kurun waktu satu tahun.
+62a76378	Gunakan waktu seperti 08:30.
+e6dc9376	Penyedia AI tersebut belum dikonfigurasi.
+653a0818	Belum ada model AI yang diatur. Buka Pengaturan, Model Lokal untuk menginstal, atau tambahkan penyedia.
+73c7da7d	Gunakan format seperti `/remind 10m Stretch`.
+c3adf12c	Tulis pesan terlebih dahulu.
+092391aa	Pesan tersebut terlalu panjang. Lampirkan sebagai berkas saja.
+c483b7bb	Tunggu balasan saat ini selesai, atau hentikan terlebih dahulu.
+7301fe81	Hanya balasan yang dapat dibuat ulang.
+67d699b8	Hanya pesan Anda sendiri yang dapat diedit, dan tidak boleh kosong.
+831b8ed0	Layanan membutuhkan waktu terlalu lama untuk merespons.
+ef703d97	Percakapan tidak memiliki model.
+7ea1d1b3	Model mengembalikan balasan kosong. Coba lagi, atau pilih model lain.
+cd438f70	Model mengembalikan balasan kosong.
+9ec63b33	Pengguna menggunakan mouse atau keyboard, jadi NEXUS tidak mengganggu. Tanyakan sebelum melanjutkan.
+13494758	Windows tidak mengizinkan NEXUS membaca program lain.
+dfe674b6	Windows tidak merespons.
+571f13ac	Program itu tidak merespons.
+23da97ba	Tidak ada program lain yang terbuka.
+675d18f0	NEXUS tidak beroperasi dengan cara seperti itu.
+f538dc1b	Windows tidak menerima masukan. Program mungkin berjalan sebagai administrator.
+425fc107	Pengguna mengambil alih mouse atau keyboard, jadi NEXUS berhenti di sini. Tanyakan apakah akan melanjutkan.
+3db69ef8	NEXUS berada di atas tempat itu. Ia tidak beroperasi sendiri.
+21449e7b	NEXUS menutup dan mengubah jendela dengan tindakannya sendiri, bukan dengan tombol ini.
+d5653ea4	Program itu tidak menampilkan isinya ke program lain. Coba gunakan find_on_screen atau read_screen saja.
+5576957e	Itu adalah kolom kata sandi. NEXUS tidak pernah mengetik di sana. Pengguna harus melakukannya.
+b9cc237c	Itu adalah jendela perintah. NEXUS tidak pernah mengetik perintah.
+4e79de17	Tulis satu baris untuk setiap kolom, seperti Nama: Ann.
+41944bc2	Perintah tidak dikenal.
+0f90c7d9	Berikan jalan melalui menu, seperti File > Simpan sebagai.
+fafe2ee0	Program itu telah ditutup.
+9512fc70	NEXUS tidak menyeret apa pun ke sana.
+2a82134d	Tidak ada teks yang terlihat di layar.
+24478930	Tidak ada informasi tentang tempat itu.
+33581776	Sebutkan kata-kata yang harus muncul.
+4688ff9d	Percakapan itu tidak ada lagi.
+a754334f	Percakapan memerlukan judul.
+4abf55ed	Pesan itu tidak ada lagi.
+63eecac6	Itu tidak terlihat seperti kunci API yang valid.
+625f17bb	Data ini dibuat oleh versi NEXUS yang lebih baru. Perbarui NEXUS untuk membukanya.
+a52864c7	File itu bukan cadangan NEXUS yang dapat digunakan.
+e5f7b2ad	Windows tidak menerima penekanan tombol.
+50665f49	Tindakan media tidak dikenal.
+6bd8c6dc	Layar ini tidak mengizinkan aplikasi mengubah kecerahannya.
+611192ab	Aplikasi lain sedang menggunakan papan klip.
+9cca2896	Papan klip tidak tersedia.
+81c81910	NEXUS tidak menutup dirinya dengan cara ini.
+90a6da80	Tidak ada pematian yang direncanakan.
+d335ce56	Windows menolak permintaan tersebut.
+1d34c696	Windows tidak mengizinkan tangkapan layar.
+9b2f29ad	Monitor tidak dapat dibaca.
+92402b28	Windows tidak mengizinkan jendela ini dipindahkan. Mungkin perlu dijalankan sebagai administrator.
+5b877b0a	Sisi yang tidak dikenal.
+81a97ff2	Hanya satu layar yang terhubung.
+1a260dfd	Windows tidak mengizinkan jendela ini diubah.
+54ab3094	Tidak ada jendela di depan.
+b8e6a300	Bagian Windows yang tidak dikenal.
+13ae6850	NEXUS tidak mengakhiri program ini, karena Windows membutuhkannya.
+f4b33e43	Windows tidak mengizinkan program ini diakhiri.
+2f4213db	Rencana daya yang tidak dikenal.
+cbe51d0c	Komputer ini tidak menawarkan rencana daya tersebut. Banyak laptop hanya memiliki "seimbang".
+d00e7ae0	Folder Pictures tidak dapat ditemukan.
+7054a998	File tersebut lebih besar dari 100 MB.
+9850a974	Tidak ditemukan teks dalam gambar tersebut.
+cd011eeb	File tersebut rusak dan tidak dapat dibaca.
+b020dbbd	Arsip tersebut tidak dapat dibaca.
+9bd5f86a	Itu terlihat seperti file biner, yang tidak dapat dibaca oleh NEXUS.
+c4f37758	Tidak ditemukan teks dalam file tersebut.
+fa1b4cdd	Hanya file yang dapat dilampirkan.
+4c49837d	Pengunduhan terganggu. Coba lagi untuk melanjutkan dari tempat berhenti.
+14b366ae	File yang diunduh tidak cocok dengan checksum yang dipublikasikan, jadi dibuang.
+0f2fd213	Mesin cahaya tidak mengenali model tersebut.
+29e8d691	Model tersebut tidak ada di komputer ini. Anda dapat menginstalnya dari Pengaturan, Model Lokal.
+a9a54177	Mesin AI di komputer ini tidak dapat dimulai. Tutup beberapa program untuk membebaskan memori, lalu coba lagi.
+bda0b3cc	Mesin AI di komputer ini tidak berjalan.
+3848ebcc	Model tersebut sedang diinstal.
+f85a4ff4	Mesin belum lengkap.
+e2a91dec	Model tersebut tidak ada di komputer ini.
+772d456c	Windows masih menggunakan file mesin. Coba lagi sebentar lagi.
+95d8ee43	Gagal terhubung ke layanan. Periksa apakah layanan berjalan dan Anda sedang online.
+5cebb2c1	Daftar kosong.
+296a5253	Teks tersebut terlalu panjang untuk kode QR.
+e67c591e	File tersebut terlalu besar untuk dibaca.
+78c974da	Jalur tersebut tidak dapat digunakan.
+3bf884e5	Terlalu banyak file dengan nama tersebut.
+8d6489a9	Lebih dari 4 GB tidak dapat dikompres di sini.
+96f69f45	Itu bukan file ZIP yang dapat dibaca.
+c4962103	Arsip tersebut berisi terlalu banyak file.
+89ba9f94	Arsip tersebut mencoba menulis di luar foldernya. Tidak ada yang diekstrak.
+43e524b7	Arsip tersebut mengekstrak lebih dari 4 GB, jadi NEXUS berhenti.
+a3267337	File tersebut kosong.
+7e393777	Batas ini terlalu berjauhan.
+e9830e58	Pilih antara 1 dan 1440 menit.
+4d1cc005	Pilih gambar JPG, PNG, atau BMP.
+9e890e58	Tidak ada dokumen dengan nama tersebut di folder Documents, NEXUS.
+562ed8b6	Percakapan yang terbuka tidak dapat menghapus dirinya sendiri.
+a40329b4	NEXUS tidak mengetahui bahasa tersebut.
+5fa0b188	Opsi tidak dikenal.
+05c38d17	Tulis apa yang harus dilakukan NEXUS dengan teks tersebut.
+af4fbaff	Tidak ada suara untuk bahasa ini di komputer ini.
+64984114	Suara tidak dapat diurai.
+0bd088a4	Suara tidak lengkap.
+2f6812fc	Suara untuk bahasa ini belum terinstal.
+aa847b08	Tidak ada yang bisa dibacakan.
+4e21b493	Suara di komputer ini terlalu lama.
+be2f65a0	Suara di komputer ini tidak dapat membaca teks tersebut.
+bb82d3f5	Layanan pintasan tidak dimulai.
+7dfe9359	Layanan pintasan tidak merespons.
+9497c965	Pilih folder.
+7d1db37d	Pilih folder tertentu, bukan seluruh drive atau folder Windows.
+4006678a	File tersebut berada di luar folder yang Anda izinkan di Pengaturan, Privasi.
+c8009bb4	File tersebut tidak ditemukan.
+07ea76f2	Itu bukan file bahasa NEXUS.
+49189d24	Bahasa ini sedang diterjemahkan.
+e33d7f6f	Tindakan jendela tidak dikenal.
+4edc8be9	Pengaturan tidak valid.
+79730d82	Tidak ada yang bisa dimasukkan.
+f3535622	File telah dipindahkan atau dihapus. NEXUS masih memiliki teks yang dibacanya.
+0edf93ba	Diharapkan gambar.
+7afd4702	Tuliskan perintah hingga 20.000 karakter.
+5533ffae	Pilih gambar yang lebih kecil dari 25 MB.
+77ffaa11	File tersebut bukan gambar yang dapat dibaca NEXUS.
+b595624b	Gambar tersebut tidak dapat digunakan.
+d1b3a6fb	Diharapkan audio.
+35ab5b9b	Teks tersebut tidak dapat dibacakan sekaligus.
+441a9224	Jenis data tidak dikenal.
+6522c73c	File tersebut terlalu besar untuk plugin.
+60b950a1	Windows tidak memiliki aplikasi kalender terinstal.
+885ef949	Salinan NEXUS lain sudah menggunakan folder data ini.
+af2a8dd5	Ollama belum terinstal. Anda dapat menginstalnya dari Pengaturan, Model Lokal.
+422fe594	Ollama telah dimulai tetapi belum siap.
+4be1b097	Belum ada model di komputer ini. Anda dapat menginstalnya dari Pengaturan, Model Lokal.
+8a42423e	Nama model tidak valid.
+59e16387	Pengunduhan terganggu. Mulai lagi untuk melanjutkan dari titik berhenti.
+68deae7a	File tersebut bukan berada di folder model.
+007a090f	Nama file tersebut tidak dapat digunakan sebagai nama model.
+99b68853	Penginstal Ollama tidak ditemukan di rilis terbarunya.
+31bf2558	Alamat unduhan tidak terduga.
+eab58864	Rilis tidak memublikasikan checksum, jadi tidak diunduh.
+40e42e39	Penginstal tidak ditandatangani dengan benar, jadi dibuang.
+9c9a5b25	Penginstal Ollama tidak selesai.
+746b37c7	Plugin ini memerlukan Node.js. Instal dari nodejs.org, lalu coba lagi.
+1006812f	Plugin ini memerlukan uv, yang menjalankan program Python. Instal dari docs.astral.sh/uv, lalu coba lagi.
+d72b1465	Plugin memerlukan jawaban atau masuk yang tidak dapat diberikan oleh NEXUS.
+0a7755c0	Plugin terlalu lama.
+ca97161a	Plugin tidak mengirimkan jawaban.
+735e1850	Plugin kehilangan koneksi.
+ef67562b	Jawaban plugin terlalu panjang.
+bc0c5dec	Plugin tidak memiliki program.
+847cdb37	Program plugin tidak dapat dimulai.
+15b11d79	Tidak ada suara di file tersebut yang dapat diputar oleh Windows.
+40ae2789	NEXUS sedang mencatat.
+bf755e6a	Mikrofon sedang digunakan.
+eb4a6203	Itu bukan nomor telepon.
+82eb621d	Tabel kosong.
+0ea7f758	Berikan antara 1 hingga 100 berkas, satu per baris.
+8b4df91a	Pengguna tidak memilih berkas.
+1b009558	Pengguna tidak memilih folder.
+64375494	Berkas jenis ini tidak ditulis seperti itu.
+aebb008a	Kolom tersebut tidak berisi angka.
+e296fb9a	NEXUS tidak mengubah program, skrip, atau berkas yang sangat besar.
+d3af8e52	Hanya berkas teks biasa yang dapat diubah.
+a70c00c4	Kata-kata ini tidak ada di berkas. Tidak ada yang diubah.
+862cce31	Tidak ada berkas seperti itu di arsip.
+10604c55	Berkas tersebut tidak dapat dibaca.
+84b1faac	Halaman dapat diputar sebesar 90, 180, atau 270 derajat.
+f59f8697	Gambar dapat diputar sebesar 90, 180, atau 270 derajat.
+c954157a	Situs tidak dikenal.
+bdbad38f	Aplikasi tidak dikenal.
+7d6bcd62	NEXUS tidak sedang mencatat saat ini.
+21f9813e	Tidak ada model yang terhubung dengan nama tersebut.
+1815f140	Suara daring alami tidak merespons saat ini.
+43185eeb	Microsoft Edge belum terinstal.
+ab4a94a8	Tidak ada suara daring untuk bahasa ini.
+06f52963	Tidak ada baris untuk ditulis.
+609ede0c	Tidak ada yang bisa dimasukkan ke slide.
+cf5259fd	Microsoft Edge diperlukan untuk menulis file PDF dan tidak ditemukan.
+48af7ce9	Halaman tidak dapat disiapkan.
+5ba8282f	Penulisan PDF memakan waktu terlalu lama.
+4b3cfaac	Microsoft Edge tidak menulis PDF.
+c3e144c1	PDF tersebut rusak.
+83770a1e	PDF tersebut tidak dapat dibaca. Mungkin terenkripsi.
+43a7ddc7	PDF tersebut tidak dapat dibaca. Mungkin rusak.
+c10b1970	Gambar tersebut tidak dapat dibaca. Mungkin rusak, atau Windows tidak memiliki pembaca untuk jenis ini.
+74537e27	Gambar dapat ditulis sebagai png, jpg, bmp, tiff, atau gif.
+4344b4db	Gambar tersebut terlalu besar.
+92871b28	Bagian tersebut berada di luar gambar.
+7afeacc4	Windows tidak memiliki pengenalan teks terinstal. Tambahkan bahasa dengan tulisan tangan dan pengenalan teks di pengaturan Windows.
+da10332c	Dokumen tidak memiliki halaman tersebut.
+3f2415bd	Plugin tidak memiliki nama.
+b01b17be	Plugin tidak memiliki tindakan, perintah, dan server.
+c11c1046	Plugin terlalu besar.
+eb88c9fd	Pengaturan plugin tidak memiliki ID.
+f870adb6	Setiap aksi plugin memerlukan nama dan deskripsi.
+687cd81a	Server memerlukan alamat atau program.
+2df5b803	Alamat harus diawali dengan https://.
+5a6feed8	Nama server harus ada di alamat dan tidak boleh berupa placeholder.
+6beeb9e4	Plugin tersebut tidak terinstal.
+9e8bdf02	Tidak ada plugin tersebut.
+66bf9569	Plugin tersebut tidak memiliki server.
+4f41267f	Gunakan alamat yang diawali dengan https://. Hanya perangkat di jaringan Anda sendiri yang dapat dijangkau tanpa itu.
+b1b2ddf1	Plugin tersebut tidak lagi memiliki aksi ini.
+753a2612	Aksi tersebut tidak memiliki permintaan.
+31f4060d	Layanan mengalihkan tanpa alamat.
+af9bac13	Layanan telah menerima terlalu banyak permintaan. Coba lagi nanti.
+cad270f9	Layanan mengalihkan terlalu banyak kali.
+73049f7b	Jawaban layanan terlalu panjang.
+61fb40de	Plugin tidak memiliki aksi untuk dicoba.
+7a469d99	Ini bukan plugin maupun alamat. Plugin adalah file JSON.
+dad08b1e	Tidak ada server dalam pengaturan ini.
+c59f528d	Server ini tidak dapat berjalan di Windows tanpa program tambahan.
+5c279e2e	Permintaan tersebut tidak valid.
+c60adbc1	Lampiran tersebut sudah tidak ada.
+ccec8e1d	Dokumen Word tersebut tidak dapat dibaca. Mungkin rusak atau dilindungi kata sandi.
+0b788dae	Presentasi tersebut tidak dapat dibaca. Mungkin rusak atau dilindungi kata sandi.
+ebe25940	Tempelkan kuncinya terlebih dahulu.
+d7032fc2	NEXUS tidak mengenali kunci ini. Salin kembali secara lengkap. Kunci layanan lain dapat ditambahkan di Pengaturan, Penyedia AI.
+cc686cd0	Tidak ditemukan pengeras suara.
+5e56682b	Program tersebut tidak memutar apa pun. Program ini akan muncul setelah mengeluarkan suara.
+800f978c	Tidak ada yang diputar di program yang memberi tahu Windows tentangnya.
+4c2da662	Mode lokal saja aktif, sehingga ucapan daring diblokir.
+5889867c	Penyedia ucapan yang dipilih tidak terhubung lagi. Pilih yang lain di Pengaturan, Suara.
+b35db709	Penyedia tidak mengembalikan teks untuk rekaman tersebut.
+8b6982b2	Batas kunci Anda untuk suara ini telah tercapai untuk saat ini.
+ba4f7d05	Penyedia tidak mengembalikan audio.
+569f9d15	Penyedia mengembalikan audio yang rusak.
+eb1880d6	Gaya tidak dikenal.
+107ed526	Teks ini terlalu panjang untuk dibandingkan.
+1886933e	Format tidak dikenal.
+67556042	Teks tersebut tidak dalam format ini.
+8de24339	Ini tidak dapat dihitung dengan nol.
+9e50de4a	Perhitungan tidak diketahui.
+81b743f5	Gunakan jumlah positif, 1 hingga 1000 orang, dan tip 0 hingga 100 persen.
+19307749	Gunakan jumlah positif, tingkat tahunan 0 hingga 200 persen, dan 1 hingga 1200 bulan.
+fac02415	Gunakan jumlah positif, tingkat hingga 100 persen, dan 1 hingga 100 tahun.
+1b9898bf	Tidak ada angka dalam teks tersebut.
+17f23785	Basis harus antara 2 dan 36.
+a7b28f42	Itu bukan bilangan bulat dalam basis ini.
+f0221663	Berikan warna seperti #1E9DFF atau 30, 157, 255.
+3c5349b5	Gunakan waktu seperti 15:30 atau 2026-01-31T15:30.
+c188f1f3	Tanggal itu terlalu jauh.
+e52f5a9e	Berikan tanggal di masa lalu, seperti 1998-04-23.
+b4e8fefb	Argumen harus berupa objek.
+c2cb5bf5	Hanya alamat http dan https biasa yang dapat dibuka.
+8cd88dac	Windows tidak dapat membuka item tersebut.
+655e7235	NEXUS tidak membuka program atau skrip melalui alat ini.
+51c990ea	Windows tidak dapat memindahkan file tersebut ke Recycle Bin.
+5e6c87c0	Nama file tersebut tidak dapat digunakan di Windows.
+d98d0d59	Dokumen dapat berupa .md, .txt, .html, atau .csv.
+ba69e459	Gunakan tanggal dan waktu seperti 2026-01-31T09:30.
+2d70d5f3	Waktu itu tidak ada di zona waktu Anda.
+389327af	Tidak ada alur kerja dengan nama tersebut.
+b008e302	Hanya berkas tunggal yang dapat dihapus.
+8e271e14	NEXUS sudah diperbarui.
+be3830f0	Edisi NEXUS ini tidak memperbarui dirinya sendiri. Buka halaman rilis saja.
+d92e4182	Rilis ini tidak memiliki penginstal. Buka halaman rilis saja.
+040b2690	Pembaruan yang diunduh telah diubah di disk, jadi tidak terinstal.
+f75ecb82	Mesin ucapan belum lengkap.
+a983c761	Arsip mesin ucapan rusak.
+e0261718	Rekaman itu terlalu pendek.
+5b5222c0	Rekaman dapat berdurasi hingga sepuluh menit.
+36230ab8	Pengenalan ucapan luring belum terinstal.
+7410fddf	Tidak ada ucapan yang dikenali dalam rekaman itu.
+265ccebd	Pengenalan ucapan memakan waktu terlalu lama.
+9265a529	Mesin ucapan tidak dapat memproses rekaman itu.
+196f1493	Alamat web itu tidak dapat ditemukan.
+c11af08f	Alamat itu milik jaringan pribadi, jadi NEXUS tidak membacanya.
+6a1b3755	Halaman mengalihkan tanpa alamat.
+eb4ac28d	Halaman mengalihkan ke alamat yang tidak valid.
+28f25b49	Alamat itu bukan halaman yang dapat dibaca.
+709959ad	Halaman itu tidak memiliki teks yang dapat dibaca.
+55db4cf1	Halaman mengalihkan terlalu sering.
+0b79737e	Sebutkan nama kota atau kabupaten. Pengguna juga dapat mengaturnya di Pengaturan, Umum.
+889a0295	Layanan mengirimkan jawaban yang tidak terduga.
+f9a2492a	Gunakan kode mata uang tiga huruf, seperti USD, EUR, atau JPY.
+8afd13bd	Gunakan kode negara dua huruf, seperti FR, US, atau ZA.
+9f9c7102	Berikan satu kata.
+37cafe66	Berikan topik.
+1b8c33ac	Alamat tersebut bukan umpan RSS atau Atom.
+e1dd2259	Layanan cuaca mengirimkan jawaban yang tidak terduga.
+ec8b9928	offline
+5a5d6eb3	diblokir
+909c7ecf	sedang disiapkan
+1debb7a7	sedang diunduh
+5dc9cb34	sedang diverifikasi
+eb5f499b	sedang diuji
+dcbbada8	sedang dipasang
+daabef22	Jaringan terhubung
+23cb2cac	Jaringan terputus
+616417e4	Perintah pengguna telah dieksekusi
+02c470a2	Pesan terkirim
+ad36dd2c	Pemeriksaan sistem selesai dengan peringatan
+abeeffcd	Pemeriksaan sistem selesai
+fbe6cdf7	Telemetri waktu nyata dimulai.
+0f3845c4	Ollama siap.
+2121f4ca	Pemantauan berlanjut.
+5fb1d815	NEXUS dapat membaca dokumen di dalamnya.
+a2da0668	Kunci API tidak disertakan.
+13413319	Koneksi jaringan tersedia.
+d00b3e2f	Koneksi jaringan hilang.

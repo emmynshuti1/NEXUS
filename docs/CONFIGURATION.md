@@ -6,6 +6,7 @@ Everything is set in the application. There are no configuration files to edit, 
 
 | Provider | Endpoint | Key |
 |---|---|---|
+| Light engine of NEXUS | chosen at every start | made at every start |
 | Ollama | `http://127.0.0.1:11434` | none |
 | LM Studio | `http://127.0.0.1:1234` | optional |
 | OpenAI | `https://api.openai.com/v1` | required |
@@ -62,6 +63,20 @@ For a compatible server, NEXUS looks for models with `whisper` or `transcribe` i
 On keyboards where AltGr and a letter type a character, such as € on many European layouts, NEXUS leaves that combination alone and tells you, so that you can choose another key.
 
 Ctrl+Shift+M is also used inside some programs, such as Teams for muting. While NEXUS has it, those programs do not receive it. Settings, Keyboard Shortcuts changes it.
+
+## Calendars
+
+*Add calendar* takes a file, an address or the holidays of a country.
+
+- **Google:** on calendar.google.com open Settings, choose the calendar on the left, and copy the *Secret address in iCal format*. For a file choose *Import and export*, *Export*.
+- **Outlook:** on outlook.com open Settings, *Calendar*, *Shared calendars*, publish the calendar with all details and copy the ICS link.
+- **Apple:** in the Calendar app open the settings of the calendar, switch on *Public calendar* and copy the link.
+
+Addresses are read again every hour, holidays once a day. Events of such calendars are changed where they come from. A copy in your own calendar can be changed in NEXUS.
+
+## Languages
+
+Texts you correct, and those your AI model writes, lie in the folder `languages` of the data folder. *Save as file* writes a file with all texts of a language. To share it, attach it to an [issue](https://github.com/emmynshuti1/NEXUS/issues/new/choose).
 
 ## Updates
 

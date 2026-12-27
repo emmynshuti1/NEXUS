@@ -284,7 +284,9 @@ fn clamp_f(v: f32, lo: f32, hi: f32, fallback: f32) -> f32 {
 impl Settings {
     /// Brings every value into range. Runs on load and on every save, so no other code has to defend itself.
     pub fn sanitize(mut self) -> Self {
-        one_of(&mut self.language, &["en", "fr"]);
+        if !crate::languages::known(&self.language) {
+            self.language = "en".into();
+        }
         one_of(&mut self.start_screen, &["dashboard", "assistant", "system", "activity"]);
         one_of(&mut self.globe_quality, &["high", "balanced", "static", "off"]);
         one_of(&mut self.reduced_motion, &["system", "on", "off"]);

@@ -19,7 +19,7 @@ use tauri::{AppHandle, Manager};
 pub const ONLINE_MAX: usize = 5;
 const LOCAL_MAX: usize = 3;
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(Debug, Clone, PartialEq, serde::Serialize)]
 pub struct Choice {
     pub provider: String,
     /// Name of the service, for people.
@@ -123,7 +123,7 @@ fn class(id: &str) -> u8 {
 fn version(id: &str) -> f32 {
     id.split(['-', ':', '/']).find_map(|p| p.trim_start_matches(|c: char| c.is_ascii_alphabetic()).parse::<f32>().ok()).filter(|v| *v < 100.0).unwrap_or(0.0)
 }
-fn talks(id: &str) -> bool {
+pub fn talks(id: &str) -> bool {
     let s = id.to_lowercase();
     !["tts", "whisper", "embed", "image", "audio", "guard", "moderation", "rerank", "transcribe", "orpheus", "realtime", "live", "search", "computer-use"].iter().any(|w| s.contains(w))
 }
@@ -137,6 +137,19 @@ fn ranked(list: &[ModelInfo], like: &str, vision: bool) -> Vec<String> {
         k(a).cmp(&k(b)).then(version(&b.id).total_cmp(&version(&a.id))).then(a.id.len().cmp(&b.id.len()))
     });
     v.into_iter().map(|m| m.id.clone()).collect()
+}
+/// The models of a service to begin with, the most suitable first: current, able to use actions, and never of the
+/// dearest class. The smallest sizes come after the ordinary small ones, because their answers disappoint.
+pub async fn best_of(st: &AppState, id: &str) -> Vec<String> {
+    best(&list(st, id).await)
+}
+fn best(l: &[ModelInfo]) -> Vec<String> {
+    let mut v = ranked(l, "flash", false);
+    if v.is_empty() {
+        v = ranked(l, "", false);
+    }
+    v.sort_by_key(|m| ["lite", "nano", "gemma", "preview", "exp"].iter().any(|w| m.contains(w)));
+    v
 }
 /// Three of the same service, then one of every other service in turn, then the rest.
 fn mix(own: Vec<Choice>, mut others: Vec<VecDeque<Choice>>) -> VecDeque<Choice> {
@@ -203,7 +216,7 @@ async fn installed(app: &AppHandle, first: &Choice, vision: bool) -> VecDeque<Ch
     v.into_iter().map(|x| x.1).collect()
 }
 /// What is loaded answers soonest. Then the most capable one that runs well in this much memory.
-fn order_local(v: &mut [(ModelInfo, Choice)], vision: bool, ram: f64) {
+pub fn order_local(v: &mut [(ModelInfo, Choice)], vision: bool, ram: f64) {
     let need = |m: &ModelInfo| m.size.unwrap_or(0) as f64 * 1.12 + 9e8;
     v.sort_by_key(|(m, _)| {
         // Somebody is waiting. Of the models that run well the largest, of the slow ones the smallest.
@@ -319,6 +332,15 @@ mod tests {
         assert_eq!(ranked(&l, "gemini-3.8-flash", false), ["gemini-3.8-flash-lite", "gemini-3.6-flash", "gemini-flash-latest", "gemma-4-31b"]);
         assert_eq!(ranked(&l, "gemini-3.8-pro", false)[0], "gemini-3.8-flash");
         assert!(ranked(&[m("claude-opus-5-6", true, true), m("claude-sonnet-5-6", true, true)], "claude-haiku-5-5", false).is_empty());
+    }
+    #[test]
+    fn a_new_key_begins_with_a_good_and_cheap_model() {
+        let l = [m("gemini-3.8-pro", true, true), m("gemini-3.8-flash-lite", true, true), m("gemini-3.8-flash", true, true), m("gemini-4.0-flash-preview", true, true), m("gemini-flash-latest", true, true), m("gemini-3.8-flash-image", true, true)];
+        assert_eq!(best(&l), ["gemini-3.8-flash", "gemini-flash-latest", "gemini-4.0-flash-preview", "gemini-3.8-flash-lite"]);
+        assert_eq!(best(&[m("claude-opus-5-6", true, true), m("claude-sonnet-5-6", true, true), m("claude-haiku-5-5", true, true)])[0], "claude-haiku-5-5");
+        assert_eq!(best(&[m("gpt-5.6-nano", true, true), m("gpt-5.6-mini", true, true), m("gpt-5.6", true, true), m("whisper-1", false, false)])[0], "gpt-5.6-mini");
+        // A service with ordinary models only
+        assert_eq!(best(&[m("grok-5", true, true)]), ["grok-5"]);
     }
     #[test]
     fn names_of_whole_families_do_not_decide_the_price() {

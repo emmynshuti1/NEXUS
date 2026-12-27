@@ -20,6 +20,9 @@ jobs:
       - run: cargo test --manifest-path src-tauri/Cargo.toml --lib
       - run: npm run package
       # Before the installer test, which leaves another application called NEXUS behind.
+      - name: The first minutes of a new user, calendars, plugins and languages
+        timeout-minutes: 30
+        run: node scripts/test-setup.mjs (Get-Item release/NEXUS-x64-*.exe).FullName
       - name: Run the actions of the assistant in the real program
         timeout-minutes: 15
         run: node scripts/test-actions.mjs (Get-Item release/NEXUS-x64-*.exe).FullName

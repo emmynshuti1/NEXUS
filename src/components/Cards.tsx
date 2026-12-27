@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react'
-import { bytes, pct, size, when } from '../lib/format'
+import { addDays } from '../lib/dates'
+import { bytes, dayLabel, pct, size, startOfDay, when } from '../lib/format'
 import { t } from '../lib/i18n'
 import { call } from '../lib/ipc'
 import type { Finding, Item, Proc, Starred, Volume } from '../lib/types'
 import { onChanged, useApp } from '../store/app'
 import { tint } from '../lib/theme'
+import { useEvents } from './Calendar'
 import { Icon } from './Icon'
 import { Bar, cx, Empty, Panel, useSize } from './ui'
 
@@ -19,14 +21,15 @@ export function useRows(row: number, min: number, max: number, head = 49, icon =
 
 export function RemindersCard() {
   const { tasks, reminders, open } = useApp()
-  const now = Date.now()
+  const now = Date.now(), from = startOfDay(now), events = useEvents(from, addDays(from, 14))
   const all = [
+    ...events.filter((e) => e.end > now && !(e.allDay && e.rule === 'FREQ=DAILY')).map((e) => ({ key: `e${e.id}-${e.start}`, at: e.start, text: e.title, icon: 'calendar', tab: 'calendar', allDay: e.allDay })),
     ...reminders.filter((r) => !r.done).map((r) => ({ key: `r${r.id}`, at: r.dueAt, text: r.text, icon: 'bell', tab: 'reminders' })),
     ...tasks.filter((x) => x.dueAt && (x.status === 'pending' || x.status === 'running')).map((x) => ({ key: `t${x.id}`, at: x.dueAt!, text: x.title, icon: 'checkbox', tab: 'tasks' })),
   ].sort((a, b) => a.at - b.at)
   return (
     <Panel card="reminders" className="xcard" title={t('COMING UP')} right={<button type="button" className="link" onClick={() => open({ kind: 'calendar' })}>{t('Calendar')}</button>}>
-      {all.length > 0 && <ul className="xlist">{all.slice(0, 12).map((x) => <li key={x.key}><button type="button" onClick={() => open({ kind: 'workspace', tab: x.tab })}><Icon name={x.icon} size={18} /><b>{x.text}</b><small className={cx(x.at < now && 'late')}>{when(x.at)}</small></button></li>)}</ul>}
+      {all.length > 0 && <ul className="xlist">{all.slice(0, 12).map((x) => <li key={x.key}><button type="button" onClick={() => open(x.tab === 'calendar' ? { kind: 'calendar', day: x.at } : { kind: 'workspace', tab: x.tab })}><Icon name={x.icon} size={18} /><b>{x.text}</b><small className={cx(x.at < now && x.tab !== 'calendar' && 'late')}>{'allDay' in x && x.allDay ? dayLabel(x.at) : when(x.at)}</small></button></li>)}</ul>}
       {!all.length && <Empty icon="bell" title={t('Nothing is planned')}>{t('Say “remind me at 3 PM to stretch”, or add a task with a time.')}</Empty>}
     </Panel>
   )

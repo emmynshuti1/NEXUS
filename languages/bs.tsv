@@ -1,0 +1,1900 @@
+0ac8a560	Resetuj
+6aa63f4e	Mikrofon je aktivan. Recite „Nexus“ i svoj zahtjev.
+cd03e04b	Isključi
+5f92a369	Mikrofon je aktivan u malom prozoru.
+08278a70	Zatvori mikrofon
+c7af44e6	Pređi na sadržaj
+db430c48	Tekst je kopiran
+90d5317c	Novi razgovor
+cd86acc3	Zatvori
+9a1d0a1f	Pitajte bilo šta. Pritisnite Escape da sakrijete ovaj prozor.
+bd4d0faa	NEXUS nije uspio učitati podatke
+213e90fa	Pokušajte ponovo
+effc114d	Vaša slika je promijenjena.
+197736c1	Postavite svoju sliku
+35afca3b	Otkaži
+2b439daa	Koristi ovu sliku
+f4a33e89	Ta slika se ne može prikazati.
+355e5cac	Slika. Povucite je ili koristite strelice.
+d2d4c574	Veličina slike
+5e43ae4a	Slika ostaje na ovom računaru.
+1df0eb9f	Promijeni sliku
+7a138429	Dodaj sliku
+3a0663bd	Vaše ime
+fdd15019	Opcionalno
+21a5901d	Ukloni
+f0841f5d	Vaše ime i slika se pojavljuju u razgovorima i na vrhu. Ime se također govori aktivnom modelu.
+3e8c4150	"{name}" je pomjereno.
+11364e1c	Kolona je promijenila stranu.
+828f3e64	Promijeni veličinu "{name}"
+27769f40	Povuci da promijeniš veličinu
+0de154bb	Premjesti kolonu na ovu stranu
+8ae464f2	Zamijeni mjesta
+954dbe1b	Stavi ovdje
+0872da01	Ostavite ovdje
+89991387	Pustite bilo gdje. Na sredini kartice obje mijenjaju mjesta, na rubu se pomiče unutra. Esc otkazuje.
+0107f1ed	Bočna traka je pomjerena.
+a2e5d767	Bočna traka
+045aee3c	Na lijevo
+fe723009	Na desno
+11b4fce4	Jednom
+9b1b9086	Svaki dan
+eb96947d	Svaki radni dan
+bcb1a2a0	Svake sedmice
+30c82d87	Svake dvije sedmice
+cb5eaf92	Svaki mjesec
+1a1b3f6d	Svake godine
+5b9462e0	Bez podsjetnika
+2d85d9eb	Na početku
+760db551	{n} minuta prije
+312a01f9	1 sat prije
+c95666d5	1 dan prije
+1a28c026	Cijeli dan
+9e52653f	Kalendar
+c2954bc2	Nazad
+e7c0775e	Danas
+dce2da08	Dalje
+eee8d2fe	Pretraži događaje
+5e4baa18	Prikaz
+a8761ba5	Mjesec
+55f2e27d	Sedmica
+8d2937a1	Lista
+798afab1	Novi događaj
+87b576a4	Kalendari
+e1eb54ff	Zadaci i podsjetnici
+98870012	Dodaj kalendar
+84c8d19e	Uvezite svoj kalendar iz Google-a, Outlook-a ili Apple-a, ili državne praznike vaše zemlje.
+81bbcfdf	Nije pronađen nijedan događaj
+c80631f3	Preimenuj
+0fe07306	Ime
+4d2d5d68	Sačuvaj
+96dccdac	Sljedeća boja
+f8bad986	Uključi podsjetnike
+9e38cee8	Isključi podsjetnike
+e9601784	Ažuriraj sada
+66b4551e	Kalendar je ažuran.
+88fb5f3e	Sačuvaj kao datoteku
+f96d7856	Kalendar je sačuvan.
+10e6498b	Ukloniti {name}?
+efc4d2b6	Njegovi {n} događaja su obrisani iz NEXUS-a.
+e144a41f	Izbriše se iz NEXUS-a. Original ostaje na mjestu.
+8b13d930	Ažurirano {when}
+426f93d3	Moj kalendar
+aacb3c6c	Nije dostignuto
+d4d9a89b	Opcije za {name}
+5f86c1c8	Bez naslova
+a7ac0303	{n} stavki
+bde06ffc	Još {n}
+66ea2973	Nema ništa danas.
+9b40d67a	Sati u nedelji
+0fa52ba0	Nije planirano ništa
+6aa11692	Sledećih 60 dana je slobodno.
+62fada34	Događaj je obrisan.
+ccbb4457	Obrisati "{name}"?
+5797ea6a	Izbriši
+45d5f89b	Pomozi mi da se pripremim za ovaj događaj.
+3d146927	Sve ponavljanja su obrisana.
+a825d3ad	Događaj je obrisan.
+646cadcd	Obriši sve
+939772b4	Obrisan je samo ovaj. Ostaju ostala ponavljanja.
+9bf31b38	Obriši samo ovaj
+bf6f2b9c	Kopirano u vaš kalendar.
+307ea332	Kopiraj u moj kalendar
+86902dbb	Pripremi sa NEXUS
+29569b13	Promijeni samo ovo
+051e56c2	Promijeni sve
+a1de2fdd	Promijeni
+f6c490db	Ponavlja se
+1ce08471	do {date}
+44a7f051	Mapa
+2829a33f	Pridruži se sastanku
+8f98dc50	Kao prije
+0d15c5a7	Događaj promijenjen.
+608ff669	Događaj dodan.
+252a8825	Promijeni događaj
+24d471a9	Naslov
+c6f86856	Cjelodnevno
+05122297	Počinje
+fe231bbb	Završava
+e69c70bf	Završetak mora biti nakon početka.
+06626d4a	Ponavljanje
+ad4f400f	Do (može ostati prazno)
+b367b4af	Podsjetnik
+9ad2489c	Lokacija
+8e08e589	Link
+1440c15d	Napomena
+0610f197	Na calendar.google.com otvorite Podešavanja, odaberite kalendar na lijevoj strani i kopirajte „Tajnu adresu u formatu iCal“. Za datoteku, odaberite Podešavanja, Uvoz i izvoz, Izvoz.
+686ed0d0	Na outlook.com otvorite Podešavanja, Kalendar, Dijeljeni kalendari. Pod „Objavi kalendar“ odaberite kalendar i „Može vidjeti sve detalje“, objavite ga i kopirajte ICS link.
+9b5eef00	U aplikaciji Kalendar pritisnite ikonu pored kalendara, uključite „Javni kalendar“ i kopirajte link.
+1373c598	Iz datoteke
+fd095420	.ics datoteka, ili .zip od Googlea. Također ga možete ispustiti na prozor.
+ef68cfc4	Iz adrese
+d1ff2ad7	Ažurira se sam. Samo za čitanje.
+61133895	Javni praznici
+c0c353bc	Za {n} država.
+ac9fac4c	Prazan kalendar
+385eae7c	Za događaje koje sami pišete.
+9dc3aa14	Dodaj
+8deab04c	Kalendar je dodan.
+a27884bf	Adresa kalendara
+f69d1cc9	Uključan je lokalni način rada.
+57d3b2e8	Adresa se čuva kao lozinka u Windows-u i čita se svaki sat.
+2d3b0da7	Gde ga mogu naći u {name}?
+c4c6ba8a	Praznici: {country}
+36007daf	Praznici su dodati.
+04f4fe71	Država
+7fc28d8c	Čitanje iz kalendara državnih praznika Google-a.
+99fba30d	{a} novih događaja, {b} obnovljenih.
+ee0d2c54	Dodato je {n} događaja.
+ff6b7f10	{n} događaja
+22221217	{n} ponovljenih
+63df30a4	U koji kalendar
+024a6e61	Novi kalendar
+573e0af4	Uvezi
+5278978b	USKORO
+67ef1dc1	Recite "podsjeti me u 15 sati da se istegnem" ili dodajte zadatak sa vremenom.
+4de1b42a	BILJEŠKE
+e7c3d42b	Prikaži sve
+016b95c5	Napišite napomenu i pritisnite Enter
+788c7123	Nova napomena
+a561003e	ZDRAVLJE RAČUNARA
+0ec24245	Detalji
+b2bd6b41	Ocjena {n} od 100
+e7516795	Sve je u redu
+42c980e8	SAČUVANE PORUKE
+193034eb	Još ništa nije sačuvano
+65b26725	Otvorite meni poruke i odaberite "Sačuvaj poruku".
+5861c5e6	VRSTE DOGAĐAJA
+07cce6a1	Još nema aktivnosti
+a7098989	TOP PROGRAMI
+c4253b6b	Program
+58f879ce	Memorija
+53af8357	Učitavanje
+77d7f70c	DISKOVI
+e968ba80	{free} slobodno od {total}
+d50e04d5	Nije dostupno
+5cb9de83	NEXUS je zatvoren
+b2ce827b	Nema podataka
+0bdc3965	NEXUS je zatvoren ili je računar bio u stanju mirovanja.
+0ead9bf6	Priložene datoteke
+c39f2b52	Pisanje govora u {name}...
+d9084d19	Pogledajte {name}
+96b9c4d9	Prikazuje datoteku sa stranicama, tabelama ili slikama. Možete je pretražiti i pitati o bilo kojem dijelu.
+fc29aaec	Samo prvi dio
+feab7316	Ukloni {name}
+70104d76	Mikrofon se otvara.
+0d76b810	Prekini slušanje
+308a798d	Prepoznavanje govora
+957f6511	Držite da biste govorili
+31613029	Govori
+971550f3	Komande
+06e059f8	Držite dugme dok govorite i otpustite ga da pošaljete svoje riječi u polje za poruke.
+b4d3cc6b	Pritisnite jednom i govorite. Vaše riječi se pojavljuju u polju za poruke nakon kratke pauze.
+f45f85eb	Čujem vas...
+0441b098	Slušam...
+40c7c6ff	Pitajte {name} bilo šta...
+3028f266	Poruka za NEXUS
+6583f403	Prekini generisanje
+5ec7fe37	Završi odgovor. Ono što je napisano ostaje.
+f28e14cf	Pošalji
+98b50419	Unos šalje, Shift i Enter započinju novi red. Ukucajte kosu za komande.
+2c04fde6	Podešavanja glasa
+ab766b3d	Mikrofon, jezik, glas i brzina.
+459ab6e8	Podešavanja asistenta
+873c321a	Pružatelji AI, ključevi i kako NEXUS odgovara.
+5ee2b49c	Novi razgovor
+1562e49f	Pokreće prazan razgovor. Trenutni se zadržava.
+8b242db1	Novo
+e099f4b8	Očisti razgovor
+7228d193	Briše sve poruke u otvorenom razgovoru, nakon što vas pita.
+04a57fc2	Obriši
+04e932a5	Pitaj o mom ekranu
+b6fb762a	Napravlja sliku ekrana bez NEXUSA i privrže je vašem pitanju.
+01ac02eb	Priloži datoteke
+6c79dcd1	Dokumenti, tabele, slajdovi, knjige, e-pošte, arhive, kod, slike, skenovi i snimci. Takođe možete da ispuštate datoteke na prozor.
+ad13f1e5	Podesite prepoznavanje govora
+1dd4ab8a	Sluša
+aed3746f	Otvori u NEXUS-u
+64e3a354	Nema ništa za brisanje.
+0c38ccf1	Obrisati ovaj razgovor?
+b3a42094	Sve poruke u ovom razgovoru biće trajno obrisane. Sam razgovor ostaje.
+27d1a499	Glas
+5e995876	Čitaj odgovore naglas
+799cde92	NEXUS izgovara svoje odgovore i piše ih uz glas.
+263ad98a	Razgovarajte sa NEXUS-om
+0467bfb7	Usmeni razgovor: NEXUS sluša, odgovara naglas i ponovo sluša.
+36a21839	Operativni sistem
+e045ef67	Procesor
+e789e89f	Jezgra i niti
+590c76e2	Arhitektura
+b62b9fa8	Grafika
+34eddf06	Pohrana
+00182f97	{n} slobodno
+66f6a78c	Ime hosta
+f368a574	IP adresa
+28a1effd	Nije povezano
+42d976f9	Vrijeme rada
+e97fe308	Informacije o sistemu
+8c3cd259	Provjera sistema završena.
+7282beff	Pokreni provjeru sistema
+d95d7a9b	Kopirano u međuspremnik.
+658f3664	Kopiraj
+840ae12e	Baterija
+ed90e891	Punjenje
+1deca496	Stanje
+238b7be2	Puni se
+3d70e596	Priključeno, ne puni
+2838047d	Na bateriji
+bbed1728	Preostalo vrijeme
+2a6b050c	Priključeno na struju
+42ef6841	Windows još uvijek procjenjuje
+01ea5f73	Nije detektovana baterija
+4e3c51a0	Ovaj računar radi na struji iz mreže.
+6974ad65	Mreža
+005ef20f	Status
+7bf69370	Povezano
+f33919a0	Mreža (Preuzimanje)
+5be330ff	Mreža (Slanje)
+efd604d5	Temperatura
+a8bb3e7b	Termička zona sistema
+e449a7dd	Windows izvještava najtopliju ACPI termičku zonu. Prati procesor blisko, ali nije direktno čitanje jezgra.
+4e7b9c5d	Nema senzora temperature
+c54a16dc	Ovaj računar ne nudi čitanja temperature normalnim aplikacijama.
+f246563a	Lista zadataka
+c7c6dc23	Upotreba diska
+71b0d335	Lokalni disk
+4f2e90ce	Koristi se {a} od {b}
+4240742e	Uklonjivi
+120ba9e3	Zadatak je dodan u vremensku liniju.
+7f39354a	Kreiraj novi zadatak
+1812b769	Dodaj zadatak
+76ef3d8c	Zadatak
+4d37a6d5	Rok
+5c1fb54d	Podsjeti me u tom trenutku
+27419f56	Radno okruženje
+dcb2c5cf	Nema sačuvanih poruka
+f5f493c5	Izaberite "Sačuvaj poruku" u meniju odgovora da biste je pronašli ovdje.
+395ad4f0	Ukloni iz sačuvanih
+c2c45cd3	Izaberi brze komande
+b5eca605	Vrati podrazumevane postavke
+f3d04a30	Izabrano je {n} od {max}. Pojavljuju se na kontrolnoj tabli u ovom redoslijedu.
+29742e5c	Prikaži
+538b10e9	Otvori
+a7b2cec3	Završeno
+75afe364	Sve
+662057e2	Novi zadatak
+c0de4da0	Označite {title} kao završen
+7d78a70f	Rok {d}
+2617e173	Obriši {name}
+d56209fe	Nema zadataka ovdje
+e1ee016b	Podsjeti me da...
+b6813586	Tekst podsjetnika
+dfe4e404	Vrijeme
+bd972d69	Nema podsjetnika
+ed11243b	NEXUS mora biti pokren ili u traci sistema da bi ih prikazao.
+c646a2c9	Pretraži
+c8145bfc	Još ništa ovdje.
+3e142d5e	Tekst
+d80bd052	Prompt koji želite ponovo koristiti
+e43732b2	Napišite ovdje
+ba1c5c94	Koristi
+99b59fb3	Odaberite ili kreirajte bilješku
+50332a11	Odaberite ili kreirajte prompt
+e7c1c62c	{name} je završen.
+66de7a09	Opis
+0b402beb	Korak {n}
+7e12f48a	Sekunde
+e6379e41	Pomeri gore
+2b87faa8	Pomeri dolje
+4f981135	Ukloni korak
+7d64a582	Koristite {{previous}} u tekstu da umetnete rezultat koraka prije njega.
+3a3160ce	Dodaj korak
+d5897c1c	Radni tok izvršava vaše korake redoslijedom. Nijedan od njih nije napisan od strane modela.
+4ac1594a	Novi radni tok
+07f1a115	Korak {a} od {b}
+4193e800	{n} koraka
+3f7f8312	Posljednji pokret {d}
+4b7f7705	Zaustavi
+8d57e66a	Pokreni
+4688b082	Uredi {name}
+881646ee	Još nema radnih tokova
+b83802af	Jutarnji pregled
+133575fe	Pregleda računar i obaveštava vas o rezultatu
+8714c8dd	NEXUS je pregledao vaš sistem.
+b3281865	Dodajte primer
+2b40c01b	Nema autorizovanih foldera
+7e60811f	Izaberite koje foldere NEXUS može da čita. Oni su indeksirani samo na ovom računaru.
+45de88b6	Otvorite podešavanja
+f1826f2c	Pretražujte unutar svojih dokumenata
+a20c0841	Nema dokumenata koji odgovaraju
+75424172	Indeksirano je {n} dokumenata.
+3dacce70	Pregledam GitHub verzije...
+2424aa8c	Verzija {v} je spremna za instalaciju
+31a2e5cc	Verzija {v} je dostupna.
+8ea472c3	Ovo je najnovija verzija.
+4f0e0677	Proverite sada
+f4fff886	Ponovo pokrenite i instalirajte
+1a99173f	Preuzmite i instalirajte
+1d044433	Otvorite stranicu verzije
+8eb6a06d	Ova kopija NEXUS nije instalirana, pa ne može da se zameni. Nove verzije su na stranici verzije.
+eb33e46a	Nove verzije
+c796e422	Preuzeto u pozadini i instalirano kada NEXUS zatvorite. Vaši podaci ostaju.
+7c7942be	Obavještavamo vas, i jedan klik preuzima i instalira.
+927603f6	Samo oznaka na vrhu. Ništa se ne preuzima.
+ac4097b9	Automatski instaliraj
+9052fefa	Pitajte me prvo
+738985ac	Samo mi recite
+30b9ed9b	Redovno tražite nove verzije
+345210c7	Uključite predviđene verzije
+754fdf1d	Svaki preuzimanje se uspoređuje sa kontrolnim brojem koji GitHub objavljuje prije instalacije.
+9c238977	PREGLED
+e8b2eeaf	Bez napomena.
+eb656aae	Odabrani podaci su obrisani.
+9fc113e6	Obriši podatke
+b283eca6	Da, obriši trajno
+97a78547	Obriši odabrano
+3f80be21	Odaberite šta želite da obrišete sa ovog računara. Ovo se ne može poništiti. Napravite rezervnu kopiju ako niste sigurni.
+2a845604	Pritisnite dugme ponovo za potvrdu.
+b89df01a	Pomoć
+12f8f721	Dokumentacija
+51325705	Prijavi problem
+b71310f9	Pokreni obilazak
+e96abc15	Prikazuje gdje je sve.
+f8d22287	Sve prečice
+f7b604e7	Šta je novo
+265898b1	Najnovija verzija na prvi pogled.
+47bf133c	Slušanje i govor, online ili offline.
+0ae8097f	Počni
+678a3e96	Upišite u traku na dnu bilo kog ekrana. Shift+Enter pravi novi red. Ispustite datoteke bilo gdje da ih priložite.
+753c893a	Upišite / za naredbe i vaše sačuvane upite. Većina njih radi bez AI modela.
+27d1a714	Prečice
+861f56b2	Otvori NEXUS
+ca291cd4	Brzi asistent
+e2b2a50e	Pretraži sve
+304ff7fb	Nema
+ebfa87e7	Privatnost
+26bccc3a	Lokalni modeli odgovaraju na ovom računaru i ništa ne napušta ga. Online provajderi se koriste samo nakon što dodate jedan i odaberete njegov model.
+98e7ee8f	Sistemski logovi
+d02b533f	Događaj
+61e2a3f8	Izvor
+afb3e591	Kategorija
+4155597d	Nivo
+199573cf	Razgovori
+2b6b68db	Pretražiti naslove i poruke
+a280d269	{n} poruka
+1eb1155e	Opcije za {title}
+79ed1c6f	Nema odgovarajućih razgovora
+204fdb6e	Uporedi modele
+d57a0a54	Uporedi
+cfbbef5b	Upit
+8c327ee8	Instalirajte ili dodajte najmanje dva modela da biste ih uporedili.
+205ccf0a	Model {n}
+16ff8b97	{n} tokena
+356b923a	Obavještenja trećih strana
+9d641a26	Razgovor
+9e75940c	Aktivnost
+84271173	Pitajte NEXUS: “{q}”
+ce1a64ad	Pretražite ili pokrenite komandu
+9cf82695	Rezultati
+8a6979e4	Sačuvano
+2afe0c37	Folder "{name}"
+710ce32b	Ukloniti fasciklu?
+ca52871e	Razgovori ostaju. Ono što ste napisali za NEXUS o ovoj fascikli briše se.
+3458f736	Ukloni fasciklu
+3c72b50c	Šta NEXUS treba da zna ovde
+615eb418	Na primer: Ovo je o mojoj tezi o eroziji zemljišta. Odgovori na francuskom, navedi svoje izvore i pridržavaj se APA stila.
+ef1f86c6	Ovo važi za svako pitanje u ovoj fascikli, pa ne morate ga objašnjavati ponovo. Brisanje fascikle zadržava njene {n} razgovora.
+483075a5	Ažuriranja
+3dd221a5	Dozvoliti ovu akciju?
+6a7b5b60	Ne dozvoliti
+fc1f469a	Dozvoli sve korake u ovom razgovoru
+30a775e2	Dozvoli u ovom razgovoru
+1de36893	Dozvoli jednom
+9dd51172	AI model je tražio od NEXUS da to uradi. Dozvolite samo ako odgovara onome što želite.
+b21654fe	Svi koraci znači: NEXUS može da čita i upravlja drugim programima za ovaj razgovor bez pitanja svaki put. I dalje pita pre nego što pošalje, kupi ili obriše nešto. Pomerite miša da preuzmete, pritisnite Esc dva puta da zaustavite.
+3352afdc	U iščekivanju
+452925ec	Pokreće se
+ec88aab2	Završeno
+5579c3d4	Neuspešno
+a62b09bc	Otkazano
+fdb25855	Informacije
+37c4fc8f	Upozorenje
+f38d9cf1	Greška
+99bf7f3c	U toku
+f4748112	završeno
+3017562e	Laku noć
+e9461a30	Dobro jutro
+183e60ec	Dobar dan
+f1e04bf4	Dobro veče
+8c82e9f2	Oslobodi prostor
+f7fd1517	Podešavanja napajanja
+9ecf41c9	Prikaži programe
+d1571f8e	Isprazni
+f75d96fe	Da li želite da ispraznite Korpu za smeće?
+93c5a1d2	Sve u njoj se trajno briše.
+7bbd07a5	Korpa za smeće je prazna.
+9a634e55	Nema potrebe za pažnjom.
+f691d28a	dana
+dafcf969	Zdravstveni skor {n} od 100
+3101cf5e	Zdravlje računara
+5162fccf	Ponovo provjerite
+a49cb0af	Ovaj računar je u dobrom stanju.
+94ee035e	Nekoliko stvari bi pomoglo ovom računaru.
+5182ba4b	Ovaj računar zahteva pažnju.
+bb725971	Osećam kao {n}
+4409f606	Podaci o vremenu od Open-Meteo.com
+9ec2cf82	U {place} je {n} stepeni, {sky}.
+fd0fbc18	Danas je predviđeno
+5779b569	Danas nema zadataka.
+e240f62b	Kasno
+cf7c064d	U vašem kalendaru
+4841b654	Podsjetnici
+2a5da106	Pročitaj naglas
+63e56357	{a} otvorenih zadataka, {b} završeno juče.
+05df7b46	Vremenska prognoza je isključena u lokalnom režimu.
+718560a5	Dodajte svoj grad u podešavanja da biste videli vremensku prognozu ovde.
+e3ad061f	Sesija fokusiranja je završena. Vreme je za pauzu.
+3bed1d2b	Fokus sesija
+7ed2622a	Sesija fokusiranja, preostalo je {n}
+71057472	Završi sesiju
+e4a965ba	Fokusirajte se na jednu stvar.
+cc5e1935	Trajanje
+0a374e03	{n} min
+36d9968e	Minuti
+153f8a8d	Na čemu ćete raditi?
+00f80204	Obavještenja čekaju do kraja. Podsjetnici i dalje dolaze.
+2f2dd703	Vaši uvidi
+8fd4b30a	Još ništa za prikaz
+d979e1be	Vaša upotreba NEXUSA se ovdje pojavljuje nakon prvih poruka.
+0334df12	poruke u 12 sedmica
+423d554e	dana zaredom
+c7cf1ac5	napisane riječi
+2f4acb90	obavljeni zadaci
+fc58e38e	U fokusu
+a299e1c8	sačuvane poruke
+a9e42092	Posljednjih 12 sedmica
+286d8b9d	{n} poruka u posljednjih 12 sedmica
+70a27853	Vrijeme dana
+58bb93b7	Najaktivniji oko {h}:00
+01cd0fab	Modeli
+e65fb504	Akcije
+47bb036d	Broj na ovom računaru kada otvorite ovaj prikaz. Ništa se ne šalje nigdje.
+46db8732	Promijeni prečice
+880c1535	Pronađi prečicu
+2b1d9b64	Miš
+62399752	Zumiranje
+1c324cfc	Točak
+0d154e48	UŽIVO FEED AKTIVNOSTI
+ccb0bed0	NEDAVNA AKTIVNOST
+45424caf	UŽIVO
+881c63cf	Uživo
+35cb555f	BRZE AKCIJE
+0d9de45c	Procesor, memorija, grafika, pohrana i verzija Windowsa.
+908595bd	Vodič, obilazak, prečice i odgovori na često postavljana pitanja.
+0c041e6c	Još ništa nije zabilježeno.
+45570065	Tamno
+fc321421	Ponoć
+8ad2f8cf	Svetlo
+94a0f307	Kao Windows
+e9dd1fed	Plavo
+2429cabf	Tirkizni
+a953c75c	Zeleno
+f03bdf12	Violet
+8bb8038d	Roze
+15903060	Amber
+4eaf7c92	Tema
+ac7ce48d	Akcentna boja
+7fa7d2d5	Vaša boja
+7ef0ee25	Vaša akcentna boja
+47889d0f	Dobrodošli u NEXUS
+780ede26	Vaš asistent i kontrolni centar za ovaj računar. Pustite nas da ga podesimo za minut.
+9a73db9b	Jezik
+a9692818	Kako bi NEXUS trebalo da razmišlja?
+a4c06b27	NEXUS zahteva AI model pre nego što može da odgovori. Izaberite jedan od dva načina, a NEXUS će ostalo uraditi.
+20c07483	Uvek na dohvat ruke
+ca8617c0	Ovi prečici rade u svim aplikacijama.
+f8b0b94a	Mala prozorčić za jedno pitanje, bez obzira na ono što radite.
+512900d7	Govorite i slušajte, bez kucanja. Radi unutar NEXUSA.
+aec59911	Takođe kada je NEXUS zatvoren
+a78ed94a	Mini pomoćnik bez prozora pokreće se sa Windowsom i čeka na prva dva prečica. Koristi nekoliko megabajta i nikada se ne povezuje na internet.
+2d1d4ed0	Napravite ga svojim
+7f7080de	Sve se menja odjednom, pa samo pokušajte.
+2c041143	Veličina teksta
+069aeeb1	Fontovi, vizija boja, kontrast i više su u Podešavanjima, Pristupačnost.
+0f052b9d	Spreman, {name}
+0bca3294	Spremno
+fe925b4a	Kratki obilazak pokazuje gdje je sve. Možete ga ponovo pokrenuti u bilo kojem trenutku iz pomoći.
+0c42b5af	Podesite AI sada
+48dc7a50	Počnite koristiti NEXUS
+c197c7e2	Preskoči
+19616170	Završi obilazak
+8dd31791	Gotovo
+83c2c3bb	Novo u NEXUS {v}
+ab43d664	Nastavi
+7ab7cde4	{n} jezika
+1f17b169	Pronađi jezik
+29814279	Još nije prevedeno. Izaberite jedan, a vaš AI model ga može prevesti.
+2d107cdd	Nijedan jezik ne odgovara.
+6a95eda7	Broj pokazuje koliko je prevedeno. Ostatak je na engleskom dok vaš AI model ne završi, pogledajte Podešavanja, Opšte.
+13e38798	Prevedeno je {n} tekstova.
+192b48da	Prevesti sa vašim AI modelom?
+67f5f7ea	{model} prevodi interfejs na {name}. Slanju se samo tekstovi dugmadi, ništa od vašeg. Traje nekoliko minuta i do {n} zahtjeva.
+78e3e875	Prevedi
+f3cf0edd	Ovaj prevod je pažljivo napravljen od strane ljudi.
+6418c1ef	Ovaj prevod je napravljen mašinski i može sadržati greške. {n}% je prevedeno.
+4156cadd	Imate {n} tekstova.
+45534c10	Poboljšajte sa mojim AI modelom
+1b638e95	Ispraviti tekstove
+2d1922de	Pročitano je {n} tekstova.
+5c395d08	Pročitaj datoteku
+ae0ab8fe	Sačuvano.
+f521bb80	Vratiti sve korekcije?
+f3e71992	Vaši tekstovi za ovaj jezik su obrisani.
+0650c681	Vrati
+963b3786	Vrati sve
+2e94d725	Pronađite tekst koji ste videli i napišite ga bolje. Vaše reči idu ispred onih koje donosi NEXUS. Pošaljite datoteku projektu na GitHub ako svi treba da ih imaju.
+60b1c400	Pronađi tekst
+f9316cf4	kod
+8dc21305	Kopirano
+d2477e6f	str. {n}
+b0620e11	Ta datoteka nije priložena ovom razgovoru.
+d3cbf8bb	Prikaži ovu stranicu
+b35135fa	slika
+26f38071	gotovo
+bfbdbd26	nije gotovo
+8e8d7511	NEXUS beleži ono što se kaže
+2a407f56	Piše se zapisnik sastanka…
+dd8654c5	Iz zapisa sastanka
+d82ed17b	Dodato je {n} zadataka.
+5c0043b8	Početi beležiti
+5c6ea712	Izbaciti ove zapise?
+1f533bc3	Sve što je zapisano se briše.
+02e429c3	Izbaci
+a0d29314	Radi u pozadini
+b9a8e44c	Zaustavi i sažmi
+7f92cffe	Dodaj {n} zadataka
+57687af3	Otvori u mojim bilješkama
+35c6ef1b	Zapisnik sastanka
+d6c8e5c1	NEXUS sluša vaš mikrofon i zvuk ovog računara, na primer poziv u Teamsu, Zoomu ili pretraživaču. Beleži ko je šta rekao i sažima odluke i zadatke na kraju.
+b834558b	Sam snimak se nikada ne čuva, samo reči.
+e949fa59	Nikome se ne pridružuje vaš poziv, a drugi ništa ne vide.
+5c241ff6	Recite ostalima da beležite sa mašinom. U mnogim zemljama to morate.
+14271e58	Riječi se prepoznaju na ovom računaru.
+394f0f98	Riječi se prepoznaju od strane motora odabranog u Podešavanjima, Glas.
+0583096b	Transkript
+b5bdd13c	Vi
+69bad712	Drugi
+6c2388bd	Prve riječi se pojavljuju nakon otprilike pola minute.
+d1d746ab	Slike
+ef46255c	Alati
+c258fb47	Razmišljanje
+395c1d30	{n} kontekst
+ddc97324	Promijeni model
+f605b909	Prikazuje sve modele vaših provajdera i ovog računara.
+68704aed	ODABERI MODEL
+13a00924	Pronađi model
+ca8edaf5	na ovom računaru
+8f73308a	na mreži
+d9867a4a	NA MREŽI
+2db52a46	Još nema provajdera spremanog.
+702992c4	Upravljaj modelima
+530aa88c	Kada bude prostora
+ad4bbd04	Uvijek
+b2ff2b29	Nikada
+77fde519	Takođe ga možete povući linijom na vrhu i promijeniti širinu na ivici.
+1c5c36fb	Slobodno
+a5f1c79c	Kartice pored razgovora
+ecd3f19a	Kartice pored aktivnosti
+2b5e063b	Uzmite bilo koju karticu po naslovu. Ako je ispustite bilo gdje, ostaje tamo i možete promijeniti njenu veličinu. Na sredini druge kartice obje mijenjaju mjesta, na ivici se pomiče unutra.
+b8774cd0	Vratite sve na svoje mjesto
+193f4337	Odaberi kartice
+984019e6	Ekrani
+eda043e5	Ostale kartice zauzimaju mjesto skrivenih. Takođe možete sakriti karticu sa tri tačke u njenom uglu.
+84fc954b	Raspored
+09ea4ff9	Povezivanje
+cc7373e9	Podesi
+af34335c	Internet
+72e4a209	Ovaj računar ima mrežnu vezu.
+70920613	Lokalni modeli i sve na ovom računaru i dalje rade.
+0b610402	AI model
+93eb4cb3	Riječ u gornjem desnom uglu sažima obje. Kaže "Online" samo kada su internet i AI model u redu.
+6403136a	{name} je odgovorio na {n}% zahtjeva prošle sedmice.
+e094f737	Posljednji kontakt: {when}.
+ca01ad2a	Nudi svoje akcije putem {host}.
+d34ead21	Pokreće program na ovom računaru:
+14416cba	Dodati {name}?
+13b8daf1	Ovaj plugin pokreće program na ovom računaru. Učitava se iz interneta i može učiniti sve što vi možete.
+fc1467ee	Vaši pluginovi
+29ac3006	Pluginovi daju NEXUSU dodatne akcije i naredbe. Samo pitajte za ono što vam treba: NEXUS sam odabire pravi.
+d6d19f40	Još nema pluginova
+0127af9e	Dodajte neke iz liste ispod. Svaki se može ponovo ukloniti.
+bf9e4949	Uključeno je lokalno ograničenje, pa pluginovi koji koriste internet su privremeno isključeni.
+5d2a8a05	Dodaj više
+a9dbb3b1	Pronađi u direktoriju
+07479d10	Hiljade pluginova koje su drugi napravili za AI programe.
+7589a310	Datoteka ili adresa
+51f754b4	Datoteka plugin-a, adresa servera ili postavke drugog AI programa.
+4e2147ee	Napravite svoj
+a513bfd6	Povežite bilo koju web uslugu malom formom.
+335bbe86	Spreman za upotrebu
+cb3f23dc	Pronađi plugin
+3ff50c63	Vrsta
+126913a7	Sve vrste
+65798ad2	Potrebni su vam ključ
+239b6c0c	Nema odgovarajućeg plugin-a. Pokušajte u direktorijumu iznad.
+68935b7c	Dodali ste sve od njih.
+3013116a	Web stranica
+9258e3b8	Vaši pojmovi za ove akcije se šalju na: {hosts}.
+cf53f195	Plugin radi.
+293cb23b	VAŠE
+290bc5a1	DODATO OD VAS
+df1ae590	Još je potrebno: {what}
+846ecd26	Deluj bez pitanja
+a128b402	U suprotnom, NEXUS pita prije nego što plugin pošalje ili promijeni nešto, i prije svake akcije plugin-a koji ste sami dodali.
+05dc6981	Povežite se ponovo
+d788c7ac	Plugin je sačuvan. Možete dati datoteku drugima, vaši ključevi nisu u njoj.
+a197a3d8	Manje
+820786aa	Podešavanja za {name}
+57734021	Koristite {name}
+2d66688e	Njegovi ključevi i postavke su također obrisani.
+f7f62b49	Kasnije
+2e6ade76	može ostati prazno
+89cee5f4	Sačuvano, završeno {k}
+f78d2c87	Ključevi se čuvaju u Windows Credential Manageru samo na ovom računaru.
+b428d9b3	Dodat je {name}.
+e2e43eb3	Ovaj plugin pokreće program na ovom računaru. Može da uradi sve što vi možete, pa ga dodajte samo ako verujete njegovom autoru.
+82de6cd1	program na ovom računaru
+6f9a1161	NEXUS razume svoje plugin fajlove, MCP servere i postavke Claude Desktop, VS Code i drugih AI programa.
+e714d59a	Nalepite adresu ili tekst fajla
+69960bb6	Pogledaj
+7ccb86d6	Izaberi fajl
+44fc4b67	Direktorijum MCP, u kojem svako može da objavi. NEXUS nije proverio ove pluginove, pa uvek pita pre nego što ih koristi.
+0bc4ca1e	Na primer, kalendar, mape, baza podataka
+3fa341cf	Ništa nije pronađeno
+3e4f6780	Pokušajte sa jednom engleskom reči.
+adc589d7	Pokušaj
+ee1cc402	Na primer, raspored autobusa
+03b5cc4a	Šta radi i kada bi NEXUS trebalo da ga koristi?
+e1031034	Na primer: Sledeći autobusi na stanici. Koristite ga za pitanja o autobusima.
+0bb6d984	Adresa servisa
+05b27778	Šta je "{name}"?
+f7106c4d	Primjer za probu
+2c4dbfa9	Šalje ili mijenja nešto
+c3eea61f	NEXUS vas tada pita prije svake upotrebe.
+95708061	Što se šalje
+20d85316	Ime ključnog polja, ako postoji
+cd1ac90c	Ključ
+b3aa23a3	Prethodna stranica
+e83d9196	Stranica
+91f21316	Upišite broj stranice
+6f88c1e3	Sljedeća stranica
+84504ede	Pitajte bilo šta o ovom fajlu. Odgovor se pojavljuje ovdje, sa oznakama koje vode do stranice.
+ff73f6e6	Dio koji ste označili
+8c120710	Što želite znati o tome?
+62625b69	Pitajte o ovom fajlu…
+c34dc255	Sačuvano u vašim bilješkama.
+fa553fd0	Manje od minute
+6635cbeb	Oko minute
+227cf047	Oko {n} minuta
+6ccb18be	Datumi
+3e8b91ee	Iznosi
+b6686383	Adrese
+9202088e	Linkovi
+37234bd1	Brojevi telefona
+7decab7f	Stranice
+871f67c3	Sadržaj
+793b5d6d	Pregled {name}
+a509e61b	{n} stranica
+856c5927	Pronađi u ovom fajlu
+cb88a42b	Prethodno mjesto
+2f356e6b	Sljedeće mjesto
+254b864e	Prethodni fajl
+e3a48d8e	Sljedeći fajl
+0aadc361	Manje prozor
+d7e1fb19	Popuni prozor
+950196fc	Alati
+b4a10f75	Sakrij pregled
+ad76b35a	Prikaži pregled
+8570fe3a	Manji prikaz
+bb2c0f17	Normalna veličina
+a3583899	Veći prikaz
+1f337aa5	Cjelina stranice ili puna širina
+13f2879a	Okreni
+5c43cbaa	Nastavlja se na stranici {n}.
+97efdde1	Od početka
+dfe703f9	Pitajte o dijelu
+c80d2053	Označite okvir oko dijagrama, formule ili bilo čega drugog i pitajte NEXUS o tome.
+61cbd5dd	Počinje na otvorenoj stranici. Rečenica koja se govori je označena.
+35ba2d88	Samo riječi
+1f0f9d08	Prikazuje samo tekst datoteke, na način na koji ga AI model čita.
+5d15ddfa	Otvori u vlastitom programu
+22d11cb5	Pitajte o ovoj datoteci
+7cfd61b2	Pitaj
+2b760ced	Na prvi pogled
+6a494fba	Pregled
+ee203226	Slajd {n}
+e0f82a3c	Ništa nije pronađeno.
+419eed08	Upišite ono što tražite.
+3cb5f181	Označite okvir oko onoga o čemu želite više znati.
+0274af2a	Riječi
+a7c3f998	Vrijeme čitanja
+a77b7d32	U ovom fajlu nema riječi. I dalje možete pitati o tome šta prikazuje.
+61c56a94	Fajl više nije na mjestu gdje je bio. NEXUS prikazuje šta je pročitao iz njega.
+094d0c01	Prikaži gdje je
+da85fa8c	Često spominjeno
+4dd870fb	Odabrani tekst
+56ae3bfc	Pitajte...
+743dd6ef	Mojim bilješkama
+de3bfdb0	Slika nije mogla biti prikazana.
+1fdaa851	Ova stranica nije mogla biti nacrtana.
+f97ba4f6	Stranica {n}
+12172b60	Slika u dokumentu
+0ff01b6a	Bilješke
+021ceae1	Listovi
+ce11bcc5	Prvih {n} od {m} redova
+3cba657c	{n} redova
+3fd8d248	Ukupno
+48078dc8	Prosjek
+5d7dbfdb	Najniže
+9487b22f	Najviše
+5a76e068	{n} različitih vrijednosti
+0806d7b1	Kliknite na kolonu da biste je sortirali i vidjeli zbroj.
+eba70066	Prvih {n} od {m} datoteka. Pretražite da biste vidjeli ostale.
+3677e7d2	{n} datoteka. Odaberite jednu da biste je pregledali.
+d7b18b4b	Windows reprodukuje ovaj tip samo u drugom programu. Riječi ispod su uzete od njega.
+0a6b8020	Brzina
+3866cfe2	Preostalo je oko {m} minuta
+f3da949d	{name} je povezan i odgovorio.
+a6f54640	Nema ključa među kopiranim stvarima. Kopirajte ga prvo na stranicu.
+32bbbab4	Besplatno, putem interneta
+65a22c65	Google Gemini. Traje oko minute.
+fb79614a	Uključan je lokalni način rada, pa se ne koriste online modeli.
+018cf2f8	Isključite lokalni način rada
+770d4f3e	Otvorite stranicu Google i prijavite se.
+7116ab11	Otvori stranicu
+4e1ed06a	Pritisnite "Create API key" tamo, a zatim kopirajte ključ.
+35bf79f1	Vratite se i pritisnite Zalijepi.
+b34a0288	Zalijepi
+a9af06da	Ili unesite ključ ovdje
+e9efc6ec	API ključ
+db89a899	Poveži
+0720e154	Ključevi za OpenAI, Claude, Groq, OpenRouter i druge takođe ovde rade. Ono što napišete se šalje servisu, a sa besplatnim ključem Google može da ga koristi za poboljšanje svojih proizvoda.
+ab3de9f4	Privatno, na ovom računaru
+58d30561	Radi bez interneta. NEXUS sve sam instalira.
+8a9b2ab6	Možete nastaviti da koristite NEXUS. Ako je zatvoren, preuzimanje se nastavlja pri sledećem pokretanju.
+8285e8fa	Model
+74fda2ac	Preporučeno
+6f6e8bf2	Ovaj računar ima premalo memorije ili slobodnog prostora za ovaj model.
+e055844b	Instaliraj za mene ({s})
+cf96dbf3	Besplatni model od Alibaba (licenca Apache 2.0) i mehanizam llama.cpp, oba proverena kontrolnim zbirkom. Ništa što napišete ne napušta ovaj računar.
+ef67bdec	Nije povezano. Modeli na ovom računaru i dalje rade.
+83a3b800	Prepoznavanje govora
+f1e5ae0f	Instalirano i spremno.
+2c9fac75	Potrebno je da govorite umesto da kucate. Online model donosi svoj.
+013d6ddd	Preuzmi ({s})
+c7f41969	Mikrofon
+0abaed3f	Pronađeno
+c131dc4a	Nije pronađen mikrofon. Kucanje takođe radi.
+d75aad01	Slobodno mjesto
+e2e5e671	Samo {s} su slobodni na disku.
+f8a66fd7	NEXUS je spreman
+bb8c6c4a	{model} odgovora, {where}.
+e7e63923	preko {name}
+fc9fd0f9	Pošalji moje pitanje
+6df29b97	Takođe provjereno
+9632c2ee	Pripremimo NEXUS
+0837a3d6	Podešavanje
+1a1d17e8	Ne prikazuj ovo na početku
+0c06d73e	Svi modeli
+ea76624f	NEXUS je pronašao {m} i koristi ga.
+d846cabe	Instalacija AI modela: {p}
+6a4b49dc	NEXUS još ne može odgovoriti jer nema AI model.
+98bfff6f	Priprema
+98ea969b	Provjera integriteta
+f8f61215	Postavljanje testnog pitanja
+c9b37cc8	Instalacija
+dcee83c0	Smanji
+0ff87f71	Vrati
+74642b7a	Maksimiziraj
+6e230e94	Ažuriraj
+a7c14202	Pronađe razgovore, zadatke, bilješke, događaje, dokumente i svaku naredbu NEXUS-a.
+19e3186d	Traži...
+2b54531c	Pretražujte razgovore, zadatke, bilješke, aktivnosti i komande
+d84134ed	Obavijesti, {n} zahtijevaju pažnju
+381d190f	Obavijesti
+6838e4de	Otvara aktivnost. Broj broji upozorenja i greške koje niste vidjeli.
+4b058728	Postavke
+b01ecacf	Modeli, glas, izgled, pristupačnost, privatnost, prečice i ažuriranja.
+d5430519	Profil: {name}
+cd17328e	Profil
+e53ee0f4	Vaše ime i slika, kako se prikazuju u razgovorima.
+5b0d158c	Sve na jednom mjestu. Vi birate koje kartice su ovdje.
+413fe054	Vaši razgovori s NEXUS-om, pisani ili govorni.
+b082350f	Kako računar radi, uživo i tokom vremena.
+c68d509e	Sve što je NEXUS učinio, sa vremenom i detaljima.
+d08919c3	Navigacija
+f7e7b262	Povucite da biste pomjerili bočnu traku
+51707928	Glavno
+558413c8	Svi razgovori
+0e48355b	Pretražujte, preimenujte, pričvrstite, sortirajte u foldere, izvezite ili obrišite.
+eaa2bc0f	RAZGOVORI
+9b41685b	Ime i uputstva za "{name}"
+2f38cfdb	Šta NEXUS treba da zna u svim razgovorima u ovoj fascikli.
+0ec36021	Novi razgovor u "{name}"
+c88fc7cf	Vaši razgovori će se pojaviti ovdje.
+3972b995	O NEXUSU
+a1d697ed	Verzija, licenca, privatnost i ažuriranja.
+b3cc430f	Stanje AI modela
+660ec0f4	spremno
+ef402832	Široka bočna traka
+27058882	Užvana bočna traka
+4220c9fe	Smanjuje listu ekrana i razgovora na lijevo na ikone, ili je ponovo otvara.
+49815179	Pokreće se
+a3f8077f	Učitavanje vašeg radnog prostora
+6ef27cbf	Povezivanje sa vašim AI
+eb9ed0ff	Dobrodošli nazad, {name}
+11827bdc	NEXUS se pokreće
+cf936b69	Pocijekreći...
+468242dd	Razmišlja
+3c88b4f7	Govori
+740baeaf	Zapisuje ono što ste rekli...
+a8883ef0	Prekini
+24c5991f	Pošalji sada
+856a85a2	Slušam vas. Kratka pauza šalje.
+8765c458	Govorite sada. Kratka pauza šalje.
+d7611801	Čekajte trenutak.
+dab7d119	Pritisnite krug da biste prekinuli.
+4a5190f5	Završi razgovor
+72ea4baf	Vaši reči su na međupojmu.
+650e72a3	Diktiraj
+cf348563	Napisano do sada
+9f29d8d6	Govorite. Svaka pauza piše rečenicu na mestu kursora.
+b85da36b	Piše...
+aa5b1da8	Bez "hm", sa interpunkcijom
+4eafbcaf	Tekst je na međupojmu.
+1f2a18ec	Ništa nije označeno. Recite šta NEXUS treba da napiše, i to će se pojaviti na mestu kursora.
+e43cd098	Radi na tome...
+e4d54f63	Zameni
+0f317948	Umetni
+58fb56ef	Još jednom
+be773fd6	Ili recite šta treba da promeni...
+4c9ee9ba	Na primjer: ljubazan e-mail koji traži dan odmora
+c42bdd60	Šta NEXUS treba da uradi
+41d0c56b	Idi
+8e2f9a9d	Prikaži prozor
+c8e05453	Povuci ga bilo gde. Klikni da ga ponovo otvoriš.
+a9e8c7c5	Povuci da pomeraš
+50fab492	Pomoć pri pisanju
+4b7aa7f2	Smanji na dugme
+26df2e16	NEXUS ostaje na ekranu kao mali okrugli dugme i počinje da sluša i govori.
+5e521e0a	Dozvoli sve korake
+22cc43ca	Pritisni krug i govori, ili ukucaj ispod.
+5858a554	Ili ukucaj ovdje…
+975d46f3	Vrati ga u red
+1dab72ed	Pomeri lijevo
+7537c526	Pomeri desno
+924a317a	Postavi slobodno
+d5aae6cc	Kolona na drugu stranu
+76ba4729	Razvini
+85eeaaff	Svrni na naslov
+64cb88d2	Veći
+3dfa3cdb	Manje
+7c6c4fef	Sakrij ovu karticu
+cfc8f3c3	Odaberi kartice...
+f9a6312b	Opcije za karticu "{name}"
+bd5eedc9	"{name}" je sakrivena.
+71fd4acf	Poništi
+c63563cd	Privatni razgovor. Briše se kada NEXUS zatvori.
+5ed1ad94	Sada ste u grani.
+0c5667c2	Preimenuj razgovor
+b0b13f81	Odgovi
+d4479a34	Fiksiraj
+0fd3d5fb	Premesti u fasciklu
+7a8f26cf	Ime fascikle (prazno za nijednu)
+7f2c2a34	Premesti
+69a45d3e	Izvezi kao Markdown
+d333dd9e	Obrisati razgovor?
+c4b2d066	"{title}" i njegove {n} poruke biće trajno obrisane.
+ac259973	Prvo otvorite razgovor.
+0f379f4a	Još nema odgovora.
+bbbba2e1	Veličina ikone
+6e2f0950	Brzina govora
+145497e5	Uklonjeno iz sačuvanih poruka.
+de060bd8	Sačuvano. Pronađite ga u radnom prostoru pod Sačuvano.
+a341722a	Posljednji odgovor ne sadrži popis.
+b92313e6	Sažmi to u nekoliko rečenica.
+9b56b3c2	Objasni to jednostavnim riječima, s primjerom.
+d8cff534	Reci mi više o najvažnijoj tački.
+d81fd118	Šta bi sljedeće uradio/la?
+0694716a	Odgovori se čitaju naglas.
+39130352	Odgovori se više ne čitaju naglas.
+94364923	Provjera je obavljena. Rezultat je u aktivnosti.
+02637fb2	Asistent i aktivnost imaju desnu kolonu.
+a11fb11c	Živi čitanje ovog računara
+7f97e88c	Dodaj zadatak
+f0424499	Sačuvaj bilješku
+0d7ebdd2	Podsjeti me, na primjer 10m Istezanje
+42795d36	Sačuvaj činjenicu za kasnije razgovore
+a22de0a4	Šta je važno danas
+8140bab8	Pokreni sesiju fokusiranja
+7371ed97	Razgovaraj sa {name} bez kucanja
+a471add7	Priložite sliku ekrana
+5bac5ef4	Umetnite kopirani tekst
+b13222ac	Razgovor koji se ne pamti
+66ea4a42	Svi komande
+fde2f81f	Nema teksta u međupojmu.
+1c858754	Objasni kod
+5549070e	Objasni ovaj kod korak po korak.
+ab3be7dd	Skrati
+a9f3eb02	Pretvori u zadatke
+1e33456a	Objasni jednostavno
+94a3b500	Idi dublje
+1dcca98d	Šta dalje?
+951d0cd3	Dodati {n} zadataka?
+ff763dee	Dodaj zadatke
+93ae68c7	Jučer
+4d56d846	Sutra
+8ef401b7	Sve je na svom mjestu.
+acec7179	Veličina je promijenjena.
+90c84d42	Normalna veličina je vraćena.
+8f62103e	Model je odgovorio na zadnji zahtjev.
+33558c7e	ČEKANJE
+d4ca83ad	Model počinje sa vašom sljedećom porukom.
+cdda2cd4	SPREMNO
+f73d8dd4	{name} je podešeno. Kontaktiraće se sa vašom sljedećom porukom.
+06b6a1c0	ZAUZET
+e131889d	{name} nije mogao odgovoriti prije trenutka. To je problem sa njegove strane i obično prođe za nekoliko minuta. NEXUS sam provjerava.
+e0819448	VAN MREŽE
+0f49d818	Program koji pokreće lokalni model ne odgovara.
+1416f5d5	Nema internet veze, a ovaj model se pristupa preko interneta.
+7e4f83d3	BLOKIRANO
+a6f68efb	NEMA MODELA
+2c2801fb	Još nije odabran AI model.
+6b9dd82c	{a} trenutno ne može odgovoriti, pa {b} pomaže. NEXUS se sam vraća vašem izboru.
+bc3b88aa	Na mreži
+c47c37c8	Van mreže
+ed8f55d4	Nema internet veze. Vaš lokalni model i dalje radi.
+705f79e1	Nema internet veze. Online modeli ne mogu odgovoriti dok se ne vrati.
+fc161038	AI zauzet
+758b31c0	AI vanline
+f46384d3	Internet veza radi, ali lokalni model ne odgovara.
+cfbe93bb	AI blokiran
+d0da6f6d	Internet veza radi. Još nije odabran AI model.
+f9dfb89d	Internet veza radi i AI model je spreman.
+7fadd481	Pristup mikrofonu je blokiran. Omogućite ga u Postavkama Windowsa, Privatnost i sigurnost, Mikrofon.
+7bcd5d33	Mikrofon nije pronađen.
+8eb7dab4	Prepoznavanje govora zahteva online provajdera sa ključem ili jednokratno offline preuzimanje. Otvorite Postavke, Glas.
+135e1bcd	Niko nije govorio, pa je mikrofon ponovo zatvoren.
+82949488	Kod je prikazan na ekranu.
+adca3024	Postoji glas za {language}. Možete ga preuzeti u Postavkama, Glas.
+af2686d1	Trenutno nije dostupan nijedan online glas. Govor Windowsa će govoriti dok se ne vrati jedan.
+72a2347a	Glas {a} je dostigao limit vašeg ključa za danas. Umjesto toga govori glas {b}.
+aa4654a4	Audio nije mogao biti reprodukovan.
+381f6ed9	Windows nema instaliran glas za govor.
+b03407a9	Nijedan glas na ovom računaru ne govori {language}. Sa internet vezom NEXUS to čita naglas.
+599b0445	Nešto je pošlo po zlu u interfejsu
+1a43a2ac	Ponovi
+ca2e3400	Provjera sistema uspješno završena.
+3862087d	Tok događaja
+5454ca6a	Nema događaja koji odgovaraju
+a29bda24	Provjere sistema, poruke, zadaci i upozorenja pojavljuju se ovdje kako se dešavaju.
+ee76844f	SISTEMSKI LOGOVI
+99244977	Aktivnost izbačena.
+2f9f1aec	AKTIVNOST
+b31b1024	STRUJA OPERATIVNIH DOGAĐAJA NEXUSA
+2c8a2b36	Pretraživanje i filtriranje
+1ec75bec	Pronađite događaje po riječima, kategoriji ili datumu.
+e86349d3	Izvezi
+ff3c008d	Izvezi kao CSV
+17cb7691	Izvezi kao JSON
+c788c586	Sakrij desnu kolonu
+cd3bcc0d	Prikaži desnu kolonu
+eb446100	Novi događaji se pojavljuju ovdje čim se dogode.
+cfa32b9b	Obriši aktivnost
+1697861c	Briše listu događaja, nakon što vas pita. Razgovori i zadaci ostaju.
+fab7f0f3	Obrisati svu aktivnost?
+925d1087	Svaki snimljen događaj će biti trajno obrisan. Razgovori i zadaci nisu pogođeni.
+ff36a250	Sve kategorije
+24f5d5d0	Opseg datuma
+77399ff3	Bilo koji datum
+ba4b8279	7 dana
+49d99847	Ključ nije prihvaćen
+a5d24a33	Vaš ključ nema više kvote
+e09d3847	Više nije ponuđen
+5ba69a11	Potrajalo je predugo
+fcde5a01	Limit vašeg ključa je trenutno dostignut
+4ecd182b	Preopterećeno je
+e6b5db93	Nije dostižno
+9a5e00f5	Razgovor je predugačak za njega
+66ec757d	Uključan je lokalni režim
+b17cf7d8	Njegov program nije instaliran
+3c564bba	Nije prihvatio zahtjev
+df54f508	Radi
+539ee895	Čeka odobrenje
+56d6cf67	Odbijeno
+72101bbb	{a} nije odgovorio: {why}. Možete ovo isključiti u Podešavanja, AI Pružaoci.
+bc142250	{b} odgovara za {a}
+fea49af5	Prestanite čitati
+ba7aee6f	Sačuvaj poruku
+d5d8a4cf	Generiši ponovo
+066ab176	Generisati ovaj odgovor?
+be2f7302	Ovaj odgovor i svi kasniji poruke će biti zamijenjeni. Koristite granu da ih sačuvate.
+869d262f	Izgrani odavde
+af92a0a4	Sačuvaj kao bilješku
+e0ac523c	{name} u {time}
+b1f9eff7	Akcije poruke
+1795b591	Razmišlja...
+8e2e13e7	Razmišljanje
+3ad2e540	NEXUS razmišlja
+75405be0	Priprema voz...
+ac39ad97	GOVORI
+0d34ae95	GENERIŠE
+76984918	NEMA ODGOVORA
+d7e8fab4	NEUSPELO
+fa51f92e	ZAUSTAVLJENO
+3306b1a2	GENERISANO
+04c83daf	Prikaži sve
+d7dd5338	Zaustavlja glas i prikazuje cijeli odgovor odjednom.
+6452aebd	Prikaži više
+d6e9bfad	Prikaži manje
+276ba7f7	Načini za nastavak
+e13c8d17	Uredi i pošalji ponovo
+bfeb2eea	Uredi poruku
+1cdfe80c	Kasnije poruke će biti zamijenjene.
+121c8c1e	Pošalji ponovo
+e9a3961a	Zdravo {name}! Ja sam {bot}, vaš AI asistent. Tu sam da vam pomognem sa pitanjima, analizom, planiranjem, kodiranjem i još mnogo toga.
+c3472c71	Zdravo! Ja sam {bot}, vaš AI asistent. Tu sam da vam pomognem sa pitanjima, analizom, planiranjem, kodiranjem i još mnogo toga.
+45cb6570	Ovaj razgovor počinje u fascikli "{name}".
+cd22d4fc	Podesite AI model da počnete. Komande poput /help već rade.
+81b4a712	Podesi model
+df23dd6f	Na čemu biste željeli da radite danas?
+cbe7b7ea	Pronađi u ovom razgovoru
+ed054c87	Nema podudaranja
+ca660309	Prethodno podudaranje
+2e113a49	Sljedeće podudaranje
+1d3e3ff7	Učitaj ranije poruke
+fdbcfc86	Skroluj do najnovije poruke
+f2394270	NIJE ODABRAN MODEL
+3922c5c0	LOKALNI INTERFEJS INTELIGENCIJE
+79c6bf2a	CLOUD INTERFEJS INTELIGENCIJE
+edd1876c	STATUS AI JEZGRA
+48bea6ce	NIJE KONFIGURISANO
+53a49a10	LOKALNI LLM INTERFEJS
+80771cfa	MODEL
+439d86d4	Model koji odgovara na vaše poruke. Promijenite ga dugmetom pored stanja.
+43c06abc	Podešavanje
+90bd9f58	DUŽINA KONTEKSTA
+d6c4ad71	Koliko teksta model može zadržati odjednom. Token je otprilike tri četvrtine riječi. Starije poruke se izbacuju kada razgovor premaši tu granicu.
+d945d814	Nije objavljeno
+fb4932f7	ODGOVORI
+8f79e623	Odgovori koje ste primili u svim razgovorima.
+9f2cd159	VRIJEME RADA
+d23e5a32	Koliko često je ovaj provajder odgovorio u posljednjih sedam dana. Vaši vlastiti internet problemi se također računaju.
+d810d104	Još nije mjerno
+bd304b41	STATISTIKA RAZGOVORA
+c7555221	Ukupan broj razgovora
+ef6d2a10	Razgovori pohranjeni na ovom računaru.
+c69dc346	Razmjene poruka
+9cb953d0	Vaše poruke i odgovori zajedno.
+429eaf67	Prosječan vrijeme odgovora
+1cf2e12e	Vrijeme od slanja do potpunog odgovora. Lokalni modeli na sporom računaru to povećavaju. Čekanje na vašu dozvolu se ne računa.
+e89ce9d2	Stopa uspjeha
+91462981	Udjel zahtjeva koji su završili odgovorom.
+5848d53a	{name} AI ASISTENT
+6b18eb55	PRIVATNO, BRIŠE SE PRI ZATVARANJU
+9aff19c9	Novi privatni razgovor
+cca14405	Razgovor koji se ne čuva. Briše se kada NEXUS zatvori.
+76ec545e	Užak ili širok bočni panel
+e686d5b2	NEXUS je van mreže i nadzire vaš sustav. Lokalni modeli i dalje rade.
+7295751c	NEXUS nadzire vaš sustav. Postavite AI model da počne razgovarati.
+fc7c69ca	NEXUS nadzire vaš sustav. AI pružatelj je trenutno preopterećen i automatski se provjerava.
+13c9974f	NEXUS je na mreži i nadzire vaš sustav. Spreman da pomogne, odgovori i obavi stvari.
+8ea4428e	NEXUS nadzire vaš sustav. AI model će početi kada nešto pitate.
+3e53ba9a	VAŠ AI CENTAR KOMANDI
+b8b71563	SUSTAV JE VAN MREŽE
+843884ef	SISTEM NA MREŽI
+22cf4ca0	VREMENSKA LINIJA
+bb627aef	Opseg vremenske linije
+ed653c72	Ništa planirano.
+dc102cf9	Pokrenite zadatak
+496159f1	Aktivnost diska
+813ebaea	NADZOR SISTEMA
+924010f2	Otvori sistem
+0431087a	Istorija resursa. CPU je sada {cpu}, memorija {mem}, disk {disk}, mreža {net}.
+9b6c02ea	BRZE KOMANDE
+02a0823e	NEDAVNI RAZGOVORI
+fc94ca24	Još nema razgovora
+cb8a64fd	Pitajte NEXUS bilo šta ispod da započnete jedan.
+740f2048	Upotreba
+c33e4eae	MEMORIJA
+cf150a46	POHRANA
+eef6e76e	BATERIJA
+54ddeb72	Priključeno
+dd1d5397	Nema baterije
+292f32e3	Sve kartice su skrivene
+b6f603d9	Grad za vremensku prognozu
+7eef5196	Za dnevni sažetak. Ime se šalje Open-Meteo kada se prikazuje vreme.
+2e4705a5	Na primer Lisbon
+508a5841	Jezik i lokacija
+00c560ff	Više od 200 jezika, od Afara do Zulu.
+bb8d1b9f	Format vremena
+a9cbac3a	Vaš asistent
+2db11ae8	Ime asistenta
+6277ad5a	Prikazuje se u razgovorima. Govoreni reč za buđenje ostaje "Nexus".
+7fc37623	Stil odgovora
+c0cc603d	Uravnoteženo
+63dd1ab9	Kratko i direktno
+1d9e429e	Prijateljski
+f838ade2	Profesionalno
+931c451c	Strpljivi učitelj
+a9952b88	Kreativan
+0a8987c5	Predlažite načine nastavka
+2b11376b	Mali dugmići ispod poslednjeg odgovora.
+ab8e924a	Pokretanje
+bd01d08f	Prvi ekran
+11f6d87b	Pregled
+da502cc7	Asistent
+8f3184bc	Sistem
+4f5b380d	Animacija otvaranja
+bf2098b8	Pokreni sa Windowsom
+42ab5b28	Pokreni skriven u sistemskoj traci
+edc84236	Primjenjuje se kada NEXUS pokrene sa Windowsom.
+031cea9e	Nastavi da radi kada se prozor zatvori
+6638e314	NEXUS ostaje u sistemskoj traci, tako da podsjetnici nastavljaju da rade.
+f6d019f2	Obavijesti Windowsa
+ada3127a	Reci mi kada se odgovor završi u pozadini
+4ef0ddc5	Zvukovi
+07ca54f5	Tihi tonovi za poruke, slušanje i tajmere.
+478503eb	Vodič
+e330a337	Povezano. Dostupno je {n} modela.
+7d1bdd28	LOKALNO
+7ce203fe	PODRAZUMEVANO
+99de775b	Noveđanja postavki veze i pohranjeni API ključ se brišu. Razgovori ostaju.
+6c7ad6ab	Blokirano lokalnim režimom.
+27e7d69c	Endpoint
+17e29b94	Pohranjeno u Windows Credential Manageru, završava sa {k}
+967a8349	Unesite novi ključ da ga zamijenite
+9dfa5840	Zalijepite svoj ključ
+e0f3b6b7	Testiraj vezu
+8be4effe	Ukloni ključ
+0f070a17	Podrazumevani model
+a37c3866	Izaberite...
+76898de6	Ovaj provajder ne objavljuje mogućnosti. Procjenjuju se na osnovu imena modela.
+274f2b7d	Provajderi
+c599a550	Online provajderi primaju poruke, datoteke i rezultate alata razgovora koji ih koriste. Lokalni provajderi sve čuvaju na ovom računaru.
+dff28088	Kada model ne može da odgovori
+34115895	Automatski prebacite na drugi model
+69218e59	Online model prati se do pet drugih online modela vaših provajdera, nijedan od njih nije skuplji, a zatim modeli na ovom računaru. Lokalni model prati se samo drugim lokalnim, tako da privatni razgovor nikada ne ide online. Svaki odgovor navodi koji je model ga napisao.
+5afedad7	Generisanje
+46808f2f	Trud za razmišljanje
+75fba398	Za modele koji razmišljaju. Što je viši, to je sporiji i temeljitiji.
+eca203d3	Podrazumevani model
+b1dd9521	Nisko
+09be5f96	Srednje
+be0a061d	Visoko
+47e978a9	Niže je predvidljivije. Ignoriše ga modeli koji to ne prihvataju, uključujući trenutne Claude modele.
+68afc509	Najduži odgovor
+8b88de0b	Ličnost i uputstva
+95a14352	Dodato svakom razgovoru.
+b2f589a8	Na primjer: Odgovori sažeto. Objasni kod korak po korak.
+b6e0937b	Lagani motor NEXUS
+de4b2e45	Jednim klikom instalirate sve što privatni model treba. Mnogo je manji od drugih programa za lokalni AI.
+543a0e8c	PREPORUČENO
+315033ef	AKTIVNO
+1caf5a04	Možete ga instalirati ponovo u bilo kojem trenutku.
+6b93c9d0	Instaliraj ({s})
+b3041acc	Instalirati {m}?
+0d692689	Ovo preuzima oko {s} iz službene Ollama biblioteke.
+37d5b10f	Ovo preuzima model iz službene Ollama biblioteke.
+9b2951ac	NEXUS zatim testira model pitanjem i čini ga vašim aktivnim modelom. Instaliranjem prihvatate njegovu licencu.
+81789fcb	Ollama, program koji ga pokreće, još nije ovdje. NEXUS ga prvo instalira (oko 2 GB više).
+b50cbd40	Instaliraj
+d300f7e8	{m} je sada aktivni model.
+ff796ccb	LAGAN
+469a199d	UJEDNAČEN
+ca33a2ac	VISOK KVALITET
+10605a1a	Odlično odgovara
+31953d77	Dobro odgovara
+72b219ab	Biće sporo
+4e6387ed	Nedovoljno memorije
+fa0d176a	Ovaj računar
+84e9f1ae	memorija
+8b702f7d	Preostalo je {n} na disku
+ab211074	Ostali programi za lokalni AI
+0ca9419a	Pokrenuto, {n} modela
+8102634d	Instalirano, ne pokrenuto
+538c8aac	Nije instalirano
+ee3fbfc3	Instalirati Ollama?
+18e5cb12	NEXUS preuzima zvanični instalater sa Ollama GitHub publika (oko 2 GB), provjerava njegovu objavljenu kontrolnu sumu i potpis, i instalira ga za vaš korisnički račun.
+8cbb7b03	Pokrenite njegov lokalni server u LM Studio.
+1f01df71	Ponovo pretraži
+a42aa979	Instalirani modeli
+53cda880	UČITANO
+3039287f	Ažuriraj {m}
+e4b332b9	Ovo oslobađa {s}. Ostale aplikacije koje koriste Ollama će takođe izgubiti model.
+2c21b76b	Još nema lokalnih modela
+51e79839	Izaberite jedan od dole. Nastaviće da radi bez interneta.
+d63d793b	Modeli koriste {s} na disku.
+3cd449ee	Preporučeno za ovaj računar
+6964bb19	Preuzmi
+1206391b	Potrebna memorija
+5e828386	Očekivana brzina
+5aea8c26	oko {n} tokena/s
+540c172d	Mogućnosti
+bde64e3e	Tekst
+58c031d4	Licenca
+68a76241	Instalirano
+7f26d281	Brzina je procjena na osnovu tipične propusnosti memorije, a ne mjerenje.
+8bdedc96	Prikaži samo preporuke
+8e4ffdf2	Prikaži sve prijedloge
+5e5fd281	Drugi model, npr. qwen3.5:9b
+e7f0c23f	Naziv drugog modela
+8ad6f041	Model datoteke
+a4868d0a	GGUF datoteke u ovim folderima mogu se dodati u Ollama. Folder LM Studio automatski je uključen.
+25cbc9cf	Dodao je {m}.
+de73bb88	Dodaj folder
+756aa7cb	Pokretač
+b4b0971e	Pokreni Ollamu automatski
+9e9a559e	Samo kada je lokalni model aktivan. NEXUS ga ponovo zaustavlja kada se zatvori, osim ako je već radio.
+3baff198	Dužina konteksta
+34fd903d	Koliko od razgovora lokalni model može vidjeti. Više zahtijeva više memorije.
+efbf31af	Zadrži model u memoriji
+af943fd0	Od učitaj odjednom
+acec3801	5 minuta
+80e4b47f	30 minuta
+dbed26fe	2 sata
+c303739d	Do zatvaranja
+6a49a9ec	Grafičko ubrzanje
+dd3fdb18	Automatsko je za većinu računara.
+616a6784	Automatski
+0dfb88f7	Samo procesor
+0fde0947	Sve na grafičkoj kartici
+1a29ff2a	Boje
+a6478e7c	Veličina
+6be1467a	Takođe sa Ctrl i točkićem miša, Ctrl+Plus i Ctrl+Minus. Ctrl+0 vraća na 100%.
+5a602a59	Samo slova. Raspored ostavlja prostor za njih.
+8f067d51	Samo simboli, svuda u NEXUS-u.
+cb2d14ec	Širina poruka
+b89ead86	Kompaktan
+77501a0a	Širok
+f0582e90	Puna širina
+e3b6de70	Svjetlost i kretanje
+fd560de5	Intenzitet sjaja
+47318a8a	Animacije
+a8f2bb22	Globus
+45622416	Nepokretni globus koristi gotovo nerealno malo energije.
+361987ac	Visok kvalitet
+6dbf9171	Mirno
+0dc6b4aa	Isključeno
+d612af87	Koristite grafičku karticu za crtanje
+f628ca7b	Ulazi na snazi nakon ponovnog pokretanja. Isključite samo ako vidite greške pri prikazu.
+4bdd75bd	Otvorite uski bočni panel kada je pokazivač na njemu
+100f224d	Leži preko stranice dok je pokazivač na njemu. Strelica na njegovom donjem kraju uvijek ga čini uskim ili širokim.
+a7193e70	Objašnjenja na pokazivaču
+ac082215	Što dugme ili kartica radi, prikazano nakon trenutka.
+e47e61ec	Naziv i objašnjenje
+25feaf9f	Samo naziv
+7ea7cae3	Sakrijte ono što vam ne treba. Ostale kartice zauzimaju prostor. Također možete koristiti tri točke u kutu kartice.
+5fc82bb3	Prikažite sve kartice kako su dizajnirane
+5ee7339b	Čitanje
+31025b84	Tipografija
+91e722fb	Atkinson Hyperlegible i OpenDyslexic su napravljeni da budu lakši za čitanje.
+18785ad8	Brzi smeđi lisica skače preko lenjeg psa. 0123456789 Il1 O0
+8ce30f97	Razmak između redova u porukama
+a0514ee8	Vid
+dc2a9fd1	Visok kontrast
+d08884fc	Jači tekst i ivice.
+8ad9dc33	Bočno viđenje
+276dc1a9	Promijena boja koje nose značenje, kao što su fina, upozorenje i greška. Ikona ili riječ uvijek znače isto.
+0016ab68	Standardno
+7dc4c36b	Crveno i zeleno je teško razlikovati
+49708981	Plavo i žuto je teško razlikovati
+5d8bc8e3	Bez boja
+54dd77bd	Jednostavne površine
+3ccbf5b1	Bez gradijenta, uzoraka i sjaja.
+a2f54b86	Podvučeni linkovi
+5bc7ddc7	Jak okvir fokusa
+cf069942	Debeli okvir oko kontrole na kojoj je tastatura.
+fea805ef	Kretanje i pritiskanje
+aed7ecc7	Smanjenje kretanja
+e040873f	Veći dugmad
+d5e1f3fd	Lakše za dodir sa drhtavom rukom ili prstom.
+3a94a993	Dugme mikrofona
+9fb4a441	Pritisnite jednom, zaustavlja se nakon pauze
+e2057a1e	Slušalice i čitači ekrana
+58e14769	Objavite odgovore čitačima ekrana
+8785ccf3	Prikazujte prozor za odgovore i podsjetnike
+2912451c	Jedan blagi bljesak umjesto zvuka.
+2f317917	Resetujte ovu stranicu
+25d74f47	Podešavanja pristupačnosti Windowsa
+8811c2c5	Prirodni online glasovi zahtijevaju Microsoft Edge i internet vezu.
+1bb24262	Učitavanje prirodnih glasova…
+71f00434	Prirodni glas
+8f034ebf	Svaki jezik ima svoj glas, a NEXUS se mijenja sam. "Multilingvalni" glasovi govore mnogo jezika jednim zvukom.
+6803cec6	Slušaj
+a9e29342	Nije čuo glas. Provjerite da li je ovo pravi mikrofon i da li nije isključen.
+4d35eae3	Pokušajte sa mikrofonom
+6dc366e1	Kažite nešto. Samo glas broji, buka ne.
+f3439f53	Prikazuje šta NEXUS čuje i koje riječi razumije. Ništa se ne piše niti šalje.
+1c03065f	Prirodni glasovi na ovom računaru
+089a1e9d	Govore bez interneta, a tekst ostaje ovdje.
+a7a0c357	Nema online glasa koji govori ovaj jezik, pa se koristi ovaj. Njegova licenca dozvoljava privatnu, a ne komercijalnu upotrebu.
+3da845b1	Koristi se kada se ne može dostići nijedan online glas.
+eff6082b	Jednokratno preuzimanje {s}, verificirano kontrolnim zbirkom.
+c7d4240e	Možete preuzeti ovaj glas ponovo u bilo kojem trenutku.
+3f50f8aa	{name} (online)
+92b8d84e	{name}, nije povezan
+2ec7f940	Sa besplatnim Gemini ključem, Google može koristiti snimke i tekstove za poboljšanje svojih proizvoda.
+9c17ca94	Povežite Gemini, OpenAI ili kompatibilnu uslugu da biste koristili online glasove na mnogim jezicima. Gemini ima besplatni nivo.
+d66582c3	Claude nema uslugu za slušanje ili govor. I dalje može odgovoriti: drugi provajder ili ovaj računar obavlja slušanje i čitanje.
+db61155b	Motor
+39e9b73e	Sada: {name}.
+7d16e2ca	ovaj računar
+7f5bc43b	Automatski koristi vaš online provajder kada je vaš model online, a ovaj računar kada je vaš model lokalno.
+f3863567	Vaš glas je prepoznat na ovom računaru i snimak se odmah briše.
+9ca2ef35	Snimci se šalju {name} sa vašim API ključem.
+1d1df8ac	Na ovom računaru (Whisper)
+93cb943f	Govoreni jezik
+c6b73371	Offline motor ne poznaje ovaj jezik. Izaberite online motor za njega.
+5c6bf62e	Savet za teške snimke. Automatski je obično u pravu.
+c1ba092b	Automatski detektuj
+c965fc46	Imena i riječi koje NEXUS treba znati
+8ce5b5a4	Imena ljudi, mjesta i firmi, ili posebni termini. Prepoznavanje govora ih zatim ispravno piše. Razdvojite ih zarezima.
+ea63bb18	Na primjer: Uwimana, Nyabihu, Irembo
+33770061	Kvalitet prepoznavanja
+1609ab70	Brzo (32 MB)
+41159b19	Uravnoteženo (60 MB)
+aec54bc1	Precizno (190 MB)
+62b3b770	Offline motor za govor
+b73b1bf0	Jednokratno preuzimanje {s} iz whisper.cpp projekta, provjereno kontrolnim zbirkom.
+380be901	Dozvolite pristup jednom da biste vidjeli imena uređaja.
+70dc49e3	Windows podrazumevano
+7551c8f2	Dozvolite mikrofon
+9eba82c1	Pošalji čim prestanem govoriti
+fc38d3b2	U suprotnom, tekst čeka u polju poruke, tako da ga možete ispraviti.
+e19ef2bb	Slušaj čim se otvori prozor za govor
+a43a5a9e	U suprotnom, prozor se otvara tiho, a kružni gumb otvara mikrofon.
+33fbe1c9	Uredi diktirani tekst
+2d6908d9	Diktiranje u druge programe: izostavljaju se suvišne riječi i greške, dodaje se interpunkcija. Riječi idu vašem AI modelu za to.
+a03834a7	Slušaj za "Nexus"
+ab9a485b	Isključeno po podrazumevanom. Potrebno je da motor radi na ovom računaru. Dok je uključen, mikrofon ostaje otvoren kad god je prozor vidljiv, banner to ukazuje, a govor se prepoznaje samo na ovom računaru.
+8e562ff4	Da li zadržati mikrofon uključen?
+bf38824d	NEXUS će kontinuirano slušati dok je prozor vidljiv i reagovati na fraze koje počinju sa "Nexus". Audio nikada ne napušta ovaj računar.
+65a0c5a7	Uključi
+ed85a7d4	Izlaz govora
+42ff2852	Pisanje uz glas
+bfe248dd	Glas počinje prvi i tekst se pojavljuje dok se govori. Kada je isključeno, tekst se pojavljuje odjednom, a glas sledi.
+37d2bc37	Glas od
+265ef45c	Prirodni online glasovi
+609adfd1	Više od 300 glasova u preko 70 jezika, besplatno i bez ograničenja. Tekst koji se čita ide kod Microsofta.
+1b328b49	Odgovori se šalju {name} da bi se izgovorili.
+6a929997	Glasovi koje ste preuzeli govore. Za druge jezike koristi se glas Windowsa.
+c5fdb6a6	Glasovi instalirani u Windows-u. Oni rade offline.
+ab7fe202	Besplatni ključevi dozvoljavaju oko 10 govorenih tekstova dnevno po modelu. Nakon toga govore prirodni online glasovi.
+4b1642fc	Windows (offline)
+6dbdf7cf	Samostalno govori jezik teksta.
+fd7754d7	Rezervni glas Windowsa
+df9f34c2	Automatski prati jezik teksta.
+0923f971	Govori samo bez interneta, i samo tekstove u svom jeziku.
+7c24525d	Zdravo, ja sam NEXUS. Tako zvučim.
+60b853ce	Slušaj uzorak
+4ca14ea5	Uvijek pitaj
+546d19d2	Dozvoli
+ae175fb4	Pitaj prvo
+24248a89	Pronađi akciju
+563782a8	{n} akcija
+2ed1652c	Cjelokupna grupa
+b9a8ef98	Miješano
+11d739d5	Nema akcije koja odgovara.
+872614fd	Gdje vaši podaci idu
+045c0837	Razgovori, zadaci, bilješke i povijest ostaju u bazi podataka na ovom računaru. NEXUS nema telemetriju niti račun. Povezuje se sa internetom samo za ažuriranja sa GitHub-a, preuzimanja koja zatražite, vremensku prognozu ako navedete grad, web stranice koje odobrite i online AI provajdere koje dodate.
+fd36c85c	Mod u lokalnom režimu
+20a4ae31	Blokira sve online AI provajdere, online govor, vremensku prognozu i čitanje web stranica.
+b075ef94	Sačuvaj razgovore
+d0fa1eb4	Kada je isključeno, novi razgovori se brišu čim NEXUS zatvori.
+25267743	Obriši stare razgovore i aktivnosti
+badf87cb	Zakačeni razgovori se zadržavaju.
+e2a215ff	Nakon 7 dana
+1576b3e3	Nakon 30 dana
+4360f3d5	Nakon 90 dana
+604b3367	Nakon godinu dana
+5d91b930	Detaljan lokalni log
+17d44ecc	Dodaje tehničke događaje u log datoteku na ovom računaru nakon ponovnog pokretanja. Nikada ne sadrži poruke ili ključeve i nikada se ne šalje nigdje.
+f999f591	Akcije koje asistent može poduzeti
+1f3fd471	Dozvoli akcije na desktopu
+d88a19dd	Modeli mogu tražiti samo akcije navedene ovdje. Ne mogu izvršavati naredbe.
+2f3e9195	Akcije koje čitaju vaše datoteke također prvo pitaju kada je aktivni model online, osim ako ne odaberete Dozvoli.
+f276bc66	Ovlaštene mape
+d5af2699	Asistent može pronaći i čitati dokumente samo u ovim mapama.
+3a50d3b8	Ažuriraj indeks
+a963c300	Koristi moje dokumente u odgovorima
+668a7527	Dodaje odgovarajuće odlomke pitanjima za lokalne modele. Online modeli moraju pitati putem akcije pretrage.
+f21f8605	Koristi zapamćene činjenice
+4f8bf5e2	Uključeno u svaki razgovor, i sa online modelima.
+3be22f29	Zaboravi {name}
+e7143122	Nešto što NEXUS treba zapamtiti
+d5fd049c	Nova memorija
+0819f3fe	Vaši podaci
+6f95eb47	Napravljen backup.
+6ca9123b	Rezervna kopija
+35d26c51	Vratiti backup?
+ce8ea291	Trenutni podaci su zamenjeni rezervnom kopijom. Kopija trenutnih podataka je sačuvana pored baze podataka.
+6862b8cb	Rezervna kopija je vraćena.
+f04bbb8e	Podaci su izvezeni.
+404fa8ca	API ključevi nikada nisu dio rezervne kopije ili izvoza.
+40e02810	Mjerenja
+db4a474f	Osvježi svakih
+57f57877	Sporije dok je prozor skriven.
+f386ffc0	1 sekunda
+2f1f87cc	2 sekunde
+1c820e4d	5 sekundi
+a339de11	10 sekundi
+41d7390f	Sačuvaj povijest za
+7a572af9	30 dana
+2d8a9817	90 dana
+4d0a98a5	1 godina
+32a7a3ed	Jedinica temperature
+18996e5e	Obavještenja
+0f921e77	Upozorite me na visoku upotrebu
+3250426a	Nakon što je limit prekoračen za nekoliko mjerenja, najviše svakih 15 minuta.
+dd19dd97	Baterija ispod
+69df60e9	{keys} je već korišten za "{name}".
+8d1cd927	Svuda u Windows-u
+8162fd5b	Mali pomoćnik bez prozora koji počinje sa Windows-om i čeka prečice prve grupe. Koristi nekoliko megabajta i nikada nije online.
+31eaddb7	Prečice na tastaturi
+4df217bf	Odaberite prečicu, zatim pritisnite nove tipke. Escape otkazuje, a Backspace uklanja.
+a654c070	{name}: {keys}. Promijeni
+ada7afdb	Nema
+43b9018e	Pritisnite tipke...
+5773f7ab	Verzija {v}
+63be0742	Besplatni softver pod MIT licencom.
+c1d51dea	Izgrađeno sa Tauri, Rust, React i SQLite. Fontovi: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible i OpenDyslexic (SIL Open Font License). Podaci o zemlji: Natural Earth. Vrijeme: Open-Meteo. Kursovi: Exchange Rate API.
+611eac08	POSTAVKE
+307810fe	KONFIGURACIJA SISTEMA
+1f55080b	Procesor i memorija u posljednjih minuta
+c5e5225a	Opseg historije
+af91da8c	5 min
+0c43fb4a	1 sat
+27b1b222	6 sati
+42929680	24 sata
+ab3b31c9	AKTIVNOST SISTEMA
+5d18728d	Aktivnost sistema. CPU {cpu}, memorija {mem}.
+dcf35875	Nije dostupno
+77562bd0	TELEMETRIJA HARDVERA I SISTEMA U STVARNOM VREMENU
+25d5553a	UPOTREBA CPU-A
+671654ae	Koliko je procesor zauzet, njegova trenutna brzina i broj jezgara.
+3a66edf3	{n} Jezgra
+3dbd7fb5	UPOTREBA MEMORIJE
+775a137e	Radna memorija u upotrebi. Zatvaranje programa ili kartica pretraživača oslobađa je.
+f7e18aed	UPOTREBA SKLADIŠTA
+02ae0501	Upotrebljeno prostora svih ugrađenih pogona zajedno.
+dc1bf35c	Napon baterije. Preostalo vrijeme je procjena od strane Windowsa.
+06bf3609	{t} preostalo
+924fa7cf	ŽIVA STATISTIKA SISTEMA
+0f3f0437	Temperatura CPU-a
+308481eb	Mnogi računari ne obavještavaju aplikacije o svojoj temperaturi. Tada se prikazuje "Nije dostupno".
+cecfab27	Opterećenje GPU-a
+64d891ac	Koliko je grafički procesor zauzet.
+888978d3	Podaci koje ovaj računar prima po sekundi.
+bdbd2202	Podaci koje ovaj računar šalje po sekundi.
+2cf11bb1	Vrijeme od pokretanja Windowsa. Sa brzim pokretanjem, isključivanje to ne resetuje, samo ponovno pokretanje.
+aeba40c4	Disk
+b6bcc402	INFORMACIJE O SISTEMU
+8d7865d4	PREGLED HARDVERA
+c920690f	Provjera stanja
+1f67270d	Punjenje, stanje i preostalo vrijeme.
+04479d2d	Adresa, brzina i konekcija.
+98726176	Sve pokrenute programe sa njihovom potrošnjom procesora i memorije.
+62318bc5	Svaki disk sa njegovim korištenim prostorom.
+0226e9e2	Temperature koje ovaj računar prijavljuje.
+956decfc	VI
+fcaf67ee	Poruka može sadržavati 10 datoteka. {n} su ostavljene.
+399e986d	Zadaci
+e23d5661	Radni tokovi
+a1ce26bb	Sve razgovore i poruke
+81739389	Struja događaja i sistemski logovi
+5d57dc6c	Uključujući završene zadatke
+61638f38	Napomene i podsetnike
+ad99ce8c	Sve sačuvano u radnom prostoru
+16819a90	Svi kalendari i događaji u NEXUS-u. Originali ostaju na drugim mjestima.
+810db216	Sjećanja
+e566cca0	Činjenice koje ste zamolili NEXUS da pamti
+2c1c9b21	Istorija performansi
+945327be	Grafikoni i zapisi o dostupnosti
+c3fb3b97	Vaši sačuvani radni tokovi
+872b8c91	Dozvole za foldere
+32c1fbf8	Ovlašteni folderi i njihov indeks. Vaši fajlovi ostaju.
+e375ac4d	API ključevi
+fe543d1f	Ključevi AI provajdera i dodataka u Windows Credential Manager
+29c4a44b	Sačuvane naredbe
+5a036285	Dokumenti
+57c563e8	Sačuvane poruke
+84e32d8d	Provjerite sistem
+84fa379e	Otvorite aplikaciju
+b46d8d1c	Naziv aplikacije
+fd63ae2f	Otvorite web stranicu
+afeeaa0e	Prikažite obavijest
+ae0ed984	Poruka
+c1dc4680	Tekst bilješke
+0bd501c0	Čekajte
+4a58cb50	Pitajte AI model
+0f66d0bc	Opšta podešavanja
+847d7bcb	Dodaci
+97f872ff	Podešavanje AI
+5561fd0b	Općenito
+cf366415	Pružaoci AI usluga
+efcebd62	Lokalni modeli
+31018b9f	Izgled
+2a273ae4	Kartice
+84b3d09f	Pristupačnost
+bfb3269c	Privatnost i sigurnost
+f0f9fcca	Nadzor sistema
+ba51bd57	Prečice na tastaturi
+58e096de	O programu
+56fc6dd7	Otvorite NEXUS i razgovarajte
+c26025c3	Pitajte o tome što je na ekranu
+b5b7e33f	Pitajte o kopiranom tekstu
+f6f67a95	Napišite bilješku
+6b49912e	Prikažite dnevni sažetak
+1656a1fd	Počnite fokusiranje
+b3bce04a	Prikažite monitor sistema
+4f4db3c5	Sačuvajte snimak zaslona
+3c50939b	Uklonite ili uključite zvuk računara
+65a889dd	Pauziraj ili pusti muziku
+e76273f8	Drži trenutno prozor na vrhu
+5465ae9b	Utiši NEXUS
+33c82551	Diktiraj u bilo koji program
+c8419135	Popravi ili prevedi označeni tekst
+3e566b14	Idi na polje za poruke
+43caddd2	Zaustavi odgovor
+49da178f	Sledeći razgovor
+7b9fb24f	Prethodni razgovor
+25e35b4a	Početak razgovora
+47217d0b	Kraj razgovora
+cd8d7208	Preimenuj ovaj razgovor
+139aca38	Zakači ili odakači ovaj razgovor
+33489075	Premesti ovaj razgovor u fasciklu
+e642f6e8	Izvezi ovaj razgovor
+14245dc1	Obriši ovaj razgovor
+fb27c31e	Izaberi model
+417855e4	Uporedi dva modela
+bfc5594d	Posljednji odgovor
+19c5ce65	Kopiraj posljednji odgovor
+c5bc5f87	Odgovori ponovo
+624fea78	Uredi moju posljednju poruku
+e4d4aba1	Sačuvaj posljednji odgovor
+c25cf78c	Pretvori zadnji odgovor u bilješku
+db4a7269	Pretvori zadnji odgovor u zadatke
+7974ac7c	Izgrani od posljednjeg odgovora
+24a77d97	Traži kraću verziju
+5a3b6e42	Traži jednostavniju verziju
+87be5867	Traži više detalja
+abf7bb7b	Pitaj šta dalje
+f54ca7ea	Prevedi posljednji odgovor
+897a42e1	Pročitaj posljednji odgovor ili zaustavi
+3447d386	Govori brže
+fcdf16f4	Govori sporije
+3130164c	Sljedeći ekran
+4b3d5e0c	Prethodni ekran
+790a7b52	Podešavanja AI provajdera
+ac9fc4d9	Podešavanja lokalnih modela
+d448074c	Podešavanja glasa
+449d1f50	Podešavanja izgleda
+ae9f643f	Podešavanja pristupačnosti
+30397bc4	Podešavanja privatnosti i dozvola
+66484de5	Podešavanja prečica
+57e2ad87	Pretraživanje dokumenata
+f5424f0e	Dnevni sažetak
+f4667182	Pokreni provjeru sistema
+c1fd9977	Pretraži aktivnosti
+0acf4d25	Veći tekst
+3c9ae792	Manji tekst
+58e87445	Normalan tekst
+eac83670	Veće ikone
+661db54d	Manje ikone
+a2fb147c	Prikaži ili sakrij desnu kolonu
+8c1263ec	Bočna traka na drugu stranu
+040f5d20	Pojavi bočnu traku slobodno
+7a636063	Vrati sve kartice na mjesto
+4edbbee0	Puno ekrana
+4c3849e8	Svjetlo ili tamno
+5ff61736	Sljedeća akcentna boja
+34adf28d	Pomoć i prozor
+0cc81925	Provjerite ažuriranja
+eedb922d	Izlazak iz NEXUSA
+ca646d3d	Dodaje zadatak u vaš vremenski raspored, sa vremenom ako želite.
+070a37e9	Otvorite kalendar
+2887b6e6	Prikaz mjeseca sa vašim zadacima i podsjetnicima.
+cabd73a1	Traži noviji NEXUS i instalira ga.
+45fd2802	Odaberite koje pohranjene podatke želite obrisati. Ništa se ne briše prije potvrde.
+14cc38df	Pokrenite radni tok
+ae3fdabb	Nekoliko koraka jednim klikom, kao što je otvaranje programa sa kojima radite.
+d224f856	Zadaci, podsjetnici, vrijeme i stanje računara na jednoj stranici.
+5c8ca8c6	Brojač koji zadržava obavijesti dok radite.
+74649ced	Zapisuje ono što se kaže u pozivu ili lekciji i sažima to.
+45bd6108	Kako koristite NEXUS, računato samo na ovom računaru.
+a65ddba7	Ocjena sa savjetima za pohranu, memoriju i bateriju.
+4ef446ac	Svi vaši bilješke.
+bec38742	Svi vaši podsjetnici, jednokratni ili ponavljajući.
+00ff0a02	Privatni chat
+5048747d	Razgovor koji se briše kada se NEXUS zatvori.
+c5d04190	Postavlja isto pitanje dva modela i prikazuje odgovore jedan pored drugog.
+02f6f529	Pretražuje tekst datoteka u fasciklama koje ste dozvolili.
+3a1f9136	Sve kombinacije tastera na jednoj stranici.
+791615f3	Prikaži ili sakrij kartice svakog ekrana.
+0f98b6e9	Zapiši misao u jednoj liniji.
+118cf5ef	Pokrenuti programi sa njihovom potrošnjom procesora i memorije.
+b7bd08ab	Podešavanja Windowsa
+d6f966e0	Otvara podešavanja Windowsa.
+c6e978e5	Odgovori se pišu dok glas govori.
+8ac3cc5b	Odgovori se pišu odjednom, glas prati.
+842564b8	Slušanje za "Nexus" je uključeno.
+e36084f2	Slušanje za "Nexus" je isključeno.
+943157aa	Visoki kontrast je uključen.
+5430565c	Visoki kontrast je isključen.
+3f94851b	Dobrodošli i globus
+263b28f3	Pozdrav, globus i da li je NEXUS spreman.
+82025830	Nedavna aktivnost
+4dbc1681	Najnovije stvari koje je NEXUS i vi uradili. Kliknite na liniju za detalje.
+16b8639d	Koliko je procesor trenutno zauzet. Linija ispod pokazuje poslednju minutu. Kratki vrhovi su normalni.
+231ee12a	Koliko radne memorije je u upotrebi. Iznad 85% računar može postati spor.
+60230054	Koliko su diskovi puni. Windows treba oko 10% slobodnog prostora da dobro radi.
+dc33ec2f	Napunjavanje baterije i da li je računar priključen.
+98f1f460	Vremenska linija
+2cf07fc4	Vaši zadaci sa vremenom i stanjem. Kliknite na jedan da biste otvorili listu zadataka.
+c311652a	Nadzor sistema
+5ea19b41	Procesor, memorija, disk i mreža tokom poslednjih 24 sata. Prekidni delovi su vremena kada je NEXUS bio zatvoren.
+77c3ddea	Brze komande
+40c0f799	Dugmad za ono što često radite. Olovka vam omogućava da odaberete koja su ovde.
+31e5f07e	Nedavni razgovori
+064d2405	Konverzacije koje ste poslednje koristili. Kliknite na jednu da biste je nastavili.
+19a1e6eb	Uskoro
+2bd351f9	Podsetnici i zadaci sa vremenom, sledeći prvi.
+97299e21	Vaši najnoviji beleške. Ukucajte red i pritisnite Enter da biste dodali jedan.
+ade796d8	Ocena skladišta, memorije, baterije i vremena rada, sa savetima kada nešto treba pažnju.
+df3544d0	Polje za poruku
+1c7d3699	Red na dnu gde pitate NEXUS.
+1a7da36d	Desna kolona
+a235bc87	Sve kartice pored konverzacije. Sakrijte ih da biste dali konverzaciji punu širinu.
+cb01996c	Status AI jezgra
+2f4fcdb8	Model koji odgovara, koliko teksta može da primi odjednom i koliko pouzdano je njegov pružalac odgovorio.
+b01fff81	Statistika konverzacije
+9d17972b	Brojevi za sve vaše konverzacije. Male linije pokazuju poslednje dane.
+e9ec213f	Brze akcije
+e336b511	Dugmad za najčešće korake.
+146543cd	Poruke koje ste označili zvjezdicom. Kliknite na jednu da biste otvorili razgovor.
+e02bf3da	Živi pregledi ovog računara, osvježeni svakih dvije sekunde.
+8c2b352f	Žive sistemske statistike
+4d93869d	Temperatura, grafika, brzina mreže i koliko je računar radio.
+38294329	Sistemska aktivnost
+b17199ff	Procesor i memorija tokom vremena. Prekidni dijelovi su vremena kada je NEXUS bio zatvoren ili je računar bio u stanju mirovanja.
+589d7e42	Sistemske informacije
+ca864916	Iz čega je napravljen ovaj računar.
+ab581834	Pregled hardvera
+3c81ae0d	Četiri glavna dijela na prvi pogled.
+3208576f	Sistemski logovi
+93dc5ba9	Tehnički događaji NEXUSA i ovog računara.
+5e4c7441	Detaljni prikazi pojedinačnih dijelova računara.
+e4363a49	Gornji programi
+7aeb9145	Programi koji koriste najviše memorije, osvježeni svakih deset sekundi.
+d42b516c	Diskovi
+2e9e9c74	Svaki drajv sa korištenim i slobodnim prostorom.
+096006d6	Sve kartice pored toka događaja.
+d56e8468	Živo stanje aktivnosti
+6448a045	Najnoviji događaji u kratkom obliku.
+51646526	Vrste događaja
+41eb6082	Kako su najnoviji događaji raspoređeni po kategorijama.
+98107625	Koliko je procesor trenutno zauzet.
+90e24aec	Koliko radne memorije je trenutno u upotrebi.
+88f4a237	Prostor korišten na diskovima. Linija na grafikonu pokazuje koliko je disk zauzet, što je nešto drugo.
+b9880456	Podaci poslani i primljeni po sekundi. Linija je crtana u odnosu na najaktivniji trenutak u prikazu.
+3fbad1dc	SISTEM
+9a301739	MONITOR
+283352d2	KOMANDA
+23d5135f	AI
+0d076a45	INFO
+f9c9b96c	ZADATAK
+7927e7a8	RADNI TOK
+1c3385b4	AŽURIRANJE
+ef0255cf	UPOZORENJE
+df22b531	GREŠKA
+a3253616	Ostali programi
+d76345b8	Računar
+8baa99d9	Zvuk i mediji
+9bd8c631	Ekran
+f7f55b38	Programi i prozori
+68f399b1	Papirnik
+e71d1b30	Datoteke
+77b65199	Zadaci i vrijeme
+df886653	Memorija i povijest
+d63c77c9	Brojevi
+c5d671c5	Alati za tekst
+c03e1a31	Datumi i vremena
+2f16973d	Raspored prozora
+ff208777	Sažmi ovu datoteku u nekoliko jasnih tačaka.
+414eb5b3	Sažetak
+ac2315c4	Koji su najvažniji fakti, datumi i brojevi u ovoj datoteci?
+943e41d3	Ključne činjenice
+a8ef64f0	Šta trebam da uradim dalje zbog ove datoteke? Napravi kratku listu.
+cf2e345d	Šta uraditi
+3b95efe6	Postavi mi pet pitanja koja testiraju da li sam razumio ovu datoteku, jedno za drugim.
+b0de93b2	Testiraj me
+99127ffc	Objasni
+c2691d0c	Objasni ovo jednostavnim riječima.
+09e3934f	Sažmi
+2057ce30	Sažmi ovo kratko.
+a66c7023	Prevedi ovo. Ako je u mom jeziku, prevedi na engleski.
+2d3fc191	Ispravi
+420476b5	Jasnije
+397967e6	Kraće
+58f93379	Prijatelije
+f70acc6b	Formalnije
+d1ca83c7	Odgovori
+68cbafe3	Zvuk računara se ne čuje, samo mikrofon.
+653e722f	Mikrofon se ne može koristiti, samo zvuk računara. Omogući ga u postavkama privatnosti Windowsa.
+d20592de	Nije prepoznat govor.
+c2a1ff88	Kinyarwanda
+1b9ae0bb	Engleski
+7cbd6ca5	Francuski
+f39adbfe	Swahili
+b819825b	Španski
+11100833	Njemački
+e6d67d5c	Portugalski
+f039952b	Italijanski
+d7e15c29	Arapski
+a2cb55b3	Hindi
+47592386	Ruski
+4fbe5a5d	NEXUS se priprema
+b94e7b5b	Polski
+aaf50d6c	Polski
+8a4d7e60	Četiri ekrana
+ed3c0f44	Dashboard, Asistent, Sistem i Aktivnost. Ctrl+1 do Ctrl+4 prebacuju između njih.
+ef0c6fa3	Pitajte bilo gdje
+c428afd9	Upišite ovdje na bilo kojem ekranu. Kosa pokazuje naredbe, a datoteke se mogu jednostavno ispustiti.
+6dc624f7	Govorite umjesto da kucate
+dd638c8f	Pritisnite, govorite i pauzirajte. Glas može biti vaš online provajder ili raditi offline.
+047dbc7c	Jedan klik za često korištene stvari. Olovka vam omogućava da odaberete svoje šest.
+3386d051	Vaš računar na prvi pogled
+35faac49	Živa čitanja. Uzmite bilo koju karticu po naslovu da biste je pomjerili i ispustite gdje god želite.
+995ef107	Pronađite sve
+11371646	Razgovori, bilješke, zadaci, dokumenti i svaka naredba. Ctrl+K otvara ga.
+3a83853c	Vaša slika, ime i sve postavke.
+5f1ae8cb	NEXUS se priprema
+e47219f5	Vaš kalendar je ovdje
+1549d386	Uvezite Google, Outlook ili Apple, dodajte praznike vaše zemlje i pitajte kada ste slobodni. Ctrl+Shift+D ga otvara
+2f6ae68c	59 je spremno za upotrebu, od recepata do Telegrama. Hiljade više su u direktorijumu, a mali formular vam omogućava da kreirate svoj.
+98eb0e13	Više od 200 jezika
+d0c150e2	Izaberite svoj u Podešavanja, Opšte. Vaš AI model može to da završi, a vi možete da ispravite svaki tekst
+7ff155b4	Privatni modeli odgovaraju brže i bolje
+0847b779	Mali model na ovom računaru sada jednostavno odgovara. On je upoznat sa akcijama samo kada tražite da se nešto uradi
+ce4663d6	Mali model na ovom računaru sada jednostavno odgovara. On čuje o akcijama tek kada tražite da se nešto uradi.
+1fe4d1ba	Privatni model sada zahtijeva 28 MB za svoj motor umjesto 2 GB
+3c6acdc9	Prikaz diskov
+1a26577d	Pročitajte detalje hardvera
+26afd92c	Procesor, grafika, memorija, skladište i verzija Windowsa ovog računara.
+3adc1895	Pročitajte detalje mreže
+99b18a64	Lokalna IP adresa, ime računara i trenutna brzina mreže.
+721890ce	Prikaz radnih tokova
+abe3e8f0	Svaki disk sa korištenim i ukupnim prostorom.
+3126615d	Provjerite računar
+75a51f59	Provjerava skladište, memoriju, bateriju i vrijeme rada, te vraća ocjenu zdravlja uz savjet.
+9588d32a	Otkažite isključivanje
+37c1ad87	Otkaže isključivanje ili ponovno pokretanje koje se broji.
+ffe8b876	Zaključajte računar
+75cf8285	Zaključava Windows sesiju.
+ecae7084	Spavanjem stavite računar
+fab5fbfc	Stavlja računar u stanje spavanja nakon tri sekunde.
+df22f16b	Isključite računar
+74d86a07	Isključava Windows nakon minute. Može se otkazati u tom vremenu.
+3d38b6c8	Ponovno pokrenite računar
+798d0818	Ponovno pokreće Windows nakon minute. Može se otkazati u tom vremenu.
+3a8de3f5	Praznite Korpu za smeće
+29628081	Trajno briše sve u Korpi za smeće.
+31638c50	Pročitajte volumen
+d3cd04ed	Trenutna jačina zvuka u postocima i da li je zvuk ućutjen.
+050ce5f8	Promijenite jačinu zvuka
+286463bd	Postavlja jačinu zvuka računara.
+70a5dced	Ućutite ili uklonite ućutavanje
+d35b5832	Uključi ili isključi zvuk ponovo.
+3c1a9e5f	Kontroliši muziku i video
+09ee5a7c	Plaja, pauziraj ili preskoči u trenutno aktivnom plejeru.
+a0b851c5	Pročitaj osvetljenost
+4d32a568	Osvetljenost ugrađenog ekrana u procentima.
+3011b0ad	Promeni osvetljenost
+d80530c2	Postavi osvetljenost ugrađenog ekrana.
+0ab4a427	Napravi snimak ekrana
+df8a1f69	Sačuvaj sliku celog ekrana u fascikli Pictures, NEXUS.
+f4919a73	Prikaži radnu površinu
+9a44749f	Minimizuj ili vrati sve prozore.
+7056de46	Lista instaliranih aplikacija
+e74df927	Nazivi instaliranih aplikacija. Navedi deo imena da suziš listu.
+a3cb9352	Lista otvorenih prozora
+293881a8	Naslovi i programi otvorenih prozora.
+332aa3bb	Prebaci se na prozor
+7200ffc6	Pomeri otvoreni prozor napred.
+022d4944	Zatvori prozor
+65962d8b	Traži od otvorenog prozora da se zatvori, kao da je dugme za zatvaranje. Program može i dalje tražiti da sačuvate.
+5aa4afad	Otvori postavke Windowsa
+deae0a7a	Otvori stranicu postavki Windows-a.
+30c4204c	Pretraži internet
+6f68ac60	Otvori web pretragu u zadanoj aplikaciji za pretraživanje.
+5268f163	Pročitaj web stranicu
+a8d9fe9c	Preuzmi javnu web stranicu i vrati njen tekst.
+4a56b758	Prikaži vremensku prognozu
+8d2fd9eb	Trenutno vrijeme i prognoza za četiri dana za grad. Ako nije navedeno mjesto, koristi se ono iz postavki.
+d044a8c8	Prikaži mjesto na mapi
+cd86038f	Otvori mapu mjesta ili adrese u pregledniku.
+61f1ea7b	Napiši e-mail
+742a6f58	Otvori novu poruku u zadanoj aplikaciji za e-poštu. Korisnik pregleda i šalje je.
+6a878638	Pročitaj međuspremnik
+ff5a7a05	Tekst koji se trenutno nalazi u međuspremniku.
+2cd5a258	Kopiraj u međuspremnik
+4b349c88	Stavi tekst u međuspremnik.
+8a38dd0b	Kreiraj lozinku
+af5d428a	Kreira snažnu nasumičnu lozinku i stavlja je u međuspremnik. Sama lozinka nije prikazana modelu.
+ff3bafaa	Prikaži fasciklu
+1f0fae33	Datoteke i fascikle unutar ovlaštene fascikle. Ako nije navedan put, prikazuje ovlaštene fascikle.
+8cb5fa76	Pronađi nedavne datoteke
+51a0dbfb	Datoteke u ovlaštenim folderima koje su se promijenile u posljednjih dana.
+3cfbc682	Pronađi velike datoteke
+df23623e	Najveće datoteke u ovlaštenim folderima.
+ee1a4322	Otvori folder
+2d7f02dd	Otvara poznati ili ovlašteni folder u Exploreru.
+ba44cf06	Kreiraj folder
+1feff17c	Kreira folder unutar ovlaštenog foldera.
+c70de0d3	Kopiraj datoteku
+1e193dd5	Kopira datoteku u drugi ovlašteni folder. Ništa se ne nadjačava.
+a298b703	Premjesti datoteku
+8b781a0e	Premješta datoteku u drugi ovlašteni folder. Ništa se ne nadjačava.
+13a800be	Preimenuj datoteku
+59997894	Preimenuje datoteku unutar ovlaštenog foldera. Tip datoteke ostaje isti.
+18190620	Prikaži bilješke
+10673439	Naslovi i ID-ovi korisnikovih bilješki. Unesite riječi za pretragu.
+c91ebcaa	Pročitaj bilješku
+ee4589de	Puni tekst jedne bilješke.
+4e0739fa	Dodaj u bilješku
+872824fd	Dodaje tekst na kraj bilješke.
+0bb86a47	Obriši bilješku
+bfc8aa2b	Trajno briše bilješku.
+295225e0	Ponovo otvori zadatak
+427e33b5	Označava završen zadatak kao otvoren ponovo.
+aa9d1c9e	Obriši zadatak
+ab0fe750	Ukloni zadatak.
+df882556	Prikaži podsjetnike
+c453f430	Pokazani podsjetnici sa njihovim ID-ovima.
+ac1b172d	Obriši podsjetnik
+4b6ed0f9	Ukloni podsjetnik.
+8dcfbd2d	Pokreni tajmer
+dc114c77	Podsjeti korisnika nakon određenog broja minuta.
+900cf196	Pokreće fokusni odbroj u NEXUS-u i zadržava njegove obavijesti.
+1731e94e	Pripremi dnevni sažetak
+578e9db1	Danasni zadaci, podsjetnici, vrijeme i stanje računara u jednom tekstu.
+2c04db79	Zapamti činjenicu
+7a8cd392	Drži činjenicu o korisniku za sve buduće razgovore.
+64118827	Zaboravi činjenicu
+dffec529	Ukloni zapamćenu činjenicu. Navedi riječi koje se u njoj pojavljuju.
+04a7d38f	Pretraži prošle razgovore
+f8b04800	Pronađe ranije razgovore po riječima u njima.
+d7829b2b	Imaja nazivi sačuvanih radnih tokova korisnika
+94a088a9	Nazivi sačuvanih radnih tokova korisnika.
+ec8b9928	van mreže

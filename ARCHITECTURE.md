@@ -28,6 +28,14 @@ src-tauri/src/       core (Rust)
   providers/         one module per AI provider behind a common trait
   chat.rs            conversation engine: context window, streaming, tool loop
   switch.rs          which model answers when the chosen one cannot
+  setup.rs           what is missing before NEXUS can answer, and doing it
+  engine.rs          the light engine for private models (llama.cpp)
+  calendar.rs        calendars, subscriptions, holidays, reminders of events
+  ics.rs             reading and writing iCalendar files, repetition, time zones
+  plugins.rs         plugins, their catalogue and the directory
+  mcp.rs             client for the Model Context Protocol, over the internet and with programs
+  wish.rs            tells a wish from a question, for small models
+  languages.rs       languages of the interface, corrections, translation by the user's model
   tools.rs           tool registry, validation, permissions, approval, choice of tools for local models
   actions.rs         the wider set of desktop actions
   extra.rs           text, numbers, dates, window layout, files, lookups and NEXUS itself as actions
@@ -76,11 +84,41 @@ Breakpoints are classes on the root element, set by `src/lib/fit.ts`, not media 
 
 ## Actions
 
-Every action is one line in a registry with its schema, risk and search words. A local model hears of at most 16 that fit the question. An online model hears of at most 44, plus `find_actions` and `use_action`, with which it reaches the rest. Both go through the same checks and permissions.
+Every action is one line in a registry with its schema, risk and search words. A model with about four billion parameters or fewer hears of none while it is only asked something: `wish.rs` tells wishes from questions by words in eight languages and names the actions that fit, eight at most. A larger local model hears of at most 16. An online model hears of at most 44, plus `find_actions` and `use_action`, with which it reaches the rest. Both go through the same checks and permissions.
 
 ## Switching models
 
 `answer()` in `chat.rs` asks the chosen model. If it fails for a reason another model may not have, `switch::Walk` names the next one: up to three of the same service, one of each other service in turn, five in all, then up to three installed ones. A model is never replaced by one of a dearer class, guessed from its name. A refusal is an answer and ends the search. Models that failed rest for 90 seconds, ten minutes, or as long as the service says, so the next message goes straight to the one that works. Those that were only busy get another chance before a local model is asked. A connection that broke counts against a whole service only when Windows has no internet either. A silent model is given up after 9, 18 or 35 seconds by its class, or 40 seconds after the service has accepted the question. Actions already carried out are told to the next model and are not repeated.
+
+## Setup and the light engine
+
+`setup.rs` answers one question: can NEXUS answer? If not, it takes the first thing that works: a model of the light engine, a connected online provider, or a model in Ollama, LM Studio or another local server. A pasted key is recognised by its beginning and kept only after a real question has been answered. A key whose beginning fits several services is refused, because trying would show it to a stranger.
+
+`engine.rs` downloads one build of llama.cpp and one model, both pinned by SHA-256, and runs `llama-server` in a job object, so that it ends together with NEXUS. The port and the key are new at every start. A wish to install survives a restart until it is fulfilled or withdrawn.
+
+A model on a processor reads 40 to 200 tokens a second, and a question begins with about 1,800 tokens of instructions and actions. Three things keep the wait short:
+
+- The beginning is the same for every question. The usual actions come first in a fixed order, and the time stands at each message instead of in the instructions.
+- After the installation the engine reads this beginning once and stores its state on the disk. Restoring it takes 0.2 seconds.
+- Reading uses all threads, writing only the real cores.
+
+## Calendars
+
+An event is stored as it stands in its file: start, end, zone, rule and exceptions. Repetitions are counted when a stretch of time is shown, in the zone of the event, so that 9 o'clock stays 9 o'clock after a change of the clocks. Whole days are kept as dates at midnight UTC and belong to no zone. A changed repetition is an event of its own that points to the start it replaces.
+
+Files from the real world use the zone names of Windows, prefixes of other programs, or names a program has invented. The first are looked up, the second are cut off, and for the third a zone with the same winter and summer offsets is taken.
+
+## Plugins
+
+A plugin is a JSON description. `plugins.rs` checks it, turns its actions into entries of the same registry as the built-in ones, and carries them out. So permission, checking of arguments, local-only mode and the choice of actions for a model work without exceptions. Texts of the registry live as long as the program. Equal ones are kept once, so that switching a plugin off and on needs no more memory.
+
+`mcp.rs` first asks a server with `server/discover` of the revision of July 2026 and falls back to the older handshake. It mirrors marked parameters into headers, leaves out actions whose description breaks the rules, and connects anew when a server has forgotten its session. Programs run in a job object, and their last words on the error channel are shown when they fail.
+
+## Languages
+
+English texts are the keys. A language is a file `languages/xx.tsv` with a number for each text (FNV-1a) and its translation, compressed into the program at build time. Corrections of the user lie beside the database and go first. `t()` looks a text up by its number and falls back to English. When the language changes, the whole tree is drawn anew.
+
+Languages written from the right are mirrored inside cards, windows and menus. The frame with its cards and sidebars stays as it is, because it is moved and sized by hand.
 
 ## Working in other programs
 

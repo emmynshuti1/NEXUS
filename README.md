@@ -2,7 +2,7 @@
 
 <img src="docs/images/banner.png" alt="NEXUS, Digital Command Center" width="100%">
 
-**Your own AI command center for Windows.** Local models, online models, live system telemetry, voice and desktop actions in one application, with your data on your computer.
+**Your own AI command center for Windows.** Local models, online models, live system telemetry, voice, calendar, plugins and desktop actions in one application, in more than 200 languages, with your data on your computer.
 
 ### [⬇ Download for Windows](https://github.com/emmynshuti1/NEXUS/releases/latest)
 
@@ -26,12 +26,18 @@
 | ![Dashboard at 70 percent](docs/images/zoomed-out.png) | ![List of cards](docs/images/cards.png) |
 | **Every file has a preview** | **Cards and sidebars go where you want** |
 | ![Looking into a file](docs/images/preview.png) | ![Cards and sidebar arranged by the user](docs/images/arranged.png) |
+| **Set up in one step** | **Calendar** |
+| ![Setup window with an online and a private way](docs/images/setup.png) | ![Week in the calendar](docs/images/calendar.png) |
+| **Plugins** | **More than 200 languages** |
+| ![Plugins](docs/images/plugins.png) | ![Choosing a language](docs/images/languages.png) |
 | **Talk over any program, Ctrl+Shift+M** | **Improve marked text in any program, Ctrl+Alt+W** |
 | <img src="docs/images/talk.png" width="330" alt="Small window for speaking"> | <img src="docs/images/writing.png" width="330" alt="Help with marked text"> |
 
 <sub>Screenshots of the application with demonstration data.</sub>
 
 ## What it does
+
+**Gets itself ready.** NEXUS looks at every start for what is missing. It uses a model that is already there, connects a free Google Gemini key in three steps, or installs a private model with one press. Its own light engine takes 28 MB, and an interrupted download goes on by itself.
 
 **Talks to the model you choose.** Replies stream in with Markdown, tables and highlighted code. Edit and resend, regenerate, branch a conversation, compare two models, and attach nearly any file: documents, tables, slides, e-books, emails, archives, code, pictures, scanned pages, and recordings, whose speech is written down.
 
@@ -41,7 +47,11 @@
 
 **Looks into files.** Everything you attach has a preview: pages, tables that sort and add up, documents, slides, pictures, code, archives, sound and video. Mark words, also in a scan or a photo, or draw a frame around a chart, and ask about it. Page numbers in an answer open the page.
 
-**Acts, with permission.** Models can request 308 actions in 17 groups: open programs and arrange their windows, change sound and brightness, find, sort, compare and pack files in folders you allowed, write Word, Excel, PowerPoint and PDF files, change pictures, read a web page, convert money and units, get the weather, draft an email, set timers, reminders and tasks, work on texts and dates, change NEXUS itself, and more. They get no shell. Anything with consequences asks you first, and you decide per action or per group.
+**Acts, with permission.** Models can request 313 actions in 17 groups, and more through plugins: open programs and arrange their windows, change sound and brightness, find, sort, compare and pack files in folders you allowed, write Word, Excel, PowerPoint and PDF files, change pictures, read a web page, convert money and units, get the weather, draft an email, set timers, reminders and tasks, work on texts and dates, change NEXUS itself, and more. They get no shell. Anything with consequences asks you first, and you decide per action or per group.
+
+**Grows with plugins.** 59 plugins are ready to use, such as Wikipedia, recipes, radio, science papers, Todoist, Notion, Telegram and Home Assistant. Thousands more can be found in the open directory of MCP servers, and a small form connects any web service. Plugins you add ask before every action. More in [Plugins](docs/PLUGINS.md).
+
+**Knows your calendar.** Bring in calendars from Google, Outlook or Apple, as a file or as an address that stays up to date, and the public holidays of 216 countries. Month, week and list, your own events with repetition and reminders, and questions such as “When am I free on Friday?”.
 
 **Helps inside other programs.** NEXUS can read the window you are working in, press its buttons, fill in fields, choose from lists and menus, scroll, type, rewrite the marked text, and draw a frame around the button you are looking for. You allow it once, for a step or for the conversation. Sending, buying and deleting is asked about every time. Move the mouse to take over, press <kbd>Esc</kbd> twice to stop. It never types into password fields or command windows.
 
@@ -55,16 +65,18 @@
 
 **Looks and reads the way you need.** Dark, midnight and light themes, six accents or your own, your name and picture, and fonts that are easier to read. Drag cards and sidebars wherever you want them, let them float, pull their edges to change their size, or hide them. Zoom from 50 to 300%: zoomed out, more cards and columns appear, and larger text or icons get the room they need.
 
-**Keeps you organised.** Daily briefing, focus sessions, mission timeline, calendar, reminders with Windows notifications, notes, saved prompts, workflows, and search inside your documents.
+**Keeps you organised.** Daily briefing, focus sessions, mission timeline, reminders with Windows notifications, notes, saved prompts, workflows, and search inside your documents.
 
-**Is one key away.** <kbd>Alt</kbd>+<kbd>N</kbd> opens NEXUS and <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> opens the quick assistant from any application, even while NEXUS is closed. Sixteen more keys work everywhere, for example for a screenshot, a note or muting the sound. Point at anything to learn what it does. English and French.
+**Is one key away.** <kbd>Alt</kbd>+<kbd>N</kbd> opens NEXUS and <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> opens the quick assistant from any application, even while NEXUS is closed. Sixteen more keys work everywhere, for example for a screenshot, a note or muting the sound. Point at anything to learn what it does.
+
+**Speaks your language.** The interface can be set to 216 languages. English and French are complete and written with care. A machine has translated 50 more completely, 33 in everything the screens show, and 13 partly. The most visible words of 68 languages, and all of the Kinyarwanda there is, were written by hand. The list says how much of each language is done. One press lets your own AI model translate the rest, and you can correct every text.
 
 **Keeps itself up to date.** New versions are downloaded, checked and installed when NEXUS closes, or only when you say so.
 
 ## Install
 
 1. Download `NEXUS-Setup-x64-….msi` from the [latest release](https://github.com/emmynshuti1/NEXUS/releases/latest) and run it. No administrator rights are needed.
-2. Start NEXUS and choose a local model or an online provider.
+2. Start NEXUS. It shows two ways to get an AI model and does the rest: a free online key, or a private model on your computer.
 
 The release is not code-signed, so Windows SmartScreen may warn you. Compare the file with `SHA256SUMS.txt`, then choose *More info*, *Run anyway*.
 
@@ -76,6 +88,7 @@ Prefer not to install? `NEXUS-Portable-x64-….zip` keeps everything in its own 
 
 | Provider | Runs | Key | Models |
 |---|---|---|---|
+| Light engine of NEXUS | this computer | none | three sizes, installed with one press |
 | Ollama | this computer | none | installed in the application |
 | LM Studio | this computer | optional | read from LM Studio |
 | llama.cpp, vLLM, other OpenAI-compatible servers | this computer, your network or online | optional | read from the server |
@@ -151,14 +164,13 @@ npx tauri dev
 
 ## Help
 
-[Troubleshooting](docs/TROUBLESHOOTING.md) · [Report a problem](https://github.com/emmynshuti1/NEXUS/issues/new/choose) · [Changelog](CHANGELOG.md)
+[Troubleshooting](docs/TROUBLESHOOTING.md) · [Plugins](docs/PLUGINS.md) · [Report a problem](https://github.com/emmynshuti1/NEXUS/issues/new/choose) · [Changelog](CHANGELOG.md)
 
 ## Roadmap
 
 - Code-signed releases
-- Calendar import (ICS)
-- Optional plugins for additional actions
-- More interface languages
+- Sign-in through a web page for plugins that need it
+- Translations checked by people who speak the language
 
 ## Licence
 
@@ -166,4 +178,4 @@ NEXUS is [MIT-licensed](LICENSE). Third-party components keep their own licences
 
 ## Acknowledgements
 
-[Tauri](https://tauri.app), [React](https://react.dev), [SQLite](https://sqlite.org), [Ollama](https://ollama.com), [whisper.cpp](https://github.com/ggml-org/whisper.cpp), [DINish](https://github.com/playbeing/dinish), [Iosevka](https://typeof.net/Iosevka/), [JetBrains Mono](https://www.jetbrains.com/lp/mono/), [Atkinson Hyperlegible](https://www.brailleinstitute.org/freefont/), [OpenDyslexic](https://opendyslexic.org), [Natural Earth](https://www.naturalearthdata.com), [Open-Meteo](https://open-meteo.com), [Exchange Rate API](https://www.exchangerate-api.com), [Nager.Date](https://date.nager.at), [Free Dictionary API](https://dictionaryapi.dev), [Wikipedia](https://www.wikipedia.org), and every project in the notices.
+[Tauri](https://tauri.app), [React](https://react.dev), [SQLite](https://sqlite.org), [Ollama](https://ollama.com), [whisper.cpp](https://github.com/ggml-org/whisper.cpp), [DINish](https://github.com/playbeing/dinish), [Iosevka](https://typeof.net/Iosevka/), [JetBrains Mono](https://www.jetbrains.com/lp/mono/), [Atkinson Hyperlegible](https://www.brailleinstitute.org/freefont/), [OpenDyslexic](https://opendyslexic.org), [Natural Earth](https://www.naturalearthdata.com), [Open-Meteo](https://open-meteo.com), [Exchange Rate API](https://www.exchangerate-api.com), [Nager.Date](https://date.nager.at), [Free Dictionary API](https://dictionaryapi.dev), [Wikipedia](https://www.wikipedia.org), [llama.cpp](https://github.com/ggml-org/llama.cpp), [Qwen](https://qwen.ai), [Model Context Protocol](https://modelcontextprotocol.io), [Gemma](https://ai.google.dev/gemma) for translations, the services behind the plugins, and every project in the notices.

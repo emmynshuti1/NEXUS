@@ -1,0 +1,216 @@
+aa|Qafar|Afar
+ab|Аԥсшәа|Abkhaz
+ace|Bahsa Acèh|Acehnese
+ach|Acoli|Acholi
+af|Afrikaans|Afrikaans
+ak|Akan|Akan
+alt|Алтай тил|Southern Altai
+am|አማርኛ|Amharic
+an|Aragonés|Aragonese
+ar|العربية|Arabic|rtl
+as|অসমীয়া|Assamese
+av|Авар мацӀ|Avar
+ay|Aymar aru|Aymara
+az|Azərbaycanca|Azerbaijani
+ba|Башҡортса|Bashkir
+bal|بلۏچی|Baluchi|rtl
+ban|Basa Bali|Balinese
+bbc|Batak Toba|Batak Toba
+be|Беларуская|Belarusian
+bem|Ichibemba|Bemba
+ber|ⵜⴰⵎⴰⵣⵉⵖⵜ|Tamazight
+bg|Български|Bulgarian
+bho|भोजपुरी|Bhojpuri
+bi|Bislama|Bislama
+bm|Bamanankan|Bambara
+bn|বাংলা|Bengali
+bo|བོད་སྐད་|Tibetan
+br|Brezhoneg|Breton
+brx|बड़ो|Bodo
+bs|Bosanski|Bosnian
+bua|Буряад хэлэн|Buryat
+ca|Català|Catalan
+ce|Нохчийн мотт|Chechen
+ceb|Binisaya|Cebuano
+ch|Chamoru|Chamorro
+chk|Chuukese|Chuukese
+ckb|کوردیی ناوەندی|Kurdish (Sorani)|rtl
+co|Corsu|Corsican
+crh|Qırımtatarca|Crimean Tatar
+cs|Čeština|Czech
+cv|Чӑвашла|Chuvash
+cy|Cymraeg|Welsh
+da|Dansk|Danish
+de|Deutsch|German
+din|Thuɔŋjäŋ|Dinka
+doi|डोगरी|Dogri
+dv|ދިވެހި|Dhivehi|rtl
+dyu|Julakan|Dyula
+dz|རྫོང་ཁ|Dzongkha
+ee|Eʋegbe|Ewe
+el|Ελληνικά|Greek
+en|English|English
+eo|Esperanto|Esperanto
+es|Español|Spanish
+et|Eesti|Estonian
+eu|Euskara|Basque
+fa|فارسی|Persian|rtl
+ff|Fulfulde|Fulani
+fi|Suomi|Finnish
+fil|Filipino|Filipino
+fj|Na Vosa Vakaviti|Fijian
+fo|Føroyskt|Faroese
+fon|Fɔngbè|Fon
+fr|Français|French
+fy|Frysk|Frisian
+ga|Gaeilge|Irish
+gaa|Gã|Ga
+gd|Gàidhlig|Scottish Gaelic
+gl|Galego|Galician
+gn|Avañe'ẽ|Guarani
+gom|कोंकणी|Konkani
+gsw|Schwiizerdütsch|Swiss German
+gu|ગુજરાતી|Gujarati
+gv|Gaelg|Manx
+ha|Hausa|Hausa
+haw|ʻŌlelo Hawaiʻi|Hawaiian
+he|עברית|Hebrew|rtl
+hi|हिन्दी|Hindi
+hil|Ilonggo|Hiligaynon
+hmn|Hmoob|Hmong
+hr|Hrvatski|Croatian
+ht|Kreyòl ayisyen|Haitian Creole
+hu|Magyar|Hungarian
+hy|Հայերեն|Armenian
+iba|Jaku Iban|Iban
+id|Bahasa Indonesia|Indonesian
+ig|Igbo|Igbo
+ilo|Ilokano|Ilocano
+is|Íslenska|Icelandic
+it|Italiano|Italian
+iu|ᐃᓄᒃᑎᑐᑦ|Inuktitut
+ja|日本語|Japanese
+jam|Patwa|Jamaican Patois
+jv|Basa Jawa|Javanese
+ka|ქართული|Georgian
+kaa|Qaraqalpaqsha|Karakalpak
+kab|Taqbaylit|Kabyle
+kbd|Адыгэбзэ|Kabardian
+kha|Khasi|Khasi
+kjh|Хакас тілі|Khakas
+kk|Қазақша|Kazakh
+kl|Kalaallisut|Greenlandic
+km|ខ្មែរ|Khmer
+kn|ಕನ್ನಡ|Kannada
+ko|한국어|Korean
+kri|Krio|Krio
+ks|کٲشُر|Kashmiri|rtl
+ku|Kurdî|Kurdish (Kurmanji)
+kv|Коми кыв|Komi
+ky|Кыргызча|Kyrgyz
+la|Latina|Latin
+lb|Lëtzebuergesch|Luxembourgish
+lg|Luganda|Luganda
+li|Limburgs|Limburgish
+ln|Lingála|Lingala
+lo|ລາວ|Lao
+lt|Lietuvių|Lithuanian
+lua|Tshiluba|Luba-Lulua
+luo|Dholuo|Luo
+lus|Mizo ṭawng|Mizo
+lv|Latviešu|Latvian
+mad|Basa Madhurâ|Madurese
+mai|मैथिली|Maithili
+mfe|Kreol morisien|Mauritian Creole
+mg|Malagasy|Malagasy
+mh|Kajin M̧ajeļ|Marshallese
+mi|Te Reo Māori|Maori
+mk|Македонски|Macedonian
+ml|മലയാളം|Malayalam
+mn|Монгол|Mongolian
+mni|মৈতৈলোন্|Meitei
+mr|मराठी|Marathi
+ms|Bahasa Melayu|Malay
+mt|Malti|Maltese
+my|မြန်မာ|Burmese
+ne|नेपाली|Nepali
+new|नेपाल भाषा|Newari
+nl|Nederlands|Dutch
+no|Norsk|Norwegian
+nr|isiNdebele|Ndebele (South)
+nso|Sepedi|Northern Sotho
+nv|Diné bizaad|Navajo
+ny|Chichewa|Chichewa
+oc|Occitan|Occitan
+om|Afaan Oromoo|Oromo
+or|ଓଡ଼ିଆ|Odia
+os|Ирон|Ossetian
+pa|ਪੰਜਾਬੀ|Punjabi
+pag|Pangasinan|Pangasinan
+pam|Kapampangan|Kapampangan
+pap|Papiamentu|Papiamento
+pl|Polski|Polish
+ps|پښتو|Pashto|rtl
+pt|Português|Portuguese
+qu|Runasimi|Quechua
+rm|Rumantsch|Romansh
+rn|Ikirundi|Kirundi
+ro|Română|Romanian
+rom|Romani čhib|Romani
+ru|Русский|Russian
+rw|Kinyarwanda|Kinyarwanda
+sa|संस्कृतम्|Sanskrit
+sah|Саха тыла|Yakut
+sc|Sardu|Sardinian
+scn|Sicilianu|Sicilian
+sd|سنڌي|Sindhi|rtl
+se|Davvisámegiella|Northern Sami
+sg|Sängö|Sango
+shn|လိၵ်ႈတႆး|Shan
+si|සිංහල|Sinhala
+sk|Slovenčina|Slovak
+sl|Slovenščina|Slovenian
+sm|Gagana Samoa|Samoan
+sn|chiShona|Shona
+so|Soomaali|Somali
+sq|Shqip|Albanian
+sr|Српски|Serbian
+ss|siSwati|Swati
+st|Sesotho|Sotho
+su|Basa Sunda|Sundanese
+sv|Svenska|Swedish
+sw|Kiswahili|Swahili
+szl|Ślōnski|Silesian
+ta|தமிழ்|Tamil
+te|తెలుగు|Telugu
+tet|Tetun|Tetum
+tg|Тоҷикӣ|Tajik
+th|ไทย|Thai
+ti|ትግርኛ|Tigrinya
+tk|Türkmençe|Turkmen
+tn|Setswana|Tswana
+to|Lea faka-Tonga|Tongan
+tpi|Tok Pisin|Tok Pisin
+tr|Türkçe|Turkish
+ts|Xitsonga|Tsonga
+tt|Татарча|Tatar
+tum|Chitumbuka|Tumbuka
+tyv|Тыва дыл|Tuvan
+udm|Удмурт кыл|Udmurt
+ug|ئۇيغۇرچە|Uyghur|rtl
+uk|Українська|Ukrainian
+ur|اردو|Urdu|rtl
+uz|Oʻzbekcha|Uzbek
+ve|Tshivenḓa|Venda
+vec|Vèneto|Venetian
+vi|Tiếng Việt|Vietnamese
+war|Winaray|Waray
+wo|Wolof|Wolof
+xh|isiXhosa|Xhosa
+yi|ייִדיש|Yiddish|rtl
+yo|Yorùbá|Yoruba
+yua|Maaya T'aan|Yucatec Maya
+yue|廣東話|Cantonese
+zh|简体中文|Chinese (Simplified)
+zh-TW|繁體中文|Chinese (Traditional)
+zu|isiZulu|Zulu

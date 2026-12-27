@@ -1,0 +1,3155 @@
+0ac8a560	Resetten
+6aa63f4e	De microfoon is open. Zeg "Nexus" en uw verzoek.
+cd03e04b	Uitschakelen
+5f92a369	De microfoon is open in het kleine venster.
+08278a70	Microfoon sluiten
+c7af44e6	Naar inhoud springen
+db430c48	Tekst gekopieerd
+90d5317c	Nieuw gesprek
+cd86acc3	Sluiten
+9a1d0a1f	Vraag alles. Druk op Esc om dit venster te verbergen.
+bd4d0faa	NEXUS kon zijn gegevens niet laden
+213e90fa	Probeer het opnieuw
+effc114d	Uw afbeelding is gewijzigd.
+197736c1	Plaats uw afbeelding
+35afca3b	Annuleren
+2b439daa	Gebruik deze afbeelding
+f4a33e89	Deze afbeelding kan niet worden weergegeven.
+355e5cac	Afbeelding. Sleep deze, of gebruik de pijltjestoetsen.
+d2d4c574	Afbeeldingsgrootte
+5e43ae4a	De afbeelding blijft op deze computer staan.
+1df0eb9f	Afbeelding wijzigen
+7a138429	Afbeelding toevoegen
+3a0663bd	Uw naam
+fdd15019	Optioneel
+21a5901d	Weghalen
+f0841f5d	Uw naam en afbeelding verschijnen in gesprekken en bovenaan. De naam wordt ook aan het actieve model doorgegeven.
+3e8c4150	"{name}" is verplaatst.
+11364e1c	De kolom is van kant gewisseld.
+828f3e64	Wijzig de grootte van "{name}"
+27769f40	Sleep om de grootte te wijzigen
+0de154bb	Verplaats de kolom naar deze kant
+8ae464f2	Plaats verwisselen
+954dbe1b	Plaats hier
+0872da01	Laat het hier
+89991387	Laat het nergens neer. In het midden van een kaart wisselen beide van plaats, aan een rand beweegt het erin. Esc annuleert.
+0107f1ed	De zijbalk is verplaatst.
+a2e5d767	Zijbalk
+045aee3c	Links
+fe723009	Rechts
+11b4fce4	Eenmalig
+9b1b9086	Elke dag
+eb96947d	Elke werkdag
+bcb1a2a0	Elke week
+30c82d87	Elke twee weken
+cb5eaf92	Elke maand
+1a1b3f6d	Elk jaar
+5b9462e0	Geen herinnering
+2d85d9eb	Bij aanvang
+760db551	{n} minuten van tevoren
+312a01f9	1 uur van tevoren
+c95666d5	1 dag van tevoren
+1a28c026	De hele dag
+9e52653f	Agenda
+c2954bc2	Terug
+e7c0775e	Vandaag
+dce2da08	Volgende
+eee8d2fe	Evenementen zoeken
+5e4baa18	Bekijken
+a8761ba5	Maand
+55f2e27d	Week
+8d2937a1	Lijst
+798afab1	Nieuwe afspraak
+87b576a4	Agenda's
+e1eb54ff	Taken en herinneringen
+98870012	Agenda toevoegen
+84c8d19e	Importeer uw agenda vanuit Google, Outlook of Apple, of de nationale feestdagen van uw land.
+81bbcfdf	Er is geen evenement gevonden
+c80631f3	Hernoemen
+0fe07306	Naam
+4d2d5d68	Opslaan
+96dccdac	Volgende kleur
+f8bad986	Herinneringen inschakelen
+9e38cee8	Herinneringen uitschakelen
+e9601784	Nu updaten
+66b4551e	De agenda is up-to-date.
+88fb5f3e	Als bestand opslaan
+f96d7856	Agenda opgeslagen.
+10e6498b	Verwijderen {name}?
+efc4d2b6	Zijn {n} evenementen verwijderd uit NEXUS.
+e144a41f	Het verdwijnt uit NEXUS. Het origineel blijft op zijn plaats.
+8b13d930	Bijgewerkt {when}
+426f93d3	Mijn agenda
+aacb3c6c	Niet bereikt
+d4d9a89b	Opties voor {name}
+5f86c1c8	Geen titel
+a7ac0303	{n} items
+bde06ffc	Nog {n}
+66ea2973	Geen afspraken op deze dag.
+9b40d67a	Uren van de week
+0fa52ba0	Er is niets gepland
+6aa11692	De komende 60 dagen zijn vrij.
+62fada34	Gebeurtenis verwijderd.
+ccbb4457	“{name}” verwijderen?
+5797ea6a	Verwijderen
+45d5f89b	Help me voor te bereiden op deze gebeurtenis.
+3d146927	Alle herhalingen zijn verwijderd.
+a825d3ad	De gebeurtenis is verwijderd.
+646cadcd	Alles verwijderen
+939772b4	Alleen deze wordt verwijderd. De andere herhalingen blijven staan.
+9bf31b38	Alleen deze verwijderen
+bf6f2b9c	Gekopieerd naar uw eigen agenda.
+307ea332	Kopieer naar mijn agenda
+86902dbb	Voorbereiden met NEXUS
+29569b13	Alleen deze wijzigen
+051e56c2	Alles wijzigen
+a1de2fdd	Wijzigen
+f6c490db	Herhaald
+1ce08471	tot {date}
+44a7f051	Kaart
+2829a33f	Aanmelden voor de vergadering
+8f98dc50	Zoals eerder
+0d15c5a7	Gebeurtenis gewijzigd.
+608ff669	Gebeurtenis toegevoegd.
+252a8825	Gebeurtenis wijzigen
+24d471a9	Titel
+c6f86856	Hele dag
+05122297	Begint
+fe231bbb	Eindigt
+e69c70bf	Het einde moet na het begin komen.
+06626d4a	Herhalen
+ad4f400f	Tot (kan leeg blijven)
+b367b4af	Herinnering
+9ad2489c	Locatie
+8e08e589	Link
+1440c15d	Notitie
+0610f197	Ga naar calendar.google.com, open Instellingen, kies de kalender aan de linkerkant en kopieer het "Geheim adres in iCal-formaat". Voor een bestand kies je Instellingen, Importeren en exporteren, Exporteren.
+686ed0d0	Ga naar outlook.com, open Instellingen, Kalender, Gedeelde kalenders. Onder "Kalender publiceren" kies je de kalender en "Alle details kunnen bekijken", publiceer deze en kopieer de ICS-link.
+9b5eef00	Druk in de Kalender-app op het icoon naast de kalender, schakel "Openbare kalender" in en kopieer de link.
+1373c598	Van een bestand
+fd095420	Een .ics-bestand, of het .zip van Google. U kunt het ook in het venster slepen.
+ef68cfc4	Van een adres
+d1ff2ad7	Wordt automatisch bijgewerkt. Alleen lezen.
+61133895	Feestdagen
+c0c353bc	Voor {n} landen.
+ac9fac4c	Lege kalender
+385eae7c	Voor evenementen die u zelf schrijft.
+9dc3aa14	Toevoegen
+8deab04c	De kalender is toegevoegd.
+a27884bf	Adres van de kalender
+f69d1cc9	Lokale modus is ingeschakeld.
+57d3b2e8	Het adres wordt opgeslagen als een wachtwoord in Windows en elke uur opnieuw gelezen.
+2d3b0da7	Waar vind ik het in {name}?
+c4c6ba8a	Feestdagen: {country}
+36007daf	De feestdagen zijn toegevoegd.
+04f4fe71	Land
+7fc28d8c	Leest uit de openbare feestdagkalenders van Google.
+99fba30d	{a} nieuwe evenementen, {b} vernieuwd.
+ee0d2c54	{n} evenementen toegevoegd.
+ff6b7f10	{n} evenementen
+22221217	{n} herhaald
+63df30a4	In welke kalender
+024a6e61	Nieuwe kalender
+573e0af4	Importeren
+5278978b	KOMEND
+67ef1dc1	Zeg "herinner me om 15:00 uur te rekken", of voeg een taak met een tijd toe.
+4de1b42a	NOTITIES
+e7c3d42b	Alles bekijken
+016b95c5	Schrijf een notitie en druk op Enter
+788c7123	Nieuwe notitie
+a561003e	COMPUTERGEZONDHEID
+0ec24245	Details
+b2bd6b41	Score {n} van 100
+e7516795	Alles ziet er goed uit
+42c980e8	OPGESLAGEN BERICHTEN
+193034eb	Nog niets opgeslagen
+65b26725	Open het menu van een bericht en kies "Bericht opslaan".
+5861c5e6	SOORTEN GEBEURTENISSEN
+07cce6a1	Nog geen activiteit
+a7098989	TOPPROGRAMMA'S
+c4253b6b	Programma
+58f879ce	Geheugen
+53af8357	Laadt
+77d7f70c	SCHIJVEN
+e968ba80	{free} vrij van {total}
+d50e04d5	niet beschikbaar
+5cb9de83	NEXUS is gesloten
+b2ce827b	Geen metingen
+0bdc3965	NEXUS was gesloten of de computer was in slaapstand.
+0ead9bf6	Bijgevoegde bestanden
+c39f2b52	Transcriptie van de spraak in {name}...
+d9084d19	Bekijk {name}
+96b9c4d9	Toont het bestand met pagina's, tabellen of afbeeldingen. U kunt er in zoeken en vragen stellen over elk deel.
+fc29aaec	Alleen het eerste deel
+feab7316	Verwijder {name}
+70104d76	De microfoon wordt geopend.
+0d76b810	Stoppen met luisteren
+308a798d	Spreekherkenning
+957f6511	Vasthouden om te spreken
+31613029	Spreken
+971550f3	Opdrachten
+06e059f8	Houd de knop ingedrukt terwijl u spreekt en laat deze los om uw woorden naar het berichtveld te sturen.
+b4d3cc6b	Druk één keer en spreek. Uw woorden verschijnen na een korte pauze in het berichtveld.
+f45f85eb	Ik hoor u...
+0441b098	Luistert...
+40c7c6ff	Vraag {name} iets...
+3028f266	Bericht voor NEXUS
+6583f403	Genereren stoppen
+5ec7fe37	Beëindigt het antwoord. Wat er geschreven is, blijft staan.
+f28e14cf	Versturen
+98b50419	Enter verzendt, Shift en Enter starten een nieuwe regel. Typ een slash voor opdrachten.
+2c04fde6	Spraakinstellingen
+ab766b3d	Microfoon, taal, stem en snelheid.
+459ab6e8	Assistentinstellingen
+873c321a	AI-providers, sleutels en hoe NEXUS antwoordt.
+5ee2b49c	Nieuw gesprek
+1562e49f	Start een leeg gesprek. Het huidige gesprek blijft behouden.
+8b242db1	Nieuw
+e099f4b8	Chat wissen
+7228d193	Wist alle berichten van het geopende gesprek, na uw toestemming.
+04a57fc2	Wissen
+04e932a5	Vraag over mijn scherm
+b6fb762a	Maakt een foto van het scherm zonder NEXUS en voegt deze toe aan uw vraag.
+01ac02eb	Bestanden toevoegen
+6c79dcd1	Documenten, tabellen, dia's, boeken, e-mails, archieven, code, foto's, scans en opnames. U kunt ook bestanden op het venster slepen.
+ad13f1e5	Spraakherkenning instellen
+1dd4ab8a	Luisteren
+aed3746f	Openen in NEXUS
+64e3a354	Er is niets om te wissen.
+0c38ccf1	Dit gesprek wissen?
+b3a42094	Alle berichten in dit gesprek worden permanent verwijderd. Het gesprek zelf blijft behouden.
+27d1a499	Stem
+5e995876	Antwoorden hardop voorlezen
+799cde92	NEXUS spreekt zijn antwoorden uit en typt ze tegelijkertijd.
+263ad98a	Praat met NEXUS
+0467bfb7	Een gesproken gesprek: NEXUS luistert, antwoordt hardop en luistert opnieuw.
+36a21839	Besturingssysteem
+e045ef67	Processor
+e789e89f	Kernen en threads
+590c76e2	Architectuur
+b62b9fa8	Grafische kaart
+34eddf06	Opslag
+00182f97	{n} vrij
+66f6a78c	Hostname
+f368a574	IP-adres
+28a1effd	Niet verbonden
+42d976f9	Uptime
+e97fe308	Systeeminfo
+8c3cd259	Systeemcontrole voltooid.
+7282beff	Voer systeemcontrole uit
+d95d7a9b	Gekopieerd naar het klembord.
+658f3664	Kopiëren
+840ae12e	Batterij
+ed90e891	Opladen
+1deca496	Status
+238b7be2	Wordt opgeladen
+3d70e596	Aangesloten, niet oplaadend
+2838047d	Op batterij
+bbed1728	Resterende tijd
+2a6b050c	Aangesloten op stroom
+42ef6841	Windows schat nog
+01ea5f73	Geen batterij gedetecteerd
+4e3c51a0	Deze computer werkt op netstroom.
+6974ad65	Netwerk
+005ef20f	Status
+7bf69370	Verbonden
+f33919a0	Netwerk (Download)
+5be330ff	Netwerk (Upload)
+efd604d5	Temperatuur
+a8bb3e7b	Systeem thermische zone
+e449a7dd	Windows rapporteert de heetste ACPI thermische zone. Deze volgt de processor nauwkeurig, maar is geen directe kernlezing.
+4e7b9c5d	Geen temperatuursensor beschikbaar
+c54a16dc	Deze computer biedt geen temperatuurmetingen aan normale applicaties.
+f246563a	Proceslijst
+c7c6dc23	Schijfgebruik
+71b0d335	Lokale schijf
+4f2e90ce	{a} van {b} gebruikt
+4240742e	Verwijderbaar
+120ba9e3	Taak toegevoegd aan de tijdlijn.
+7f39354a	Nieuwe taak starten
+1812b769	Taak toevoegen
+76ef3d8c	Taak
+4d37a6d5	Vervaldatum
+5c1fb54d	Herinner me op dat tijdstip
+27419f56	Werkruimte
+dcb2c5cf	Geen opgeslagen berichten
+f5f493c5	Kies "Bericht opslaan" in het menu van een antwoord om het hier te vinden.
+395ad4f0	Verwijderen uit opgeslagen
+c2c45cd3	Kies sneltoetsen
+b5eca605	Standaarden herstellen
+f3d04a30	{n} van {max} geselecteerd. Ze verschijnen op het dashboard in deze volgorde.
+29742e5c	Tonen
+538b10e9	Openen
+a7b2cec3	Klaar
+75afe364	Alles
+662057e2	Nieuwe taak
+c0de4da0	Markeer {title} als voltooid
+7d78a70f	Vervaldatum {d}
+2617e173	Verwijder {name}
+d56209fe	Geen taken hier
+e1ee016b	Herinner me eraan om...
+b6813586	Herinneringstekst
+dfe4e404	Tijd
+bd972d69	Geen herinneringen
+ed11243b	NEXUS moet draaien, of in de systeembak, om deze weer te geven.
+c646a2c9	Zoeken
+c8145bfc	Nog niets hier.
+3e142d5e	Tekst
+d80bd052	De prompt die u wilt hergebruiken
+e43732b2	Typ hier
+ba1c5c94	Gebruiken
+99b59fb3	Selecteer of maak een notitie aan
+50332a11	Selecteer of maak een prompt aan
+e7c1c62c	{name} is voltooid.
+66de7a09	Beschrijving
+0b402beb	Stap {n}
+7e12f48a	Seconden
+e6379e41	Omhoog
+2b87faa8	Omlaag
+4f981135	Stap verwijderen
+7d64a582	Gebruik {{previous}} in een tekst om het resultaat van de voorgaande stap in te voegen.
+3a3160ce	Stap toevoegen
+d5897c1c	Een workflow voert uw eigen stappen in volgorde uit. Niets in het is geschreven door een model.
+4ac1594a	Nieuwe workflow
+07f1a115	Stap {a} van {b}
+4193e800	{n} stappen
+3f7f8312	Laatste uitvoering {d}
+4b7f7705	Stoppen
+8d57e66a	Uitvoeren
+4688b082	{name} bewerken
+881646ee	Nog geen workflows
+b83802af	Ochtendcontrole
+133575fe	Controleert de computer en vertelt u het resultaat
+8714c8dd	NEXUS heeft uw systeem gecontroleerd.
+b3281865	Voeg een voorbeeld toe
+2b40c01b	Geen mappen geautoriseerd
+7e60811f	Kies welke mappen NEXUS mag lezen. Deze worden alleen op deze computer geïndexeerd.
+45de88b6	Instellingen openen
+f1826f2c	Zoeken in uw documenten
+a20c0841	Geen documenten gevonden
+75424172	{n} documenten geïndexeerd.
+3dacce70	Controleert GitHub releases...
+2424aa8c	Versie {v} is klaar om te installeren
+31a2e5cc	Versie {v} is beschikbaar.
+8ea472c3	Dit is de nieuwste versie.
+4f0e0677	Nu controleren
+f4fff886	Opnieuw opstarten en installeren
+1a99173f	Downloaden en installeren
+1d044433	Releasepagina openen
+8eb6a06d	Deze versie van NEXUS is niet geïnstalleerd, dus hij kan zichzelf niet vervangen. Nieuwe versies staan op de releasepagina.
+eb33e46a	Nieuwe versies
+c796e422	Wordt op de achtergrond gedownload en geïnstalleerd wanneer NEXUS sluit. Uw gegevens blijven behouden.
+7c7942be	U wordt geïnformeerd, en met één klik wordt het gedownload en geïnstalleerd.
+927603f6	Alleen een markering bovenaan. Er wordt niets gedownload.
+ac4097b9	Automatisch installeren
+9052fefa	Eerst vragen
+738985ac	Alleen vertellen
+30b9ed9b	Regelmatig op zoek naar nieuwe versies
+345210c7	Voorvertoningen opnemen
+754fdf1d	Elke download wordt vergeleken met de checksum die GitHub publiceert voordat deze wordt geïnstalleerd.
+9c238977	VOORVERTONING
+e8b2eeaf	Geen opmerkingen.
+eb656aae	Geselecteerde gegevens zijn verwijderd.
+9fc113e6	Gegevens wissen
+b283eca6	Ja, permanent verwijderen
+97a78547	Geselecteerd verwijderen
+3f80be21	Kies wat u van deze computer wilt verwijderen. Dit kan niet ongedaan gemaakt worden. Maak eerst een back-up als u twijfelt.
+2a845604	Druk nogmaals op de knop om te bevestigen.
+b89df01a	Help
+12f8f721	Documentatie
+51325705	Een probleem melden
+b71310f9	Maak een tour
+e96abc15	Toont waar alles is.
+f8d22287	Alle snelkoppelingen
+f7b604e7	Wat er nieuw is
+265898b1	De laatste versie in één oogopslag.
+47bf133c	Luisteren en spreken, online of offline.
+0ae8097f	Starten
+678a3e96	Typ in de balk onderaan elk scherm. Shift+Enter maakt een nieuwe regel. Sleep bestanden overal om ze bij te voegen.
+753c893a	Typ / voor commando's en je opgeslagen prompts. De meeste werken zonder een AI-model.
+27d1a714	Toetsenbord
+861f56b2	Open NEXUS
+ca291cd4	Snelle assistent
+e2b2a50e	Alles zoeken
+304ff7fb	Geen
+ebfa87e7	Privacy
+26bccc3a	Lokale modellen antwoorden op deze computer en niets verlaat deze. Online providers worden alleen gebruikt nadat u er een heeft toegevoegd en het model heeft gekozen.
+98e7ee8f	Systeemlogs
+d02b533f	Gebeurtenis
+61e2a3f8	Bron
+afb3e591	Categorie
+4155597d	Niveau
+199573cf	Gesprekken
+2b6b68db	Zoek titels en berichten
+a280d269	{n} berichten
+1eb1155e	Opties voor {title}
+79ed1c6f	Geen gesprekken gevonden
+204fdb6e	Modellen vergelijken
+d57a0a54	Vergelijken
+cfbbef5b	Opdracht
+8c327ee8	Installeer of voeg minstens twee modellen toe om ze te vergelijken.
+205ccf0a	Model {n}
+16ff8b97	{n} tokens
+356b923a	Opmerkingen van derden
+9d641a26	Gesprek
+9e75940c	Activiteit
+84271173	Vraag NEXUS: “{q}”
+ce1a64ad	Zoek of voer een commando uit
+9cf82695	Resultaten
+8a6979e4	Opgeslagen
+2afe0c37	Map “{name}”
+710ce32b	Map verwijderen?
+ca52871e	De gesprekken blijven. Wat u voor NEXUS over deze map heeft geschreven, wordt verwijderd.
+3458f736	Map verwijderen
+3c72b50c	Wat NEXUS hier moet weten
+615eb418	Bijvoorbeeld: Dit gaat over mijn scriptie over bodemerosie. Antwoord in het Frans, noem uw bronnen en houd u aan de APA-stijl.
+ef1f86c6	Dit geldt voor elke vraag in deze map, dus u hoeft het niet opnieuw uit te leggen. Het verwijderen van de map behoudt de {n} gesprekken.
+483075a5	Updates
+3dd221a5	Deze actie toestaan?
+6a7b5b60	Niet toestaan
+fc1f469a	Alle stappen in dit gesprek toestaan
+30a775e2	In dit gesprek toestaan
+1de36893	Eenmalig toestaan
+9dd51172	Het AI-model heeft NEXUS gevraagd dit te doen. Sta het alleen toe als het overeenkomt met wat u wilt.
+b21654fe	Alle stappen betekent: NEXUS mag andere programma's voor dit gesprek lezen en gebruiken zonder elke keer te vragen. Het vraagt nog steeds voordat het iets verstuurt, koopt of verwijdert. Beweeg de muis om het over te nemen, druk twee keer op Esc om te stoppen.
+3352afdc	Wachten
+452925ec	Bezig
+ec88aab2	Voltooid
+5579c3d4	Mislukt
+a62b09bc	Geannuleerd
+fdb25855	Informatie
+37c4fc8f	Waarschuwing
+f38d9cf1	Fout
+99bf7f3c	In behandeling
+f4748112	voltooid
+3017562e	Goedenacht
+e9461a30	Goedemorgen
+183e60ec	Goedemiddag
+f1e04bf4	Goedenavond
+8c82e9f2	Ruimte vrijmaken
+f7fd1517	Stroominstellingen
+9ecf41c9	Programma's weergeven
+d1571f8e	Leegmaken
+f75d96fe	Prullenbak legen?
+93c5a1d2	Alles in deze prullenbak wordt permanent verwijderd.
+7bbd07a5	De prullenbak is leeg.
+9a634e55	Er is niets om aandacht aan te besteden.
+f691d28a	dagen
+dafcf969	Gezondheidsscore {n} van 100
+3101cf5e	Computergezondheid
+5162fccf	Opnieuw controleren
+a49cb0af	Deze computer is in goede staat.
+94ee035e	Enkele dingen zouden deze computer kunnen helpen.
+5182ba4b	Deze computer heeft wat aandacht nodig.
+bb725971	voelt als {n}
+4409f606	Weergegevens van Open-Meteo.com
+9ec2cf82	In {place} is het {n} graden, {sky}.
+fd0fbc18	Vandaag vervalt
+5779b569	Er zijn vandaag geen taken.
+e240f62b	Verlopen
+cf7c064d	In uw agenda
+4841b654	Herinneringen
+2a5da106	Voorlezen
+63e56357	{a} open taken, {b} voltooid gisteren.
+05df7b46	Het weer is uitgeschakeld in lokale modus.
+718560a5	Voeg uw stad toe in de instellingen om het weer hier te zien.
+e3ad061f	Focussessie voltooid. Tijd voor een pauze.
+3bed1d2b	Focussessie
+7ed2622a	Focussessie, {n} over
+71057472	Sessie beëindigen
+e4a965ba	Blijf bij één ding.
+cc5e1935	Duur
+0a374e03	{n} min
+36d9968e	Minuten
+153f8a8d	Waar gaat u mee aan de slag?
+00f80204	Meldingen wachten tot het einde. Herinneringen komen er nog wel doorheen.
+2f2dd703	Uw inzichten
+8fd4b30a	Nog niets om te tonen
+d979e1be	Uw gebruik van NEXUS staat hier na de eerste berichten.
+0334df12	berichten in 12 weken
+423d554e	dagen achter elkaar
+c7cf1ac5	geschreven woorden
+2f4acb90	voltooide taken
+fc58e38e	In focus
+a299e1c8	opgeslagen berichten
+a9e42092	De laatste 12 weken
+286d8b9d	{n} berichten in de laatste 12 weken
+70a27853	Tijdstip van de dag
+58bb93b7	Meest actief rond {h}:00
+01cd0fab	Modellen
+e65fb504	Acties
+47bb036d	Geteld op deze computer wanneer u deze weergave opent. Er wordt niets verzonden.
+46db8732	Snelkoppelingen wijzigen
+880c1535	Snelkoppeling vinden
+2b1d9b64	Muis
+62399752	Inzoomen
+1c324cfc	Wiel
+0d154e48	LIVE ACTIVITEIT
+ccb0bed0	ACTIVITEITEN
+45424caf	LIVE
+881c63cf	Live
+35cb555f	SNELLE ACTIES
+0d9de45c	Processor, geheugen, grafische kaart, opslag en Windows-versie.
+908595bd	Gids, tour, snelkoppelingen en antwoorden op veelgestelde vragen.
+0c041e6c	Nog niets gelogd.
+45570065	Donker
+fc321421	Middernacht
+8ad2f8cf	Licht
+94a0f307	Net als Windows
+e9dd1fed	Blauw
+2429cabf	Groenblauw
+a953c75c	Groen
+f03bdf12	Paars
+8bb8038d	Roze
+15903060	Amber
+4eaf7c92	Thema
+ac7ce48d	Accentkleur
+7fa7d2d5	Eigen kleur
+7ef0ee25	Eigen accentkleur
+47889d0f	Welkom bij NEXUS
+780ede26	Uw assistent en commandocentrum voor deze computer. Laten we het in een minuut instellen.
+9a73db9b	Taal
+a9692818	Hoe moet NEXUS denken?
+a4c06b27	NEXUS heeft een AI-model nodig om te kunnen antwoorden. Kies één van twee manieren, en NEXUS doet de rest.
+20c07483	Altijd op één toetsafstand
+ca8617c0	Deze sneltoetsen werken in elke applicatie.
+f8b0b94a	Een klein venster voor één vraag, over wat u ook doet.
+512900d7	Spreek en luister, zonder te typen. Werkt binnen NEXUS.
+aec59911	Ook als NEXUS gesloten is
+a78ed94a	Een klein hulpprogramma zonder venster start met Windows en wacht op de eerste twee sneltoetsen. Het gebruikt enkele megabytes en gaat nooit online.
+2d1d4ed0	Maak het van u
+7f7080de	Alles verandert tegelijk, dus probeer het gewoon.
+2c041143	Tekstgrootte
+069aeeb1	Lettertypen, kleurzicht, contrast en meer staan in Instellingen, Toegankelijkheid.
+0f052b9d	Klaar, {name}
+0bca3294	Gereed
+fe925b4a	Een korte tour toont waar alles is. U kunt deze op elk moment opnieuw starten vanuit de help.
+0c42b5af	AI nu instellen
+48dc7a50	Begin met het gebruik van NEXUS
+c197c7e2	Overslaan
+19616170	Tour beëindigen
+8dd31791	Klaar
+83c2c3bb	Nieuw in NEXUS {v}
+ab43d664	Doorgaan
+7ab7cde4	{n} talen
+1f17b169	Taal zoeken
+29814279	Nog niet vertaald. Kies er één, en uw AI-model kan het vertalen.
+2d107cdd	Geen taal gevonden.
+6a95eda7	Het getal geeft aan hoeveel is vertaald. De rest is in het Engels totdat uw AI-model het voltooit, zie Instellingen, Algemeen.
+13e38798	{n} teksten zijn vertaald.
+192b48da	Vertalen met uw AI-model?
+67f5f7ea	{model} vertaalt de interface naar {name}. Alleen de tekst van de knoppen wordt verzonden, niets van u. Het duurt een paar minuten en tot {n} verzoeken.
+78e3e875	Vertaal
+f3cf0edd	Deze vertaling is met zorg gemaakt door mensen.
+6418c1ef	Deze vertaling is door een machine gemaakt en kan fouten bevatten. {n}% is vertaald.
+4156cadd	U heeft {n} teksten.
+45534c10	Verbeter met mijn AI-model
+1b638e95	Teksten corrigeren
+2d1922de	{n} teksten zijn gelezen.
+5c395d08	Bestand lezen
+ae0ab8fe	Opgeslagen.
+f521bb80	Alle correcties terugnemen?
+f3e71992	Uw eigen teksten voor deze taal worden verwijderd.
+0650c681	Terugnemen
+963b3786	Alles terugnemen
+2e94d725	Zoek een tekst die u heeft gezien en schrijf deze beter. Uw woorden gaan vóór de woorden van NEXUS. Stuur het bestand naar het project op GitHub als iedereen ze moet hebben.
+60b1c400	Tekst zoeken
+f9316cf4	code
+8dc21305	Gekopieerd
+d2477e6f	p. {n}
+b0620e11	Dat bestand is niet bijgevoegd aan dit gesprek.
+d3cbf8bb	Deze pagina tonen
+b35135fa	Afbeelding
+26f38071	klaar
+bfbdbd26	Niet klaar
+8e8d7511	NEXUS noteert wat er gezegd wordt
+2a407f56	Schrijft de notulen van de vergadering...
+dd8654c5	Uit de vergadernotulen
+d82ed17b	{n} taken toegevoegd.
+5c0043b8	Begin met notuleren
+5c6ea712	Deze notulen weggooien?
+1f533bc3	Wat tot nu toe is opgeschreven, wordt verwijderd.
+02e429c3	Weggooien
+a0d29314	Doorgaan op de achtergrond
+b9a8e44c	Stoppen en samenvatten
+7f92cffe	Voeg {n} taken toe
+57687af3	Openen in mijn notities
+35c6ef1b	Vergadernotulen
+d6c8e5c1	NEXUS luistert naar uw microfoon en naar het geluid van deze computer, bijvoorbeeld een oproep in Teams, Zoom of de browser. Het schrijft op wie wat zei en vat aan het einde beslissingen en taken samen.
+b834558b	De opname zelf wordt nooit opgeslagen, alleen de woorden.
+e949fa59	Niemand neemt deel aan uw oproep, en de anderen zien niets.
+5c241ff6	Vertel de anderen dat u met een machine notities maakt. In veel landen bent u verplicht.
+14271e58	De woorden worden op deze computer herkend.
+394f0f98	De woorden worden herkend door de in Instellingen, Spraak gekozen engine.
+0583096b	Transcript
+b5bdd13c	U
+69bad712	Anderen
+6c2388bd	De eerste woorden verschijnen na ongeveer een half minuut.
+d1d746ab	Afbeeldingen
+ef46255c	Tools
+c258fb47	Redenering
+395c1d30	{n} context
+ddc97324	Model wijzigen
+f605b909	Toont alle modellen van uw providers en van deze computer.
+68704aed	KIES MODEL
+13a00924	Zoek een model
+ca8edaf5	op deze computer
+8f73308a	online
+d9867a4a	ONLINE
+2db52a46	Er is nog geen provider klaar.
+702992c4	Modellen beheren
+530aa88c	Wanneer er ruimte is
+ad4bbd04	Altijd
+b2ff2b29	Nooit
+77fde519	U kunt het ook slepen met de korte lijn bovenaan en de breedte aan de rand aanpassen.
+1c5c36fb	Vrij
+a5f1c79c	Kaarten naast het gesprek
+ecd3f19a	Kaarten naast de activiteit
+2b5e063b	Pak een kaart met de titel. Als u deze ergens neerlegt, blijft deze daar en kunt u de grootte aanpassen. In het midden van een andere kaart wisselen ze van plaats, aan een rand beweegt hij naar binnen.
+b8774cd0	Plaats alles terug
+193f4337	Kies kaarten
+984019e6	Schermen
+eda043e5	De andere kaarten nemen de plaats van een verborgen kaart in. U kunt ook een kaart verbergen met de drie stippen in de hoek.
+84fc954b	Indeling
+09ea4ff9	Verbinding
+cc7373e9	Instellen
+af34335c	Internet
+72e4a209	Deze computer heeft een netwerkverbinding.
+70920613	Lokale modellen en alles op deze computer werken nog steeds.
+0b610402	AI-model
+93eb4cb3	Het woord rechtsboven vat beide samen. Het zegt "Online" alleen als het internet en het AI-model goed zijn.
+6403136a	{name} heeft {n}% van de verzoeken van de afgelopen week beantwoord.
+e094f737	Laatste contact: {when}.
+ca01ad2a	Biedt acties aan via {host}.
+d34ead21	Start een programma op deze computer:
+14416cba	Voeg {name} toe?
+13b8daf1	Deze plugin start een programma op deze computer. Het wordt van het internet geladen en kan alles doen wat u kunt doen.
+fc1467ee	Uw plugins
+29ac3006	Plugins geven NEXUS meer acties en commando's. Vraag gewoon wat u nodig heeft: NEXUS kiest het juiste zelf.
+d6d19f40	Nog geen plugins
+0127af9e	Voeg er wat toe uit de lijst hieronder. Elk kan opnieuw worden verwijderd.
+bf9e4949	De lokale modus is ingeschakeld, dus plugins die het internet gebruiken zijn in rust.
+5d2a8a05	Meer toevoegen
+a9dbb3b1	Zoeken in de map
+07479d10	Duizenden plugins die anderen hebben gemaakt voor AI-programma's.
+7589a310	Bestand of adres
+51f754b4	Een pluginbestand, het adres van een server of de instellingen van een ander AI-programma.
+4e2147ee	Maak uw eigen
+a513bfd6	Koppel elke webdienst met een klein formulier.
+335bbe86	Klaar voor gebruik
+cb3f23dc	Zoek een plugin
+3ff50c63	Soort
+126913a7	Alle soorten
+65798ad2	Vereist uw sleutel
+239b6c0c	Geen plugin gevonden. Probeer de map hierboven.
+68935b7c	U heeft ze allemaal toegevoegd.
+3013116a	Website
+9258e3b8	Uw woorden voor deze acties worden naar: {hosts} gestuurd.
+cf53f195	De plugin werkt.
+293cb23b	VAN U
+290bc5a1	TOEGEVOEGD DOOR U
+df1ae590	Heeft nog nodig: {what}
+846ecd26	Actie zonder te vragen
+a128b402	Anders vraagt NEXUS voordat een plugin iets stuurt of wijzigt, en voor elke actie van een plugin die u zelf heeft toegevoegd.
+05dc6981	Opnieuw verbinden
+d788c7ac	Plugin opgeslagen. U kunt het bestand aan anderen geven, uw sleutels zitten er niet in.
+a197a3d8	Minder
+820786aa	Instellingen van {name}
+57734021	Gebruik {name}
+2d66688e	Zijn sleutels en instellingen worden ook verwijderd.
+f7f62b49	Later
+2e6ade76	kan leeg blijven
+89cee5f4	Opgeslagen, eindigend op {k}
+f78d2c87	Sleutels worden alleen in de Windows Credential Manager op deze computer bewaard.
+b428d9b3	{name} is toegevoegd.
+e2e43eb3	Deze plugin start een programma op deze computer. Het kan alles doen wat u kunt doen, dus voeg het alleen toe als u de maker vertrouwt.
+82de6cd1	programma op deze computer
+6f9a1161	NEXUS begrijpt zijn eigen pluginbestanden, MCP-servers en de instellingen van Claude Desktop, VS Code en andere AI-programma's.
+e714d59a	Plak een adres of de tekst van een bestand
+69960bb6	Bekijken
+7ccb86d6	Bestand kiezen
+44fc4b67	De open map van MCP, waar iedereen kan publiceren. NEXUS heeft deze plugins niet gecontroleerd, dus het vraagt altijd voordat het ze gebruikt.
+0bc4ca1e	Bijvoorbeeld agenda, kaarten, database
+3fa341cf	Niets gevonden
+3e4f6780	Probeer één Engels woord.
+adc589d7	Proberen
+ee1cc402	Bijvoorbeeld busritten
+03b5cc4a	Wat doet het, en wanneer moet NEXUS het gebruiken?
+e1031034	Bijvoorbeeld: Volgende bussen op een halte. Gebruik het voor vragen over bussen.
+0bb6d984	Adres van de dienst
+05b27778	Wat is "{name}"?
+f7106c4d	Voorbeeld om te proberen
+2c4dbfa9	Verstuurt of wijzigt iets
+c3eea61f	NEXUS vraagt u dan voor elk gebruik.
+95708061	Wat er verstuurd wordt
+20d85316	Naam van het sleutelveld, indien aanwezig
+cd1ac90c	Sleutel
+b3aa23a3	Vorige pagina
+e83d9196	Pagina
+91f21316	Voer een paginanummer in
+6f88c1e3	Volgende pagina
+84504ede	Vraag alles over dit bestand. Het antwoord verschijnt hier, met markeringen die naar de pagina leiden.
+ff73f6e6	Het deel dat u gemarkeerd heeft
+8c120710	Wat wilt u erover weten?
+62625b69	Vraag over dit bestand…
+c34dc255	Opgeslagen in uw notities.
+fa553fd0	minder dan een minuut
+6635cbeb	ongeveer een minuut
+227cf047	ongeveer {n} minuten
+6ccb18be	Data
+3e8b91ee	Bedragen
+b6686383	Adressen
+9202088e	Links
+37234bd1	Telefoonnummers
+7decab7f	Pagina's
+871f67c3	Inhoudsopgave
+793b5d6d	Voorbeeld van {name}
+a509e61b	{n} pagina's
+856c5927	Zoeken in dit bestand
+cb88a42b	Vorige locatie
+2f356e6b	Volgende locatie
+254b864e	Vorige bestand
+e3a48d8e	Volgend bestand
+0aadc361	Kleinere venster
+d7e1fb19	Vul het venster
+950196fc	Tools
+b4a10f75	Verberg het overzicht
+ad76b35a	Toon het overzicht
+8570fe3a	Inzoomen
+bb2c0f17	Normale grootte
+a3583899	Vergroten
+1f337aa5	Volledige pagina of volledige breedte
+13f2879a	Draaien
+5c43cbaa	Vervolg op pagina {n}.
+97efdde1	Vanaf het begin
+dfe703f9	Vraag naar een deel
+c80d2053	Teken een kader rond een grafiek, formule of iets anders en vraag NEXUS erover.
+61cbd5dd	Begint op de geopende pagina. De gesproken regel wordt gemarkeerd.
+35ba2d88	Alleen tekst
+1f0f9d08	Toont alleen de tekst van het bestand, zoals het AI-model deze leest.
+5d15ddfa	Openen in eigen programma
+22d11cb5	Vraag naar dit bestand
+7cfd61b2	Vragen
+2b760ced	In één oogopslag
+6a494fba	Overzicht
+ee203226	Dia {n}
+e0f82a3c	Niets gevonden.
+419eed08	Typ wat u zoekt.
+3cb5f181	Teken een kader rond waar u meer over wilt weten.
+0274af2a	Tekst
+a7c3f998	Leestijd
+a77b7d32	Er staan geen woorden in dit bestand. U kunt er toch naar vragen wat het toont.
+61c56a94	Het bestand bevindt zich niet meer op de oorspronkelijke locatie. NEXUS toont wat het uit het bestand heeft gelezen.
+094d0c01	Toon waar het staat
+da85fa8c	Vaak genoemd
+4dd870fb	Geselecteerde tekst
+56ae3bfc	Vraag...
+743dd6ef	Naar mijn notities
+de3bfdb0	Deze afbeelding kon niet worden weergegeven.
+1fdaa851	Deze pagina kon niet worden weergegeven.
+f97ba4f6	Pagina {n}
+12172b60	Afbeelding in het document
+0ff01b6a	Notities
+021ceae1	Bladen
+ce11bcc5	De eerste {n} van {m} rijen
+3cba657c	{n} rijen
+3fd8d248	Totaal
+48078dc8	Gemiddelde
+5d7dbfdb	Laagste
+9487b22f	Hoogste
+5a76e068	{n} verschillende waarden
+0806d7b1	Klik op een kolom om deze te sorteren en de som te zien.
+eba70066	De eerste {n} van {m} bestanden. Zoek om meer te zien.
+3677e7d2	{n} bestanden. Kies er één om te bekijken.
+d7b18b4b	Windows speelt dit type alleen in een ander programma. De woorden hieronder zijn daaruit gehaald.
+0a6b8020	Snelheid
+3866cfe2	Ongeveer {m} min over
+f3da949d	{name} is verbonden en heeft geantwoord.
+a6f54640	Er is geen sleutel onder de gekopieerde items. Kopieer deze eerst op de pagina.
+32bbbab4	Gratis, via het internet
+65a22c65	Google Gemini. Duurt ongeveer een minuut.
+fb79614a	De lokale modus is ingeschakeld, dus online modellen worden niet gebruikt.
+018cf2f8	Schakel de lokale modus uit
+770d4f3e	Open de Google-pagina en meld u aan.
+7116ab11	Pagina openen
+4e1ed06a	Druk daar op "API-sleutel maken", kopieer dan de sleutel.
+35bf79f1	Keer terug en druk op Plakken.
+b34a0288	Plakken
+a9af06da	Of typ de sleutel hier
+e9efc6ec	API-sleutel
+db89a899	Verbinden
+0720e154	Sleutels van OpenAI, Claude, Groq, OpenRouter en anderen werken hier ook. Wat u typt wordt naar de dienst gestuurd, en met een gratis sleutel kan Google dit gebruiken om zijn producten te verbeteren.
+ab3de9f4	Privé, op deze computer
+58d30561	Werkt zonder internet. NEXUS installeert alles zelf.
+8a9b2ab6	U kunt NEXUS blijven gebruiken. Als het gesloten is, gaat de download door bij de volgende opstart.
+8285e8fa	Model
+74fda2ac	Aanbevolen
+6f6e8bf2	Deze computer heeft te weinig geheugen of vrije ruimte voor dit model.
+e055844b	Installeer voor mij ({s})
+cf96dbf3	Een gratis model van Alibaba (Apache 2.0 licentie) en de engine llama.cpp, beide geverifieerd met checksum. Niets wat u typt verlaat deze computer.
+ef67bdec	Niet verbonden. Modellen op deze computer werken nog steeds.
+83a3b800	Spraakherkenning
+f1e5ae0f	Geïnstalleerd en klaar.
+2c9fac75	Noodzakelijk om te spreken in plaats van te typen. Een online model brengt het eigen mee.
+013d6ddd	Downloaden ({s})
+c7f41969	Microfoon
+0abaed3f	Gevonden
+c131dc4a	Er is geen microfoon gevonden. Typen werkt ook.
+d75aad01	Vrije ruimte
+e2e5e671	Er zijn alleen {s} vrij op de schijf.
+f8a66fd7	NEXUS is klaar
+bb8c6c4a	{model} antwoorden, {where}.
+e7e63923	via {name}
+fc9fd0f9	Stuur mijn vraag
+6df29b97	Ook gecontroleerd
+9632c2ee	Laten we NEXUS klaarmaken
+0837a3d6	Instellen
+1a1d17e8	Niet weergeven bij opstarten
+0c06d73e	Alle modellen
+ea76624f	NEXUS heeft {m} gevonden en gebruikt het.
+d846cabe	AI-model installeren: {p}
+6a4b49dc	NEXUS kan nog niet antwoorden, omdat het geen AI-model heeft.
+98bfff6f	Voorbereiding
+98ea969b	Integriteit verifiëren
+f8f61215	Een testvraag stellen
+c9b37cc8	Installeren
+dcee83c0	Minimaliseren
+0ff87f71	Herstellen
+74642b7a	Maximaliseren
+6e230e94	Bijwerken
+a7c14202	Vindt gesprekken, taken, notities, gebeurtenissen, documenten en elke opdracht van NEXUS.
+19e3186d	Zoeken...
+2b54531c	Zoek conversaties, taken, notities, activiteiten en commando's
+d84134ed	Meldingen, {n} vereisen aandacht
+381d190f	Meldingen
+6838e4de	Opent de activiteit. Het nummer telt waarschuwingen en fouten die u nog niet heeft gezien.
+4b058728	Instellingen
+b01ecacf	Modellen, stem, uiterlijk, toegankelijkheid, privacy, sneltoetsen en updates.
+d5430519	Profiel: {name}
+cd17328e	Profiel
+e53ee0f4	Uw naam en foto, zoals deze in conversaties worden weergegeven.
+5b0d158c	Alles in één oogopslag. U kiest welke kaarten hier staan.
+413fe054	Uw conversaties met NEXUS, getypt of gesproken.
+b082350f	Hoe deze computer presteert, live en over tijd.
+c68d509e	Alles wat NEXUS heeft gedaan, met tijd en details.
+d08919c3	Navigatie
+f7e7b262	Sleep om de zijbalk te verplaatsen
+51707928	Hoofd
+558413c8	Alle conversaties
+0e48355b	Zoeken, hernoemen, pinnen, sorteren in mappen, exporteren of verwijderen.
+eaa2bc0f	GESPREKKEN
+9b41685b	Naam en instructies voor “{name}”
+2f38cfdb	Wat NEXUS in alle gesprekken in deze map moet weten.
+0ec36021	Nieuw gesprek in “{name}”
+c88fc7cf	Uw gesprekken verschijnen hier.
+3972b995	Over NEXUS
+a1d697ed	Versie, licentie, privacy en updates.
+b3cc430f	Status van het AI-model
+660ec0f4	gereed
+ef402832	Brede zijbalk
+27058882	Smalle zijbalk
+4220c9fe	Verkleint de lijst met schermen en gesprekken aan de linkerkant tot iconen, of opent deze weer.
+49815179	Startend
+a3f8077f	Werkruimte laden
+6ef27cbf	Verbinden met uw AI
+eb9ed0ff	Welkom terug, {name}
+11827bdc	NEXUS start
+cf936b69	Een moment alstublieft…
+468242dd	Denkt
+3c88b4f7	Gesprek
+740baeaf	Noteert wat u zei…
+a8883ef0	Onderbreken
+24c5991f	Nu verzenden
+856a85a2	Ik hoor u. Een korte pauze stuurt het.
+8765c458	Spreek nu. Een korte pauze stuurt het.
+d7611801	Een moment.
+dab7d119	Druk op de cirkel om te onderbreken.
+4a5190f5	Gesprek beëindigen
+72ea4baf	Uw woorden staan in het klembord.
+650e72a3	Dicteren
+cf348563	Tot nu toe geschreven
+9f29d8d6	Spreek. Elke pauze schrijft een zin waar uw cursor staat.
+b85da36b	Schrijft...
+aa5b1da8	Zonder "ehm", met leestekens
+4eafbcaf	De tekst staat in het klembord.
+1f2a18ec	Er is niets geselecteerd. Zeg wat NEXUS moet schrijven, en het verschijnt bij uw cursor.
+e43cd098	Ik werk eraan...
+e4d54f63	Vervangen
+0f317948	Invoegen
+58fb56ef	Nogmaals
+be773fd6	Of zeg wat er gewijzigd moet worden...
+4c9ee9ba	Bijvoorbeeld: een beleefde e-mail om verlof aan te vragen
+c42bdd60	Wat NEXUS moet doen
+41d0c56b	Ga
+8e2f9a9d	Venster tonen
+c8e05453	Sleep het overalheen. Klik om het opnieuw te openen.
+a9e8c7c5	Sleep om te verplaatsen
+50fab492	Schrijfhulp
+4b7aa7f2	Verkleinen tot een knop
+26df2e16	NEXUS blijft op het scherm als een kleine ronde knop en begint te luisteren en spreken.
+5e521e0a	Alle stappen toestaan
+22cc43ca	Druk op de cirkel en spreek, of typ hieronder.
+5858a554	Of typ hier…
+975d46f3	Plaats het terug in de rij
+1dab72ed	Naar links bewegen
+7537c526	Naar rechts bewegen
+924a317a	Vrij plaatsen
+d5aae6cc	Kolom naar de andere kant
+76ba4729	Uitklappen
+85eeaaff	Opvouwen tot de titel
+64cb88d2	Groter
+3dfa3cdb	Kleiner
+7c6c4fef	Dit kaart verbergen
+cfc8f3c3	Kaarten kiezen…
+f9a6312b	Opties voor het kaart "{name}"
+bd5eedc9	"{name}" is verborgen.
+71fd4acf	Ongedaan maken
+c63563cd	Privégesprek. Word verwijderd wanneer NEXUS sluit.
+5ed1ad94	U bent nu in de tak.
+0c5667c2	Gesprek hernoemen
+b0b13f81	Ontpinnen
+d4479a34	Pinnen
+0fd3d5fb	Verplaatsen naar map
+7a8f26cf	Mappennaam (leeg voor geen)
+7f2c2a34	Verplaatsen
+69a45d3e	Exporteren als Markdown
+d333dd9e	Gesprek verwijderen?
+c4b2d066	"{title}" en de {n} berichten zullen permanent worden verwijderd.
+ac259973	Open eerst een gesprek.
+0f379f4a	Er is nog geen antwoord.
+bbbba2e1	Pictogramgrootte
+6e2f0950	Spraadsnelheid
+145497e5	Verwijderd uit uw opgeslagen berichten.
+de060bd8	Opgeslagen. Vind het in de werkruimte onder Opgeslagen.
+a341722a	Het laatste antwoord bevat geen lijst.
+b92313e6	Vat dit samen in een paar zinnen.
+9b56b3c2	Leg dit in eenvoudige woorden uit, met een voorbeeld.
+d8cff534	Vertel me meer over het belangrijkste punt.
+d81fd118	Wat zou u hierna doen?
+0694716a	Antwoorden worden voorgelezen.
+39130352	Antwoorden worden niet meer voorgelezen.
+94364923	De controle is voltooid. Het resultaat staat in de activiteit.
+02637fb2	De assistent en de activiteit hebben een rechterkolom.
+a11fb11c	Live-lezingen van deze computer
+7f97e88c	Taak toevoegen
+f0424499	Notitie opslaan
+0d7ebdd2	Herinner me, bijvoorbeeld 10m Rekken
+42795d36	Een feit bewaren voor latere gesprekken
+a22de0a4	Wat is vandaag belangrijk
+8140bab8	Focussessie starten
+7371ed97	Praat met {name} zonder te typen
+a471add7	Voeg een schermafbeelding toe
+5bac5ef4	Plak de gekopieerde tekst
+b13222ac	Niet-opgeslagen conversatie
+66ea4a42	Alle commando's
+fde2f81f	Er is geen tekst op het klembord.
+1c858754	Leg de code uit
+5549070e	Leg deze code stap voor stap uit.
+ab3be7dd	Kort maken
+a9f3eb02	Omzetten naar taken
+1e33456a	Eenvoudig uitleggen
+94a3b500	Dieper ingaan
+1dcca98d	Wat nu?
+951d0cd3	Voeg {n} taken toe?
+ff763dee	Taken toevoegen
+93ae68c7	Gisteren
+4d56d846	Morgen
+8ef401b7	Alles is weer op zijn plaats.
+acec7179	De grootte is gewijzigd.
+90c84d42	De normale grootte is terug.
+8f62103e	Het model heeft het laatste verzoek beantwoord.
+33558c7e	STAND-BY
+d4ca83ad	Het model start met uw volgende bericht.
+cdda2cd4	GEREED
+f73d8dd4	{name} is ingesteld. Het wordt gecontacteerd met uw volgende bericht.
+06b6a1c0	BEZIG
+e131889d	{name} kon een moment geleden niet antwoorden. Dit is een probleem aan zijn kant en lost zich meestal binnen enkele minuten op. NEXUS controleert opnieuw zelf.
+e0819448	OFFLINE
+0f49d818	Het programma dat het lokale model uitvoert, reageert niet.
+1416f5d5	Er is geen internetverbinding, en dit model wordt via het internet bereikt.
+7e4f83d3	GEBLOKKEERD
+a6f68efb	GEEN MODEL
+2c2801fb	Er is nog geen AI-model gekozen.
+6b9dd82c	{a} kan momenteel niet antwoorden, dus {b} helpt mee. NEXUS keert automatisch terug naar uw keuze.
+bc3b88aa	Online
+c47c37c8	Offline
+ed8f55d4	Geen internetverbinding. Uw lokale model werkt nog steeds.
+705f79e1	Geen internetverbinding. Online modellen kunnen niet antwoorden totdat de verbinding hersteld is.
+fc161038	AI bezig
+758b31c0	AI offline
+f46384d3	De internetverbinding werkt, maar het lokale model reageert niet.
+cfbe93bb	AI geblokkeerd
+d0da6f6d	De internetverbinding werkt. Er is nog geen AI-model geselecteerd.
+f9dfb89d	De internetverbinding werkt en het AI-model is klaar.
+7fadd481	Microfoontoegang is geblokkeerd. Sta deze toe in Windows Instellingen, Privacy en beveiliging, Microfoon.
+7bcd5d33	Er is geen microfoon gevonden.
+8eb7dab4	Spraakherkenning heeft een online provider met een sleutel nodig, of een eenmalige offline download. Open Instellingen, Spraak.
+135e1bcd	Er is niemand gesproken, dus de microfoon is opnieuw gesloten.
+82949488	Code wordt op het scherm weergegeven.
+adca3024	Er is een stem beschikbaar voor {language}. U kunt deze downloaden in Instellingen, Spraak.
+af2686d1	Er kan op dit moment geen online stem bereikt worden. De Windows-stem spreekt totdat er een beschikbaar is.
+72a2347a	De stem van {a} heeft het limiet van uw sleutel voor vandaag bereikt. De stem van {b} spreekt in plaats daarvan.
+aa4654a4	Het audio kon niet worden afgespeeld.
+381f6ed9	Windows heeft geen spraakstem geïnstalleerd.
+b03407a9	Geen stem op deze computer spreekt {language}. Met een internetverbinding leest NEXUS dit voor.
+599b0445	Er is iets misgegaan in de interface
+1a43a2ac	Opnieuw laden
+ca2e3400	Systeemcontrole succesvol voltooid.
+3862087d	Gebeurtenisstroom
+5454ca6a	Geen gebeurtenissen gevonden
+a29bda24	Systeemcontroles, berichten, taken en waarschuwingen verschijnen hier zodra ze plaatsvinden.
+ee76844f	SYSTEEMLOGS
+99244977	Activiteit geëxporteerd.
+2f9f1aec	ACTIVITEIT
+b31b1024	NEXUS OPERATIONELE GEBEURTENSTROOM
+2c8a2b36	Zoeken en filteren
+1ec75bec	Zoek gebeurtenissen op basis van woorden, categorie of datum.
+e86349d3	Exporteren
+ff3c008d	Exporteren als CSV
+17cb7691	Exporteren als JSON
+c788c586	Rechterkolom verbergen
+cd3bcc0d	Rechterkolom tonen
+eb446100	Nieuwe gebeurtenissen verschijnen hier zodra ze plaatsvinden.
+cfa32b9b	Activiteit wissen
+1697861c	Wist de lijst met gebeurtenissen, na uw toestemming. Gesprekken en taken blijven behouden.
+fab7f0f3	Alle activiteit wissen?
+925d1087	Elk geregistreerd gebeurtenis wordt permanent verwijderd. Gesprekken en taken worden hierbij niet beïnvloed.
+ff36a250	Alle categorieën
+24f5d5d0	Datumbereik
+77399ff3	Elke datum
+ba4b8279	7 dagen
+49d99847	Uw sleutel is niet geaccepteerd
+a5d24a33	Uw sleutel heeft geen limiet meer
+e09d3847	Dit wordt niet meer aangeboden
+5ba69a11	Het duurde te lang
+fcde5a01	De limiet van uw sleutel is momenteel bereikt
+4ecd182b	Het is overbelast
+e6b5db93	Het kon niet bereikt worden
+9a5e00f5	Het gesprek is te lang voor het
+66ec757d	Lokale modus is ingeschakeld
+b17cf7d8	Het programma is niet geïnstalleerd
+3c564bba	Het heeft het verzoek niet geaccepteerd
+df54f508	Bezig
+539ee895	Wacht op uw goedkeuring
+56d6cf67	Afgewezen
+72101bbb	{a} heeft niet geantwoord: {why}. U kunt dit uitschakelen in Instellingen, AI-providers.
+bc142250	{b} antwoordt voor {a}
+fea49af5	Stoppen met lezen
+ba7aee6f	Bericht opslaan
+d5d8a4cf	Opnieuw genereren
+066ab176	Dit antwoord opnieuw genereren?
+be2f7302	Dit antwoord en alle latere berichten worden vervangen. Gebruik een tak om ze te bewaren.
+869d262f	Vanaf hier afsplitsen
+af92a0a4	Opslaan als notitie
+e0ac523c	{name} om {time}
+b1f9eff7	Berichtacties
+1795b591	Denkt...
+8e2e13e7	Redenering
+3ad2e540	NEXUS denkt na
+75405be0	Voorbereiding stem...
+ac39ad97	GESPREK VOERT
+0d34ae95	GENEREERT
+76984918	GEEN ANTWOORD
+d7e8fab4	MISLUKT
+fa51f92e	GESTOPT
+3306b1a2	GECREËERD
+04c83daf	Alles tonen
+d7dd5338	Stopt de stem en toont het hele antwoord in één keer.
+6452aebd	Meer tonen
+d6e9bfad	Minder tonen
+276ba7f7	Manieren om door te gaan
+e13c8d17	Bewerken en opnieuw verzenden
+bfeb2eea	Bericht bewerken
+1cdfe80c	Latere berichten worden vervangen.
+121c8c1e	Opnieuw verzenden
+e9a3961a	Hallo {name}! Ik ben {bot}, uw AI-assistent. Ik ben hier om u te helpen met vragen, analyse, planning, coderen en meer.
+c3472c71	Hallo! Ik ben {bot}, uw AI-assistent. Ik ben hier om u te helpen met vragen, analyse, planning, coderen en meer.
+45cb6570	Dit gesprek begint in de map “{name}”.
+cd22d4fc	Stel een AI-model in om te beginnen. Commando's zoals /help werken al.
+81b4a712	Model instellen
+df23dd6f	Waar wilt u vandaag mee bezig zijn?
+cbe7b7ea	Zoeken in dit gesprek
+ed054c87	Geen overeenkomst
+ca660309	Vorige overeenkomst
+2e113a49	Volgende overeenkomst
+1d3e3ff7	Eerdere berichten laden
+fdbcfc86	Naar het laatste bericht scrollen
+f2394270	GEEN MODEL GESELECTEERD
+3922c5c0	LOKALE INTELLIGENTIE-INTERFACE
+79c6bf2a	CLOUD INTELLIGENTIE-INTERFACE
+edd1876c	STATUS AI-KERN
+48bea6ce	NIET GECONFIGUREERD
+53a49a10	LOKALE LLM-INTERFACE
+80771cfa	MODEL
+439d86d4	Het model dat uw berichten beantwoordt. Wijzig dit met de knop naast de status.
+43c06abc	Instellen
+90bd9f58	CONTEXTLENGTE
+d6c4ad71	Hoeveel tekst het model tegelijk kan vasthouden. Een token is ongeveer driekwart een woord. Oudere berichten worden weggelaten als een gesprek dit overschrijdt.
+d945d814	Niet gepubliceerd
+fb4932f7	ANTWOORDEN
+8f79e623	De antwoorden die u in alle gesprekken heeft ontvangen.
+9f2cd159	BESCHIKBAARHEID
+d23e5a32	Hoe vaak deze provider in de afgelopen zeven dagen heeft geantwoord. Uw eigen internetproblemen tellen ook mee.
+d810d104	Nog niet gemeten
+bd304b41	CONVERSATIESTATISTIEKEN
+c7555221	Totaal aantal gesprekken
+ef6d2a10	Gesprekken opgeslagen op deze computer.
+c69dc346	Uitgewisselde berichten
+9cb953d0	Uw berichten en de antwoorden samen.
+429eaf67	Gemiddelde responstijd
+1cf2e12e	Tijd van verzenden tot het volledige antwoord. Lokale modellen op een langzame computer verhogen dit. Wachten op uw toestemming wordt niet meegeteld.
+e89ce9d2	Succespercentage
+91462981	Aandeel van verzoeken dat met een antwoord eindigde.
+5848d53a	{name} AI ASSISTANT
+6b18eb55	PRIVÉ, WORDT VERWIJDERD BIJ SLUITEN
+9aff19c9	Nieuw privégesprek
+cca14405	Een gesprek dat niet wordt bewaard. Het wordt verwijderd wanneer NEXUS sluit.
+76ec545e	Smalle of brede zijbalk
+e686d5b2	NEXUS is offline en monitort uw systeem. Lokale modellen werken nog steeds.
+7295751c	NEXUS monitort uw systeem. Stel een AI-model in om te beginnen met praten.
+fc7c69ca	NEXUS monitort uw systeem. De AI-provider is even overbelast en wordt automatisch opnieuw gecontroleerd.
+13c9974f	NEXUS is online en monitort uw systeem. Klaar om te helpen, antwoorden te geven en dingen te regelen.
+8ea4428e	NEXUS monitort uw systeem. Het AI-model start wanneer u iets vraagt.
+3e53ba9a	UW AI-COMMANDOCENTRUM
+b8b71563	SYSTEEM OFFLINE
+843884ef	SYSTEEM ONLINE
+22cf4ca0	TIJDLIJN
+bb627aef	Tijdsbestek
+ed653c72	Niets gepland.
+dc102cf9	Taak starten
+496159f1	Schijfactiviteit
+813ebaea	SYSTEEMMONITOR
+924010f2	Systeem openen
+0431087a	Resourcegeschiedenis. CPU nu {cpu}, geheugen {mem}, schijf {disk}, netwerk {net}.
+9b6c02ea	SNELLE OPDRACHTEN
+02a0823e	RECENTE GESPREKKEN
+fc94ca24	Nog geen gesprekken
+cb8a64fd	Stel hier een vraag aan NEXUS om te beginnen.
+740f2048	Gebruik
+c33e4eae	GEHEUGEN
+cf150a46	OPSLAG
+eef6e76e	BATTERIJ
+54ddeb72	Aangesloten
+dd1d5397	Geen batterij
+292f32e3	Alle kaarten zijn verborgen
+b6f603d9	Stad voor het weer
+7eef5196	Voor het dagelijkse overzicht. De naam wordt naar Open-Meteo gestuurd wanneer het weer wordt getoond.
+2e4705a5	Bijvoorbeeld Lissabon
+508a5841	Taal en plaats
+00c560ff	Meer dan 200 talen, van Afar tot Zulu.
+bb8d1b9f	Tijdformaat
+a9cbac3a	Uw assistent
+2db11ae8	Naam van de assistent
+6277ad5a	Wordt weergegeven in gesprekken. Het gesproken ontwakingswoord blijft “Nexus”.
+7fc37623	Stijl van de antwoorden
+c0cc603d	Gebalanceerd
+63dd1ab9	Kort en bondig
+1d9e429e	Vriendelijk
+f838ade2	Professioneel
+931c451c	Geduldig leraar
+a9952b88	Creatief
+0a8987c5	Stel manieren voor om door te gaan
+2b11376b	Kleine knoppen onder het laatste antwoord.
+ab8e924a	Opstarten
+bd01d08f	Eerste scherm
+11f6d87b	Dashboard
+da502cc7	Assistent
+8f3184bc	Systeem
+4f5b380d	Openingsanimatie
+bf2098b8	Starten met Windows
+42ab5b28	Starten verborgen in de systeembak
+edc84236	Wordt toegepast wanneer NEXUS opstart met Windows.
+031cea9e	Blijf draaien wanneer het venster wordt gesloten
+6638e314	NEXUS blijft in de systeembak, zodat herinneringen blijven werken.
+f6d019f2	Windows-meldingen
+ada3127a	Laat me weten wanneer een antwoord in de achtergrond klaar is
+4ef0ddc5	Geluiden
+07ca54f5	Stille tonen voor berichten, luisteren en timers.
+478503eb	Gids
+e330a337	Verbonden. {n} modellen beschikbaar.
+7d1bdd28	LOKAAL
+7ce203fe	STANDAARD
+99de775b	De verbindingsinstellingen en de opgeslagen API-sleutel worden verwijderd. Gesprekken blijven behouden.
+6c7ad6ab	Geblokkeerd door lokaal-alleen modus.
+27e7d69c	Eindpunt
+17e29b94	opgeslagen in Windows Credential Manager, eindigend op {k}
+967a8349	Voer een nieuwe sleutel in om deze te vervangen
+9dfa5840	Plak uw sleutel
+e0f3b6b7	Verbinding testen
+8be4effe	Sleutel verwijderen
+0f070a17	Standaardmodel
+a37c3866	Kies...
+76898de6	Deze aanbieder publiceert geen mogelijkheden. Deze worden geschat op basis van de modelnaam.
+274f2b7d	Aanbieders
+c599a550	Online aanbieders ontvangen de berichten, bestanden en toolresultaten van gesprekken die ze gebruiken. Lokale aanbieders bewaren alles op deze computer.
+dff28088	Wanneer een model niet kan antwoorden
+34115895	Automatisch overschakelen naar een ander model
+69218e59	Een online model wordt gevolgd door maximaal vijf andere online modellen van uw aanbieders, geen van hen duurder, en dan door de modellen op deze computer. Een lokaal model wordt alleen gevolgd door andere lokale modellen, zodat een privégesprek nooit online gaat. Elk antwoord vermeldt welk model het heeft geschreven.
+5afedad7	Generatie
+46808f2f	Redeneerinspanning
+75fba398	Voor modellen die redeneren. Hoger is langzamer en grondiger.
+eca203d3	Modelstandaard
+b1dd9521	Laag
+09be5f96	Gemiddeld
+be0a061d	Hoog
+47e978a9	Lager is voorspelbaarder. Wordt genegeerd door modellen die het niet accepteren, waaronder de huidige Claude-modellen.
+68afc509	Langste antwoord
+8b88de0b	Persoonlijkheid en instructies
+95a14352	Wordt toegevoegd aan elk gesprek.
+b2f589a8	Bijvoorbeeld: Antwoord kort. Leg code stap voor stap uit.
+b6e0937b	Lichte engine van NEXUS
+de4b2e45	Eén druk installeert alles wat een privémodel nodig heeft. Het is veel kleiner dan andere programma's voor lokale AI.
+543a0e8c	AANBEVOLEN
+315033ef	ACTIEF
+1caf5a04	U kunt het op elk moment opnieuw installeren.
+6b93c9d0	Installeren ({s})
+b3041acc	Installeren {m}?
+0d692689	Dit downloadt ongeveer {s} uit de officiële Ollama-bibliotheek.
+37d5b10f	Dit downloadt het model uit de officiële Ollama-bibliotheek.
+9b2951ac	NEXUS test het vervolgens met een vraag en maakt het uw actieve model. Door het te installeren accepteert u de licentie.
+81789fcb	Ollama, het programma dat het uitvoert, is nog niet aanwezig. NEXUS installeert dit eerst (ongeveer 2 GB meer).
+b50cbd40	Installeren
+d300f7e8	{m} is nu het actieve model.
+ff796ccb	LICHTGEWICHT
+469a199d	GEBALANCEERD
+ca33a2ac	HOGE KWALITEIT
+10605a1a	Uitstekende pasvorm
+31953d77	Goede pasvorm
+72b219ab	Wordt traag zijn
+4e6387ed	Niet genoeg geheugen
+fa0d176a	Deze computer
+84e9f1ae	geheugen
+8b702f7d	{n} vrij op schijf
+ab211074	Andere programma's voor lokale AI
+0ca9419a	Aan het draaien, {n} modellen
+8102634d	Geïnstalleerd, niet actief
+538c8aac	Niet geïnstalleerd
+ee3fbfc3	Ollama installeren?
+18e5cb12	NEXUS downloadt de officiële installatie van Ollama's GitHub releases (ongeveer 2 GB), controleert de gepubliceerde checksum en handtekening, en installeert deze voor uw gebruikersaccount.
+8cbb7b03	Start de lokale server in LM Studio.
+1f01df71	Opnieuw zoeken
+a42aa979	Geïnstalleerde modellen
+53cda880	GELADEN
+3039287f	Update {m}
+e4b332b9	Dit maakt {s} vrij. Andere applicaties die Ollama gebruiken, verliezen het model ook.
+2c21b76b	Nog geen lokale modellen
+51e79839	Kies er een hieronder. Het blijft werken zonder internetverbinding.
+d63d793b	Modellen gebruiken {s} op schijf.
+3cd449ee	Aanbevolen voor deze computer
+6964bb19	Downloaden
+1206391b	Benodigd geheugen
+5e828386	Verwachte snelheid
+5aea8c26	ongeveer {n} tokens/s
+540c172d	Gegevens
+bde64e3e	Tekst
+58c031d4	Licentie
+68a76241	Geïnstalleerd
+7f26d281	Snelheid is een schatting op basis van typische geheugenbandbreedte, geen meting.
+8bdedc96	Alleen aanbevelingen tonen
+8e4ffdf2	Alle suggesties tonen
+5e5fd281	Andere model, bijvoorbeeld qwen3.5:9b
+e7f0c23f	Naam van ander model
+8ad6f041	Modelbestanden
+a4868d0a	GGUF-bestanden in deze mappen kunnen aan Ollama worden toegevoegd. De map van LM Studio wordt automatisch meegenomen.
+25cbc9cf	{m} is toegevoegd.
+de73bb88	Map toevoegen
+756aa7cb	Runtime
+b4b0971e	Ollama automatisch starten
+9e9a559e	Alleen wanneer een lokaal model actief is. NEXUS stopt het opnieuw wanneer het sluit, tenzij het al draaide.
+3baff198	Contextlengte
+34fd903d	Hoeveel van een gesprek een lokaal model kan zien. Meer vereist meer geheugen.
+efbf31af	Model in het geheugen houden
+af943fd0	Direct ontladen
+acec3801	5 minuten
+80e4b47f	30 minuten
+dbed26fe	2 uur
+c303739d	Tot sluiten
+6a49a9ec	Grafische versnelling
+dd3fdb18	Automatisch is geschikt voor de meeste computers.
+616a6784	Automatisch
+0dfb88f7	Alleen processor
+0fde0947	Alles op de grafische kaart
+1a29ff2a	Kleuren
+a6478e7c	Grootte
+6be1467a	Ook met Ctrl en de muiswiel, Ctrl+Plus en Ctrl+Minus. Ctrl+0 keert terug naar 100%.
+5a602a59	Alleen de letters. De lay-out maakt ruimte voor ze.
+8f067d51	Alleen de symbolen, overal in NEXUS.
+cb2d14ec	Breedte van berichten
+b89ead86	Compact
+77501a0a	Breed
+f0582e90	Volle breedte
+e3b6de70	Licht en beweging
+fd560de5	Glow-intensiteit
+47318a8a	Animaties
+a8f2bb22	Wereldbol
+45622416	Een stilstaande wereldbol verbruikt bijna geen energie.
+361987ac	Hoge kwaliteit
+6dbf9171	Stil
+0dc6b4aa	Uitgeschakeld
+d612af87	Gebruik de grafische kaart voor tekenen
+f628ca7b	Treedt in werking na een herstart. Zet alleen uit als u displayfouten ziet.
+4bdd75bd	Open de smalle zijbalk wanneer u erop wijst
+100f224d	Het ligt over de pagina terwijl de cursor erop staat. De pijl aan het onderste uiteinde maakt het altijd smal of breed.
+a7193e70	Uitleg bij de cursor
+ac082215	Wat een knop of kaart doet, wordt na een moment getoond.
+e47e61ec	Naam en uitleg
+25feaf9f	Alleen de naam
+7ea7cae3	Verberg wat u niet nodig heeft. De andere kaarten nemen de ruimte in. U kunt ook de drie stippen in de hoek van een kaart gebruiken.
+5fc82bb3	Toon alle kaarten zoals ontworpen
+5ee7339b	Leesinstellingen
+31025b84	Lettertype
+91e722fb	Atkinson Hyperlegible en OpenDyslexic zijn ontworpen om makkelijker te lezen te zijn.
+18785ad8	De snelle bruine vos springt over de luie hond. 0123456789 Il1 O0
+8ce30f97	Regelafstand in berichten
+a0514ee8	Zichtinstellingen
+dc2a9fd1	Hoog contrast
+d08884fc	Sterkere tekst en randen.
+8ad9dc33	Kleurzicht
+276dc1a9	Wijzelt de kleuren die een betekenis hebben, zoals fijn, waarschuwing en fout. Een icoon of woord zegt altijd hetzelfde.
+0016ab68	Standaard
+7dc4c36b	Rood en groen zijn moeilijk te onderscheiden
+49708981	Blauw en geel zijn moeilijk te onderscheiden
+5d8bc8e3	Geen kleuren
+54dd77bd	Eenvoudige oppervlakken
+3ccbf5b1	Zonder gradiënten, patronen en gloed.
+a2f54b86	Onderstreep links
+5bc7ddc7	Sterk focuskader
+cf069942	Een dikke rand rond het bedieningselement waarop het toetsenbord staat.
+fea805ef	Bewegen en drukken
+aed7ecc7	Beweging verminderen
+e040873f	Grotere knoppen
+d5e1f3fd	Makkelijker te raken met een trillende hand of vinger.
+3a94a993	Microfoontje
+9fb4a441	Eén keer drukken, stopt na een pauze
+e2057a1e	Hoor- en schermlezers
+58e14769	Antwoord aankondigen voor schermlezers
+8785ccf3	Venster flitsen voor antwoorden en herinneringen
+2912451c	Eén zachte flits in plaats van een geluid.
+2f317917	Deze pagina resetten
+25d74f47	Windows toegankelijkheidsinstellingen
+8811c2c5	De natuurlijke online stemmen vereisen Microsoft Edge en een internetverbinding.
+1bb24262	Natuurlijke stemmen laden…
+71f00434	Natuurlijke stem
+8f034ebf	Elke taal heeft zijn eigen stem, en NEXUS verandert vanzelf. "Meertalige" stemmen spreken veel talen met één geluid.
+6803cec6	Luisteren
+a9e29342	Er werd geen stem gehoord. Controleer of dit de juiste microfoon is en of deze niet is gemuteerd.
+4d35eae3	Microfoon proberen
+6dc366e1	Zeg iets. Alleen een stem telt, ruis niet.
+f3439f53	Toont wat NEXUS hoort en welke woorden het begrijpt. Er wordt niets geschreven of verzonden.
+1c03065f	Natuurlijke stemmen op deze computer
+089a1e9d	Ze spreken zonder internet, en de tekst blijft hier.
+a7a0c357	Er is geen online stem die deze taal spreekt, dus deze wordt gebruikt. Het licentie toestaat privégebruik, niet commercieel gebruik.
+3da845b1	Wordt gebruikt wanneer geen online stem bereikbaar is.
+eff6082b	Eenmalige download van {s}, geverifieerd met checksum.
+c7d4240e	U kunt deze stem op elk moment opnieuw downloaden.
+3f50f8aa	{name} (online)
+92b8d84e	{name}, niet verbonden
+2ec7f940	Met een gratis Gemini-sleutel mag Google de opnames en teksten gebruiken om zijn producten te verbeteren.
+9c17ca94	Koppel Gemini, OpenAI of een compatibele dienst om online stemmen in veel talen te gebruiken. Gemini heeft een gratis niveau.
+d66582c3	Claude heeft geen dienst voor luisteren of spreken. Het kan nog steeds antwoorden: een andere provider of deze computer doet het luisteren en lezen.
+db61155b	Engine
+39e9b73e	Nu: {name}.
+7d16e2ca	deze computer
+7f5bc43b	Gebruikt automatisch uw online provider wanneer uw model online is, en deze computer wanneer uw model lokaal is.
+f3863567	Uw stem wordt op deze computer herkend en de opname wordt onmiddellijk verwijderd.
+9ca2ef35	Opnames worden naar {name} gestuurd met uw API-sleutel.
+1d1df8ac	Op deze computer (Whisper)
+93cb943f	Gesproken taal
+c6b73371	De offline engine kent deze taal niet. Kies een online engine hiervoor.
+5c6bf62e	Een hint voor moeilijke opnames. Automatisch is meestal juist.
+c1ba092b	Automatisch detecteren
+c965fc46	Namen en woorden die NEXUS moet kennen
+8ce5b5a4	Namen van personen, plaatsen en bedrijven, of speciale termen. Spraakherkenning schrijft deze dan correct. Scheid ze met komma's.
+ea63bb18	Bijvoorbeeld: Uwimana, Nyabihu, Irembo
+33770061	Herkenningskwaliteit
+1609ab70	Snel (32 MB)
+41159b19	Gebalanceerd (60 MB)
+aec54bc1	Accuraat (190 MB)
+62b3b770	Offline spraakmotor
+b73b1bf0	Eenmalige download van {s} uit het whisper.cpp project, geverifieerd met checksum.
+380be901	Toestaan eenmalige toegang om apparaatnamen te zien.
+70dc49e3	Windows standaard
+7551c8f2	Microfoon toestaan
+9eba82c1	Verzenden zodra ik stop met spreken
+fc38d3b2	Anders wacht de tekst in het berichtveld, zodat u deze kunt corrigeren.
+e19ef2bb	Luisteren zodra het praatvenster opent
+a43a5a9e	Anders opent het venster stil, en de ronde knop opent de microfoon.
+33fbe1c9	Opgetikte tekst opruimen
+2d6908d9	Dicteren in andere programma's: klinkerwoorden en fouten worden weggelaten, leestekens worden toegevoegd. De woorden gaan naar uw AI-model hiervoor.
+a03834a7	Luisteren naar "Nexus"
+ab9a485b	Standaard uitgeschakeld. Vereist de motor op deze computer. Als deze aan staat, blijft de microfoon open wanneer het venster zichtbaar is, er verschijnt een banner, en spraak wordt alleen op deze computer herkend.
+8e562ff4	Microfoon open laten?
+bf38824d	NEXUS luistert continu zolang het venster zichtbaar is en reageert op zinnen die beginnen met "Nexus". Audio verlaat deze computer nooit.
+65a0c5a7	Aanzetten
+ed85a7d4	Spraakuitvoer
+42ff2852	Schrijven terwijl je spreekt
+bfe248dd	De stem begint eerst en de tekst verschijnt terwijl deze wordt gesproken. Als deze uit staat, verschijnt de tekst in één keer en volgt de stem.
+37d2bc37	Stem van
+265ef45c	Natuurlijke online stemmen
+609adfd1	Meer dan 300 stemmen in meer dan 70 talen, gratis en zonder limiet. De gelezen tekst gaat naar Microsoft.
+1b328b49	Antwoorden worden naar {name} gestuurd om voorgelezen te worden.
+6a929997	De gedownloade stemmen spreken. Voor andere talen wordt een Windows-stem gebruikt.
+c5fdb6a6	Stemmen geïnstalleerd in Windows. Ze werken offline.
+ab7fe202	Gratis sleutels staan ongeveer 10 gesproken teksten per dag per model toe. Daarna spreken de natuurlijke online stemmen.
+4b1642fc	Windows (offline)
+6dbdf7cf	Het spreekt automatisch de taal van de tekst.
+fd7754d7	Back-up stem van Windows
+df9f34c2	Automatisch volgt de taal van de tekst.
+0923f971	Spreekt alleen zonder internet, en alleen teksten in zijn eigen taal.
+7c24525d	Hallo, ik ben NEXUS. Zo klink ik.
+60b853ce	Luister naar een voorbeeld
+4ca14ea5	Altijd vragen
+546d19d2	Toestaan
+ae175fb4	Eerst vragen
+24248a89	Actie vinden
+563782a8	{n} acties
+2ed1652c	De hele groep
+b9a8ef98	Gemengd
+11d739d5	Geen actie gevonden.
+872614fd	Waar uw gegevens naartoe gaan
+045c0837	Gesprekken, taken, notities en geschiedenis blijven opgeslagen in een database op deze computer. NEXUS heeft geen telemetrie en geen account. Het verbindt zich alleen met het internet voor updates van GitHub, downloads die u aanvraagt, het weer als u een stad noemt, webpagina's die u goedkeurt en online AI-providers die u toevoegt.
+fd36c85c	Alleen lokaal modus
+20a4ae31	Blokkeert elke online AI-provider, online spraak, het weer en het lezen van webpagina's.
+b075ef94	Gesprekken opslaan
+d0fa1eb4	Als deze uit staat, worden nieuwe gesprekken verwijderd zodra NEXUS sluit.
+25267743	Oude gesprekken en activiteit verwijderen
+badf87cb	Gepinde gesprekken worden bewaard.
+e2a215ff	Na 7 dagen
+1576b3e3	Na 30 dagen
+4360f3d5	Na 90 dagen
+604b3367	Na een jaar
+5d91b930	Gedetailleerd lokaal logboek
+17d44ecc	Voegt technische gebeurtenissen toe aan een logbestand op deze computer na een herstart. Bevat nooit berichten of sleutels en wordt nooit verzonden.
+f999f591	Acties die de assistent kan uitvoeren
+1f3fd471	Desktopacties toestaan
+d88a19dd	Modellen kunnen alleen de hier vermelde acties aanvragen. Ze kunnen geen commando's uitvoeren.
+2f3e9195	Acties die uw bestanden lezen, vragen ook eerst wanneer het actieve model online is, tenzij u Toestaan kiest.
+f276bc66	Geautoriseerde mappen
+d5af2699	De assistent kan documenten alleen in deze mappen vinden en lezen.
+3a50d3b8	Index bijwerken
+a963c300	Gebruik mijn documenten in antwoorden
+668a7527	Voegt overeenkomstige fragmenten toe aan vragen voor lokale modellen. Online modellen moeten via de zoekactie vragen.
+f21f8605	Gebruikte opgeslagen feiten
+4f8bf5e2	Inbegrepen in elk gesprek, ook met online modellen.
+3be22f29	Vergeet {name}
+e7143122	Iets wat NEXUS moet onthouden
+d5fd049c	Nieuw geheugen
+0819f3fe	Uw gegevens
+6f95eb47	Back-up gemaakt.
+6ca9123b	Back-up
+35d26c51	Back-up herstellen?
+ce8ea291	De huidige gegevens worden vervangen door de back-up. Een kopie van de huidige gegevens wordt naast de database bewaard.
+6862b8cb	Back-up hersteld.
+f04bbb8e	Gegevens geëxporteerd.
+404fa8ca	API-sleutels maken nooit deel uit van een back-up of een export.
+40e02810	Metingen
+db4a474f	Vernieuwen elke
+57f57877	Langzamer als het venster verborgen is.
+f386ffc0	1 seconde
+2f1f87cc	2 seconden
+1c820e4d	5 seconden
+a339de11	10 seconden
+41d7390f	Geschiedenis bewaren voor
+7a572af9	30 dagen
+2d8a9817	90 dagen
+4d0a98a5	1 jaar
+32a7a3ed	Temperatuureenheid
+18996e5e	Meldingen
+0f921e77	Waarschuw mij bij hoog gebruik
+3250426a	Na het overschrijden van een limiet voor meerdere metingen, maximaal elke 15 minuten.
+dd19dd97	Batterij onder
+69df60e9	{keys} wordt al gebruikt voor “{name}”.
+8d1cd927	Overal in Windows
+8162fd5b	Een klein hulpmiddel zonder venster start met Windows en wacht op de sneltoetsen van de eerste groep. Het gebruikt enkele megabytes en gaat nooit online.
+31eaddb7	Sneltoetsen
+4df217bf	Selecteer een sneltoets, druk dan op de nieuwe toetsen. Escape annuleert en Backspace verwijdert deze.
+a654c070	{name}: {keys}. Wijzigen
+ada7afdb	Geen sleutel geselecteerd
+43b9018e	Druk op toetsen...
+5773f7ab	Versie {v}
+63be0742	Gratis software onder de MIT-licentie.
+c1d51dea	Gebouwd met Tauri, Rust, React en SQLite. Lettertypen: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible en OpenDyslexic (SIL Open Font License). Landgegevens: Natural Earth. Weer: Open-Meteo. Wisselkoersen: Exchange Rate API.
+611eac08	INSTELLINGEN
+307810fe	SYSTEEMCONFIGURATIE
+1f55080b	Processor- en geheugengebruik van de laatste minuten
+c5e5225a	Geschiedenisbereik
+af91da8c	5 min
+0c43fb4a	1 uur
+27b1b222	6 uur
+42929680	24 uur
+ab3b31c9	SYSTEEMACTIVITEIT
+5d18728d	Systeemactiviteit. CPU {cpu}, geheugen {mem}.
+dcf35875	Niet beschikbaar
+77562bd0	REAL-TIME HARDWARE- EN SYSTEEMTELEMETRIE
+25d5553a	CPU-GEBRUIK
+671654ae	Hoe druk de processor is, zijn huidige snelheid en het aantal kernen.
+3a66edf3	{n} Kernen
+3dbd7fb5	GEHEUGENVERBRUIK
+775a137e	Werkgeheugen in gebruik. Programma's of browserbladen sluiten maakt dit vrij.
+f7e18aed	OPSLAGGEBRUIK
+02ae0501	Gebruikte ruimte van alle ingebouwde schijven samen.
+dc1bf35c	Batterijstatus. De resterende tijd is een schatting van Windows.
+06bf3609	{t} over
+924fa7cf	LIVE SYSTEEMSTATISTIEKEN
+0f3f0437	CPU-temperatuur
+308481eb	Veel computers geven applicaties hun temperatuur niet door. Dan staat er "Niet beschikbaar".
+cecfab27	GPU-belasting
+64d891ac	Hoe druk de grafische processor is.
+888978d3	Gegevens die deze computer per seconde ontvangt.
+bdbd2202	Gegevens die deze computer per seconde verstuurt.
+2cf11bb1	Tijd sinds Windows is gestart. Met snelle opstart wordt dit niet gereset bij het afsluiten, alleen bij een opnieuw opstarten.
+aeba40c4	Schijf
+b6bcc402	SYSTEEMINFORMATIE
+8d7865d4	HARDWAREOVERZICHT
+c920690f	Gezondheidscheck
+1f67270d	Laadstatus, staat en resterende tijd.
+04479d2d	Adres, snelheid en verbinding.
+98726176	Alle draaiende programma's met hun gebruik van processor en geheugen.
+62318bc5	Elke schijf met de gebruikte ruimte.
+0226e9e2	Temperaturen die deze computer rapporteert.
+956decfc	U
+fcaf67ee	Een bericht kan 10 bestanden bevatten. {n} zijn weggelaten.
+399e986d	Taken
+e23d5661	Werkstromen
+a1ce26bb	Alle gesprekken en berichten
+81739389	De gebeurtenisstroom en systeemlogs
+5d57dc6c	Inclusief voltooide taken
+61638f38	Notities en prompts
+ad99ce8c	Alles opgeslagen in de werkruimte
+16819a90	Alle agenda's en evenementen in NEXUS. Originele gegevens blijven elders staan.
+810db216	Herinneringen
+e566cca0	Feiten die u NEXUS liet onthouden
+2c1c9b21	Prestatiegeschiedenis
+945327be	Grafieken en beschikbaarheidsgegevens
+c3fb3b97	Uw opgeslagen workflows
+872b8c91	Mappenrechten
+32c1fbf8	Geautoriseerde mappen en hun index. Uw bestanden blijven.
+e375ac4d	API-sleutels
+fe543d1f	Sleutels van AI-providers en plugins in Credential Manager van Windows
+29c4a44b	Opgeslagen prompts
+5a036285	Documenten
+57c563e8	Opgeslagen berichten
+84e32d8d	Controleer het systeem
+84fa379e	Open een applicatie
+b46d8d1c	Naam van de applicatie
+fd63ae2f	Open een webpagina
+afeeaa0e	Toon een melding
+ae0ed984	Bericht
+c1dc4680	Notietekst
+0bd501c0	Wachten
+4a58cb50	Vraag het AI-model
+0f66d0bc	Algemene instellingen
+847d7bcb	Plug-ins
+97f872ff	AI instellen
+5561fd0b	Algemeen
+cf366415	AI-aanbieders
+efcebd62	Lokale modellen
+31018b9f	Weergave
+2a273ae4	Kaarten
+84b3d09f	Toegankelijkheid
+bfb3269c	Privacy en beveiliging
+f0f9fcca	Systeemmonitor
+ba51bd57	Sneltoetsen
+58e096de	Over
+56fc6dd7	Open NEXUS en praat
+c26025c3	Vraag naar wat er op het scherm staat
+b5b7e33f	Vraag naar de gekopieerde tekst
+f6f67a95	Maak een notitie
+6b49912e	Toon het dagelijkse overzicht
+1656a1fd	Begin met focussen
+b3bce04a	Toon de systeemmonitor
+4f4db3c5	Sla een schermafbeelding op
+3c50939b	Dempen of ondempen van de computer
+65a889dd	Afspelen of pauzeren van muziek
+e76273f8	Houd het huidige venster bovenaan
+5465ae9b	NEXUS stilzetten
+33c82551	Dicteren in elk programma
+c8419135	Verbeteren of vertalen van geselecteerde tekst
+3e566b14	Ga naar het berichtveld
+43caddd2	Antwoord stoppen
+49da178f	Volgende gesprek
+7b9fb24f	Vorige gesprek
+25e35b4a	Begin van het gesprek
+47217d0b	Einde van het gesprek
+cd8d7208	Deze conversatie hernoemen
+139aca38	Deze conversatie vastzetten of ontvastzetten
+33489075	Deze conversatie naar een map verplaatsen
+e642f6e8	Deze conversatie exporteren
+14245dc1	Deze conversatie verwijderen
+fb27c31e	Kies een model
+417855e4	Vergelijk twee modellen
+bfc5594d	Laatste antwoord
+19c5ce65	Laatste antwoord kopiëren
+c5bc5f87	Opnieuw antwoorden
+624fea78	Laatste bericht bewerken
+e4d4aba1	Laatste antwoord opslaan
+c25cf78c	Laatste antwoord omzetten naar notitie
+db4a7269	Laatste antwoord omzetten naar taken
+7974ac7c	Afsplitsen van het laatste antwoord
+24a77d97	Vraag om een kortere versie
+5a3b6e42	Vraag om een eenvoudigere versie
+87be5867	Vraag om meer details
+abf7bb7b	Vraag wat er vervolgens moet gebeuren
+f54ca7ea	Laatste antwoord vertalen
+897a42e1	Laatste antwoord lezen, of stoppen
+3447d386	Sneller spreken
+fcdf16f4	Langzamer spreken
+3130164c	Volgende scherm
+4b3d5e0c	Vorige scherm
+790a7b52	Instellingen van de AI-providers
+ac9fc4d9	Instellingen van de lokale modellen
+d448074c	Instellingen van de spraak
+449d1f50	Instellingen van het uiterlijk
+ae9f643f	Instellingen voor toegankelijkheid
+30397bc4	Instellingen voor privacy en toestemmingen
+66484de5	Instellingen van de sneltoetsen
+57e2ad87	Documenten zoeken
+f5424f0e	Dagelijkse samenvatting
+f4667182	Systeemcontrole uitvoeren
+c1fd9977	Activiteit zoeken
+0acf4d25	Grotere tekst
+3c9ae792	Kleinere tekst
+58e87445	Normale tekst
+eac83670	Grotere iconen
+661db54d	Kleinere iconen
+a2fb147c	Rechterkolom tonen of verbergen
+8c1263ec	Zijbalk naar de andere kant
+040f5d20	Laat de zijbalk vrij staan
+7a636063	Plaats alle kaarten terug
+4edbbee0	Volledig scherm
+4c3849e8	Licht of donker
+5ff61736	Volgende accentkleur
+34adf28d	Help en venster
+0cc81925	Updates controleren
+eedb922d	NEXUS sluiten
+ca646d3d	Voegt een taak toe aan uw tijdlijn, met een tijd indien gewenst.
+070a37e9	Kalender openen
+2887b6e6	Een maandoverzicht met uw taken en herinneringen.
+cabd73a1	Zoekt naar een nieuwere NEXUS en installeert deze.
+45fd2802	Kies welke opgeslagen gegevens u wilt verwijderen. Niets wordt verwijderd voordat u bevestigt.
+14cc38df	Workflow uitvoeren
+ae3fdabb	Verschillende stappen met één klik, zoals het openen van de programma's waarmee u werkt.
+d224f856	Taken, herinneringen, weer en de staat van de computer op één pagina.
+5c8ca8c6	Een aftelling die meldingen onderdrukt terwijl u werkt.
+74649ced	Noteert wat er gezegd wordt tijdens een gesprek of les en vat dit samen.
+45bd6108	Hoe u NEXUS gebruikt, alleen op deze computer.
+a65ddba7	Een score met advies voor opslag, geheugen en batterij.
+4ef446ac	Al uw notities.
+bec38742	Al uw herinneringen, eenmalig of herhalend.
+00ff0a02	Privéchat
+5048747d	Een gesprek dat wordt verwijderd wanneer NEXUS sluit.
+c5d04190	Stelt twee modellen dezelfde vraag en toont de antwoorden naast elkaar.
+02f6f529	Zoekt in de tekst van bestanden in de mappen die u heeft toegestaan.
+3a1f9136	Alle toetsencombinaties op één pagina.
+791615f3	Toon of verberg de kaarten van elk scherm.
+0f98b6e9	Noteer een gedachte in één regel.
+118cf5ef	Lopende programma's met hun gebruik van processor en geheugen.
+b7bd08ab	Windows-instellingen
+d6f966e0	Opent de instellingen van Windows.
+c6e978e5	Antwoorden worden geschreven terwijl de stem spreekt.
+8ac3cc5b	Antwoorden worden tegelijk geschreven, de stem volgt.
+842564b8	Luisteren naar "Nexus" is ingeschakeld.
+e36084f2	Luisteren naar "Nexus" is uitgeschakeld.
+943157aa	Hoog contrast is ingeschakeld.
+5430565c	Hoog contrast is uitgeschakeld.
+3f94851b	Welkom en wereldbol
+263b28f3	De begroeting, de wereldbol en of NEXUS klaar is.
+82025830	Activiteiten
+4dbc1681	De laatste dingen die NEXUS en u hebben gedaan. Klik op een regel voor details.
+16b8639d	Hoe druk de processor op dit moment is. De lijn hieronder toont het laatste minuut. Korte pieken zijn normaal.
+231ee12a	Hoeveel werkgeheugen wordt gebruikt. Boven 85% kan de computer traag worden.
+60230054	Hoe vol de schijven zijn. Windows heeft ongeveer 10% vrije ruimte nodig om goed te werken.
+dc33ec2f	Batterijstatus en of de computer is aangesloten.
+98f1f460	Tijdlijn
+2cf07fc4	Uw taken met hun tijd en status. Klik op een om de taaklijst te openen.
+c311652a	Systeemmonitor
+5ea19b41	Processor, geheugen, schijf en netwerk van de afgelopen 24 uur. Gestippelde delen zijn tijden dat NEXUS gesloten was.
+77c3ddea	Snelle opdrachten
+40c0f799	Knoppen voor wat u vaak doet. Het potlood stelt u in welke hier staan.
+31e5f07e	Recente gesprekken
+064d2405	De gesprekken die u het laatst heeft gebruikt. Klik op een om dit voort te zetten.
+19a1e6eb	Komend
+2bd351f9	Herinneringen en taken met een tijd, de eerstvolgende eerst.
+97299e21	Uw laatste notities. Typ een regel en druk op Enter om er een toe te voegen.
+ade796d8	Een score van opslag, geheugen, batterij en uptime, met advies wanneer er zorg nodig is.
+df3544d0	Berichtveld
+1c7d3699	De regel onderaan waar u NEXUS vraagt.
+1a7da36d	Rechterkolom
+a235bc87	Alle kaarten naast het gesprek. Verberg ze om het gesprek de volledige breedte te geven.
+cb01996c	AI-kernstatus
+2f4fcdb8	Het model dat antwoordt, hoeveel tekst het tegelijk kan verwerken en hoe betrouwbaar de provider heeft geantwoord.
+b01fff81	Gespreksstatistieken
+9d17972b	Aantal over al uw gesprekken. De kleine lijnen tonen de laatste dagen.
+e9ec213f	Snelle acties
+e336b511	Knoppen voor de meest voorkomende stappen.
+146543cd	Berichten die u met een ster heeft gemarkeerd. Klik erop om het gesprek te openen.
+e02bf3da	Live-lezingen van deze computer, vernieuwd elke twee seconden.
+8c2b352f	Live-systeemstatistieken
+4d93869d	Temperatuur, grafische kaart, netwerksnelheid en hoe lang de computer draait.
+38294329	Systeemactiviteit
+b17199ff	Processor en geheugen over tijd. Gestippelde delen zijn tijden dat NEXUS gesloten was of de computer in slaapstand was.
+589d7e42	Systeeminformatie
+ca864916	Waar deze computer van is gemaakt.
+ab581834	Hardwareoverzicht
+3c81ae0d	De vier belangrijkste onderdelen in één oogopslag.
+3208576f	Systeemlogs
+93dc5ba9	Technische gebeurtenissen van NEXUS en deze computer.
+5e4c7441	Gedetailleerde weergaven van individuele onderdelen van de computer.
+e4363a49	Topprogramma's
+7aeb9145	De programma's die het meeste geheugen gebruiken, vernieuwd elke tien seconden.
+d42b516c	Schijven
+2e9e9c74	Elke schijf met zijn gebruikte en vrije ruimte.
+096006d6	Alle kaarten naast de gebeurtenisstroom.
+d56e8468	Live activiteitsfeed
+6448a045	De laatste gebeurtenissen in korte vorm.
+51646526	Soorten gebeurtenissen
+41eb6082	Hoe de laatste gebeurtenissen over de categorieën zijn verdeeld.
+98107625	Hoe druk de processor op dit moment is.
+90e24aec	Hoeveel werkgeheugen op dit moment wordt gebruikt.
+88f4a237	Gebruikte ruimte op de schijven. De lijn in de grafiek toont hoe druk de schijf is, wat iets anders is.
+b9880456	Verzonden en ontvangen gegevens per seconde. De lijn wordt getekend tegen het drukste moment in beeld.
+3fbad1dc	SYSTEEM
+9a301739	MONITOR
+283352d2	OPDRACHT
+23d5135f	AI
+0d076a45	INFO
+f9c9b96c	TAAK
+7927e7a8	WERKSTROOM
+1c3385b4	BIJWERKEN
+ef0255cf	WAARSCHUWING
+df22b531	FOUT
+a3253616	Andere programma's
+d76345b8	Computer
+8baa99d9	Geluid en media
+9bd8c631	Scherm
+f7f55b38	Programma's en vensters
+68f399b1	Klipbord
+e71d1b30	Bestanden
+77b65199	Taken en tijd
+df886653	Geheugen en geschiedenis
+d63c77c9	Getallen
+c5d671c5	Teksthulpmiddelen
+c03e1a31	Data en tijden
+2f16973d	Vensterindeling
+ff208777	Vat dit bestand samen in een paar duidelijke punten.
+414eb5b3	Samenvatting
+ac2315c4	Wat zijn de belangrijkste feiten, data en getallen in dit bestand?
+943e41d3	Kernfeiten
+a8ef64f0	Wat moet ik nu doen vanwege dit bestand? Maak een korte lijst.
+cf2e345d	Wat te doen
+3b95efe6	Stel me vijf vragen die testen of ik dit bestand heb begrepen, één voor één.
+b0de93b2	Quiz me
+99127ffc	Leg uit
+c2691d0c	Leg dit in eenvoudige woorden uit.
+09e3934f	Samenvatten
+2057ce30	Kort samenvatten
+a66c7023	Vertaal dit. Als het in mijn taal is, vertaal het dan naar het Engels.
+2d3fc191	Corrigeren
+420476b5	Duidelijker
+397967e6	Korter
+58f93379	Vriendelijker
+f70acc6b	Formeler
+d1ca83c7	Antwoorden
+68cbafe3	Het geluid van de computer kan niet worden gehoord, alleen de microfoon.
+653e722f	De microfoon kan niet worden gebruikt, alleen het geluid van de computer. Sta dit toe in de privacy-instellingen van Windows.
+d20592de	Er is geen spraak herkend.
+c2a1ff88	Kinyarwanda
+1b9ae0bb	Engels
+7cbd6ca5	Frans
+f39adbfe	Swahili
+b819825b	Spaans
+11100833	Deutsch
+e6d67d5c	Portugees
+f039952b	Italiaans
+d7e15c29	Arabisch
+a2cb55b3	Hindi
+47592386	Russisch
+4fbe5a5d	Oekraïens
+b94e7b5b	Turks
+aaf50d6c	Pools
+8a4d7e60	Vier schermen
+ed3c0f44	Dashboard, Assistent, Systeem en Activiteit. Ctrl+1 tot Ctrl+4 schakelen ertussen.
+ef0c6fa3	Vraag waar je ook bent
+c428afd9	Typ hier op elk scherm. Een slash toont commando's, en bestanden kunt u eenvoudig slepen.
+6dc624f7	Spreek in plaats van typen
+dd638c8f	Druk, spreek en pauzeer. De stem kan uw online provider zijn of offline werken.
+047dbc7c	Eén klik voor frequente taken. Het potlood stelt u in staat om uw eigen zes te kiezen.
+3386d051	Uw computer in één oogopslag
+35faac49	Live-weergaven. Selecteer een kaart met de titel om deze te verplaatsen en laat deze neer waar u wilt.
+995ef107	Alles vinden
+11371646	Gesprekken, notities, taken, documenten en elke opdracht. Ctrl+K opent het.
+3a83853c	Uw foto, naam en alle instellingen.
+5f1ae8cb	NEXUS bereidt zich voor
+e47219f5	Het zoekt naar ontbrekende zaken bij elke start en voert het werk uit: een gratis online sleutel in drie stappen, of een privémodel met één druk.
+1549d386	Uw agenda staat hier
+2f6ae68c	Breng Google, Outlook of Apple in, voeg de feestdagen van uw land toe en vraag wanneer u beschikbaar bent. Ctrl+Shift+D opent het.
+98eb0e13	59 zijn klaar voor gebruik, van recepten tot Telegram. Duizenden meer staan in een directory, en een klein formulier maakt u zelf.
+d0c150e2	Meer dan 200 talen
+7ff155b4	Kies uw taal in Instellingen, Algemeen. Uw AI-model kan dit aanvullen, en u kunt elke tekst corrigeren.
+0847b779	Privémodellen antwoorden sneller en beter
+ce4663d6	Een klein model op deze computer antwoordt nu simpelweg. Het hoort van acties pas als u iets laat doen.
+1fe4d1ba	Een lichtgewicht engine
+3c6acdc9	Een privémodel heeft nu 28 MB nodig voor zijn engine in plaats van 2 GB.
+1a26577d	Lees hardwaregegevens
+26afd92c	Processor, grafische kaart, geheugen, opslag en Windows-versie van deze computer.
+3adc1895	Lees netwerkgegevens
+99b18a64	Lokale IP-adres, computernaam en huidige netwerksnelheid.
+721890ce	Schijven weergeven
+abe3e8f0	Elke schijf met zijn gebruikte en totale ruimte.
+3126615d	Controleer de computer
+75a51f59	Controleert opslag, geheugen, batterij en uptime en geeft een gezondheidsscore met advies.
+9588d32a	Annuleer uitschakeling
+37c1ad87	Annuleert een uitschakeling of herstart die aftelt.
+ffe8b876	Beveilig de computer
+75cf8285	Beveilig de Windows-sessie.
+ecae7084	Zet de computer in slaapstand
+fab5fbfc	Zet de computer na drie seconden in slaapstand.
+df22f16b	Schakel de computer uit
+74d86a07	Schakelt Windows na één minuut uit. Dit kan tijdens die tijd worden geannuleerd.
+3d38b6c8	Herstart de computer
+798d0818	Herstart Windows na één minuut. Dit kan tijdens die tijd worden geannuleerd.
+3a8de3f5	Leeg de prullenbak
+29628081	Verwijder alles permanent uit de prullenbak.
+31638c50	Lees het volume
+d3cd04ed	Huidige luidheid in procent en of het geluid is gedempt.
+050ce5f8	Verander het volume
+286463bd	Stelt de luidheid van de computer in.
+70a5dced	Dempen of ondempen
+d35b5832	Schakelt het geluid weer aan of uit.
+3c1a9e5f	Beheer muziek en video
+09ee5a7c	Speelt, pauzeert of slaat over in de momenteel actieve speler.
+a0b851c5	Lees de helderheid
+4d32a568	Helderheid van het ingebouwde scherm in procenten.
+3011b0ad	Verander de helderheid
+d80530c2	Stelt de helderheid van het ingebouwde scherm in.
+0ab4a427	Maak een schermafbeelding
+df8a1f69	Slaat een afbeelding van het hele scherm op in de map Pictures, NEXUS.
+f4919a73	Toon het bureaublad
+9a44749f	Minimaliseert of herstelt alle vensters.
+7056de46	Lijst geïnstalleerde applicaties
+e74df927	Namen van geïnstalleerde applicaties. Geef een deel van een naam om de lijst te verkleinen.
+a3cb9352	Lijst geopende vensters
+293881a8	Titels en programma's van de geopende vensters.
+332aa3bb	Schakel naar een venster
+7200ffc6	Brengt een open venster naar voren.
+022d4944	Sluit een venster
+65962d8b	Vraagt een open venster om te sluiten, net als de sluitknop. Het programma kan nog steeds vragen om op te slaan.
+5aa4afad	Open Windows-instellingen
+deae0a7a	Opent een pagina van de Windows-instellingen.
+30c4204c	Zoek op het web
+6f68ac60	Opent een webzoekopdracht in de standaardbrowser.
+5268f163	Lees een webpagina
+a8d9fe9c	Downloadt een openbare webpagina en geeft de tekst terug.
+4a56b758	Haal het weer op
+8d2fd9eb	Huidig weer en een weersvoorspelling voor vier dagen voor een stad. Zonder locatie gebruikt het de locatie uit de instellingen.
+d044a8c8	Toon een plaats op een kaart
+cd86038f	Opent een kaart van een plaats of adres in de browser.
+61f1ea7b	Schrijf een e-mail
+742a6f58	Opent een nieuw bericht in de standaardmailapplicatie. U beoordeelt en verstuurt het.
+6a878638	Lees het klembord
+ff5a7a05	De tekst die zich momenteel op het klembord bevindt.
+2cd5a258	Kopieer naar het klembord
+4b349c88	Plaats tekst op het klembord.
+8a38dd0b	Maak een wachtwoord aan
+af5d428a	Maakt een sterk willekeurig wachtwoord aan en plaatst het op het klembord. Het wachtwoord zelf wordt niet aan het model getoond.
+ff3bafaa	Lijst een map
+1f0fae33	Bestanden en mappen in een geautoriseerde map. Zonder pad lijst het de geautoriseerde mappen op.
+8cb5fa76	Zoek recente bestanden
+51a0dbfb	Bestanden in de geautoriseerde mappen die in de afgelopen dagen zijn gewijzigd.
+3cfbc682	Zoek grote bestanden
+df23623e	De grootste bestanden in de geautoriseerde mappen.
+ee1a4322	Open een map
+2d7f02dd	Opent een bekende of geautoriseerde map in Verkenner.
+ba44cf06	Maak een map aan
+1feff17c	Maakt een map aan in een geautoriseerde map.
+c70de0d3	Kopieer een bestand
+1e193dd5	Kopieert een bestand naar een andere geautoriseerde map. Niets wordt overschreven.
+a298b703	Verplaats een bestand
+8b781a0e	Verplaatst een bestand naar een andere geautoriseerde map. Niets wordt overschreven.
+13a800be	Hernoem een bestand
+59997894	Hernoemt een bestand in een geautoriseerde map. Het bestandstype blijft hetzelfde.
+18190620	Lijst notities
+10673439	Titels en ID's van de notities van de gebruiker. Geef zoekwoorden op.
+c91ebcaa	Lees een notitie
+ee4589de	Volledige tekst van één notitie.
+4e0739fa	Voeg toe aan een notitie
+872824fd	Voegt tekst toe aan het einde van een notitie.
+0bb86a47	Verwijder een notitie
+bfc8aa2b	Verwijder een notitie permanent.
+295225e0	Taak opnieuw openen
+427e33b5	Markeert een voltooide taak opnieuw als open.
+aa9d1c9e	Taak verwijderen
+ab0fe750	Verwijder een taak.
+df882556	Herinneringen weergeven
+c453f430	Aanstaande herinneringen met hun ID's.
+ac1b172d	Herinnering verwijderen
+4b6ed0f9	Verwijder een herinnering.
+8dcfbd2d	Timer starten
+dc114c77	Herinnert de gebruiker na een aantal minuten.
+900cf196	Start een focus aftelling in NEXUS en onderdrukt meldingen.
+1731e94e	Dagelijkse briefing voorbereiden
+578e9db1	Vandaag's taken, herinneringen, weer en de staat van de computer in één tekst.
+2c04db79	Feit opslaan
+7a8cd392	Bewaar een feit over de gebruiker voor alle toekomstige gesprekken.
+64118827	Feit vergeten
+dffec529	Verwijder een opgeslagen feit. Geef de woorden die erin voorkomen.
+04a7d38f	Eerdere gesprekken zoeken
+f8b04800	Vind eerdere gesprekken op basis van woorden daarin.
+d7829b2b	Werkstromen weergeven
+94a088a9	Namen van de opgeslagen workflows van de gebruiker.
+7b098b7c	Open een scherm van NEXUS
+e70872a3	Toont een van de NEXUS schermen.
+cbdd2a14	Wijzig de weergave van NEXUS
+5829892b	Wijzigt het thema of de accentkleur van NEXUS.
+35b0f52b	Toont een Windows-melding met de opgegeven tekst.
+baab2b9b	Zeg iets hardop
+af07bef6	Leest een bepaalde tekst hardop, alleen als de gebruiker precies dat vraagt. Antwoorden worden zelf gelezen, dus gebruik het nooit voor het antwoord.
+ec0dfecf	Berekenen
+7d3fcc91	Exacte rekenkunde met + - * / ^ % mod, haakjes, sqrt, round, ln, log, sin, cos, tan, pi. Gebruik dit voor elke berekening.
+535897bf	Eenheden omrekenen
+5585fcf9	Converteert lengte-, gewichts-, temperatuur-, volume-, snelheids-, data- en tijdseenheden.
+1155482e	Tel dagen tussen datums
+79de782c	Dagen tussen twee datums, en de dag van de week van de tweede. Zonder start telt het vanaf vandaag.
+4c5ac445	Tel woorden
+599e2220	Telt woorden, tekens, zinnen en alinea's, inclusief de leestijd.
+e403c057	Wijzig hoofd- en kleine letters
+f971a454	Herschrijft een tekst in hoofdletters, kleine letters, als titel, zin of als naam voor code.
+5aca648e	Sorteer regels
+db8b3fdd	Sorteert de regels van een tekst op alfabet, of op waarde als het getallen zijn.
+d45672de	Verwijder dubbele regels
+63737d4c	Houd elke regel van een tekst slechts één keer bij.
+943841f0	Zoeken en vervangen in een tekst
+33a06770	Vervangt elke voorkomende woorden in een tekst en telt ze.
+49f69c5e	Zoek e-mailadressen
+cba45fa8	Lijst de e-mailadressen in een tekst op.
+e04c51ef	Zoek links
+4fe1cfde	Lijst de webadressen in een tekst op.
+1968b5d8	Zoek getallen
+22c4c773	Lijst de getallen in een tekst op met hun som.
+75ea5300	Ruim een tekst op
+01d98f2f	Verwijder extra spaties, lege regels en onzichtbare tekens.
+74b372ce	Vergelijk twee teksten
+701eea95	Toont welke regels zijn toegevoegd en verwijderd tussen twee teksten.
+45bdd6f3	Codeer een tekst
+7d7a3480	Schrijft een tekst als Base64, URL, hexadecimaal, binair, HTML of Morsecode.
+0811c9db	Decodeer een tekst
+4368ca45	Leest Base64, URL, hexadecimaal, binair, HTML of Morsecode.
+d048dc12	Bereken een checksum van een tekst
+f41e6181	SHA-256 checksum van een tekst.
+c6800e10	Formatteer JSON
+0584ebd6	Controleert JSON en schrijft deze met duidelijke inspringing.
+4d371e5e	Maak een QR-code
+fd5f8dad	Slaat een QR-code voor een link of tekst op in de map Pictures, NEXUS en opent deze.
+6de6e3bc	Bereken een percentage
+b381185c	van: a procent van b. aandeel: a als percentage van b. verandering: groei van a naar b.
+53201bc5	Deel een rekening
+f37e658f	Deelt een bedrag onder mensen, met fooi indien gewenst.
+ef83affe	Bereken een lening
+bc6bf8e0	Maandelijkse betaling en totale rente van een lening met een vaste rente.
+e0ba4e18	Bereken spaargeld
+c8542dc6	Wat spaargeld bereikt met maandelijkse betalingen en een constante rente.
+19d72ad1	Vat getallen samen
+f4b581d9	Som, gemiddelde, mediaan, kleinste, grootste en spreiding van de getallen in een tekst.
+8ea3eb2d	Converteer een getalsysteem
+d758d670	Converteert gehele getallen tussen binair, decimaal, hexadecimaal en andere basissen.
+e146ca57	Kies een willekeurig getal
+ac969f11	Een eerlijk willekeurig geheel getal tussen twee grenzen, bijvoorbeeld om een dobbelsteen te gooien.
+eb7814dd	Kies uit een lijst
+090f1dbc	Haalt één of meer items uit een lijst willekeurig. Items worden gescheiden door komma's of regels.
+0f049e29	Converteer een kleur
+70ecc2ca	Geeft een kleur in hex, RGB en HSL.
+6d98d2eb	Lees de tijd elders
+3244d0fe	Huidige tijd en datum in een stad of land, en het verschil met hier.
+ff2c06f8	Converteer een tijd tussen plaatsen
+e80e31da	Wat de tijd in één plaats is in een andere. Een lege plaats betekent hier.
+99cf65b8	Bereken een datum
+ceb22382	De datum en de dag van de week enkele dagen, weken of maanden voor of na een andere datum.
+becd7523	Lees het weeknummer
+c8d0224f	Kalenderweek en dag van het jaar van een datum.
+115cb565	Bereken een leeftijd
+037d116b	Leeftijd in jaren en dagen, en de dagen tot de volgende verjaardag.
+d757c06d	Toon een maand
+3dcbf8ff	De dagen van een maand als een kleine kalender.
+133b73fe	Lees de maanfase
+84deaea7	Maanfase op een datum, berekend zonder internet.
+f2e4165a	Lees batterijdetails
+b3de4e84	Oplading, status en geschatte resterende tijd van de batterij.
+3fea5271	Lees schermdetails
+2232e44b	Afmeting en schaling van elk aangesloten scherm.
+fdb286ba	Lees het stroomplan
+78558037	Het stroomplan dat Windows gebruikt.
+5124bda2	Wijzig het stroomplan
+eefe3ac9	Schakelt Windows tussen gebalanceerd, hoogwaardig en energiebesparend, indien beschikbaar.
+9cc662be	Scherm uitschakelen
+a0af99db	Schakelt het scherm na twee seconden uit. Elke toetsaanslag of beweging schakelt het weer in.
+33e3a9b7	Computer wakker houden
+42c99b73	Voorkomt dat de computer in slaap valt terwijl NEXUS draait, of staat dit weer toe.
+a9b93bc0	Lijst programma's die bij het opstarten van Windows starten
+e8dc5d2c	Namen van de programma's die zijn geregistreerd om bij het opstarten van Windows te starten.
+07961898	Vind wat de computer gebruikt
+aad0b2c8	De programma's die de meeste processor- of geheugentijd gebruiken.
+0ffce36f	Lees het eerdere gebruik van de computer
+1d1fb8da	Gemiddelde en hoogste gebruik van processor en geheugen in de afgelopen uren, zoals geregistreerd door NEXUS.
+59cdd939	Programma beëindigen
+7fecd7e6	Beëindigt een programma dat niet meer reageert. Ongeslagen werk in dit programma gaat verloren.
+a2c26727	Computer in slaapstand zetten
+aefaccd7	Slaat alles op de schijf op en schakelt de computer na drie seconden uit, indien Windows dit toelaat.
+e1e328db	Later uitschakelen
+4d287c7b	Schakelt de computer na enkele minuten uit. Dit kan tot dan toe worden geannuleerd.
+14af96ea	Lees de Prullenbak
+f7c81f02	Aantal en grootte van de items in de Prullenbak.
+256c347f	Open een Windows-hulpprogramma
+fae654f5	Opent een van de hulpprogramma's van Windows.
+6b8bdc41	Test de internetverbinding
+b94961e0	Meet hoe snel bekende sites reageren.
+c2669503	Maak het luider of zachter
+7548a738	Verhoogt of verlaagt het volume met een bepaald percentage.
+7139a1aa	Lees de microfoon
+810d154f	Niveau van de microfoon en of deze is gemuteerd.
+2fc54aa1	Muteer de microfoon
+ca2259aa	Schakelt de microfoon voor of uit voor alle programma's.
+68f4c074	Verander het microfoonniveau
+f7c99fdd	Stelt hoe gevoelig de microfoon is.
+ca3f767b	Maak het scherm helderder of donkerder
+9c30fe33	Verhoogt of verlaagt de helderheid van het ingebouwde scherm met een bepaald percentage.
+63c398e6	Verander het Windows-thema
+0109fe54	Schakelt Windows en zijn programma's om naar licht of donker.
+bc0716f0	Verander het bureaubladafbeelding
+b78063c9	Gebruikt een afbeelding uit een geautoriseerde map als achtergrond van het bureaublad.
+225c5979	Minimaliseer venster
+e1e5564e	Minimaliseert een open venster.
+b37e6cb7	Maximaliseer venster
+05d42e02	Laat een open venster het scherm vullen.
+de899c3e	Herstel venster
+1c310e7b	Geeft een geminimaliseerd of gemaximaliseerd venster zijn normale grootte.
+cac5e7c5	Plaats venster
+8fdfac72	Verplaatst een venster naar een halve, een hoek of het midden van het scherm.
+832481a0	Plaats twee vensters naast elkaar
+a0b879ea	Plaats één venster in het linkerhalve en een ander in het rechterhalve van het scherm.
+2111ad6e	Vergroot venster
+fe1dbdca	Geeft een venster een grootte in pixels en centreert het.
+8cb3f0ed	Verplaats venster naar ander scherm
+5a9d6f00	Verplaatst een venster naar het volgende aangesloten scherm.
+845c866d	Houd venster bovenaan
+579a3731	Houdt een venster boven alle andere, of beëindigt dat.
+d8170dbe	Minimaliseer alle vensters
+1e02cd78	Minimaliseert elk venster.
+1431bb18	Open taakoverzicht
+93edca5c	Toont alle vensters en virtuele desktops.
+64e46425	Maak een virtueel bureaublad
+db2576b5	Maakt een nieuw virtueel bureaublad aan en schakelt ernaartoe.
+8cb2ad09	Schakel het virtuele bureaublad
+0560e81d	Gaat naar het volgende of vorige virtuele bureaublad.
+234009ba	Open snelle instellingen
+c45890ad	Opent de snelle instellingen van Windows voor Wi-Fi, geluid en helderheid.
+2563d866	Open de meldingen van Windows
+a68976ba	Toont het meldingencentrum en de kalender van Windows.
+76ad5f3c	Open het klembordgeschiedenis
+0bceebce	Toont de eerder gekopieerde teksten en afbeeldingen, indien Windows deze bewaart.
+398e45c3	Knip een deel van het scherm uit
+672db62a	Start het Windows-hulpprogramma dat een gekozen deel van het scherm kopieert.
+2f9ff899	Zoek naar afbeeldingen
+66e68596	Opent een beeldzoekopdracht in de browser.
+8373c956	Zoek naar video's
+37c1f81c	Opent een videobewerking op YouTube in de browser.
+2bb56e65	Zoek naar nieuws
+07ff70e2	Opent een nieuwszoekopdracht in de browser.
+6962e4e9	Zoek naar muziek
+72dd6c8f	Opent een zoekopdracht op Spotify of YouTube Music in de browser.
+20ccde85	Vertaalscherm openen
+81af8ee7	Opent Google Vertaler in de browser met een tekst.
+62572e75	Routebeschrijving openen
+6bba7e9b	Opent een route in Google Maps in de browser.
+97b6dede	Wikipedia lezen
+3b729756	Korte introductie van een Wikipedia-artikel. Het onderwerp wordt naar Wikipedia gestuurd.
+f63606a4	Woord opzoeken
+f866fc2a	Betekenis van een Engels woord uit een gratis woordenboek. Het woord wordt naar dictionaryapi.dev gestuurd.
+bec079fc	Valuta omrekenen
+8de7c654	Converteert tussen valuta's met de dagkoers, van exchangerate-api.com.
+c243e51f	Zonsopgang en zonsondergang lezen
+645a3125	Zonsopgang, zonsondergang en daglichturen in een stad.
+44a6e89b	Luchtkwaliteit lezen
+4d6408b0	Luchtkwaliteitsindex, fijnstof en UV in een stad.
+e39ca6c7	Lijst van feestdagen
+327efdc2	Komende feestdagen van een land.
+252276f1	Website controleren
+2268aa9f	Vertelt of een openbare website reageert en hoe snel.
+9e57088f	Nieuwsfeed lezen
+be394e73	Laatste koppen van een RSS- of Atomfeed.
+5b4d7ea8	Toevoegen aan klembord
+2b7ff015	Voegt tekst toe onder wat al op het klembord staat.
+871a8fb3	Leeg het klembord
+5ed811e7	Verwijder wat op het klembord staat, bijvoorbeeld een wachtwoord.
+69fdeda6	Organiseer de gekopieerde tekst
+c6a7a7f7	Verwijder opmaak, extra spaties en lege regels uit de tekst op het klembord.
+046aff35	Sla de gekopieerde tekst op als notitie
+c5bd91e3	Maakt een notitie aan uit de tekst op het klembord.
+b6b63293	Lees bestanddetails
+4239f754	Grootte, type en data van een bestand of map in een geautoriseerde map.
+f973c238	Meet een map
+0f1054cb	Grootte van een map, het aantal bestanden en de grootste submappen.
+be490628	Tel bestanden op type
+edabee43	Hoeveel bestanden van elk type een map bevat, en hun grootte.
+77909548	Zoek dubbele bestanden
+d9ceae09	Bestanden met exact dezelfde inhoud in de geautoriseerde mappen.
+b199a283	Zoek bestanden van een type
+dca5f63c	Bestanden met een extensie zoals pdf of jpg in de geautoriseerde mappen, nieuwste eerst.
+d4cdabac	Zoek oude bestanden
+6b70ea9a	Bestanden die lange tijd niet zijn gewijzigd, het grootste eerst.
+4bf43a1e	Zoek lege mappen
+0577f0d4	Mappen zonder inhoud in de geautoriseerde mappen.
+365d3b77	Zoek in een bestand
+062607db	Regels van een tekstbestand die bepaalde woorden bevatten.
+255fe0e2	Lees een tabel
+a9992c29	Kolommen, aantal rijen en eerste rijen van een CSV-bestand.
+c1dfc6b5	Vergelijk twee bestanden
+15eb4df3	Regels die verschillen tussen twee tekstbestanden.
+7b40c027	Bereken de checksum van een bestand
+cbaa35b8	SHA-256 checksum, om een download te controleren.
+0ac9c1c3	Voeg toe aan een document
+01f48c41	Voeg tekst toe aan het einde van een document in de map Documenten, NEXUS.
+97d442d4	Maak een kopie van een bestand als back-up
+242f3afe	Maakt een kopie naast het bestand met de datum van vandaag in de naam.
+7fdfaa16	Comprimeer naar ZIP
+5b81a6a6	Pakt een bestand of map in een ZIP ernaast. Niets wordt overschreven.
+4c9ad327	Ontpak een ZIP
+9da33b0d	Ontpakt een ZIP in een nieuwe map ernaast. Programma's binnen worden niet gestart.
+730cc53a	Sorteer een map
+794b5fe5	Verplaatst de bestanden van een map naar submappen voor foto's, documenten, muziek, enz. Niets wordt verwijderd of overschreven.
+6214a55c	Toon een bestand in de map
+c22bc113	Opent Verkenner met het geselecteerde bestand.
+0d205d52	Wijzig een notitie
+68c55fe1	Geef een notitie een nieuwe titel of tekst.
+b3eeda93	Maak meerdere taken aan
+75d272ad	Voeg één taak toe voor elke regel van een tekst.
+c412472d	Hernoem een taak
+dc8a4c36	Geef een taak een nieuwe titel.
+9026cca4	Geef een taak een tijd
+18f49823	Stelt of verwijdert de tijd van een taak.
+1a661ebb	Markeer een taak als bezig
+d23d6f6d	Toon wat er openstaat
+40fc2b76	Open taken die te laat zijn of vandaag vervallen.
+86e2bf6b	Zoek taken
+081df2bb	Taken waarvan de titel of details bepaalde woorden bevatten.
+da08f6ae	Vat de taken samen
+ad6906af	Hoeveel taken zijn deze week open, te laat en voltooid.
+585d8332	Verwijder voltooide taken
+7a9c0d72	Verwijder alle voltooide en geannuleerde taken permanent.
+d8bc094f	Verplaats een herinnering
+5b95bba0	Verplaats een herinnering met enkele minuten vanaf nu.
+8c8262dd	Beëindig de focussessie
+ae6fb482	Beëindig de lopende focussessie vroegtijdig.
+3ac2f201	Bekijk opgeslagen prompts
+87feb509	Titels van de opgeslagen prompts van de gebruiker.
+b59e33cf	Sla een prompt op
+1c9b8e3d	Bewaar een prompt voor later gebruik. Deze verschijnt dan na een slash in het berichtveld.
+27aeac66	Bekijk opgeslagen feiten
+590835c0	Alles wat NEXUS gevraagd is te onthouden.
+b8400616	Bekijk opgeslagen berichten
+c9391314	Berichten die de gebruiker met een ster heeft gemarkeerd.
+3e41fbf9	Lees hoe NEXUS wordt gebruikt
+f0783ab7	Berichten, dagen achter elkaar, woorden, focusduur en meest gebruikte modellen.
+b3280e2d	Bekijk conversaties
+6f07b627	De meest recente conversaties met hun ID's.
+b487a6bf	Hernoem een conversatie
+49c5d128	Geef een conversatie een nieuwe titel.
+7670eec6	Pin een conversatie
+25bad7e8	Houd een conversatie bovenaan de lijst, of beëindig dat.
+1ad0e010	Verplaats een conversatie naar een map
+e61d73ea	Sorteert een gesprek in een map van de lijst. Een lege naam verwijdert het uit de map.
+0c7d3c38	Verwijder een gesprek
+78764321	Verwijder een gesprek en zijn berichten permanent.
+18235bd7	Sla een gesprek op als een notitie
+e6b1c575	Kopieert alle berichten van een gesprek naar een nieuwe notitie.
+afbc50d2	Open de NEXUS-instellingen
+05084212	Opent één pagina van de NEXUS-instellingen.
+93ba7bde	Open een NEXUS-tool
+d6190f2a	Opent één van de weergaven van NEXUS.
+4278639f	Wijzig de grootte van NEXUS
+7a72e62f	Stelt de zoom, de tekstgrootte of de icoongrootte van NEXUS in in procenten.
+9cbbf0fe	Toon of verberg een kaart
+07100c49	Toont of verbergt één kaart van de NEXUS-schermen.
+3bd1cfde	Schakel voorlezen in of uit
+01c915d0	Laat NEXUS zijn antwoorden spreken, of houd het stil, en stel de snelheid in. Alleen wanneer de gebruiker vraagt om de stem in of uit te schakelen of de snelheid te wijzigen, niet wanneer ze een taal vragen.
+f5c0554f	Wijzig hoe NEXUS antwoordt
+00aef3ab	Kiest de stijl van alle volgende antwoorden.
+a255680e	Wijzig de taal van NEXUS
+77d974c1	Schakelt de menu's en knoppen van het programma om naar een van meer dan 200 talen. Alleen wanneer de gebruiker om de menu's of de interface vraagt. Nooit wanneer ze in een taal willen worden beantwoord of gesproken: dan antwoord gewoon in die taal.
+fa4f8260	Wijzig een toegankelijkheidsinstelling
+0fb5af4a	Schakel een toegankelijkheidsfunctie van NEXUS in of uit.
+bea3b39e	Schakel NEXUS-meldingen in of uit
+aca15e09	Bepaalt of NEXUS Windows-meldingen weergeeft en zijn stille geluiden afspeelt.
+945c2be4	Stel de stad in voor het weer
+857424e2	De stad die wordt gebruikt voor het weer in het overzicht. De naam wordt naar Open-Meteo gestuurd.
+b457ff79	Stop met spreken
+48154e2a	Stilt de stem van NEXUS onmiddellijk.
+b11a2886	Controleer op een nieuwe NEXUS
+500e38df	Vraagt GitHub of er een nieuwere versie van NEXUS beschikbaar is.
+09985d5b	Lees meer over NEXUS
+eee6c01e	Versie, aantal acties en sneltoetsen, en de belangrijkste instellingen van NEXUS.
+c7189025	Lijst AI-modellen
+1e736de6	De verbonden providers en de modellen die op deze computer bekend zijn.
+12537912	Lees een venster
+a62287fd	Alles in het venster van een programma: zijn teksten, velden, knoppen en links met nummers. Lees het voordat u iets indrukt of invult, en opnieuw nadat het venster is gewijzigd.
+e0ddb2e2	Lees het scherm
+aa906473	Alle woorden die op het scherm zichtbaar zijn, herkend in een afbeelding op deze computer. Voor programma's die read_window niet kunnen lezen.
+dc2c566c	Zoek iets op het scherm
+a4be05df	Geeft aan waar een knop of sommige woorden zich bevinden, in pixels.
+eaaacd0c	Lees welk venster op de voorgrond staat
+516fc9ac	Titel, programma, grootte en locatie van het venster waarin u werkt.
+8596c62e	Lees de geselecteerde tekst
+79e326e3	De tekst die u in een ander programma heeft gemarkeerd.
+dd44254b	Lees wat er onder de cursor staat
+ae982707	Naam en type van het object waarop de muis wijst.
+be3c4ad2	Wachten tot iets verschijnt
+5caba048	Wacht tot een knop of enkele woorden zichtbaar zijn in een venster.
+cd70a541	Wacht even
+94b05e7b	Doet niets gedurende enkele seconden, bijvoorbeeld terwijl een programma start.
+febe9c1e	Druk op een knop of link
+3a26ffd2	Drukt op iets in een venster op basis van de naam, of op basis van het nummer uit read_window.
+24bd83cb	Drukt op enkele woorden op het scherm
+f2287bdb	Drukt op een plek waar enkele woorden zichtbaar zijn, in programma's die read_window niet kan lezen.
+b8e2e8a7	Drukt op een punt op het scherm
+ac5ccbeb	Drukt op een locatie opgegeven in pixels, zoals door find_on_screen.
+8d2ca44d	Verplaats de muiscursor
+f837d167	Verplaatst de cursor naar een locatie in pixels, bijvoorbeeld om een tooltip weer te geven.
+3a5ee0ed	Sleep met de muis
+9891c011	Houd de muisknop op één plek vast en laat deze los op een andere, om iets te verplaatsen, markeren of tekenen.
+25dca54c	Scroll
+69922f91	Scrollt in een venster.
+967c9650	Typ tekst
+5930fb0d	Typt tekst waar de cursor in een ander programma staat.
+f8e29cac	Voeg tekst in of vervang tekst
+5d5f2ac2	Plaats tekst direct bij de cursor, of ter vervanging van de gemarkeerde tekst. Beter dan typen voor meer dan een zin.
+53e7f5c8	Vul een veld in
+249e5c7a	Schrijft in een veld van een venster, gegeven door naam of nummer uit read_window.
+f013b212	Vul een formulier in
+9517aea6	Vult meerdere velden in. Eén regel per veld, zoals Naam: Ann.
+e24fe528	Druk op toetsen
+0917223f	Drukt op een toets of combinatie in een venster, zoals Enter, Tab, Escape, F5 of Ctrl+Shift+T.
+aeb9aa08	Gebruik een standaardcommando
+e817700b	Voert een commando uit dat bijna elk programma of browser heeft: kopiëren, plakken, ongedaan maken, opslaan, zoeken, tabbladen, terug, vernieuwen en zo verder.
+0b664035	Kies uit een vervolgkeuzelijst
+5ca2737b	Opent een vervolgkeuzelijst in een venster en kiest een optie.
+bd32aec9	Stel een selectievakje in
+e3edb3c5	Schakelt een selectievakje of schakelaar in een venster in of uit.
+f90bb5da	Gebruik een menu
+ce6238d9	Navigeert door de menu's van een programma, zoals Bestand > Opslaan als.
+c8c8abc9	Toon waar iets is
+7420b44d	Selecteer een gebied om aan te wijzen
+318659d9	Tekenen op het scherm
+2e4c8f7b	Teken een kader, cirkel, pijl, lijn of korte tekst over alles. Dit verdwijnt automatisch en klikken gaat erdoorheen.
+ef5d66b1	Verwijder de tekeningen
+94863504	Verwijder alles wat NEXUS op het scherm heeft getekend.
+0aa7e3dc	Zoek op het web naar de geselecteerde tekst
+64a61d08	Opent een webzoekopdracht voor de gemarkeerde tekst.
+ff93f949	Lees de geselecteerde tekst voor
+d4eefa80	Spreekt de gemarkeerde tekst in een ander programma uit.
+f5f88c1a	Sla de geselecteerde tekst op als een notitie
+98586920	Maakt een notitie van de gemarkeerde tekst.
+e39c6e9d	Verplaats een venster
+713e2a5d	Plaats de linkerbovenhoek van een venster op een bepaalde pixelpositie.
+62a8a1d9	Organiseer alle vensters
+24bf7d80	Plaats alle geopende vensters naast en onder elkaar.
+d9b07570	Minimaliseer alle andere vensters
+79e1f551	Laat slechts één venster open en minimaliseer de rest.
+31f4e669	Sluit alle vensters van een programma
+2624d7c7	Vraagt elk venster van een programma om te sluiten.
+423919c2	Maak een venster transparant
+fc2dfffb	Laat wat achter een venster schijnen. 0 maakt het weer vast.
+6a00788f	Sluit het virtuele desktop
+6d734726	Sluit het huidige virtuele desktop. De vensters verhuizen naar het volgende.
+6be6cb29	Open het Startmenu
+e9443a90	Opent of sluit het Startmenu.
+e9faed76	Open de emoji-kiezer
+f0529ebe	Opent het venster met emoji's, symbolen en afbeeldingen van Windows.
+f451552e	Kies hoe schermen worden gebruikt
+87c01d18	Opent de keuze tussen één, beide of een uitgebreid scherm.
+711cff04	Maak een foto van één venster
+2c6c821f	Slaat een foto van een enkel venster op in Afbeeldingen, NEXUS.
+f33098be	Geef de volumestatus van programma's weer
+c8f8333c	Programma's die de luidspreker gebruiken, met hun eigen volume.
+f92a864d	Verander het volume van één programma
+9ea5d6b0	Maakt één programma luider of zachter.
+14b5789c	Muteer één programma
+fee7611d	Stilt één programma of laat het weer horen.
+57e6d1d9	Lees wat afspeelt
+2b72f118	Titel, artiest en positie van de afgespeelde muziek of video.
+70b58de8	Verplaats de taakbalkknoppen
+92725ad0	Plaats de taakbalkknoppen links of in het midden.
+c21ae19f	Toon of verberg bestandsextensies
+30d4d1ad	Bepaalt of Explorer extensies zoals .docx weergeeft.
+97ef5236	Toon of verberg verborgen bestanden
+33c6ca3b	Bepaalt of Explorer verborgen bestanden weergeeft.
+37e5636e	Wijzig de muisgempnelheid
+abaaa937	Maakt de muisaanwijzer sneller of langzamer.
+4cb332b3	Wissel de muisknoppen om
+36399abf	Ruilt de linker- en rechtermuisknop voor linkshandigen, of zet ze terug.
+0309dd77	Plaats een koppeling op het bureaublad
+64bb39c0	Maakt een koppeling naar een webpagina op het bureaublad.
+e3e88657	Lees datum en tijd
+a654cdfc	Datum, tijd, tijdzone en kalenderweek.
+9d630e78	Laat de gebruiker een bestand kiezen
+7139b7f1	Opent het bestandvenster van Windows. Het gekozen bestand wordt vervolgens gelezen en kan voor de rest van de sessie worden gebruikt.
+ef6489ee	Laat de gebruiker een map selecteren
+1b7e9dfb	Opent het mapvenster van Windows. NEXUS kan vervolgens de bestanden in de gekozen map gebruiken.
+3db45afb	Maak een Word-document aan
+049fcc92	Schrijft een Word-bestand van Markdown met koppen, lijsten en tabellen naar Documenten, NEXUS.
+111cea19	Maak een Excel-spreadsheet aan
+2b86784b	Maakt een Excel-bestand aan uit rijen gescheiden door regels en puntkomma's, of een Markdown-tabel. Een regel # Naam begint een nieuw blad, en = begint een formule.
+52f9dc21	Maak een PowerPoint-presentatie aan
+c2e72ab5	Schrijft dia's uit Markdown. Elke kop # of ## begint een dia.
+7fb986cc	Maak een PDF aan
+b8dbe64e	Schrijft een PDF aan uit Markdown met koppen, lijsten en tabellen in Documents, NEXUS.
+411b5491	Maak een tekstbestand aan
+b3d49354	Schrijft een tekstbestand van elk onschadelijk type, zoals json, xml, yaml, svg, tex, ics of srt. Programma's en scripts worden geweigerd.
+0e6f0428	Converteer een document
+0664171e	Schrijft elk leesbaar document opnieuw als Word, PDF, HTML, Markdown, tekst, Excel of CSV ernaast.
+3c9a29b8	Lees een spreadsheet
+319d38cc	Rijen van één blad van een Excel- of OpenDocument-bestand, met de namen van alle bladen.
+4afbf8ee	Vat een kolom samen
+f179ee4f	Tel, bereken het gemiddelde, het kleinste en het grootste getal van een kolom in een spreadsheet of CSV-bestand.
+8d615e58	Vervang woorden in een bestand
+13d40b2b	Vervang woorden in een tekstbestand nadat u een kopie ervan heeft gemaakt.
+4d3b34b8	Voeg toe aan een bestand
+d7e939ea	Voeg tekst toe aan het einde van een tekstbestand in een geautoriseerde map.
+f556593c	Hernoem meerdere bestanden
+91d9ff43	Vervang een deel van de namen van alle bestanden in een map. Niets wordt overschreven.
+8917e50f	Lijst wat er in een archief zit
+99864fbe	Namen en maten van de bestanden in een ZIP.
+781bdef8	Lees een bestand in een archief
+e42d9f88	Leest één bestand in een ZIP zonder uit te pakken.
+f9d91b4c	Voeg PDF-bestanden samen
+273c2aca	Plaats meerdere PDF-bestanden achter elkaar in een nieuw bestand. Eén pad per regel.
+d6f9475e	Haal pagina's uit een PDF
+f89f7b10	Schrijf enkele pagina's van een PDF naar een nieuw bestand.
+b8b7fe07	Draai de pagina's van een PDF
+c43042aa	Draait alle pagina's van een PDF en schrijft een nieuw bestand.
+57494299	Tel de pagina's van een PDF
+1e55141f	Aantal pagina's van een PDF.
+ecfac3b0	Voeg afbeeldingen toe aan een PDF
+0a4ec024	Maakt een PDF met één afbeelding per pagina. Eén pad per regel.
+91f9d2e1	Lees de tekst in een afbeelding
+fcc92aa7	Herkent de woorden in een foto, scan of screenshot op deze computer.
+41595e35	Lees de details van de afbeelding
+df75fc64	Breedte, hoogte en grootte van een afbeelding.
+a1a1dd45	Converteer een afbeelding
+4033fbbb	Schrijft een afbeelding opnieuw als png, jpg, bmp, tiff of gif. Leest ook HEIC-foto's als Windows kan.
+c28618c8	Vergroot een afbeelding
+0ef818cd	Maak een kleinere of grotere kopie van een afbeelding.
+037e933f	Draai een afbeelding
+00540977	Maak een gedraaide kopie van een afbeelding.
+5217723f	Knip een deel van een afbeelding uit
+06fd4680	Sla een deel van een afbeelding op in een nieuw bestand.
+300f9d70	Neem een opname op
+be15079e	Converteer spraak in een audio- of videobestand naar tekst, met de spraakherkenning die in de instellingen is gekozen.
+132719bc	Bereid een WhatsApp-bericht voor
+a9ed144e	Opent WhatsApp met een bericht. U stuurt het bericht.
+7ea81559	Bereid een sms-bericht voor
+6b71db07	Opent het sms-programma met een bericht. U stuurt het bericht.
+878c3ec1	Bereid een oproep voor
+52c88f3d	Opent het telefoonprogramma van Windows met een nummer. U start het gesprek.
+766976fb	Geef een gebeurtenis door aan een ander kalenderprogramma
+bd6919df	Opent een gebeurtenis in Outlook of een ander kalenderprogramma van Windows, waar u deze opslaat. Alleen als u zo'n programma noemt. Anders gebruik create_event.
+07286c78	Maak een contactkaart aan
+24a5d38c	Maakt een contactbestand aan en opent dit, zodat u het kunt opslaan.
+e34c3db8	Zoek op een website
+57cb87e0	Opent de zoekfunctie van een bekende site in de browser.
+1aeeee5a	Open een webapplicatie
+f4ae910e	Opent een bekende webapplicatie of een nieuw leeg document.
+31b2a9f9	Start een gesproken gesprek
+44554e2c	Opent het kleine venster waarin NEXUS luistert en hardop antwoordt.
+951488ca	Neem notities van een vergadering
+f10a24c4	Noteert wat er gezegd wordt tijdens een gesprek, vergadering of les, via de microfoon en het computersgeluid, en vat dit samen wanneer u stopt. Gebruik stoppen om te beëindigen.
+124aecf2	Organiseer het NEXUS-venster
+31a9407e	Verplaatst de zijbalk naar links, naar rechts of laat deze vrij, of zet alle kaarten terug op hun plaats.
+b6ad6719	Wijzig het AI-model
+99c37e07	Wijzigt het model dat antwoordt, op basis van een deel van de naam.
+1cfecbb7	Schakel automatische modelwisseling in of uit
+9ad2c23e	Bepaalt of een ander model antwoordt als het gekozen model niet kan.
+16a1f6fa	Wijzig de zijbalk
+acc606d8	Maakt de zijbalk van NEXUS breed of smal.
+7cf2e5ef	Heldere lucht
+82a4ba39	Gedeeltelijk bewolkt
+ec159250	Bewolkt
+047e09df	Mist
+8e2c1e4d	Briesje
+09d001f3	Regen
+04b0f712	Sneeuw
+77b394c8	Douches
+e135e0f1	Sneeuwbuien
+851893f2	Onweersbui
+cc200e59	Onbekend
+9232fda1	Opslag bijna vol
+327fa1ae	Opslag vult zich
+03228ef9	Geheugen bijna vol
+6e363a91	Geheugengebruik is hoog
+a4346501	De processor is erg druk
+fd9aa960	Batterij laag
+3fca2efb	De computer loopt heet
+da1824f1	Een herstart zou helpen
+190d4dbb	De prullenbak kan geleegd worden
+67751f62	Focussessie gestart
+884a395f	Focussessie voltooid
+ccb7e1a4	Systeemstatus bekijken
+d6b70e5f	Lijst van draaiende programma's
+bbcfff6c	Kalender openen
+cd7294c1	Bestanden vinden
+53c0467c	Bestand openen
+dba6ac72	Maak een notitie
+ef84df6b	Maak een taak
+e55b3b13	Toon takenlijst
+040ec436	Voltooi een taak
+18ad97b8	Stel een herinnering in
+c59f267c	Schrijf een document
+cfd2091e	Voer een workflow uit
+24453b09	Verwijder een bestand
+088d7200	Huidige CPU-, geheugen-, schijf-, batterij-, netwerk- en uptime-gegevens van deze computer. Gebruik dit voor elke vraag over de staat van de computer.
+b0d3d4b5	Lopende programma's met hun CPU- en geheugengebruik, van grootste naar kleinste geheugengebruik.
+8e5d9cdf	Opent een geïnstalleerde applicatie uit het Startmenu.
+706f11c3	Opent een webpagina in de standaardbrowser.
+b52a00e7	Toont de NEXUS-kalender met taken en herinneringen.
+d44af8ec	Zoekt naar bestanden op naam in de door de gebruiker geautoriseerde mappen.
+970338bd	Zoekt in de tekst van documenten in de door de gebruiker geautoriseerde mappen. Geeft overeenkomende fragmenten terug.
+ef909075	Leest een tekst-, code-, PDF- of Word-bestand in een geautoriseerde map.
+c2606425	Opent een bestand in de standaardapplicatie. Programma's en scripts worden geweigerd.
+c6b41f28	Slaat een notitie op in NEXUS.
+eb638be6	Voegt een taak toe aan de missietijdlijn.
+7d7d6e57	Toont de taken van de gebruiker met hun ID's en status.
+c45a3cea	Markt een taak als voltooid.
+0903123d	Maakt een herinnering aan die een Windows-melding weergeeft op het opgegeven tijdstip.
+0d43e5ee	Maakt een nieuw document aan in de NEXUS-map binnen Documenten. Bestaande bestanden worden nooit overschreven.
+66dbddf5	Voert een van de opgeslagen workflows van de gebruiker uit op naam.
+0dc54fd8	Verplaatst een bestand naar de Prullenbak.
+37ff9bf7	Zeer klein en snel. Geschikt voor korte vragen.
+9c7bc964	Snelle algemene assistent die desktoptools kan gebruiken.
+f4667ea4	Sterk redeneren en wiskunde voor zijn grootte.
+871e1e70	Klein meertalig model dat afbeeldingen leest.
+867d7aad	Compacte assistent met beeldinvoer en tools.
+691b6c44	Goed gebalanceerd: tools, afbeeldingen, code en veel talen.
+e18d7d5e	Aangenaam schrijven en beeldinvoer. Kan geen desktoptools gebruiken.
+9a59e38e	Efficiëntere nieuwere Gemma met afbeeldingen en tools.
+52f82a3d	Antwoorden van hogere kwaliteit. Vereist een krachtige computer.
+9289729f	Sterk redeneren en coderen.
+efed2b2c	Schrijven en beeldbegrip van hoge kwaliteit.
+328e82ae	Werkt volledig op de grafische kaart
+d05f0757	Werkt op de processor
+7b8865f7	Werkt op de processor, gebruikt veel geheugen
+027a3f9c	Vereist meer geheugen dan deze computer heeft
+623c7f5d	Taak voltooid
+9717ae35	Workflow gestart
+d0504421	Workflow voltooid
+07bcf239	Nieuw gesprek gestart
+81d72bb9	AI-antwoord ontvangen
+41dd92ae	Antwoord gestopt
+1f7b826c	Gesprekscontext bijgewerkt
+4049a6fc	Model geïnstalleerd
+c00ac2bf	Model download gestopt
+2aacceaa	Model verwijderd
+ac15192b	Stem geïnstalleerd
+639d1671	Taal verbeterd
+4e52cadc	Taak aangemaakt
+7a16e1d1	Map geautoriseerd
+74884fd3	Back-up gemaakt
+0f8fcec7	Back-up hersteld
+228d76f1	Gegevens gewist
+a6757b5d	Kalender geïmporteerd
+0aa1783f	Lokale AI-runtime gestart
+02e2824a	Modelbestand toegevoegd
+920d5d9c	Lokale AI-runtime geïnstalleerd
+f26b1a52	Notities van vergadering gestart
+cc559192	Notities van vergadering klaar
+3b99e078	Systeemmonitor actief
+ef93f211	Hersteld uit slaapstand
+86a1de51	Systeeminformatie bijgewerkt
+ce0bdf74	Plugin toegevoegd
+ed96531b	AI-model gevonden en gekozen
+40729b73	AI-provider verbonden
+ee802df5	Update gedownload
+676409df	Update beschikbaar
+a41be8c3	Offline spraakherkenning geïnstalleerd
+980ac055	Beschadigde gegevens zijn apart gezet
+3055a4dc	Hoge CPU-belasting
+16728147	Hoog geheugengebruik
+55dd3c28	Weinig vrije schijfruimte
+e774d890	Batterij laag
+32bc0ad0	Lees de agenda
+d02f0168	De afspraken en evenementen van de gebruiker tussen twee datums, uit alle agenda's in NEXUS. Gebruik dit voor elke vraag over wat er gepland staat, zoals vandaag, morgen of volgende week.
+3e842db9	Zoek een evenement
+e40d3916	Zoekt in de agenda's van de gebruiker naar woorden in de titel, locatie of notitie.
+980487c5	Vind vrije tijd
+40a9b6c4	Vrije uren van een dag tussen de gebeurtenissen in de agenda.
+f91f77ab	Voeg een gebeurtenis toe
+5b98f10a	Voeg een gebeurtenis toe aan de agenda van de gebruiker in NEXUS.
+5d014549	Verwijder een gebeurtenis
+df6437cc	Verwijder een gebeurtenis uit de eigen agenda van de gebruiker. Herhaalde gebeurtenissen worden volledig verwijderd.
+d3ad49bd	Zeer klein en vaak foutief. Alleen voor computers met weinig geheugen.
+1707daaa	Snelle antwoorden in vele talen op een gewone laptop.
+2d4225e2	Betere antwoorden en beter gebruik van acties. Voor computers met 16 GB geheugen of een grafische kaart.
+7dda733e	Dagelijks
+ab55c08b	Kennis
+cbf40866	Nieuws
+52f50eae	Thuis
+d1d11cf8	Vrije tijd
+dbc51e80	Werk
+b34b4bef	Geld
+7bef93ba	Ontwikkelaars
+cd0cf113	Servers
+de9c06c8	Programma's
+a1f3dd10	Wikipedia
+ecfe9578	Zoekt op Wikipedia in elke taal en vertelt wat er op een bepaalde dag in de geschiedenis is gebeurd.
+cebbdd9a	Zoek op Wikipedia
+78ecd07d	Vindt artikelen van de Engelse Wikipedia met een kort fragment.
+c379fce1	Wat gebeurde er op deze dag
+41720ade	Belangrijke historische gebeurtenissen op een dag van het jaar.
+d9d036b1	Boeken
+bc4bcc35	Vindt boeken, auteurs en jaren in Open Library, en gratis audioboeken van LibriVox.
+b0147df0	Boeken zoeken
+b0bffbc6	Vindt boeken op titel, auteur of onderwerp.
+3fbb04e0	Gratis audioboeken vinden
+d037fa22	Vindt gratis audioboeken die vrijwilligers voorlezen hebben.
+bace9260	Wetenschappelijke artikelen
+043ba4c8	Vindt wetenschappelijke artikelen met hun auteurs en links in Crossref en Europe PMC.
+e3dd2009	Artikelen zoeken
+b24d4804	Vindt wetenschappelijke artikelen over elk onderwerp.
+8fb818f8	Medische artikelen zoeken
+e85e82e1	Vindt artikelen over geneeskunde en biologie met hun samenvattingen.
+3b0abd79	Woorden en rijmwoorden
+c5b738e2	Synoniemen, tegenstellingen, rijmwoorden en woorden die passen bij een betekenis, in het Engels.
+b92b1078	Zoek synoniemen
+e2bf4f47	Woorden met dezelfde of een vergelijkbare betekenis.
+5062452c	Zoek tegenstellingen
+4bd58935	Woorden met de tegenovergestelde betekenis.
+c6914d06	Zoek rijmwoorden
+c5fd764a	Woorden die rijmen.
+986cc064	Zoek een woord voor een betekenis
+4fe22f2f	Het woord dat iemand zoekt, uit een beschrijving.
+55d54d8f	Vertaler
+f8634350	Vertaalt korte teksten tussen veel talen met MyMemory, ook als het AI-model de taal niet goed kent.
+a412eafc	Vertaal met MyMemory
+ab0a7618	Vertaalt een korte tekst, tot 500 tekens.
+55913b33	Dieren en planten
+bb0a916e	Namen, families en foto's van dieren en planten van iNaturalist.
+243b4f99	Zoek een dier of plant
+57e3c86b	Algemene en wetenschappelijke namen, aantal waarnemingen en een korte tekst.
+3436d982	Landen in cijfers
+61b4af45	Bevolking, economie, levensverwachting en meer voor elk land, van de Wereldbank.
+cce100fb	Cijfers van een land
+5a81df50	Eén grafiek van een land over de afgelopen jaren.
+39b6eb2d	Bijbel
+a887b55b	Leest verzen en passages uit de Bijbel in verschillende vertalingen.
+371c5b8c	Lees een Bijbelpassage
+d4a64bf3	De tekst van een vers of passage.
+428be4a0	Koran
+781cdd67	Leest verzen uit de Koran in het Arabisch en in vertaling.
+a9993c80	Lees een Koranvers
+9bfb7719	De tekst van één vers.
+91fb442a	Kunst
+2cb0782a	Kunstwerken met kunstenaar en jaar uit het Art Institute of Chicago.
+ed4dd808	Zoek kunstwerken
+419be4d2	Vind schilderijen en andere werken op basis van kunstenaar, titel of onderwerp.
+eebe77c0	Technieuws
+bc387346	Wat mensen in de technologie lezen: Hacker News en DEV.
+48bd97e0	Lees de startpagina van Hacker News
+1c1da77a	De meest gelezen technologieverhalen van vandaag.
+9468af8c	Zoek technologieverhalen
+2f4e6433	Vind verhalen en discussies over technologie.
+47076a29	Vind artikelen voor ontwikkelaars
+ef2890e6	Nieuwe artikelen op DEV over een onderwerp.
+c1c43225	Ruimte
+7aa5823c	Raketlanceringen, ruimtevaartnieuws en de huidige locatie van het ruimtevaartstation.
+4445ada2	Lees ruimtevaartnieuws
+3190ad23	De laatste artikelen over ruimtevaart.
+a732b7fb	Volgende raketlanceringen
+39740cf4	De volgende raketlanceringen ter wereld.
+e2ad92a9	Waar is het ruimtevaartstation
+dec1b995	Positie, hoogte en snelheid van het Internationale Ruimtestation.
+85232ea9	Aardbevingen
+d9c1a766	De laatste aardbevingen ter wereld, gerapporteerd door de USGS.
+c33ffc5c	Laatste aardbevingen
+db160344	Aardbevingen van de afgelopen dagen, nieuwste eerst.
+1ea50394	Recepten
+f1b16994	Recepten uit de hele wereld met ingrediënten en stappen.
+d919c9f1	Zoek een recept
+600c29ff	Zoekt recepten op basis van de naam van het gerecht.
+5131c78e	Suggesteer een gerecht
+61d53fd5	Een willekeurig recept voor mensen die niet weten wat ze moeten koken.
+1e4b5eb5	Kook met een ingrediënt
+866ba05b	Gerechten die een ingrediënt gebruiken.
+b557c263	Voedingsmiddelen
+b9e592d9	Ingrediënten, voedingswaarde en Nutri-Score van verpakt voedsel, via barcode, van Open Food Facts.
+942e4bef	Zoek een voedingsmiddel
+a3d1877c	Ingrediënten en voedingswaarde van een product via de barcode.
+7eb9f802	Muziek en podcasts
+ad34f4a7	Vind nummers, albums en podcasts in de Apple-catalogus.
+62a04824	Nummers zoeken
+7080a35f	Nummers op titel of artiest, met album en jaar.
+5a879a33	Podcasts zoeken
+0fe713f4	Podcasts over een onderwerp.
+5675f954	Radio
+770e0f9f	Meer dan 50.000 radiostations van over de hele wereld, afgespeeld in uw browser.
+7bb91dca	Radiostations zoeken
+b48ad6a9	Vind radiostations op naam.
+6fe4297b	Radiostations van een land
+56e61833	De populairste radiostations van een land.
+aad6b358	TV-series
+a4d8c71e	Series met plot, status en volgende aflevering, van TVmaze.
+ba3d854e	Een TV-serie zoeken
+d160ec4d	Waar een serie over gaat, wanneer deze wordt uitgezonden en hoe deze wordt beoordeeld.
+9c1f25de	Volgende en laatste aflevering
+d3733a51	De laatste en de volgende aflevering van een serie.
+92f82c07	Videogames
+1071c3b7	Prijzen en aanbiedingen van PC-games op Steam en andere winkels.
+42a6bcf9	Zoek aanbiedingen voor een game
+93c08837	De laagste prijs van een PC-game.
+cf29479e	Zoek een game op Steam
+7e7c5c88	Vindt games in de Steam-winkel met hun prijs.
+fc920d67	Grappen en quizzen
+53dc11e6	Schone grappen, quizvragen, wijze uitspraken en nutteloze feiten.
+fe662c3c	Vertel een grap
+c223847e	Een schone grap.
+ea7aee76	Stel quizvragen
+27e1c501	Quizvragen met de juiste en de onjuiste antwoorden. Stel ze één voor één en geef het antwoord niet weg.
+f26ab581	Citeer een wijze uitspraak
+832c6010	Een uitspraak van een bekende persoon.
+e48e33d7	Vertel een nutteloos feit
+d0299af0	Een verrassend feit.
+15baa96f	Cryptocurrency prijzen
+ef43ba35	Huidige prijzen van Bitcoin en duizenden andere munten, van CoinGecko. Voor informatie alleen.
+03608acc	Lees muntsgewijzen
+6eeaf09a	Huidige prijs en verandering over 24 uur.
+b0071a7a	Zoek een munt
+bd9ea282	De naam waarmee CoinGecko een munt kent.
+aacbb2c9	Externe banen
+4d9debc9	Openstaande functies die overal gedaan kunnen worden, van Remotive.
+ee00dbac	Zoek externe banen
+8e796455	Openstaande externe functies voor een beroep.
+b22dd5f2	GitHub
+e6633d07	Zoekt projecten, releases en issues op GitHub. Met een token kan het ook issues schrijven.
+7e4e0506	Toegangstoken
+df148d49	Alleen nodig om issues te schrijven en privéprojecten te zien. GitHub, Instellingen, Ontwikkelaarsinstellingen, Persoonlijke toegangstokens.
+fbde25ac	Zoek projecten op GitHub
+6bb8c839	Zoekt open-source projecten.
+6c0a6166	Laatste release van een project
+bf30f92b	Versie, datum en notities van de laatste release.
+307a610a	Lees issues van een project
+54a79ba8	Openstaande issues van een project.
+1c9fa384	Schrijf een issue op GitHub
+2d68f728	Maakt een nieuw issue aan in een project. Vereist een token.
+124f4ba5	Codepakketten
+3972c86b	Versies en beschrijvingen van pakketten voor JavaScript, Python en Rust.
+9d92c002	Zoek JavaScript-pakketten
+012dc306	Zoekt pakketten op npm.
+2da952d2	Zoek een Python-pakket
+2e26b0e5	Versie en beschrijving van een pakket op PyPI.
+36ca144d	Zoek Rust-pakketten
+b1825707	Zoekt pakketten op crates.io.
+f6ac2f83	Stack Overflow
+63858f9a	Vragen en antwoorden van programmeurs.
+8f3226ed	Zoek op Stack Overflow
+106a24f7	Zoekt vragen met het aantal antwoorden.
+df948dd4	Internetnamen
+78c37503	Wie een internetnaam heeft geregistreerd, tot wanneer, en naar welk adres deze leidt.
+30e7e1aa	Zoek een internetnaam
+45a667f7	Registratiedata en status van een domein.
+fb790e2d	Zoek het adres van een naam
+e0de1e64	DNS-records van een domein.
+be79dfb0	Korte links
+fc6c4634	Maakt een korte adres uit van een lang adres met is.gd.
+66ee3d7b	Verkort een link
+c32d5b48	Maakt een korte adres. De lange wordt naar is.gd gestuurd en wordt publiek.
+76aec480	Postcodes
+7f5b3fda	Welke stad hoort bij een postcode.
+99a7a8b8	Zoek een postcode op
+d7346438	Stad en regio van een postcode.
+cb87b431	Hoogtes en rivieren
+5b02fb1b	Hoogte boven zeeniveau, golven en de stroom van rivieren voor elk punt op de kaart, van Open-Meteo.
+2c64be33	Hoogte boven zeeniveau
+e5fba194	Hoogte van een plaats in meters.
+533b541f	Golven aan een kust
+ba124cd0	Hoogte en richting van de golven nu.
+bd7b8ef7	Plaatsen op de kaart
+d086e00b	Zoekt adressen en plaatsen met hun positie in OpenStreetMap.
+47ba9456	Zoek een plaats
+cd06fe54	Adres en positie van een plaats.
+30f020ac	Berichten naar mijn telefoon
+640085c9	Verstuurt berichten van NEXUS naar uw telefoon met de gratis app ntfy. Geen account nodig.
+2b6d6fa5	Uw geheime onderwerp
+f65b4450	Installeer de app ntfy op uw telefoon, druk op plus en voer een lang woord in dat niemand kan raden. Voer hetzelfde woord hier in.
+82436d4e	Stuur een bericht naar mijn telefoon
+5f114359	Verzendt een kort bericht naar het eigen telefoonnummer van de gebruiker.
+888a3b76	Telegram
+5574b4dd	Verzendt berichten naar uzelf of een groep via uw eigen Telegram-bot.
+c8306daf	Token van uw bot
+9e2d4838	Schrijf naar @BotFather in Telegram, stuur /newbot en kopieer het token.
+2d38b5bc	Chatnummer
+68ab4f10	Schrijf eerst naar uw bot. @userinfobot vertelt u uw eigen nummer.
+2258ed1c	Stuur een Telegram-bericht
+748ed404	Verzendt een bericht via de bot van de gebruiker.
+c839636f	Discord
+77f93d68	Plaats berichten in een kanaal van uw Discord-server.
+10370e46	Webhook-adres
+355ebf47	Open in Discord de instellingen van het kanaal, Integraties, Webhooks en kopieer het adres.
+72ebb7d0	Plaats op Discord
+0ef36088	Plaats een bericht in het kanaal van de gebruiker.
+90582dc7	Slack
+f830da7c	Plaats berichten in een kanaal van uw Slack-werkruimte.
+6467ecf4	Maak een app aan op api.slack.com/apps, schakel Incoming Webhooks in en kopieer het adres.
+c906d840	Plaats op Slack
+6ac8f76b	Todoist
+3e9e74b0	Leest en voegt taken toe in Todoist.
+b72c4cb2	API-token
+52155fa1	Todoist, Instellingen, Integraties, Ontwikkelaar.
+721ae497	Lees mijn Todoist-taken
+5fa85de4	De openstaande taken van de gebruiker in Todoist.
+d5f82efd	Voeg een taak toe aan Todoist
+4d4ca234	Voegt een taak toe in Todoist.
+ffaa2524	Notion
+054b5bec	Zoekt uw pagina's in Notion en voegt notities toe.
+42e06673	Geheim van de integratie
+16d43b2d	Maak een integratie op notion.so/my-integrations en kopieer het geheim. Deel vervolgens uw pagina's met deze integratie.
+f31a5da1	ID van de pagina voor nieuwe notities
+2c8bc1be	De laatste 32 tekens in het adres van de pagina.
+63fe69e9	Zoeken in Notion
+7beb977a	Vindt pagina's die de gebruiker met deze verbinding heeft gedeeld.
+3592cdde	Voeg een pagina toe in Notion
+6a04f4ca	Voegt een pagina toe met een tekst onder de gekozen pagina.
+36a11db6	Home Assistant
+bd0dac70	Verlichting, stopcontacten, verwarming en sensoren van uw huis.
+700560f3	Adres
+942cfdec	Bijvoorbeeld http://homeassistant.local:8123
+765ca26f	Langdurige toegangstoken
+8c0a7f72	Open in Home Assistant uw profiel, Beveiliging, Langdurige toegangstokens.
+dda3e6a4	Lees een apparaat thuis
+c2db76e1	De status van een lamp, stekker of sensor in het huis van de gebruiker.
+6c6c62b6	Lijst apparaten thuis
+2056c922	Alle apparaten met hun status.
+2a9fd088	Schakel een apparaat thuis
+501556ed	Schakelt een apparaat in of uit.
+7c15fe1e	Zapier, Make en IFTTT
+b221856b	Start uw eigen automatiseringen in Zapier, Make, n8n of IFTTT, die duizenden andere diensten bereiken.
+126c56ce	Maak daar een trigger van het type "Webhook" en kopieer het adres.
+7d64200e	Start mijn automatisering
+1d6d7077	Verzendt een tekst naar de automatisering die de gebruiker heeft gemaakt.
+ffa34bf9	DeepL
+5452296a	Zeer goede vertalingen met uw eigen gratis DeepL-sleutel.
+35201ffb	Sleutel van DeepL API Gratis
+082a9440	Maak een gratis account op deepl.com/pro-api en kopieer de sleutel.
+795913e9	Vertaal met DeepL
+32dc3442	Vertaal tekst.
+a33cfafb	Wolfram Alpha
+03b09a4b	Exacte antwoorden in wiskunde, natuurkunde en feiten, met uw eigen gratis sleutel.
+df5f2d89	App ID
+c8b1f2d7	Maak een app voor de LLM API op developer.wolframalpha.com en kopieer de App ID.
+c436672e	Vraag Wolfram Alpha
+a623d7b0	Berekent en beantwoordt vragen met feiten.
+9336685e	Studiehulpmiddel
+22a8befc	Leercommando's: quiz mij, flashcards, leg uit als een leraar, leerplan.
+d5e00d09	Test mij over een onderwerp
+b6410212	Maak flashcards
+2d93c7fb	Leg uit als een geduldige leraar
+48308951	Maak een leerplan
+de5b772a	Samenvatten voor een examen
+96ffa6e5	Schrijfhulpmiddel
+8ad0583d	Tekstcommando's: corrigeren, beleefd maken, verkorten, een e-mail beantwoorden.
+ba2df939	Corrigeer een tekst
+b40f99f0	Maak een tekst beleefd
+4a56b842	Maak een tekst korter
+e6bd7a26	Beantwoord een e-mail
+22cf2e68	Vacature zoeken
+b64c57a3	Opdrachten voor applicaties: CV, sollicitatiebrief, oefeninterview.
+d3d0037c	Verbeter mijn CV
+482f1058	Schrijf een sollicitatiebrief
+d61ce834	Oefen een interview
+8ec4b7fe	Programmeertool
+8608275f	Opdrachten voor code: beoordelen, uitleggen, tests, fout vinden.
+543d196a	Code beoordelen
+c8b606d9	Tests schrijven
+04e7f201	Fout vinden
+5bdac40b	Zoekpatroon schrijven
+0aa30322	Werk en planning
+eeefc10b	Opdrachten voor kantoor: notulen, besluit, plan, ideeën.
+8649ae75	Notulen schrijven
+7b63a7a7	Help mij beslissen
+cdda302c	Project plannen
+c6ed8519	Ideeën verzamelen
+85d7453a	Taalcursussen
+aace47a1	Opdrachten voor taal leren: conversatie, vocabulaire, correcties.
+f4688822	Conversatie oefenen
+155c54a7	Woordenschat leren
+ebde1bb3	DeepWiki
+20b746f8	Beantwoordt vragen over elk openbaar project op GitHub.
+16c0b535	Microsoft Learn
+6cb9a4a4	De officiële documentatie van Windows, Office, Azure en .NET.
+ffeb30b1	Context7
+6d8e194d	Huidige documentatie van duizenden programmeerbibliotheken.
+b0894345	Hugging Face
+b2109eda	Vindt AI-modellen, datasets en papers.
+8bd426bf	Exa webzoekopdracht
+92a3810a	Zoekt op het web en leest de gevonden pagina's.
+6ac2bd16	Kiwi vluchten
+95c1daf0	Vindt vluchten met prijzen en boekingslinks.
+bd587d20	Trivago hotels
+0ff3d4df	Vindt hotels met prijzen voor uw data.
+f32ff204	AWS documentatie
+61ac6c48	De officiële documentatie van Amazon Web Services.
+9026dadc	Cloudflare documentatie
+9e318ba3	De officiële documentatie van Cloudflare.
+c3061116	Playwright browser
+7d05583a	Laat de assistent een eigen browser bedienen: pagina's openen, klikken en formulieren invullen. Vereist Node.js.
+28fd109e	Bestandsserver
+50fec5a1	Leest en schrijft bestanden in een door u gekozen map. Vereist Node.js.
+06357afd	Map
+f49fd418	De assistent kan alles in deze map lezen en wijzigen.
+4ce8c433	Kennisgraaf
+f7add3b5	Onthoudt mensen, dingen en hoe ze bij elkaar horen. Vereist Node.js.
+d4d78d0c	Stapsgewijze redenering
+12d589f6	Helpt een model om moeilijke problemen in kleine stappen aan te pakken. Vereist Node.js.
+0ac47ed5	Onbekende instellingenpagina.
+7795d265	Die eenheden meten verschillende dingen.
+57164945	Die eenheid is onbekend. Gebruik symbolen zoals km, mi, kg, lb, c, f, l, gb.
+acd29b7d	Gebruik datums zoals 2026-01-31.
+beca70a0	Dat is geen map.
+d64f21a9	Alleen enkele bestanden kunnen worden verplaatst of gekopieerd.
+8c3ee828	Een bestand met die naam is al aanwezig. Er is niets gewijzigd.
+96d3227e	Die naam kan niet worden gebruikt op Windows.
+1340a74a	Een focussessie duurt tussen 1 en 240 minuten.
+19bb9aa3	Die zoekopdracht is niet geldig.
+8e4af69c	Die locatie is niet geldig.
+b49016c1	Geen locatie bekend. Vraag de gebruiker om hun stad, of laat hen deze instellen in Instellingen, Algemeen.
+eeb4bbcb	Windows heeft geen e-mailapplicatie ingesteld.
+99e632bd	Die map bestaat nog niet.
+d77a134e	Die map bestaat al.
+983d061f	Geef het volledige pad van een bestand.
+22882aac	Het bestandstype kan niet worden gewijzigd.
+a1ac69b7	Die taak bestaat niet meer.
+5203b890	Die herinnering bestaat niet meer.
+a7d07659	Een timer loopt tussen 1 en 1440 minuten.
+854c6549	Geen opgeslagen item bevat die woorden.
+bc92d512	Die notitie bestaat niet meer.
+cce2fc02	Dat is geen geldig e-mailadres.
+f562ebca	Onbekende taakstatus.
+0f33e947	Kies een tijdstip in de toekomst.
+a359f997	Onbekende lijst.
+f9548a58	Een workflow heeft tussen 1 en 30 stappen nodig.
+fbbe2354	Een wachttijd kan maximaal één uur bedragen.
+312fe8a7	Die workflow bestaat niet meer.
+d9fae5a6	Die workflow is al bezig.
+8f3deae8	Die kalender bestaat niet meer.
+e6b181ab	Geef de kalender een naam.
+76670775	Deze kalender komt van elders, dus de gebeurtenissen worden daar gewijzigd. U kunt een gebeurtenis naar uw eigen kalender kopiëren.
+43e74f9e	Die gebeurtenis bestaat niet meer.
+0c83fc28	Een gebeurtenis heeft een titel nodig.
+b5f5875d	Die herhaling wordt niet begrepen.
+0dd9577d	Er zijn geen gebeurtenissen in dat bestand. NEXUS leest kalenderbestanden die eindigen op .ics en het .zip-archief van Google Calendar.
+6b008053	Kies het bestand opnieuw.
+72f9855c	Dat is geen geldig webadres.
+9a5c6c5a	Gebruik een adres dat begint met https:// of webcal://.
+bf607b8b	Dit is de pagina van de kalender, niet de gegevens. Open in Google Calendar de instellingen van de kalender en kopieer het "Geheim adres in iCal-formaat".
+bbcd93b7	Die kalender is te groot.
+7c409df1	Er is geen kalender op dit adres. Het moet leiden naar kalendergegevens, meestal eindigend op .ics.
+1e627aa3	Er zijn geen feestdagen voor dat land.
+6af51231	Deze feestdagen staan al in uw kalender.
+2e494542	De lokale modus is ingeschakeld, dus NEXUS leest niet van het internet.
+9cd7960b	Het adres van deze kalender ontbreekt. Voeg het opnieuw toe.
+20002a15	Gebruik een datum zoals 2026-01-31.
+4cea2fbb	De laatste dag moet na de eerste komen, binnen een jaar.
+62a76378	Gebruik een tijd zoals 08:30.
+e6dc9376	Die AI-provider is niet geconfigureerd.
+653a0818	Er is nog geen AI-model ingesteld. Open Instellingen, Lokale modellen om er een te installeren, of voeg een provider toe.
+73c7da7d	Gebruik een formaat zoals `/remind 10m Stretch`.
+c3adf12c	Schrijf eerst een bericht.
+092391aa	Dat bericht is te lang. Voeg het als bestand toe.
+c483b7bb	Wacht tot het huidige antwoord is voltooid, of stop het eerst.
+7301fe81	Alleen een antwoord kan opnieuw worden gegenereerd.
+67d699b8	Alleen uw eigen berichten kunnen worden bewerkt, en ze mogen niet leeg zijn.
+831b8ed0	De dienst heeft te lang gedaan om te reageren.
+ef703d97	Het gesprek heeft geen model.
+7ea1d1b3	Het model heeft een leeg antwoord gegeven. Probeer het opnieuw, of kies een ander model.
+cd438f70	Het model heeft een leeg antwoord gegeven.
+9ec63b33	De gebruiker gebruikt de muis of het toetsenbord, dus NEXUS is niet ingegrepen. Vraag alvorens door te gaan.
+13494758	Windows staat NEXUS niet toe om andere programma's te lezen.
+dfe674b6	Windows heeft niet geantwoord.
+571f13ac	Dat programma reageert niet.
+23da97ba	Er is geen ander programma geopend.
+675d18f0	NEXUS werkt niet op deze manier zelfstandig.
+f538dc1b	Windows heeft de invoer niet geaccepteerd. Het programma kan als beheerder draaien.
+425fc107	De gebruiker heeft de muis of het toetsenbord overgenomen, dus NEXUS is hier gestopt. Vraag of u wilt doorgaan.
+3db69ef8	NEXUS ligt boven dat gebied. Het werkt niet zelfstandig.
+21449e7b	NEXUS sluit en wijzelt vensters met zijn eigen acties, niet met deze toetsen.
+d5653ea4	Dat programma toont zijn inhoud niet aan andere programma's. Probeer in plaats daarvan find_on_screen of read_screen.
+5576957e	Dat is een wachtwoordveld. NEXUS typt nooit in die velden. De gebruiker moet dit doen.
+b9cc237c	Dat is een commando-venster. NEXUS typt nooit commando's.
+4e79de17	Schrijf één regel voor elk veld, zoals Naam: Ann.
+41944bc2	Onbekend commando.
+0f90c7d9	Geef de weg via het menu, zoals Bestand > Opslaan als.
+fafe2ee0	Dat programma is gesloten.
+9512fc70	NEXUS sleept niets daarheen.
+2a82134d	Er kan geen tekst op het scherm worden gezien.
+24478930	Er is niets bekend over die plek.
+33581776	Geef aan welke woorden moeten verschijnen.
+4688ff9d	Dat gesprek bestaat niet meer.
+a754334f	Een gesprek heeft een titel nodig.
+4abf55ed	Die boodschap bestaat niet meer.
+63eecac6	Dat lijkt geen geldige API-sleutel te zijn.
+625f17bb	Deze gegevens zijn gemaakt door een nieuwere versie van NEXUS. Update NEXUS om deze te openen.
+a52864c7	Dat bestand is geen bruikbare NEXUS-back-up.
+e5f7b2ad	Windows heeft de toetsaanslag niet geaccepteerd.
+50665f49	Onbekende mediagebeurtenis.
+6bd8c6dc	Dit scherm staat applicaties niet toe de helderheid te wijzigen.
+611192ab	Een andere applicatie gebruikt het klembord.
+9cca2896	Het klembord is niet beschikbaar.
+81c81910	NEXUS sluit zich niet op deze manier.
+90a6da80	Er is geen afsluiting gepland.
+d335ce56	Windows heeft het verzoek geweigerd.
+1d34c696	Windows heeft geen schermafbeelding toegestaan.
+9b2f29ad	Het beeldscherm kon niet worden gelezen.
+92402b28	Windows staat niet toe dat dit venster wordt verplaatst. Het kan als beheerder draaien.
+5b877b0a	Onbekende zijde.
+81a97ff2	Er is slechts één scherm aangesloten.
+1a260dfd	Windows staat niet toe dat dit venster wordt gewijzigd.
+54ab3094	Er is geen venster op de voorgrond.
+b8e6a300	Onbekend onderdeel van Windows.
+13ae6850	NEXUS beëindigt dit programma niet, omdat Windows het nodig heeft.
+f4b33e43	Windows staat het beëindigen van dit programma niet toe.
+2f4213db	Onbekend stroomplan.
+cbe51d0c	Deze computer biedt dat stroomplan niet. Veel laptops hebben alleen "gebalanceerd".
+d00e7ae0	De map Afbeeldingen kon niet worden gevonden.
+7054a998	Dat bestand is groter dan 100 MB.
+9850a974	Er is geen tekst gevonden in die afbeelding.
+cd011eeb	Dat bestand is beschadigd en kon niet worden gelezen.
+b020dbbd	Dat archief kon niet worden gelezen.
+9bd5f86a	Dat lijkt op een binaire bestand, wat NEXUS niet kan lezen.
+c4f37758	Er is geen tekst gevonden in dat bestand.
+fa1b4cdd	Alleen bestanden kunnen worden bijgevoegd.
+4c49837d	De download is onderbroken. Probeer het opnieuw om verder te gaan waar het is gestopt.
+14b366ae	Het gedownloade bestand komt niet overeen met de gepubliceerde checksum, dus het is weggegooid.
+0f2fd213	De lichtmotor kent dat model niet.
+29e8d691	Dat model staat niet op deze computer. U kunt het installeren via Instellingen, Lokale modellen.
+a9a54177	De AI-engine op deze computer kon niet starten. Sluit sommige programma's om geheugen vrij te maken en probeer het dan opnieuw.
+bda0b3cc	De AI-engine op deze computer draait niet.
+3848ebcc	Dat model wordt al geïnstalleerd.
+f85a4ff4	De engine is onvolledig.
+e2a91dec	Dat model staat niet op deze computer.
+772d456c	Windows gebruikt nog een bestand van de engine. Probeer het over een moment opnieuw.
+95d8ee43	Kon niet verbinden met de service. Controleer of deze draait en of u online bent.
+5cebb2c1	De lijst is leeg.
+296a5253	Die tekst is te lang voor een QR-code.
+e67c591e	Dat bestand is te groot om te lezen.
+78c974da	Dat pad kan niet worden gebruikt.
+3bf884e5	Te veel bestanden met die naam.
+8d6489a9	Meer dan 4 GB kan hier niet worden gecomprimeerd.
+96f69f45	Dat is geen leesbaar ZIP-bestand.
+c4962103	Dat archief bevat te veel bestanden.
+89ba9f94	Dat archief probeert buiten zijn map te schrijven. Niets is uitgevouwen.
+43e524b7	Dat archief ontpakt naar meer dan 4 GB, dus NEXUS heeft gestopt.
+a3267337	Dat bestand is leeg.
+7e393777	Deze limieten liggen te ver uit elkaar.
+e9830e58	Kies tussen 1 en 1440 minuten.
+4d1cc005	Kies een JPG, PNG of BMP-afbeelding.
+9e890e58	Er is geen document met die naam in de map Documenten, NEXUS.
+562ed8b6	Het geopende gesprek kan zichzelf niet verwijderen.
+a40329b4	NEXUS kent die taal niet.
+5fa0b188	Onbekende optie.
+05c38d17	Schrijf wat NEXUS met de tekst moet doen.
+af4fbaff	Er is geen stem voor deze taal op deze computer.
+64984114	De stem kon niet worden uitgevouwen.
+0bd088a4	De stem is onvolledig.
+2f6812fc	De stem voor deze taal is niet geïnstalleerd.
+aa847b08	Er is niets om voor te lezen.
+4e21b493	De stem op deze computer heeft te lang gedaan.
+be2f65a0	De stem op deze computer kon die tekst niet lezen.
+bb82d3f5	De snelkoppelingdienst is niet gestart.
+7dfe9359	De snelkoppelingdienst heeft niet geantwoord.
+9497c965	Kies een map.
+7d1db37d	Kies een specifieke map, geen hele schijf of Windows-map.
+4006678a	Dat bestand bevindt zich buiten de mappen die u in Instellingen, Privacy heeft geautoriseerd.
+c8009bb4	Dat bestand is niet gevonden.
+07ea76f2	Dat is geen NEXUS taalbestand.
+49189d24	Deze taal wordt al vertaald.
+e33d7f6f	Onbekende vensteractie.
+4edc8be9	Ongeldige instellingen.
+79730d82	Er is niets om in te voegen.
+f3535622	Het bestand is verplaatst of verwijderd. NEXUS heeft nog steeds de tekst die het uit las.
+0edf93ba	Er werd een afbeelding verwacht.
+7afd4702	Schrijf een prompt van maximaal 20.000 tekens.
+5533ffae	Kies een afbeelding kleiner dan 25 MB.
+77ffaa11	Dat bestand is geen afbeelding die NEXUS kan lezen.
+b595624b	Die afbeelding kan niet worden gebruikt.
+d1b3a6fb	Verwachte audio.
+35ab5b9b	Die tekst kan niet in één keer voorgelezen worden.
+441a9224	Onbekend gegevenstype.
+6522c73c	Dat bestand is te groot voor een plugin.
+60b950a1	Windows heeft geen agenda-applicatie geïnstalleerd.
+885ef949	Een andere kopie van NEXUS gebruikt al deze gegevensmap.
+af2a8dd5	Ollama is niet geïnstalleerd. U kunt het installeren via Instellingen, Lokale modellen.
+422fe594	Ollama is gestart, maar is niet klaar.
+4be1b097	Er is nog geen model op deze computer. U kunt er een installeren via Instellingen, Lokale modellen.
+8a42423e	Dat is geen geldig modelnaam.
+59e16387	De download is onderbroken. Start deze opnieuw om verder te gaan waar deze is gestopt.
+68deae7a	Dat bestand staat niet in een modelmap.
+007a090f	Die bestandsnaam kan niet als modelnaam worden gebruikt.
+99b68853	De Ollama-installatie is niet gevonden in de laatste release.
+31bf2558	Onverwachte downloadadres.
+eab58864	De release publiceert geen checksum, dus deze is niet gedownload.
+40e42e39	De installatie is niet correct ondertekend, dus deze is verworpen.
+9c9a5b25	De Ollama-installatie is niet voltooid.
+746b37c7	Deze plugin heeft Node.js nodig. Installeer deze vanaf nodejs.org en probeer het dan opnieuw.
+1006812f	Deze plugin heeft uv nodig, dat Python-programma's uitvoert. Installeer deze vanaf docs.astral.sh/uv en probeer het dan opnieuw.
+d72b1465	De plugin heeft een antwoord of inloggegevens nodig dat NEXUS niet kan geven.
+0a7755c0	De plugin heeft te lang gedaan.
+ca97161a	De plugin heeft geen antwoord gestuurd.
+735e1850	De plugin heeft de verbinding vergeten.
+ef67562b	Het antwoord van de plugin is te lang.
+bc0c5dec	De plugin heeft geen programma.
+847cdb37	Het programma van de plugin kon niet worden gestart.
+15b11d79	Er is geen geluid in dat bestand dat Windows kan afspelen.
+40ae2789	NEXUS maakt al aantekeningen.
+bf755e6a	De microfoon wordt gebruikt.
+eb4a6203	Dat is geen telefoonnummer.
+82eb621d	De tabel is leeg.
+0ea7f758	Geef tussen 1 en 100 bestanden, één per regel.
+8b4df91a	De gebruiker heeft geen bestand geselecteerd.
+1b009558	De gebruiker heeft geen map geselecteerd.
+64375494	Bestanden van dit type worden niet zo geschreven.
+aebb008a	Die kolom bevat geen getallen.
+e296fb9a	NEXUS wijzigt geen programma's, scripts of zeer grote bestanden.
+d3af8e52	Alleen platte tekstdossiers kunnen worden gewijzigd.
+a70c00c4	Deze woorden staan niet in het bestand. Er is niets gewijzigd.
+862cce31	Er is geen dergelijk bestand in het archief.
+10604c55	Dat bestand kon niet worden gelezen.
+84b1faac	Pagina's kunnen met 90, 180 of 270 graden worden gedraaid.
+f59f8697	Afbeeldingen kunnen met 90, 180 of 270 graden worden gedraaid.
+c954157a	Onbekende site.
+bdbad38f	Onbekende applicatie.
+7d6bcd62	NEXUS maakt momenteel geen aantekeningen.
+21f9813e	Geen aangesloten model heeft die naam.
+1815f140	De natuurlijke online stem reageert momenteel niet.
+43185eeb	Microsoft Edge is niet geïnstalleerd.
+ab4a94a8	Er is geen online stem voor deze taal.
+06f52963	Er zijn geen rijen om te schrijven.
+609ede0c	Er is niets om op de dia's te zetten.
+cf5259fd	Microsoft Edge is nodig om PDF-bestanden te schrijven en is niet gevonden.
+48af7ce9	De pagina kon niet worden voorbereid.
+5ba8282f	Het schrijven van de PDF duurde te lang.
+4b3cfaac	Microsoft Edge heeft de PDF niet geschreven.
+c3e144c1	Die PDF is beschadigd.
+83770a1e	Die PDF kon niet worden gelezen. Het kan versleuteld zijn.
+43a7ddc7	Die PDF kon niet worden gelezen. Het kan beschadigd zijn.
+c10b1970	Dat beeld kon niet worden gelezen. Het kan beschadigd zijn, of Windows heeft geen lezer voor dit type.
+74537e27	Beelden kunnen worden opgeslagen als png, jpg, bmp, tiff of gif.
+4344b4db	Dat beeld is te groot.
+92871b28	Dat deel ligt buiten het beeld.
+7afeacc4	Windows heeft geen tekstherkenning geïnstalleerd. Voeg een taal toe met handgeschreven en tekstherkenning in de instellingen van Windows.
+da10332c	Het document bevat geen dergelijke pagina.
+3f2415bd	De plugin heeft geen naam.
+b01b17be	De plugin bevat geen acties, geen commando's en geen server.
+c11c1046	De plugin is te groot.
+eb88c9fd	Een instelling van de plugin heeft geen ID.
+f870adb6	Elke actie van een plugin heeft een naam en een beschrijving nodig.
+687cd81a	Een server heeft een adres of een programma nodig.
+2df5b803	Het adres moet beginnen met https://.
+5a6feed8	De naam van de server moet in het adres staan en mag geen placeholder zijn.
+6beeb9e4	Die plugin is niet geïnstalleerd.
+9e8bdf02	Er is geen dergelijke plugin.
+66bf9569	Die plugin heeft geen server.
+4f41267f	Gebruik een adres dat begint met https://. Alleen apparaten in uw eigen netwerk kunnen zonder dit bereikt worden.
+b1b2ddf1	Die plugin heeft niet langer deze actie.
+753a2612	Die actie heeft geen verzoek.
+31f4060d	De dienst leidt door zonder adres.
+af9bac13	De dienst heeft te veel verzoeken gehad. Probeer het later opnieuw.
+cad270f9	De dienst leidt te vaak door.
+73049f7b	Het antwoord van de dienst is te lang.
+61fb40de	De plugin heeft geen actie om uit te voeren.
+7a469d99	Dit is geen plugin en geen adres. Plugins zijn JSON-bestanden.
+dad08b1e	Er is geen server in deze instellingen.
+c59f528d	Deze server kan niet op Windows draaien zonder verdere programma's.
+5c279e2e	Dat verzoek is niet geldig.
+c60adbc1	Dat bijlage is niet meer aanwezig.
+ccec8e1d	Dat Word-document kon niet worden gelezen. Het kan beschadigd zijn of met een wachtwoord beveiligd zijn.
+0b788dae	Die presentatie kon niet worden gelezen. Het kan beschadigd zijn of met een wachtwoord beveiligd zijn.
+ebe25940	Plak eerst de sleutel.
+d7032fc2	NEXUS herkent deze sleutel niet. Kopieer deze nogmaals volledig. Sleutels van andere diensten kunnen in Instellingen, AI Providers worden toegevoegd.
+cc686cd0	Er is geen luidspreker gevonden.
+5e56682b	Dat programma speelt niets af. Het verschijnt hier zodra het een geluid heeft gemaakt.
+800f978c	Er speelt niets af in een programma dat Windows daarover informeert.
+4c2da662	Lokale modus is ingeschakeld, dus online spraak is geblokkeerd.
+5889867c	De gekozen spraakprovider is niet meer verbonden. Kies er een andere in Instellingen, Stem.
+b35db709	De provider heeft geen tekst voor die opname geretourneerd.
+8b6982b2	De limiet van uw sleutel voor deze stem is voor nu bereikt.
+ba4f7d05	De provider heeft geen audio geretourneerd.
+569f9d15	De provider heeft beschadigde audio geretourneerd.
+eb1880d6	Onbekende stijl.
+107ed526	Deze teksten zijn te lang om te vergelijken.
+1886933e	Onbekend formaat.
+67556042	Die tekst is niet in dit formaat.
+8de24339	Dit kan niet met nul berekend worden.
+9e50de4a	Onbekende berekening.
+81b743f5	Gebruik een positief bedrag, 1 tot 1000 personen en een fooi van 0 tot 100 procent.
+19307749	Gebruik een positief bedrag, een jaarlijks tarief van 0 tot 200 procent en 1 tot 1200 maanden.
+fac02415	Gebruik positieve bedragen, een tarief tot 100 procent en 1 tot 100 jaar.
+1b9898bf	Er staan geen getallen in die tekst.
+17f23785	De basis moet tussen 2 en 36 liggen.
+a7b28f42	Dat is geen geheel getal in deze basis.
+f0221663	Geef een kleur zoals #1E9DFF of 30, 157, 255.
+3c5349b5	Geef een tijd zoals 15:30 of 2026-01-31T15:30.
+c188f1f3	Die datum is te ver weg.
+e52f5a9e	Geef een datum in het verleden, zoals 1998-04-23.
+b4e8fefb	Argumenten moeten een object zijn.
+c2cb5bf5	Alleen gewone http- en https-adressen kunnen worden geopend.
+8cd88dac	Windows kon dat item niet openen.
+655e7235	NEXUS opent geen programma's of scripts via deze tool.
+51c990ea	Windows kon dat bestand niet naar de Prullenbak verplaatsen.
+5e6c87c0	Die bestandsnaam kan niet op Windows worden gebruikt.
+d98d0d59	Documenten kunnen .md, .txt, .html of .csv zijn.
+ba69e459	Gebruik een datum en tijd zoals 2026-01-31T09:30.
+2d70d5f3	Die tijd bestaat niet in uw tijdzone.
+389327af	Er is geen workflow met die naam.
+b008e302	Alleen enkele bestanden kunnen worden verwijderd.
+8e271e14	NEXUS is up-to-date.
+be3830f0	Deze editie van NEXUS werkt zichzelf niet bij. Open de releasepagina in plaats daarvan.
+d92e4182	Deze release heeft geen installatiebestand. Open de releasepagina in plaats daarvan.
+040b2690	De gedownloade update is op de schijf gewijzigd, dus deze is niet geïnstalleerd.
+f75ecb82	De spraakmotor is onvolledig.
+a983c761	Het spraakmotorarchief is beschadigd.
+e0261718	Die opname was te kort.
+5b5222c0	Opnames kunnen tot tien minuten lang zijn.
+36230ab8	Offline spraakherkenning is nog niet geïnstalleerd.
+7410fddf	Er is geen spraak herkend in die opname.
+265ccebd	Spraakherkenning duurde te lang.
+9265a529	De spraakmotor kon die opname niet verwerken.
+196f1493	Dat webadres kon niet worden gevonden.
+c11af08f	Dat adres behoort tot een privénetwerk, dus NEXUS leest het niet.
+6a1b3755	De pagina wordt zonder adres doorgestuurd.
+eb4ac28d	De pagina wordt naar een ongeldig adres doorgestuurd.
+28f25b49	Dat adres is geen leesbare pagina.
+709959ad	Die pagina bevat geen leesbare tekst.
+55db4cf1	De pagina wordt te vaak doorgestuurd.
+0b79737e	Noem een stad of plaats. U kunt dit ook instellen in Instellingen, Algemeen.
+889a0295	De dienst heeft een onverwacht antwoord gestuurd.
+f9a2492a	Gebruik valuta-codes van drie letters, zoals USD, EUR of JPY.
+8afd13bd	Gebruik een landcode van twee letters, zoals FR, US of ZA.
+9f9c7102	Geef één woord.
+37cafe66	Geef een onderwerp.
+1b8c33ac	Dat adres is geen RSS- of Atom-feed.
+e1dd2259	De weerdienst heeft een onverwacht antwoord gestuurd.
+ec8b9928	offline
+5a5d6eb3	geblokkeerd
+909c7ecf	voorbereiding
+1debb7a7	Wordt gedownload
+5dc9cb34	Wordt geverifieerd
+eb5f499b	Wordt getest
+dcbbada8	Wordt geïnstalleerd
+daabef22	Netwerkverbinding actief
+23cb2cac	Netwerkverbinding verloren
+616417e4	Gebruikerscommando uitgevoerd
+02c470a2	Bericht verzonden
+ad36dd2c	Systeemcontrole voltooid met waarschuwingen
+abeeffcd	Systeemcontrole voltooid
+fbe6cdf7	Real-time telemetrie gestart.
+0f3845c4	Ollama is klaar.
+2121f4ca	Monitoring voortgezet.
+5fb1d815	NEXUS kan documenten in het lezen.
+a2da0668	API-sleutels zijn niet inbegrepen.
+13413319	Er is een netwerkverbinding beschikbaar.
+d00b3e2f	De netwerkverbinding is verloren.

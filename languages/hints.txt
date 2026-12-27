@@ -1,0 +1,170 @@
+{n} free|unused space
+Free|unused space
+Free space|unused space on the disk
+Free time|leisure, hobbies
+Clear|button: delete the messages
+Reset|button: back to the normal value
+Charge|how full the battery is
+Charging|the battery is being charged
+Charge of the battery. The time left is an estimate by Windows.|how full the battery is
+State|condition
+Level|how important an event is
+Source|where an event comes from
+Due|deadline of a task
+due {d}|deadline of a task
+Length|duration
+Run|button: start it
+Light|bright colours of the screen
+Dark|dark colours of the screen
+Midnight|name of a very dark colour theme
+Amber|colour
+Teal|colour
+Still|not moving
+Engine|software that recognises speech
+Low|little
+Medium|average amount
+High|much
+Map|geographical map
+Place|location of an event
+Kind|type
+All kinds|all types
+Cards|tiles with information on the screen
+Choose cards|tiles with information on the screen
+Choose cards…|tiles with information on the screen
+Look|button: examine it
+Show|button
+Done|button: finished
+done|finished
+Back|button: go back
+Next|button: go forward
+Main|main area of the window
+Key|secret access key
+API key|secret access key
+API keys|secret access keys
+Paste|button: insert the copied text
+Memory|working memory of the computer
+MEMORY|working memory of the computer
+memory|working memory of the computer
+Memories|facts the assistant remembers
+New memory|a fact the assistant remembers
+Memory and history|facts the assistant remembers
+Storage|disk
+STORAGE|disk
+Drives|disks of the computer
+DRIVES|disks of the computer
+List drives|disks of the computer
+Home|house
+Work|job
+Space|the universe, rockets
+News|news of the day
+Money|finance
+Program|computer program
+Programs|computer programs
+Listen|button: play a voice
+Listening|the microphone hears the user
+Listening...|the microphone hears the user
+Speaking|the assistant is speaking
+SPEAKING|the assistant is speaking
+Speak|button: use the microphone
+Start|button: begin
+Stop|button: end it
+Focus session|time of concentrated work
+End session|time of concentrated work
+in focus|time of concentrated work
+wheel|wheel of the mouse
+Mouse|computer mouse
+Empty|button: empty the Recycle Bin
+Turn|button: rotate the page
+Reading|heading: settings for reading
+Seeing|heading: settings for eyesight
+View|appearance of the program
+Arrangement|positions of the tiles
+Branch from here|start a second version of the conversation
+Prompt|text a user gives to an AI
+Saved prompts|texts a user gives to an AI
+Working|busy
+Declined|the user said no
+Pin|keep at the top of the list
+Unpin|no longer keep at the top of the list
+Unfold|open a tile again
+Balanced|neither short nor long
+BALANCED|neither small nor large
+Compact|narrow
+Wide|broad
+Standard|ordinary
+Off|switched off
+None|no key chosen
+none|no key chosen
+text|what an AI model can read
+images|what an AI model can read
+tools|what an AI model can use
+Tools|programs that help
+reasoning|an AI model thinks first
+Reasoning|thoughts of the AI model
+LIVE|shown at this moment
+Live|shown at this moment
+Excellent fit|suits this computer very well
+Good fit|suits this computer well
+LOADED|the AI model is in memory
+ACTIVE|in use
+Export|save as a file
+Import|read from a file
+Back up|button: make a safety copy
+Restore|button: window back to its size
+Minimise|button: hide the window
+Maximise|button: enlarge the window
+Others|other people in a conversation
+You|the user
+YOU|the user
+Throw away|delete notes that were not saved
+Go|button: do it
+Again|button: once more
+Once|one time only, not repeated
+Wait|step: pause for some seconds
+Sum|total of numbers
+Sheets|sheets of a spreadsheet
+Contents|table of contents
+Amounts|sums of money
+COMING UP|next appointments
+Coming up|next appointments
+Uptime|time since the computer was started
+UPTIME|share of time a service works
+Overdue|the deadline has passed
+Setup|preparing the program for use
+Set up|button: prepare for use
+Set it up|button: prepare for use
+Set up a model|button: prepare an AI model for use
+Usage|how much is used
+Alerts|warnings
+Endpoint|web address of a service
+Runtime|program that runs AI models
+Generation|heading: how the AI writes
+CPU Temperature|heat of the processor
+Not available|a sensor is missing
+ready|the program is ready
+Ready|everything is prepared
+READY|the AI model is ready
+STANDBY|the AI model waits
+Found|a microphone was found
+recommended|advised
+RECOMMENDED|advised
+Quick commands|buttons for frequent things
+QUICK COMMANDS|buttons for frequent things
+Local Models|AI models on this computer
+LOCAL|on this computer
+Everyday|for daily life
+Connected|connected services
+Servers|servers for plugins
+{n} more|so many further events that are not shown
+Pages|pages of a document
+Page|page of a document
+Links|web addresses
+Link|web address
+Actions|things the program can do
+Guide|introduction for new users
+Private chat|a chat that is not kept
+Quick actions|buttons for frequent things
+Text|words
+Holidays: {country}|public holidays, not vacation
+Public holidays|days off for everybody, not vacation
+Do not show this at the start|do not show this window when the program starts

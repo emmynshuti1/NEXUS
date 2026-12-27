@@ -9,6 +9,7 @@ import { Emblem, Icon } from './components/Icon'
 import { Markdown } from './components/Markdown'
 import { MeetingBanner } from './components/Meeting'
 import { Header, Sidebar, usePeek } from './components/Shell'
+import { lookAround, SetupBanner } from './components/Setup'
 import { Splash } from './components/Splash'
 import { TalkPanel, TalkView } from './components/Talk'
 import { Tips } from './components/Tips'
@@ -133,6 +134,8 @@ function MicBanner() {
   return <div className="mic-banner" role="status"><Icon name="mic" size={15} />{t('The microphone is open in the small window.')}<button type="button" onClick={() => void call('mic_close', { id: mic.id, finish: false }).catch(() => {})}>{t('Close the microphone')}</button></div>
 }
 
+/** Once for each start, also when the page is written anew in another language. */
+let looked = false
 function Main({ covered: splash }: { covered: boolean }) {
   const { screen, settings, go, rail, tour, set, save, version, open } = useApp()
   useZoom()
@@ -141,14 +144,19 @@ function Main({ covered: splash }: { covered: boolean }) {
   useOutsideKeys()
   const [guide, setGuide] = useState(!settings.firstRunDone)
   useEffect(() => {
-    if (splash || guide || !settings.firstRunDone || settings.seenVersion === version) return
-    void save({ seenVersion: version })
-    open({ kind: 'news' })
+    if (splash || guide || !settings.firstRunDone || looked) return
+    looked = true
+    const news = settings.seenVersion !== version
+    if (news) {
+      void save({ seenVersion: version })
+      open({ kind: 'news' })
+    }
+    if (useApp.getState().ai.state === 'none') void lookAround(news)
   }, [splash]) // eslint-disable-line react-hooks/exhaustive-deps
-  const finish = (to?: { tab?: string; tour?: boolean }) => {
+  const finish = (to?: { tour?: boolean }) => {
     setGuide(false)
     void save({ firstRunDone: true, seenVersion: version })
-    if (to?.tour) { go('dashboard'); set({ tour: true, settingsTab: to.tab ?? 'general' }) } else if (to?.tab) go('settings', to.tab)
+    if (to?.tour) { go('dashboard'); set({ tour: true, settingsTab: 'general' }) }
   }
   useEffect(() => { const h = (e: Event) => { const what = (e as CustomEvent<string>).detail; if (what === 'reset') resetLayout(); else placeBar(what.replace('sidebar_', '') as Way) }; window.addEventListener('nexus-arrange', h); return () => window.removeEventListener('nexus-arrange', h) }, [])
   const View = SCREENS[screen], peek = usePeek(), bar = useBar()
@@ -160,6 +168,7 @@ function Main({ covered: splash }: { covered: boolean }) {
         <Sidebar peek={peek} />
         <main id="main" key={screen} tabIndex={-1}><View /></main>
         <MicBanner />
+        {!guide && <SetupBanner />}
         <MeetingBanner />
         <Dialogs />
         <ZoomHint />
@@ -168,7 +177,7 @@ function Main({ covered: splash }: { covered: boolean }) {
       <Announcer />
       <Tips />
       {guide && !splash && <Guide done={finish} />}
-      {tour && !splash && <Tour done={() => { set({ tour: false }); if (!useApp.getState().ai.model && settings.firstRunDone && useApp.getState().settingsTab !== 'general') go('settings', useApp.getState().settingsTab) }} />}
+      {tour && !splash && <Tour done={() => { set({ tour: false }); if (!useApp.getState().ai.model && settings.firstRunDone && useApp.getState().settingsTab !== 'general') go('settings', useApp.getState().settingsTab); else if (useApp.getState().ai.state === 'none') useApp.getState().open({ kind: 'setup' }) }} />}
     </>
   )
 }
@@ -198,7 +207,7 @@ const Defs = () => <svg width="0" height="0" style={{ position: 'absolute' }} ar
 
 export function App({ view }: { view: 'main' | 'quick' | 'talk' }) {
   const quick = view !== 'main'
-  const { ready, boot } = useApp()
+  const { ready, boot, tongue } = useApp()
   const [err, setErr] = useState('')
   // One opening screen from the first picture until everything is there.
   const [splash, setSplash] = useState(() => !quick && showSplash())
@@ -206,5 +215,5 @@ export function App({ view }: { view: 'main' | 'quick' | 'talk' }) {
   // The window appears with the first picture. The opening screen covers the rest of the loading.
   useEffect(() => { requestAnimationFrame(() => void call('ready').catch(() => {})); void boot(quick).catch((e) => setErr(e.message)) }, [boot, quick])
   if (err) return <div className="fatal" role="alert"><Icon name="alert" size={40} /><h1>{t('NEXUS could not load its data')}</h1><p>{err}</p><button type="button" className="btn primary" onClick={() => location.reload()}>{t('Try again')}</button></div>
-  return <><Defs />{ready ? (view === 'talk' ? <TalkPanel /> : quick ? <Quick /> : <Main covered={splash} />) : !splash && <div className="boot"><Emblem size={72} /></div>}{splash && <Splash done={endSplash} />}</>
+  return <><Defs />{ready ? (view === 'talk' ? <TalkPanel key={tongue} /> : quick ? <Quick key={tongue} /> : <Main key={tongue} covered={splash} />) : !splash && <div className="boot"><Emblem size={72} /></div>}{splash && <Splash done={endSplash} />}</>
 }

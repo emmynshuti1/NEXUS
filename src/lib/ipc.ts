@@ -1,10 +1,12 @@
 import { invoke } from '@tauri-apps/api/core'
 import { listen, type UnlistenFn } from '@tauri-apps/api/event'
 
+import { t } from './i18n'
+
 export interface AppError { code: string; message: string }
 
 export function toError(e: unknown): AppError {
-  if (e && typeof e === 'object' && 'message' in e) return { code: String((e as AppError).code ?? 'error'), message: String((e as AppError).message) }
+  if (e && typeof e === 'object' && 'message' in e) return { code: String((e as AppError).code ?? 'error'), message: t(String((e as AppError).message)) }
   return { code: 'error', message: String(e) }
 }
 

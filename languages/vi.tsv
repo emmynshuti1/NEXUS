@@ -1,0 +1,3155 @@
+0ac8a560	Đặt lại
+6aa63f4e	Microphone đã mở. Hãy nói “Nexus” và yêu cầu của bạn.
+cd03e04b	Tắt
+5f92a369	Microphone đang mở trong cửa sổ nhỏ.
+08278a70	Đóng microphone
+c7af44e6	Bỏ qua nội dung
+db430c48	Đã sao chép văn bản
+90d5317c	Cuộc trò chuyện mới
+cd86acc3	Đóng
+9a1d0a1f	Hỏi bất cứ điều gì. Nhấn Escape để ẩn cửa sổ này.
+bd4d0faa	NEXUS không thể tải dữ liệu của mình
+213e90fa	Thử lại
+effc114d	Ảnh của bạn đã được thay đổi.
+197736c1	Đặt ảnh của bạn
+35afca3b	Hủy
+2b439daa	Sử dụng ảnh này
+f4a33e89	Không thể hiển thị ảnh đó.
+355e5cac	Ảnh. Kéo nó, hoặc sử dụng các phím mũi tên.
+d2d4c574	Kích thước ảnh
+5e43ae4a	Ảnh được lưu trên máy tính này.
+1df0eb9f	Thay đổi ảnh
+7a138429	Thêm ảnh
+3a0663bd	Tên của bạn
+fdd15019	Tùy chọn
+21a5901d	Gỡ bỏ
+f0841f5d	Tên và ảnh của bạn sẽ xuất hiện trong cuộc trò chuyện và ở đầu. Tên cũng được thông báo cho mô hình đang hoạt động.
+3e8c4150	"{name}" đã được di chuyển.
+11364e1c	Cột đã thay đổi phía.
+828f3e64	Thay đổi kích thước của "{name}"
+27769f40	Kéo để thay đổi kích thước
+0de154bb	Di chuyển cột sang phía này
+8ae464f2	Hoán đổi vị trí
+954dbe1b	Đặt vào đây
+0872da01	Để ở đây
+89991387	Thả ở bất cứ đâu. Ở giữa thẻ cả hai sẽ đổi chỗ, ở cạnh nó sẽ di chuyển vào. Esc hủy.
+0107f1ed	Thanh bên đã được di chuyển.
+a2e5d767	Thanh bên
+045aee3c	Bên trái
+fe723009	Bên phải
+11b4fce4	Một lần
+9b1b9086	Mỗi ngày
+eb96947d	Mỗi ngày làm việc
+bcb1a2a0	Mỗi tuần
+30c82d87	Hai tuần một lần
+cb5eaf92	Mỗi tháng
+1a1b3f6d	Mỗi năm
+5b9462e0	Không nhắc nhở
+2d85d9eb	Khi bắt đầu
+760db551	{n} phút trước
+312a01f9	1 giờ trước
+c95666d5	1 ngày trước
+1a28c026	Cả ngày
+9e52653f	Lịch
+c2954bc2	Quay lại
+e7c0775e	Hôm nay
+dce2da08	Tiếp
+eee8d2fe	Tìm sự kiện
+5e4baa18	Xem
+a8761ba5	Tháng
+55f2e27d	Tuần
+8d2937a1	Danh sách
+798afab1	Sự kiện mới
+87b576a4	Lịch
+e1eb54ff	Nhiệm vụ và lời nhắc
+98870012	Thêm lịch
+84c8d19e	Nhập lịch của bạn từ Google, Outlook hoặc Apple, hoặc các ngày lễ công cộng của quốc gia bạn.
+81bbcfdf	Không tìm thấy sự kiện nào
+c80631f3	Đổi tên
+0fe07306	Tên
+4d2d5d68	Lưu
+96dccdac	Màu tiếp theo
+f8bad986	Bật lời nhắc
+9e38cee8	Tắt lời nhắc
+e9601784	Cập nhật ngay
+66b4551e	Lịch đã được cập nhật.
+88fb5f3e	Lưu dưới dạng tệp
+f96d7856	Lịch đã được lưu.
+10e6498b	Xóa {name} không?
+efc4d2b6	{n} sự kiện của nó đã được xóa khỏi NEXUS.
+e144a41f	Nó sẽ biến mất khỏi NEXUS. Bản gốc vẫn giữ nguyên.
+8b13d930	Đã cập nhật vào {when}
+426f93d3	Lịch của tôi
+aacb3c6c	Chưa đạt
+d4d9a89b	Tùy chọn của {name}
+5f86c1c8	Không có tiêu đề
+a7ac0303	{n} mục
+bde06ffc	{n} mục khác
+66ea2973	Không có sự kiện nào trong ngày này.
+9b40d67a	Giờ trong tuần
+0fa52ba0	Chưa có lịch trình nào
+6aa11692	60 ngày tới trống.
+62fada34	Sự kiện đã bị xóa.
+ccbb4457	Xóa “{name}”?
+5797ea6a	Xóa
+45d5f89b	Giúp tôi chuẩn bị cho sự kiện này.
+3d146927	Tất cả các lần lặp đã bị xóa.
+a825d3ad	Sự kiện đã bị xóa.
+646cadcd	Xóa tất cả
+939772b4	Chỉ mục này bị xóa. Các lần lặp khác vẫn giữ nguyên.
+9bf31b38	Chỉ xóa mục này
+bf6f2b9c	Đã sao chép vào lịch của bạn.
+307ea332	Sao chép vào lịch của tôi
+86902dbb	Chuẩn bị với NEXUS
+29569b13	Chỉ thay đổi cái này
+051e56c2	Thay đổi tất cả
+a1de2fdd	Thay đổi
+f6c490db	Lặp lại
+1ce08471	đến {date}
+44a7f051	Bản đồ
+2829a33f	Tham gia cuộc họp
+8f98dc50	Như trước
+0d15c5a7	Sự kiện đã thay đổi.
+608ff669	Đã thêm sự kiện.
+252a8825	Thay đổi sự kiện
+24d471a9	Tiêu đề
+c6f86856	Cả ngày
+05122297	Bắt đầu
+fe231bbb	Kết thúc
+e69c70bf	Thời gian kết thúc phải sau thời gian bắt đầu.
+06626d4a	Lặp lại
+ad4f400f	Cho đến (có thể để trống)
+b367b4af	Nhắc nhở
+9ad2489c	Địa điểm
+8e08e589	Liên kết
+1440c15d	Ghi chú
+0610f197	Trên calendar.google.com, mở Cài đặt, chọn lịch ở bên trái và sao chép “Địa chỉ bí mật ở định dạng iCal”. Đối với tệp, chọn Cài đặt, Nhập và xuất, Xuất.
+686ed0d0	Trên outlook.com, mở Cài đặt, Lịch, Lịch được chia sẻ. Dưới “Xuất bản lịch”, chọn lịch và “Có thể xem tất cả chi tiết”, xuất bản và sao chép liên kết ICS.
+9b5eef00	Trong ứng dụng Lịch, nhấn vào biểu tượng bên cạnh lịch, bật “Lịch công khai” và sao chép liên kết.
+1373c598	Từ tệp
+fd095420	Tệp .ics, hoặc .zip của Google. Bạn cũng có thể thả nó vào cửa sổ.
+ef68cfc4	Từ địa chỉ
+d1ff2ad7	Tự động cập nhật. Chỉ đọc.
+61133895	Ngày lễ công cộng
+c0c353bc	Cho {n} quốc gia.
+ac9fac4c	Lịch trống
+385eae7c	Dành cho các sự kiện bạn tự viết.
+9dc3aa14	Thêm
+8deab04c	Lịch đã được thêm.
+a27884bf	Địa chỉ của lịch
+f69d1cc9	Chế độ chỉ cục bộ đang bật.
+57d3b2e8	Địa chỉ được lưu như mật khẩu trong Windows và đọc lại mỗi giờ.
+2d3b0da7	Tôi tìm nó ở đâu trong {name}?
+c4c6ba8a	Ngày lễ: {country}
+36007daf	Các ngày lễ đã được thêm.
+04f4fe71	Quốc gia
+7fc28d8c	Đọc từ lịch ngày lễ công cộng của Google.
+99fba30d	{a} sự kiện mới, {b} được làm mới.
+ee0d2c54	Đã thêm {n} sự kiện.
+ff6b7f10	{n} sự kiện
+22221217	{n} lần lặp lại
+63df30a4	Vào lịch nào
+024a6e61	Lịch mới
+573e0af4	Nhập
+5278978b	SẮP TỚI
+67ef1dc1	Nói “nhắc tôi lúc 3 giờ chiều để tập thể dục”, hoặc thêm tác vụ có thời gian.
+4de1b42a	GHI CHÚ
+e7c3d42b	Xem tất cả
+016b95c5	Viết ghi chú và nhấn Enter
+788c7123	Ghi chú mới
+a561003e	SỨC KHỎE MÁY TÍNH
+0ec24245	Chi tiết
+b2bd6b41	Điểm {n} trên 100
+e7516795	Mọi thứ đều ổn
+42c980e8	TIN NHẮN ĐÃ LƯU
+193034eb	Chưa có gì được lưu
+65b26725	Mở menu của một tin nhắn và chọn “Lưu tin nhắn”.
+5861c5e6	CÁC LOẠI SỰ KIỆN
+07cce6a1	Chưa có hoạt động nào
+a7098989	CHƯƠNG TRÌNH HÀNG ĐẦU
+c4253b6b	Chương trình
+58f879ce	Bộ nhớ
+53af8357	Đang tải
+77d7f70c	Ổ ĐĨA
+e968ba80	Còn {free} trên tổng số {total}
+d50e04d5	Không khả dụng
+5cb9de83	NEXUS đã đóng
+b2ce827b	Không có dữ liệu
+0bdc3965	NEXUS đã đóng hoặc máy tính đang ở chế độ ngủ.
+0ead9bf6	Tệp đính kèm
+c39f2b52	Đang ghi lại lời nói trong {name}…
+d9084d19	Xem {name}
+96b9c4d9	Hiển thị tệp cùng các trang, bảng hoặc hình ảnh. Bạn có thể tìm kiếm và hỏi về bất kỳ phần nào.
+fc29aaec	Chỉ phần đầu
+feab7316	Xóa {name}
+70104d76	Đang mở micro.
+0d76b810	Dừng lắng nghe
+308a798d	Đang nhận dạng giọng nói
+957f6511	Nhấn giữ để nói
+31613029	Nói
+971550f3	Lệnh
+06e059f8	Nhấn giữ nút khi bạn nói, và thả ra để gửi lời nói của bạn vào ô tin nhắn.
+b4d3cc6b	Nhấn một lần và nói. Lời nói của bạn sẽ xuất hiện trong ô tin nhắn sau một khoảng dừng ngắn.
+f45f85eb	Tôi nghe bạn đây…
+0441b098	Đang lắng nghe...
+40c7c6ff	Hỏi {name} bất cứ điều gì...
+3028f266	Tin nhắn cho NEXUS
+6583f403	Dừng tạo
+5ec7fe37	Kết thúc phản hồi. Những gì đã viết sẽ được giữ lại.
+f28e14cf	Gửi
+98b50419	Enter gửi, Shift và Enter bắt đầu dòng mới. Gõ dấu gạch chéo cho các lệnh.
+2c04fde6	Cài đặt giọng nói
+ab766b3d	Microphone, ngôn ngữ, giọng nói và tốc độ.
+459ab6e8	Cài đặt trợ lý
+873c321a	Nhà cung cấp AI, khóa và cách NEXUS trả lời.
+5ee2b49c	Cuộc trò chuyện mới
+1562e49f	Bắt đầu một cuộc trò chuyện trống. Cuộc trò chuyện hiện tại sẽ được giữ lại.
+8b242db1	Mới
+e099f4b8	Xóa trò chuyện
+7228d193	Xóa tất cả tin nhắn trong cuộc trò chuyện đang mở, sau khi hỏi bạn.
+04a57fc2	Xóa
+04e932a5	Hỏi về màn hình của tôi
+b6fb762a	Chụp ảnh màn hình mà không cần NEXUS và đính kèm vào câu hỏi của bạn.
+01ac02eb	Đính kèm tệp
+6c79dcd1	Tài liệu, bảng, slide, sách, email, kho lưu trữ, mã, hình ảnh, bản quét và bản ghi. Bạn cũng có thể thả tệp vào cửa sổ.
+ad13f1e5	Thiết lập nhận dạng giọng nói
+1dd4ab8a	Đang lắng nghe
+aed3746f	Mở trong NEXUS
+64e3a354	Không có gì để xóa.
+0c38ccf1	Xóa cuộc trò chuyện này?
+b3a42094	Tất cả tin nhắn trong cuộc trò chuyện này sẽ bị xóa vĩnh viễn. Bản thân cuộc trò chuyện vẫn được giữ lại.
+27d1a499	Giọng nói
+5e995876	Đọc phản hồi thành tiếng
+799cde92	NEXUS nói các phản hồi và ghi lại chúng cùng với giọng nói.
+263ad98a	Trò chuyện với NEXUS
+0467bfb7	Cuộc trò chuyện bằng giọng nói: NEXUS lắng nghe, trả lời thành tiếng và lắng nghe lại.
+36a21839	Hệ điều hành
+e045ef67	Bộ xử lý
+e789e89f	Lõi và luồng
+590c76e2	Kiến trúc
+b62b9fa8	Đồ họa
+34eddf06	Lưu trữ
+00182f97	{n} trống
+66f6a78c	Tên máy chủ
+f368a574	Địa chỉ IP
+28a1effd	Không kết nối
+42d976f9	Thời gian hoạt động
+e97fe308	Thông tin hệ thống
+8c3cd259	Kiểm tra hệ thống hoàn tất.
+7282beff	Chạy kiểm tra hệ thống
+d95d7a9b	Đã sao chép vào bộ nhớ tạm.
+658f3664	Sao chép
+840ae12e	Pin
+ed90e891	Sạc
+1deca496	Trạng thái
+238b7be2	Đang sạc
+3d70e596	Đã cắm nguồn, không sạc
+2838047d	Dùng pin
+bbed1728	Thời gian còn lại
+2a6b050c	Đã kết nối nguồn điện
+42ef6841	Windows vẫn đang ước tính
+01ea5f73	Không phát hiện pin
+4e3c51a0	Máy tính này chạy bằng nguồn điện lưới.
+6974ad65	Mạng
+005ef20f	Trạng thái
+7bf69370	Đã kết nối
+f33919a0	Mạng (Tải xuống)
+5be330ff	Mạng (Tải lên)
+efd604d5	Nhiệt độ
+a8bb3e7b	Vùng nhiệt hệ thống
+e449a7dd	Windows báo cáo vùng nhiệt ACPI nóng nhất. Nó theo sát bộ xử lý nhưng không phải là đọc lõi trực tiếp.
+4e7b9c5d	Không có cảm biến nhiệt độ nào
+c54a16dc	Máy tính này không cung cấp thông tin nhiệt độ cho các ứng dụng thông thường.
+f246563a	Danh sách tiến trình
+c7c6dc23	Sử dụng ổ đĩa
+71b0d335	Ổ đĩa cục bộ
+4f2e90ce	Đã sử dụng {a} của {b}
+4240742e	Di động
+120ba9e3	Nhiệm vụ đã được thêm vào dòng thời gian.
+7f39354a	Bắt đầu nhiệm vụ mới
+1812b769	Thêm nhiệm vụ
+76ef3d8c	Nhiệm vụ
+4d37a6d5	Hạn
+5c1fb54d	Nhắc tôi vào thời điểm đó
+27419f56	Không gian làm việc
+dcb2c5cf	Không có tin nhắn đã lưu
+f5f493c5	Vui lòng chọn “Lưu tin nhắn” trong menu trả lời để tìm thấy nó ở đây.
+395ad4f0	Xóa khỏi mục đã lưu
+c2c45cd3	Chọn lệnh nhanh
+b5eca605	Khôi phục mặc định
+f3d04a30	Đã chọn {n} trong số {max}. Chúng xuất hiện trên bảng điều khiển theo thứ tự này.
+29742e5c	Hiển thị
+538b10e9	Mở
+a7b2cec3	Hoàn thành
+75afe364	Tất cả
+662057e2	Nhiệm vụ mới
+c0de4da0	Đánh dấu {title} là đã xong
+7d78a70f	Hạn {d}
+2617e173	Xóa {name}
+d56209fe	Không có nhiệm vụ nào
+e1ee016b	Nhắc tôi về...
+b6813586	Nội dung nhắc nhở
+dfe4e404	Thời gian
+bd972d69	Không có nhắc nhở
+ed11243b	NEXUS phải đang chạy, hoặc trong khay hệ thống, để hiển thị chúng.
+c646a2c9	Tìm kiếm
+c8145bfc	Chưa có gì ở đây.
+3e142d5e	Văn bản
+d80bd052	Lời nhắc bạn muốn sử dụng lại
+e43732b2	Nhập vào đây
+ba1c5c94	Sử dụng
+99b59fb3	Chọn hoặc tạo ghi chú
+50332a11	Chọn hoặc tạo lời nhắc
+e7c1c62c	{name} đã hoàn thành.
+66de7a09	Mô tả
+0b402beb	Bước {n}
+7e12f48a	Giây
+e6379e41	Lên
+2b87faa8	Xuống
+4f981135	Xóa bước
+7d64a582	Sử dụng {{previous}} trong văn bản để chèn kết quả của bước trước đó.
+3a3160ce	Thêm bước
+d5897c1c	Quy trình làm việc chạy các bước của bạn theo thứ tự. Không có gì trong đó được viết bởi mô hình.
+4ac1594a	Quy trình làm việc mới
+07f1a115	Bước {a} của {b}
+4193e800	{n} bước
+3f7f8312	Chạy lần cuối {d}
+4b7f7705	Dừng
+8d57e66a	Chạy
+4688b082	Chỉnh sửa {name}
+881646ee	Chưa có quy trình làm việc nào
+b83802af	Kiểm tra buổi sáng
+133575fe	Kiểm tra máy tính và báo kết quả cho bạn
+8714c8dd	NEXUS đã kiểm tra hệ thống của bạn.
+b3281865	Thêm ví dụ
+2b40c01b	Chưa có thư mục nào được cấp quyền
+7e60811f	Chọn các thư mục mà NEXUS có thể đọc. Chúng chỉ được lập chỉ mục trên máy tính này.
+45de88b6	Mở Cài đặt
+f1826f2c	Tìm kiếm trong tài liệu của bạn
+a20c0841	Không có tài liệu nào khớp
+75424172	{n} tài liệu đã được lập chỉ mục.
+3dacce70	Đang kiểm tra các bản phát hành của GitHub...
+2424aa8c	Phiên bản {v} đã sẵn sàng để cài đặt
+31a2e5cc	Phiên bản {v} đã có sẵn.
+8ea472c3	Đây là phiên bản mới nhất.
+4f0e0677	Kiểm tra ngay
+f4fff886	Khởi động lại và cài đặt
+1a99173f	Tải xuống và cài đặt
+1d044433	Mở trang phát hành
+8eb6a06d	Bản sao NEXUS này chưa được cài đặt, vì vậy nó không thể tự thay thế. Các phiên bản mới có trên trang phát hành.
+eb33e46a	Các phiên bản mới
+c796e422	Đã tải về nền và cài đặt khi NEXUS đóng. Dữ liệu của bạn được giữ lại.
+7c7942be	Bạn được thông báo, và chỉ cần một cú nhấp chuột là tải về và cài đặt.
+927603f6	Chỉ có dấu ở trên. Không tải về gì cả.
+ac4097b9	Cài đặt tự động
+9052fefa	Hỏi tôi trước
+738985ac	Chỉ báo cho tôi
+30b9ed9b	Kiểm tra các phiên bản mới thường xuyên
+345210c7	Bao gồm các bản phát hành xem trước
+754fdf1d	Mọi bản tải về đều được so sánh với mã kiểm tra mà GitHub công bố trước khi cài đặt.
+9c238977	XEM TRƯỚC
+e8b2eeaf	Không có ghi chú.
+eb656aae	Dữ liệu đã chọn đã bị xóa.
+9fc113e6	Xóa Dữ liệu
+b283eca6	Vâng, xóa vĩnh viễn
+97a78547	Xóa đã chọn
+3f80be21	Chọn những gì cần xóa khỏi máy tính này. Thao tác này không thể hoàn tác. Hãy sao lưu trước nếu bạn không chắc chắn.
+2a845604	Nhấn nút một lần nữa để xác nhận.
+b89df01a	Trợ giúp
+12f8f721	Tài liệu
+51325705	Báo cáo sự cố
+b71310f9	Bắt đầu tham quan
+e96abc15	Hiển thị vị trí mọi thứ.
+f8d22287	Tất cả các phím tắt
+f7b604e7	Những gì mới
+265898b1	Phiên bản mới nhất trong nháy mắt.
+47bf133c	Nghe và nói, trực tuyến hoặc ngoại tuyến.
+0ae8097f	Bắt đầu
+678a3e96	Nhập vào thanh ở dưới cùng của bất kỳ màn hình nào. Shift+Enter tạo dòng mới. Kéo thả tệp ở bất cứ đâu để đính kèm.
+753c893a	Nhập / để xem các lệnh và các gợi ý đã lưu của bạn. Hầu hết chúng hoạt động mà không cần mô hình AI.
+27d1a714	Bàn phím
+861f56b2	Mở NEXUS
+ca291cd4	Trợ lý nhanh
+e2b2a50e	Tìm kiếm mọi thứ
+304ff7fb	Không có
+ebfa87e7	Quyền riêng tư
+26bccc3a	Các mô hình cục bộ trả lời trên máy tính này và không có gì rời khỏi nó. Các nhà cung cấp trực tuyến chỉ được sử dụng sau khi bạn thêm một nhà cung cấp và chọn mô hình của nó.
+98e7ee8f	Nhật ký hệ thống
+d02b533f	Sự kiện
+61e2a3f8	Nguồn
+afb3e591	Danh mục
+4155597d	Mức độ
+199573cf	Cuộc trò chuyện
+2b6b68db	Tìm tiêu đề và tin nhắn
+a280d269	{n} tin nhắn
+1eb1155e	Tùy chọn cho {title}
+79ed1c6f	Không có cuộc trò chuyện nào phù hợp
+204fdb6e	So sánh các mô hình
+d57a0a54	So sánh
+cfbbef5b	Lời nhắc
+8c327ee8	Vui lòng cài đặt hoặc thêm ít nhất hai mô hình để so sánh.
+205ccf0a	Mô hình {n}
+16ff8b97	{n} token
+356b923a	Thông báo của bên thứ ba
+9d641a26	Cuộc trò chuyện
+9e75940c	Hoạt động
+84271173	Hỏi NEXUS: “{q}”
+ce1a64ad	Tìm kiếm hoặc chạy lệnh
+9cf82695	Kết quả
+8a6979e4	Đã lưu
+2afe0c37	Thư mục “{name}”
+710ce32b	Xóa thư mục?
+ca52871e	Các cuộc trò chuyện vẫn được giữ lại. Những gì bạn đã viết cho NEXUS về thư mục này sẽ bị xóa.
+3458f736	Xóa thư mục
+3c72b50c	NEXUS cần biết về điều này
+615eb418	Ví dụ: Đây là về luận văn của tôi về xói mòn đất. Trả lời bằng tiếng Pháp, nêu tên nguồn và tuân theo phong cách APA.
+ef1f86c6	Điều này áp dụng cho mọi câu hỏi trong thư mục này, vì vậy bạn không cần giải thích lại. Xóa thư mục sẽ giữ lại {n} cuộc trò chuyện của nó.
+483075a5	Cập nhật
+3dd221a5	Cho phép hành động này?
+6a7b5b60	Không cho phép
+fc1f469a	Cho phép tất cả các bước trong cuộc trò chuyện này
+30a775e2	Cho phép trong cuộc trò chuyện này
+1de36893	Cho phép một lần
+9dd51172	Mô hình AI yêu cầu NEXUS thực hiện điều này. Chỉ cho phép nếu nó phù hợp với điều bạn muốn.
+b21654fe	Tất cả các bước có nghĩa là: NEXUS có thể đọc và vận hành các chương trình khác cho cuộc trò chuyện này mà không cần hỏi mỗi lần. Nó vẫn hỏi trước khi gửi, mua hoặc xóa bất cứ thứ gì. Di chuyển chuột để tiếp quản, nhấn Esc hai lần để dừng.
+3352afdc	Đang chờ
+452925ec	Đang chạy
+ec88aab2	Đã hoàn thành
+5579c3d4	Thất bại
+a62b09bc	Đã hủy
+fdb25855	Thông tin
+37c4fc8f	Cảnh báo
+f38d9cf1	Lỗi
+99bf7f3c	Đang chờ
+f4748112	đã hoàn thành
+3017562e	Chúc ngủ ngon
+e9461a30	Chào buổi sáng
+183e60ec	Chào buổi chiều
+f1e04bf4	Chào buổi tối
+8c82e9f2	Giải phóng dung lượng
+f7fd1517	Cài đặt nguồn
+9ecf41c9	Hiển thị chương trình
+d1571f8e	Trống
+f75d96fe	Xóa Thùng rác?
+93c5a1d2	Mọi thứ trong đó sẽ bị xóa vĩnh viễn.
+7bbd07a5	Thùng rác đã trống.
+9a634e55	Không có gì cần chú ý.
+f691d28a	ngày
+dafcf969	Điểm sức khỏe {n} trên 100
+3101cf5e	Sức khỏe máy tính
+5162fccf	Kiểm tra lại
+a49cb0af	Máy tính này hoạt động tốt.
+94ee035e	Một vài điều sẽ giúp máy tính này tốt hơn.
+5182ba4b	Máy tính này cần được chú ý.
+bb725971	cảm thấy như {n}
+4409f606	Dữ liệu thời tiết từ Open-Meteo.com
+9ec2cf82	Tại {place} là {n} độ, {sky}.
+fd0fbc18	Hôm nay đến hạn
+5779b569	Hôm nay không có nhiệm vụ nào đến hạn.
+e240f62b	Quá hạn
+cf7c064d	Trong lịch của bạn
+4841b654	Lời nhắc
+2a5da106	Đọc to
+63e56357	{a} nhiệm vụ mở, {b} hoàn thành hôm qua.
+05df7b46	Thời tiết đang tắt ở chế độ chỉ cục bộ.
+718560a5	Vui lòng thêm thành phố của bạn trong cài đặt để xem thời tiết tại đây.
+e3ad061f	Phiên tập trung đã kết thúc. Đã đến lúc nghỉ ngơi.
+3bed1d2b	Phiên tập trung
+7ed2622a	Phiên tập trung, còn {n}
+71057472	Kết thúc phiên
+e4a965ba	Tập trung vào một việc.
+cc5e1935	Thời lượng
+0a374e03	{n} phút
+36d9968e	Phút
+153f8a8d	Bạn sẽ làm gì?
+00f80204	Thông báo sẽ đợi đến cuối. Nhắc nhở vẫn sẽ gửi đến.
+2f2dd703	Thông tin chi tiết của bạn
+8fd4b30a	Chưa có gì để hiển thị
+d979e1be	Việc bạn sử dụng NEXUS sẽ xuất hiện ở đây sau các tin nhắn đầu tiên.
+0334df12	tin nhắn trong 12 tuần
+423d554e	ngày liên tiếp
+c7cf1ac5	từ đã viết
+2f4acb90	nhiệm vụ đã hoàn thành
+fc58e38e	Tập trung
+a299e1c8	tin nhắn đã lưu
+a9e42092	12 tuần qua
+286d8b9d	{n} tin nhắn trong 12 tuần qua
+70a27853	Thời gian trong ngày
+58bb93b7	Hoạt động nhiều nhất vào khoảng {h}:00
+01cd0fab	Các mô hình
+e65fb504	Hành động
+47bb036d	Đã đếm trên máy tính này khi bạn mở chế độ xem này. Không gửi đi đâu cả.
+46db8732	Thay đổi lối tắt
+880c1535	Tìm lối tắt
+2b1d9b64	Chuột
+62399752	Phóng to
+1c324cfc	Bánh xe
+0d154e48	BẢNG TIN HOẠT ĐỘNG TRỰC TIẾP
+ccb0bed0	DÒNG HOẠT ĐỘNG
+45424caf	TRỰC TIẾP
+881c63cf	Trực tiếp
+35cb555f	HÀNH ĐỘNG NHANH
+0d9de45c	Bộ xử lý, bộ nhớ, đồ họa, lưu trữ và phiên bản Windows.
+908595bd	Hướng dẫn, chuyến tham quan, lối tắt và câu trả lời cho các câu hỏi thường gặp.
+0c041e6c	Chưa có gì được ghi lại.
+45570065	Tối
+fc321421	Nửa đêm
+8ad2f8cf	Sáng
+94a0f307	Giống Windows
+e9dd1fed	Xanh dương
+2429cabf	Xanh mòng két
+a953c75c	Xanh lá
+f03bdf12	Tím
+8bb8038d	Hồng
+15903060	Hổ phách
+4eaf7c92	Chủ đề
+ac7ce48d	Màu nhấn
+7fa7d2d5	Màu riêng
+7ef0ee25	Màu nhấn riêng
+47889d0f	Chào mừng đến với NEXUS
+780ede26	Trợ lý và trung tâm điều khiển của bạn cho máy tính này. Hãy để chúng tôi thiết lập nó trong một phút.
+9a73db9b	Ngôn ngữ
+a9692818	NEXUS nên suy nghĩ như thế nào?
+a4c06b27	NEXUS cần một mô hình AI trước khi có thể trả lời. Hãy chọn một trong hai cách, và NEXUS sẽ lo phần còn lại.
+20c07483	Luôn cách một phím
+ca8617c0	Các phím tắt này hoạt động trong mọi ứng dụng.
+f8b0b94a	Một cửa sổ nhỏ cho một câu hỏi, bất kể bạn đang làm gì.
+512900d7	Nói và lắng nghe, không cần gõ. Hoạt động bên trong NEXUS.
+aec59911	Ngay cả khi NEXUS đã đóng
+a78ed94a	Một trợ lý nhỏ không có cửa sổ khởi động cùng Windows và chờ hai phím tắt đầu tiên. Nó sử dụng vài megabyte và không bao giờ trực tuyến.
+2d1d4ed0	Cá nhân hóa nó
+7f7080de	Mọi thứ thay đổi cùng lúc, vì vậy hãy thử xem.
+2c041143	Cỡ chữ
+069aeeb1	Phông chữ, thị lực màu, độ tương phản và nhiều hơn nữa có trong Cài đặt, Trợ năng.
+0f052b9d	Sẵn sàng, {name}
+0bca3294	Sẵn sàng
+fe925b4a	Một chuyến tham quan ngắn sẽ cho bạn biết mọi thứ ở đâu. Bạn có thể bắt đầu lại bất cứ lúc nào từ mục trợ giúp.
+0c42b5af	Thiết lập AI ngay
+48dc7a50	Bắt đầu sử dụng NEXUS
+c197c7e2	Bỏ qua
+19616170	Kết thúc chuyến tham quan
+8dd31791	Xong
+83c2c3bb	Mới trong NEXUS {v}
+ab43d664	Tiếp tục
+7ab7cde4	{n} ngôn ngữ
+1f17b169	Tìm ngôn ngữ
+29814279	Chưa dịch. Chọn một cái, và mô hình AI của bạn có thể dịch nó.
+2d107cdd	Không có ngôn ngữ nào phù hợp.
+6a95eda7	Số cho biết đã dịch bao nhiêu. Phần còn lại bằng tiếng Anh cho đến khi mô hình AI của bạn hoàn thành, xem Cài đặt, Chung.
+13e38798	Đã dịch {n} văn bản.
+192b48da	Dịch bằng mô hình AI của bạn?
+67f5f7ea	{model} dịch giao diện sang {name}. Chỉ gửi văn bản của các nút, không có gì của bạn. Mất vài phút và tối đa {n} yêu cầu.
+78e3e875	Dịch
+f3cf0edd	Bản dịch này được thực hiện cẩn thận bởi con người.
+6418c1ef	Bản dịch này được thực hiện bằng máy và có thể có lỗi. {n}% đã được dịch.
+4156cadd	Bạn có {n} văn bản.
+45534c10	Cải thiện với mô hình AI của tôi
+1b638e95	Sửa văn bản
+2d1922de	Đã đọc {n} văn bản.
+5c395d08	Đọc tệp
+ae0ab8fe	Đã lưu.
+f521bb80	Hoàn tác tất cả các chỉnh sửa?
+f3e71992	Các văn bản của bạn cho ngôn ngữ này đã bị xóa.
+0650c681	Hoàn tác
+963b3786	Hoàn tác tất cả
+2e94d725	Tìm một văn bản bạn đã thấy và viết nó tốt hơn. Lời của bạn sẽ đứng trước những gì NEXUS đưa ra. Gửi tệp đến dự án trên GitHub nếu mọi người nên có.
+60b1c400	Tìm văn bản
+f9316cf4	mã
+8dc21305	Đã sao chép
+d2477e6f	trang {n}
+b0620e11	Tệp đó chưa được đính kèm vào cuộc trò chuyện này.
+d3cbf8bb	Hiển thị trang này
+b35135fa	hình ảnh
+26f38071	xong
+bfbdbd26	chưa xong
+8e8d7511	NEXUS ghi lại những gì được nói
+2a407f56	Đang ghi chú cuộc họp…
+dd8654c5	Từ ghi chú cuộc họp
+d82ed17b	Đã thêm {n} tác vụ.
+5c0043b8	Bắt đầu ghi chú
+5c6ea712	Xóa các ghi chú này?
+1f533bc3	Những gì đã được ghi lại sẽ bị xóa.
+02e429c3	Xóa
+a0d29314	Chạy ngầm
+b9a8e44c	Dừng và tóm tắt
+7f92cffe	Thêm {n} tác vụ
+57687af3	Mở trong ghi chú của tôi
+35c6ef1b	Ghi chú cuộc họp
+d6c8e5c1	NEXUS lắng nghe micro của bạn và âm thanh của máy tính này, ví dụ như cuộc gọi trong Teams, Zoom hoặc trình duyệt. Nó ghi lại ai đã nói gì, và tóm tắt các quyết định và tác vụ vào cuối.
+b834558b	Bản ghi âm không bao giờ được lưu, chỉ có lời nói.
+e949fa59	Không ai tham gia cuộc gọi của bạn, và những người khác không thấy gì.
+5c241ff6	Hãy nói với những người khác rằng bạn đang ghi chú bằng máy. Ở nhiều quốc gia bạn phải làm vậy.
+14271e58	Các từ được nhận dạng trên máy tính này.
+394f0f98	Các từ được nhận dạng bởi công cụ đã chọn trong Cài đặt, Giọng nói.
+0583096b	Bản ghi
+b5bdd13c	Bạn
+69bad712	Người khác
+6c2388bd	Các từ đầu tiên sẽ xuất hiện sau khoảng nửa phút.
+d1d746ab	Hình ảnh
+ef46255c	Công cụ
+c258fb47	Lý luận
+395c1d30	{n} ngữ cảnh
+ddc97324	Thay đổi mô hình
+f605b909	Hiển thị tất cả các mô hình của nhà cung cấp và của máy tính này.
+68704aed	CHỌN MÔ HÌNH
+13a00924	Tìm một mô hình
+ca8edaf5	trên máy tính này
+8f73308a	trực tuyến
+d9867a4a	TRỰC TUYẾN
+2db52a46	Chưa có nhà cung cấp nào sẵn sàng.
+702992c4	Quản lý mô hình
+530aa88c	Khi còn chỗ
+ad4bbd04	Luôn luôn
+b2ff2b29	Không bao giờ
+77fde519	Bạn cũng có thể kéo nó bằng đường kẻ ngắn ở trên cùng và thay đổi độ rộng ở cạnh.
+1c5c36fb	Còn trống
+a5f1c79c	Các thẻ bên cạnh cuộc trò chuyện
+ecd3f19a	Các thẻ bên cạnh hoạt động
+2b5e063b	Hãy lấy bất kỳ thẻ nào bằng tiêu đề của nó. Thả ở bất cứ đâu nó sẽ ở đó và bạn có thể thay đổi kích thước của nó. Ở giữa một thẻ khác cả hai sẽ đổi chỗ, ở một cạnh nó sẽ di chuyển vào.
+b8774cd0	Đặt mọi thứ về đúng vị trí
+193f4337	Chọn thẻ
+984019e6	Màn hình
+eda043e5	Các thẻ khác sẽ chiếm chỗ của một thẻ ẩn. Bạn cũng có thể ẩn một thẻ bằng ba dấu chấm ở góc của nó.
+84fc954b	Bố cục
+09ea4ff9	Kết nối
+cc7373e9	Thiết lập
+af34335c	Internet
+72e4a209	Máy tính này có kết nối mạng.
+70920613	Các mô hình cục bộ và mọi thứ trên máy tính này vẫn hoạt động.
+0b610402	Mô hình AI
+93eb4cb3	Từ ở góc trên bên phải tóm tắt cả hai. Nó chỉ hiển thị "Online" khi internet và mô hình AI hoạt động tốt.
+6403136a	{name} đã trả lời {n}% các yêu cầu trong tuần qua.
+e094f737	Lần liên hệ cuối: {when}.
+ca01ad2a	Cung cấp các hành động thông qua {host}.
+d34ead21	Khởi chạy chương trình trên máy tính này:
+14416cba	Thêm {name} không?
+13b8daf1	Plugin này khởi chạy một chương trình trên máy tính này. Nó được tải từ internet và có thể làm mọi thứ bạn có thể làm.
+fc1467ee	Các plugin của bạn
+29ac3006	Plugin cung cấp thêm hành động và lệnh cho NEXUS. Chỉ cần yêu cầu những gì bạn cần: NEXUS sẽ tự chọn cái phù hợp.
+d6d19f40	Chưa có plugin nào
+0127af9e	Thêm một số từ danh sách dưới đây. Mỗi cái đều có thể bị xóa.
+bf9e4949	Chế độ chỉ cục bộ đang bật, vì vậy các plugin sử dụng internet sẽ tạm dừng.
+5d2a8a05	Thêm nữa
+a9dbb3b1	Tìm trong thư mục
+07479d10	Hàng ngàn plugin do người khác tạo cho các chương trình AI.
+7589a310	Tệp hoặc địa chỉ
+51f754b4	Một tệp plugin, địa chỉ máy chủ, hoặc cài đặt của chương trình AI khác.
+4e2147ee	Tự tạo
+a513bfd6	Kết nối bất kỳ dịch vụ web nào bằng một biểu mẫu nhỏ.
+335bbe86	Sẵn sàng sử dụng
+cb3f23dc	Tìm plugin
+3ff50c63	Loại
+126913a7	Tất cả các loại
+65798ad2	Cần khóa của bạn
+239b6c0c	Không có plugin nào phù hợp. Hãy thử thư mục phía trên.
+68935b7c	Bạn đã thêm tất cả chúng.
+3013116a	Trang web
+9258e3b8	Các từ của bạn cho các hành động này được gửi đến: {hosts}.
+cf53f195	Plugin hoạt động.
+293cb23b	CỦA BẠN
+290bc5a1	DO BẠN THÊM
+df1ae590	Vẫn cần: {what}
+846ecd26	Hành động mà không hỏi
+a128b402	Nếu không, NEXUS sẽ hỏi trước khi một plugin gửi hoặc thay đổi điều gì đó, và trước mọi hành động của plugin bạn tự thêm.
+05dc6981	Kết nối lại
+d788c7ac	Plugin đã được lưu. Bạn có thể đưa tệp cho người khác, khóa của bạn không có trong đó.
+a197a3d8	Ít hơn
+820786aa	Cài đặt của {name}
+57734021	Sử dụng {name}
+2d66688e	Các khóa và cài đặt của nó cũng bị xóa.
+f7f62b49	Để sau
+2e6ade76	có thể để trống
+89cee5f4	Đã lưu, kết thúc {k}
+f78d2c87	Các khóa được lưu trong Trình quản lý thông tin xác thực của Windows trên máy tính này.
+b428d9b3	Đã thêm {name}.
+e2e43eb3	Plugin này khởi chạy một chương trình trên máy tính này. Nó có thể làm mọi thứ bạn có thể làm, vì vậy chỉ thêm nó nếu bạn tin tưởng người tạo ra nó.
+82de6cd1	chương trình trên máy tính này
+6f9a1161	NEXUS hiểu các tệp plugin, máy chủ MCP và cài đặt của Claude Desktop, VS Code và các chương trình AI khác.
+e714d59a	Dán một địa chỉ hoặc văn bản của tệp
+69960bb6	Xem
+7ccb86d6	Chọn tệp
+44fc4b67	Thư mục mở của MCP, nơi bất kỳ ai cũng có thể xuất bản. NEXUS chưa kiểm tra các plugin này, vì vậy nó luôn hỏi trước khi sử dụng chúng.
+0bc4ca1e	Ví dụ: lịch, bản đồ, cơ sở dữ liệu
+3fa341cf	Không tìm thấy gì
+3e4f6780	Hãy thử một từ tiếng Anh.
+adc589d7	Thử xem
+ee1cc402	Ví dụ: Giờ xe buýt
+03b5cc4a	Nó làm gì và khi nào NEXUS nên sử dụng nó?
+e1031034	Ví dụ: Xe buýt tiếp theo tại trạm. Sử dụng nó cho các câu hỏi về xe buýt.
+0bb6d984	Địa chỉ dịch vụ
+05b27778	“{name}” là gì?
+f7106c4d	Ví dụ để thử
+2c4dbfa9	Nó gửi hoặc thay đổi một thứ gì đó
+c3eea61f	NEXUS sẽ hỏi bạn trước mỗi lần sử dụng.
+95708061	Cái gì được gửi
+20d85316	Tên trường khóa, nếu có
+cd1ac90c	Khóa
+b3aa23a3	Trang trước
+e83d9196	Trang
+91f21316	Nhập số trang
+6f88c1e3	Trang tiếp theo
+84504ede	Hỏi bất cứ điều gì về tệp này. Câu trả lời sẽ xuất hiện ở đây, kèm theo các dấu hiệu dẫn đến trang.
+ff73f6e6	Phần bạn đã đánh dấu
+8c120710	Bạn muốn biết gì về nó?
+62625b69	Hỏi về tệp này…
+c34dc255	Đã lưu vào ghi chú của bạn.
+fa553fd0	dưới một phút
+6635cbeb	khoảng một phút
+227cf047	khoảng {n} phút
+6ccb18be	Ngày tháng
+3e8b91ee	Số tiền
+b6686383	Địa chỉ
+9202088e	Liên kết
+37234bd1	Số điện thoại
+7decab7f	Trang
+871f67c3	Mục lục
+793b5d6d	Xem trước {name}
+a509e61b	{n} trang
+856c5927	Tìm trong tệp này
+cb88a42b	Vị trí trước
+2f356e6b	Vị trí tiếp theo
+254b864e	Tệp trước
+e3a48d8e	Tệp tiếp theo
+0aadc361	Cửa sổ nhỏ hơn
+d7e1fb19	Toàn màn hình
+950196fc	Công cụ
+b4a10f75	Ẩn tổng quan
+ad76b35a	Hiện tổng quan
+8570fe3a	Thu nhỏ
+bb2c0f17	Kích thước bình thường
+a3583899	Phóng to
+1f337aa5	Toàn màn hình
+13f2879a	Xoay
+5c43cbaa	Tiếp theo trang {n}.
+97efdde1	Từ đầu
+dfe703f9	Hỏi về một phần
+c80d2053	Vẽ khung quanh biểu đồ, công thức hoặc bất cứ thứ gì khác, và hỏi NEXUS về nó.
+61cbd5dd	Bắt đầu từ trang đang mở. Dòng được nói sẽ được đánh dấu.
+35ba2d88	Chỉ văn bản
+1f0f9d08	Chỉ hiển thị văn bản của tệp, theo cách mô hình AI đọc.
+5d15ddfa	Mở trong chương trình riêng
+22d11cb5	Hỏi về tệp này
+7cfd61b2	Hỏi
+2b760ced	Tổng quan nhanh
+6a494fba	Tổng quan
+ee203226	Trang {n}
+e0f82a3c	Không tìm thấy.
+419eed08	Nhập nội dung bạn đang tìm kiếm.
+3cb5f181	Vẽ khung quanh nội dung bạn muốn tìm hiểu thêm.
+0274af2a	Văn bản
+a7c3f998	Thời gian đọc
+a77b7d32	Không có từ nào trong tệp này. Bạn vẫn có thể hỏi về những gì nó hiển thị.
+61c56a94	Tệp không còn ở vị trí cũ. NEXUS hiển thị những gì nó đọc được từ đó.
+094d0c01	Hiển thị vị trí
+da85fa8c	Thường được đề cập
+4dd870fb	Văn bản đã chọn
+56ae3bfc	Hỏi…
+743dd6ef	Ghi chú của tôi
+de3bfdb0	Không thể hiển thị hình ảnh này.
+1fdaa851	Không thể vẽ trang này.
+f97ba4f6	Trang {n}
+12172b60	Hình ảnh trong tài liệu
+0ff01b6a	Ghi chú
+021ceae1	Bảng tính
+ce11bcc5	{n} hàng đầu tiên trong {m} hàng
+3cba657c	{n} hàng
+3fd8d248	Tổng
+48078dc8	Trung bình
+5d7dbfdb	Thấp nhất
+9487b22f	Cao nhất
+5a76e068	{n} giá trị khác nhau
+0806d7b1	Nhấp vào cột để sắp xếp và xem tổng.
+eba70066	{n} trong số {m} tệp. Tìm kiếm để xem các tệp khác.
+3677e7d2	{n} tệp. Chọn một tệp để xem.
+d7b18b4b	Windows chỉ phát loại này trong chương trình khác. Các từ dưới đây được lấy từ nó.
+0a6b8020	Tốc độ
+3866cfe2	Còn khoảng {m} phút
+f3da949d	{name} đã kết nối và phản hồi.
+a6f54640	Không có khóa nào trong các mục đã sao chép. Vui lòng sao chép nó vào trang trước.
+32bbbab4	Miễn phí, qua internet
+65a22c65	Google Gemini. Mất khoảng một phút.
+fb79614a	Chế độ chỉ cục bộ đang bật, nên không sử dụng các mô hình trực tuyến.
+018cf2f8	Tắt chế độ chỉ cục bộ
+770d4f3e	Mở trang Google và đăng nhập.
+7116ab11	Mở trang
+4e1ed06a	Nhấn “Tạo khóa API” ở đó, sau đó sao chép khóa.
+35bf79f1	Quay lại và nhấn Dán.
+b34a0288	Dán
+a9af06da	Hoặc nhập khóa tại đây
+e9efc6ec	Khóa API
+db89a899	Kết nối
+0720e154	Khóa của OpenAI, Claude, Groq, OpenRouter và các dịch vụ khác cũng hoạt động ở đây. Nội dung bạn nhập sẽ được gửi đến dịch vụ, và với khóa miễn phí, Google có thể sử dụng nó để cải thiện sản phẩm của mình.
+ab3de9f4	Riêng tư, trên máy tính này
+58d30561	Hoạt động không cần internet. NEXUS tự cài đặt mọi thứ.
+8a9b2ab6	Bạn có thể tiếp tục sử dụng NEXUS. Nếu nó bị đóng, việc tải xuống sẽ tiếp tục khi khởi động lại.
+8285e8fa	Mô hình
+74fda2ac	Đề xuất
+6f6e8bf2	Máy tính này có quá ít bộ nhớ hoặc dung lượng trống cho mô hình này.
+e055844b	Cài đặt cho tôi ({s})
+cf96dbf3	Một mô hình miễn phí của Alibaba (giấy phép Apache 2.0) và engine llama.cpp, cả hai đều được xác minh bằng checksum. Không có gì bạn viết rời khỏi máy tính này.
+ef67bdec	Chưa kết nối. Các mô hình trên máy tính này vẫn hoạt động.
+83a3b800	Nhận dạng giọng nói
+f1e5ae0f	Đã cài đặt và sẵn sàng.
+2c9fac75	Cần để nói thay vì gõ. Một mô hình trực tuyến sẽ tự mang theo.
+013d6ddd	Tải xuống ({s})
+c7f41969	Microphone
+0abaed3f	Đã tìm thấy
+c131dc4a	Không tìm thấy microphone. Gõ cũng hoạt động.
+d75aad01	Dung lượng trống
+e2e5e671	Chỉ còn {s} trống trên ổ đĩa.
+f8a66fd7	NEXUS đã sẵn sàng
+bb8c6c4a	{model} câu trả lời, {where}.
+e7e63923	thông qua {name}
+fc9fd0f9	Gửi câu hỏi của tôi
+6df29b97	Đã kiểm tra thêm
+9632c2ee	Hãy chuẩn bị NEXUS
+0837a3d6	Thiết lập
+1a1d17e8	Không hiển thị khi khởi động
+0c06d73e	Tất cả các mô hình
+ea76624f	NEXUS đã tìm thấy {m} và sử dụng nó.
+d846cabe	Đang cài đặt mô hình AI: {p}
+6a4b49dc	NEXUS chưa thể trả lời vì chưa có mô hình AI.
+98bfff6f	Đang chuẩn bị
+98ea969b	Đang xác minh tính toàn vẹn
+f8f61215	Đang hỏi câu hỏi kiểm tra
+c9b37cc8	Đang cài đặt
+dcee83c0	Thu nhỏ
+0ff87f71	Khôi phục
+74642b7a	Phóng to
+6e230e94	Cập nhật
+a7c14202	Tìm các cuộc trò chuyện, tác vụ, ghi chú, sự kiện, tài liệu và mọi lệnh của NEXUS.
+19e3186d	Tìm kiếm...
+2b54531c	Tìm kiếm hội thoại, tác vụ, ghi chú, hoạt động và lệnh
+d84134ed	Thông báo, {n} cần chú ý
+381d190f	Thông báo
+6838e4de	Mở hoạt động. Số đếm các cảnh báo và lỗi bạn chưa xem.
+4b058728	Cài đặt
+b01ecacf	Mô hình, giọng nói, giao diện, trợ năng, quyền riêng tư, phím tắt và cập nhật.
+d5430519	Hồ sơ: {name}
+cd17328e	Hồ sơ
+e53ee0f4	Tên và ảnh của bạn, như hiển thị trong hội thoại.
+5b0d158c	Mọi thứ trong tầm mắt. Bạn chọn các thẻ ở đây.
+413fe054	Các cuộc hội thoại của bạn với NEXUS, được gõ hoặc nói.
+b082350f	Máy tính của bạn hoạt động thế nào, trực tiếp và theo thời gian.
+c68d509e	Mọi thứ NEXUS đã làm, kèm thời gian và chi tiết.
+d08919c3	Điều hướng
+f7e7b262	Kéo để di chuyển thanh bên
+51707928	Chính
+558413c8	Tất cả hội thoại
+0e48355b	Tìm kiếm, đổi tên, ghim, sắp xếp vào thư mục, xuất hoặc xóa.
+eaa2bc0f	CUỘC TRÒ CHUYỆN
+9b41685b	Tên và hướng dẫn của “{name}”
+2f38cfdb	Những điều NEXUS cần biết trong mọi cuộc trò chuyện của thư mục này.
+0ec36021	Cuộc trò chuyện mới trong “{name}”
+c88fc7cf	Các cuộc trò chuyện của bạn sẽ xuất hiện ở đây.
+3972b995	Giới thiệu về NEXUS
+a1d697ed	Phiên bản, giấy phép, quyền riêng tư và cập nhật.
+b3cc430f	Trạng thái của mô hình AI
+660ec0f4	sẵn sàng
+ef402832	Thanh bên rộng
+27058882	Thanh bên hẹp
+4220c9fe	Thu nhỏ danh sách màn hình và cuộc trò chuyện ở bên trái thành biểu tượng, hoặc mở lại.
+49815179	Đang bắt đầu
+a3f8077f	Đang tải không gian làm việc của bạn
+6ef27cbf	Đang kết nối với AI của bạn
+eb9ed0ff	Chào mừng trở lại, {name}
+11827bdc	NEXUS đang khởi động
+cf936b69	Xin vui lòng đợi một lát…
+468242dd	Đang suy nghĩ
+3c88b4f7	Đang nói
+740baeaf	Đang ghi lại những gì bạn đã nói…
+a8883ef0	Ngắt lời
+24c5991f	Gửi ngay
+856a85a2	Tôi nghe đây. Tạm dừng một chút sẽ gửi.
+8765c458	Nói ngay. Tạm dừng một chút sẽ gửi.
+d7611801	Xin chờ một lát.
+dab7d119	Nhấn vào biểu tượng tròn để ngắt lời.
+4a5190f5	Kết thúc cuộc trò chuyện
+72ea4baf	Lời của bạn đã được sao chép.
+650e72a3	Đọc chính tả
+cf348563	Đã viết đến
+9f29d8d6	Nói. Mỗi lần tạm dừng sẽ viết một câu tại vị trí con trỏ.
+b85da36b	Đang viết…
+aa5b1da8	Không có "ừm", có dấu câu
+4eafbcaf	Văn bản đã được sao chép.
+1f2a18ec	Chưa có gì được đánh dấu. Hãy nói những gì NEXUS nên viết, và nó sẽ xuất hiện tại con trỏ của bạn.
+e43cd098	Đang xử lý…
+e4d54f63	Thay thế
+0f317948	Chèn
+58fb56ef	Làm lại
+be773fd6	Hoặc nói những gì cần thay đổi…
+4c9ee9ba	Ví dụ: một email lịch sự xin nghỉ phép
+c42bdd60	NEXUS nên làm gì
+41d0c56b	Đi
+8e2f9a9d	Hiển thị cửa sổ
+c8e05453	Kéo nó đến bất cứ đâu. Nhấp để mở lại.
+a9e8c7c5	Kéo để di chuyển
+50fab492	Trợ giúp viết
+4b7aa7f2	Thu nhỏ thành nút
+26df2e16	NEXUS ở lại trên màn hình dưới dạng nút tròn nhỏ và bắt đầu lắng nghe và nói.
+5e521e0a	Cho phép tất cả các bước
+22cc43ca	Nhấn vào vòng tròn và nói, hoặc gõ bên dưới.
+5858a554	Hoặc gõ tại đây…
+975d46f3	Đặt lại vào hàng của nó
+1dab72ed	Di chuyển trái
+7537c526	Di chuyển phải
+924a317a	Đặt tự do
+d5aae6cc	Cột sang phía bên kia
+76ba4729	Mở rộng
+85eeaaff	Thu lại thành tiêu đề
+64cb88d2	Lớn hơn
+3dfa3cdb	Nhỏ hơn
+7c6c4fef	Ẩn thẻ này
+cfc8f3c3	Chọn thẻ...
+f9a6312b	Tùy chọn cho thẻ “{name}”
+bd5eedc9	“{name}” đã được ẩn.
+71fd4acf	Hoàn tác
+c63563cd	Trò chuyện riêng tư. Sẽ bị xóa khi NEXUS đóng.
+5ed1ad94	Bạn hiện đang ở nhánh.
+0c5667c2	Đổi tên cuộc trò chuyện
+b0b13f81	Bỏ ghim
+d4479a34	Ghim
+0fd3d5fb	Di chuyển đến thư mục
+7a8f26cf	Tên thư mục (trống nếu không có)
+7f2c2a34	Di chuyển
+69a45d3e	Xuất dưới dạng Markdown
+d333dd9e	Xóa cuộc trò chuyện?
+c4b2d066	“{title}” và {n} tin nhắn của nó sẽ bị xóa vĩnh viễn.
+ac259973	Vui lòng mở một cuộc trò chuyện trước.
+0f379f4a	Chưa có phản hồi nào.
+bbbba2e1	Kích thước biểu tượng
+6e2f0950	Tốc độ nói
+145497e5	Đã xóa khỏi tin nhắn đã lưu của bạn.
+de060bd8	Đã lưu. Tìm trong không gian làm việc dưới mục Đã lưu.
+a341722a	Câu trả lời cuối cùng không có danh sách.
+b92313e6	Tóm tắt điều đó trong vài câu.
+9b56b3c2	Giải thích điều đó bằng lời đơn giản, kèm ví dụ.
+d8cff534	Hãy cho tôi biết thêm về điểm quan trọng nhất.
+d81fd118	Bạn sẽ làm gì tiếp theo?
+0694716a	Các câu trả lời được đọc to.
+39130352	Các câu trả lời sẽ không được đọc to nữa.
+94364923	Đã kiểm tra xong. Kết quả có trong hoạt động.
+02637fb2	Trợ lý và hoạt động có cột bên phải.
+a11fb11c	Đọc trực tiếp máy tính này
+7f97e88c	Thêm tác vụ
+f0424499	Lưu ghi chú
+0d7ebdd2	Nhắc tôi, ví dụ 10 phút Giãn cơ
+42795d36	Lưu một sự thật cho các cuộc trò chuyện sau
+a22de0a4	Điều gì quan trọng hôm nay
+8140bab8	Bắt đầu phiên tập trung
+7371ed97	Trò chuyện với {name} mà không cần gõ
+a471add7	Đính kèm ảnh màn hình
+5bac5ef4	Chèn văn bản đã sao chép
+b13222ac	Cuộc trò chuyện không được lưu
+66ea4a42	Tất cả các lệnh
+fde2f81f	Không có văn bản nào trên bộ nhớ tạm.
+1c858754	Giải thích mã
+5549070e	Giải thích mã này từng bước.
+ab3be7dd	Làm cho ngắn hơn
+a9f3eb02	Chuyển thành tác vụ
+1e33456a	Giải thích đơn giản
+94a3b500	Đi sâu hơn
+1dcca98d	Tiếp theo là gì?
+951d0cd3	Thêm {n} tác vụ?
+ff763dee	Thêm tác vụ
+93ae68c7	Hôm qua
+4d56d846	Ngày mai
+8ef401b7	Mọi thứ đã trở lại vị trí cũ.
+acec7179	Kích thước đã được thay đổi.
+90c84d42	Kích thước thông thường đã trở lại.
+8f62103e	Mô hình đã trả lời yêu cầu cuối cùng.
+33558c7e	CHỜ
+d4ca83ad	Mô hình sẽ bắt đầu với tin nhắn tiếp theo của bạn.
+cdda2cd4	SẴN SÀNG
+f73d8dd4	{name} đã được thiết lập. Nó sẽ được liên hệ với tin nhắn tiếp theo của bạn.
+06b6a1c0	BẬN
+e131889d	{name} không thể trả lời lúc nãy. Đây là sự cố từ phía nó và thường sẽ tự khắc phục trong vài phút. NEXUS sẽ tự kiểm tra lại.
+e0819448	NGOẠI TUYẾN
+0f49d818	Chương trình chạy mô hình cục bộ không phản hồi.
+1416f5d5	Không có kết nối internet, và mô hình này được truy cập qua internet.
+7e4f83d3	BỊ CHẶN
+a6f68efb	KHÔNG CÓ MÔ HÌNH
+2c2801fb	Chưa chọn mô hình AI nào.
+6b9dd82c	{a} không thể trả lời vào lúc này, vì vậy {b} sẽ hỗ trợ. NEXUS sẽ tự quay lại lựa chọn của bạn.
+bc3b88aa	Trực tuyến
+c47c37c8	Ngoại tuyến
+ed8f55d4	Không có kết nối internet. Mô hình cục bộ của bạn vẫn hoạt động.
+705f79e1	Không có kết nối internet. Các mô hình trực tuyến không thể trả lời cho đến khi kết nối được khôi phục.
+fc161038	AI BẬN RỘN
+758b31c0	AI NGOẠI TUYẾN
+f46384d3	Kết nối internet hoạt động, nhưng mô hình cục bộ không phản hồi.
+cfbe93bb	AI bị chặn
+d0da6f6d	Kết nối internet hoạt động. Chưa chọn mô hình AI nào.
+f9dfb89d	Kết nối internet hoạt động và mô hình AI đã sẵn sàng.
+7fadd481	Truy cập micro bị chặn. Vui lòng cho phép trong Cài đặt Windows, Quyền riêng tư và bảo mật, Micro.
+7bcd5d33	Không tìm thấy micro.
+8eb7dab4	Nhận dạng giọng nói cần nhà cung cấp trực tuyến có khóa, hoặc tải xuống ngoại tuyến một lần. Mở Cài đặt, Giọng nói.
+135e1bcd	Không ai nói, vì vậy micro lại đóng.
+82949488	Mã được hiển thị trên màn hình.
+adca3024	Có giọng nói dành cho {language}. Bạn có thể tải xuống trong Cài đặt, Giọng nói.
+af2686d1	Hiện tại không thể kết nối với giọng nói trực tuyến. Giọng nói của Windows sẽ phát cho đến khi có lại.
+72a2347a	Giọng nói của {a} đã đạt giới hạn khóa của bạn trong ngày hôm nay. Giọng nói của {b} sẽ phát thay thế.
+aa4654a4	Không thể phát âm thanh.
+381f6ed9	Windows chưa cài đặt giọng nói nào.
+b03407a9	Không có giọng nói nào trên máy tính này nói {language}. Với kết nối internet, NEXUS sẽ đọc to nó.
+599b0445	Đã xảy ra lỗi trong giao diện
+1a43a2ac	Tải lại
+ca2e3400	Kiểm tra hệ thống hoàn tất thành công.
+3862087d	Luồng sự kiện
+5454ca6a	Không có sự kiện nào khớp
+a29bda24	Các kiểm tra hệ thống, thông báo, tác vụ và cảnh báo sẽ xuất hiện ở đây khi chúng xảy ra.
+ee76844f	NHẬT KÝ HỆ THỐNG
+99244977	Đã xuất hoạt động.
+2f9f1aec	HOẠT ĐỘNG
+b31b1024	LUỒNG SỰ KIỆN HOẠT ĐỘNG CỦA NEXUS
+2c8a2b36	Tìm kiếm và lọc
+1ec75bec	Tìm sự kiện theo từ, danh mục hoặc ngày.
+e86349d3	Xuất
+ff3c008d	Xuất dưới dạng CSV
+17cb7691	Xuất dưới dạng JSON
+c788c586	Ẩn cột bên phải
+cd3bcc0d	Hiện cột bên phải
+eb446100	Các sự kiện mới sẽ xuất hiện ở đây ngay khi chúng xảy ra.
+cfa32b9b	Xóa Hoạt động
+1697861c	Xóa danh sách sự kiện sau khi hỏi bạn. Các cuộc trò chuyện và tác vụ vẫn được giữ lại.
+fab7f0f3	Xóa tất cả hoạt động?
+925d1087	Mọi sự kiện được ghi lại sẽ bị xóa vĩnh viễn. Các cuộc trò chuyện và tác vụ không bị ảnh hưởng.
+ff36a250	Tất cả các danh mục
+24f5d5d0	Khoảng thời gian
+77399ff3	Bất kỳ ngày nào
+ba4b8279	7 ngày
+49d99847	Khóa của bạn không được chấp nhận
+a5d24a33	Khóa của bạn không còn hạn mức
+e09d3847	Không còn cung cấp
+5ba69a11	Mất quá nhiều thời gian
+fcde5a01	Hạn mức khóa của bạn đã đạt
+4ecd182b	Quá tải
+e6b5db93	Không thể kết nối
+9a5e00f5	Cuộc trò chuyện quá dài
+66ec757d	Chế độ chỉ cục bộ đang bật
+b17cf7d8	Chương trình của nó chưa được cài đặt
+3c564bba	Nó không chấp nhận yêu cầu
+df54f508	Đang làm việc
+539ee895	Đang chờ bạn phê duyệt
+56d6cf67	Từ chối
+72101bbb	{a} không trả lời: {why}. Bạn có thể tắt điều này trong Cài đặt, Nhà cung cấp AI.
+bc142250	{b} trả lời cho {a}
+fea49af5	Dừng đọc
+ba7aee6f	Lưu tin nhắn
+d5d8a4cf	Tạo lại
+066ab176	Tạo lại câu trả lời này?
+be2f7302	Phản hồi và tất cả các tin nhắn sau sẽ bị thay thế. Hãy sử dụng nhánh để giữ chúng.
+869d262f	Rẽ nhánh từ đây
+af92a0a4	Lưu dưới dạng ghi chú
+e0ac523c	{name} lúc {time}
+b1f9eff7	Các hành động tin nhắn
+1795b591	Đang suy nghĩ...
+8e2e13e7	Suy luận
+3ad2e540	NEXUS đang suy nghĩ
+75405be0	Đang chuẩn bị giọng nói…
+ac39ad97	ĐANG NÓI
+0d34ae95	ĐANG TẠO
+76984918	KHÔNG CÓ CÂU TRẢ LỜI
+d7e8fab4	THẤT BẠI
+fa51f92e	ĐÃ DỪNG
+3306b1a2	ĐÃ TẠO
+04c83daf	Hiển thị tất cả
+d7dd5338	Dừng giọng nói và hiển thị toàn bộ phản hồi cùng một lúc.
+6452aebd	Xem thêm
+d6e9bfad	Xem ít hơn
+276ba7f7	Các cách tiếp tục
+e13c8d17	Chỉnh sửa và gửi lại
+bfeb2eea	Chỉnh sửa tin nhắn
+1cdfe80c	Các tin nhắn sau sẽ bị thay thế.
+121c8c1e	Gửi lại
+e9a3961a	Xin chào {name}! Tôi là {bot}, trợ lý AI của bạn. Tôi ở đây để giúp bạn với các câu hỏi, phân tích, lập kế hoạch, viết mã và nhiều hơn nữa.
+c3472c71	Xin chào! Tôi là {bot}, trợ lý AI của bạn. Tôi ở đây để giúp bạn với các câu hỏi, phân tích, lập kế hoạch, viết mã và nhiều hơn nữa.
+45cb6570	Cuộc trò chuyện này bắt đầu trong thư mục “{name}”.
+cd22d4fc	Thiết lập một mô hình AI để bắt đầu. Các lệnh như /help đã hoạt động.
+81b4a712	Thiết lập mô hình
+df23dd6f	Hôm nay bạn muốn làm gì?
+cbe7b7ea	Tìm trong cuộc trò chuyện này
+ed054c87	Không tìm thấy kết quả nào
+ca660309	Kết quả trước
+2e113a49	Kết quả tiếp theo
+1d3e3ff7	Tải các tin nhắn trước
+fdbcfc86	Cuộn đến tin nhắn mới nhất
+f2394270	CHƯA CHỌN MÔ HÌNH
+3922c5c0	GIAO DIỆN TRÍ TUỆ CỤC BỘ
+79c6bf2a	GIAO DIỆN TRÍ TUỆ ĐÁM MÂY
+edd1876c	TRẠNG THÁI LÕI AI
+48bea6ce	CHƯA CẤU HÌNH
+53a49a10	GIAO DIỆN LLM CỤC BỘ
+80771cfa	MÔ HÌNH
+439d86d4	Mô hình trả lời tin nhắn của bạn. Thay đổi bằng nút bên cạnh trạng thái.
+43c06abc	Thiết lập
+90bd9f58	ĐỘ DÀI NGỮ CẢNH
+d6c4ad71	Lượng văn bản mô hình có thể giữ cùng lúc. Một token tương đương khoảng ba phần tư từ. Các tin nhắn cũ sẽ bị loại bỏ khi cuộc trò chuyện vượt quá giới hạn này.
+d945d814	Chưa xuất bản
+fb4932f7	PHẢN HỒI
+8f79e623	Các phản hồi bạn đã nhận trong tất cả các cuộc trò chuyện.
+9f2cd159	THỜI GIAN HOẠT ĐỘNG
+d23e5a32	Tần suất nhà cung cấp này trả lời trong bảy ngày qua. Các vấn đề internet của bạn cũng được tính.
+d810d104	Chưa đo lường
+bd304b41	THỐNG KÊ HỘI THOẠI
+c7555221	Tổng số cuộc trò chuyện
+ef6d2a10	Các cuộc trò chuyện được lưu trên máy tính này.
+c69dc346	Tin nhắn đã trao đổi
+9cb953d0	Tin nhắn của bạn và các phản hồi.
+429eaf67	Thời gian phản hồi trung bình
+1cf2e12e	Thời gian từ khi gửi đến khi nhận được phản hồi hoàn chỉnh. Các mô hình cục bộ trên máy tính chậm sẽ làm tăng thời gian này. Thời gian chờ sự cho phép của bạn không được tính.
+e89ce9d2	Tỷ lệ thành công
+91462981	Tỷ lệ yêu cầu có phản hồi.
+5848d53a	TRỢ LÝ AI {name}
+6b18eb55	RIÊNG TƯ, XÓA KHI ĐÓNG
+9aff19c9	Trò chuyện riêng mới
+cca14405	Cuộc trò chuyện không được lưu. Nó sẽ bị xóa khi NEXUS đóng.
+76ec545e	Thanh bên hẹp hoặc rộng
+e686d5b2	NEXUS ngoại tuyến và đang giám sát hệ thống của bạn. Các mô hình cục bộ vẫn hoạt động.
+7295751c	NEXUS đang giám sát hệ thống của bạn. Hãy thiết lập mô hình AI để bắt đầu trò chuyện.
+fc7c69ca	NEXUS đang giám sát hệ thống của bạn. Nhà cung cấp AI đang quá tải trong giây lát và sẽ tự động kiểm tra lại.
+13c9974f	NEXUS trực tuyến và đang giám sát hệ thống của bạn. Sẵn sàng hỗ trợ, trả lời và hoàn thành công việc.
+8ea4428e	NEXUS đang giám sát hệ thống của bạn. Mô hình AI sẽ bắt đầu khi bạn hỏi điều gì đó.
+3e53ba9a	TRUNG TÂM ĐIỀU KHIỂN AI CỦA BẠN
+b8b71563	HỆ THỐNG NGOẠI TUYẾN
+843884ef	HỆ THỐNG TRỰC TUYẾN
+22cf4ca0	DÒNG THỜI GIAN
+bb627aef	Phạm vi dòng thời gian
+ed653c72	Chưa có kế hoạch nào.
+dc102cf9	Bắt đầu tác vụ
+496159f1	Hoạt động đĩa
+813ebaea	GIÁM SÁT HỆ THỐNG
+924010f2	Mở Hệ thống
+0431087a	Lịch sử tài nguyên. CPU hiện tại {cpu}, bộ nhớ {mem}, đĩa {disk}, mạng {net}.
+9b6c02ea	LỆNH NHANH
+02a0823e	TRÒ CHUYỆN GẦN ĐÂY
+fc94ca24	Chưa có cuộc trò chuyện nào
+cb8a64fd	Hãy hỏi NEXUS bất cứ điều gì bên dưới để bắt đầu.
+740f2048	Mức sử dụng
+c33e4eae	BỘ NHỚ
+cf150a46	LƯU TRỮ
+eef6e76e	PIN
+54ddeb72	Đã cắm sạc
+dd1d5397	Không có pin
+292f32e3	Tất cả thẻ đều bị ẩn
+b6f603d9	Thời tiết tại {thành phố}
+7eef5196	Để nhận bản tin hàng ngày. Tên được gửi đến Open-Meteo khi hiển thị thời tiết.
+2e4705a5	Ví dụ: Lisbon
+508a5841	Ngôn ngữ và địa điểm
+00c560ff	Hơn 200 ngôn ngữ, từ Afar đến Zulu.
+bb8d1b9f	Định dạng thời gian
+a9cbac3a	Trợ lý của bạn
+2db11ae8	Tên của trợ lý
+6277ad5a	Hiển thị trong các cuộc trò chuyện. Từ đánh thức bằng giọng nói vẫn là “Nexus”.
+7fc37623	Phong cách trả lời
+c0cc603d	Cân bằng
+63dd1ab9	Ngắn gọn và trực tiếp
+1d9e429e	Thân thiện
+f838ade2	Chuyên nghiệp
+931c451c	Giáo viên kiên nhẫn
+a9952b88	Sáng tạo
+0a8987c5	Gợi ý cách tiếp tục
+2b11376b	Các nút nhỏ dưới câu trả lời gần nhất.
+ab8e924a	Khởi động
+bd01d08f	Màn hình đầu tiên
+11f6d87b	Bảng điều khiển
+da502cc7	Trợ lý
+8f3184bc	Hệ thống
+4f5b380d	Hoạt ảnh khởi động
+bf2098b8	Khởi động cùng Windows
+42ab5b28	Khởi động ẩn trong khay hệ thống
+edc84236	Áp dụng khi NEXUS khởi động cùng Windows.
+031cea9e	Tiếp tục chạy khi đóng cửa sổ
+6638e314	NEXUS ở khay hệ thống, vì vậy lời nhắc vẫn hoạt động.
+f6d019f2	Thông báo của Windows
+ada3127a	Báo cho tôi khi phản hồi hoàn tất ở chế độ nền
+4ef0ddc5	Âm thanh
+07ca54f5	Âm thanh nhẹ nhàng cho tin nhắn, lắng nghe và bộ hẹn giờ.
+478503eb	Hướng dẫn
+e330a337	Đã kết nối. {n} mô hình khả dụng.
+7d1bdd28	CỤC BỘ
+7ce203fe	MẶC ĐỊNH
+99de775b	Cài đặt kết nối và khóa API đã lưu sẽ bị xóa. Cuộc trò chuyện vẫn giữ nguyên.
+6c7ad6ab	Bị chặn bởi chế độ chỉ cục bộ.
+27e7d69c	Điểm cuối
+17e29b94	được lưu trong Trình quản lý thông tin xác thực Windows, kết thúc bằng {k}
+967a8349	Nhập khóa mới để thay thế
+9dfa5840	Dán khóa của bạn
+e0f3b6b7	Kiểm tra kết nối
+8be4effe	Xóa khóa
+0f070a17	Mô hình mặc định
+a37c3866	Chọn...
+76898de6	Nhà cung cấp này không xuất bản khả năng. Chúng được ước tính từ tên mô hình.
+274f2b7d	Nhà cung cấp
+c599a550	Các nhà cung cấp trực tuyến nhận tin nhắn, tệp và kết quả công cụ của các cuộc trò chuyện sử dụng chúng. Các nhà cung cấp cục bộ giữ mọi thứ trên máy tính này.
+dff28088	Khi mô hình không thể trả lời
+34115895	Tự động chuyển sang mô hình khác
+69218e59	Một mô hình trực tuyến được theo sau bởi tối đa năm mô hình trực tuyến khác của nhà cung cấp của bạn, không có mô hình nào đắt hơn, và sau đó là các mô hình trên máy tính này. Một mô hình cục bộ chỉ được theo sau bởi các mô hình cục bộ khác, vì vậy cuộc trò chuyện riêng tư không bao giờ được đưa lên mạng. Mỗi phản hồi cho biết mô hình nào đã viết nó.
+5afedad7	Tạo sinh
+46808f2f	Nỗ lực suy luận
+75fba398	Đối với các mô hình suy luận. Cao hơn là chậm hơn và kỹ lưỡng hơn.
+eca203d3	Mặc định của mô hình
+b1dd9521	Thấp
+09be5f96	Trung bình
+be0a061d	Cao
+47e978a9	Thấp hơn thì dễ đoán hơn. Bị bỏ qua bởi các mô hình không chấp nhận, bao gồm các mô hình Claude hiện tại.
+68afc509	Phản hồi dài nhất
+8b88de0b	Tính cách và hướng dẫn
+95a14352	Được thêm vào mọi cuộc trò chuyện.
+b2f589a8	Ví dụ: Trả lời ngắn gọn. Giải thích mã từng bước.
+b6e0937b	Bộ máy nhẹ của NEXUS
+de4b2e45	Chỉ một lần nhấn là cài đặt mọi thứ mô hình riêng tư cần. Nó nhỏ hơn nhiều so với các chương trình AI cục bộ khác.
+543a0e8c	ĐỀ XUẤT
+315033ef	HOẠT ĐỘNG
+1caf5a04	Quý khách có thể cài đặt lại bất cứ lúc nào.
+6b93c9d0	Cài đặt ({s})
+b3041acc	Cài đặt {m} không?
+0d692689	Thao tác này tải xuống khoảng {s} từ thư viện Ollama chính thức.
+37d5b10f	Thao tác này tải mô hình từ thư viện Ollama chính thức.
+9b2951ac	NEXUS sau đó kiểm tra nó bằng một câu hỏi và biến nó thành mô hình đang hoạt động của quý khách. Bằng cách cài đặt, quý khách chấp nhận giấy phép của nó.
+81789fcb	Ollama, chương trình chạy nó, chưa có ở đây. NEXUS sẽ cài đặt nó trước (thêm khoảng 2 GB).
+b50cbd40	Cài đặt
+d300f7e8	{m} hiện là mô hình đang hoạt động.
+ff796ccb	NHẸ
+469a199d	CÂN BẰNG
+ca33a2ac	CHẤT LƯỢNG CAO
+10605a1a	Vừa vặn tốt
+31953d77	Vừa vặn
+72b219ab	Sẽ chậm
+4e6387ed	Không đủ bộ nhớ
+fa0d176a	Máy tính này
+84e9f1ae	bộ nhớ
+8b702f7d	Còn {n} dung lượng trống
+ab211074	Các chương trình AI cục bộ khác
+0ca9419a	Đang chạy, {n} mô hình
+8102634d	Đã cài đặt, không chạy
+538c8aac	Chưa cài đặt
+ee3fbfc3	Cài đặt Ollama?
+18e5cb12	NEXUS tải trình cài đặt chính thức từ các bản phát hành GitHub của Ollama (khoảng 2 GB), kiểm tra mã kiểm tra và chữ ký đã xuất bản, và cài đặt nó cho tài khoản người dùng của bạn.
+8cbb7b03	Khởi động máy chủ cục bộ của nó trong LM Studio.
+1f01df71	Tìm kiếm lại
+a42aa979	Các mô hình đã cài đặt
+53cda880	ĐANG TẢI
+3039287f	Cập nhật {m}
+e4b332b9	Thao tác này giải phóng {s}. Các ứng dụng khác sử dụng Ollama cũng sẽ mất mô hình.
+2c21b76b	Chưa có mô hình cục bộ nào
+51e79839	Chọn một trong các tùy chọn dưới đây. Nó vẫn hoạt động mà không cần kết nối internet.
+d63d793b	Các mô hình sử dụng {s} trên đĩa.
+3cd449ee	Được đề xuất cho máy tính này
+6964bb19	Tải xuống
+1206391b	Bộ nhớ cần thiết
+5e828386	Tốc độ dự kiến
+5aea8c26	khoảng {n} token/s
+540c172d	Khả năng
+bde64e3e	Văn bản
+58c031d4	Giấy phép
+68a76241	Đã cài đặt
+7f26d281	Tốc độ là ước tính từ băng thông bộ nhớ thông thường, không phải là phép đo.
+8bdedc96	Chỉ hiển thị đề xuất
+8e4ffdf2	Hiển thị tất cả các gợi ý
+5e5fd281	Mô hình khác, ví dụ qwen3.5:9b
+e7f0c23f	Tên mô hình khác
+8ad6f041	Tệp mô hình
+a4868d0a	Các tệp GGUF trong các thư mục này có thể được thêm vào Ollama. Thư mục của LM Studio được tự động bao gồm.
+25cbc9cf	Đã thêm {m}.
+de73bb88	Thêm thư mục
+756aa7cb	Thời gian chạy
+b4b0971e	Tự động khởi động Ollama
+9e9a559e	Chỉ khi có mô hình cục bộ đang hoạt động. NEXUS sẽ dừng nó khi đóng, trừ khi nó đã chạy.
+3baff198	Độ dài ngữ cảnh
+34fd903d	Mô hình cục bộ có thể xem bao nhiêu cuộc trò chuyện. Nhiều hơn cần nhiều bộ nhớ hơn.
+efbf31af	Giữ mô hình trong bộ nhớ
+af943fd0	Dỡ tải ngay lập tức
+acec3801	5 phút
+80e4b47f	30 phút
+dbed26fe	2 giờ
+c303739d	Cho đến khi đóng
+6a49a9ec	Tăng tốc đồ họa
+dd3fdb18	Tự động phù hợp với hầu hết các máy tính.
+616a6784	Tự động
+0dfb88f7	Chỉ bộ xử lý
+0fde0947	Tất cả trên card đồ họa
+1a29ff2a	Màu sắc
+a6478e7c	Kích thước
+6be1467a	Cũng với Ctrl và con lăn chuột, Ctrl+Plus và Ctrl+Minus. Ctrl+0 trở về 100%.
+5a602a59	Chỉ các ký tự. Bố cục dành chỗ cho chúng.
+8f067d51	Chỉ các ký hiệu, ở mọi nơi trong NEXUS.
+cb2d14ec	Chiều rộng của tin nhắn
+b89ead86	Nhỏ gọn
+77501a0a	Rộng
+f0582e90	Toàn chiều rộng
+e3b6de70	Ánh sáng và chuyển động
+fd560de5	Cường độ phát sáng
+47318a8a	Hoạt ảnh
+a8f2bb22	Quả địa cầu
+45622416	Quả địa cầu tĩnh gần như không tốn năng lượng.
+361987ac	Chất lượng cao
+6dbf9171	Đứng yên
+0dc6b4aa	Tắt
+d612af87	Sử dụng card đồ họa để vẽ
+f628ca7b	Có hiệu lực sau khi khởi động lại. Chỉ tắt nếu bạn thấy lỗi hiển thị.
+4bdd75bd	Mở thanh bên hẹp khi di chuột qua
+100f224d	Nó nằm đè lên trang khi con trỏ ở trên nó. Mũi tên ở cuối luôn làm nó hẹp hoặc rộng.
+a7193e70	Giải thích khi di chuột qua
+ac082215	Cho biết nút hoặc thẻ làm gì, hiển thị sau một lúc.
+e47e61ec	Tên và giải thích
+25feaf9f	Chỉ tên
+7ea7cae3	Ẩn những gì bạn không cần. Các thẻ khác sẽ chiếm không gian. Bạn cũng có thể sử dụng ba dấu chấm ở góc của một thẻ.
+5fc82bb3	Hiển thị tất cả các thẻ như thiết kế
+5ee7339b	Đọc
+31025b84	Phông chữ
+91e722fb	Atkinson Hyperlegible và OpenDyslexic được thiết kế để dễ đọc hơn.
+18785ad8	Con cáo nâu nhanh nhẹn nhảy qua con chó lười. 0123456789 Il1 O0
+8ce30f97	Khoảng cách dòng trong tin nhắn
+a0514ee8	Nhìn
+dc2a9fd1	Tương phản cao
+d08884fc	Văn bản và đường viền đậm hơn.
+8ad9dc33	Thị giác màu
+276dc1a9	Thay đổi màu sắc mang ý nghĩa, như thông tin, cảnh báo và lỗi. Biểu tượng hoặc từ luôn giữ nguyên.
+0016ab68	Tiêu chuẩn
+7dc4c36b	Khó phân biệt màu đỏ và xanh lá
+49708981	Khó phân biệt màu xanh dương và vàng
+5d8bc8e3	Không màu
+54dd77bd	Bề mặt trơn
+3ccbf5b1	Không có độ dốc, hoa văn và ánh sáng.
+a2f54b86	Gạch chân liên kết
+5bc7ddc7	Khung tập trung mạnh
+cf069942	Khung dày xung quanh phím điều khiển.
+fea805ef	Di chuyển và nhấn
+aed7ecc7	Giảm chuyển động
+e040873f	Nút lớn hơn
+d5e1f3fd	Dễ chạm hơn khi tay run hoặc dùng ngón tay.
+3a94a993	Nút micro
+9fb4a441	Nhấn một lần, dừng sau một khoảng nghỉ
+e2057a1e	Trợ năng thính giác và màn hình
+58e14769	Thông báo phản hồi cho trình đọc màn hình
+8785ccf3	Nhấp nháy cửa sổ cho phản hồi và lời nhắc
+2912451c	Nhấp nháy nhẹ thay vì âm thanh.
+2f317917	Đặt lại trang này
+25d74f47	Cài đặt trợ năng của Windows
+8811c2c5	Giọng nói tự nhiên trực tuyến cần Microsoft Edge và kết nối internet.
+1bb24262	Đang tải giọng nói tự nhiên…
+71f00434	Giọng nói tự nhiên
+8f034ebf	Mỗi ngôn ngữ có giọng riêng, và NEXUS tự thay đổi. Giọng nói “Đa ngôn ngữ” nói nhiều ngôn ngữ với một âm thanh.
+6803cec6	Nghe
+a9e29342	Không nghe thấy giọng nói nào. Vui lòng kiểm tra xem đây có phải là micro chính xác và nó có bị tắt tiếng không.
+4d35eae3	Thử micro
+6dc366e1	Hãy nói điều gì đó. Chỉ giọng nói được tính, tiếng ồn thì không.
+f3439f53	Hiển thị những gì NEXUS nghe và những từ nó hiểu. Không có gì được viết hoặc gửi đi.
+1c03065f	Giọng nói tự nhiên trên máy tính này
+089a1e9d	Chúng nói mà không cần internet, và văn bản vẫn ở đây.
+a7a0c357	Không có giọng nói trực tuyến nào nói ngôn ngữ này, nên giọng này được sử dụng. Giấy phép của nó cho phép sử dụng cá nhân, không phải thương mại.
+3da845b1	Được sử dụng khi không thể kết nối với giọng nói trực tuyến.
+eff6082b	Tải xuống một lần {s}, được xác minh bằng checksum.
+c7d4240e	Bạn có thể tải lại giọng này bất cứ lúc nào.
+3f50f8aa	{name} (trực tuyến)
+92b8d84e	{name}, không kết nối
+2ec7f940	Với khóa Gemini miễn phí, Google có thể sử dụng các bản ghi và văn bản để cải thiện sản phẩm của mình.
+9c17ca94	Kết nối Gemini, OpenAI hoặc dịch vụ tương thích để sử dụng giọng nói trực tuyến bằng nhiều ngôn ngữ. Gemini có gói miễn phí.
+d66582c3	Claude không có dịch vụ nghe hoặc nói. Nó vẫn có thể trả lời: nhà cung cấp khác hoặc máy tính này sẽ thực hiện việc nghe và đọc.
+db61155b	Bộ máy
+39e9b73e	Hiện tại: {name}.
+7d16e2ca	máy tính này
+7f5bc43b	Tự động sử dụng nhà cung cấp trực tuyến của bạn khi mô hình của bạn trực tuyến, và máy tính này khi mô hình của bạn cục bộ.
+f3863567	Giọng nói của bạn được nhận dạng trên máy tính này và bản ghi được xóa ngay lập tức.
+9ca2ef35	Các bản ghi được gửi đến {name} với khóa API của bạn.
+1d1df8ac	Trên máy tính này (Whisper)
+93cb943f	Ngôn ngữ nói
+c6b73371	Công cụ ngoại tuyến không biết ngôn ngữ này. Hãy chọn một công cụ trực tuyến cho nó.
+5c6bf62e	Gợi ý cho các bản ghi khó. Tự động thường đúng.
+c1ba092b	Tự động phát hiện
+c965fc46	Tên và từ mà NEXUS cần biết
+8ce5b5a4	Tên người, địa điểm và công ty, hoặc thuật ngữ đặc biệt. Nhận dạng giọng nói sẽ viết chúng chính xác. Tách chúng bằng dấu phẩy.
+ea63bb18	Ví dụ: Uwimana, Nyabihu, Irembo
+33770061	Chất lượng nhận dạng
+1609ab70	Nhanh (32 MB)
+41159b19	Cân bằng (60 MB)
+aec54bc1	Chính xác (190 MB)
+62b3b770	Công cụ nhận dạng giọng nói ngoại tuyến
+b73b1bf0	Tải xuống một lần {s} từ dự án whisper.cpp, được xác minh bằng mã kiểm tra.
+380be901	Cho phép truy cập một lần để xem tên thiết bị.
+70dc49e3	Mặc định của Windows
+7551c8f2	Cho phép micro
+9eba82c1	Gửi ngay khi tôi ngừng nói
+fc38d3b2	Nếu không, văn bản sẽ chờ trong trường tin nhắn để bạn có thể sửa.
+e19ef2bb	Nghe ngay khi cửa sổ trò chuyện mở
+a43a5a9e	Nếu không, cửa sổ sẽ mở lặng lẽ, và nút tròn sẽ mở micro.
+33fbe1c9	Dọn dẹp văn bản được đọc
+2d6908d9	Đọc vào các chương trình khác: các từ đệm và lỗi sẽ bị loại bỏ, dấu câu sẽ được thêm vào. Các từ sẽ được gửi đến mô hình AI của bạn cho việc này.
+a03834a7	Lắng nghe "Nexus"
+ab9a485b	Mặc định là tắt. Cần có công cụ trên máy tính này. Khi bật, micro sẽ luôn mở khi cửa sổ hiển thị, một biểu ngữ sẽ cho biết điều đó, và giọng nói chỉ được nhận dạng trên máy tính này.
+8e562ff4	Giữ mic mở?
+bf38824d	NEXUS sẽ lắng nghe liên tục khi cửa sổ hiển thị và phản hồi các cụm từ bắt đầu bằng “Nexus”. Âm thanh không rời khỏi máy tính này.
+65a0c5a7	Bật
+ed85a7d4	Đầu ra giọng nói
+42ff2852	Ghi theo giọng nói
+bfe248dd	Giọng nói bắt đầu trước và văn bản xuất hiện khi được nói. Khi tắt, văn bản xuất hiện cùng lúc và giọng nói theo sau.
+37d2bc37	Giọng từ
+265ef45c	Giọng nói trực tuyến tự nhiên
+609adfd1	Hơn 300 giọng trong hơn 70 ngôn ngữ, miễn phí và không giới hạn. Văn bản được đọc sẽ gửi đến Microsoft.
+1b328b49	Các phản hồi được gửi đến {name} để đọc.
+6a929997	Các giọng bạn đã tải xuống sẽ phát. Đối với các ngôn ngữ khác, giọng của Windows sẽ được sử dụng.
+c5fdb6a6	Giọng được cài đặt trong Windows. Chúng hoạt động ngoại tuyến.
+ab7fe202	Các khóa miễn phí cho phép khoảng 10 văn bản được nói mỗi ngày cho mỗi mô hình. Sau đó, các giọng nói trực tuyến tự nhiên sẽ phát.
+4b1642fc	Windows (ngoại tuyến)
+6dbdf7cf	Nó tự nói ngôn ngữ của văn bản.
+fd7754d7	Giọng dự phòng của Windows
+df9f34c2	Tự động theo ngôn ngữ của văn bản.
+0923f971	Chỉ nói khi không có internet, và chỉ các văn bản bằng ngôn ngữ của nó.
+7c24525d	Xin chào, tôi là NEXUS. Đây là cách tôi nghe.
+60b853ce	Nghe mẫu
+4ca14ea5	Luôn hỏi
+546d19d2	Cho phép
+ae175fb4	Hỏi trước
+24248a89	Tìm hành động
+563782a8	{n} hành động
+2ed1652c	Toàn bộ nhóm
+b9a8ef98	Hỗn hợp
+11d739d5	Không có hành động nào phù hợp.
+872614fd	Dữ liệu của bạn được lưu ở đâu
+045c0837	Các cuộc trò chuyện, tác vụ, ghi chú và lịch sử được lưu trong cơ sở dữ liệu trên máy tính này. NEXUS không có telemetry và không có tài khoản. Nó chỉ kết nối với internet để cập nhật từ GitHub, tải xuống theo yêu cầu của bạn, thời tiết nếu bạn nêu tên một thành phố, các trang web bạn chấp thuận và các nhà cung cấp AI trực tuyến bạn thêm.
+fd36c85c	Chế độ chỉ cục bộ
+20a4ae31	Chặn mọi nhà cung cấp AI trực tuyến, giọng nói trực tuyến, thời tiết và đọc các trang web.
+b075ef94	Lưu các cuộc trò chuyện
+d0fa1eb4	Khi tắt, các cuộc trò chuyện mới sẽ bị xóa ngay khi NEXUS đóng.
+25267743	Xóa các cuộc trò chuyện và hoạt động cũ
+badf87cb	Các cuộc trò chuyện được ghim sẽ được giữ lại.
+e2a215ff	Sau 7 ngày
+1576b3e3	Sau 30 ngày
+4360f3d5	Sau 90 ngày
+604b3367	Sau một năm
+5d91b930	Nhật ký cục bộ chi tiết
+17d44ecc	Thêm các sự kiện kỹ thuật vào tệp nhật ký trên máy tính này sau khi khởi động lại. Nó không bao giờ chứa tin nhắn hoặc khóa và không bao giờ được gửi đi.
+f999f591	Các hành động trợ lý có thể thực hiện
+1f3fd471	Cho phép các hành động trên máy tính để bàn
+d88a19dd	Các mô hình chỉ có thể yêu cầu các hành động được liệt kê ở đây. Chúng không thể chạy lệnh.
+2f3e9195	Các hành động đọc tệp của bạn cũng hỏi trước khi mô hình đang hoạt động trực tuyến, trừ khi bạn chọn Cho phép.
+f276bc66	Các thư mục được ủy quyền
+d5af2699	Trợ lý chỉ có thể tìm và đọc tài liệu trong các thư mục này.
+3a50d3b8	Cập nhật chỉ mục
+a963c300	Sử dụng tài liệu của tôi trong câu trả lời
+668a7527	Thêm các đoạn trích phù hợp vào câu hỏi cho các mô hình cục bộ. Các mô hình trực tuyến phải hỏi thông qua hành động tìm kiếm.
+f21f8605	Sử dụng các sự kiện đã ghi nhớ
+4f8bf5e2	Bao gồm trong mọi cuộc trò chuyện, kể cả với các mô hình trực tuyến.
+3be22f29	Quên {name}
+e7143122	Điều mà NEXUS nên ghi nhớ
+d5fd049c	Bộ nhớ mới
+0819f3fe	Dữ liệu của bạn
+6f95eb47	Đã tạo bản sao lưu.
+6ca9123b	Sao lưu
+35d26c51	Khôi phục bản sao lưu?
+ce8ea291	Dữ liệu hiện tại sẽ được thay thế bằng bản sao lưu. Một bản sao của dữ liệu hiện tại được giữ bên cạnh cơ sở dữ liệu.
+6862b8cb	Đã khôi phục bản sao lưu.
+f04bbb8e	Dữ liệu đã được xuất.
+404fa8ca	Khóa API không bao giờ nằm trong bản sao lưu hoặc bản xuất.
+40e02810	Các phép đo
+db4a474f	Làm mới sau mỗi
+57f57877	Chậm hơn khi cửa sổ bị ẩn.
+f386ffc0	1 giây
+2f1f87cc	2 giây
+1c820e4d	5 giây
+a339de11	10 giây
+41d7390f	Giữ lịch sử trong
+7a572af9	30 ngày
+2d8a9817	90 ngày
+4d0a98a5	1 năm
+32a7a3ed	Đơn vị nhiệt độ
+18996e5e	Cảnh báo
+0f921e77	Cảnh báo tôi về việc sử dụng cao
+3250426a	Sau khi vượt quá giới hạn trong nhiều lần đọc, tối đa mỗi 15 phút.
+dd19dd97	Pin dưới
+69df60e9	{keys} đã được sử dụng cho “{name}”.
+8d1cd927	Mọi nơi trong Windows
+8162fd5b	Một trợ lý nhỏ không có cửa sổ bắt đầu với Windows và chờ các phím tắt của nhóm đầu tiên. Nó sử dụng vài megabyte và không bao giờ trực tuyến.
+31eaddb7	Phím tắt
+4df217bf	Chọn một phím tắt, sau đó nhấn các phím mới. Escape hủy và Backspace xóa nó.
+a654c070	{name}: {keys}. Thay đổi
+ada7afdb	chưa chọn khóa nào
+43b9018e	Nhấn phím...
+5773f7ab	Phiên bản {v}
+63be0742	Phần mềm miễn phí theo giấy phép MIT.
+c1d51dea	Xây dựng bằng Tauri, Rust, React và SQLite. Phông chữ: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible và OpenDyslexic (Giấy phép Phông chữ Mở SIL). Dữ liệu đất đai: Natural Earth. Thời tiết: Open-Meteo. Tỷ giá hối đoái: Exchange Rate API.
+611eac08	CÀI ĐẶT
+307810fe	CẤU HÌNH HỆ THỐNG
+1f55080b	Bộ xử lý và bộ nhớ trong những phút qua
+c5e5225a	Phạm vi lịch sử
+af91da8c	5 phút
+0c43fb4a	1 giờ
+27b1b222	6 giờ
+42929680	24 giờ
+ab3b31c9	HOẠT ĐỘNG HỆ THỐNG
+5d18728d	Hoạt động hệ thống. CPU {cpu}, bộ nhớ {mem}.
+dcf35875	Không có sẵn
+77562bd0	SỐ LIỆU ĐO LƯỜNG PHẦN CỨNG VÀ HỆ THỐNG THỜI GIAN THỰC
+25d5553a	MỨC SỬ DỤNG CPU
+671654ae	Mức độ bận của bộ xử lý, tốc độ hiện tại và số lõi của nó.
+3a66edf3	{n} Lõi
+3dbd7fb5	MỨC SỬ DỤNG BỘ NHỚ
+775a137e	Bộ nhớ đang được sử dụng. Đóng chương trình hoặc tab trình duyệt sẽ giải phóng nó.
+f7e18aed	MỨC SỬ DỤNG BỘ NHỚ LƯU TRỮ
+02ae0501	Dung lượng đã sử dụng của tất cả các ổ đĩa tích hợp.
+dc1bf35c	Mức sạc pin. Thời gian còn lại là ước tính của Windows.
+06bf3609	Còn {t}
+924fa7cf	THỐNG KÊ HỆ THỐNG TRỰC TIẾP
+0f3f0437	Nhiệt độ CPU
+308481eb	Nhiều máy tính không báo nhiệt độ cho ứng dụng. Khi đó nó sẽ hiển thị “Không có sẵn”.
+cecfab27	Tải GPU
+64d891ac	Bộ xử lý đồ họa đang bận đến mức nào.
+888978d3	Dữ liệu máy tính nhận được mỗi giây.
+bdbd2202	Dữ liệu máy tính gửi đi mỗi giây.
+2cf11bb1	Thời gian kể từ khi Windows khởi động. Với khởi động nhanh, việc tắt máy không đặt lại, chỉ khởi động lại mới làm vậy.
+aeba40c4	Ổ đĩa
+b6bcc402	THÔNG TIN HỆ THỐNG
+8d7865d4	TỔNG QUAN PHẦN CỨNG
+c920690f	Kiểm tra sức khỏe
+1f67270d	Sạc, trạng thái và thời gian còn lại.
+04479d2d	Địa chỉ, tốc độ và kết nối.
+98726176	Tất cả các chương trình đang chạy cùng mức sử dụng CPU và bộ nhớ.
+62318bc5	Mọi ổ đĩa cùng dung lượng đã sử dụng.
+0226e9e2	Nhiệt độ mà máy tính này báo cáo.
+956decfc	BẠN
+fcaf67ee	Một tin nhắn có thể chứa 10 tệp. {n} đã bị bỏ qua.
+399e986d	Công việc
+e23d5661	Quy trình làm việc
+a1ce26bb	Tất cả các cuộc trò chuyện và tin nhắn
+81739389	Luồng sự kiện và nhật ký hệ thống
+5d57dc6c	Bao gồm các nhiệm vụ đã hoàn thành
+61638f38	Ghi chú và lời nhắc
+ad99ce8c	Mọi thứ được lưu trong không gian làm việc
+16819a90	Tất cả lịch và sự kiện trong NEXUS. Các bản gốc ở nơi khác vẫn giữ nguyên.
+810db216	Ký ức
+e566cca0	Các sự kiện bạn yêu cầu NEXUS ghi nhớ
+2c1c9b21	Lịch sử hiệu suất
+945327be	Biểu đồ và hồ sơ khả dụng
+c3fb3b97	Quy trình làm việc đã lưu của bạn
+872b8c91	Quyền thư mục
+32c1fbf8	Các thư mục được ủy quyền và chỉ mục của chúng. Tệp của bạn vẫn được giữ.
+e375ac4d	Khóa API
+fe543d1f	Các khóa của nhà cung cấp AI và plugin trong Trình quản lý thông tin xác thực Windows
+29c4a44b	Các câu lệnh đã lưu
+5a036285	Tài liệu
+57c563e8	Tin nhắn đã lưu
+84e32d8d	Kiểm tra hệ thống
+84fa379e	Mở ứng dụng
+b46d8d1c	Tên ứng dụng
+fd63ae2f	Mở trang web
+afeeaa0e	Hiển thị thông báo
+ae0ed984	Tin nhắn
+c1dc4680	Văn bản ghi chú
+0bd501c0	Đang chờ
+4a58cb50	Hỏi mô hình AI
+0f66d0bc	Cài đặt chung
+847d7bcb	Tiện ích
+97f872ff	Thiết lập AI
+5561fd0b	Chung
+cf366415	Nhà cung cấp AI
+efcebd62	Mô hình cục bộ
+31018b9f	Giao diện
+2a273ae4	Thẻ
+84b3d09f	Trợ năng
+bfb3269c	Quyền riêng tư và bảo mật
+f0f9fcca	Giám sát hệ thống
+ba51bd57	Phím tắt
+58e096de	Giới thiệu
+56fc6dd7	Mở NEXUS và trò chuyện
+c26025c3	Hỏi về những gì đang hiển thị trên màn hình
+b5b7e33f	Hỏi về văn bản đã sao chép
+f6f67a95	Viết ghi chú
+6b49912e	Hiển thị bản tin hàng ngày
+1656a1fd	Bắt đầu tập trung
+b3bce04a	Hiển thị giám sát hệ thống
+4f4db3c5	Lưu ảnh chụp màn hình
+3c50939b	Tắt hoặc bật âm thanh máy tính
+65a889dd	Phát hoặc tạm dừng nhạc
+e76273f8	Giữ cửa sổ hiện tại trên cùng
+5465ae9b	Tắt tiếng NEXUS
+33c82551	Đọc thành văn bản trong bất kỳ chương trình nào
+c8419135	Cải thiện hoặc dịch văn bản được chọn
+3e566b14	Chuyển đến ô tin nhắn
+43caddd2	Dừng phản hồi
+49da178f	Cuộc trò chuyện tiếp theo
+7b9fb24f	Cuộc trò chuyện trước
+25e35b4a	Bắt đầu cuộc trò chuyện
+47217d0b	Kết thúc cuộc trò chuyện
+cd8d7208	Đổi tên cuộc trò chuyện này
+139aca38	Ghim hoặc bỏ ghim cuộc trò chuyện này
+33489075	Di chuyển cuộc trò chuyện này vào thư mục
+e642f6e8	Xuất cuộc trò chuyện này
+14245dc1	Xóa cuộc trò chuyện này
+fb27c31e	Chọn một mô hình
+417855e4	So sánh hai mô hình
+bfc5594d	Câu trả lời gần nhất
+19c5ce65	Sao chép câu trả lời gần nhất
+c5bc5f87	Trả lời lại
+624fea78	Chỉnh sửa tin nhắn gần nhất của tôi
+e4d4aba1	Lưu câu trả lời gần nhất
+c25cf78c	Biến câu trả lời gần nhất thành ghi chú
+db4a7269	Biến câu trả lời gần nhất thành tác vụ
+7974ac7c	Nhánh từ câu trả lời gần nhất
+24a77d97	Yêu cầu phiên bản ngắn hơn
+5a3b6e42	Yêu cầu phiên bản đơn giản hơn
+87be5867	Yêu cầu chi tiết hơn
+abf7bb7b	Hỏi nên làm gì tiếp theo
+f54ca7ea	Dịch câu trả lời gần nhất
+897a42e1	Đọc câu trả lời gần nhất, hoặc dừng
+3447d386	Nói nhanh hơn
+fcdf16f4	Nói chậm hơn
+3130164c	Màn hình tiếp theo
+4b3d5e0c	Màn hình trước
+790a7b52	Cài đặt nhà cung cấp AI
+ac9fc4d9	Cài đặt mô hình cục bộ
+d448074c	Cài đặt giọng nói
+449d1f50	Cài đặt giao diện
+ae9f643f	Cài đặt trợ năng
+30397bc4	Cài đặt quyền riêng tư và quyền
+66484de5	Cài đặt phím tắt
+57e2ad87	Tìm tài liệu
+f5424f0e	Tóm tắt hàng ngày
+f4667182	Chạy kiểm tra hệ thống
+c1fd9977	Tìm hoạt động
+0acf4d25	Chữ lớn hơn
+3c9ae792	Chữ nhỏ hơn
+58e87445	Chữ tiêu chuẩn
+eac83670	Biểu tượng lớn hơn
+661db54d	Biểu tượng nhỏ hơn
+a2fb147c	Hiện hoặc ẩn cột bên phải
+8c1263ec	Thanh bên sang phía khác
+040f5d20	Để thanh bên tự do
+7a636063	Đặt lại tất cả các thẻ về vị trí ban đầu
+4edbbee0	Toàn màn hình
+4c3849e8	Sáng hay tối
+5ff61736	Màu nhấn tiếp theo
+34adf28d	Trợ giúp và cửa sổ
+0cc81925	Kiểm tra cập nhật
+eedb922d	Thoát NEXUS
+ca646d3d	Thêm tác vụ vào dòng thời gian của bạn, có thể kèm thời gian.
+070a37e9	Mở Lịch
+2887b6e6	Xem tháng với các tác vụ và lời nhắc của bạn.
+cabd73a1	Tìm và cài đặt phiên bản NEXUS mới hơn.
+45fd2802	Chọn dữ liệu nào cần xóa. Không có gì bị xóa trước khi bạn xác nhận.
+14cc38df	Chạy Quy trình làm việc
+ae3fdabb	Nhiều bước chỉ với một cú nhấp, ví dụ như mở các chương trình bạn làm việc.
+d224f856	Tác vụ, lời nhắc, thời tiết và trạng thái máy tính trên một trang.
+5c8ca8c6	Bộ đếm ngược tạm dừng thông báo khi bạn làm việc.
+74649ced	Ghi lại những gì được nói trong cuộc gọi hoặc bài học và tóm tắt lại.
+45bd6108	Cách bạn sử dụng NEXUS, chỉ được tính trên máy tính này.
+a65ddba7	Điểm số kèm lời khuyên về lưu trữ, bộ nhớ và pin.
+4ef446ac	Tất cả ghi chú của bạn.
+bec38742	Tất cả lời nhắc của bạn, một lần hoặc lặp lại.
+00ff0a02	Trò chuyện riêng tư
+5048747d	Cuộc trò chuyện sẽ bị xóa khi NEXUS đóng.
+c5d04190	Hỏi hai mô hình cùng một câu và hiển thị câu trả lời cạnh nhau.
+02f6f529	Tìm kiếm văn bản trong các tệp trong các thư mục bạn đã cho phép.
+3a1f9136	Tất cả các tổ hợp phím trên một trang.
+791615f3	Hiện hoặc ẩn các thẻ của mỗi màn hình.
+0f98b6e9	Ghi lại một suy nghĩ trong một dòng.
+118cf5ef	Các chương trình đang chạy cùng mức sử dụng bộ xử lý và bộ nhớ.
+b7bd08ab	Cài đặt Windows
+d6f966e0	Mở cài đặt của Windows.
+c6e978e5	Câu trả lời được viết trong khi giọng nói đang nói.
+8ac3cc5b	Câu trả lời được viết cùng lúc, giọng nói theo sau.
+842564b8	Đang lắng nghe "Nexus".
+e36084f2	Đã tắt lắng nghe "Nexus".
+943157aa	Chế độ tương phản cao đang bật.
+5430565c	Chế độ tương phản cao đang tắt.
+3f94851b	Chào mừng và quả địa cầu
+263b28f3	Lời chào, quả địa cầu và trạng thái sẵn sàng của NEXUS.
+82025830	Dòng hoạt động
+4dbc1681	Những điều mới nhất mà NEXUS và bạn đã làm. Nhấp vào một dòng để xem chi tiết.
+16b8639d	Tình trạng hoạt động của bộ xử lý hiện tại. Đường bên dưới hiển thị phút vừa qua. Các đỉnh nhỏ là bình thường.
+231ee12a	Lượng bộ nhớ làm việc đang được sử dụng. Trên 85% máy tính có thể bị chậm.
+60230054	Dung lượng ổ đĩa còn lại. Windows cần khoảng 10% dung lượng trống để hoạt động tốt.
+dc33ec2f	Trạng thái sạc pin và việc máy có đang được cắm điện hay không.
+98f1f460	Dòng thời gian
+2cf07fc4	Các tác vụ của bạn cùng thời gian và trạng thái. Nhấp vào một mục để mở danh sách tác vụ.
+c311652a	Giám sát hệ thống
+5ea19b41	Bộ xử lý, bộ nhớ, ổ đĩa và mạng trong 24 giờ qua. Các đoạn gạch ngang là thời điểm NEXUS đã đóng.
+77c3ddea	Lệnh nhanh
+40c0f799	Các nút cho những gì bạn thường làm. Biểu tượng bút chì cho phép bạn chọn những mục nào xuất hiện ở đây.
+31e5f07e	Trò chuyện gần đây
+064d2405	Các cuộc trò chuyện bạn đã sử dụng gần đây. Nhấp vào một mục để tiếp tục.
+19a1e6eb	Sắp tới
+2bd351f9	Nhắc nhở và tác vụ có thời gian, mục tiếp theo lên trước.
+97299e21	Ghi chú mới nhất của bạn. Gõ một dòng và nhấn Enter để thêm.
+ade796d8	Điểm số từ bộ nhớ, dung lượng, pin và thời gian hoạt động, kèm lời khuyên khi cần chăm sóc.
+df3544d0	Ô nhập tin nhắn
+1c7d3699	Dòng ở dưới cùng nơi bạn hỏi NEXUS.
+1a7da36d	Cột bên phải
+a235bc87	Tất cả các thẻ bên cạnh cuộc trò chuyện. Ẩn chúng để cuộc trò chuyện chiếm toàn bộ chiều rộng.
+cb01996c	Trạng thái lõi AI
+2f4fcdb8	Mô hình trả lời, dung lượng văn bản và độ tin cậy của nhà cung cấp.
+b01fff81	Thống kê hội thoại
+9d17972b	Số liệu thống kê tất cả các cuộc trò chuyện của bạn. Các dòng nhỏ hiển thị những ngày gần đây.
+e9ec213f	Thao tác nhanh
+e336b511	Các nút cho các bước phổ biến nhất.
+146543cd	Các tin nhắn bạn đánh dấu sao. Nhấp vào một tin để mở cuộc trò chuyện đó.
+e02bf3da	Đọc trực tiếp của máy tính này, làm mới sau mỗi hai giây.
+8c2b352f	Thống kê hệ thống trực tiếp
+4d93869d	Nhiệt độ, đồ họa, tốc độ mạng và thời gian máy tính hoạt động.
+38294329	Hoạt động hệ thống
+b17199ff	Bộ xử lý và bộ nhớ theo thời gian. Các phần gạch ngang là thời điểm NEXUS đóng hoặc máy tính ngủ.
+589d7e42	Thông tin hệ thống
+ca864916	Máy tính này được cấu tạo từ gì.
+ab581834	Tổng quan phần cứng
+3c81ae0d	Bốn thành phần chính trong nháy mắt.
+3208576f	Nhật ký hệ thống
+93dc5ba9	Các sự kiện kỹ thuật của NEXUS và máy tính này.
+5e4c7441	Xem chi tiết các bộ phận riêng lẻ của máy tính.
+e4363a49	Các chương trình hàng đầu
+7aeb9145	Các chương trình sử dụng nhiều bộ nhớ nhất, làm mới sau mỗi mười giây.
+d42b516c	Ổ đĩa
+2e9e9c74	Mỗi ổ đĩa với dung lượng đã sử dụng và còn trống.
+096006d6	Tất cả các thẻ bên cạnh luồng sự kiện.
+d56e8468	Bảng tin hoạt động trực tiếp
+6448a045	Các sự kiện mới nhất dưới dạng ngắn gọn.
+51646526	Các loại sự kiện
+41eb6082	Cách các sự kiện mới nhất được phân bổ theo danh mục.
+98107625	Bộ xử lý đang bận đến mức nào.
+90e24aec	Bộ nhớ làm việc đang được sử dụng bao nhiêu.
+88f4a237	Dung lượng đã sử dụng trên các ổ đĩa. Đường trong biểu đồ cho thấy ổ đĩa bận đến mức nào, đó là một thứ khác.
+b9880456	Dữ liệu gửi và nhận mỗi giây. Đường được vẽ so với thời điểm bận rộn nhất trong chế độ xem.
+3fbad1dc	HỆ THỐNG
+9a301739	GIÁM SÁT
+283352d2	LỆNH
+23d5135f	AI
+0d076a45	THÔNG TIN
+f9c9b96c	NHIỆM VỤ
+7927e7a8	QUY TRÌNH LÀM VIỆC
+1c3385b4	CẬP NHẬT
+ef0255cf	CẢNH BÁO
+df22b531	LỖI
+a3253616	Các chương trình khác
+d76345b8	Máy tính
+8baa99d9	Âm thanh và phương tiện
+9bd8c631	Màn hình
+f7f55b38	Chương trình và cửa sổ
+68f399b1	Bộ nhớ tạm
+e71d1b30	Tệp
+77b65199	Nhiệm vụ và thời gian
+df886653	Bộ nhớ và lịch sử
+d63c77c9	Số
+c5d671c5	Công cụ văn bản
+c03e1a31	Ngày và giờ
+2f16973d	Bố cục cửa sổ
+ff208777	Tóm tắt tệp này thành một vài điểm rõ ràng.
+414eb5b3	Tóm tắt
+ac2315c4	Những sự kiện, ngày tháng và số liệu quan trọng nhất trong tệp này là gì?
+943e41d3	Các sự kiện chính
+a8ef64f0	Tôi nên làm gì tiếp theo dựa trên tệp này? Hãy lập một danh sách ngắn.
+cf2e345d	Cần làm gì
+3b95efe6	Hãy hỏi tôi năm câu hỏi để kiểm tra xem tôi đã hiểu tệp này chưa, lần lượt từng câu.
+b0de93b2	Kiểm tra tôi
+99127ffc	Giải thích
+c2691d0c	Giải thích điều này bằng lời lẽ đơn giản.
+09e3934f	Tóm tắt
+2057ce30	Tóm tắt ngắn gọn điều này.
+a66c7023	Dịch cái này. Nếu nó bằng ngôn ngữ của tôi, hãy dịch nó sang tiếng Anh.
+2d3fc191	Chỉnh sửa
+420476b5	Rõ ràng hơn
+397967e6	Ngắn hơn
+58f93379	Thân thiện hơn
+f70acc6b	Trang trọng hơn
+d1ca83c7	Trả lời
+68cbafe3	Không nghe được âm thanh máy tính, chỉ nghe được micro.
+653e722f	Không dùng được micro, chỉ nghe được âm thanh máy tính. Hãy cho phép nó trong cài đặt quyền riêng tư của Windows.
+d20592de	Không nhận diện được giọng nói.
+c2a1ff88	Kinyarwanda
+1b9ae0bb	Tiếng Anh
+7cbd6ca5	Tiếng Pháp
+f39adbfe	Swahili
+b819825b	Spanish
+11100833	German
+e6d67d5c	Portuguese
+f039952b	Italian
+d7e15c29	Arabic
+a2cb55b3	Hindi
+47592386	Russian
+4fbe5a5d	Ukrainian
+b94e7b5b	Turkish
+aaf50d6c	Polish
+8a4d7e60	Bốn màn hình
+ed3c0f44	Bảng điều khiển, Trợ lý, Hệ thống và Hoạt động. Ctrl+1 đến Ctrl+4 chuyển đổi giữa chúng.
+ef0c6fa3	Hỏi từ bất cứ đâu
+c428afd9	Nhập vào đây trên bất kỳ màn hình nào. Dấu gạch chéo hiển thị các lệnh, và bạn có thể thả tệp.
+6dc624f7	Nói thay vì gõ
+dd638c8f	Nhấn, nói và tạm dừng. Giọng nói có thể là nhà cung cấp trực tuyến của bạn hoặc hoạt động ngoại tuyến.
+047dbc7c	Một cú nhấp chuột cho những việc thường xuyên. Bút chì cho phép bạn chọn sáu mục của riêng mình.
+3386d051	Máy tính của bạn trong nháy mắt
+35faac49	Đọc trực tiếp. Lấy bất kỳ thẻ nào theo tiêu đề của nó để di chuyển, và thả nó vào nơi bạn muốn.
+995ef107	Tìm mọi thứ
+11371646	Trò chuyện, ghi chú, tác vụ, tài liệu và mọi lệnh. Ctrl+K mở nó.
+3a83853c	Ảnh của bạn, tên và tất cả cài đặt.
+5f1ae8cb	NEXUS đang chuẩn bị
+e47219f5	Nó tìm những gì còn thiếu khi khởi động và thực hiện công việc: một khóa trực tuyến miễn phí trong ba bước, hoặc một mô hình riêng tư chỉ bằng một lần nhấn.
+1549d386	Lịch của bạn ở đây
+2f6ae68c	Tích hợp Google, Outlook hoặc Apple, thêm ngày lễ của quốc gia bạn và hỏi khi nào bạn rảnh. Ctrl+Shift+D mở nó.
+98eb0e13	59 mục sẵn sàng sử dụng, từ công thức nấu ăn đến Telegram. Hàng ngàn mục khác có trong danh mục, và một biểu mẫu nhỏ để bạn tự tạo.
+d0c150e2	Hơn 200 ngôn ngữ
+7ff155b4	Chọn ngôn ngữ của bạn trong Cài đặt, Chung. Mô hình AI của bạn có thể hoàn thành nó, và bạn có thể sửa mọi văn bản.
+0847b779	Các mô hình riêng tư trả lời nhanh và tốt hơn
+ce4663d6	Một mô hình nhỏ trên máy tính này hiện chỉ trả lời. Nó chỉ nhận biết hành động khi bạn yêu cầu thực hiện điều gì đó.
+1fe4d1ba	Bộ công cụ nhẹ
+3c6acdc9	Mô hình riêng tư hiện chỉ cần 28 MB cho bộ công cụ thay vì 2 GB.
+1a26577d	Đọc chi tiết phần cứng
+26afd92c	Bộ xử lý, đồ họa, bộ nhớ, lưu trữ và phiên bản Windows của máy tính này.
+3adc1895	Đọc chi tiết mạng
+99b18a64	Địa chỉ IP cục bộ, tên máy tính và tốc độ mạng hiện tại.
+721890ce	Liệt kê ổ đĩa
+abe3e8f0	Mọi ổ đĩa với dung lượng đã sử dụng và tổng dung lượng.
+3126615d	Kiểm tra máy tính
+75a51f59	Kiểm tra bộ nhớ, RAM, pin và thời gian hoạt động, sau đó trả về điểm sức khỏe kèm lời khuyên.
+9588d32a	Hủy tắt máy
+37c1ad87	Hủy tắt hoặc khởi động lại đang đếm ngược.
+ffe8b876	Khóa máy tính
+75cf8285	Khóa phiên Windows.
+ecae7084	Cho máy tính vào chế độ ngủ
+fab5fbfc	Cho máy tính vào chế độ ngủ sau ba giây.
+df22f16b	Tắt máy tính
+74d86a07	Tắt Windows sau một phút. Có thể hủy trong thời gian đó.
+3d38b6c8	Khởi động lại máy tính
+798d0818	Khởi động lại Windows sau một phút. Có thể hủy trong thời gian đó.
+3a8de3f5	Làm trống Thùng rác
+29628081	Xóa vĩnh viễn mọi thứ trong Thùng rác.
+31638c50	Đọc âm lượng
+d3cd04ed	Độ lớn hiện tại theo phần trăm và trạng thái tắt tiếng.
+050ce5f8	Thay đổi âm lượng
+286463bd	Đặt độ lớn của máy tính.
+70a5dced	Tắt hoặc bật tiếng
+d35b5832	Bật hoặc tắt lại âm thanh.
+3c1a9e5f	Điều khiển nhạc và video
+09ee5a7c	Phát, tạm dừng hoặc bỏ qua trong trình phát đang hoạt động.
+a0b851c5	Đọc độ sáng
+4d32a568	Độ sáng của màn hình tích hợp theo phần trăm.
+3011b0ad	Thay đổi độ sáng
+d80530c2	Đặt độ sáng của màn hình tích hợp.
+0ab4a427	Chụp ảnh màn hình
+df8a1f69	Lưu ảnh toàn màn hình vào thư mục Pictures, NEXUS.
+f4919a73	Hiển thị màn hình nền
+9a44749f	Thu nhỏ hoặc khôi phục tất cả các cửa sổ.
+7056de46	Liệt kê các ứng dụng đã cài đặt
+e74df927	Tên các ứng dụng đã cài đặt. Cho một phần tên để thu hẹp danh sách.
+a3cb9352	Liệt kê các cửa sổ đang mở
+293881a8	Tiêu đề và chương trình của các cửa sổ đang mở.
+332aa3bb	Chuyển sang cửa sổ
+7200ffc6	Đưa cửa sổ đang mở lên phía trước.
+022d4944	Đóng cửa sổ
+65962d8b	Yêu cầu cửa sổ đang mở đóng, giống như nút đóng của nó. Chương trình có thể vẫn yêu cầu lưu.
+5aa4afad	Mở cài đặt Windows
+deae0a7a	Mở trang cài đặt Windows.
+30c4204c	Tìm kiếm trên web
+6f68ac60	Mở tìm kiếm web trong trình duyệt mặc định.
+5268f163	Đọc một trang web
+a8d9fe9c	Tải xuống một trang web công khai và trả về văn bản của nó.
+4a56b758	Xem thời tiết
+8d2fd9eb	Thời tiết hiện tại và dự báo bốn ngày cho một thành phố. Nếu không có địa điểm, nó sẽ sử dụng địa điểm trong cài đặt.
+d044a8c8	Hiển thị một địa điểm trên bản đồ
+cd86038f	Mở bản đồ của một địa điểm hoặc địa chỉ trong trình duyệt.
+61f1ea7b	Soạn email
+742a6f58	Mở tin nhắn mới trong ứng dụng thư mặc định. Người dùng xem và gửi nó.
+6a878638	Đọc bộ nhớ tạm
+ff5a7a05	Văn bản hiện có trong bộ nhớ tạm.
+2cd5a258	Sao chép vào bộ nhớ tạm
+4b349c88	Đặt văn bản vào bộ nhớ tạm.
+8a38dd0b	Tạo mật khẩu
+af5d428a	Tạo mật khẩu ngẫu nhiên mạnh và đặt nó vào bộ nhớ tạm. Bản thân mật khẩu không được hiển thị cho mô hình.
+ff3bafaa	Liệt kê một thư mục
+1f0fae33	Các tệp và thư mục bên trong một thư mục được ủy quyền. Nếu không có đường dẫn, nó sẽ liệt kê các thư mục được ủy quyền.
+8cb5fa76	Tìm các tệp gần đây
+51a0dbfb	Các tệp trong các thư mục được ủy quyền đã thay đổi trong những ngày qua.
+3cfbc682	Tìm tệp lớn
+df23623e	Các tệp lớn nhất trong các thư mục được cấp quyền.
+ee1a4322	Mở thư mục
+2d7f02dd	Mở một thư mục quen thuộc hoặc được cấp quyền trong Explorer.
+ba44cf06	Tạo thư mục
+1feff17c	Tạo một thư mục bên trong thư mục được cấp quyền.
+c70de0d3	Sao chép tệp
+1e193dd5	Sao chép một tệp vào thư mục được cấp quyền khác. Không có gì bị ghi đè.
+a298b703	Di chuyển tệp
+8b781a0e	Di chuyển một tệp vào thư mục được cấp quyền khác. Không có gì bị ghi đè.
+13a800be	Đổi tên tệp
+59997894	Đổi tên một tệp bên trong thư mục được cấp quyền. Loại tệp vẫn giữ nguyên.
+18190620	Liệt kê ghi chú
+10673439	Tiêu đề và ID của các ghi chú của người dùng. Nhập từ khóa tìm kiếm.
+c91ebcaa	Đọc ghi chú
+ee4589de	Toàn bộ văn bản của một ghi chú.
+4e0739fa	Thêm vào ghi chú
+872824fd	Thêm văn bản vào cuối ghi chú.
+0bb86a47	Xóa ghi chú
+bfc8aa2b	Xóa vĩnh viễn một ghi chú.
+295225e0	Mở lại tác vụ
+427e33b5	Đánh dấu tác vụ đã hoàn thành thành mở lại.
+aa9d1c9e	Xóa tác vụ
+ab0fe750	Loại bỏ tác vụ.
+df882556	Danh sách lời nhắc
+c453f430	Các lời nhắc sắp tới cùng với ID của chúng.
+ac1b172d	Xóa lời nhắc
+4b6ed0f9	Loại bỏ lời nhắc.
+8dcfbd2d	Bắt đầu hẹn giờ
+dc114c77	Nhắc người dùng sau một số phút.
+900cf196	Bắt đầu đếm ngược tập trung trong NEXUS và tạm dừng thông báo của nó.
+1731e94e	Chuẩn bị bản tóm tắt hàng ngày
+578e9db1	Các tác vụ, lời nhắc, thời tiết và trạng thái máy tính hôm nay trong một văn bản.
+2c04db79	Ghi nhớ một sự thật
+7a8cd392	Lưu một sự thật về người dùng cho tất cả các cuộc trò chuyện trong tương lai.
+64118827	Quên một sự thật
+dffec529	Xóa sự thật đã ghi nhớ. Cho các từ xuất hiện trong đó.
+04a7d38f	Tìm kiếm các cuộc trò chuyện trước đây
+f8b04800	Tìm các cuộc trò chuyện trước đó theo từ trong đó.
+d7829b2b	Danh sách quy trình làm việc
+94a088a9	Tên các quy trình làm việc đã lưu của người dùng.
+7b098b7c	Mở màn hình của NEXUS
+e70872a3	Hiển thị một màn hình của NEXUS.
+cbdd2a14	Thay đổi giao diện của NEXUS
+5829892b	Thay đổi chủ đề hoặc màu nhấn của NEXUS.
+35b0f52b	Hiển thị thông báo Windows với văn bản được cung cấp.
+baab2b9b	Nói điều gì đó thành tiếng
+af07bef6	Đọc một văn bản nhất định thành tiếng, chỉ khi người dùng yêu cầu chính xác điều đó. Các câu trả lời được tự đọc, vì vậy không bao giờ sử dụng nó cho câu trả lời.
+ec0dfecf	Tính toán
+7d3fcc91	Thực hiện các phép tính chính xác với + - * / ^ % mod, dấu ngoặc, sqrt, round, ln, log, sin, cos, tan, pi. Sử dụng nó cho mọi phép tính.
+535897bf	Chuyển đổi đơn vị
+5585fcf9	Chuyển đổi các đơn vị độ dài, trọng lượng, nhiệt độ, thể tích, tốc độ, dữ liệu và thời gian.
+1155482e	Đếm số ngày giữa các ngày
+79de782c	Số ngày giữa hai ngày, và thứ trong tuần của ngày thứ hai. Nếu không có ngày bắt đầu thì sẽ đếm từ hôm nay.
+4c5ac445	Đếm từ
+599e2220	Đếm từ, ký tự, câu và đoạn văn, cùng với thời gian đọc.
+e403c057	Thay đổi chữ hoa và chữ thường
+f971a454	Viết lại văn bản thành chữ in hoa, chữ thường, dưới dạng tiêu đề, câu hoặc tên mã.
+5aca648e	Sắp xếp dòng
+db8b3fdd	Sắp xếp các dòng của văn bản theo bảng chữ cái, hoặc theo giá trị nếu chúng là số.
+d45672de	Xóa các dòng trùng lặp
+63737d4c	Giữ lại mỗi dòng của văn bản một lần.
+943841f0	Tìm và thay thế trong văn bản
+33a06770	Thay thế mọi lần xuất hiện của một số từ trong văn bản và đếm chúng.
+49f69c5e	Tìm địa chỉ email
+cba45fa8	Liệt kê các địa chỉ email trong văn bản.
+e04c51ef	Tìm liên kết
+4fe1cfde	Liệt kê các địa chỉ web trong văn bản.
+1968b5d8	Tìm số
+22c4c773	Liệt kê các số trong văn bản cùng với tổng của chúng.
+75ea5300	Làm gọn văn bản
+01d98f2f	Xóa các khoảng trắng thừa, dòng trống và ký tự vô hình.
+74b372ce	So sánh hai văn bản
+701eea95	Hiển thị các dòng được thêm và xóa giữa hai văn bản.
+45bdd6f3	Mã hóa văn bản
+7d7a3480	Viết văn bản dưới dạng Base64, URL, thập lục phân, nhị phân, HTML hoặc mã Morse.
+0811c9db	Giải mã văn bản
+4368ca45	Đọc Base64, URL, thập lục phân, nhị phân, HTML hoặc mã Morse.
+d048dc12	Tính mã kiểm tra của văn bản
+f41e6181	Mã kiểm tra SHA-256 của văn bản.
+c6800e10	Định dạng JSON
+0584ebd6	Kiểm tra JSON và ghi với thụt lề rõ ràng.
+4d371e5e	Tạo mã QR
+fd5f8dad	Lưu mã QR cho liên kết hoặc văn bản vào thư mục Pictures, NEXUS và mở nó.
+6de6e3bc	Tính phần trăm
+b381185c	của: a phần trăm của b. chia sẻ: a dưới dạng phần trăm của b. thay đổi: tăng trưởng từ a đến b.
+53201bc5	Chia hóa đơn
+f37e658f	Chia một số tiền giữa mọi người, có tiền boa nếu muốn.
+ef83affe	Tính khoản vay
+bc6bf8e0	Khoản thanh toán hàng tháng và tổng lãi của khoản vay với lãi suất cố định.
+e0ba4e18	Tính tiền tiết kiệm
+c8542dc6	Số tiền tiết kiệm tăng lên với các khoản thanh toán hàng tháng và lãi suất cố định.
+19d72ad1	Tóm tắt số liệu
+f4b581d9	Tổng, trung bình, trung vị, nhỏ nhất, lớn nhất và độ trải của các số trong văn bản.
+8ea3eb2d	Chuyển đổi hệ thống số
+d758d670	Chuyển đổi số nguyên giữa nhị phân, thập phân, thập lục phân và các cơ số khác.
+e146ca57	Chọn một số ngẫu nhiên
+ac969f11	Một số nguyên ngẫu nhiên công bằng giữa hai giới hạn, ví dụ để tung xúc xắc.
+eb7814dd	Chọn từ danh sách
+090f1dbc	Rút ngẫu nhiên một hoặc nhiều mục từ danh sách. Các mục được phân tách bằng dấu phẩy hoặc dòng.
+0f049e29	Chuyển đổi màu
+70ecc2ca	Cung cấp màu dưới dạng hex, RGB và HSL.
+6d98d2eb	Đọc thời gian ở nơi khác
+3244d0fe	Thời gian và ngày hiện tại ở một thành phố hoặc quốc gia, và sự chênh lệch so với nơi này.
+ff2c06f8	Chuyển đổi thời gian giữa các địa điểm
+e80e31da	Thời gian ở một nơi là bao nhiêu ở nơi khác. Địa điểm trống nghĩa là ở đây.
+99cf65b8	Tính toán ngày tháng
+ceb22382	Ngày và thứ trong tuần của một ngày, tuần hoặc tháng trước hoặc sau một ngày khác.
+becd7523	Đọc số tuần
+c8d0224f	Tuần trong năm và ngày trong năm của một ngày.
+115cb565	Tính tuổi
+037d116b	Tuổi theo năm và ngày, và số ngày cho đến sinh nhật tiếp theo.
+d757c06d	Hiển thị tháng
+3dcbf8ff	Các ngày trong tháng dưới dạng lịch nhỏ.
+133b73fe	Đọc pha mặt trăng
+84deaea7	Pha mặt trăng vào một ngày, được tính toán mà không cần internet.
+f2e4165a	Đọc chi tiết pin
+b3de4e84	Trạng thái, mức sạc và thời gian ước tính còn lại của pin.
+3fea5271	Đọc chi tiết màn hình
+2232e44b	Kích thước và tỷ lệ của mọi màn hình được kết nối.
+fdb286ba	Đọc gói điện năng
+78558037	Gói điện năng mà Windows đang sử dụng.
+5124bda2	Thay đổi gói điện năng
+eefe3ac9	Chuyển đổi Windows giữa cân bằng, hiệu năng cao và tiết kiệm điện, tùy theo khả năng của máy tính.
+9cc662be	Tắt màn hình
+a0af99db	Tắt màn hình sau hai giây. Bất kỳ phím nào hoặc chuyển động nào cũng sẽ bật lại.
+33e3a9b7	Giữ máy tính hoạt động
+42c99b73	Ngăn máy tính ngủ trong khi NEXUS chạy, hoặc cho phép nó ngủ lại.
+a9b93bc0	Liệt kê các chương trình khởi động cùng Windows
+e8dc5d2c	Tên các chương trình được đăng ký để khởi động cùng Windows.
+07961898	Tìm những gì đang sử dụng máy tính
+aad0b2c8	Các chương trình sử dụng nhiều thời gian xử lý hoặc bộ nhớ nhất.
+0ffce36f	Xem lịch sử sử dụng máy tính
+1d1fb8da	Mức sử dụng trung bình và cao nhất của bộ xử lý và bộ nhớ trong những giờ qua, do NEXUS ghi lại.
+59cdd939	Kết thúc chương trình
+7fecd7e6	Kết thúc chương trình không phản hồi. Công việc chưa lưu trong đó sẽ bị mất.
+a2c26727	Chế độ ngủ đông máy tính
+aefaccd7	Lưu mọi thứ vào ổ đĩa và tắt máy sau ba giây, nếu Windows cho phép.
+e1e328db	Tắt máy sau
+4d287c7b	Tắt máy sau vài phút. Có thể hủy cho đến lúc đó.
+14af96ea	Đọc Thùng rác
+f7c81f02	Số lượng và kích thước các mục trong Thùng rác.
+256c347f	Mở công cụ Windows
+fae654f5	Mở một trong các công cụ đi kèm với Windows.
+6b8bdc41	Kiểm tra kết nối internet
+b94961e0	Đo tốc độ phản hồi của các trang web phổ biến.
+c2669503	Làm to hoặc nhỏ hơn
+7548a738	Tăng hoặc giảm âm lượng theo phần trăm.
+7139a1aa	Đọc micro
+810d154f	Mức độ của micro và trạng thái tắt tiếng.
+2fc54aa1	Tắt tiếng micro
+ca2259aa	Bật hoặc tắt micro cho tất cả các chương trình.
+68f4c074	Thay đổi mức micro
+f7c99fdd	Thiết lập độ nhạy của micro.
+ca3f767b	Làm sáng hoặc tối màn hình
+9c30fe33	Tăng hoặc giảm độ sáng của màn hình tích hợp theo phần trăm.
+63c398e6	Thay đổi chủ đề Windows
+0109fe54	Chuyển Windows và các chương trình sang chế độ sáng hoặc tối.
+bc0716f0	Thay đổi hình nền
+b78063c9	Sử dụng hình ảnh từ thư mục được ủy quyền làm hình nền máy tính.
+225c5979	Thu nhỏ cửa sổ
+e1e5564e	Thu nhỏ cửa sổ đang mở.
+b37e6cb7	Phóng to cửa sổ
+05d42e02	Cho phép cửa sổ mở chiếm toàn màn hình.
+de899c3e	Khôi phục cửa sổ
+1c310e7b	Trả cửa sổ thu nhỏ hoặc phóng to về kích thước bình thường.
+cac5e7c5	Đặt cửa sổ
+8fdfac72	Di chuyển cửa sổ sang nửa, góc hoặc giữa màn hình.
+832481a0	Đặt hai cửa sổ cạnh nhau
+a0b879ea	Đặt một cửa sổ ở nửa bên trái và một cửa sổ ở nửa bên phải màn hình.
+2111ad6e	Thay đổi kích thước cửa sổ
+fe1dbdca	Cho cửa sổ một kích thước bằng pixel và căn giữa nó.
+8cb3f0ed	Di chuyển cửa sổ sang màn hình khác
+5a9d6f00	Di chuyển cửa sổ sang màn hình được kết nối tiếp theo.
+845c866d	Giữ cửa sổ trên cùng
+579a3731	Giữ cửa sổ ở trên tất cả các cửa sổ khác, hoặc kết thúc điều đó.
+d8170dbe	Thu nhỏ tất cả cửa sổ
+1e02cd78	Thu nhỏ mọi cửa sổ.
+1431bb18	Mở chế độ xem tác vụ
+93edca5c	Hiển thị tất cả các cửa sổ và màn hình ảo.
+64e46425	Tạo màn hình ảo
+db2576b5	Tạo màn hình ảo mới và chuyển đến nó.
+8cb2ad09	Chuyển màn hình ảo
+0560e81d	Chuyển đến màn hình ảo tiếp theo hoặc trước đó.
+234009ba	Mở cài đặt nhanh
+c45890ad	Mở cài đặt nhanh của Windows cho Wi-Fi, âm thanh và độ sáng.
+2563d866	Mở thông báo của Windows
+a68976ba	Hiển thị trung tâm thông báo và lịch của Windows.
+76ad5f3c	Mở lịch sử bộ nhớ tạm
+0bceebce	Hiển thị các văn bản và hình ảnh đã sao chép trước đó, nếu Windows lưu chúng.
+398e45c3	Cắt một phần màn hình
+672db62a	Khởi chạy công cụ của Windows để sao chép một phần màn hình được chọn.
+2f9ff899	Tìm kiếm hình ảnh
+66e68596	Mở tìm kiếm hình ảnh trong trình duyệt.
+8373c956	Tìm kiếm video
+37c1f81c	Mở tìm kiếm video trên YouTube trong trình duyệt.
+2bb56e65	Tìm kiếm tin tức
+07ff70e2	Mở tìm kiếm tin tức trong trình duyệt.
+6962e4e9	Tìm kiếm nhạc
+72dd6c8f	Mở tìm kiếm trên Spotify hoặc YouTube Music trong trình duyệt.
+20ccde85	Mở bản dịch
+81af8ee7	Mở Google Dịch trong trình duyệt với văn bản.
+62572e75	Mở chỉ đường
+6bba7e9b	Mở tuyến đường trong Google Maps trên trình duyệt.
+97b6dede	Đọc Wikipedia
+3b729756	Giới thiệu ngắn về một bài viết Wikipedia. Chủ đề được gửi đến Wikipedia.
+f63606a4	Tra từ
+f866fc2a	Nghĩa của một từ tiếng Anh từ từ điển miễn phí. Từ được gửi đến dictionaryapi.dev.
+bec079fc	Chuyển đổi tiền tệ
+8de7c654	Chuyển đổi giữa các loại tiền tệ với tỷ giá trong ngày, từ exchangerate-api.com.
+c243e51f	Xem giờ mặt trời mọc và lặn
+645a3125	Giờ mặt trời mọc, lặn và thời gian ban ngày ở một thành phố.
+44a6e89b	Xem chất lượng không khí
+4d6408b0	Chỉ số chất lượng không khí, bụi mịn và tia UV ở một thành phố.
+e39ca6c7	Danh sách ngày lễ công cộng
+327efdc2	Các ngày lễ công cộng sắp tới của một quốc gia.
+252276f1	Kiểm tra trang web
+2268aa9f	Cho biết trang web công cộng có phản hồi hay không và nhanh như thế nào.
+9e57088f	Đọc nguồn tin tức
+be394e73	Các tiêu đề mới nhất của nguồn cấp RSS hoặc Atom.
+5b4d7ea8	Thêm vào bộ nhớ tạm
+2b7ff015	Thêm văn bản vào dưới nội dung hiện có trong bộ nhớ tạm.
+871a8fb3	Xóa bộ nhớ tạm
+5ed811e7	Xóa nội dung trong bộ nhớ tạm, ví dụ như mật khẩu.
+69fdeda6	Làm gọn văn bản đã sao chép
+c6a7a7f7	Loại bỏ định dạng, khoảng trắng thừa và dòng trống khỏi văn bản trong bộ nhớ tạm.
+046aff35	Lưu văn bản đã sao chép dưới dạng ghi chú
+c5bd91e3	Tạo ghi chú từ văn bản trong bộ nhớ tạm.
+b6b63293	Xem chi tiết tệp
+4239f754	Kích thước, loại và ngày của một tệp hoặc thư mục trong thư mục được ủy quyền.
+f973c238	Đo kích thước thư mục
+0f1054cb	Kích thước của thư mục, số lượng tệp và các thư mục con lớn nhất của nó.
+be490628	Đếm tệp theo loại
+edabee43	Số lượng tệp của mỗi loại mà một thư mục chứa và kích thước của chúng.
+77909548	Tìm tệp trùng lặp
+d9ceae09	Các tệp có nội dung hoàn toàn giống nhau trong các thư mục được ủy quyền.
+b199a283	Tìm tệp theo loại
+dca5f63c	Các tệp có đuôi như pdf hoặc jpg trong các thư mục được ủy quyền, mới nhất trước.
+d4cdabac	Tìm tệp cũ
+6b70ea9a	Các tệp không thay đổi trong thời gian dài, lớn nhất trước.
+4bf43a1e	Tìm thư mục trống
+0577f0d4	Các thư mục không có nội dung trong các thư mục được ủy quyền.
+365d3b77	Tìm kiếm trong tệp
+062607db	Các dòng trong tệp văn bản chứa một số từ.
+255fe0e2	Đọc bảng
+a9992c29	Các cột, số hàng và các hàng đầu tiên của tệp CSV.
+c1dfc6b5	So sánh hai tệp
+15eb4df3	Các dòng khác nhau giữa hai tệp văn bản.
+7b40c027	Tính toán mã kiểm tra của tệp
+cbaa35b8	Mã kiểm tra SHA-256, để kiểm tra tải xuống.
+0ac9c1c3	Thêm vào tài liệu
+01f48c41	Thêm văn bản vào cuối tài liệu trong thư mục Documents, NEXUS.
+97d442d4	Sao chép tệp làm bản sao lưu
+242f3afe	Tạo bản sao bên cạnh tệp với ngày hôm nay trong tên.
+7fdfaa16	Nén thành ZIP
+5b81a6a6	Đóng gói tệp hoặc thư mục vào ZIP bên cạnh nó. Không có gì bị ghi đè.
+4c9ad327	Giải nén ZIP
+9da33b0d	Giải nén ZIP vào một thư mục mới bên cạnh nó. Các chương trình bên trong không được khởi chạy.
+730cc53a	Sắp xếp thư mục
+794b5fe5	Di chuyển các tệp của một thư mục vào các thư mục con cho hình ảnh, tài liệu, nhạc, v.v. Không có gì bị xóa hoặc ghi đè.
+6214a55c	Hiển thị tệp trong thư mục
+c22bc113	Mở Explorer với tệp đã chọn.
+0d205d52	Chỉnh sửa ghi chú
+68c55fe1	Đặt tiêu đề hoặc văn bản mới cho ghi chú.
+b3eeda93	Tạo nhiều tác vụ
+75d272ad	Thêm một tác vụ cho mỗi dòng văn bản.
+c412472d	Đổi tên tác vụ
+dc8a4c36	Đặt tiêu đề mới cho tác vụ.
+9026cca4	Đặt thời gian cho tác vụ
+18f49823	Đặt hoặc xóa thời gian của tác vụ.
+1a661ebb	Đánh dấu tác vụ đang thực hiện.
+d23d6f6d	Liệt kê các mục cần hoàn thành
+40fc2b76	Mở các tác vụ trễ hoặc đến hạn hôm nay.
+86e2bf6b	Tìm kiếm tác vụ
+081df2bb	Các tác vụ có tiêu đề hoặc chi tiết chứa một số từ.
+da08f6ae	Tóm tắt các tác vụ
+ad6906af	Số lượng tác vụ đang mở, trễ và đã hoàn thành trong tuần này.
+585d8332	Xóa các tác vụ đã hoàn thành
+7a9c0d72	Xóa vĩnh viễn tất cả các tác vụ đã hoàn thành và hủy.
+d8bc094f	Di chuyển lời nhắc
+5b95bba0	Dời lời nhắc vài phút tới.
+8c8262dd	Kết thúc phiên tập trung
+ae6fb482	Kết thúc phiên tập trung sớm.
+3ac2f201	Danh sách các gợi ý đã lưu
+87feb509	Tiêu đề của các gợi ý đã lưu của người dùng.
+b59e33cf	Lưu gợi ý
+1c9b8e3d	Lưu gợi ý để dùng sau. Nó sẽ xuất hiện sau dấu gạch chéo trong ô tin nhắn.
+27aeac66	Danh sách các sự kiện đã ghi nhớ
+590835c0	Mọi thứ NEXUS được yêu cầu ghi nhớ.
+b8400616	Danh sách các tin nhắn đã lưu
+c9391314	Các tin nhắn người dùng đánh dấu bằng ngôi sao.
+3e41fbf9	Đọc cách sử dụng NEXUS
+f0783ab7	Tin nhắn, số ngày liên tiếp, từ, thời gian tập trung và các mô hình được sử dụng nhiều nhất.
+b3280e2d	Danh sách các cuộc trò chuyện
+6f07b627	Các cuộc trò chuyện gần đây nhất cùng với ID của chúng.
+b487a6bf	Đổi tên cuộc trò chuyện
+49c5d128	Đặt tên mới cho một cuộc trò chuyện.
+7670eec6	Ghim một cuộc trò chuyện
+25bad7e8	Giữ một cuộc trò chuyện ở đầu danh sách, hoặc hủy bỏ điều đó.
+1ad0e010	Di chuyển cuộc trò chuyện vào thư mục
+e61d73ea	Sắp xếp cuộc trò chuyện vào một thư mục trong danh sách. Tên trống sẽ xóa nó khỏi thư mục.
+0c7d3c38	Xóa cuộc trò chuyện
+78764321	Xóa vĩnh viễn cuộc trò chuyện và các tin nhắn của nó.
+18235bd7	Lưu cuộc trò chuyện dưới dạng ghi chú
+e6b1c575	Sao chép tất cả các tin nhắn của một cuộc trò chuyện vào một ghi chú mới.
+afbc50d2	Mở cài đặt của NEXUS
+05084212	Mở một trang cài đặt của NEXUS.
+93ba7bde	Mở một công cụ của NEXUS
+d6190f2a	Mở một trong các chế độ xem của NEXUS.
+4278639f	Thay đổi kích thước của NEXUS
+7a72e62f	Đặt độ phóng to, kích thước văn bản hoặc kích thước biểu tượng của NEXUS theo phần trăm.
+9cbbf0fe	Hiện hoặc ẩn một thẻ
+07100c49	Hiển thị hoặc ẩn một thẻ của màn hình NEXUS.
+3bd1cfde	Bật hoặc tắt tính năng đọc to
+01c915d0	Cho phép NEXUS nói các câu trả lời của nó, hoặc giữ im lặng, và đặt tốc độ. Chỉ khi người dùng yêu cầu bật/tắt giọng nói hoặc thay đổi tốc độ, không phải khi họ yêu cầu ngôn ngữ.
+f5c0554f	Thay đổi cách NEXUS trả lời
+00aef3ab	Chọn phong cách cho tất cả các câu trả lời tiếp theo.
+a255680e	Thay đổi ngôn ngữ của NEXUS
+77d974c1	Chuyển các menu và nút của chương trình sang một trong hơn 200 ngôn ngữ khác. Chỉ khi người dùng yêu cầu menu hoặc giao diện. Không bao giờ khi họ muốn được trả lời hoặc nói bằng một ngôn ngữ: khi đó chỉ trả lời bằng ngôn ngữ đó.
+fa4f8260	Thay đổi cài đặt trợ năng
+0fb5af4a	Bật/tắt một tính năng hỗ trợ của NEXUS.
+bea3b39e	Bật/tắt thông báo của NEXUS
+aca15e09	Quyết định xem NEXUS có hiển thị thông báo Windows và phát âm thanh nhỏ hay không.
+945c2be4	Đặt thành phố cho thời tiết
+857424e2	Thành phố được sử dụng cho thời tiết trong bản tin. Tên của nó được gửi đến Open-Meteo.
+b457ff79	Ngừng nói
+48154e2a	Tắt giọng nói của NEXUS ngay lập tức.
+b11a2886	Kiểm tra bản cập nhật NEXUS
+500e38df	Hỏi GitHub xem có phiên bản mới hơn của NEXUS không.
+09985d5b	Đọc về NEXUS
+eee6c01e	Phiên bản, số hành động và phím tắt, cùng các cài đặt quan trọng nhất của NEXUS.
+c7189025	Liệt kê các mô hình AI
+1e736de6	Các nhà cung cấp được kết nối và các mô hình được biết trên máy tính này.
+12537912	Đọc một cửa sổ
+a62287fd	Mọi thứ trong cửa sổ của chương trình: văn bản, trường, nút và liên kết với số. Đọc nó trước khi bạn nhấn hoặc điền vào, và lại sau khi cửa sổ đã thay đổi.
+e0ddb2e2	Đọc màn hình
+aa906473	Tất cả các từ hiển thị trên màn hình, được nhận dạng trong hình ảnh trên máy tính này. Đối với các chương trình mà read_window không thể đọc.
+dc2c566c	Tìm thứ gì đó trên màn hình
+a4be05df	Cho biết nút hoặc một số từ ở đâu, tính bằng pixel.
+eaaacd0c	Đọc cửa sổ nào đang ở phía trước
+516fc9ac	Tiêu đề, chương trình, kích thước và vị trí cửa sổ bạn đang làm việc.
+8596c62e	Đọc văn bản đã chọn
+79e326e3	Văn bản bạn đã đánh dấu trong chương trình khác.
+dd44254b	Đọc nội dung dưới con trỏ
+ae982707	Tên và loại của đối tượng con trỏ chuột đang trỏ tới.
+be3c4ad2	Chờ cho đến khi có thứ gì đó xuất hiện
+5caba048	Chờ cho đến khi có nút hoặc một số từ có thể nhìn thấy trong cửa sổ.
+cd70a541	Chờ một lát
+94b05e7b	Không làm gì trong vài giây, ví dụ khi chương trình khởi động.
+febe9c1e	Nhấn một nút hoặc liên kết
+3a26ffd2	Nhấn một thứ trong cửa sổ theo tên, hoặc theo số từ read_window.
+24bd83cb	Nhấn một số từ trên màn hình
+f2287bdb	Nhấn vào vị trí mà một số từ có thể nhìn thấy, trong các chương trình mà read_window không thể đọc.
+b8e2e8a7	Nhấn vào một điểm trên màn hình
+ac5ccbeb	Nhấn vào một vị trí được cho bằng pixel, như được báo bởi find_on_screen.
+8d2ca44d	Di chuyển con trỏ chuột
+f837d167	Di chuyển con trỏ đến một vị trí bằng pixel, ví dụ để hiển thị chú giải.
+3a5ee0ed	Kéo bằng chuột
+9891c011	Giữ nút chuột tại một vị trí và thả nó tại vị trí khác, để di chuyển, đánh dấu hoặc vẽ thứ gì đó.
+25dca54c	Cuộn
+69922f91	Cuộn trong cửa sổ.
+967c9650	Nhập văn bản
+5930fb0d	Nhập văn bản vào chương trình khác.
+f8e29cac	Chèn hoặc thay thế văn bản
+5d5f2ac2	Đặt văn bản tại con trỏ, hoặc thay thế văn bản được đánh dấu. Tốt hơn gõ khi có nhiều hơn một câu.
+53e7f5c8	Điền vào một trường
+249e5c7a	Nhập vào một trường trong cửa sổ, theo tên hoặc số của nó từ read_window.
+f013b212	Điền vào một biểu mẫu
+9517aea6	Điền vào nhiều trường. Một dòng cho mỗi trường, ví dụ: Tên: Ann.
+e24fe528	Nhấn phím
+0917223f	Nhấn một phím hoặc tổ hợp phím trong cửa sổ, ví dụ: Enter, Tab, Escape, F5 hoặc Ctrl+Shift+T.
+aeb9aa08	Sử dụng lệnh thông thường
+e817700b	Thực hiện một lệnh gần như mọi chương trình hoặc trình duyệt có: sao chép, dán, hoàn tác, lưu, tìm kiếm, tab, quay lại, làm mới, v.v.
+0b664035	Chọn từ danh sách thả xuống
+5ca2737b	Mở danh sách thả xuống trong cửa sổ và chọn một mục.
+bd32aec9	Đặt hộp kiểm
+e3edb3c5	Bật hoặc tắt hộp kiểm hoặc công tắc trong cửa sổ.
+f90bb5da	Sử dụng menu
+ce6238d9	Duyệt qua các menu của chương trình, ví dụ: File > Lưu dưới dạng.
+c8c8abc9	Hiển thị vị trí của một thứ gì đó
+7420b44d	Vẽ khung quanh nút hoặc từ để chỉ người dùng nơi cần nhấn.
+318659d9	Vẽ trên màn hình
+2e4c8f7b	Vẽ khung, hình tròn, mũi tên, đường thẳng hoặc văn bản ngắn lên mọi thứ. Nó tự biến mất và nhấp chuột qua nó.
+ef5d66b1	Xóa các hình vẽ
+94863504	Xóa mọi thứ NEXUS đã vẽ trên màn hình.
+0aa7e3dc	Tìm kiếm trên web cho văn bản đã chọn
+64a61d08	Mở tìm kiếm web cho văn bản người dùng đã đánh dấu.
+ff93f949	Đọc to văn bản đã chọn
+d4eefa80	Nói văn bản người dùng đã đánh dấu trong chương trình khác.
+f5f88c1a	Lưu văn bản đã chọn dưới dạng ghi chú
+98586920	Tạo ghi chú về văn bản người dùng đã đánh dấu.
+e39c6e9d	Di chuyển cửa sổ
+713e2a5d	Đặt góc trên bên trái của cửa sổ tại một vị trí theo pixel.
+62a8a1d9	Sắp xếp tất cả các cửa sổ
+24bf7d80	Đặt tất cả các cửa sổ đang mở cạnh và bên dưới nhau.
+d9b07570	Thu nhỏ tất cả các cửa sổ khác
+79e1f551	Chỉ để lại một cửa sổ mở và thu nhỏ những cửa sổ còn lại.
+31f4e669	Đóng tất cả các cửa sổ của một chương trình
+2624d7c7	Yêu cầu mọi cửa sổ của một chương trình đóng lại.
+423919c2	Làm cho cửa sổ trong suốt
+fc2dfffb	Hãy để những gì đằng sau cửa sổ tỏa sáng. Nhấn 0 để làm nó trở nên rắn chắc trở lại.
+6a00788f	Đóng màn hình ảo
+6d734726	Đóng màn hình ảo hiện tại. Các cửa sổ sẽ chuyển sang màn hình tiếp theo.
+6be6cb29	Mở menu Bắt đầu
+e9443a90	Mở hoặc đóng menu Bắt đầu.
+e9faed76	Mở bộ chọn biểu tượng cảm xúc
+f0529ebe	Mở cửa sổ chứa biểu tượng cảm xúc, ký hiệu và hình ảnh của Windows.
+f451552e	Chọn cách sử dụng màn hình
+87c01d18	Mở tùy chọn giữa một màn hình, cả hai hoặc màn hình mở rộng.
+711cff04	Chụp ảnh một cửa sổ
+2c6c821f	Lưu ảnh của một cửa sổ trong Pictures, NEXUS.
+f33098be	Liệt kê âm lượng của các chương trình
+c8f8333c	Các chương trình sử dụng loa, cùng với âm lượng riêng của chúng.
+f92a864d	Thay đổi âm lượng của một chương trình
+9ea5d6b0	Làm cho một chương trình to hơn hoặc nhỏ hơn.
+14b5789c	Tắt tiếng một chương trình
+fee7611d	Tắt tiếng một chương trình hoặc cho nó phát lại.
+57e6d1d9	Đọc những gì đang phát
+2b72f118	Tiêu đề, nghệ sĩ và vị trí của nhạc hoặc video đang phát.
+70b58de8	Di chuyển các nút thanh tác vụ
+92725ad0	Đặt các nút trên thanh tác vụ sang trái hoặc giữa.
+c21ae19f	Hiện hoặc ẩn phần mở rộng tệp
+30d4d1ad	Quyết định liệu Explorer có hiển thị các phần mở rộng như .docx hay không.
+97ef5236	Hiện hoặc ẩn tệp bị ẩn
+33c6ca3b	Quyết định liệu Explorer có hiển thị các tệp bị ẩn hay không.
+37e5636e	Thay đổi tốc độ chuột
+abaaa937	Làm con trỏ chuột nhanh hơn hoặc chậm hơn.
+4cb332b3	Hoán đổi các nút chuột
+36399abf	Hoán đổi nút chuột trái và phải cho người thuận tay trái, hoặc đặt lại chúng.
+0309dd77	Đặt một liên kết trên màn hình nền
+64bb39c0	Tạo liên kết đến một trang web trên màn hình nền.
+e3e88657	Đọc ngày và giờ
+a654cdfc	Ngày, giờ, múi giờ và tuần lịch.
+9d630e78	Cho phép người dùng chọn một tệp
+7139b7f1	Mở cửa sổ tệp của Windows. Tệp được chọn sau đó sẽ được đọc và có thể được sử dụng cho phần còn lại của phiên.
+ef6489ee	Cho phép người dùng chọn một thư mục
+1b7e9dfb	Mở cửa sổ thư mục của Windows. NEXUS sau đó có thể sử dụng các tệp trong thư mục đã chọn.
+3db45afb	Tạo tài liệu Word
+049fcc92	Viết tệp Word từ Markdown với tiêu đề, danh sách và bảng vào Documents, NEXUS.
+111cea19	Tạo bảng tính Excel
+2b86784b	Tạo tệp Excel từ các hàng được phân tách bằng dòng và dấu chấm phẩy, hoặc bảng Markdown. Một dòng # Tên bắt đầu một trang tính mới, và = bắt đầu một công thức.
+52f9dc21	Tạo bài thuyết trình PowerPoint
+c2e72ab5	Tạo các slide từ Markdown. Mỗi tiêu đề # hoặc ## bắt đầu một slide.
+7fb986cc	Tạo tệp PDF
+b8dbe64e	Tạo tệp PDF từ Markdown với các tiêu đề, danh sách và bảng vào Documents, NEXUS.
+411b5491	Tạo tệp văn bản
+b3d49354	Tạo tệp văn bản bất kỳ loại nào vô hại, chẳng hạn như json, xml, yaml, svg, tex, ics hoặc srt. Các chương trình và tập lệnh sẽ bị từ chối.
+0e6f0428	Chuyển đổi tài liệu
+0664171e	Tạo lại bất kỳ tài liệu có thể đọc được dưới dạng Word, PDF, HTML, Markdown, văn bản, Excel hoặc CSV bên cạnh nó.
+3c9a29b8	Đọc bảng tính
+319d38cc	Các hàng của một trang tính trong tệp Excel hoặc OpenDocument, kèm theo tên của tất cả các trang tính.
+4afbf8ee	Tóm tắt một cột
+f179ee4f	Tính tổng, trung bình, số nhỏ nhất và lớn nhất của một cột trong tệp bảng tính hoặc CSV.
+8d615e58	Thay thế từ trong tệp
+13d40b2b	Thay thế từ trong tệp văn bản sau khi tạo bản sao của nó.
+4d3b34b8	Thêm vào tệp
+d7e939ea	Thêm văn bản vào cuối tệp văn bản trong thư mục được ủy quyền.
+f556593c	Đổi tên nhiều tệp
+91d9ff43	Thay thế một phần tên của tất cả các tệp trong một thư mục. Không có gì bị ghi đè.
+8917e50f	Liệt kê những gì có trong kho lưu trữ
+99864fbe	Tên và kích thước các tệp trong ZIP.
+781bdef8	Đọc tệp trong kho lưu trữ
+e42d9f88	Đọc một tệp trong ZIP mà không giải nén nó.
+f9d91b4c	Gộp các tệp PDF
+273c2aca	Ghép nhiều tệp PDF nối tiếp nhau thành một tệp mới. Một đường dẫn trên mỗi dòng.
+d6f9475e	Trích xuất các trang từ PDF
+f89f7b10	Ghi một số trang của PDF vào tệp mới.
+b8b7fe07	Xoay các trang của PDF
+c43042aa	Xoay tất cả các trang của PDF và ghi vào tệp mới.
+57494299	Đếm số trang của PDF
+1e55141f	Số trang của PDF.
+ecfac3b0	Chèn hình ảnh vào PDF
+0a4ec024	Tạo PDF với một hình ảnh trên mỗi trang. Một đường dẫn trên mỗi dòng.
+91f9d2e1	Đọc văn bản trong hình ảnh
+fcc92aa7	Nhận dạng từ trong ảnh, quét hoặc ảnh chụp màn hình trên máy tính này.
+41595e35	Đọc chi tiết hình ảnh
+df75fc64	Chiều rộng, chiều cao và kích thước của hình ảnh.
+a1a1dd45	Chuyển đổi hình ảnh
+4033fbbb	Ghi lại hình ảnh dưới dạng png, jpg, bmp, tiff hoặc gif. Cũng đọc ảnh HEIC nếu Windows có thể.
+c28618c8	Thay đổi kích thước hình ảnh
+0ef818cd	Sao chép ảnh nhỏ hơn hoặc lớn hơn.
+037e933f	Xoay ảnh
+00540977	Sao chép ảnh đã xoay.
+5217723f	Cắt một phần của ảnh
+06fd4680	Lưu một phần của ảnh vào tệp mới.
+300f9d70	Ghi âm
+be15079e	Chuyển giọng nói trong tệp âm thanh hoặc video thành văn bản, theo nhận dạng giọng nói đã chọn trong cài đặt.
+132719bc	Soạn tin nhắn WhatsApp
+a9ed144e	Mở WhatsApp với tin nhắn. Người dùng gửi nó.
+7ea81559	Soạn tin nhắn văn bản
+6b71db07	Mở chương trình tin nhắn văn bản với tin nhắn. Người dùng gửi nó.
+878c3ec1	Soạn cuộc gọi
+52c88f3d	Mở chương trình điện thoại của Windows với một số. Người dùng bắt đầu cuộc gọi.
+766976fb	Chuyển sự kiện sang chương trình lịch khác
+bd6919df	Mở sự kiện trong Outlook hoặc chương trình lịch khác của Windows, nơi người dùng lưu nó. Chỉ khi người dùng đặt tên chương trình như vậy. Nếu không, sử dụng create_event.
+07286c78	Tạo thẻ liên hệ
+24a5d38c	Tạo tệp liên hệ và mở nó để có thể lưu.
+e34c3db8	Tìm kiếm trên trang web
+57cb87e0	Mở tìm kiếm của một trang web nổi tiếng trong trình duyệt.
+1aeeee5a	Mở ứng dụng web
+f4ae910e	Mở ứng dụng web phổ biến hoặc tài liệu trống mới trong đó.
+31b2a9f9	Bắt đầu trò chuyện bằng giọng nói
+44554e2c	Mở cửa sổ nhỏ nơi NEXUS lắng nghe và trả lời bằng giọng nói.
+951488ca	Ghi chú cuộc họp
+f10a24c4	Ghi lại những gì được nói trong cuộc gọi, cuộc họp hoặc bài học từ micro và âm thanh máy tính, và tóm tắt khi dừng lại. Sử dụng dừng để kết thúc.
+124aecf2	Sắp xếp cửa sổ NEXUS
+31a9407e	Di chuyển thanh bên sang trái, sang phải hoặc để nó tự do, hoặc đặt tất cả các thẻ về vị trí ban đầu.
+b6ad6719	Thay đổi mô hình AI
+99c37e07	Thay đổi mô hình trả lời, bằng một phần tên của nó.
+1cfecbb7	Bật hoặc tắt chuyển đổi mô hình tự động
+9ad2c23e	Quyết định xem mô hình khác có trả lời khi mô hình được chọn không thể hay không.
+16a1f6fa	Thay đổi thanh bên
+acc606d8	Làm thanh bên của NEXUS rộng hoặc hẹp.
+7cf2e5ef	Trời quang
+82a4ba39	Trời nhiều mây
+ec159250	Trời âm u
+047e09df	Sương mù
+8e2c1e4d	Mưa phùn
+09d001f3	Mưa
+04b0f712	Tuyết
+77b394c8	Mưa rào
+e135e0f1	Mưa tuyết
+851893f2	Dông bão
+cc200e59	Không xác định
+9232fda1	Bộ nhớ gần đầy
+327fa1ae	Bộ nhớ đang đầy
+03228ef9	RAM gần đầy
+6e363a91	Sử dụng bộ nhớ cao
+a4346501	Bộ xử lý rất bận
+fd9aa960	Pin yếu
+3fca2efb	Máy tính quá nóng
+da1824f1	Khởi động lại sẽ giúp ích
+190d4dbb	Có thể làm trống Thùng rác
+67751f62	Phiên tập trung đã bắt đầu
+884a395f	Phiên tập trung đã kết thúc
+ccb7e1a4	Xem trạng thái hệ thống
+d6b70e5f	Liệt kê các chương trình đang chạy
+bbcfff6c	Mở lịch
+cd7294c1	Tìm tệp
+53c0467c	Mở tệp
+dba6ac72	Tạo ghi chú
+ef84df6b	Tạo tác vụ
+e55b3b13	Danh sách tác vụ
+040ec436	Hoàn thành tác vụ
+18ad97b8	Tạo lời nhắc
+c59f267c	Viết tài liệu
+cfd2091e	Chạy quy trình làm việc
+24453b09	Xóa tệp
+088d7200	Thông tin CPU, bộ nhớ, ổ đĩa, pin, mạng và thời gian hoạt động hiện tại của máy tính này. Dùng để trả lời bất kỳ câu hỏi nào về tình trạng hoạt động của máy tính.
+b0d3d4b5	Các chương trình đang chạy cùng mức sử dụng CPU và bộ nhớ, sắp xếp theo bộ nhớ lớn nhất trước.
+8e5d9cdf	Mở ứng dụng đã cài đặt từ menu Bắt đầu.
+706f11c3	Mở trang web trong trình duyệt mặc định.
+b52a00e7	Hiển thị lịch NEXUS với các tác vụ và lời nhắc.
+d44af8ec	Tìm tệp theo tên trong các thư mục mà người dùng đã cho phép.
+970338bd	Tìm kiếm văn bản trong các tài liệu trong các thư mục mà người dùng đã cho phép. Trả về các đoạn khớp.
+ef909075	Đọc tệp văn bản, mã, PDF hoặc Word trong thư mục được ủy quyền.
+c2606425	Mở tệp trong ứng dụng mặc định của nó. Các chương trình và tập lệnh bị từ chối.
+c6b41f28	Lưu ghi chú trong NEXUS.
+eb638be6	Thêm tác vụ vào dòng thời gian nhiệm vụ.
+7d7d6e57	Liệt kê các tác vụ của người dùng cùng với ID và trạng thái của chúng.
+c45a3cea	Đánh dấu tác vụ đã hoàn thành.
+0903123d	Tạo lời nhắc hiển thị thông báo Windows vào thời gian được chỉ định.
+0d43e5ee	Tạo tài liệu mới trong thư mục NEXUS bên trong Documents. Các tệp hiện có sẽ không bị ghi đè.
+66dbddf5	Chạy một trong các quy trình làm việc đã lưu của người dùng theo tên.
+0dc54fd8	Di chuyển tệp vào Thùng rác.
+37ff9bf7	Rất nhỏ và nhanh. Tốt cho các câu hỏi ngắn.
+9c7bc964	Trợ lý chung nhanh có thể sử dụng các công cụ trên máy tính.
+f4667ea4	Khả năng suy luận và toán học mạnh mẽ so với kích thước.
+871e1e70	Mô hình đa ngôn ngữ nhỏ đọc hình ảnh.
+867d7aad	Trợ lý nhỏ gọn với đầu vào hình ảnh và công cụ.
+691b6c44	Cân bằng tốt: công cụ, hình ảnh, mã và nhiều ngôn ngữ.
+e18d7d5e	Viết và đầu vào hình ảnh dễ chịu. Không thể sử dụng công cụ trên máy tính.
+9a59e38e	Gemma mới hiệu quả với hình ảnh và công cụ.
+52f82a3d	Câu trả lời chất lượng cao hơn. Cần máy tính có khả năng.
+9289729f	Suy luận và lập trình mạnh mẽ.
+efed2b2c	Viết và hiểu hình ảnh chất lượng cao.
+328e82ae	Chạy hoàn toàn trên card đồ họa
+d05f0757	Chạy trên bộ xử lý
+7b8865f7	Chạy trên bộ xử lý, sử dụng nhiều bộ nhớ
+027a3f9c	Cần nhiều bộ nhớ hơn máy tính này có
+623c7f5d	Hoàn thành tác vụ
+9717ae35	Bắt đầu quy trình làm việc
+d0504421	Hoàn thành quy trình làm việc
+07bcf239	Bắt đầu cuộc trò chuyện mới
+81d72bb9	Nhận phản hồi từ AI
+41dd92ae	Dừng trả lời
+1f7b826c	Cập nhật ngữ cảnh trò chuyện
+4049a6fc	Đã cài đặt mô hình
+c00ac2bf	Dừng tải mô hình
+2aacceaa	Đã xóa mô hình
+ac15192b	Đã cài đặt giọng nói
+639d1671	Cải thiện ngôn ngữ
+4e52cadc	Tạo tác vụ
+7a16e1d1	Đã cấp quyền thư mục
+74884fd3	Đã tạo bản sao lưu
+0f8fcec7	Đã khôi phục bản sao lưu
+228d76f1	Đã xóa dữ liệu
+a6757b5d	Đã nhập lịch
+0aa1783f	Bắt đầu thời gian chạy AI cục bộ
+02e2824a	Đã thêm tệp mô hình
+920d5d9c	Đã cài đặt runtime AI cục bộ
+f26b1a52	Bắt đầu ghi chú cuộc họp
+cc559192	Ghi chú cuộc họp đã sẵn sàng
+3b99e078	Giám sát hệ thống đang hoạt động
+ef93f211	Đã tiếp tục từ chế độ ngủ
+86a1de51	Thông tin hệ thống đã được cập nhật
+ce0bdf74	Đã thêm plugin
+ed96531b	Tìm thấy và chọn mô hình AI
+40729b73	Đã kết nối nhà cung cấp AI
+ee802df5	Đã tải xuống bản cập nhật
+676409df	Có bản cập nhật
+a41be8c3	Đã cài đặt nhận dạng giọng nói ngoại tuyến
+980ac055	Dữ liệu bị hỏng đã được tách ra
+3055a4dc	Sử dụng CPU cao
+16728147	Sử dụng bộ nhớ cao
+55dd3c28	Dung lượng đĩa thấp
+e774d890	Pin yếu
+32bc0ad0	Xem lịch
+d02f0168	Các cuộc hẹn và sự kiện của người dùng giữa hai ngày, từ tất cả các lịch trong NEXUS. Sử dụng nó cho mọi câu hỏi về những gì đã được lên kế hoạch, chẳng hạn như hôm nay, ngày mai hoặc tuần tới.
+3e842db9	Tìm sự kiện
+e40d3916	Tìm kiếm lịch của người dùng theo từ khóa trong tiêu đề, địa điểm hoặc ghi chú.
+980487c5	Tìm thời gian rảnh
+40a9b6c4	Các khoảng thời gian rảnh trong ngày giữa các sự kiện trong lịch.
+f91f77ab	Thêm sự kiện
+5b98f10a	Ghi sự kiện vào lịch của người dùng trong NEXUS.
+5d014549	Xóa sự kiện
+df6437cc	Xóa sự kiện khỏi lịch của người dùng. Các sự kiện lặp lại sẽ bị xóa hoàn toàn.
+d3ad49bd	Rất nhỏ và thường bị nhầm lẫn. Chỉ dành cho máy tính có ít bộ nhớ.
+1707daaa	Trả lời nhanh bằng nhiều ngôn ngữ trên máy tính xách tay thông thường.
+2d4225e2	Câu trả lời tốt hơn và sử dụng hành động tốt hơn. Dành cho máy tính có 16 GB bộ nhớ hoặc card đồ họa.
+7dda733e	Hàng ngày
+ab55c08b	Kiến thức
+cbf40866	Tin tức
+52f50eae	Trang chủ
+d1d11cf8	Thời gian rảnh
+dbc51e80	Công việc
+b34b4bef	Tiền bạc
+7bef93ba	Nhà phát triển
+cd0cf113	Máy chủ
+de9c06c8	Chương trình
+a1f3dd10	Wikipedia
+ecfe9578	Tìm kiếm Wikipedia bằng bất kỳ ngôn ngữ nào và cho bạn biết những gì đã xảy ra trong một ngày lịch sử.
+cebbdd9a	Tìm kiếm Wikipedia
+78ecd07d	Tìm các bài viết trên Wikipedia tiếng Anh kèm trích đoạn ngắn.
+c379fce1	Ngày này đã xảy ra gì
+41720ade	Các sự kiện quan trọng trong lịch sử vào một ngày trong năm.
+d9d036b1	Sách
+bc4bcc35	Tìm sách, tác giả và năm trên Open Library, và sách nói miễn phí của LibriVox.
+b0147df0	Tìm sách
+b0bffbc6	Tìm sách theo tiêu đề, tác giả hoặc chủ đề.
+3fbb04e0	Tìm sách nói miễn phí
+d037fa22	Tìm sách nói miễn phí do tình nguyện viên đọc.
+bace9260	Bài báo khoa học
+043ba4c8	Tìm các bài báo khoa học cùng tác giả và liên kết trên Crossref và Europe PMC.
+e3dd2009	Tìm bài báo
+b24d4804	Tìm các bài báo khoa học về bất kỳ chủ đề nào.
+8fb818f8	Tìm bài báo y khoa
+e85e82e1	Tìm các bài báo về y học và sinh học kèm tóm tắt.
+3b0abd79	Từ và vần điệu
+c5b738e2	Từ đồng nghĩa, trái nghĩa, vần và từ phù hợp với ý nghĩa, bằng tiếng Anh.
+b92b1078	Tìm từ đồng nghĩa
+e2bf4f47	Các từ có nghĩa giống hoặc tương tự.
+5062452c	Tìm từ trái nghĩa
+4bd58935	Các từ có nghĩa trái ngược.
+c6914d06	Tìm từ vần
+c5fd764a	Các từ có vần.
+986cc064	Tìm từ theo nghĩa
+4fe22f2f	Từ mà ai đó đang tìm, từ mô tả.
+55d54d8f	Dịch thuật
+f8634350	Dịch các đoạn văn ngắn giữa nhiều ngôn ngữ với MyMemory, kể cả khi mô hình AI không biết ngôn ngữ tốt.
+a412eafc	Dịch với MyMemory
+ab0a7618	Dịch một đoạn văn ngắn, tối đa 500 ký tự.
+55913b33	Động vật và thực vật
+bb0a916e	Tên, họ và hình ảnh động vật và thực vật từ iNaturalist.
+243b4f99	Tìm động vật hoặc thực vật
+57e3c86b	Tên thông thường và khoa học, số lần quan sát và đoạn văn ngắn.
+3436d982	Các quốc gia theo số liệu
+61b4af45	Dân số, kinh tế, tuổi thọ và hơn thế nữa cho mọi quốc gia, từ World Bank.
+cce100fb	Số liệu của một quốc gia
+5a81df50	Một biểu đồ của một quốc gia trong những năm qua.
+39b6eb2d	Kinh Thánh
+a887b55b	Đọc các câu và đoạn Kinh Thánh bằng nhiều bản dịch.
+371c5b8c	Đọc một đoạn Kinh Thánh
+d4a64bf3	Văn bản của một câu hoặc đoạn.
+428be4a0	Kinh Qur'an
+781cdd67	Đọc các câu trong Kinh Qur'an bằng tiếng Ả Rập và bản dịch.
+a9993c80	Đọc một câu trong Kinh Qur'an
+9bfb7719	Văn bản của một câu.
+91fb442a	Nghệ thuật
+2cb0782a	Các tác phẩm nghệ thuật cùng tên nghệ sĩ và năm từ Art Institute of Chicago.
+ed4dd808	Tìm tác phẩm nghệ thuật
+419be4d2	Tìm các bức tranh và tác phẩm khác theo nghệ sĩ, tiêu đề hoặc chủ đề.
+eebe77c0	Tin tức công nghệ
+bc387346	Những gì mọi người trong lĩnh vực công nghệ đang đọc: Hacker News và DEV.
+48bd97e0	Đọc trang chủ của Hacker News
+1c1da77a	Các câu chuyện công nghệ được đọc nhiều nhất hôm nay.
+9468af8c	Tìm kiếm tin tức công nghệ
+2f4e6433	Tìm các câu chuyện và thảo luận về công nghệ.
+47076a29	Tìm bài viết cho nhà phát triển
+ef2890e6	Các bài viết mới trên DEV về một chủ đề.
+c1c43225	Vũ trụ
+7aa5823c	Các vụ phóng tên lửa, tin tức từ không gian và vị trí trạm vũ trụ hiện tại.
+4445ada2	Đọc tin tức từ không gian
+3190ad23	Các bài viết mới nhất về du hành vũ trụ.
+a732b7fb	Các vụ phóng tên lửa tiếp theo
+39740cf4	Các vụ phóng tên lửa tiếp theo trên thế giới.
+e2ad92a9	Trạm vũ trụ ở đâu
+dec1b995	Vị trí, độ cao và tốc độ của Trạm Vũ trụ Quốc tế.
+85232ea9	Động đất
+d9c1a766	Các trận động đất mới nhất trên thế giới, do USGS báo cáo.
+c33ffc5c	Động đất mới nhất
+db160344	Các trận động đất trong những ngày qua, mới nhất trước.
+1ea50394	Công thức nấu ăn
+f1b16994	Các công thức nấu ăn từ khắp nơi trên thế giới kèm nguyên liệu và các bước.
+d919c9f1	Tìm công thức nấu ăn
+600c29ff	Tìm công thức nấu ăn theo tên món ăn.
+5131c78e	Gợi ý món ăn
+61d53fd5	Một công thức ngẫu nhiên cho những ai không biết nấu gì.
+1e4b5eb5	Nấu ăn với một nguyên liệu
+866ba05b	Các món ăn sử dụng một nguyên liệu.
+b557c263	Sản phẩm thực phẩm
+b9e592d9	Thành phần, dinh dưỡng và Nutri-Score của thực phẩm đóng gói, bằng mã vạch, từ Open Food Facts.
+942e4bef	Tra cứu sản phẩm thực phẩm
+a3d1877c	Thành phần và dinh dưỡng của sản phẩm bằng mã vạch.
+7eb9f802	Âm nhạc và podcast
+ad34f4a7	Tìm các bài hát, album và podcast trong danh mục của Apple.
+62a04824	Tìm bài hát
+7080a35f	Bài hát theo tên hoặc nghệ sĩ, kèm album và năm.
+5a879a33	Tìm podcast
+0fe713f4	Podcast về một chủ đề.
+5675f954	Đài phát thanh
+770e0f9f	Hơn 50.000 đài phát thanh trên thế giới, phát trực tiếp trên trình duyệt của bạn.
+7bb91dca	Tìm đài phát thanh
+b48ad6a9	Tìm đài phát thanh theo tên.
+6fe4297b	Các đài phát thanh của một quốc gia
+56e61833	Các đài phát thanh được yêu thích nhất của một quốc gia.
+aad6b358	Phim bộ
+a4d8c71e	Các series cùng cốt truyện, trạng thái và tập tiếp theo, từ TVmaze.
+ba3d854e	Tìm phim bộ
+d160ec4d	Thông tin về nội dung, thời gian phát sóng và đánh giá của một series.
+9c1f25de	Tập tiếp theo và tập cuối
+d3733a51	Tập cuối và tập tiếp theo của một series.
+92f82c07	Trò chơi điện tử
+1071c3b7	Giá và ưu đãi của game PC trên Steam và các cửa hàng khác.
+42a6bcf9	Tìm ưu đãi cho một game
+93c08837	Giá rẻ nhất của một game PC.
+cf29479e	Tìm game trên Steam
+7e7c5c88	Tìm các game trong cửa hàng của Steam cùng giá của chúng.
+fc920d67	Trò đùa và câu đố
+53dc11e6	Những câu đùa lành mạnh, câu hỏi đố vui, lời khuyên và sự thật vô bổ.
+fe662c3c	Kể một câu chuyện cười
+c223847e	Một câu chuyện cười lành mạnh.
+ea7aee76	Hỏi câu đố
+27e1c501	Các câu hỏi đố vui với đáp án đúng và sai. Hỏi lần lượt và không tiết lộ đáp án.
+f26ab581	Trích dẫn một lời khuyên
+832c6010	Một câu nói của người nổi tiếng.
+e48e33d7	Kể một sự thật vô bổ
+d0299af0	Một sự thật thú vị.
+15baa96f	Giá tiền tiền điện tử
+ef43ba35	Giá hiện tại của Bitcoin và hàng ngàn đồng tiền khác, từ CoinGecko. Chỉ để tham khảo.
+03608acc	Xem giá tiền điện tử
+6eeaf09a	Giá hiện tại và thay đổi trong 24 giờ.
+b0071a7a	Tìm tiền điện tử
+bd9ea282	Tên mà CoinGecko biết về tiền điện tử.
+aacbb2c9	Việc làm từ xa
+4d9debc9	Các vị trí mở có thể làm từ bất cứ đâu, từ Remotive.
+ee00dbac	Tìm việc làm từ xa
+8e796455	Tìm các vị trí từ xa theo ngành nghề.
+b22dd5f2	GitHub
+e6633d07	Tìm dự án, bản phát hành và vấn đề trên GitHub. Với token, nó cũng có thể viết vấn đề.
+7e4e0506	Mã truy cập
+df148d49	Chỉ cần thiết để viết vấn đề và xem các dự án riêng tư. GitHub, Cài đặt, Cài đặt nhà phát triển, Mã truy cập cá nhân.
+fbde25ac	Tìm dự án trên GitHub
+6bb8c839	Tìm các dự án mã nguồn mở.
+6c0a6166	Bản phát hành mới nhất của dự án
+bf30f92b	Phiên bản, ngày và ghi chú của bản phát hành mới nhất.
+307a610a	Xem các vấn đề của dự án
+54a79ba8	Các vấn đề mở của dự án.
+1c9fa384	Viết vấn đề trên GitHub
+2d68f728	Tạo vấn đề mới trong dự án. Cần có token.
+124f4ba5	Các gói mã
+3972c86b	Phiên bản và mô tả các gói cho JavaScript, Python và Rust.
+9d92c002	Tìm gói JavaScript
+012dc306	Tìm các gói trên npm.
+2da952d2	Tra cứu gói Python
+2e26b0e5	Phiên bản và mô tả của gói trên PyPI.
+36ca144d	Tìm gói Rust
+b1825707	Tìm các gói trên crates.io.
+f6ac2f83	Stack Overflow
+63858f9a	Các câu hỏi và trả lời của lập trình viên.
+8f3226ed	Tìm kiếm trên Stack Overflow
+106a24f7	Tìm các câu hỏi cùng số lượng câu trả lời.
+df948dd4	Tên mạng
+78c37503	Ai đã đăng ký tên mạng, đến khi nào và dẫn đến địa chỉ nào.
+30e7e1aa	Tra cứu tên mạng
+45a667f7	Ngày đăng ký và trạng thái của một tên miền.
+fb790e2d	Tra cứu địa chỉ của một tên
+e0de1e64	Các mục DNS của một tên miền.
+be79dfb0	Liên kết rút gọn
+fc6c4634	Tạo địa chỉ ngắn từ địa chỉ dài bằng is.gd.
+66ee3d7b	Rút ngắn liên kết
+c32d5b48	Tạo địa chỉ ngắn. Liên kết dài được gửi đến is.gd và trở nên công khai.
+76aec480	Mã bưu điện
+7f5b3fda	Thành phố thuộc mã bưu điện nào.
+99a7a8b8	Tra cứu mã bưu điện
+d7346438	Thành phố và khu vực của mã bưu điện.
+cb87b431	Độ cao và sông ngòi
+5b02fb1b	Độ cao so với mực nước biển, sóng và dòng chảy của sông tại bất kỳ điểm nào trên bản đồ, từ Open-Meteo.
+2c64be33	Độ cao so với mực nước biển
+e5fba194	Độ cao của một địa điểm tính bằng mét.
+533b541f	Sóng tại bờ biển
+ba124cd0	Độ cao và hướng của sóng hiện tại.
+bd7b8ef7	Các địa điểm trên bản đồ
+d086e00b	Tìm địa chỉ và địa điểm cùng vị trí của chúng trên OpenStreetMap.
+47ba9456	Tìm địa điểm
+cd06fe54	Địa chỉ và vị trí của một địa điểm.
+30f020ac	Tin nhắn đến điện thoại của tôi
+640085c9	Gửi tin nhắn từ NEXUS đến điện thoại của bạn bằng ứng dụng miễn phí ntfy. Không cần tài khoản.
+2b6d6fa5	Chủ đề bí mật của bạn
+f65b4450	Cài đặt ứng dụng ntfy trên điện thoại của bạn, nhấn dấu cộng và nhập một từ dài mà không ai đoán được. Nhập từ đó vào đây.
+82436d4e	Gửi tin nhắn đến điện thoại của tôi
+5f114359	Gửi tin nhắn ngắn đến điện thoại của người dùng.
+888a3b76	Telegram
+5574b4dd	Gửi tin nhắn đến chính bạn hoặc một nhóm qua bot Telegram của bạn.
+c8306daf	Token của bot của bạn
+9e2d4838	Viết cho @BotFather trên Telegram, gửi /newbot và sao chép token.
+2d38b5bc	Số của cuộc trò chuyện
+68ab4f10	Hãy nhắn tin cho bot của bạn trước. @userinfobot sẽ cho bạn biết số của bạn.
+2258ed1c	Gửi tin nhắn Telegram
+748ed404	Gửi tin nhắn qua bot của người dùng.
+c839636f	Discord
+77f93d68	Đăng tin nhắn vào một kênh trên máy chủ Discord của bạn.
+10370e46	Địa chỉ webhook
+355ebf47	Trong Discord, mở cài đặt của kênh, Integrations, Webhooks và sao chép địa chỉ.
+72ebb7d0	Đăng trên Discord
+0ef36088	Đăng tin nhắn vào kênh của người dùng.
+90582dc7	Slack
+f830da7c	Đăng tin nhắn vào một kênh trên không gian làm việc Slack của bạn.
+6467ecf4	Tại api.slack.com/apps tạo một ứng dụng, bật Incoming Webhooks và sao chép địa chỉ.
+c906d840	Đăng trên Slack
+6ac8f76b	Todoist
+3e9e74b0	Đọc và thêm tác vụ trong Todoist.
+b72c4cb2	Mã token API
+52155fa1	Todoist, Cài đặt, Tích hợp, Nhà phát triển.
+721ae497	Đọc các tác vụ Todoist của tôi
+5fa85de4	Các tác vụ mở của người dùng trong Todoist.
+d5f82efd	Thêm tác vụ vào Todoist
+4d4ca234	Thêm tác vụ vào Todoist.
+ffaa2524	Notion
+054b5bec	Tìm kiếm trang của bạn trong Notion và thêm ghi chú.
+42e06673	Bí mật của tích hợp
+16d43b2d	Tạo một tích hợp tại notion.so/my-integrations và sao chép bí mật của nó. Sau đó, chia sẻ các trang của bạn với nó.
+f31a5da1	ID của trang cho ghi chú mới
+2c8bc1be	32 ký tự cuối cùng trong địa chỉ của trang.
+63fe69e9	Tìm kiếm trong Notion
+7beb977a	Tìm các trang người dùng đã chia sẻ với kết nối này.
+3592cdde	Thêm trang trong Notion
+6a04f4ca	Thêm một trang với văn bản bên dưới trang đã chọn.
+36a11db6	Home Assistant
+bd0dac70	Đèn, ổ cắm, hệ thống sưởi và cảm biến trong nhà bạn.
+700560f3	Địa chỉ
+942cfdec	Ví dụ: http://homeassistant.local:8123
+765ca26f	Mã truy cập lâu dài
+8c0a7f72	Trong Home Assistant, mở hồ sơ của bạn, Bảo mật, Mã truy cập lâu dài.
+dda3e6a4	Đọc thiết bị tại nhà
+c2db76e1	Trạng thái của đèn, ổ cắm hoặc cảm biến trong nhà người dùng.
+6c6c62b6	Liệt kê các thiết bị tại nhà
+2056c922	Tất cả các thiết bị cùng trạng thái của chúng.
+2a9fd088	Bật/tắt thiết bị tại nhà
+501556ed	Bật hoặc tắt một thiết bị.
+7c15fe1e	Zapier, Make và IFTTT
+b221856b	Bắt đầu các tự động hóa của riêng bạn trong Zapier, Make, n8n hoặc IFTTT, kết nối với hàng ngàn dịch vụ khác.
+126c56ce	Tạo một trigger loại “Webhook” ở đó và sao chép địa chỉ của nó.
+7d64200e	Bắt đầu tự động hóa của tôi
+1d6d7077	Gửi văn bản đến tự động hóa mà người dùng đã tạo.
+ffa34bf9	DeepL
+5452296a	Bản dịch rất tốt với khóa DeepL miễn phí của riêng bạn.
+35201ffb	Khóa API DeepL Miễn phí
+082a9440	Tạo tài khoản miễn phí tại deepl.com/pro-api và sao chép khóa.
+795913e9	Dịch với DeepL
+32dc3442	Dịch văn bản.
+a33cfafb	Wolfram Alpha
+03b09a4b	Câu trả lời chính xác về toán học, vật lý và sự kiện, với khóa miễn phí của bạn.
+df5f2d89	ID ứng dụng
+c8b1f2d7	Tại developer.wolframalpha.com, tạo ứng dụng cho LLM API và sao chép App ID.
+c436672e	Hỏi Wolfram Alpha
+a623d7b0	Tính toán và trả lời câu hỏi bằng sự thật.
+9336685e	Trợ lý học tập
+22a8befc	Các lệnh học tập: kiểm tra tôi, thẻ ghi nhớ, giải thích như giáo viên, kế hoạch học tập.
+d5e00d09	Kiểm tra tôi về một chủ đề
+b6410212	Tạo thẻ ghi nhớ
+2d93c7fb	Giải thích như giáo viên kiên nhẫn
+48308951	Tạo kế hoạch học tập
+de5b772a	Tóm tắt cho kỳ thi
+96ffa6e5	Trợ lý viết lách
+8ad0583d	Các lệnh cho văn bản: sửa, làm lịch sự, rút ngắn, trả lời email.
+ba2df939	Sửa văn bản
+b40f99f0	Làm văn bản lịch sự
+4a56b842	Làm văn bản ngắn hơn
+e6bd7a26	Trả lời email
+22cf2e68	Tìm việc làm
+b64c57a3	Lệnh cho ứng dụng: CV, thư xin việc, phỏng vấn thử.
+d3d0037c	Cải thiện CV của tôi
+482f1058	Viết thư xin việc
+d61ce834	Luyện tập phỏng vấn
+8ec4b7fe	Trợ lý lập trình
+8608275f	Lệnh cho mã: xem lại, giải thích, kiểm thử, tìm lỗi.
+543d196a	Xem lại mã
+c8b606d9	Viết kiểm thử
+04e7f201	Tìm lỗi
+5bdac40b	Viết mẫu tìm kiếm
+0aa30322	Công việc và lập kế hoạch
+eeefc10b	Lệnh cho văn phòng: biên bản, quyết định, kế hoạch, ý tưởng.
+8649ae75	Viết biên bản
+7b63a7a7	Giúp tôi quyết định
+cdda302c	Lập kế hoạch dự án
+c6ed8519	Thu thập ý tưởng
+85d7453a	Bài học ngôn ngữ
+aace47a1	Lệnh học ngôn ngữ: hội thoại, từ vựng, sửa lỗi.
+f4688822	Luyện tập hội thoại
+155c54a7	Học từ vựng
+ebde1bb3	DeepWiki
+20b746f8	Trả lời câu hỏi về bất kỳ dự án công khai nào trên GitHub.
+16c0b535	Microsoft Learn
+6cb9a4a4	Tài liệu chính thức của Windows, Office, Azure và .NET.
+ffeb30b1	Context7
+6d8e194d	Tài liệu hiện tại của hàng ngàn thư viện lập trình.
+b0894345	Hugging Face
+b2109eda	Tìm các mô hình AI, bộ dữ liệu và bài báo.
+8bd426bf	Tìm kiếm web Exa
+92a3810a	Tìm kiếm trên web và đọc các trang tìm thấy.
+6ac2bd16	Chuyến bay Kiwi
+95c1daf0	Tìm chuyến bay kèm giá và liên kết đặt vé.
+bd587d20	Khách sạn Trivago
+0ff3d4df	Tìm khách sạn kèm giá cho ngày của bạn.
+f32ff204	Tài liệu AWS
+61ac6c48	Tài liệu chính thức của Amazon Web Services.
+9026dadc	Tài liệu Cloudflare
+9e318ba3	Tài liệu chính thức của Cloudflare.
+c3061116	Trình duyệt Playwright
+7d05583a	Cho phép trợ lý tự vận hành trình duyệt: mở trang, nhấp và điền biểu mẫu. Cần Node.js.
+28fd109e	Máy chủ tệp
+50fec5a1	Đọc và ghi tệp trong một thư mục bạn chọn. Cần Node.js.
+06357afd	Thư mục
+f49fd418	Trợ lý có thể đọc và thay đổi mọi thứ trong đó.
+4ce8c433	Đồ thị tri thức
+f7add3b5	Ghi nhớ người, vật và cách chúng liên quan với nhau. Cần Node.js.
+d4d78d0c	Tư duy từng bước
+12d589f6	Giúp mô hình giải quyết các vấn đề khó theo từng bước nhỏ. Cần Node.js.
+0ac47ed5	Trang cài đặt không xác định.
+7795d265	Các đơn vị đó đo lường những thứ khác nhau.
+57164945	Đơn vị đó không được biết. Hãy sử dụng các ký hiệu như km, mi, kg, lb, c, f, l, gb.
+acd29b7d	Sử dụng định dạng ngày như 2026-01-31.
+beca70a0	Đó không phải là một thư mục.
+d64f21a9	Chỉ có thể di chuyển hoặc sao chép các tệp đơn lẻ.
+8c3ee828	Đã có tệp với tên đó. Không có gì thay đổi.
+96d3227e	Không thể sử dụng tên đó trên Windows.
+1340a74a	Một phiên tập trung kéo dài từ 1 đến 240 phút.
+19bb9aa3	Tìm kiếm đó không hợp lệ.
+8e4af69c	Địa điểm đó không hợp lệ.
+b49016c1	Chưa biết địa điểm. Vui lòng hỏi người dùng về thành phố của họ, hoặc để họ đặt trong Cài đặt, Chung.
+eeb4bbcb	Windows chưa thiết lập ứng dụng thư điện tử.
+99e632bd	Thư mục đó chưa tồn tại.
+d77a134e	Thư mục đó đã tồn tại.
+983d061f	Vui lòng cung cấp đường dẫn đầy đủ của tệp.
+22882aac	Không thể thay đổi loại tệp.
+a1ac69b7	Nhiệm vụ đó không còn tồn tại.
+5203b890	Lời nhắc đó không còn tồn tại.
+a7d07659	Bộ hẹn giờ chạy từ 1 đến 1440 phút.
+854c6549	Không có ghi chú nào chứa các từ đó.
+bc92d512	Ghi chú đó không còn tồn tại.
+cce2fc02	Đó không phải là địa chỉ email hợp lệ.
+f562ebca	Trạng thái nhiệm vụ không xác định.
+0f33e947	Vui lòng chọn một thời điểm trong tương lai.
+a359f997	Danh sách không xác định.
+f9548a58	Quy trình làm việc cần từ 1 đến 30 bước.
+fbbe2354	Thời gian chờ tối đa là một giờ.
+312fe8a7	Quy trình làm việc đó không còn tồn tại.
+d9fae5a6	Quy trình làm việc đó đang chạy.
+8f3deae8	Lịch đó không còn tồn tại.
+e6b181ab	Đặt tên cho lịch.
+76670775	Lịch này đến từ nơi khác, nên các sự kiện của nó được thay đổi ở đó. Bạn có thể sao chép một sự kiện vào lịch của mình.
+43e74f9e	Sự kiện đó không còn tồn tại.
+0c83fc28	Sự kiện cần có tiêu đề.
+b5f5875d	Không hiểu chu kỳ lặp lại này.
+0dd9577d	Không có sự kiện nào trong tệp. NEXUS đọc các tệp lịch có đuôi .ics và kho lưu trữ .zip của Google Calendar.
+6b008053	Chọn lại tệp.
+72f9855c	Đây không phải là địa chỉ web hợp lệ.
+9a5c6c5a	Sử dụng địa chỉ bắt đầu bằng https:// hoặc webcal://.
+bf607b8b	Đây là trang của lịch, không phải dữ liệu của nó. Trong Google Calendar, hãy mở cài đặt của lịch và sao chép “Secret address in iCal format”.
+bbcd93b7	Lịch đó quá lớn.
+7c409df1	Không có lịch tại địa chỉ này. Nó phải dẫn đến dữ liệu lịch, thường kết thúc bằng .ics.
+1e627aa3	Không có ngày lễ nào cho quốc gia đó.
+6af51231	Các ngày lễ này đã có trong lịch của bạn.
+2e494542	Chế độ chỉ cục bộ đang bật, vì vậy NEXUS không đọc từ internet.
+9cd7960b	Thiếu địa chỉ của lịch này. Vui lòng thêm lại.
+20002a15	Sử dụng định dạng ngày như 2026-01-31.
+4cea2fbb	Ngày cuối phải sau ngày đầu, trong vòng một năm.
+62a76378	Sử dụng định dạng thời gian như 08:30.
+e6dc9376	Nhà cung cấp AI đó chưa được cấu hình.
+653a0818	Chưa thiết lập mô hình AI nào. Mở Cài đặt, Mô hình cục bộ để cài đặt hoặc thêm nhà cung cấp.
+73c7da7d	Sử dụng định dạng như `/remind 10m Stretch`.
+c3adf12c	Vui lòng nhập tin nhắn trước.
+092391aa	Tin nhắn này quá dài. Vui lòng đính kèm dưới dạng tệp.
+c483b7bb	Vui lòng đợi phản hồi hiện tại hoàn tất, hoặc dừng nó trước.
+7301fe81	Chỉ có thể tạo lại phản hồi.
+67d699b8	Chỉ tin nhắn của bạn mới có thể chỉnh sửa, và chúng không được để trống.
+831b8ed0	Dịch vụ mất quá nhiều thời gian để phản hồi.
+ef703d97	Cuộc trò chuyện không có mô hình.
+7ea1d1b3	Mô hình trả về phản hồi trống. Vui lòng thử lại hoặc chọn mô hình khác.
+cd438f70	Mô hình trả về phản hồi trống.
+9ec63b33	Người dùng đang sử dụng chuột hoặc bàn phím, vì vậy NEXUS đã không can thiệp. Vui lòng hỏi trước khi tiếp tục.
+13494758	Windows không cho phép NEXUS đọc các chương trình khác.
+dfe674b6	Windows chưa phản hồi.
+571f13ac	Chương trình đó không phản hồi.
+23da97ba	Không có chương trình nào khác đang mở.
+675d18f0	NEXUS không tự vận hành theo cách này.
+f538dc1b	Windows chưa chấp nhận đầu vào. Chương trình có thể chạy với quyền quản trị viên.
+425fc107	Người dùng đã chiếm quyền điều khiển chuột hoặc bàn phím, vì vậy NEXUS đã dừng lại ở đây. Vui lòng hỏi có tiếp tục không.
+3db69ef8	NEXUS nằm trên vị trí đó. Nó không tự vận hành.
+21449e7b	NEXUS tự đóng và chuyển cửa sổ bằng hành động của nó, không phải bằng các phím này.
+d5653ea4	Chương trình đó không hiển thị nội dung cho các chương trình khác. Vui lòng thử find_on_screen hoặc read_screen thay thế.
+5576957e	Đó là trường mật khẩu. NEXUS không bao giờ tự nhập vào đó. Người dùng phải tự thực hiện.
+b9cc237c	Đó là cửa sổ lệnh. NEXUS không bao giờ tự nhập lệnh.
+4e79de17	Hãy viết một dòng cho mỗi trường, ví dụ: Tên: Ann.
+41944bc2	Lệnh không xác định.
+0f90c7d9	Hãy cho biết đường dẫn qua menu, ví dụ: File > Save as.
+fafe2ee0	Chương trình đó đã bị đóng.
+9512fc70	NEXUS không kéo bất cứ thứ gì đến đó.
+2a82134d	Không thể nhìn thấy văn bản nào trên màn hình.
+24478930	Không có thông tin nào về vị trí đó.
+33581776	Hãy cho biết những từ nào cần xuất hiện.
+4688ff9d	Cuộc trò chuyện đó không còn tồn tại.
+a754334f	Cuộc trò chuyện cần có tiêu đề.
+4abf55ed	Tin nhắn đó không còn tồn tại.
+63eecac6	Đó không giống một khóa API hợp lệ.
+625f17bb	Dữ liệu này được tạo bởi phiên bản NEXUS mới hơn. Vui lòng cập nhật NEXUS để mở nó.
+a52864c7	Tệp đó không phải là bản sao lưu NEXUS có thể sử dụng được.
+e5f7b2ad	Windows đã không chấp nhận lần nhấn phím.
+50665f49	Hành động phương tiện không xác định.
+6bd8c6dc	Màn hình này không cho phép ứng dụng thay đổi độ sáng.
+611192ab	Một ứng dụng khác đang sử dụng bộ nhớ tạm.
+9cca2896	Bộ nhớ tạm không khả dụng.
+81c81910	NEXUS không tự đóng theo cách này.
+90a6da80	Không có lệnh tắt nào được lên kế hoạch.
+d335ce56	Windows đã từ chối yêu cầu.
+1d34c696	Windows không cho phép chụp ảnh màn hình.
+9b2f29ad	Không thể đọc màn hình.
+92402b28	Windows không cho phép di chuyển cửa sổ này. Có thể chạy với quyền quản trị viên.
+5b877b0a	Phía không xác định.
+81a97ff2	Chỉ có một màn hình được kết nối.
+1a260dfd	Windows không cho phép thay đổi cửa sổ này.
+54ab3094	Không có cửa sổ nào ở phía trước.
+b8e6a300	Bộ phận Windows không xác định.
+13ae6850	NEXUS không kết thúc chương trình này, vì Windows cần nó.
+f4b33e43	Windows không cho phép kết thúc chương trình này.
+2f4213db	Kế hoạch nguồn không xác định.
+cbe51d0c	Máy tính này không hỗ trợ kế hoạch nguồn đó. Nhiều máy tính xách tay chỉ có "cân bằng".
+d00e7ae0	Không tìm thấy thư mục Pictures.
+7054a998	Tệp đó lớn hơn 100 MB.
+9850a974	Không tìm thấy văn bản nào trong ảnh đó.
+cd011eeb	Tệp này bị hỏng và không thể đọc được.
+b020dbbd	Không thể đọc tệp lưu trữ đó.
+9bd5f86a	Đó có vẻ là tệp nhị phân, NEXUS không thể đọc được.
+c4f37758	Không tìm thấy văn bản nào trong tệp đó.
+fa1b4cdd	Chỉ có thể đính kèm tệp.
+4c49837d	Tải xuống bị gián đoạn. Vui lòng thử lại để tiếp tục từ điểm dừng.
+14b366ae	Tệp tải xuống không khớp với mã kiểm tra đã công bố, vì vậy nó đã bị loại bỏ.
+0f2fd213	Bộ công cụ ánh sáng không nhận ra mô hình đó.
+29e8d691	Mô hình đó không có trên máy tính này. Bạn có thể cài đặt nó từ Cài đặt, Mô hình cục bộ.
+a9a54177	Bộ công cụ AI trên máy tính này không thể khởi động. Hãy đóng một số chương trình để giải phóng bộ nhớ, sau đó thử lại.
+bda0b3cc	Bộ công cụ AI trên máy tính này chưa chạy.
+3848ebcc	Mô hình đó đang được cài đặt.
+f85a4ff4	Bộ công cụ chưa hoàn chỉnh.
+e2a91dec	Mô hình đó không có trên máy tính này.
+772d456c	Windows vẫn đang sử dụng tệp của bộ công cụ. Vui lòng thử lại sau một lát.
+95d8ee43	Không thể kết nối với dịch vụ. Vui lòng kiểm tra xem nó có đang chạy và bạn có trực tuyến không.
+5cebb2c1	Danh sách trống.
+296a5253	Văn bản đó quá dài đối với mã QR.
+e67c591e	Tệp đó quá lớn để đọc.
+78c974da	Đường dẫn đó không thể sử dụng được.
+3bf884e5	Quá nhiều tệp có cùng tên.
+8d6489a9	Không thể nén hơn 4 GB tại đây.
+96f69f45	Đó không phải là tệp ZIP có thể đọc được.
+c4962103	Tệp lưu trữ đó chứa quá nhiều tệp.
+89ba9f94	Tệp lưu trữ đó cố gắng ghi bên ngoài thư mục của nó. Không có gì được giải nén.
+43e524b7	Tệp lưu trữ đó giải nén ra hơn 4 GB, vì vậy NEXUS đã dừng lại.
+a3267337	Tệp này trống.
+7e393777	Các giới hạn này quá xa nhau.
+e9830e58	Vui lòng chọn giữa 1 và 1440 phút.
+4d1cc005	Vui lòng chọn ảnh JPG, PNG hoặc BMP.
+9e890e58	Không có tài liệu nào với tên đó trong thư mục Documents, NEXUS.
+562ed8b6	Cuộc trò chuyện đang mở không thể tự xóa.
+a40329b4	NEXUS không biết ngôn ngữ đó.
+5fa0b188	Tùy chọn không xác định.
+05c38d17	Vui lòng viết những gì NEXUS nên làm với văn bản.
+af4fbaff	Không có giọng nói nào cho ngôn ngữ này trên máy tính này.
+64984114	Không thể giải nén giọng nói.
+0bd088a4	Giọng nói chưa hoàn chỉnh.
+2f6812fc	Giọng nói cho ngôn ngữ này chưa được cài đặt.
+aa847b08	Không có nội dung nào để đọc.
+4e21b493	Giọng nói trên máy tính này mất quá nhiều thời gian.
+be2f65a0	Giọng nói trên máy tính này không thể đọc văn bản đó.
+bb82d3f5	Dịch vụ lối tắt chưa khởi động.
+7dfe9359	Dịch vụ lối tắt chưa phản hồi.
+9497c965	Chọn một thư mục.
+7d1db37d	Chọn một thư mục cụ thể, không phải toàn bộ ổ đĩa hoặc thư mục Windows.
+4006678a	Tệp đó nằm ngoài các thư mục bạn đã cho phép trong Cài đặt, Quyền riêng tư.
+c8009bb4	Không tìm thấy tệp đó.
+07ea76f2	Đó không phải là tệp ngôn ngữ của NEXUS.
+49189d24	Ngôn ngữ này đang được dịch.
+e33d7f6f	Hành động cửa sổ không xác định.
+4edc8be9	Cài đặt không hợp lệ.
+79730d82	Không có nội dung nào để chèn.
+f3535622	Tệp đã được di chuyển hoặc xóa. NEXUS vẫn còn văn bản đã đọc từ nó.
+0edf93ba	Dự kiến một hình ảnh.
+7afd4702	Nhập lời nhắc tối đa 20.000 ký tự.
+5533ffae	Chọn hình ảnh nhỏ hơn 25 MB.
+77ffaa11	Tệp đó không phải là hình ảnh mà NEXUS có thể đọc.
+b595624b	Không thể sử dụng hình ảnh đó.
+d1b3a6fb	Đang chờ âm thanh.
+35ab5b9b	Văn bản này không thể đọc thành một đoạn.
+441a9224	Loại dữ liệu không xác định.
+6522c73c	Tệp này quá lớn đối với plugin.
+60b950a1	Windows chưa cài đặt ứng dụng lịch.
+885ef949	Một bản sao khác của NEXUS đang sử dụng thư mục dữ liệu này.
+af2a8dd5	Ollama chưa được cài đặt. Bạn có thể cài đặt nó từ Cài đặt, Mô hình cục bộ.
+422fe594	Ollama đã khởi động nhưng chưa sẵn sàng.
+4be1b097	Máy tính của bạn chưa có mô hình nào. Bạn có thể cài đặt một mô hình từ Cài đặt, Mô hình cục bộ.
+8a42423e	Đó không phải là tên mô hình hợp lệ.
+59e16387	Tải xuống bị gián đoạn. Hãy bắt đầu lại để tiếp tục từ nơi đã dừng.
+68deae7a	Tệp này không nằm trong thư mục mô hình.
+007a090f	Không thể sử dụng tên tệp này làm tên mô hình.
+99b68853	Không tìm thấy trình cài đặt Ollama trong bản phát hành mới nhất.
+31bf2558	Địa chỉ tải xuống không mong muốn.
+eab58864	Bản phát hành không xuất checksum, nên nó chưa được tải xuống.
+40e42e39	Trình cài đặt không được ký đúng cách, nên nó đã bị loại bỏ.
+9c9a5b25	Trình cài đặt Ollama chưa hoàn tất.
+746b37c7	Plugin này cần Node.js. Hãy cài đặt nó từ nodejs.org, sau đó thử lại.
+1006812f	Plugin này cần uv, chương trình chạy các chương trình Python. Hãy cài đặt nó từ docs.astral.sh/uv, sau đó thử lại.
+d72b1465	Plugin cần câu trả lời hoặc đăng nhập mà NEXUS không thể cung cấp.
+0a7755c0	Plugin mất quá nhiều thời gian.
+ca97161a	Plugin không gửi được câu trả lời.
+735e1850	Plugin đã quên kết nối.
+ef67562b	Câu trả lời của plugin quá dài.
+bc0c5dec	Plugin không có chương trình.
+847cdb37	Không thể khởi động chương trình của plugin.
+15b11d79	Tệp đó không có âm thanh mà Windows có thể phát.
+40ae2789	NEXUS đang ghi chú.
+bf755e6a	Microphone đang được sử dụng.
+eb4a6203	Đó không phải là số điện thoại.
+82eb621d	Bảng trống.
+0ea7f758	Vui lòng cung cấp từ 1 đến 100 tệp, mỗi tệp trên một dòng.
+8b4df91a	Người dùng chưa chọn tệp nào.
+1b009558	Người dùng chưa chọn thư mục nào.
+64375494	Các tệp loại này không được viết theo cách này.
+aebb008a	Cột này không chứa số nào.
+e296fb9a	NEXUS không thay đổi chương trình, tập lệnh hoặc tệp quá lớn.
+d3af8e52	Chỉ có thể thay đổi các tệp văn bản thuần túy.
+a70c00c4	Các từ này không có trong tệp. Không có gì được thay đổi.
+862cce31	Không tìm thấy tệp trong kho lưu trữ.
+10604c55	Không thể đọc tệp đó.
+84b1faac	Trang có thể xoay 90, 180 hoặc 270 độ.
+f59f8697	Hình ảnh có thể xoay 90, 180 hoặc 270 độ.
+c954157a	Trang web không xác định.
+bdbad38f	Ứng dụng không xác định.
+7d6bcd62	NEXUS hiện không ghi chú.
+21f9813e	Không có mô hình nào được kết nối với tên đó.
+1815f140	Giọng nói trực tuyến tự nhiên hiện không phản hồi.
+43185eeb	Chưa cài đặt Microsoft Edge.
+ab4a94a8	Không có giọng nói trực tuyến cho ngôn ngữ này.
+06f52963	Không có hàng nào để viết.
+609ede0c	Không có nội dung để đưa vào slide.
+cf5259fd	Cần Microsoft Edge để viết tệp PDF và chưa tìm thấy.
+48af7ce9	Không thể chuẩn bị trang.
+5ba8282f	Việc viết PDF mất quá nhiều thời gian.
+4b3cfaac	Microsoft Edge không viết được PDF.
+c3e144c1	Tệp PDF đó bị hỏng.
+83770a1e	Không thể đọc tệp PDF đó. Nó có thể đã được mã hóa.
+43a7ddc7	Không thể đọc tệp PDF đó. Nó có thể bị hỏng.
+c10b1970	Không thể đọc được hình ảnh này. Nó có thể bị hỏng, hoặc Windows không có trình đọc cho loại này.
+74537e27	Hình ảnh có thể được lưu dưới dạng png, jpg, bmp, tiff hoặc gif.
+4344b4db	Hình ảnh này quá lớn.
+92871b28	Phần đó nằm ngoài hình ảnh.
+7afeacc4	Windows chưa cài đặt nhận dạng văn bản. Vui lòng thêm ngôn ngữ có nhận dạng chữ viết tay và văn bản trong cài đặt của Windows.
+da10332c	Tài liệu không có trang đó.
+3f2415bd	Plugin không có tên.
+b01b17be	Plugin không có hành động, lệnh và máy chủ nào.
+c11c1046	Plugin này quá lớn.
+eb88c9fd	Một cài đặt của plugin không có ID.
+f870adb6	Mọi hành động của plugin đều cần có tên và mô tả.
+687cd81a	Máy chủ cần có địa chỉ hoặc chương trình.
+2df5b803	Địa chỉ phải bắt đầu bằng https://.
+5a6feed8	Tên máy chủ phải nằm trong địa chỉ và không được là một placeholder.
+6beeb9e4	Plugin đó chưa được cài đặt.
+9e8bdf02	Không có plugin nào như vậy.
+66bf9569	Plugin đó không có máy chủ.
+4f41267f	Vui lòng sử dụng địa chỉ bắt đầu bằng https://. Chỉ các thiết bị trong mạng của bạn mới có thể truy cập được nếu không có nó.
+b1b2ddf1	Plugin đó không còn hành động này nữa.
+753a2612	Hành động đó không có yêu cầu.
+31f4060d	Dịch vụ chuyển hướng mà không có địa chỉ.
+af9bac13	Dịch vụ đã nhận quá nhiều yêu cầu. Vui lòng thử lại sau.
+cad270f9	Dịch vụ chuyển hướng quá nhiều lần.
+73049f7b	Câu trả lời của dịch vụ quá dài.
+61fb40de	Plugin không có hành động nào để thử.
+7a469d99	Đây không phải là plugin cũng không phải là địa chỉ. Plugin là các tệp JSON.
+dad08b1e	Không có máy chủ nào trong cài đặt này.
+c59f528d	Máy chủ này không thể chạy trên Windows nếu không có các chương trình bổ sung.
+5c279e2e	Yêu cầu đó không hợp lệ.
+c60adbc1	Tệp đính kèm đó không còn tồn tại.
+ccec8e1d	Không thể đọc tài liệu Word đó. Nó có thể bị hỏng hoặc được bảo vệ bằng mật khẩu.
+0b788dae	Không thể đọc bài thuyết trình đó. Nó có thể bị hỏng hoặc được bảo vệ bằng mật khẩu.
+ebe25940	Vui lòng dán khóa trước.
+d7032fc2	NEXUS không nhận ra khóa này. Vui lòng sao chép lại hoàn toàn. Các khóa của dịch vụ khác có thể được thêm trong Cài đặt, Nhà cung cấp AI.
+cc686cd0	Không tìm thấy loa.
+5e56682b	Chương trình đó không phát bất cứ thứ gì. Nó sẽ xuất hiện ở đây khi nó phát ra âm thanh.
+800f978c	Không có gì đang phát trong chương trình thông báo cho Windows về nó.
+4c2da662	Chế độ chỉ cục bộ đang bật, vì vậy giọng nói trực tuyến bị chặn.
+5889867c	Nhà cung cấp giọng nói đã chọn không còn kết nối. Vui lòng chọn một nhà cung cấp khác trong Cài đặt, Giọng nói.
+b35db709	Nhà cung cấp không trả về văn bản nào cho bản ghi đó.
+8b6982b2	Giới hạn khóa giọng nói này của bạn đã đạt.
+ba4f7d05	Nhà cung cấp không trả về âm thanh.
+569f9d15	Nhà cung cấp trả về âm thanh bị hỏng.
+eb1880d6	Kiểu không xác định.
+107ed526	Các văn bản này quá dài để so sánh.
+1886933e	Định dạng không xác định.
+67556042	Văn bản đó không đúng định dạng này.
+8de24339	Không thể tính toán với số không.
+9e50de4a	Tính toán không xác định.
+81b743f5	Vui lòng nhập số dương, từ 1 đến 1000 người và tiền boa từ 0 đến 100 phần trăm.
+19307749	Vui lòng nhập số dương, tỷ lệ hàng năm từ 0 đến 200 phần trăm và từ 1 đến 1200 tháng.
+fac02415	Vui lòng nhập số dương, tỷ lệ tối đa 100 phần trăm và từ 1 đến 100 năm.
+1b9898bf	Văn bản đó không có số.
+17f23785	Cơ số phải nằm trong khoảng từ 2 đến 36.
+a7b28f42	Đó không phải là số nguyên trong cơ số này.
+f0221663	Vui lòng cung cấp màu như #1E9DFF hoặc 30, 157, 255.
+3c5349b5	Vui lòng nhập thời gian như 15:30 hoặc 2026-01-31T15:30.
+c188f1f3	Ngày đó quá xa.
+e52f5a9e	Vui lòng cung cấp ngày trong quá khứ, ví dụ: 1998-04-23.
+b4e8fefb	Các đối số phải là một đối tượng.
+c2cb5bf5	Chỉ có thể mở các địa chỉ http và https thông thường.
+8cd88dac	Windows không thể mở mục đó.
+655e7235	NEXUS không mở chương trình hoặc tập lệnh qua công cụ này.
+51c990ea	Windows không thể di chuyển tệp đó vào Thùng rác.
+5e6c87c0	Không thể sử dụng tên tệp đó trên Windows.
+d98d0d59	Tài liệu có thể là .md, .txt, .html hoặc .csv.
+ba69e459	Sử dụng định dạng ngày giờ như 2026-01-31T09:30.
+2d70d5f3	Thời gian đó không tồn tại trong múi giờ của bạn.
+389327af	Không có quy trình làm việc nào có tên đó.
+b008e302	Chỉ có thể xóa các tệp đơn lẻ.
+8e271e14	NEXUS đã được cập nhật.
+be3830f0	Phiên bản NEXUS này không tự cập nhật. Vui lòng mở trang phát hành.
+d92e4182	Bản phát hành này không có trình cài đặt. Vui lòng mở trang phát hành.
+040b2690	Bản cập nhật đã tải xuống bị thay đổi trên đĩa, nên không được cài đặt.
+f75ecb82	Công cụ nhận dạng giọng nói chưa hoàn chỉnh.
+a983c761	Tệp lưu trữ công cụ nhận dạng giọng nói bị hỏng.
+e0261718	Bản ghi đó quá ngắn.
+5b5222c0	Các bản ghi có thể dài tối đa mười phút.
+36230ab8	Chưa cài đặt nhận dạng giọng nói ngoại tuyến.
+7410fddf	Không nhận dạng được giọng nói nào trong bản ghi đó.
+265ccebd	Nhận dạng giọng nói mất quá nhiều thời gian.
+9265a529	Bộ công cụ giọng nói không thể xử lý bản ghi đó.
+196f1493	Không tìm thấy địa chỉ web đó.
+c11af08f	Địa chỉ đó thuộc mạng riêng, nên NEXUS không đọc được.
+6a1b3755	Trang web chuyển hướng mà không có địa chỉ.
+eb4ac28d	Trang web chuyển hướng đến địa chỉ không hợp lệ.
+28f25b49	Địa chỉ đó không phải là trang có thể đọc được.
+709959ad	Trang đó không có văn bản nào để đọc.
+55db4cf1	Trang web chuyển hướng quá nhiều lần.
+0b79737e	Hãy nêu tên một thị trấn hoặc thành phố. Bạn cũng có thể đặt trong Cài đặt, Chung.
+889a0295	Dịch vụ đã gửi một phản hồi không mong muốn.
+f9a2492a	Hãy sử dụng mã tiền tệ ba chữ cái, ví dụ: USD, EUR hoặc JPY.
+8afd13bd	Hãy sử dụng mã quốc gia hai chữ cái, ví dụ: FR, US hoặc ZA.
+9f9c7102	Hãy cho một từ.
+37cafe66	Hãy cho một chủ đề.
+1b8c33ac	Địa chỉ đó không phải là nguồn cấp RSS hoặc Atom.
+e1dd2259	Dịch vụ thời tiết đã gửi một phản hồi không mong muốn.
+ec8b9928	ngoại tuyến
+5a5d6eb3	bị chặn
+909c7ecf	đang chuẩn bị
+1debb7a7	Đang tải xuống
+5dc9cb34	Đang xác minh
+eb5f499b	Đang kiểm tra
+dcbbada8	Đang cài đặt
+daabef22	Đã kết nối mạng
+23cb2cac	Mất kết nối mạng
+616417e4	Lệnh người dùng đã được thực thi
+02c470a2	Đã gửi tin nhắn
+ad36dd2c	Kiểm tra hệ thống hoàn tất với cảnh báo
+abeeffcd	Kiểm tra hệ thống hoàn tất
+fbe6cdf7	Bắt đầu thu thập dữ liệu theo thời gian thực.
+0f3845c4	Ollama đã sẵn sàng.
+2121f4ca	Tiếp tục giám sát.
+5fb1d815	NEXUS có thể đọc các tài liệu trong đó.
+a2da0668	Chưa bao gồm khóa API.
+13413319	Có kết nối mạng.
+d00b3e2f	Đã mất kết nối mạng.

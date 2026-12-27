@@ -1,0 +1,3155 @@
+0ac8a560	Resetare
+6aa63f4e	Microfonul este activat. Spune „Nexus” și cererea ta.
+cd03e04b	Oprește
+5f92a369	Microfonul este activat în fereastra mică.
+08278a70	Închide microfonul
+c7af44e6	Sări la conținut
+db430c48	Text copiat
+90d5317c	Conversație nouă
+cd86acc3	Închide
+9a1d0a1f	Întreabă orice. Apasă Esc pentru a ascunde această fereastră.
+bd4d0faa	NEXUS nu a putut să încarce datele
+213e90fa	Încearcă din nou
+effc114d	Imaginea ta a fost schimbată.
+197736c1	Plasează imaginea ta
+35afca3b	Anulează
+2b439daa	Folosește această imagine
+f4a33e89	Această imagine nu poate fi afișată.
+355e5cac	Imagine. Trage-o sau folosește tastele de săgeată.
+d2d4c574	Dimensiunea imaginii
+5e43ae4a	Imaginea rămâne pe acest computer.
+1df0eb9f	Schimbă imaginea
+7a138429	Adaugă o imagine
+3a0663bd	Numele tău
+fdd15019	Opțional
+21a5901d	Elimină
+f0841f5d	Numele și imaginea ta apar în conversații și în partea de sus. Numele este și transmis modelului activ.
+3e8c4150	„{name}” a fost mutat.
+11364e1c	Coloana și-a schimbat partea.
+828f3e64	Schimbă dimensiunea lui „{name}”
+27769f40	Trage pentru a schimba dimensiunea
+0de154bb	Mută coloana pe această parte
+8ae464f2	Schimbă locurile
+954dbe1b	Pune-l aici
+0872da01	Lasă-l aici
+89991387	Plasează-l oriunde. În mijlocul unei cărți, ambele schimbă locurile, la o margine se mișcă în. Esc anulează.
+0107f1ed	Barul lateral a fost mutat.
+a2e5d767	Barul lateral
+045aee3c	Pe stânga
+fe723009	Pe dreapta
+11b4fce4	O dată
+9b1b9086	În fiecare zi
+eb96947d	În fiecare zi lucrătoare
+bcb1a2a0	În fiecare săptămână
+30c82d87	În fiecare două săptămâni
+cb5eaf92	În fiecare lună
+1a1b3f6d	În fiecare an
+5b9462e0	Fără memento
+2d85d9eb	La început
+760db551	În {n} minute
+312a01f9	În 1 oră
+c95666d5	În 1 zi
+1a28c026	Întregătatea zilei
+9e52653f	Calendar
+c2954bc2	Înapoi
+e7c0775e	Astăzi
+dce2da08	Înainte
+eee8d2fe	Căutare evenimente
+5e4baa18	Vizualizare
+a8761ba5	Lună
+55f2e27d	Săptămână
+8d2937a1	Listă
+798afab1	Eveniment nou
+87b576a4	Calendare
+e1eb54ff	Sarcini și reamintiri
+98870012	Adaugă calendar
+84c8d19e	Importați calendarul de la Google, Outlook sau Apple, sau sărbătorile publice ale țării dumneavoastră.
+81bbcfdf	Nu s-a găsit niciun eveniment
+c80631f3	Renumește
+0fe07306	Nume
+4d2d5d68	Salvează
+96dccdac	Culoarea următoare
+f8bad986	Activează reamintirile
+9e38cee8	Deactivează reamintirile
+e9601784	Actualizează acum
+66b4551e	Calendarul este actualizat.
+88fb5f3e	Salvează ca fișier
+f96d7856	Calendarul a fost salvat.
+10e6498b	Elimină {name}?
+efc4d2b6	{n} evenimente au fost șterse din NEXUS.
+e144a41f	Disaparează din NEXUS. Originalul rămâne acolo unde este.
+8b13d930	Actualizat {when}
+426f93d3	Calendarul meu
+aacb3c6c	Nu a fost atins
+d4d9a89b	Opțiuni pentru {name}
+5f86c1c8	Fără titlu
+a7ac0303	{n} elemente
+bde06ffc	{n} mai multe
+66ea2973	Nimic în această zi.
+9b40d67a	Orele săptămânii
+0fa52ba0	Nu este planificat nimic
+6aa11692	Următorii 60 de zile sunt libere.
+62fada34	Eveniment șters.
+ccbb4457	Doriți să ștergeți „{name}”?
+5797ea6a	Șterge
+45d5f89b	Ajută-mă să mă pregătesc pentru acest eveniment.
+3d146927	Toate repetițiile au fost șterse.
+a825d3ad	Evenimentul a fost șters.
+646cadcd	Șterge tot
+939772b4	Doar acesta este șters. Celelalte repetiții rămân.
+9bf31b38	Șterge doar acesta
+bf6f2b9c	Copiat în calendarul dvs.
+307ea332	Copiază în calendarul meu
+86902dbb	Pregătește cu NEXUS
+29569b13	Schimbă doar acesta
+051e56c2	Schimbă toate
+a1de2fdd	Schimbă
+f6c490db	Repetă
+1ce08471	până la {date}
+44a7f051	Hartă
+2829a33f	Intră la întâlnire
+8f98dc50	Ca înainte
+0d15c5a7	Evenimentul a fost modificat.
+608ff669	Evenimentul a fost adăugat.
+252a8825	Modifică evenimentul
+24d471a9	Titlu
+c6f86856	Întregă zi
+05122297	Începe
+fe231bbb	Se termină
+e69c70bf	Sfârșitul trebuie să fie după început.
+06626d4a	Repetare
+ad4f400f	Până (poate rămâne gol)
+b367b4af	Săptămână
+9ad2489c	Locație
+8e08e589	Link
+1440c15d	Notă
+0610f197	În calendar.google.com, deschideți Setări, alegeți calendarul din stânga și copiați „Adresa secretă în format iCal”. Pentru un fișier, alegeți Setări, Import și export, Export.
+686ed0d0	În outlook.com, deschideți Setări, Calendar, Calendare împărtășite. Sub „Publicare calendar” alegeți calendarul și „Poate vizualiza toate detaliile”, publicați-l și copiați link-ul ICS.
+9b5eef00	În aplicația Calendar, apăsați pe iconița lângă calendar, activați „Calendar public” și copiați link-ul.
+1373c598	Din fișier
+fd095420	Un fișier .ics sau .zip de la Google. Puteți să îl trageți și în fereastră.
+ef68cfc4	Din adresă
+d1ff2ad7	Se actualizează singur. Doar citire.
+61133895	A sărbători publice
+c0c353bc	Pentru {n} țări.
+ac9fac4c	Calendar gol
+385eae7c	Pentru evenimentele pe care le scrieți dumneavoastră.
+9dc3aa14	Adaugă
+8deab04c	Calendarul a fost adăugat.
+a27884bf	Adresa calendarului
+f69d1cc9	Modul local este activat.
+57d3b2e8	Adresa este stocată ca o parolă în Windows și este citită din nou la fiecare oră.
+2d3b0da7	Unde pot găsi-o în {name}?
+c4c6ba8a	A sărbători: {country}
+36007daf	Sărbătorile au fost adăugate.
+04f4fe71	Țară
+7fc28d8c	Citit din calendarele naționale de sărbători ale Google.
+99fba30d	{a} evenimente noi, {b} reînnoite.
+ee0d2c54	Adăugat {n} evenimente.
+ff6b7f10	{n} evenimente
+22221217	{n} repetate
+63df30a4	În ce calendar
+024a6e61	Calendar nou
+573e0af4	Importă
+5278978b	ÎN CURÂND
+67ef1dc1	Spune „reamintește-mă la ora 15:00 să mă întind”, sau adaugă o sarcină cu o oră.
+4de1b42a	NOTE
+e7c3d42b	Vezi tot
+016b95c5	Scrie o notă și apasă Enter
+788c7123	Notă nouă
+a561003e	SĂNĂTATEA COMPUTERULUI
+0ec24245	Detalii
+b2bd6b41	Punctaj {n} din 100
+e7516795	Totul este în regulă
+42c980e8	MESAJE SALVATE
+193034eb	Nimic salvat încă
+65b26725	Deschideți meniul unui mesaj și selectați „Salvează mesajul”.
+5861c5e6	TIPURI DE EVENIMENTE
+07cce6a1	Nicio activitate încă
+a7098989	PROGRAME PRINCIPALE
+c4253b6b	Program
+58f879ce	Memorie
+53af8357	Încărcare
+77d7f70c	UNITĂȚI
+e968ba80	{free} liber din {total}
+d50e04d5	Nu este disponibil
+5cb9de83	NEXUS a fost închis
+b2ce827b	Nicio citire
+0bdc3965	NEXUS a fost închis sau computerul era în mod de repaus.
+0ead9bf6	Fișiere atașate
+c39f2b52	Înregistrarea vorbirii în {name}…
+d9084d19	Analizați {name}
+96b9c4d9	Afișează fișierul cu paginile, tabelele sau imaginile. Puteți căuta și pune întrebări despre orice parte.
+fc29aaec	Doar prima parte
+feab7316	Ștergeți {name}
+70104d76	Microfonul este în curs de activare.
+0d76b810	Opriți ascultarea
+308a798d	Recunoașterea vorbirii
+957f6511	Țineți apăsat pentru a vorbi
+31613029	Vorbește
+971550f3	Comenzi
+06e059f8	Țineți apăsat butonul în timp ce vorbiți și eliberați pentru a trimite cuvintele în câmpul de mesaj.
+b4d3cc6b	Apăsați o dată și vorbiți. Cuvintele dvs. apar în câmpul de mesaj după o scurtă pauză.
+f45f85eb	Vă aud...
+0441b098	Ascult...
+40c7c6ff	Întreabă orice pe {name}...
+3028f266	Mesaj pentru NEXUS
+6583f403	Opriți generarea
+5ec7fe37	Încheie răspunsul. Ce a fost scris rămâne.
+f28e14cf	Trimite
+98b50419	Tasta Enter trimite, Shift și Enter începe o linie nouă. Tastați o bară oblică pentru comenzi.
+2c04fde6	Setări de voce
+ab766b3d	Microfon, limbă, voce și viteză.
+459ab6e8	Setări asistent
+873c321a	Furnizori AI, chei și modul în care răspunde NEXUS.
+5ee2b49c	Conversație nouă
+1562e49f	Începe o conversație goală. Conversația curentă este păstrată.
+8b242db1	Nou
+e099f4b8	Golește conversația
+7228d193	Șterge toate mesajele conversației deschise, după ce vă întreabă.
+04a57fc2	Șterge
+04e932a5	Întreabă despre ecranul meu
+b6fb762a	Ia o poză a ecranului fără NEXUS și o atașează întrebării dumneavoastră.
+01ac02eb	Atașează fișiere
+6c79dcd1	Documente, tabele, slide-uri, cărți, e-mailuri, arhive, cod, imagini, scanări și înregistrări. Puteți, de asemenea, așeza fișiere în fereastră.
+ad13f1e5	Configurează recunoașterea vocală
+1dd4ab8a	Ascultare
+aed3746f	Deschide în NEXUS
+64e3a354	Nu există nimic de șters.
+0c38ccf1	Șterge această conversație?
+b3a42094	Toate mesajele din această conversație vor fi șterse definitiv. Conversația în sine rămâne.
+27d1a499	Voce
+5e995876	Citește răspunsurile cu voce tare
+799cde92	NEXUS își rostește răspunsurile și le scrie în același timp cu voce.
+263ad98a	Vorbește cu NEXUS
+0467bfb7	O conversație vocală: NEXUS ascultă, răspunde cu voce tare și ascultă din nou.
+36a21839	Sistem de operare
+e045ef67	Procesor
+e789e89f	Nuclee și fire
+590c76e2	Arhitectură
+b62b9fa8	Grafică
+34eddf06	Stocare
+00182f97	{n} liber
+66f6a78c	Nume gazdă
+f368a574	Adresă IP
+28a1effd	Nu este conectat
+42d976f9	Timp de funcționare
+e97fe308	Informații sistem
+8c3cd259	Verificarea sistemului a fost finalizată.
+7282beff	Rulează verificarea sistemului
+d95d7a9b	Copiat în clipboard.
+658f3664	Copiază
+840ae12e	Baterie
+ed90e891	Încărcare
+1deca496	Stare
+238b7be2	Se încarcă
+3d70e596	Conectat la sursă, nu se încarcă
+2838047d	Pe baterie
+bbed1728	Timp rămas
+2a6b050c	Conectat la sursă de alimentare
+42ef6841	Windows estimează încă
+01ea5f73	Nu se detectează baterie
+4e3c51a0	Acest computer rulează pe curent rețea.
+6974ad65	Rețea
+005ef20f	Stare
+7bf69370	Conectat
+f33919a0	Rețea (Descărcare)
+5be330ff	Rețea (Urcare)
+efd604d5	Temperatură
+a8bb3e7b	Zona termică a sistemului
+e449a7dd	Windows raportează zona termică ACPI cea mai fierbinte. Urmează procesorul de aproape, dar nu este o citire directă a nucleului.
+4e7b9c5d	Nu este disponibil un senzor de temperatură
+c54a16dc	Acest computer nu oferă citiri de temperatură aplicațiilor normale.
+f246563a	Lista de procese
+c7c6dc23	Utilizare disc
+71b0d335	Disc local
+4f2e90ce	{a} din {b} utilizat
+4240742e	Amovibil
+120ba9e3	Sarcina a fost adăugată în cronologie.
+7f39354a	Începe Sarcina Nouă
+1812b769	Adaugă sarcină
+76ef3d8c	Sarcină
+4d37a6d5	Scadent
+5c1fb54d	Adu-mi aminte la acea oră
+27419f56	Spațiu de lucru
+dcb2c5cf	Nicio mesaj salvat
+f5f493c5	Vă rugăm să alegeți „Salvează mesaj” în meniul unei răspunsuri pentru a-l găsi aici.
+395ad4f0	Șterge din salvate
+c2c45cd3	Alege comenzi rapide
+b5eca605	Restabilește setările implicite
+f3d04a30	Au fost selectate {n} din {max}. Ele apar pe panoul de control în această ordine.
+29742e5c	Arată
+538b10e9	Deschide
+a7b2cec3	Finalizat
+75afe364	Toate
+662057e2	Sarcina nouă
+c0de4da0	Marchează {title} ca finalizat
+7d78a70f	Scadent {d}
+2617e173	Șterge {name}
+d56209fe	Nu există sarcini
+e1ee016b	Aminează-mă să...
+b6813586	Textul de amintire
+dfe4e404	Ora
+bd972d69	Nicio amintire
+ed11243b	NEXUS trebuie să ruleze sau să fie în tray-ul sistemului pentru a le afișa.
+c646a2c9	Căutare
+c8145bfc	Nimic aici încă.
+3e142d5e	Text
+d80bd052	Promptul pe care doriți să îl reutilizați
+e43732b2	Scrieți aici
+ba1c5c94	Folosește
+99b59fb3	Selectați sau creați o notă
+50332a11	Selectați sau creați un prompt
+e7c1c62c	{name} a terminat.
+66de7a09	Descriere
+0b402beb	Pasul {n}
+7e12f48a	Secunde
+e6379e41	Mă mută sus
+2b87faa8	Mă mută jos
+4f981135	Șterge pasul
+7d64a582	Folosiți {{previous}} într-un text pentru a insera rezultatul pasului precedent.
+3a3160ce	Adaugă pas
+d5897c1c	Un flux de lucru rulează pașii dumneavoastră în ordine. Nimic din el nu a fost scris de un model.
+4ac1594a	Flux de lucru nou
+07f1a115	Pasul {a} din {b}
+4193e800	{n} pași
+3f7f8312	Ultima rulare {d}
+4b7f7705	Oprește
+8d57e66a	Rulează
+4688b082	Editează {name}
+881646ee	Nu există fluxuri de lucru
+b83802af	Verificare matinală
+133575fe	Verifică computerul și îți spune rezultatul
+8714c8dd	NEXUS a verificat sistemul dumneavoastră.
+b3281865	Adaugă un exemplu
+2b40c01b	Nicio fișieră nu este autorizată
+7e60811f	Alege ce fișiere poate citi NEXUS. Acestea sunt indexate doar pe acest computer.
+45de88b6	Deschide Setări
+f1826f2c	Caută în documentele dumneavoastră
+a20c0841	Nu se găsesc documente potrivite
+75424172	{n} documente indexate.
+3dacce70	Verifică lansările GitHub...
+2424aa8c	Versiunea {v} este gata de instalare
+31a2e5cc	Versiunea {v} este disponibilă.
+8ea472c3	Aceasta este cea mai recentă versiune.
+4f0e0677	Verifică acum
+f4fff886	Repornește și instalează
+1a99173f	Descarcă și instalează
+1d044433	Deschide pagina de lansare
+8eb6a06d	Această copie a NEXUS nu este instalată, deci nu se poate înlocui singură. Versiunile noi sunt pe pagina de lansare.
+eb33e46a	Versiuni noi
+c796e422	Descărcat în fundal și instalat când NEXUS se închide. Datele dumneavoastră rămân.
+7c7942be	Vă anunțăm, iar un click descărcă și instalează.
+927603f6	Doar o marcă în partea de sus. Nu se descărcă nimic.
+ac4097b9	Instalare automată
+9052fefa	Întrebați-mă întâi
+738985ac	Doar anunțați-mă
+30b9ed9b	Verificați regulat versiunile noi
+345210c7	Includeți lansările preview
+754fdf1d	Fiecare descărcare este comparată cu checksum-ul publicat de GitHub înainte de instalare.
+9c238977	ANTICIPARE
+e8b2eeaf	Fără notițe.
+eb656aae	Datele selectate au fost șterse.
+9fc113e6	Ștergeți Datele
+b283eca6	Da, ștergeți permanent
+97a78547	Ștergeți selectat
+3f80be21	Alegeți ce să ștergeți de pe acest computer. Acesta nu poate fi revertat. Faceți o copie de rezervă dacă nu sunteți sigur.
+2a845604	Apăsați din nou butonul pentru a confirma.
+b89df01a	Ajutor
+12f8f721	Documentație
+51325705	Raportează o problemă
+b71310f9	Urmărește turul
+e96abc15	Arată unde este totul.
+f8d22287	Toate comenzile rapide
+f7b604e7	Ce este nou
+265898b1	Versiunea cea mai recentă la o privire.
+47bf133c	Ascultă și vorbește, online sau offline.
+0ae8097f	Începe
+678a3e96	Tastează în bara de jos de pe orice ecran. Shift+Enter face un nou rând. Trage fișiere oriunde pentru a le atașa.
+753c893a	Tastează / pentru comenzi și prompturile salvate. Majoritatea funcționează fără un model AI.
+27d1a714	Taste
+861f56b2	Deschide NEXUS
+ca291cd4	Asistent rapid
+e2b2a50e	Caută totul
+304ff7fb	Niciunul
+ebfa87e7	Confidențialitate
+26bccc3a	Modelele locale răspund pe acest computer și nimic nu pleacă de aici. Furnizorii online sunt folosiți doar după ce adăugăm unul și alegem modelul său.
+98e7ee8f	Jurnale Sistem
+d02b533f	Eveniment
+61e2a3f8	Sursă
+afb3e591	Categorie
+4155597d	Nivel
+199573cf	Conversații
+2b6b68db	Căutare titluri și mesaje
+a280d269	{n} mesaje
+1eb1155e	Opțiuni pentru {title}
+79ed1c6f	Nu se găsesc conversații
+204fdb6e	Compară modele
+d57a0a54	Compară
+cfbbef5b	Solicitare
+8c327ee8	Instalați sau adăugați cel puțin două modele pentru a le compara.
+205ccf0a	Model {n}
+16ff8b97	{n} tokeni
+356b923a	Avertismente terțe părți
+9d641a26	Conversație
+9e75940c	Activitate
+84271173	Întrebați NEXUS: „{q}”
+ce1a64ad	Căutați sau rulați o comandă
+9cf82695	Rezultate
+8a6979e4	Salvat
+2afe0c37	Dosar „{name}”
+710ce32b	Ștergeți directorul?
+ca52871e	Conversațiile rămân. Ce ați scris pentru NEXUS despre acest director este șters.
+3458f736	Ștergeți directorul
+3c72b50c	Ce ar trebui să știe NEXUS aici
+615eb418	De exemplu: Este despre teza mea despre eroziunea solului. Răspundeți în franceză, menționați sursele și respectați stilul APA.
+ef1f86c6	Acest lucru se aplică tuturor întrebărilor din acest director, așa că nu trebuie să îl explicați din nou. Ștergerea directorului păstrează cele {n} conversații.
+483075a5	Actualizări
+3dd221a5	Permiteți această acțiune?
+6a7b5b60	Nu permiteți
+fc1f469a	Permiteți toate pașii din această conversație
+30a775e2	Permiteți în această conversație
+1de36893	Permiteți o singură dată
+9dd51172	Modelul AI i-a cerut NEXUS să facă asta. Permiteți doar dacă se potrivește cu ceea ce doriți.
+b21654fe	Toate pașii înseamnă: NEXUS poate citi și opera alte programe pentru această conversație fără a întreba de fiecare dată. Încă întreabă înainte de a trimite, cumpăra sau șterge ceva. Mișcați mouse-ul pentru a prelua controlul, apăsați Esc de două ori pentru a opri.
+3352afdc	În așteptare
+452925ec	În curs de rulare
+ec88aab2	Finalizat
+5579c3d4	Eșuat
+a62b09bc	Anulat
+fdb25855	Informații
+37c4fc8f	Avertisment
+f38d9cf1	Eroare
+99bf7f3c	În așteptare
+f4748112	finalizat
+3017562e	Noapte bună
+e9461a30	Bună dimineața
+183e60ec	Bună ziua
+f1e04bf4	Bună seara
+8c82e9f2	Eliberează spațiu
+f7fd1517	Setări de alimentare
+9ecf41c9	Afișează programe
+d1571f8e	Golire
+f75d96fe	Vrei să golești Coșul de reciclare?
+93c5a1d2	Tot ce este în el este șters permanent.
+7bbd07a5	Coșul de reciclare este gol.
+9a634e55	Nimic nu necesită atenție.
+f691d28a	zile
+dafcf969	Punctaj de sănătate {n} din 100
+3101cf5e	Sănătatea computerului
+5162fccf	Verifică din nou
+a49cb0af	Acest computer este în stare bună.
+94ee035e	Câteva lucruri ar ajuta acest computer.
+5182ba4b	Acest computer necesită atenție.
+bb725971	se simte ca {n}
+4409f606	Date meteo de la Open-Meteo.com
+9ec2cf82	În {place} este {n} grade, {sky}.
+fd0fbc18	Due astăzi
+5779b569	Nu există sarcini scadente astăzi.
+e240f62b	Scadent depășit
+cf7c064d	În calendarul tău
+4841b654	Mementouri
+2a5da106	Citește cu voce tare
+63e56357	{a} sarcini deschise, {b} finalizate ieri.
+05df7b46	Meteo este dezactivat în modul local-doar.
+718560a5	Adăugați orașul în setări pentru a vedea vremea aici.
+e3ad061f	Sesiunea de concentrare s-a încheiat. E timpul pentru o pauză.
+3bed1d2b	Sesiune de concentrare
+7ed2622a	Sesiune de concentrare, {n} rămase
+71057472	Încheie sesiune
+e4a965ba	Rămâi la o singură treabă.
+cc5e1935	Durată
+0a374e03	{n} min
+36d9968e	Minute
+153f8a8d	La ce veți lucra?
+00f80204	Notificările așteaptă până la final. Reamintirile vin totuși.
+2f2dd703	Perspectivele dvs
+8fd4b30a	Nimic de arată încă
+d979e1be	Utilizarea dvs. a NEXUS apare aici după primele mesaje.
+0334df12	mesaje în 12 săptămâni
+423d554e	zile la rând
+c7cf1ac5	cuvinte scrise
+2f4acb90	sarcini finalizate
+fc58e38e	În concentrare
+a299e1c8	mesaje salvate
+a9e42092	Ultimele 12 săptămâni
+286d8b9d	{n} mesaje în ultimele 12 săptămâni
+70a27853	Ora zilei
+58bb93b7	Cel mai activ în jurul orei {h}:00
+01cd0fab	Modele
+e65fb504	Acțiuni
+47bb036d	Numărat pe acest computer când deschideți această vizualizare. Nimic nu este trimis nicăieri.
+46db8732	Schimbă tastele scurtă
+880c1535	Găsește o tastă scurtă
+2b1d9b64	Mouse
+62399752	Zoom
+1c324cfc	Roată
+0d154e48	FLUX DE ACTIVITATE ÎN TIMP REAL
+ccb0bed0	FLUX DE ACTIVITATE
+45424caf	ÎN DIRECT
+881c63cf	În direct
+35cb555f	ACȚIUNI RAPIDE
+0d9de45c	Procesor, memorie, grafică, stocare și versiunea Windows.
+908595bd	Ghid, tur, taste scurtă și răspunsuri la întrebări frecvente.
+0c041e6c	Nimic înregistrat încă.
+45570065	Întunecat
+fc321421	Mijlocul nopții
+8ad2f8cf	Deschis
+94a0f307	Ca Windows
+e9dd1fed	Albastru
+2429cabf	Verde-turcoaz
+a953c75c	Verde
+f03bdf12	Violet
+8bb8038d	Roz
+15903060	Alb-portocaliu
+4eaf7c92	Temă
+ac7ce48d	Culoare accent
+7fa7d2d5	Culoare proprie
+7ef0ee25	Culoare accent proprie
+47889d0f	Bine ați venit la NEXUS
+780ede26	Asistentul și centrul de comandă al acestui computer. Să îl configurăm într-un minut.
+9a73db9b	Limbă
+a9692818	Cum ar trebui să gândească NEXUS?
+a4c06b27	NEXUS are nevoie de un model AI înainte de a putea răspunde. Alegeți unul dintre cele două moduri și NEXUS face restul.
+20c07483	Întotdeauna la o tastă distanță
+ca8617c0	Aceste taste funcționează în orice aplicație.
+f8b0b94a	O fereastră mică pentru o singură întrebare, peste orice faceți.
+512900d7	Vorbește și ascultă, fără a tasta. Funcționează în interiorul NEXUS.
+aec59911	Și când NEXUS este închis
+a78ed94a	Un ajutor mic fără fereastră pornește cu Windows și așteaptă primele două taste. Utilizează câteva megabytes și nu se conectează niciodată la internet.
+2d1d4ed0	Personalizați-l
+7f7080de	Totul se schimbă odată, așa că încercați.
+2c041143	Mărimea textului
+069aeeb1	Fonturi, viziune a culorilor, contrast și multe altele sunt în Setări, Accesibilitate.
+0f052b9d	Gata, {name}
+0bca3294	Gata
+fe925b4a	Un tur scurt arată unde este totul. Puteți începe din nou oricând din ajutor.
+0c42b5af	Configurați AI-ul acum
+48dc7a50	Începeți să folosiți NEXUS
+c197c7e2	Omite
+19616170	Încheie turul
+8dd31791	Gata
+83c2c3bb	Noutăți în NEXUS {v}
+ab43d664	Continuă
+7ab7cde4	{n} limbi
+1f17b169	Găsește o limbă
+29814279	Nu a fost tradus încă. Alege unul și modelul tău AI îl poate traduce.
+2d107cdd	Nicio limbă nu se potrivește.
+6a95eda7	Numărul arată cât a fost tradus. Restul este în engleză până când modelul AI dumneavoastră finalizează, vedeți Setări, General.
+13e38798	{n} texte au fost traduse.
+192b48da	Tradu cu modelul tău AI?
+67f5f7ea	{model} traduce interfața în {name}. Sunt trimise doar textele butonelor, nimic din ale dumneavoastră. Lucrează câteva minute și până la {n} solicitări.
+78e3e875	Traducere
+f3cf0edd	Această traducere a fost realizată cu grijă de oameni.
+6418c1ef	Această traducere a fost realizată de o mașină și poate conține erori. {n}% este tradus.
+4156cadd	Aveți {n} texte.
+45534c10	Îmbunătățește cu modelul meu AI
+1b638e95	Corectează textele
+2d1922de	Au fost citite {n} texte.
+5c395d08	Citește un fișier
+ae0ab8fe	Salvat.
+f521bb80	Anulează toate corecțiile?
+f3e71992	Textele dumneavoastră pentru această limbă sunt șterse.
+0650c681	Anulează
+963b3786	Anulează tot
+2e94d725	Găsește un text pe care l-ai văzut și scrie-l mai bine. Cuvintele dumneavoastră vin înainte de cele ale NEXUS. Trimite fișierul în proiectul de pe GitHub dacă toată lumea ar trebui să le aibă.
+60b1c400	Găsește un text
+f9316cf4	cod
+8dc21305	Copiat
+d2477e6f	p. {n}
+b0620e11	Acest fișier nu este atașat acestei conversații.
+d3cbf8bb	Arată această pagină
+b35135fa	imagine
+26f38071	gata
+bfbdbd26	Nu este făcut
+8e8d7511	NEXUS notează ce este spus
+2a407f56	Se scriu notițele întâlnirii...
+dd8654c5	Din notițele întâlnirii
+d82ed17b	{n} sarcini adăugate.
+5c0043b8	Începe să noteze
+5c6ea712	Vrei să arunci aceste note?
+1f533bc3	Ce a fost scris până acum este șters.
+02e429c3	Aruncă
+a0d29314	Rulează în fundal
+b9a8e44c	Oprește și rezumă
+7f92cffe	Adaugă {n} sarcini
+57687af3	Deschide în notițele mele
+35c6ef1b	Notițe întâlnire
+d6c8e5c1	NEXUS ascultă microfonul și sunetul acestui computer, de exemplu o apel în Teams, Zoom sau în browser. Notează cine a spus ce și rezumă deciziile și sarcinile la final.
+b834558b	Înregistrarea în sine nu este niciodată salvată, doar cuvintele.
+e949fa59	Nimeni nu se alătură apelului tău și ceilalți nu văd nimic.
+5c241ff6	Spune celorlalți că notezi cu o mașină. În multe țări trebuie să faci asta.
+14271e58	Cuvintele sunt recunoscute pe acest computer.
+394f0f98	Cuvintele sunt recunoscute de motorul selectat în Setări, Voce.
+0583096b	Transcrierea
+b5bdd13c	Dumneavoastră
+69bad712	Alții
+6c2388bd	Primele cuvinte apar după aproximativ jumătate de minut.
+d1d746ab	Imagini
+ef46255c	Instrumente
+c258fb47	Raționament
+395c1d30	{n} context
+ddc97324	Schimbă model
+f605b909	Afișează toate modelele furnizorilor și ale acestui computer.
+68704aed	ALEGE MODEL
+13a00924	Găsește un model
+ca8edaf5	pe acest computer
+8f73308a	online
+d9867a4a	ONLINE
+2db52a46	Niciun furnizor nu este gata încă.
+702992c4	Administrează modelele
+530aa88c	Când este loc
+ad4bbd04	Întotdeauna
+b2ff2b29	Niciodată
+77fde519	De asemenea, puteți trage-l cu linia scurtă de sus și puteți schimba lățimea la marginea sa.
+1c5c36fb	Liber
+a5f1c79c	Carduri lângă conversație
+ecd3f19a	Carduri lângă activitate
+2b5e063b	Luați orice card prin titlul său. Dacă îl așezați oriunde, rămâne acolo și puteți schimba dimensiunea. În mijlocul altui card, se schimbă locul, la o margine se mișcă în.
+b8774cd0	Puneți totul în loc
+193f4337	Alege cărți
+984019e6	Ecrane
+eda043e5	Celelalte carduri ocupă spațiul unui card ascuns. Puteți ascunde și un card cu cele trei puncte din colțul său.
+84fc954b	Aranjament
+09ea4ff9	Conexiune
+cc7373e9	Configurează
+af34335c	Internet
+72e4a209	Acest computer are o conexiune la rețea.
+70920613	Modelele locale și tot ce este pe acest computer funcționează încă.
+0b610402	Model AI
+93eb4cb3	Cuvântul din dreapta sus rezumă ambele. Afișează „Online” doar când internetul și modelul AI sunt în regulă.
+6403136a	{name} a răspuns la {n}% din solicitările săptămânii trecute.
+e094f737	Ultim contact: {when}.
+ca01ad2a	Oferă acțiuni prin {host}.
+d34ead21	Rulează un program pe acest computer:
+14416cba	Adăugați {name}?
+13b8daf1	Acest plugin rulează un program pe acest computer. Este încărcat de pe internet și poate face tot ce puteți face dumneavoastră.
+fc1467ee	Plugin-urile dumneavoastră
+29ac3006	Plugin-urile oferă NEXUS acțiuni și comenzi suplimentare. Pur și simplu cereți ce aveți nevoie: NEXUS alege cel potrivit singur.
+d6d19f40	Niciun plugin încă
+0127af9e	Adăugați câteva din lista de mai jos. Fiecare poate fi eliminat din nou.
+bf9e4949	Modul local-doar este activat, deci plugin-urile care folosesc internetul sunt inactiv.
+5d2a8a05	Adaugă mai mult
+a9dbb3b1	Caută în director
+07479d10	Mii de plugin-uri create de alții pentru programe AI.
+7589a310	Fișier sau adresă
+51f754b4	Un fișier de plugin, adresa unui server sau setările altui program AI.
+4e2147ee	Creați-vă propriul
+a513bfd6	Conectați orice serviciu web cu un formular simplu.
+335bbe86	Gata de utilizare
+cb3f23dc	Caută un plugin
+3ff50c63	Tip
+126913a7	Toate tipurile
+65798ad2	Necesită cheia dumneavoastră
+239b6c0c	Niciun plugin nu se potrivește. Încercați directorul de mai sus.
+68935b7c	I-ați adăugat pe toți.
+3013116a	Site web
+9258e3b8	Cuvintele dumneavoastră pentru aceste acțiuni sunt trimise la: {hosts}.
+cf53f195	Pluginul funcționează.
+293cb23b	AL TĂU
+290bc5a1	ADĂUGAT DE TINE
+df1ae590	Încă necesită: {what}
+846ecd26	Acționează fără a întreba
+a128b402	Altfel, NEXUS întreabă înainte ca un plugin să trimită sau să modifice ceva, și înainte de fiecare acțiune a unui plugin pe care l-ați adăugat dumneavoastră.
+05dc6981	Reconectare
+d788c7ac	Pluginul a fost salvat. Puteți oferi fișierul altora, cheile dumneavoastră nu sunt în el.
+a197a3d8	Mai puțin
+820786aa	Setările pentru {name}
+57734021	Folosiți {name}
+2d66688e	Și cheile și setările sale sunt șterse.
+f7f62b49	Mai târziu
+2e6ade76	poate rămâne gol
+89cee5f4	Stocat, terminând cu {k}
+f78d2c87	Cheile sunt păstrate în Managerul de Credențiale Windows doar pe acest computer.
+b428d9b3	{name} a fost adăugat.
+e2e43eb3	Acest plugin pornește un program pe acest computer. Poate face tot ce puteți face, așa că adăugați-l doar dacă vă încredereți în creatorul său.
+82de6cd1	program pe acest computer
+6f9a1161	NEXUS înțelege fișierele proprii de plugin, serverele MCP și setările Claude Desktop, VS Code și ale altor programe AI.
+e714d59a	Introduceți o adresă sau textul unui fișier
+69960bb6	Vizualizează
+7ccb86d6	Alege fișier
+44fc4b67	Directorul deschis al MCP, în care oricine poate publica. NEXUS nu a verificat acești pluginuri, așa că întotdeauna întreabă înainte de a le folosi.
+0bc4ca1e	De exemplu, calendar, hărți, bază de date
+3fa341cf	Nimic nu a fost găsit
+3e4f6780	Încercați un cuvânt în limba engleză.
+adc589d7	Încearcă
+ee1cc402	De exemplu, ore de autobuz
+03b5cc4a	Ce face și când ar trebui să îl folosească NEXUS?
+e1031034	De exemplu: Următorii autobuze la o stație. Folosește pentru întrebări despre autobuze.
+0bb6d984	Adresa serviciului
+05b27778	Ce este „{name}”?
+f7106c4d	Exemplu pentru încercare
+2c4dbfa9	Trimite sau modifică ceva
+c3eea61f	NEXUS vă întreabă înainte de fiecare utilizare.
+95708061	Ce este trimis
+20d85316	Numele câmpului cheie, dacă există
+cd1ac90c	Cheie
+b3aa23a3	Pagina anterioară
+e83d9196	Pagină
+91f21316	Introduceți un număr de pagină
+6f88c1e3	Pagina următoare
+84504ede	Întrebați orice despre acest fișier. Răspunsul apare aici, cu marcaje care duc la pagină.
+ff73f6e6	Partea pe care ați marcat-o
+8c120710	Ce doriți să știți despre ea?
+62625b69	Întrebați despre acest fișier…
+c34dc255	Salvat în notițele dumneavoastră.
+fa553fd0	mai puțin de un minut
+6635cbeb	aproximativ un minut
+227cf047	aproximativ {n} minute
+6ccb18be	Date
+3e8b91ee	Sume
+b6686383	Adrese
+9202088e	Link-uri
+37234bd1	Numere de telefon
+7decab7f	Pagini
+871f67c3	Conținut
+793b5d6d	Anticipare {name}
+a509e61b	{n} pagini
+856c5927	Caută în acest fișier
+cb88a42b	Locul anterior
+2f356e6b	Locul următor
+254b864e	Fișierul anterior
+e3a48d8e	Fișierul următor
+0aadc361	Fereastră mai mică
+d7e1fb19	Umple fereastra
+950196fc	Instrumente
+b4a10f75	Ascunde previzualizarea
+ad76b35a	Arată previzualizarea
+8570fe3a	Micrare
+bb2c0f17	Dimensiune normală
+a3583899	Mărire
+1f337aa5	Pagina completă sau lățime completă
+13f2879a	Rotește
+5c43cbaa	Continuă pe pagina {n}.
+97efdde1	De la început
+dfe703f9	Întrebați despre o secțiune
+c80d2053	Desenați un cadru în jurul unui grafic, a unei formule sau a altor elemente și întrebați NEXUS despre acestea.
+61cbd5dd	Începe de la pagina deschisă. Linia citită este marcată.
+35ba2d88	Doar cuvinte
+1f0f9d08	Afișează doar textul fișierului, în modul în care îl citește modelul AI.
+5d15ddfa	Deschide în programul său
+22d11cb5	Întrebați despre acest fișier
+7cfd61b2	Întrebați
+2b760ced	Pe scurt
+6a494fba	Sintetic
+ee203226	Slide {n}
+e0f82a3c	Nimic găsit.
+419eed08	Introduceți ce căutați.
+3cb5f181	Desenați un cadru în jurul a ceea ce doriți să știți mai multe.
+0274af2a	Cuvinte
+a7c3f998	Timp de citire
+a77b7d32	Nu există cuvinte în acest fișier. Puteți totuși să întrebați despre ce arată.
+61c56a94	Fișierul nu mai este unde era. NEXUS arată ce a citit din el.
+094d0c01	Arătați unde se află
+da85fa8c	Menționat frecvent
+4dd870fb	Text selectat
+56ae3bfc	Întrebați...
+743dd6ef	În notițele mele
+de3bfdb0	Această imagine nu a putut fi afișată.
+1fdaa851	Această pagină nu a putut fi desenată.
+f97ba4f6	Pagina {n}
+12172b60	Imagine în document
+0ff01b6a	Note
+021ceae1	Foi
+ce11bcc5	Primele {n} din {m} rânduri
+3cba657c	{n} rânduri
+3fd8d248	Suma
+48078dc8	Media
+5d7dbfdb	Cel mai mic
+9487b22f	Cel mai mare
+5a76e068	{n} valori diferite
+0806d7b1	Faceți clic pe o coloană pentru a o sorta și a vedea suma.
+eba70066	Primele {n} din {m} fișiere. Căutați pentru a vedea celelalte.
+3677e7d2	{n} fișiere. Alegeți unul pentru a îl examina.
+d7b18b4b	Windows redă acest tip doar într-un alt program. Cuvintele de mai jos au fost extrase din el.
+0a6b8020	Viteză
+3866cfe2	Mai sunt aproximativ {m} min
+f3da949d	{name} este conectat și a răspuns.
+a6f54640	Nu există o cheie printre elementele copiate. Copiați-o pe pagină mai întâi.
+32bbbab4	Gratuit, prin internet
+65a22c65	Google Gemini. Durată aproximativ un minut.
+fb79614a	Modul local-doar este activat, deci nu sunt folosite modelele online.
+018cf2f8	Opriți modul local-doar
+770d4f3e	Deschideți pagina Google și autentificați-vă.
+7116ab11	Deschideți pagina
+4e1ed06a	Apăsați „Creează cheie API” acolo, apoi copiați cheia.
+35bf79f1	Întoarceți-vă și apăsați Lipire.
+b34a0288	Lipește
+a9af06da	Sau tastați cheia aici
+e9efc6ec	Cheie API
+db89a899	Conectează
+0720e154	Cheile OpenAI, Claude, Groq, OpenRouter și ale altor servicii funcționează și aici. Ce scrieți este trimis serviciului, iar cu o cheie gratuită Google ar putea folosi pentru a-și îmbunătăți produsele.
+ab3de9f4	Privat, pe acest computer
+58d30561	Funcționează fără internet. NEXUS instalează totul singur.
+8a9b2ab6	Puteți continua să folosiți NEXUS. Dacă este închis, descărcarea continuă la pornirea următoare.
+8285e8fa	Model
+74fda2ac	Recomandat
+6f6e8bf2	Acest computer are prea puțină memorie sau spațiu liber pentru acest model.
+e055844b	Instalează-mi ({s})
+cf96dbf3	Un model gratuit de Alibaba (licență Apache 2.0) și motorul llama.cpp, amândoi verificați prin checksum. Nimic din ce scrieți nu părăsește acest computer.
+ef67bdec	Nu este conectat. Modelele de pe acest computer funcționează totuși.
+83a3b800	Recunoaștere vocală
+f1e5ae0f	Instalat și gata.
+2c9fac75	Necesită vorbire în loc de tastare. Un model online aduce propriul său.
+013d6ddd	Descărcare ({s})
+c7f41969	Microfon
+0abaed3f	Găsit
+c131dc4a	Nu a fost găsit niciun microfon. Tastarea funcționează și ea.
+d75aad01	Spațiu liber
+e2e5e671	Doar {s} sunt libere pe disc.
+f8a66fd7	NEXUS este gata
+bb8c6c4a	Răspunsuri de la {model}, {where}.
+e7e63923	prin {name}
+fc9fd0f9	Trimite întrebarea mea
+6df29b97	Verificat și
+9632c2ee	Să pregătim NEXUS
+0837a3d6	Configurare
+1a1d17e8	Nu afișa la pornire
+0c06d73e	Toate modelele
+ea76624f	NEXUS a găsit {m} și îl folosește.
+d846cabe	Instalarea modelului AI: {p}
+6a4b49dc	NEXUS nu poate răspunde încă, deoarece nu are un model AI.
+98bfff6f	Pregătire
+98ea969b	Verificare integritate
+f8f61215	Punere la încercare cu o întrebare
+c9b37cc8	Instalare
+dcee83c0	Minimizare
+0ff87f71	Restaurare
+74642b7a	Maximizare
+6e230e94	Actualizare
+a7c14202	Găsește conversații, sarcini, note, evenimente, documente și fiecare comandă a NEXUS.
+19e3186d	Caută...
+2b54531c	Căutați conversații, sarcini, note, activitate și comenzi
+d84134ed	Notificări, {n} necesită atenție
+381d190f	Notificări
+6838e4de	Deschide activitatea. Numărul indică avertismente și erori pe care nu le-ați văzut încă.
+4b058728	Setări
+b01ecacf	Modele, voce, aspect, accesibilitate, confidențialitate, taste rapide și actualizări.
+d5430519	Profil: {name}
+cd17328e	Profil
+e53ee0f4	Numele și imaginea dumneavoastră, așa cum apar în conversații.
+5b0d158c	Totul la o privire. Alegeți ce cărți sunt aici.
+413fe054	Conversațiile dumneavoastră cu NEXUS, scrise sau vorbite.
+b082350f	Cum funcționează acest computer, în timp real și în timp.
+c68d509e	Tot ce a făcut NEXUS, cu timp și detalii.
+d08919c3	Navigare
+f7e7b262	Trageți pentru a muta bara laterală
+51707928	Principal
+558413c8	Toate conversațiile
+0e48355b	Căutați, redenumire, piniți, sortați în foldere, exportați sau ștergeți.
+eaa2bc0f	CONVERSAȚII
+9b41685b	Nume și instrucțiuni pentru „{name}”
+2f38cfdb	Ce trebuie să știe NEXUS în toate conversațiile din acest folder.
+0ec36021	Conversație nouă în „{name}”
+c88fc7cf	Conversațiile dumneavoastră vor apărea aici.
+3972b995	Despre NEXUS
+a1d697ed	Versiune, licență, confidențialitate și actualizări.
+b3cc430f	Starea modelului AI
+660ec0f4	gata
+ef402832	Bară laterală largă
+27058882	Bară laterală îngustă
+4220c9fe	Îngrijește lista de ecranuri și conversații din stânga în iconițe, sau o deschide din nou.
+49815179	Începe
+a3f8077f	Încărcarea spațiului de lucru
+6ef27cbf	Conectare la AI-ul dumneavoastră
+eb9ed0ff	Bine ați revenit, {name}
+11827bdc	NEXUS pornește
+cf936b69	Un moment...
+468242dd	Gândește
+3c88b4f7	Vorbește
+740baeaf	Notează ce ați spus...
+a8883ef0	Întrerupe
+24c5991f	Trimite acum
+856a85a2	Te aud. O pauză scurtă trimite.
+8765c458	Vorbește acum. O pauză scurtă trimite.
+d7611801	Un moment.
+dab7d119	Apăsați cercul pentru a întrerupe.
+4a5190f5	Încheie conversația
+72ea4baf	Cuvintele dumneavoastră sunt în clipboard.
+650e72a3	Dictează
+cf348563	Scris până acum
+9f29d8d6	Vorbește. Fiecare pauză scrie o propoziție unde este cursorul.
+b85da36b	Scrie...
+aa5b1da8	Fără „um”, cu punctuație
+4eafbcaf	Textul este în clipboard.
+1f2a18ec	Nimic nu este selectat. Spuneți ce ar trebui să scrie NEXUS și apare la cursorul dumneavoastră.
+e43cd098	Lucrez la asta...
+e4d54f63	Înlocuiește
+0f317948	Inseră
+58fb56ef	Încă o dată
+be773fd6	Sau spuneți ce să modificăm...
+4c9ee9ba	De exemplu: un e-mail politicos care solicită o zi liberă
+c42bdd60	Ce ar trebui să facă NEXUS
+41d0c56b	Mergi
+8e2f9a9d	Afișează fereastra
+c8e05453	Trageți-o oriunde. Faceți clic pentru a o deschide din nou.
+a9e8c7c5	Trageți pentru a muta
+50fab492	Ajutor la scriere
+4b7aa7f2	Micșorează la un buton
+26df2e16	NEXUS rămâne pe ecran ca un buton rotund mic și începe să asculte și să vorbească.
+5e521e0a	Permite toate pașii
+22cc43ca	Apăsați cercul și vorbiți sau tastați mai jos.
+5858a554	Sau tastați aici…
+975d46f3	Pune-l înapoi în rând
+1dab72ed	Mută la stânga
+7537c526	Mută la dreapta
+924a317a	Plasează liber
+d5aae6cc	Coloana pe partea cealaltă
+76ba4729	Desfășoară
+85eeaaff	Plasează în titlu
+64cb88d2	Mai mare
+3dfa3cdb	Mai mic
+7c6c4fef	Ascunde această placă
+cfc8f3c3	Alege plăci...
+f9a6312b	Opțiuni pentru placa „{name}”
+bd5eedc9	„{name}” este ascuns.
+71fd4acf	Anulează acțiunea
+c63563cd	Conversație privată. Este șterstă când NEXUS se închide.
+5ed1ad94	V-ați mutat în ramură.
+0c5667c2	Renumește conversația
+b0b13f81	Depinsează
+d4479a34	Fixează
+0fd3d5fb	Mută în dosar
+7a8f26cf	Numele dosarului (gol pentru niciunul)
+7f2c2a34	Mută
+69a45d3e	Exportă ca Markdown
+d333dd9e	Șterge conversația?
+c4b2d066	„{title}” și mesajele sale {n} vor fi șterse definitiv.
+ac259973	Deschideți mai întâi o conversație.
+0f379f4a	Nu există încă răspuns.
+bbbba2e1	Dimensiunea iconiței
+6e2f0950	Viteza de vorbire
+145497e5	Șters din mesajele salvate.
+de060bd8	Salvat. Găsește-l în spațiul de lucru sub Salvat.
+a341722a	Ultimul răspuns nu conține o listă.
+b92313e6	Rezumată asta în câteva propoziții.
+9b56b3c2	Explică asta în cuvinte simple, cu un exemplu.
+d8cff534	Spune-mi mai multe despre punctul cel mai important.
+d81fd118	Ce ai face următor?
+0694716a	Răspunsurile sunt citite cu voce tare.
+39130352	Răspunsurile nu mai sunt citite cu voce tare.
+94364923	Verificarea este efectuată. Rezultatul este în activitate.
+02637fb2	Asistentul și activitatea au o coloană dreaptă.
+a11fb11c	Citiri live ale acestui computer
+7f97e88c	Adaugă o sarcină
+f0424499	Salvează o notă
+0d7ebdd2	Amintesc-mi, de exemplu 10m Întindere
+42795d36	Păstrează un fapt pentru conversații viitoare
+a22de0a4	Ce contează azi
+8140bab8	Începe o sesiune de concentrare
+7371ed97	Vorbește cu {name} fără a tasta
+a471add7	Anexează o imagine de ecran
+5bac5ef4	Introdu textul copiat
+b13222ac	Conversație nesalvată
+66ea4a42	Toate comenzile
+fde2f81f	Nu există text în clipboard.
+1c858754	Explică codul
+5549070e	Explică acest cod pas cu pas.
+ab3be7dd	Scurtează-l
+a9f3eb02	Transformă în sarcini
+1e33456a	Explică simplu
+94a3b500	Aprofundează
+1dcca98d	Ce urmează?
+951d0cd3	Adaugă {n} sarcini?
+ff763dee	Adaugă sarcini
+93ae68c7	Ieri
+4d56d846	Mâine
+8ef401b7	Totul este la locul lui.
+acec7179	Dimensiunea a fost modificată.
+90c84d42	Dimensiunea normală a revenit.
+8f62103e	Modelul a răspuns la ultima solicitare.
+33558c7e	ÎN AȘTEPTARE
+d4ca83ad	Modelul începe cu următorul mesaj de la dumneavoastră.
+cdda2cd4	GATA
+f73d8dd4	{name} este configurat. Va fi contactat cu următorul mesaj de la dumneavoastră.
+06b6a1c0	OCUPAT
+e131889d	{name} nu a putut răspunde acum o clipă. Este o problemă din partea sa și de obicei se rezolvă în câteva minute. NEXUS verifică din nou singur.
+e0819448	OFFLINE
+0f49d818	Programul care rulează modelul local nu răspunde.
+1416f5d5	Nu există conexiune la internet, iar acest model este accesat prin internet.
+7e4f83d3	BLOCAT
+a6f68efb	FĂRĂ MODEL
+2c2801fb	Nu a fost selectat încă un model AI.
+6b9dd82c	{a} nu poate răspunde în acest moment, așa că {b} ajută. NEXUS revine la alegerea dumneavoastră singur.
+bc3b88aa	Online
+c47c37c8	Offline
+ed8f55d4	Nu există conexiune la internet. Modelul local dumneavoastră funcționează încă.
+705f79e1	Nu există conexiune la internet. Modelele online nu pot răspunde până nu se restabilește.
+fc161038	AI OCUPAT
+758b31c0	AI OFFLINE
+f46384d3	Conexiunea la internet funcționează, dar modelul local nu răspunde.
+cfbe93bb	AI blocat
+d0da6f6d	Conexiunea la internet funcționează. Nu a fost selectat niciun model AI.
+f9dfb89d	Conexiunea la internet funcționează și modelul AI este gata.
+7fadd481	Accesul la microfon este blocat. Permiteți-l în Setări Windows, Confidențialitate și securitate, Microfon.
+7bcd5d33	Nu a fost găsit niciun microfon.
+8eb7dab4	Recunoașterea vocală necesită un furnizor online cu cheie sau o descărcare offline de o singură utilizare. Deschideți Setări, Voce.
+135e1bcd	Nimeni nu a vorbit, așa că microfonul s-a închis din nou.
+82949488	Codul este afișat pe ecran.
+adca3024	Există o voce pentru {language}. Puteți descărca-o în Setări, Voce.
+af2686d1	În acest moment nu se poate accesa nicio voce online. Vocea Windows vorbește până când se va reveni.
+72a2347a	Vocea {a} a atins limita cheii pentru astăzi. Vocea {b} vorbește în schimb.
+aa4654a4	Audio nu a putut fi redat.
+381f6ed9	Windows nu are instalată nicio voce de vorbire.
+b03407a9	Nicio voce pe acest computer nu vorbește {language}. Cu o conexiune la internet, NEXUS o citește cu voce tare.
+599b0445	S-a întâmplat ceva în interfață
+1a43a2ac	Reîncărcare
+ca2e3400	Verificarea sistemului a fost finalizată cu succes.
+3862087d	Flux de evenimente
+5454ca6a	Nu se potrivesc evenimente
+a29bda24	Verificările sistemului, mesajele, sarcinile și avertismentele apar aici pe măsură ce se întâmplă.
+ee76844f	JURNALE SISTEM
+99244977	Activitatea a fost exportată.
+2f9f1aec	ACTIVITATE
+b31b1024	FLUXUL DE EVENIMENTE NEXUS
+2c8a2b36	Căutare și filtrare
+1ec75bec	Găsiți evenimente după cuvinte, categorie sau dată.
+e86349d3	Exportă
+ff3c008d	Export ca CSV
+17cb7691	Export ca JSON
+c788c586	Ascunde coloana din dreapta
+cd3bcc0d	Arată coloana din dreapta
+eb446100	Cele noi evenimente apar aici în momentul apariției lor.
+cfa32b9b	Șterge Activitatea
+1697861c	Șterge lista de evenimente, după solicitarea dumneavoastră. Conversațiile și sarcinile rămân.
+fab7f0f3	Șterge toată activitatea?
+925d1087	Fiecare eveniment înregistrat va fi șters permanent. Conversațiile și sarcinile nu sunt afectate.
+ff36a250	Toate categoriile
+24f5d5d0	Interval de date
+77399ff3	Orice dată
+ba4b8279	7 zile
+49d99847	Cheia nu a fost acceptată
+a5d24a33	Cheia dumneavoastră nu mai are cotă disponibilă
+e09d3847	Nu mai este oferit
+5ba69a11	A durat prea mult
+fcde5a01	Limita cheii dumneavoastră este atinsă pentru moment
+4ecd182b	Este supraîncărcat
+e6b5db93	Nu a putut fi atins
+9a5e00f5	Conversația este prea lungă pentru el
+66ec757d	Modul local-doar este activat
+b17cf7d8	Programul său nu este instalat
+3c564bba	Nu a acceptat cererea
+df54f508	În lucru
+539ee895	Aștept aprobarea dumneavoastră
+56d6cf67	Refuzat
+72101bbb	{a} nu a răspuns: {why}. Puteți dezactiva acest lucru în Setări, Furnizori AI.
+bc142250	{b} răspunde pentru {a}
+fea49af5	Opriți citirea
+ba7aee6f	Salvează mesajul
+d5d8a4cf	Regenerare
+066ab176	Regenerare acestui răspuns?
+be2f7302	Această răspuns și toate mesajele ulterioare vor fi înlocuite. Folosiți o ramură pentru a le păstra.
+869d262f	Ramură de aici
+af92a0a4	Salvează ca notă
+e0ac523c	{name} la {time}
+b1f9eff7	Acțiuni mesaj
+1795b591	Gândire...
+8e2e13e7	Rationare
+3ad2e540	NEXUS gândește
+75405be0	Pregătirea vocii...
+ac39ad97	VORBEȘTE
+0d34ae95	GENERARE
+76984918	FĂRĂ RĂSPUNS
+d7e8fab4	EȘUAT
+fa51f92e	OPRIT
+3306b1a2	GENERAT
+04c83daf	Arată tot
+d7dd5338	Oprește vocea și arată întregul răspuns odată.
+6452aebd	Arată mai mult
+d6e9bfad	Arată mai puțin
+276ba7f7	Moduri de continuare
+e13c8d17	Editează și retrimite
+bfeb2eea	Editează mesajul
+1cdfe80c	Mesajele ulterioare vor fi înlocuite.
+121c8c1e	Retrimite
+e9a3961a	Bună, {name}! Sunt {bot}, asistentul tău AI. Sunt aici să te ajut cu întrebări, analiză, planificare, codare și mult mai mult.
+c3472c71	Bună! Sunt {bot}, asistentul tău AI. Sunt aici să te ajut cu întrebări, analiză, planificare, codare și mult mai mult.
+45cb6570	Această conversație începe în folderul „{name}”.
+cd22d4fc	Setați un model AI pentru a începe. Comenzi precum /help funcționează deja.
+81b4a712	Configurează un model
+df23dd6f	Cu ce doriți să lucrați astăzi?
+cbe7b7ea	Caută în această conversație
+ed054c87	Nicio potrivire
+ca660309	Potrivirea anterioară
+2e113a49	Potrivirea următoare
+1d3e3ff7	Încarcă mesajele anterioare
+fdbcfc86	Derulează la ultimul mesaj
+f2394270	NICIUN MODEL SELECTAT
+3922c5c0	INTERFAȚĂ INTELIGENȚĂ LOCALĂ
+79c6bf2a	INTERFAȚĂ INTELIGENȚĂ CLOUD
+edd1876c	STARE NUCLEU AI
+48bea6ce	NU ESTE CONFIGURAT
+53a49a10	INTERFAȚĂ LLM LOCALĂ
+80771cfa	MODEL
+439d86d4	Modelul care răspunde la mesajele dumneavoastră. Schimbați-l cu butonul din alăturarea stării.
+43c06abc	Configurare
+90bd9f58	LUNGIMEA CONTEXTULUI
+d6c4ad71	Cât de mult text poate reține modelul simultan. Un token este aproximativ trei sferturi de cuvânt. Mesajele mai vechi sunt omise când o conversație depășește această limită.
+d945d814	Nu publicat
+fb4932f7	RĂSPUNSURI
+8f79e623	Răspunsurile pe care le-ați primit în toate conversațiile.
+9f2cd159	TIMP DE ACTIVITATE
+d23e5a32	Cât de des a răspuns acest furnizor în ultimele șapte zile. Problemele dumneavoastră de internet sunt incluse.
+d810d104	Nu măsurat încă
+bd304b41	STATISTICI CONVERSAȚIE
+c7555221	Total Conversații
+ef6d2a10	Conversații stocate pe acest computer.
+c69dc346	Mesaje Schimbate
+9cb953d0	Mesajele dumneavoastră și răspunsurile împreună.
+429eaf67	Timp Mediu de Răspuns
+1cf2e12e	Timpul de la trimitere la răspunsul complet. Modelele locale pe un computer lent îl cresc. Așteptarea permisiunii dumneavoastră nu este contată.
+e89ce9d2	Rata de Succes
+91462981	Procentul de solicitări care au încheiat cu o răspuns.
+5848d53a	ASISTENTUL AI {name}
+6b18eb55	PRIVAT, ȘTERS LA ÎNCHIDERE
+9aff19c9	Conversație privată nouă
+cca14405	O conversație care nu este salvată. Este șterstă când NEXUS se închide.
+76ec545e	Bară laterală îngustă sau largă
+e686d5b2	NEXUS este offline și monitorizează sistemul dumneavoastră. Modelele locale funcționează.
+7295751c	NEXUS monitorizează sistemul dumneavoastră. Setați un model AI pentru a începe să conversați.
+fc7c69ca	NEXUS monitorizează sistemul dumneavoastră. Furnizorul AI este suprasolicitat pentru un moment și este verificat din nou automat.
+13c9974f	NEXUS este online și monitorizează sistemul dumneavoastră. Gata să vă ajut, să răspund și să rezolv probleme.
+8ea4428e	NEXUS monitorizează sistemul dumneavoastră. Modelul AI va începe când cereți ceva.
+3e53ba9a	CENTRUL TĂU DE COMENZI AI
+b8b71563	SISTEM OFFLINE
+843884ef	SISTEM ONLINE
+22cf4ca0	CRONOLOGIE
+bb627aef	Intervalul timpului
+ed653c72	Nimic programat.
+dc102cf9	Începeți o sarcină
+496159f1	Activitate pe disc
+813ebaea	MONITOR DE SISTEM
+924010f2	Deschide Sistem
+0431087a	Istoric resurse. CPU acum {cpu}, memorie {mem}, disc {disk}, rețea {net}.
+9b6c02ea	COMENZI RAPIDE
+02a0823e	CONVERSAȚII RECENTE
+fc94ca24	Nicio conversație încă
+cb8a64fd	Întrebați NEXUS orice mai jos pentru a începe una.
+740f2048	Utilizare
+c33e4eae	MEMORIE
+cf150a46	STOCARE
+eef6e76e	BATERIE
+54ddeb72	Conectat la alimentare
+dd1d5397	Fără baterie
+292f32e3	Toate cardurile sunt ascunse
+b6f603d9	Oraș pentru vreme
+7eef5196	Pentru ședința zilnică. Numele este trimis la Open-Meteo când se afișează vremea.
+2e4705a5	De exemplu Lisabona
+508a5841	Limba și locul
+00c560ff	Peste 200 de limbi, de la Afar la Zulu.
+bb8d1b9f	Formatul timpului
+a9cbac3a	Asistentul tău
+2db11ae8	Numele asistentului
+6277ad5a	Afisat în conversații. Cuvântul de activare vorbit rămâne „Nexus”.
+7fc37623	Stilul răspunsurilor
+c0cc603d	Echilibrat
+63dd1ab9	Scurt și direct
+1d9e429e	Prietenos
+f838ade2	Profesional
+931c451c	Profesor răbdător
+a9952b88	Creativ
+0a8987c5	Sugerează moduri de a continua
+2b11376b	Butoane mici sub ultima replică.
+ab8e924a	Pornire
+bd01d08f	Ecranul principal
+11f6d87b	Panou
+da502cc7	Asistent
+8f3184bc	Sistem
+4f5b380d	Animație de pornire
+bf2098b8	Pornește cu Windows
+42ab5b28	Pornește ascuns în bara de sistem
+edc84236	Se aplică la pornirea NEXUS cu Windows.
+031cea9e	Menține activ când fereastra este închisă
+6638e314	NEXUS rămâne în bara de sistem, astfel încât reamintirile să funcționeze.
+f6d019f2	Notificări Windows
+ada3127a	Spune-mi când se termină o răspuns în fundal
+4ef0ddc5	Sunete
+07ca54f5	Tonuri silențioase pentru mesaje, ascultare și temporizatoare.
+478503eb	Ghid
+e330a337	Conectat. {n} modele disponibile.
+7d1bdd28	LOCAL
+7ce203fe	IMPLICIT
+99de775b	Setările de conexiune și cheia API stocată sunt șterse. Conversațiile rămân.
+6c7ad6ab	Blocat de modul local-doar.
+27e7d69c	Endpoint
+17e29b94	stocată în Managerul de Credențiale Windows, terminând cu {k}
+967a8349	Introduceți o cheie nouă pentru a o înlocui
+9dfa5840	Introduceți cheia
+e0f3b6b7	Testează conexiunea
+8be4effe	Șterge cheia
+0f070a17	Model implicit
+a37c3866	Alegeți...
+76898de6	Acest furnizor nu publică capacități. Acestea sunt estimate din numele modelului.
+274f2b7d	Furnizori
+c599a550	Furnizorii online primesc mesajele, fișierele și rezultatele instrumentelor conversațiilor care le folosesc. Furnizorii locali păstrează totul pe acest computer.
+dff28088	Când un model nu poate răspunde
+34115895	Comutați automat la un alt model
+69218e59	Un model online este urmat de până la cinci alte modele online ale furnizorilor dvs., niciunul mai scump, și apoi de modelele de pe acest computer. Un model local este urmat doar de altele locale, astfel încât o conversație privată nu pleacă online. Fiecare răspuns indică ce model l-a scris.
+5afedad7	Generare
+46808f2f	Efort de raționament
+75fba398	Pentru modelele care raționează. Cu cât este mai mare, cu atât este mai lent și mai detaliat.
+eca203d3	Setarea implicită a modelului
+b1dd9521	Scăzut
+09be5f96	Mediu
+be0a061d	Înalt
+47e978a9	Cu cât este mai mic, cu atât este mai predictibil. Ignorat de modelele care nu acceptă, inclusiv modelele curente Claude.
+68afc509	Răspunsul cel mai lung
+8b88de0b	Personalitate și instrucțiuni
+95a14352	Adăugat la fiecare conversație.
+b2f589a8	De exemplu: Răspundeți pe scurt. Explicați codul pas cu pas.
+b6e0937b	Motorul ușor al NEXUS
+de4b2e45	O singură apăsare instalează tot ce are nevoie un model privat. Este mult mai mic decât alte programe pentru AI local.
+543a0e8c	RECOMANDAT
+315033ef	ACTIV
+1caf5a04	Puteți să îl instalați din nou oricând.
+6b93c9d0	Instalează ({s})
+b3041acc	Instalează {m}?
+0d692689	Acest lucru descarcă aproximativ {s} din biblioteca oficială Ollama.
+37d5b10f	Acest lucru descarcă modelul din biblioteca oficială Ollama.
+9b2951ac	NEXUS îl testează apoi cu o întrebare și îl face modelul activ. Prin instalarea acestuia, acceptați licența sa.
+81789fcb	Ollama, programul care îl rulează, nu este încă aici. NEXUS îl instalează mai întâi (aproximativ 2 GB în plus).
+b50cbd40	Instalează
+d300f7e8	{m} este acum modelul activ.
+ff796ccb	UȘOR
+469a199d	ECHILIBRAT
+ca33a2ac	CALITATE ÎNALTĂ
+10605a1a	Potrivire excelentă
+31953d77	Potrivire bună
+72b219ab	Va fi lent
+4e6387ed	Memorie insuficientă
+fa0d176a	Acest computer
+84e9f1ae	memorie
+8b702f7d	{n} liber pe disc
+ab211074	Alte programe pentru AI local
+0ca9419a	În funcțiune, {n} modele
+8102634d	Instalate, nu în funcțiune
+538c8aac	Nu este instalat
+ee3fbfc3	Instala Ollama?
+18e5cb12	NEXUS descarcă instalatorul oficial de pe GitHub-ul Ollama (aproximativ 2 GB), verifică suma de control și semnătura publicate și îl instalează pentru contul dvs.
+8cbb7b03	Pornește serverul local în LM Studio.
+1f01df71	Caută din nou
+a42aa979	Modele instalate
+53cda880	ÎNCĂRCAT
+3039287f	Actualizează {m}
+e4b332b9	Acest lucru eliberează {s}. Alte aplicații care folosesc Ollama vor pierde și modelul.
+2c21b76b	Nu există modele locale încă
+51e79839	Alegeți unul din mai jos. Va continua să funcționeze fără conexiune la internet.
+d63d793b	Modelele folosesc {s} pe disc.
+3cd449ee	Recomandat pentru acest computer
+6964bb19	Descarcă
+1206391b	Memorie necesară
+5e828386	Viteza așteptată
+5aea8c26	aproximativ {n} tokeni/s
+540c172d	Capacități
+bde64e3e	Text
+58c031d4	Licență
+68a76241	Instalat
+7f26d281	Viteza este o estimare bazată pe lățimea de bandă tipică a memoriei, nu o măsurătoare.
+8bdedc96	Arată doar recomandări
+8e4ffdf2	Arată toate sugestiile
+5e5fd281	Alt model, de exemplu qwen3.5:9b
+e7f0c23f	Numele altui model
+8ad6f041	Fișiere de model
+a4868d0a	Fișierele GGUF din aceste foldere pot fi adăugate în Ollama. Folderul LM Studio este inclus automat.
+25cbc9cf	A fost adăugat {m}.
+de73bb88	Adaugă folder
+756aa7cb	Timp de rulare
+b4b0971e	Pornește Ollama automat
+9e9a559e	Doar când un model local este activ. NEXUS îl oprește din nou când se închide, dacă nu rulea deja.
+3baff198	Lungimea contextului
+34fd903d	Cât din conversație poate vedea un model local. Mai mult necesită mai multă memorie.
+efbf31af	Menține modelul în memorie
+af943fd0	Descărcare imediată
+acec3801	5 minute
+80e4b47f	30 de minute
+dbed26fe	2 ore
+c303739d	Până închideți
+6a49a9ec	Accelerație grafică
+dd3fdb18	Automat este potrivit pentru majoritatea computerelor.
+616a6784	Automat
+0dfb88f7	Doar procesor
+0fde0947	Totul pe placa grafică
+1a29ff2a	Culori
+a6478e7c	Dimensiune
+6be1467a	De asemenea, cu Ctrl și roata de rulare a mouse-ului, Ctrl+Plus și Ctrl+Minus. Ctrl+0 returnează la 100%.
+5a602a59	Doar literele. Layout-ul face loc pentru ele.
+8f067d51	Doar simbolurile, peste tot în NEXUS.
+cb2d14ec	Lățimea mesajelor
+b89ead86	Compact
+77501a0a	Lărgit
+f0582e90	Lățime completă
+e3b6de70	Lumină și mișcare
+fd560de5	Intensitate a strălucirii
+47318a8a	Animații
+a8f2bb22	Glob
+45622416	Un glob static consumă aproape zero energie.
+361987ac	Calitate înaltă
+6dbf9171	Imobil
+0dc6b4aa	Oprit
+d612af87	Folosiți placa grafică pentru desenare
+f628ca7b	Are efect după repornire. O opriți doar dacă observați defecțiuni de afișaj.
+4bdd75bd	Deschideți bara laterală îngustă când este indicată
+100f224d	Se suprapune paginii când pointerul este deasupra. Seta de la capătul inferior o îngustează sau o lărgește întotdeauna.
+a7193e70	Explicații la pointer
+ac082215	Ce face un buton sau o carte, afișat după un moment.
+e47e61ec	Nume și explicație
+25feaf9f	Doar numele
+7ea7cae3	Ascundeți ce nu aveți nevoie. Celelalte cărți ocupă spațiul. Puteți folosi și cele trei puncte din colțul unei cărți.
+5fc82bb3	Arată toate cărțile așa cum sunt proiectate
+5ee7339b	Citire
+31025b84	Font
+91e722fb	Atkinson Hyperlegible și OpenDyslexic sunt concepute pentru a fi mai ușor de citit.
+18785ad8	Vulpea maro și rapidă sare peste câinele leneș. 0123456789 Il1 O0
+8ce30f97	Spațiere între rânduri în mesaje
+a0514ee8	Vedere
+dc2a9fd1	Contrast ridicat
+d08884fc	Text și borduri mai pronunțate.
+8ad9dc33	Viziune a culorilor
+276dc1a9	Schimbă culorile care au un sens, cum ar fi fin, avertizare și eroare. O pictogramă sau un cuvânt spune întotdeauna același lucru.
+0016ab68	Standard
+7dc4c36b	Roșu și verde sunt greu de distins
+49708981	Albastru și galben sunt greu de distins
+5d8bc8e3	Fără culori
+54dd77bd	Suprafețe simple
+3ccbf5b1	Fără gradienturi, modele și strălucire.
+a2f54b86	Subliniază link-urile
+5bc7ddc7	Cadru de accent puternic
+cf069942	Un cadru gros în jurul controlului pe care se află tastatura.
+fea805ef	Mișcare și apăsare
+aed7ecc7	Reducerea mișcării
+e040873f	Butoane mai mari
+d5e1f3fd	Mai ușor de apăsat cu o mână tremurândă sau cu degetul.
+3a94a993	Buton microfon
+9fb4a441	Apăsați o dată, se oprește după o pauză
+e2057a1e	Pentru ascultare și cititori de ecran
+58e14769	Anunță răspunsurile cititorilor de ecran
+8785ccf3	Flashează fereastra pentru răspunsuri și amintiri
+2912451c	O singură flasher moale în loc de un sunet.
+2f317917	Resetare pagină
+25d74f47	Setări de accesibilitate Windows
+8811c2c5	Voile naturale online necesită Microsoft Edge și o conexiune la internet.
+1bb24262	Încărcarea voilor naturale…
+71f00434	Voce naturală
+8f034ebf	Fiecare limbă are propria sa voce, iar NEXUS se schimbă singur. Voilele „Multilingve” vorbesc multe limbi cu un singur sunet.
+6803cec6	Ascultă
+a9e29342	Nu s-a auzit nicio voce. Verificați dacă acesta este microfonul corect și dacă nu este silențios.
+4d35eae3	Încearcă microfonul
+6dc366e1	Spune ceva. Numai o voce contează, zgomotul nu.
+f3439f53	Arată ce aude NEXUS și ce cuvinte înțelege. Nimic nu este scris sau trimis.
+1c03065f	Voile naturale pe acest computer
+089a1e9d	Ele vorbesc fără internet, iar textul rămâne aici.
+a7a0c357	Nu există o voce online care să vorbească această limbă, așa că se folosește aceasta. Licența sa permite utilizarea privată, nu comercială.
+3da845b1	Utilizat când nu se poate ajunge la o voce online.
+eff6082b	Descărcare unică a {s}, verificată prin checksum.
+c7d4240e	Puteți descărca această voce din nou oricând.
+3f50f8aa	{name} (online)
+92b8d84e	{name}, deconectat
+2ec7f940	Cu o cheie Gemini gratuită, Google poate folosi înregistrările și textele pentru a-și îmbunătăți produsele.
+9c17ca94	Conectați Gemini, OpenAI sau un serviciu compatibil pentru a utiliza voci online în multe limbi. Gemini are un nivel gratuit.
+d66582c3	Claude nu are serviciu de ascultare sau vorbire. Totuși poate răspunde: un alt furnizor sau acest computer se ocupă de ascultare și citire.
+db61155b	Motor
+39e9b73e	Acum: {name}.
+7d16e2ca	acest computer
+7f5bc43b	Folosește automat furnizorul online când modelul tău este online și acest computer când modelul tău este local.
+f3863567	Vocea dumneavoastră este recunoscută pe acest computer și înregistrarea este șterstată imediat.
+9ca2ef35	Înregistrările sunt trimise la {name} cu cheia API a dumneavoastră.
+1d1df8ac	Pe acest computer (Whisper)
+93cb943f	Limba vorbită
+c6b73371	Motorul offline nu cunoaște această limbă. Alegeți un motor online pentru ea.
+5c6bf62e	Un sfat pentru înregistrări dificile. Automat este de obicei corect.
+c1ba092b	Detectează automat
+c965fc46	Nume și cuvinte pe care NEXUS ar trebui să le știe
+8ce5b5a4	Nume de persoane, locuri și firme, sau termeni speciali. Recunoașterea vorbirii le scrie corect. Separați-le prin virgulă.
+ea63bb18	De exemplu: Uwimana, Nyabihu, Irembo
+33770061	Calitatea recunoașterii
+1609ab70	Rapid (32 MB)
+41159b19	Echilibrat (60 MB)
+aec54bc1	Preciz (190 MB)
+62b3b770	Motor de vorbire offline
+b73b1bf0	Descărcare unică de {s} din proiectul whisper.cpp, verificat prin checksum.
+380be901	Permite acces o singură dată pentru a vedea numele dispozitivelor.
+70dc49e3	Implicit Windows
+7551c8f2	Permite microfonul
+9eba82c1	Trimite imediat ce încetez să vorbesc
+fc38d3b2	Altfel, textul așteaptă în câmpul de mesaj, astfel încât să îl puteți corecta.
+e19ef2bb	Ascultă imediat ce se deschide fereastra de vorbire
+a43a5a9e	Altfel, fereastra se deschide încet, iar butonul rotund deschide microfonul.
+33fbe1c9	Curăță textul dictat
+2d6908d9	Dictare în alte programe: cuvintele de umplutură și greșelile sunt omise, se adaugă punctuația. Cuvintele merg la modelul dvs. AI pentru asta.
+a03834a7	Ascultă pentru „Nexus”
+ab9a485b	Oprit implicit. Necesită motorul pe acest computer. În timp ce este activ, microfonul rămâne deschis ori de câte ori fereastra este vizibilă, un banner indică acest lucru și vorbitul este recunoscut doar pe acest computer.
+8e562ff4	Menține microfonul deschis?
+bf38824d	NEXUS va asculta continuu în timp ce fereastra sa este vizibilă și va acționa la fraze care încep cu „Nexus”. Audio nu părăsește niciodată acest computer.
+65a0c5a7	Pornește
+ed85a7d4	Ieșire vocală
+42ff2852	Scrie în timp ce vorbești
+bfe248dd	Vocea începe întâi și textul apare pe măsură ce este rostit. Când este oprit, textul apare imediat și vocea urmează.
+37d2bc37	Voce din
+265ef45c	Voci naturale online
+609adfd1	Mai mult de 300 de voci în peste 70 de limbi, gratuit și fără limite. Textul citit este trimis către Microsoft.
+1b328b49	Răspunsurile sunt trimise către {name} pentru a fi rostită.
+6a929997	Vorbeesc vocile pe care le-ați descărcat. Pentru alte limbi se folosește o voce de Windows.
+c5fdb6a6	Voci instalate în Windows. Funcționează offline.
+ab7fe202	Cheile gratuite permit aproximativ 10 texte rostit de zi pe model. După aceea, vorbesc vocile naturale online.
+4b1642fc	Windows (offline)
+6dbdf7cf	Vorbește singur limba textului.
+fd7754d7	Voce de rezervă de Windows
+df9f34c2	Urmează automat limba textului.
+0923f971	Vorbește doar fără internet, și doar texte în propria sa limbă.
+7c24525d	Bună, eu sunt NEXUS. Așa sună.
+60b853ce	Ascultă un exemplu
+4ca14ea5	Întrebați întotdeauna
+546d19d2	Permiteți
+ae175fb4	Întrebați întâi
+24248a89	Găsește o acțiune
+563782a8	{n} acțiuni
+2ed1652c	Întregul grup
+b9a8ef98	Amestecat
+11d739d5	Nicio acțiune nu se potrivește.
+872614fd	Unde se stochează datele dvs
+045c0837	Conversațiile, sarcinile, notițele și istoricul rămân într-o bază de date de pe acest computer. NEXUS nu are telemetrie și nu are cont. Se conectează la internet doar pentru actualizări de la GitHub, descărcările solicitate de dvs., vremea dacă menționați un oraș, paginile web pe care le aprobați și furnizorii AI online pe care îi adăugați.
+fd36c85c	Mod local-doar
+20a4ae31	Blochează orice furnizor AI online, vorbirea online, vremea și citirea paginilor web.
+b075ef94	Salvează conversațiile
+d0fa1eb4	Când este dezactivat, conversațiile noi sunt șterse imediat ce se închide NEXUS.
+25267743	Șterge conversațiile și activitatea vechi
+badf87cb	Conversațiile fixate sunt păstrate.
+e2a215ff	După 7 zile
+1576b3e3	După 30 de zile
+4360f3d5	După 90 de zile
+604b3367	După un an
+5d91b930	Jurnal local detaliat
+17d44ecc	Adaugă evenimente tehnice într-un fișier de jurnal pe acest computer după repornire. Nu conține niciodată mesaje sau chei și nu este trimis nicăieri.
+f999f591	Acțiunile pe care asistentul le poate efectua
+1f3fd471	Permite acțiuni de desktop
+d88a19dd	Modele pot solicita doar acțiunile listate aici. Nu pot executa comenzi.
+2f3e9195	Acțiunile care citesc fișierele dvs. solicită și permisiunea când modelul activ este online, dacă nu alegeți Permite.
+f276bc66	Foldere autorizate
+d5af2699	Asistentul poate găsi și citi documente doar în aceste foldere.
+3a50d3b8	Actualizează indexul
+a963c300	Folosește documentele mele în răspunsuri
+668a7527	Adaugă extrase potrivite la întrebări pentru modelele locale. Modelele online trebuie să solicite prin acțiunea de căutare.
+f21f8605	Folosește faptele memorate
+4f8bf5e2	Inclus în fiecare conversație, inclusiv cu modelele online.
+3be22f29	Uită-te {name}
+e7143122	Ceva pe care NEXUS ar trebui să-l rețină
+d5fd049c	Memorie nouă
+0819f3fe	Datele dvs
+6f95eb47	Copie de rezervă creată.
+6ca9123b	Backup
+35d26c51	Restaurare dintr-o copie de rezervă?
+ce8ea291	Datele curente sunt înlocuite cu backup-ul. O copie a datelor curente este păstrată lângă baza de date.
+6862b8cb	Backup restaurat.
+f04bbb8e	Date exportate.
+404fa8ca	Cheile API nu fac parte niciodată dintr-un backup sau o exportare.
+40e02810	Măsurători
+db4a474f	Actualizează la
+57f57877	Mai lent când fereastra este ascunsă.
+f386ffc0	1 secundă
+2f1f87cc	2 secunde
+1c820e4d	5 secunde
+a339de11	10 secunde
+41d7390f	Păstrează istoricul pentru
+7a572af9	30 de zile
+2d8a9817	90 de zile
+4d0a98a5	1 an
+32a7a3ed	Unitate de temperatură
+18996e5e	Alerte
+0f921e77	Avertiți-mă despre utilizarea mare
+3250426a	După ce un prag a fost depășit pentru mai multe citiri, cel mult la fiecare 15 minute.
+dd19dd97	Bateria sub
+69df60e9	{keys} este deja folosit pentru „{name}”.
+8d1cd927	În tot Windows
+8162fd5b	Un ajutor mic fără fereastră pornește cu Windows și așteaptă comenzile primei grupări. Utilizează câteva megabytes și nu se conectează niciodată la internet.
+31eaddb7	Scurtături de tastatură
+4df217bf	Selectați o scurtătură, apoi apăsați noile taste. Esc anulează și Backspace o șterge.
+a654c070	{name}: {keys}. Schimbă
+ada7afdb	Niciun buton nu a fost selectat
+43b9018e	Apăsați tastele...
+5773f7ab	Versiunea {v}
+63be0742	Software gratuit sub licența MIT.
+c1d51dea	Construit cu Tauri, Rust, React și SQLite. Fonturi: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible și OpenDyslexic (SIL Open Font License). Date terestrice: Natural Earth. Vreme: Open-Meteo. Rata de schimb: Exchange Rate API.
+611eac08	SETĂRI
+307810fe	CONFIGURAREA SISTEMULUI
+1f55080b	Procesor și memorie în ultimele minute
+c5e5225a	Interval istoric
+af91da8c	5 min
+0c43fb4a	1 oră
+27b1b222	6 ore
+42929680	24 de ore
+ab3b31c9	ACTIVITATEA SISTEMULUI
+5d18728d	Activitate sistem. CPU {cpu}, memorie {mem}.
+dcf35875	Nu este disponibil
+77562bd0	TELEMETRIE HARDWARE ȘI SISTEM ÎN TIMP REAL
+25d5553a	UTILIZAREA CPU
+671654ae	Cât de ocupat este procesorul, viteza curentă și numărul de nuclee.
+3a66edf3	{n} Nuclee
+3dbd7fb5	UTILIZAREA MEMORIEI
+775a137e	Memoria de lucru utilizată. Închiderea programelor sau a tab-urilor browserului o eliberează.
+f7e18aed	UTILIZAREA STOCĂRII
+02ae0501	Spațiul utilizat de toate unitățile interne împreună.
+dc1bf35c	Încărcarea bateriei. Timpul rămas este o estimare de la Windows.
+06bf3609	{t} rămas
+924fa7cf	STATISTICI SISTEM ÎN TIMP REAL
+0f3f0437	Temperatura CPU
+308481eb	Multe computere nu indică aplicațiilor temperatura. Atunci afișează „Nu este disponibil”.
+cecfab27	Sarcină GPU
+64d891ac	Cât de ocupat este procesorul grafic.
+888978d3	Date primite de acest computer pe secundă.
+bdbd2202	Date trimise de acest computer pe secundă.
+2cf11bb1	Timp de la pornirea Windows. Cu pornire rapidă, oprirea nu îl resetează, doar o repornire.
+aeba40c4	Disc
+b6bcc402	INFORMAȚII DESPRE SISTEM
+8d7865d4	SCURTĂ PREZENTARE HARDWARE
+c920690f	Verificare sănătate
+1f67270d	Încărcare, stare și timp rămas.
+04479d2d	Adresă, viteză și conexiune.
+98726176	Toate programele active cu utilizarea procesorului și a memoriei.
+62318bc5	Fiecare unitate cu spațiul utilizat.
+0226e9e2	Temperatura raportată de acest computer.
+956decfc	VOI
+fcaf67ee	Un mesaj poate conține 10 fișiere. {n} au fost omise.
+399e986d	Sarcini
+e23d5661	Fluxuri de lucru
+a1ce26bb	Toate conversațiile și mesajele
+81739389	Fluxul de evenimente și jurnalele sistemului
+5d57dc6c	Inclusiv sarcinile finalizate
+61638f38	Note și solicitări
+ad99ce8c	Totul salvat în spațiul de lucru
+16819a90	Toate calendarul și evenimentele din NEXUS. Celelalte rămân în altă parte.
+810db216	Amintiri
+e566cca0	Fapte pe care i-ați cerut NEXUS să le rețină
+2c1c9b21	Istoric performanță
+945327be	Grafice și înregistrări de disponibilitate
+c3fb3b97	Fluxurile de lucru salvate
+872b8c91	Permisiuni de fișiere
+32c1fbf8	Detele și indexul florilor autorizate. Fișierele dvs. rămân.
+e375ac4d	Chei API
+fe543d1f	Cheile furnizorilor AI și plugin-urilor în Managerul de credențiale Windows
+29c4a44b	Prompturi salvate
+5a036285	Documente
+57c563e8	Mesaje salvate
+84e32d8d	Verifică sistemul
+84fa379e	Deschide o aplicație
+b46d8d1c	Numele aplicației
+fd63ae2f	Deschide o pagină web
+afeeaa0e	Afișează o notificare
+ae0ed984	Mesaj
+c1dc4680	Text notă
+0bd501c0	Așteptați
+4a58cb50	Întreabă modelul AI
+0f66d0bc	Setări generale
+847d7bcb	Pluginuri
+97f872ff	Configurare AI
+5561fd0b	General
+cf366415	Furnizori de IA
+efcebd62	Modele locale
+31018b9f	Aspect
+2a273ae4	Carduri
+84b3d09f	Accesibilitate
+bfb3269c	Confidențialitate și securitate
+f0f9fcca	Monitor de sistem
+ba51bd57	Scurtături de tastatură
+58e096de	Despre
+56fc6dd7	Deschideți NEXUS și vorbiți
+c26025c3	Întrebați despre ce este pe ecran
+b5b7e33f	Întrebați despre textul copiat
+f6f67a95	Scrieți o notă
+6b49912e	Arată rezumatul zilnic
+1656a1fd	Începeți să vă concentrați
+b3bce04a	Arată monitorul sistemului
+4f4db3c5	Salvează o captură de ecran
+3c50939b	Muetă sau dezmuetă computerul
+65a889dd	Redați pornit sau pauză muzica
+e76273f8	Mențineți fereastra curentă în prim-plan
+5465ae9b	Tăcere NEXUS
+33c82551	Dictați în orice program
+c8419135	Îmbunătățiți sau traduceți textul selectat
+3e566b14	Mergeți la câmpul de mesaj
+43caddd2	Opriți răspunsul
+49da178f	Conversația următoare
+7b9fb24f	Conversația anterioară
+25e35b4a	Începutul conversației
+47217d0b	Sfârșitul conversației
+cd8d7208	Renumeșteți această conversație
+139aca38	Fixați sau defixați această conversație
+33489075	Mutați această conversație într-un dosar
+e642f6e8	Exportați această conversație
+14245dc1	Ștergeți această conversație
+fb27c31e	Alege un model
+417855e4	Compară două modele
+bfc5594d	Ultimă răspuns
+19c5ce65	Copiază ultimul răspuns
+c5bc5f87	Răspunde din nou
+624fea78	Editează ultima mea mesaj
+e4d4aba1	Salvează ultimul răspuns
+c25cf78c	Transformă ultimul răspuns într-o notă
+db4a7269	Transformă ultimul răspuns în sarcini
+7974ac7c	Ramură de la ultimul răspuns
+24a77d97	Solicită o versiune mai scurtă
+5a3b6e42	Solicită o versiune mai simplă
+87be5867	Solicită mai multe detalii
+abf7bb7b	Solicită ce să fac în continuare
+f54ca7ea	Traduce ultimul răspuns
+897a42e1	Citește ultimul răspuns sau oprește
+3447d386	Vorbește mai repede
+fcdf16f4	Vorbește mai încet
+3130164c	Ecranul următor
+4b3d5e0c	Ecranul anterior
+790a7b52	Setări ale furnizorilor AI
+ac9fc4d9	Setări ale modelelor locale
+d448074c	Setări ale vocii
+449d1f50	Setări de aspect
+ae9f643f	Setări pentru accesibilitate
+30397bc4	Setări de confidențialitate și permisiuni
+66484de5	Setări ale comenzilor rapide
+57e2ad87	Caută documente
+f5424f0e	Sintetizare zilnică
+f4667182	Rulează o verificare a sistemului
+c1fd9977	Caută activitatea
+0acf4d25	Text mai mare
+3c9ae792	Text mai mic
+58e87445	Text normal
+eac83670	Iconițe mai mari
+661db54d	Iconițe mai mici
+a2fb147c	Arată sau ascunde coloana dreaptă
+8c1263ec	Bară laterală pe cealaltă parte
+040f5d20	Lasă bara laterală să fie liberă
+7a636063	Pune toate cărțile în loc
+4edbbee0	Ecran integral
+4c3849e8	Lumină sau întuneric
+5ff61736	Culoare accent nouă
+34adf28d	Ajutor și fereastră
+0cc81925	Verifică actualizări
+eedb922d	Închide NEXUS
+ca646d3d	Adaugă o sarcină în cronologia ta, cu o oră dacă dorești.
+070a37e9	Deschide Calendarul
+2887b6e6	O vedere lunară cu sarcinile și amintirile tale.
+cabd73a1	Caută o versiune mai nouă de NEXUS și o instalează.
+45fd2802	Alege ce date stocate să ștergi. Nimic nu este șters înainte de confirmare.
+14cc38df	Rulează Flux de lucru
+ae3fdabb	Văi mai multe pași cu un singur clic, cum ar fi deschiderea programelor cu care lucrezi.
+d224f856	Sarcini, amintiri, vreme și starea computerului pe o singură pagină.
+5c8ca8c6	Un cronometru invers care ține notificările în așteptare în timp ce lucrezi.
+74649ced	Notează ce este spus într-o apel sau o lecție și rezumă.
+45bd6108	Cum folosești NEXUS, numărat doar pe acest computer.
+a65ddba7	Un scor cu sfaturi pentru stocare, memorie și baterie.
+4ef446ac	Toate notițele tale.
+bec38742	Toate amintirile tale, o singură dată sau repetate.
+00ff0a02	Chat privat
+5048747d	O conversație care este șterstă când NEXUS se închide.
+c5d04190	Întreabă două modele aceeași întrebare și afișează răspunsurile side-by-side.
+02f6f529	Căută textul din fișierele din folderele pe care le-ați autorizat.
+3a1f9136	Toate combinațiile de taste pe o singură pagină.
+791615f3	Arată sau ascunde cărțile de fiecare ecran.
+0f98b6e9	Notează o idee într-o singură linie.
+118cf5ef	Programele în funcțiune cu utilizarea procesorului și a memoriei.
+b7bd08ab	Setări Windows
+d6f966e0	Deschide setările Windows.
+c6e978e5	Răspunsurile sunt scrise în timp ce vocea vorbește.
+8ac3cc5b	Răspunsurile sunt scrise odată, vocea urmează.
+842564b8	Ascultarea pentru „Nexus” este activată.
+e36084f2	Ascultarea pentru „Nexus” este dezactivată.
+943157aa	Contrastul ridicat este activat.
+5430565c	Contrastul ridicat este dezactivat.
+3f94851b	Bun venit și glob
+263b28f3	Salutul, globul și dacă NEXUS este gata.
+82025830	Flux de activitate
+4dbc1681	Cele mai recente lucruri pe care le-ați făcut dumneavoastră și NEXUS. Faceți clic pe o linie pentru detalii.
+16b8639d	Cât de ocupat este procesorul în acest moment. Linia de mai jos arată ultima minut. Creșterile scurte sunt normale.
+231ee12a	Câtă memorie de lucru este utilizată. Peste 85% computerul poate deveni lent.
+60230054	Cât de pline sunt unitățile de stocare. Windows are nevoie de aproximativ 10% spațiu liber pentru a funcționa bine.
+dc33ec2f	Cărcașul bateriei și dacă computerul este conectat la rețea.
+98f1f460	Cronologie
+2cf07fc4	Sarcinile dumneavoastră cu timpul și starea lor. Faceți clic pe una pentru a deschide lista de sarcini.
+c311652a	Monitor de sistem
+5ea19b41	Procesor, memorie, disc și rețea în ultimele 24 de ore. Părțile întrerupte sunt momente când NEXUS era închis.
+77c3ddea	Comenzi rapide
+40c0f799	Butoane pentru ce faceți des. Creionul vă permite să alegeți ce să fie aici.
+31e5f07e	Conversații recente
+064d2405	Conversațiile pe care le-ați folosit ultima dată. Faceți clic pe una pentru a continua.
+19a1e6eb	În curând
+2bd351f9	Sarcini și amintiri cu o oră, cea următoare întâi.
+97299e21	Notițele dumneavoastră cele mai recente. Tastați o linie și apăsați Enter pentru a adăuga una.
+ade796d8	Un scor din stocare, memorie, baterie și timp de funcționare, cu sfaturi când ceva necesită atenție.
+df3544d0	Câmp de mesaj
+1c7d3699	Linia de jos unde îi cereți NEXUS.
+1a7da36d	Coloana dreaptă
+a235bc87	Toate cărțile lângă conversație. Ascundeți-le pentru a oferi conversației întreaga lățime.
+cb01996c	Starea nucleului AI
+2f4fcdb8	Modelul care răspunde, cât text poate reține odată și cât de fiabil a răspuns furnizorul.
+b01fff81	Statistici conversații
+9d17972b	Numărare peste toate conversațiile dvs. Liniile mici arată zilele recente.
+e9ec213f	Acțiuni rapide
+e336b511	Butoane pentru pașii cel mai frecvenți.
+146543cd	Mesaje marcate cu o stea. Faceți clic pe unul pentru a deschide conversația.
+e02bf3da	Citiri live ale acestui computer, actualizate la fiecare două secunde.
+8c2b352f	Statistici sistem live
+4d93869d	Temperatură, grafică, viteză de rețea și cât timp rulează computerul.
+38294329	Activitate sistem
+b17199ff	Procesor și memorie în timp. Părțile întrerupte sunt momente când NEXUS era închis sau computerul era în mod de repaus.
+589d7e42	Informații sistem
+ca864916	Din ce este făcut acest computer.
+ab581834	Scurtă prezentare hardware
+3c81ae0d	Cele patru părți principale la o privire.
+3208576f	Jurnale sistem
+93dc5ba9	Evenimente tehnice ale NEXUS și ale acestui computer.
+5e4c7441	Vederi detaliate ale componentelor individuale ale computerului.
+e4363a49	Programe principale
+7aeb9145	Programele care folosesc cel mai multă memorie, actualizate la zece secunde.
+d42b516c	Unități
+2e9e9c74	Fiecare unitate cu spațiul folosit și liber.
+096006d6	Toate cardurile lângă fluxul de evenimente.
+d56e8468	Flux de activitate în timp real
+6448a045	Cele mai recente evenimente în formă scurtă.
+51646526	Tipuri de evenimente
+41eb6082	Cum sunt distribuite cele mai recente evenimente pe categorii.
+98107625	Cât de ocupat este procesorul în acest moment.
+90e24aec	Câtă memorie de lucru este utilizată în acest moment.
+88f4a237	Spațiul utilizat pe unități. Linia din grafic arată cât de ocupat este discul, ceea ce este altceva.
+b9880456	Date trimise și primite pe secundă. Linia este desenată față de momentul cel mai aglomerat din vizualizare.
+3fbad1dc	SISTEM
+9a301739	MONITORIZARE
+283352d2	COMANDĂ
+23d5135f	AI
+0d076a45	INFO
+f9c9b96c	SARCINA
+7927e7a8	FLUX DE LUCRU
+1c3385b4	ACTUALIZARE
+ef0255cf	AVERTISMENT
+df22b531	EROARE
+a3253616	Alte programe
+d76345b8	Computer
+8baa99d9	Sunet și media
+9bd8c631	Ecran
+f7f55b38	Programe și ferestre
+68f399b1	Părtie tampon
+e71d1b30	Fișiere
+77b65199	Sarcini și timp
+df886653	Memorie și istoric
+d63c77c9	Numere
+c5d671c5	Instrumente de text
+c03e1a31	Date și ore
+2f16973d	Dispoziție ferestre
+ff208777	Rezumată acest fișier în câteva puncte clare.
+414eb5b3	Rezumat
+ac2315c4	Care sunt cele mai importante fapte, date și numere din acest fișier?
+943e41d3	Fapte cheie
+a8ef64f0	Ce ar trebui să fac în continuare din cauza acestui fișier? Faceți o listă scurtă.
+cf2e345d	Ce să fac
+3b95efe6	Întrebați-mă cinci întrebări care să verifice dacă am înțeles acest fișier, una după alta.
+b0de93b2	Testează-mă
+99127ffc	Explică
+c2691d0c	Explică asta în cuvinte simple.
+09e3934f	Rezumat
+2057ce30	Rezumată asta pe scurt.
+a66c7023	Traduce asta. Dacă este în limba mea, traduc-o în engleză.
+2d3fc191	Corectează
+420476b5	Mai clar
+397967e6	Mai scurt
+58f93379	Mai prietenos
+f70acc6b	Mai formal
+d1ca83c7	Răspunde
+68cbafe3	Sunetul computerului nu se aude, doar microfonul.
+653e722f	Microfonul nu poate fi folosit, doar sunetul computerului. Permite-l în setările de confidențialitate ale Windows.
+d20592de	Nu a fost recunoscută vorbirea.
+c2a1ff88	Kinyarwanda
+1b9ae0bb	Engleză
+7cbd6ca5	Franceză
+f39adbfe	Swahili
+b819825b	Spanish
+11100833	German
+e6d67d5c	Portuguese
+f039952b	Italian
+d7e15c29	Arabic
+a2cb55b3	Hindi
+47592386	Russian
+4fbe5a5d	Ukrainian
+b94e7b5b	Turkish
+aaf50d6c	Polish
+8a4d7e60	Cele patru ecrane
+ed3c0f44	Tablou de bord, Asistent, Sistem și Activitate. Ctrl+1 la Ctrl+4 pentru a trece între ele.
+ef0c6fa3	Întrebați de oriunde
+c428afd9	Tastați aici pe orice ecran. O bară indică comenzile, iar fișierele pot fi simple aruncate.
+6dc624f7	Vorbiți în loc să tastați
+dd638c8f	Atingeți, vorbiți și opriți. Vocea poate fi furnizorul dvs. online sau poate funcționa offline.
+047dbc7c	Un clic pentru lucruri frecvente. Creionul vă permite să alegeți propriile dumneavoastră șase.
+3386d051	Computerul dvs. la o privire
+35faac49	Citiri live. Luați orice carte după titlu pentru a o muta și a o plasa unde doriți.
+995ef107	Găsește tot
+11371646	Conversații, note, sarcini, documente și fiecare comandă. Ctrl+K o deschide.
+3a83853c	Imaginea, numele și toate setările dumneavoastră.
+5f1ae8cb	NEXUS se pregătește
+e47219f5	Căută ce lipsește la fiecare pornire și face munca: o cheie online gratuită în trei pași sau un model privat cu o singură apăsare.
+1549d386	Calendarul dumneavoastră este aici
+2f6ae68c	Adăugați Google, Outlook sau Apple, adăugați sărbătorile țării dumneavoastră și întrebați când sunteți liber. Ctrl+Shift+D o deschide.
+98eb0e13	59 sunt gata de utilizare, de la rețete la Telegram. Mii mai mulți sunt într-un director, iar un formular simplu vă permite să creați propriul.
+d0c150e2	Peste 200 de limbi
+7ff155b4	Alegeți-o în Setări, General. Modelul dumneavoastră AI poate completa, iar dumneavoastră puteți corecta fiecare text.
+0847b779	Modele private răspund mai repede și mai bine
+ce4663d6	Un model mic pe acest computer răspunde acum. El ține la cunoștință de acțiuni doar când solicitați ceva.
+1fe4d1ba	Un motor ușor
+3c6acdc9	Un model privat are acum nevoie de 28 MB pentru motor, în loc de 2 GB.
+1a26577d	Citește detaliile hardware-ului
+26afd92c	Procesor, grafică, memorie, stocare și versiunea Windows a acestui computer.
+3adc1895	Citește detaliile rețelei
+99b18a64	Adresa IP locală, numele computerului și viteza curentă a rețelei.
+721890ce	Listă unități
+abe3e8f0	Fiecare unitate cu spațiul folosit și total.
+3126615d	Verifică computerul
+75a51f59	Verifică stocarea, memoria, bateria și timpul de funcționare și returnează un scor de sănătate cu sfaturi.
+9588d32a	Anulează oprirea
+37c1ad87	Anulează oprirea sau repornirea în curs de numărătoare.
+ffe8b876	Blochează computerul
+75cf8285	Blochează sesiunea Windows.
+ecae7084	Pune computerul în modul de repaus
+fab5fbfc	Pune computerul în modul de repaus după trei secunde.
+df22f16b	Oprește computerul
+74d86a07	Oprește Windows după un minut. Poate fi anulată în acest timp.
+3d38b6c8	Repornește computerul
+798d0818	Repornește Windows după un minut. Poate fi anulată în acest timp.
+3a8de3f5	Golirea Coșului de gunoi
+29628081	Șterge permanent totul din Coșul de gunoi.
+31638c50	Citește volumul
+d3cd04ed	Volumul curent în procent și dacă sunetul este mutat.
+050ce5f8	Schimbă volumul
+286463bd	Setează volumul computerului.
+70a5dced	Mută sau demute
+d35b5832	Pornește sau oprește din nou sunetul.
+3c1a9e5f	Controlați muzica și videoul
+09ee5a7c	Joacă, pauzăzează sau sare în playerul activ.
+a0b851c5	Citește luminozitatea
+4d32a568	Luminozitatea ecranului integrat în procent.
+3011b0ad	Schimbați luminozitatea
+d80530c2	Setează luminozitatea ecranului integrat.
+0ab4a427	Fă o captură de ecran
+df8a1f69	Salvează o imagine a întregului ecran în folderul Pictures, NEXUS.
+f4919a73	Arată desktopul
+9a44749f	Minimizează sau restabilește toate ferestrele.
+7056de46	Listează aplicațiile instalate
+e74df927	Numele aplicațiilor instalate. Oferiți o parte din nume pentru a îngusta lista.
+a3cb9352	Listează ferestrele deschise
+293881a8	Titlurile și programele ferestrelor deschise.
+332aa3bb	Comută la o fereastră
+7200ffc6	Aduce în prim-plan o fereastră deschisă.
+022d4944	Închide o fereastră
+65962d8b	Solicită unei ferestre deschise să se închidă, ca butonul de închidere. Programul poate solicita totuși salvare.
+5aa4afad	Deschide setările Windows
+deae0a7a	Deschide o pagină din setările Windows.
+30c4204c	Căutare pe web
+6f68ac60	Deschide o căutare pe web în browserul implicit.
+5268f163	Citește o pagină web
+a8d9fe9c	Descarcă o pagină web publică și returnează textul său.
+4a56b758	Obține vremea
+8d2fd9eb	Vremea actuală și o prognoză pe patru zile pentru un oraș. Fără locație, folosește cea din setări.
+d044a8c8	Arată o locație pe o hartă
+cd86038f	Deschide o hartă a unei locații sau adrese în browser.
+61f1ea7b	Scrie un e-mail
+742a6f58	Deschide un mesaj nou în aplicația de e-mail implicită. Utilizatorul îl revizuiește și îl trimite.
+6a878638	Citește clipboard-ul
+ff5a7a05	Textul care se află în prezent în clipboard.
+2cd5a258	Copiază în clipboard
+4b349c88	Plasează textul în clipboard.
+8a38dd0b	Creează o parolă
+af5d428a	Creează o parolă puternică și aleatorie și o plasează în clipboard. Parola în sine nu este afișată modelului.
+ff3bafaa	Listează un director
+1f0fae33	Fișiere și directoare din interiorul unui director autorizat. Fără cale, listează directoarele autorizate.
+8cb5fa76	Găsește fișiere recente
+51a0dbfb	Fișierele din directoarele autorizate care s-au modificat în ultimele zile.
+3cfbc682	Caută fișiere mari
+df23623e	Cele mai mari fișiere din folderele autorizate.
+ee1a4322	Deschide un folder
+2d7f02dd	Deschide un folder cunoscut sau autorizat în Explorer.
+ba44cf06	Creează un folder
+1feff17c	Creează un folder în interiorul unui folder autorizat.
+c70de0d3	Copiază un fișier
+1e193dd5	Copiază un fișier într-un alt folder autorizat. Nimic nu este suprascris.
+a298b703	Mută un fișier
+8b781a0e	Mută un fișier într-un alt folder autorizat. Nimic nu este suprascris.
+13a800be	Redenumește un fișier
+59997894	Redenumește un fișier din interiorul unui folder autorizat. Tipul fișierului rămâne același.
+18190620	Listează notele
+10673439	Titlurile și ID-urile notelor utilizatorului. Introduce cuvinte de căutat.
+c91ebcaa	Citește o notă
+ee4589de	Textul complet al unei note.
+4e0739fa	Adaugă la o notă
+872824fd	Adaugă text la sfârșitul unei note.
+0bb86a47	Șterge o notă
+bfc8aa2b	Șterge permanent o notă.
+295225e0	Reîncepe o sarcină
+427e33b5	Marchează o sarcină finalizată ca fiind deschisă din nou.
+aa9d1c9e	Șterge o sarcină
+ab0fe750	Elimină o sarcină.
+df882556	Listează reamintirile
+c453f430	Reamintirile viitoare cu ID-urile lor.
+ac1b172d	Șterge o reamintire
+4b6ed0f9	Elimină o reamintire.
+8dcfbd2d	Pornește un cronometru
+dc114c77	Reamintește utilizatorul după un număr de minute.
+900cf196	Pornește o numărătoare inversă de concentrare în NEXUS și își amână notificările.
+1731e94e	Pregătește sinopsisul zilnic
+578e9db1	Sarcini, reamintiri, vreme și starea computerului de astăzi într-un singur text.
+2c04db79	Înregistrează un fapt
+7a8cd392	Păstrează un fapt despre utilizator pentru toate conversațiile viitoare.
+64118827	Uită-te de la un fapt
+dffec529	Elimină un fapt înregistrat. Oferă cuvintele din el.
+04a7d38f	Caută conversații anterioare
+f8b04800	Găsește conversații anterioare după cuvintele din acestea.
+d7829b2b	Listează fluxuri de lucru
+94a088a9	Numele fluxurilor de lucru salvate ale utilizatorului.
+7b098b7c	Deschide ecranul NEXUS
+e70872a3	Afișează unul dintre ecranele NEXUS.
+cbdd2a14	Schimbă aspectul NEXUS
+5829892b	Schimbă tema sau culoarea accentului al NEXUS.
+35b0f52b	Afișează o notificare Windows cu textul dat.
+baab2b9b	Spune ceva cu voce tare
+af07bef6	Citește un anumit text cu voce tare, doar când utilizatorul solicită exact asta. Răspunsurile sunt citite de ele însele, așa că nu o folosi niciodată pentru răspuns.
+ec0dfecf	Calculează
+7d3fcc91	Aritmetică exactă cu + - * / ^ % mod, paranteze, sqrt, round, ln, log, sin, cos, tan, pi. Folosește-l pentru orice calcul.
+535897bf	Converti unități
+5585fcf9	Convertește unități de lungime, greutate, temperatură, volum, viteză, date și timp.
+1155482e	Numără zilele între date
+79de782c	Zilele dintre două date și ziua săptămânii a celei de-a doua. Fără o dată de start, numără de la azi.
+4c5ac445	Numără cuvinte
+599e2220	Numără cuvinte, caractere, propoziții și paragrafe, împreună cu timpul de citire.
+e403c057	Schimbă majuscule și minuscule
+f971a454	Rescrie un text în majuscule, minuscule, ca titlu, propoziție sau ca nume de cod.
+5aca648e	Sortează linii
+db8b3fdd	Sortează liniile unui text după alfabet sau după valoare dacă sunt numere.
+d45672de	Elimină rândurile duplicate
+63737d4c	Păstrează fiecare rând al unui text o singură dată.
+943841f0	Căutare și înlocuire într-un text
+33a06770	Înlocuiește fiecare apariție a unor cuvinte într-un text și le numără.
+49f69c5e	Caută adrese de e-mail
+cba45fa8	Listează adresele de e-mail dintr-un text.
+e04c51ef	Caută link-uri
+4fe1cfde	Listează adresele web dintr-un text.
+1968b5d8	Caută numere
+22c4c773	Listează numerele dintr-un text împreună cu suma lor.
+75ea5300	Curăță un text
+01d98f2f	Elimină spațiile în exces, rândurile goale și caracterii invizibili.
+74b372ce	Compară două texte
+701eea95	Arată ce rânduri au fost adăugate și eliminate între două texte.
+45bdd6f3	Codifică un text
+7d7a3480	Scrie un text ca Base64, URL, hexadecimal, binar, HTML sau cod Morse.
+0811c9db	Decodifică un text
+4368ca45	Citește Base64, URL, hexadecimal, binar, HTML sau cod Morse.
+d048dc12	Calculează un checksum al unui text
+f41e6181	Checksum SHA-256 al unui text.
+c6800e10	Formatare JSON
+0584ebd6	Verifică JSON și îl scrie cu indentare clară.
+4d371e5e	Creează un cod QR
+fd5f8dad	Salvează un cod QR pentru un link sau un text în folderul Pictures, NEXUS și îl deschide.
+6de6e3bc	Calculează un procent
+b381185c	din: a procent din b. cotă: a ca procent din b. schimbare: creștere de la a la b.
+53201bc5	Împarte o factură
+f37e658f	Împarte un anumit sumă între persoane, cu tip dacă dorești.
+ef83affe	Calculează un credit
+bc6bf8e0	Plata lunară și dobânda totală a unui credit cu rată fixă.
+e0ba4e18	Calculează economiile
+c8542dc6	Ce ajung economiile cu plăți lunare și o rată constantă.
+19d72ad1	Rezumatul numerelor
+f4b581d9	Suma, media, mediana, cel mai mic, cel mai mare și dispersia numerelor dintr-un text.
+8ea3eb2d	Convert un sistem numeric
+d758d670	Convertește numere întregi între binar, zecimal, hexazecimal și alte baze.
+e146ca57	Alege un număr aleatoriu
+ac969f11	Un număr întreg aleatoriu echitabil între două limite, de exemplu pentru a arunca un zar.
+eb7814dd	Alege dintr-o listă
+090f1dbc	Extrage unul sau mai multe elemente aleatorii dintr-o listă. Elementele sunt separate prin virgule sau linii.
+0f049e29	Converti o culoare
+70ecc2ca	Oferă o culoare în hex, RGB și HSL.
+6d98d2eb	Citește ora din altă parte
+3244d0fe	Ora și data actuală într-un oraș sau țară, și diferența față de aici.
+ff2c06f8	Converti o oră între locuri
+e80e31da	Ce oră este într-un loc în altul. Un loc gol înseamnă aici.
+99cf65b8	Calculează o dată
+ceb22382	Data și ziua săptămânii la câteva zile, săptămâni sau luni înainte sau după o altă dată.
+becd7523	Citește numărul săptămânii
+c8d0224f	Săptămâna calendaristică și ziua anului a unei date.
+115cb565	Calculează o vârstă
+037d116b	Vârsta în ani și zile, și zilele până la următoarea aniversare.
+d757c06d	Afișează o lună
+3dcbf8ff	Zilele unei luni ca un mic calendar.
+133b73fe	Citește faza lunii
+84deaea7	Faza lunii la o dată, calculată fără internet.
+f2e4165a	Citește detaliile bateriei
+b3de4e84	Încărcare, stare și timpul estimat rămas al bateriei.
+3fea5271	Citește detaliile ecranului
+2232e44b	Dimensiunea și scalarea fiecărui ecran conectat.
+fdb286ba	Citește planul de alimentare
+78558037	Planul de alimentare pe care îl folosește Windows.
+5124bda2	Schimbă planul de alimentare
+eefe3ac9	Comută Windows între echilibrat, performanță înaltă și economisitor de energie, acolo unde computerul le oferă.
+9cc662be	Oprește ecranul
+a0af99db	Oprește ecranul după două secunde. Orice tastă sau mișcare îl repornește.
+33e3a9b7	Menține computerul activ
+42c99b73	Întrerupe computerul să intre în mod de repaus în timp ce NEXUS rulează, sau permite din nou.
+a9b93bc0	Listează programele care pornesc cu Windows
+e8dc5d2c	Numele programelor înregistrate pentru a porni cu Windows.
+07961898	Găsește ce folosește computerul
+aad0b2c8	Programele care folosesc cel mai mult timp de procesor sau memorie.
+0ffce36f	Citește utilizarea anterioară a computerului
+1d1fb8da	Utilizarea medie și maximă a procesorului și a memoriei în ultimele ore, conform înregistrărilor NEXUS.
+59cdd939	Încheie un program
+7fecd7e6	Încheie un program care nu mai reacționează. Lucrul nesecurizat în el este pierdut.
+a2c26727	Hibernarează computerul
+aefaccd7	Salvează totul pe disc și oprește computerul după trei secunde, acolo unde Windows permite.
+e1e328db	Oprește mai târziu
+4d287c7b	Oprește computerul după câteva minute. Poate fi anulat până atunci.
+14af96ea	Citește Coșul de gunoi
+f7c81f02	Numărul și dimensiunea elementelor din Coșul de gunoi.
+256c347f	Deschide un instrument Windows
+fae654f5	Deschide unul dintre instrumentele Windows.
+6b8bdc41	Testează conexiunea la internet
+b94961e0	Măsoară cât de repede răspund site-urile cunoscute.
+c2669503	Crește-l sau redu-l
+7548a738	Crește sau scade volumul cu un anumit procent.
+7139a1aa	Citește microfonul
+810d154f	Nivelul microfonului și dacă este silențios.
+2fc54aa1	Silenează microfonul
+ca2259aa	Oprește sau pornește microfonul pentru toate programele.
+68f4c074	Schimbă nivelul microfonului
+f7c99fdd	Setează cât de sensibil este microfonul.
+ca3f767b	Răzește sau întunecă ecranul
+9c30fe33	Crește sau scade luminozitatea ecranului integrat cu un anumit procent.
+63c398e6	Schimbă tema Windows
+0109fe54	Schimbă Windows și programele sale la lumină sau întuneric.
+bc0716f0	Schimbă imaginea de fundal
+b78063c9	Folosește o imagine dintr-un director autorizat ca fundal de desktop.
+225c5979	Minimizează o fereastră
+e1e5564e	Minimizează o fereastră deschisă.
+b37e6cb7	Maximizează o fereastră
+05d42e02	Permite unei ferestre să umple ecranul.
+de899c3e	Restabilește o fereastră
+1c310e7b	Îi oferă unei ferestre minimizate sau maximizate dimensiunea normală.
+cac5e7c5	Poziționează o fereastră
+8fdfac72	Mută o fereastră la jumătate, la un colț sau în mijlocul ecranului.
+832481a0	Plasează două ferestre unul lângă altul
+a0b879ea	Plasează o fereastră pe jumătatea stângă și alta pe jumătatea dreaptă a ecranului.
+2111ad6e	Redimensionează o fereastră
+fe1dbdca	Oferă unei ferestre o dimensiune în pixeli și o centrează.
+8cb3f0ed	Mută o fereastră pe alt ecran
+5a9d6f00	Mută o fereastră pe următorul ecran conectat.
+845c866d	Menține o fereastră în prim-plan
+579a3731	Menține o fereastră deasupra tuturor celorlalte, sau termină asta.
+d8170dbe	Minimizează toate ferestrele
+1e02cd78	Minimizează toate ferestrele.
+1431bb18	Deschide vizualizarea sarcinilor
+93edca5c	Afișează toate ferestrele și desktopurile virtuale.
+64e46425	Creează un desktop virtual
+db2576b5	Creează un desktop virtual nou și trece la el.
+8cb2ad09	Schimbă desktopul virtual
+0560e81d	Treci la desktopul virtual următor sau anterior.
+234009ba	Deschide setările rapide
+c45890ad	Deschide setările rapide ale Windows pentru Wi-Fi, sunet și luminozitate.
+2563d866	Deschide notificările Windows
+a68976ba	Afișează centrul de notificări și calendarul Windows.
+76ad5f3c	Deschide istoricul clipboard-ului
+0bceebce	Afișează textele și imaginile copiate anterior, dacă Windows le păstrează.
+398e45c3	Taie o parte din ecran
+672db62a	Pornește instrumentul Windows care copiază o parte selectată din ecran.
+2f9ff899	Caută imagini
+66e68596	Deschide o căutare de imagini în browser.
+8373c956	Caută videoclipuri
+37c1f81c	Deschide o căutare de videoclipuri pe YouTube în browser.
+2bb56e65	Caută știri
+07ff70e2	Deschide o căutare de știri în browser.
+6962e4e9	Caută muzică
+72dd6c8f	Deschide o căutare pe Spotify sau YouTube Music în browser.
+20ccde85	Deschide o traducere
+81af8ee7	Deschide Google Translate în browser cu un text.
+62572e75	Deschide rute
+6bba7e9b	Deschide o rută în Google Maps în browser.
+97b6dede	Citește Wikipedia
+3b729756	Scurtă introducere despre un articol Wikipedia. Subiectul este trimis la Wikipedia.
+f63606a4	Caută un cuvânt
+f866fc2a	Definiția unui cuvânt în engleză dintr-un dicționar gratuit. Cuvântul este trimis la dictionaryapi.dev.
+bec079fc	Convertește monede
+8de7c654	Convertește între monede cu cursul zilei, din exchangerate-api.com.
+c243e51f	Citește răsărit și apus
+645a3125	Răsărit, apus și ore de lumină în oraș.
+44a6e89b	Citește calitatea aerului
+4d6408b0	Indicele de calitate a aerului, praful fin și UV într-un oraș.
+e39ca6c7	Listează sărbătorile publice
+327efdc2	Sărbătorile publice viitoare ale unei țări.
+252276f1	Verifică un website
+2268aa9f	Spune dacă un website public răspunde și cât de repede.
+9e57088f	Citește un flux de știri
+be394e73	Cele mai recente titluri dintr-un flux RSS sau Atom.
+5b4d7ea8	Adăugare în clipboard
+2b7ff015	Adaugă text sub ce este deja în clipboard.
+871a8fb3	Golirea clipboard-ului
+5ed811e7	Șterge conținutul clipboard-ului, de exemplu o parolă.
+69fdeda6	Organizează textul copiat
+c6a7a7f7	Elimină formatarea, spațiile suplimentare și liniile goale din textul din clipboard.
+046aff35	Salvează textul copiat ca notă
+c5bd91e3	Creează o notă din textul din clipboard.
+b6b63293	Citește detaliile fișierului
+4239f754	Dimensiunea, tipul și datele unui fișier sau dosar dintr-un dosar autorizat.
+f973c238	Măsoară un dosar
+0f1054cb	Dimensiunea unui dosar, numărul său de fișiere și cele mai mari subdosare.
+be490628	Numără fișierele după tip
+edabee43	Câte fișiere de fiecare tip conține un dosar și dimensiunea lor.
+77909548	Găsește fișiere duplicate
+d9ceae09	Fișiere cu conținut exact același în dosarele autorizate.
+b199a283	Găsește fișiere după tip
+dca5f63c	Fișiere cu extensie precum pdf sau jpg în dosarele autorizate, cele mai noi întâi.
+d4cdabac	Găsește fișiere vechi
+6b70ea9a	Fișiere care nu au fost modificate de mult timp, cele mai mari întâi.
+4bf43a1e	Caută foldere goale
+0577f0d4	Foldere fără conținut în folderele autorizate.
+365d3b77	Caută într-un fișier
+062607db	Linii dintr-un fișier de text care conțin anumite cuvinte.
+255fe0e2	Citește o tabelă
+a9992c29	Coloane, număr de rânduri și primele rânduri ale unui fișier CSV.
+c1dfc6b5	Compară două fișiere
+15eb4df3	Linii care diferă între două fișiere de text.
+7b40c027	Calculează suma de verificare a unui fișier
+cbaa35b8	Suma de verificare SHA-256, pentru a verifica o descărcare.
+0ac9c1c3	Adaugă într-un document
+01f48c41	Adaugă text la sfârșitul unui document din folderul Documents, NEXUS.
+97d442d4	Copiază un fișier ca backup
+242f3afe	Creează o copie lângă fișier cu data de azi în nume.
+7fdfaa16	Comprimă în ZIP
+5b81a6a6	Împachetează un fișier sau un folder într-un ZIP lângă el. Nimic nu este suprascris.
+4c9ad327	Decompimpează un ZIP
+9da33b0d	Decompimpează un ZIP într-un folder nou lângă el. Programele din interior nu sunt pornite.
+730cc53a	Sortează un folder
+794b5fe5	Mută fișierele unui folder în subfoldere pentru imagini, documente, muzică și așa mai departe. Nimic nu este șters sau suprascris.
+6214a55c	Arătați un fișier în director
+c22bc113	Deschide Explorer cu fișierul selectat.
+0d205d52	Modificați o notă
+68c55fe1	Oferiți unei note un titlu sau un text nou.
+b3eeda93	Creați mai multe sarcini
+75d272ad	Adaugă o sarcină pentru fiecare linie dintr-un text.
+c412472d	Renumează o sarcină
+dc8a4c36	Oferiți unei sarcini un titlu nou.
+9026cca4	Oferiți unei sarcini o oră
+18f49823	Setează sau elimină ora unei sarcini.
+1a661ebb	Marchează o sarcină ca fiind în lucru.
+d23d6f6d	Listează ce este dus
+40fc2b76	Deschide sarcinile întârziate sau scadente astăzi.
+86e2bf6b	Caută sarcini
+081df2bb	Sarcini ale căror titlu sau detalii conțin anumite cuvinte.
+da08f6ae	Rezumatul sarcinilor
+ad6906af	Câte sarcini sunt deschise, întârziate și finalizate săptămâna aceasta.
+585d8332	Ștergeți sarcinile finalizate
+7a9c0d72	Șterge permanent toate sarcinile finalizate și anulate.
+d8bc094f	Mută o notificare
+5b95bba0	Mută un memento cu câteva minute de acum.
+8c8262dd	Încheie sesiunea de concentrare
+ae6fb482	Încheie sesiunea de concentrare în avans.
+3ac2f201	Listează prompturile salvate
+87feb509	Titlurile prompturilor salvate ale utilizatorului.
+b59e33cf	Salvează un prompt
+1c9b8e3d	Păstrează un prompt pentru utilizare ulterioară. Apoi apare după o bară în câmpul de mesaj.
+27aeac66	Listează faptele amintite
+590835c0	Tot ce NEXUS a fost rugat să își amintească.
+b8400616	Listează mesajele salvate
+c9391314	Mesajele marcate de utilizator cu o stea.
+3e41fbf9	Citește cum se folosește NEXUS
+f0783ab7	Mesaje, zile la rând, cuvinte, timp de concentrare și modelele cele mai folosite.
+b3280e2d	Listează conversațiile
+6f07b627	Cele mai recente conversații cu ID-urile lor.
+b487a6bf	Renumește o conversație
+49c5d128	Oferă unei conversații un titlu nou.
+7670eec6	Ancorează o conversație
+25bad7e8	Păstrează o conversație în partea de sus a listei, sau încheie asta.
+1ad0e010	Mută o conversație într-un dosar
+e61d73ea	Organizează o conversație într-un dosar din listă. Un nume gol o scoate din dosar.
+0c7d3c38	Șterge o conversație
+78764321	Șterge permanent o conversație și mesajele sale.
+18235bd7	Salvează o conversație ca notă
+e6b1c575	Copiază toate mesajele unei conversații într-o notă nouă.
+afbc50d2	Deschide setările NEXUS
+05084212	Deschide o pagină din setările NEXUS.
+93ba7bde	Deschide un instrument NEXUS
+d6190f2a	Deschide una dintre vizualizările NEXUS.
+4278639f	Schimbă dimensiunea NEXUS
+7a72e62f	Setează zoomul, dimensiunea textului sau dimensiunea iconiței NEXUS în procent.
+9cbbf0fe	Arată sau ascunde o placă
+07100c49	Arată sau ascunde o placă din ecranele NEXUS.
+3bd1cfde	Activează sau dezactivează citirea vocală
+01c915d0	Permite NEXUS să pronunțe răspunsurile sau să rămână tăcut, și setează viteza. Doar când utilizatorul solicită activarea sau dezactivarea vocii sau schimbarea vitezei, nu când solicită o limbă.
+f5c0554f	Schimbă modul în care răspunde NEXUS
+00aef3ab	Alege stilul tuturor răspunsurilor ulterioare.
+a255680e	Schimbă limba NEXUS
+77d974c1	Schimbă meniurile și butoanele programului într-o altă dintre cele peste 200 de limbi. Doar când utilizatorul solicită meniurile sau interfața. Nu când dorește să fie răspuns sau vorbit într-o limbă: atunci răspunde doar în acea limbă.
+fa4f8260	Schimbă o setare de accesibilitate
+0fb5af4a	Activează sau dezactivează unul dintre ajutorii de accesibilitate ai NEXUS.
+bea3b39e	Activează sau dezactivează notificările NEXUS
+aca15e09	Decide dacă NEXUS afișează notificări Windows și redă sunetele sale discrete.
+945c2be4	Setează orașul pentru vreme
+857424e2	Orașul folosit pentru vreme în sinopsis. Numele este trimis la Open-Meteo.
+b457ff79	Oprește vorbirea
+48154e2a	Silenează vocea NEXUS imediat.
+b11a2886	Verifică pentru un NEXUS nou
+500e38df	Întreabă GitHub dacă există o versiune mai nouă de NEXUS.
+09985d5b	Citește despre NEXUS
+eee6c01e	Versiunea, numărul de acțiuni și scurtăturile, și cele mai importante setări ale NEXUS.
+c7189025	Listează modelele AI
+1e736de6	Furnizorii conectați și modelele cunoscute pe acest computer.
+12537912	Citește o fereastră
+a62287fd	Totul din fereastra unui program: textele, câmpurile, butoanele și link-urile cu numere. Citește-l înainte de a apăsa sau a completa ceva, și din nou după ce fereastra s-a schimbat.
+e0ddb2e2	Citește ecranul
+aa906473	Toate cuvintele vizibile pe ecran, recunoscute într-o imagine de pe acest computer. Pentru programele care nu pot citi_fereastra nu poate citi.
+dc2c566c	Găsește ceva pe ecran
+a4be05df	Spune unde se află un buton sau niște cuvinte, în pixeli.
+eaaacd0c	Citește ce fereastră este în față
+516fc9ac	Titlu, programă, dimensiune și locație a ferestrei în care lucrați.
+8596c62e	Citește textul selectat
+79e326e3	Textul pe care l-ați marcat într-un alt program.
+dd44254b	Citește ce este sub cursor
+ae982707	Numele și tipul obiectului la care indică mouse-ul.
+be3c4ad2	Așteaptă până apare ceva
+5caba048	Așteaptă până când apare un buton sau niște cuvinte într-o fereastră.
+cd70a541	Așteaptă un moment
+94b05e7b	Nu face nimic timp de câteva secunde, de exemplu în timp ce se încarcă un program.
+febe9c1e	Apasă un buton sau un link
+3a26ffd2	Apasă ceva într-o fereastră după nume sau după număr din read_window.
+24bd83cb	Apasă niște cuvinte pe ecran
+f2287bdb	Apasă locul unde se pot vedea niște cuvinte, în programe pe care read_window nu le poate citi.
+b8e2e8a7	Apasă un punct pe ecran
+ac5ccbeb	Apasă un loc dat în pixeli, conform find_on_screen.
+8d2ca44d	Mută cursorul mouse-ului
+f837d167	Mută cursorul la un loc în pixeli, de exemplu pentru a afișa o etichetă.
+3a5ee0ed	Trage cu mouse-ul
+9891c011	Ține butonul mouse-ului într-un loc și îl eliberează în altul, pentru a muta, marca sau desena ceva.
+25dca54c	Derulează
+69922f91	Derulează într-o fereastră.
+967c9650	Introduceți text
+5930fb0d	Introduc text în alt program.
+f8e29cac	Inserare sau înlocuire de text
+5d5f2ac2	Plasează un text la cursor sau în locul textului selectat. Mai bine decât a tasta pentru mai mult de o propoziție.
+53e7f5c8	Completează un câmp
+249e5c7a	Scrie în câmpul unei ferestre, dat de nume sau de număr din read_window.
+f013b212	Completează un formular
+9517aea6	Completează mai multe câmpuri. O linie pentru fiecare, de exemplu: Nume: Ann.
+e24fe528	Apasă taste
+0917223f	Apasă o tastă sau o combinație într-o fereastră, de exemplu Enter, Tab, Escape, F5 sau Ctrl+Shift+T.
+aeb9aa08	Folosește o comandă obișnuită
+e817700b	Execută o comandă pe care aproape orice program sau browser o are: copiere, lipire, anulare, salvare, căutare, tab-uri, înapoi, reîmprospătare și așa mai departe.
+0b664035	Alege dintr-o listă derulantă
+5ca2737b	Deschide o listă derulantă într-o fereastră și alege o intrare.
+bd32aec9	Setează o casetă de bifat
+e3edb3c5	Activează sau dezactivează o casetă de bifat sau un comutator într-o fereastră.
+f90bb5da	Folosește un meniu
+ce6238d9	Parcurge meniurile unui program, de exemplu Fișier > Salvează ca.
+c8c8abc9	Arată unde este ceva
+7420b44d	Desenează un cadru în jurul unui buton sau a unor cuvinte, pentru a arăta utilizatorului unde să apese.
+318659d9	Desenează pe ecran
+2e4c8f7b	Desenează un cadru, cerc, săgeată, linie sau text scurt peste tot. Disapare de la sine și clicurile trec prin el.
+ef5d66b1	Șterge desenele
+94863504	Șterge tot ce NEXUS a desenat pe ecran.
+0aa7e3dc	Caută pe web textul selectat
+64a61d08	Deschide o căutare web pentru textul marcat de utilizator.
+ff93f949	Citește textul selectat cu voce tare
+d4eefa80	Citește textul marcat de utilizator în alt program.
+f5f88c1a	Salvează textul selectat ca notiță
+98586920	Face o notiță despre textul marcat de utilizator.
+e39c6e9d	Mută o fereastră
+713e2a5d	Plasează colțul din stânga sus al unei ferestre la o anumită poziție în pixeli.
+62a8a1d9	Aranjează toate ferestrele
+24bf7d80	Plasează toate ferestrele deschise unul lângă altul și unul sub altul.
+d9b07570	Minimizează toate celelalte ferestre
+79e1f551	Lasă deschis un singur program și minimizează restul.
+31f4e669	Închide toate ferestrele unui program
+2624d7c7	Solicită ca toate ferestrele unui program să se închidă.
+423919c2	Răzește o fereastră
+fc2dfffb	Lăsăm ce este în spatele unei ferestre să strălucească. 0 o face solidă din nou.
+6a00788f	Închideți desktopul virtual
+6d734726	Închide desktopul virtual curent. Ferestrele sale se mută pe următorul.
+6be6cb29	Deschideți meniul Start
+e9443a90	Deschide sau închide meniul Start.
+e9faed76	Deschideți selectorul de emoji
+f0529ebe	Deschide fereastra cu emoji-uri, simboluri și imagini de Windows.
+f451552e	Alegeți cum sunt folosite ecranele
+87c01d18	Deschideți alegerea între un singur ecran, ambele sau un ecran extins.
+711cff04	Faceți o fotografie a unei ferestre
+2c6c821f	Salvează o imagine a unei singure ferestre în Pictures, NEXUS.
+f33098be	Listează volumul programelor
+c8f8333c	Programele care folosesc difuzorul, cu volumul lor individual.
+f92a864d	Schimbați volumul unei programe
+9ea5d6b0	Face o singură program mai tare sau mai încet.
+14b5789c	Muetați o program
+fee7611d	Tace o singură program sau o lasă să fie auzită din nou.
+57e6d1d9	Citește ce se aude
+2b72f118	Titlul, artistul și poziția muzicii sau video care se aude.
+70b58de8	Mutăți butoanele barei de sarcini
+92725ad0	Așează butoanele din bara de sarcini la stânga sau în mijloc.
+c21ae19f	Afișează sau ascunde extensiile de fișiere
+30d4d1ad	Decide dacă Explorer afișează extensii precum .docx.
+97ef5236	Afișează sau ascunde fișierele ascunse
+33c6ca3b	Decide dacă Explorer afișează fișierele ascunse.
+37e5636e	Schimbă viteza mouse-ului
+abaaa937	Face cursorul mouse-ului mai rapid sau mai lent.
+4cb332b3	Schimbă butoanele mouse-ului
+36399abf	Schimbă butonul stâng și drept al mouse-ului pentru stângaci, sau le returnează.
+0309dd77	Plasează un link pe desktop
+64bb39c0	Creează un link către o pagină web pe desktop.
+e3e88657	Citește data și ora
+a654cdfc	Dată, oră, zonă orară și săptămâna calendaristică.
+9d630e78	Permite utilizatorului să selecteze un fișier
+7139b7f1	Deschide fereastra de fișiere a Windows. Fișierul selectat este apoi citit și poate fi folosit pentru restul sesiunii.
+ef6489ee	Permite utilizatorului să selecteze un director
+1b7e9dfb	Deschide fereastra de director a Windows. NEXUS poate utiliza apoi fișierele din directorul selectat.
+3db45afb	Creează un document Word
+049fcc92	Scrie un fișier Word din Markdown cu titluri, liste și tabele în Documents, NEXUS.
+111cea19	Creează o foaie de calcul Excel
+2b86784b	Scrie un fișier Excel din rânduri separate prin linii și semicoloni, sau o tabelă Markdown. O linie # Nume începe o altă foaie, iar = începe o formulă.
+52f9dc21	Creează o prezentare PowerPoint
+c2e72ab5	Scrie diapozitive din Markdown. Fiecare antet # sau ## începe o diapozitivă.
+7fb986cc	Creează un PDF
+b8dbe64e	Scrie un PDF din Markdown cu anteturi, liste și tabele în Documents, NEXUS.
+411b5491	Creează un fișier de text
+b3d49354	Scrie un fișier de text de orice natură inofensivă, cum ar fi json, xml, yaml, svg, tex, ics sau srt. Programele și scripturile sunt refuzate.
+0e6f0428	Convertează un document
+0664171e	Scrie din nou orice document citibil ca Word, PDF, HTML, Markdown, text, Excel sau CSV alături de el.
+3c9a29b8	Citește o foaie de calcul
+319d38cc	Rânduri dintr-o foaie dintr-un fișier Excel sau OpenDocument, cu numele tuturor foilor.
+4afbf8ee	Rezumatizează o coloană
+f179ee4f	Sumează, calculează media, cel mai mic și cel mai mare număr dintr-o coloană dintr-o foaie de calcul sau un fișier CSV.
+8d615e58	Înlocuiește cuvinte într-un fișier
+13d40b2b	Înlocuiește cuvinte într-un fișier de text după ce creează o copie a acestuia.
+4d3b34b8	Adaugă într-un fișier
+d7e939ea	Adaugă text la sfârșitul unui fișier de text într-un director autorizat.
+f556593c	Renumește mai multe fișiere
+91d9ff43	Înlocuiește o parte din numele tuturor fișierelor dintr-un director. Nimic nu este suprascris.
+8917e50f	Listează ce conține o arhivă
+99864fbe	Nume și dimensiuni ale fișierelor dintr-un ZIP.
+781bdef8	Citește un fișier dintr-un arhivă
+e42d9f88	Citește un fișier dintr-un ZIP fără a îl dezarhiva.
+f9d91b4c	Combină fișiere PDF
+273c2aca	Plasează mai multe fișiere PDF unul după altul într-un nou. Un drum pe linie.
+d6f9475e	Extrage pagini dintr-un PDF
+f89f7b10	Scrie anumite pagini dintr-un PDF într-un fișier nou.
+b8b7fe07	Întoarce paginile unui PDF
+c43042aa	Întoarce toate paginile unui PDF și scrie un fișier nou.
+57494299	Numără paginile unui PDF
+1e55141f	Numărul de pagini ale unui PDF.
+ecfac3b0	Adaugă imagini într-un PDF
+0a4ec024	Creează un PDF cu o imagine pe fiecare pagină. Un drum pe linie.
+91f9d2e1	Citește textul dintr-o imagine
+fcc92aa7	Recunoaște cuvintele dintr-o fotografie, scanare sau captură de ecran de pe acest computer.
+41595e35	Citește detaliile imaginii
+df75fc64	Lățime, înălțime și dimensiune a unei imagini.
+a1a1dd45	Convertă o imagine
+4033fbbb	Scrie o imagine din nou ca png, jpg, bmp, tiff sau gif. Citește și fotografiile HEIC dacă Windows poate.
+c28618c8	Redimensionează o imagine
+0ef818cd	Copiază o imagine mai mică sau mai mare.
+037e933f	Inversează o imagine
+00540977	Copiază o imagine inversată.
+5217723f	Taie o parte dintr-o imagine
+06fd4680	Salvează o parte dintr-o imagine într-un fișier nou.
+300f9d70	Înregistrează o înregistrare
+be15079e	Transformă vorbirea dintr-un fișier audio sau video în text, folosind recunoașterea vocală setată în setări.
+132719bc	Pregătește un mesaj WhatsApp
+a9ed144e	Deschide WhatsApp cu un mesaj. Utilizatorul îl trimite.
+7ea81559	Pregătește un mesaj text
+6b71db07	Deschide programul de mesaje text cu un mesaj. Utilizatorul îl trimite.
+878c3ec1	Pregătește un apel
+52c88f3d	Deschide programul de telefon al Windows cu un număr. Utilizatorul inițiază apelul.
+766976fb	Transferă un eveniment către un alt program de calendar
+bd6919df	Deschide un eveniment în Outlook sau alt program de calendar Windows, unde utilizatorul îl salvează. Doar dacă utilizatorul specifică un astfel de program. Altfel, folosește create_event.
+07286c78	Creează o carte de contacte
+24a5d38c	Creează un fișier de contacte și îl deschide, astfel încât să poată fi salvat.
+e34c3db8	Caută pe un site web
+57cb87e0	Deschide căutarea unui site cunoscut în browser.
+1aeeee5a	Deschide o aplicație web
+f4ae910e	Deschide o aplicație web cunoscută sau un document nou gol în aceasta.
+31b2a9f9	Începe o conversație vocală
+44554e2c	Deschide fereastra mică în care NEXUS ascultă și răspunde cu voce tare.
+951488ca	Notează întâlnirile
+f10a24c4	Notează ce este spus într-o apel, întâlnire sau lecție, din microfon și din sunetul computerului, și rezumă când este oprit. Folosește oprire pentru a termina.
+124aecf2	Aranjează fereastra NEXUS
+31a9407e	Mută bara laterală la stânga, la dreapta sau las-o liberă, sau pune toate cărțile în loc.
+b6ad6719	Schimbă modelul AI
+99c37e07	Schimbă modelul care răspunde, după o parte din numele său.
+1cfecbb7	Activează sau dezactivează comutarea automată a modelului
+9ad2c23e	Decide dacă un alt model răspunde când cel ales nu poate.
+16a1f6fa	Schimbă bara laterală
+acc606d8	Face bara laterală a NEXUS largă sau îngustă.
+7cf2e5ef	Cer limpede
+82a4ba39	Parțial înnorat
+ec159250	Înnorat
+047e09df	Nebel
+8e2c1e4d	Pătura
+09d001f3	Ploaie
+04b0f712	Zăpadă
+77b394c8	Sprăjmere
+e135e0f1	Precipitații de zăpadă
+851893f2	Tundră
+cc200e59	Necunoscut
+9232fda1	Spațiul de stocare este aproape plin
+327fa1ae	Spațiul de stocare se umple
+03228ef9	Memoria este aproape plină
+6e363a91	Utilizarea memoriei este mare
+a4346501	Procesorul este foarte ocupat
+fd9aa960	Bateria este scăzută
+3fca2efb	Computerul funcționează la temperatură mare
+da1824f1	O repornire ar ajuta
+190d4dbb	Coșul de reciclare poate fi golit
+67751f62	Sesiunea de concentrare a început
+884a395f	Sesiunea de concentrare s-a încheiat
+ccb7e1a4	Vizualizați starea sistemului
+d6b70e5f	Listați programele în funcțiune
+bbcfff6c	Deschideți calendarul
+cd7294c1	Găsiți fișiere
+53c0467c	Deschideți un fișier
+dba6ac72	Creează o notă
+ef84df6b	Creează o sarcină
+e55b3b13	Listează sarcinile
+040ec436	Completează o sarcină
+18ad97b8	Creează un memento
+c59f267c	Scrie un document
+cfd2091e	Rulează un flux de lucru
+24453b09	Șterge un fișier
+088d7200	Citiri ale CPU-ului, memoriei, discului, bateriei, rețelei și timpului de funcționare al acestui computer. Folosește-l pentru orice întrebare despre starea computerului.
+b0d3d4b5	Programele care rulează cu utilizarea CPU și a memoriei, de la cea mai mare memorie.
+8e5d9cdf	Deschide o aplicație instalată din meniul Start.
+706f11c3	Deschide o pagină web în browserul implicit.
+b52a00e7	Afișează calendarul NEXUS cu sarcini și memento-uri.
+d44af8ec	Găsește fișiere după nume în folderele autorizate de utilizator.
+970338bd	Caută textul documentelor din folderele autorizate de utilizator. Returnează extrasele potrivite.
+ef909075	Citește un fișier de text, cod, PDF sau Word dintr-un folder autorizat.
+c2606425	Deschide un fișier în aplicația sa implicită. Programele și scripturile sunt refuzate.
+c6b41f28	Salvează o notă în NEXUS.
+eb638be6	Adaugă o sarcină în cronologia misiunii.
+7d7d6e57	Listează sarcinile utilizatorului cu ID-urile și starea acestora.
+c45a3cea	Marchează o sarcină ca fiind finalizată.
+0903123d	Creează un memento care afișează o notificare Windows la ora specificată.
+0d43e5ee	Creează un document nou în folderul NEXUS din Documente. Fișierele existente nu sunt suprascrise.
+66dbddf5	Rulează unul dintre fluxurile de lucru salvate ale utilizatorului după nume.
+0dc54fd8	Mută un fișier în Coșul de reciclare.
+37ff9bf7	Foarte mic și rapid. Bun pentru întrebări scurte.
+9c7bc964	Asistent general rapid care poate folosi instrumente de pe desktop.
+f4667ea4	Raisonare și matematică puternice pentru dimensiunea sa.
+871e1e70	Model mic multilingvă care citește imagini.
+867d7aad	Asistent compact cu intrare de imagini și instrumente.
+691b6c44	Echilibrat: instrumente, imagini, cod și multe limbi.
+e18d7d5e	Scriere plăcută și intrare de imagini. Nu poate folosi instrumente de pe desktop.
+9a59e38e	Gemma mai eficientă cu imagini și instrumente.
+52f82a3d	Răspunsuri de calitate superioară. Necesită un computer capabil.
+9289729f	Raisonare și codare puternice.
+efed2b2c	Scriere de înaltă calitate și înțelegere a imaginilor.
+328e82ae	Rulează complet pe placa grafică
+d05f0757	Rulează pe procesor
+7b8865f7	Rulează pe procesor, folosind multă memorie
+027a3f9c	Necesită mai multă memorie decât are acest computer
+623c7f5d	Sarcina a fost finalizată
+9717ae35	Fluxul de lucru a început
+d0504421	Fluxul de lucru a fost finalizat
+07bcf239	Conversație nouă începută
+81d72bb9	Răspuns AI primit
+41dd92ae	Răspunsul a fost oprit
+1f7b826c	Contextul conversației actualizat
+4049a6fc	Model instalat
+c00ac2bf	Descărcarea modelului oprită
+2aacceaa	Model eliminat
+ac15192b	Vocea instalată
+639d1671	Limba îmbunătățită
+4e52cadc	Sarcina creată
+7a16e1d1	Directoriul autorizat
+74884fd3	Backup creat
+0f8fcec7	Backup restaurat
+228d76f1	Datele șterse
+a6757b5d	Calendarul importat
+0aa1783f	Timpul de rulare AI local pornit
+02e2824a	Fișierul model adăugat
+920d5d9c	Rularea AI local instalată
+f26b1a52	Notele întâlnirii pornit
+cc559192	Notele întâlnirii sunt gata
+3b99e078	Monitorul sistemului activ
+ef93f211	Rezumat din modul de repaus
+86a1de51	Informațiile sistemului actualizate
+ce0bdf74	Plugin adăugat
+ed96531b	Modelul AI găsit și ales
+40729b73	Furnizorul AI conectat
+ee802df5	Actualizare descărcată
+676409df	Actualizare disponibilă
+a41be8c3	Recunoașterea vocală offline instalată
+980ac055	Datele deteriorate au fost izolate
+3055a4dc	Utilizare CPU mare
+16728147	Utilizare memorie mare
+55dd3c28	Spațiu pe disc mic
+e774d890	Baterie scăzută
+32bc0ad0	Citește calendarul
+d02f0168	Aplecări și evenimentele utilizatorului între două date, din toate calendarii din NEXUS. Folosiți-l pentru orice întrebare despre ce este planificat, cum ar fi astăzi, mâine sau săptămâna viitoare.
+3e842db9	Găsește un eveniment
+e40d3916	Căută în calendarele utilizatorului cuvinte în titlu, locație sau notă.
+980487c5	Găsește timp liber
+40a9b6c4	Ore libere dintr-o zi între evenimentele din calendar.
+f91f77ab	Adaugă un eveniment
+5b98f10a	Înregistrează un eveniment în calendarul utilizatorului în NEXUS.
+5d014549	Șterge un eveniment
+df6437cc	Șterge un eveniment din calendarul propriu al utilizatorului. Evenimentele repetate sunt șterse complet.
+d3ad49bd	Foarte mic și adesea greșit. Doar pentru computere cu memorie mică.
+1707daaa	Răspunsuri rapide în multe limbi pe un laptop obișnuit.
+2d4225e2	Răspunsuri mai bune și utilizare mai bună a acțiunilor. Pentru computere cu 16 GB de memorie sau o placă grafică.
+7dda733e	Viața de zi cu zi
+ab55c08b	Cunoștințe
+cbf40866	Știri
+52f50eae	Acasă
+d1d11cf8	Timp liber
+dbc51e80	Muncă
+b34b4bef	Finanțe
+7bef93ba	Dezvoltatori
+cd0cf113	Servere
+de9c06c8	Programe
+a1f3dd10	Wikipedia
+ecfe9578	Căută pe Wikipedia în orice limbă și îți spune ce s-a întâmplat într-o zi din istorie.
+cebbdd9a	Caută pe Wikipedia
+78ecd07d	Găsește articole din Wikipedia în limba engleză cu un extras scurt.
+c379fce1	Ce s-a întâmplat în această zi
+41720ade	Evenimente importante din istorie într-o zi din an.
+d9d036b1	Cărți
+bc4bcc35	Găsește cărți, autori și ani în Open Library, și audii gratuite de la LibriVox.
+b0147df0	Caută cărți
+b0bffbc6	Găsește cărți după titlu, autor sau subiect.
+3fbb04e0	Caută audii gratuite
+d037fa22	Găsește audii gratuite citite de voluntari.
+bace9260	Articole științifice
+043ba4c8	Găsește articole științifice cu autorii și link-uri în Crossref și Europe PMC.
+e3dd2009	Caută articole
+b24d4804	Găsește articole științifice despre orice subiect.
+8fb818f8	Caută articole medicale
+e85e82e1	Găsește articole despre medicină și biologie cu rezumate.
+3b0abd79	Cuvinte și rime
+c5b738e2	Sinonime, antonime, rime și cuvinte care se potrivesc unui sens, în limba engleză.
+b92b1078	Găsește sinonime
+e2bf4f47	Cuvinte cu același sau un sens similar.
+5062452c	Găsește antonime
+4bd58935	Cuvinte cu sens opus.
+c6914d06	Găsește rime
+c5fd764a	Cuvinte care rimează.
+986cc064	Găsește un cuvânt pentru un sens
+4fe22f2f	Cuvântul căutat, din descriere.
+55d54d8f	Traducător
+f8634350	Traduce texte scurte între multe limbi cu MyMemory, chiar și când modelul AI nu cunoaște bine limba.
+a412eafc	Traduce cu MyMemory
+ab0a7618	Traduce un text scurt, până la 500 de caractere.
+55913b33	Animale și plante
+bb0a916e	Nume, familii și imagini de animale și plante din iNaturalist.
+243b4f99	Găsește un animal sau o plantă
+57e3c86b	Nume comune și științifici, număr de observări și un text scurt.
+3436d982	Țări în cifre
+61b4af45	Populație, economie, speranța de viață și mai mult pentru fiecare țară, din World Bank.
+cce100fb	Cifre ale unei țări
+5a81df50	O cifră a unei țări în ultimii ani.
+39b6eb2d	Biblie
+a887b55b	Citește versete și pasaje din Biblie în mai multe traduceri.
+371c5b8c	Citește un pasaj din Biblie
+d4a64bf3	Textul unui verset sau pasaj.
+428be4a0	Coran
+781cdd67	Citește versetele din Coran în arabă și în traducere.
+a9993c80	Citește un verset din Coran
+9bfb7719	Textul unui verset.
+91fb442a	Artă
+2cb0782a	Opere de artă cu artist și an din Art Institute of Chicago.
+ed4dd808	Găsește opere de artă
+419be4d2	Găsește picturi și alte opere după artist, titlu sau subiect.
+eebe77c0	Știri tehnologice
+bc387346	Ce citesc oamenii din domeniul tehnologiei: Hacker News și DEV.
+48bd97e0	Citește pagina principală a Hacker News
+1c1da77a	Cele mai citite povești tehnologice de azi.
+9468af8c	Caută povești tehnologice
+2f4e6433	Găsește povești și discuții despre tehnologie.
+47076a29	Găsește articole pentru dezvoltatori
+ef2890e6	Articole noi pe DEV despre un subiect.
+c1c43225	Spațiu
+7aa5823c	Lansări de rachete, știri din spațiu și locația curentă a stației spațiale.
+4445ada2	Citește știri din spațiu
+3190ad23	Cele mai recente articole despre zborul spațial.
+a732b7fb	Următoarele lansări de rachete
+39740cf4	Următoarele lansări de rachete din lume.
+e2ad92a9	Unde este stația spațială
+dec1b995	Poziția, înălțimea și viteza Stației Spațiale Internaționale.
+85232ea9	Cutremure
+d9c1a766	Cele mai recente cutremure din lume, raportate de USGS.
+c33ffc5c	Cele mai recente cutremure
+db160344	Cutremurele din ultimele zile, cele mai noi întâi.
+1ea50394	Rețete
+f1b16994	Rețete din întreaga lume cu ingrediente și pași.
+d919c9f1	Găsește o rețetă
+600c29ff	Găsește rețete după numele felului de mâncare.
+5131c78e	Sugerează un fel de mâncare
+61d53fd5	O rețetă aleatorie pentru cei care nu știu ce să gătească.
+1e4b5eb5	Gătește cu un ingredient
+866ba05b	Feluri de mâncare care folosesc un ingredient.
+b557c263	Produse alimentare
+b9e592d9	Ingrediente, nutriție și Nutri-Score pentru alimente preambalate, prin cod de bare, din Open Food Facts.
+942e4bef	Caută un produs alimentar
+a3d1877c	Ingrediente și nutriție ale unui produs prin codul său de bare.
+7eb9f802	Muzică și podcasturi
+ad34f4a7	Găsește melodii, albume și podcasturi din catalogul Apple.
+62a04824	Caută melodii
+7080a35f	Melodii după titlu sau artist, cu album și an.
+5a879a33	Caută podcasturi
+0fe713f4	Podcasturi despre un subiect.
+5675f954	Radio
+770e0f9f	Peste 50.000 de stații de radio din lume, ascultate în browserul dvs.
+7bb91dca	Caută stații de radio
+b48ad6a9	Găsește stații de radio după nume.
+6fe4297b	Stații de radio dintr-o țară
+56e61833	Cele mai apreciate stații de radio dintr-o țară.
+aad6b358	Seriale TV
+a4d8c71e	Seriale cu intrigă, status și episod următor, din TVmaze.
+ba3d854e	Caută o serie TV
+d160ec4d	Despre ce este o serie, când rulează și cum este evaluată.
+9c1f25de	Episodul următor și cel de după
+d3733a51	Episodul de după și următor al unei serii.
+92f82c07	Jocuri video
+1071c3b7	Prețuri și oferte de jocuri PC pe Steam și alte magazine.
+42a6bcf9	Găsește oferte pentru un joc
+93c08837	Cel mai mic preț al unui joc PC.
+cf29479e	Găsește un joc pe Steam
+7e7c5c88	Găsește jocuri în magazinul Steam cu prețul lor.
+fc920d67	Glume și ghicitori
+53dc11e6	Glume curate, întrebări de ghicitori, aforisme și fapte inutile.
+fe662c3c	Spune o glumă
+c223847e	O glumă curată.
+ea7aee76	Pune întrebări de ghicitori
+27e1c501	Întrebări de ghicitori cu răspunsuri corecte și incorecte. Pune-le unul după altul și nu dezvălui răspunsul.
+f26ab581	Citește un aforism
+832c6010	Un aforism al unei persoane cunoscute.
+e48e33d7	Spune un fapt inutil
+d0299af0	Un fapt surprinzător.
+15baa96f	Prețuri criptomonede
+ef43ba35	Prețurile curente ale Bitcoin și ale mii de alte monede, de la CoinGecko. Doar pentru informații.
+03608acc	Citește prețurile monedelor
+6eeaf09a	Prețul curent și variația în ultimele 24 de ore.
+b0071a7a	Găsește o monedă
+bd9ea282	Numele sub care CoinGecko cunoaște o monedă.
+aacbb2c9	Locuri de muncă la distanță
+4d9debc9	Posturi deschise care pot fi efectuate de oriunde, de la Remotive.
+ee00dbac	Găsește locuri de muncă la distanță
+8e796455	Posturi la distanță deschise pentru o profesie.
+b22dd5f2	GitHub
+e6633d07	Găsește proiecte, lansări și probleme pe GitHub. Cu un token poate scrie și probleme.
+7e4e0506	Token de acces
+df148d49	Necesită doar pentru a scrie probleme și pentru a vedea proiecte private. GitHub, Setări, Setări dezvoltator, Tokenuri de acces personal.
+fbde25ac	Găsește proiecte pe GitHub
+6bb8c839	Găsește proiecte open-source.
+6c0a6166	Ultima lansare a unui proiect
+bf30f92b	Versiune, dată și notițe ale ultimei lansări.
+307a610a	Citește problemele unui proiect
+54a79ba8	Probleme deschise ale unui proiect.
+1c9fa384	Scrie o problemă pe GitHub
+2d68f728	Creează o problemă nouă într-un proiect. Necesită un token.
+124f4ba5	Pachete de cod
+3972c86b	Versiuni și descrieri ale pachetelor pentru JavaScript, Python și Rust.
+9d92c002	Caută pachete JavaScript
+012dc306	Găsește pachete pe npm.
+2da952d2	Caută un pachet Python
+2e26b0e5	Versiune și descriere a unui pachet pe PyPI.
+36ca144d	Caută pachete Rust
+b1825707	Găsește pachete pe crates.io.
+f6ac2f83	Stack Overflow
+63858f9a	Întrebări și răspunsuri ale programatorilor.
+8f3226ed	Caută pe Stack Overflow
+106a24f7	Găsește întrebări cu numărul lor de răspunsuri.
+df948dd4	Nume de internet
+78c37503	Cine a înregistrat un nume de internet, până când și la ce adresă duce.
+30e7e1aa	Caută un nume de internet
+45a667f7	Datele de înregistrare și starea unui domeniu.
+fb790e2d	Caută adresa unui nume
+e0de1e64	Înregistrări DNS ale unui domeniu.
+be79dfb0	Link-uri scurte
+fc6c4634	Crează o adresă scurtă dintr-una lungă cu is.gd.
+66ee3d7b	Scurtează un link
+c32d5b48	Creează o adresă scurtă. Adresa lungă este trimisă la is.gd și devine publică.
+76aec480	Coduri poștale
+7f5b3fda	Orașul asociat unui cod poștal.
+99a7a8b8	Căutare cod poștal
+d7346438	Oraș și regiune pentru un cod poștal.
+cb87b431	Altitudini și râuri
+5b02fb1b	Altitudine față de nivelul mării, valuri și fluxul râurilor pentru orice punct de pe hartă, din Open-Meteo.
+2c64be33	Altitudine față de nivelul mării
+e5fba194	Înălțimea unui loc în metri.
+533b541f	Valuri la coastă
+ba124cd0	Altitudinea și direcția valurilor acum.
+bd7b8ef7	Locații pe hartă
+d086e00b	Găsește adrese și locuri cu poziția lor în OpenStreetMap.
+47ba9456	Găsește un loc
+cd06fe54	Adresa și poziția unui loc.
+30f020ac	Mesaje pe telefonul meu
+640085c9	Trimite mesaje de la NEXUS la telefonul dumneavoastră cu aplicația gratuită ntfy. Nu este necesar cont.
+2b6d6fa5	Subiectul dumneavoastră secret
+f65b4450	Instalați aplicația ntfy pe telefonul dumneavoastră, apăsați plus și introduceți un cuvânt lung pe care nimeni nu îl poate ghici. Introduceți același cuvânt aici.
+82436d4e	Trimite un mesaj pe telefonul meu
+5f114359	Trimite un mesaj scurt pe telefonul utilizatorului.
+888a3b76	Telegram
+5574b4dd	Trimite mesaje către dumneavoastră sau într-un grup prin botul dumneavoastră Telegram.
+c8306daf	Tokenul botului dumneavoastră
+9e2d4838	Scrieți la @BotFather în Telegram, trimiteți /newbot și copiați tokenul.
+2d38b5bc	Numărul chatului
+68ab4f10	Scrieți întâi la botul dumneavoastră. @userinfobot vă spune numărul dumneavoastră.
+2258ed1c	Trimite un mesaj Telegram
+748ed404	Trimite un mesaj prin botul utilizatorului.
+c839636f	Discord
+77f93d68	Postează mesaje într-un canal al serverului dumneavoastră Discord.
+10370e46	Adresa webhook-ului
+355ebf47	În Discord, deschideți setările canalului, Integrații, Webhook-uri și copiați adresa.
+72ebb7d0	Postează pe Discord
+0ef36088	Postează un mesaj în canalul utilizatorului.
+90582dc7	Slack
+f830da7c	Postează mesaje într-un canal al spațiului de lucru Slack.
+6467ecf4	La api.slack.com/apps creați o aplicație, activați Incoming Webhooks și copiați adresa.
+c906d840	Postează pe Slack
+6ac8f76b	Todoist
+3e9e74b0	Citește și adaugă sarcini în Todoist.
+b72c4cb2	Token API
+52155fa1	Todoist, Setări, Integrari, Dezvoltator.
+721ae497	Citește sarcinile mele din Todoist
+5fa85de4	Sarcini deschise ale utilizatorului în Todoist.
+d5f82efd	Adaugă o sarcină în Todoist
+4d4ca234	Adaugă o sarcină în Todoist.
+ffaa2524	Notion
+054b5bec	Căută paginile tale în Notion și adaugă note.
+42e06673	Secretul integrării
+16d43b2d	La notion.so/my-integrations creează o integrare și copiază secretul său. Apoi, distribuie paginile tale cu ea.
+f31a5da1	ID-ul paginii pentru note noi
+2c8bc1be	Ultimele 32 de caractere din adresa paginii.
+63fe69e9	Caută în Notion
+7beb977a	Găsește paginile pe care utilizatorul le-a distribuit cu această conexiune.
+3592cdde	Adaugă o pagină în Notion
+6a04f4ca	Adaugă o pagină cu un text sub pagina aleasă.
+36a11db6	Home Assistant
+bd0dac70	Luminile, prizele, încălzirea și senzorii din casa dumneavoastră.
+700560f3	Adresă
+942cfdec	De exemplu http://homeassistant.local:8123
+765ca26f	Token de acces de lungă durată
+8c0a7f72	În Home Assistant, deschide profilul, Securitate, Tokenuri de acces de lungă durată.
+dda3e6a4	Citește un dispozitiv de acasă
+c2db76e1	Starea unei lampe, prize sau senzori din casa utilizatorului.
+6c6c62b6	Listează dispozitivele de acasă
+2056c922	Toate dispozitivele cu starea lor.
+2a9fd088	Comută un dispozitiv de acasă
+501556ed	Pornește sau oprește un dispozitiv.
+7c15fe1e	Zapier, Make și IFTTT
+b221856b	Începe propriile automatizări în Zapier, Make, n8n sau IFTTT, care ajung la mii de alte servicii.
+126c56ce	Creează acolo un declanșator de tip „Webhook” și copiază adresa sa.
+7d64200e	Începe automatizarea mea
+1d6d7077	Trimite un text către automatizarea construită de utilizator.
+ffa34bf9	DeepL
+5452296a	Traduceri foarte bune cu cheia ta gratuită DeepL.
+35201ffb	Cheia API DeepL Gratuită
+082a9440	Creează un cont gratuit la deepl.com/pro-api și copiază cheia.
+795913e9	Traduce cu DeepL
+32dc3442	Traduce un text.
+a33cfafb	Wolfram Alpha
+03b09a4b	Răspunsuri exacte în matematică, fizică și fapte, cu cheia dvs. gratuită.
+df5f2d89	ID Aplicație
+c8b1f2d7	La developer.wolframalpha.com creați o aplicație pentru LLM API și copiați ID-ul Aplicației.
+c436672e	Întrebați Wolfram Alpha
+a623d7b0	Calculează și răspunde la întrebări cu fapte.
+9336685e	Asistent de studiu
+22a8befc	Comenzi pentru învățare: testează-mă, flash cards, explică ca un profesor, plan de învățare.
+d5e00d09	Testează-mă la un subiect
+b6410212	Creează flash cards
+2d93c7fb	Explică ca un profesor răbdător
+48308951	Creează un plan de învățare
+de5b772a	Rezumat pentru examen
+96ffa6e5	Asistent de scriere
+8ad0583d	Comenzi pentru texte: corectează, fă politicos, scurtează, răspunde la un e-mail.
+ba2df939	Corectează un text
+b40f99f0	Fă un text politicos
+4a56b842	Scurtează un text
+e6bd7a26	Răspunde la un e-mail
+22cf2e68	Căutare de locuri de muncă
+b64c57a3	Comenzi pentru aplicații: CV, scrisoare de intenție, interviu practic.
+d3d0037c	Îmbunătățește-mi CV-ul
+482f1058	Scrie o scrisoare de intenție
+d61ce834	Exersează un interviu
+8ec4b7fe	Asistent de programare
+8608275f	Comenzi pentru cod: revizuire, explică, teste, găsește greșeala.
+543d196a	Revizuiește codul
+c8b606d9	Scrie teste
+04e7f201	Găsește greșeala
+5bdac40b	Scrie un model de căutare
+0aa30322	Muncă și planificare
+eeefc10b	Comenzi pentru birou: procese-verbale, decizie, plan, idei.
+8649ae75	Scrie procese-verbale
+7b63a7a7	Ajută-mă să decid
+cdda302c	Planifică un proiect
+c6ed8519	Colectează idei
+85d7453a	Cursuri de limbi străine
+aace47a1	Comenzi pentru învățarea unei limbi: conversație, vocabular, corecții.
+f4688822	Exersează o conversație
+155c54a7	Învață vocabular
+ebde1bb3	DeepWiki
+20b746f8	Răspunde la întrebări despre orice proiect public de pe GitHub.
+16c0b535	Microsoft Learn
+6cb9a4a4	Documentația oficială pentru Windows, Office, Azure și .NET.
+ffeb30b1	Context7
+6d8e194d	Documentația actuală a mii de biblioteci de programare.
+b0894345	Hugging Face
+b2109eda	Găsește modele AI, seturi de date și articole.
+8bd426bf	Căutare web Exa
+92a3810a	Caută pe web și citește paginile găsite.
+6ac2bd16	Zboruri Kiwi
+95c1daf0	Găsește zboruri cu prețuri și linkuri de rezervare.
+bd587d20	Hoteluri Trivago
+0ff3d4df	Găsește hoteluri cu prețuri pentru datele dumneavoastră.
+f32ff204	Documentația AWS
+61ac6c48	Documentația oficială a Amazon Web Services.
+9026dadc	Documentația Cloudflare
+9e318ba3	Documentația oficială Cloudflare.
+c3061116	Browser Playwright
+7d05583a	Permite asistentului să opereze un browser propriu: deschide pagini, face clic și completează formulare. Necesită Node.js.
+28fd109e	Server de fișiere
+50fec5a1	Citește și scrie fișiere într-un folder pe care îl alegi. Necesită Node.js.
+06357afd	Folder
+f49fd418	Asistentul poate citi și modifica tot ce se află în el.
+4ce8c433	Graf de cunoștințe
+f7add3b5	Își amintește de oameni, lucruri și cum se leagă acestea. Necesită Node.js.
+d4d78d0c	Gândire pas cu pas
+12d589f6	Ajută un model să lucreze la probleme dificile în pași mici. Necesită Node.js.
+0ac47ed5	Pagina de setări necunoscută.
+7795d265	Acele unități măsoară lucruri diferite.
+57164945	Acea unitate nu este cunoscută. Folosiți simboluri precum km, mi, kg, lb, c, f, l, gb.
+acd29b7d	Folosiți date în formatul an-lună-zi, de exemplu 2026-01-31.
+beca70a0	Asta nu este un folder.
+d64f21a9	Doar fișierele individuale pot fi mutate sau copiate.
+8c3ee828	Există deja un fișier cu acel nume. Nu s-a modificat nimic.
+96d3227e	Acel nume nu poate fi folosit pe Windows.
+1340a74a	O sesiune de concentrare durează între 1 și 240 de minute.
+19bb9aa3	Acea căutare nu este validă.
+8e4af69c	Acel loc nu este valid.
+b49016c1	Nu este cunoscută nicio locație. Vă rugăm să ne spuneți orașul sau să îl setați în Setări, General.
+eeb4bbcb	Windows nu are o aplicație de e-mail configurată.
+99e632bd	Acest director nu există încă.
+d77a134e	Acest director există deja.
+983d061f	Vă rugăm să furnizați calea completă a unui fișier.
+22882aac	Tipul de fișier nu poate fi schimbat.
+a1ac69b7	Această sarcină nu mai există.
+5203b890	Acest memento nu mai există.
+a7d07659	Un temporizator rulează între 1 și 1440 de minute.
+854c6549	Nicio notă salvată nu conține acele cuvinte.
+bc92d512	Această notă nu mai există.
+cce2fc02	Aceasta nu este o adresă de e-mail validă.
+f562ebca	Stare de sarcină necunoscută.
+0f33e947	Vă rugăm să alegeți o oră din viitor.
+a359f997	Listă necunoscută.
+f9548a58	Un flux de lucru necesită între 1 și 30 de pași.
+fbbe2354	Așteptarea poate dura cel mult o oră.
+312fe8a7	Acest flux de lucru nu mai există.
+d9fae5a6	Acest flux de lucru rulează deja.
+8f3deae8	Acest calendar nu mai există.
+e6b181ab	Dați un nume calendarului.
+76670775	Acest calendar provine dintr-o altă sursă, deci evenimentele sunt modificate acolo. Puteți copia un eveniment în calendarul dvs.
+43e74f9e	Acest eveniment nu mai există.
+0c83fc28	Un eveniment necesită un titlu.
+b5f5875d	Această repetiție nu este înțeleasă.
+0dd9577d	Nu există evenimente în acel fișier. NEXUS citește fișierele de calendar care se termină în .ics și arhivele .zip ale Google Calendar.
+6b008053	Alegeți din nou fișierul.
+72f9855c	Aceasta nu este o adresă web validă.
+9a5c6c5a	Folosiți o adresă care începe cu https:// sau webcal://.
+bf607b8b	Aceasta este pagina calendarului, nu datele sale. În Google Calendar, deschideți setările calendarului și copiați „Adresa secretă în format iCal”.
+bbcd93b7	Calendarul este prea mare.
+7c409df1	Nu există un calendar la această adresă. Trebuie să ducă la date de calendar, de obicei care se termină în .ics.
+1e627aa3	Nu există sărbători pentru acel țară.
+6af51231	Aceste sărbători sunt deja în calendarul dvs.
+2e494542	Modul local-doar este activat, deci NEXUS nu citește din internet.
+9cd7960b	Adresa acestui calendar lipsește. Adăugați-o din nou.
+20002a15	Folosiți o dată în formatul 2026-01-31.
+4cea2fbb	Ultima zi trebuie să fie după prima, în cadrul unui an.
+62a76378	Folosiți o oră în formatul 08:30.
+e6dc9376	Acest furnizor AI nu este configurat.
+653a0818	Nu este configurat niciun model AI. Deschideți Setări, Modele Locale pentru a instala unul sau adăuga un furnizor.
+73c7da7d	Folosiți un format precum `/remind 10m Stretch`.
+c3adf12c	Scrieți mai întâi un mesaj.
+092391aa	Mesajul este prea lung. Atașați-l ca fișier în schimb.
+c483b7bb	Așteptați ca răspunsul curent să se termine sau opriți-l mai întâi.
+7301fe81	Doar un răspuns poate fi regenerat.
+67d699b8	Doar mesajele dumneavoastră pot fi editate și nu pot fi goale.
+831b8ed0	Serviciul a durat prea mult să răspundă.
+ef703d97	Conversația nu are model.
+7ea1d1b3	Modelul a returnat un răspuns gol. Încercați din nou sau alegeți un alt model.
+cd438f70	Modelul a returnat un răspuns gol.
+9ec63b33	Utilizatorul folosește mouse-ul sau tastatura, așa că NEXUS nu a intervenit. Vă rugăm să întrebați înainte de a continua.
+13494758	Windows nu permite NEXUS să citească alte programe.
+dfe674b6	Windows nu a răspuns.
+571f13ac	Programul respectiv nu răspunde.
+23da97ba	Nu este deschis niciun alt program.
+675d18f0	NEXUS nu funcționează în acest fel.
+f538dc1b	Windows nu a acceptat intrarea. Programul ar putea rula ca administrator.
+425fc107	Utilizatorul a preluat mouse-ul sau tastatura, așa că NEXUS s-a oprit aici. Vă rugăm să întrebați dacă doriți să continuați.
+3db69ef8	NEXUS se află deasupra acelui loc. Nu funcționează singur.
+21449e7b	NEXUS închide și schimbă ferestrele cu propriile acțiuni, nu cu aceste taste.
+d5653ea4	Acest program nu își arată conținutul altor programe. Încercați find_on_screen sau read_screen în schimb.
+5576957e	Acesta este un câmp de parolă. NEXUS nu tastează niciodată în acestea. Utilizatorul trebuie să o facă.
+b9cc237c	Acesta este un câmp de comandă. NEXUS nu tastează comenzi.
+4e79de17	Scrieți o linie pentru fiecare câmp, de exemplu Nume: Ann.
+41944bc2	Comandă necunoscută.
+0f90c7d9	Indicați calea prin meniu, de exemplu Fișier > Salvează ca.
+fafe2ee0	Acest program a fost închis.
+9512fc70	NEXUS nu trage nimic acolo.
+2a82134d	Nu se poate vedea text pe ecran.
+24478930	Nimic nu este cunoscut despre acel loc.
+33581776	Spuneți ce cuvinte ar trebui să apară.
+4688ff9d	Acea conversație nu mai există.
+a754334f	O conversație necesită un titlu.
+4abf55ed	Acest mesaj nu mai există.
+63eecac6	Asta nu pare a fi o cheie API validă.
+625f17bb	Aceste date au fost create de o versiune mai nouă de NEXUS. Actualizați NEXUS pentru a o deschide.
+a52864c7	Acest fișier nu este o copie de rezervă utilizabilă NEXUS.
+e5f7b2ad	Windows nu a acceptat apăsarea tastei.
+50665f49	Acțiune media necunoscută.
+6bd8c6dc	Acest ecran nu permite aplicațiilor să își modifice luminozitatea.
+611192ab	O altă aplicație folosește clipboard-ul.
+9cca2896	Clipboard-ul nu este disponibil.
+81c81910	NEXUS nu se închide în acest fel.
+90a6da80	Nu este planificată o oprire.
+d335ce56	Windows a refuzat cererea.
+1d34c696	Windows nu a permis o imagine a ecranului.
+9b2f29ad	Monitorul nu a putut fi citit.
+92402b28	Windows nu permite mutarea acestei ferestre. Poate rula ca administrator.
+5b877b0a	Lado necunoscut.
+81a97ff2	Este conectat un singur ecran.
+1a260dfd	Windows nu permite modificarea acestei ferestre.
+54ab3094	Nu există nicio fereastră în față.
+b8e6a300	Partea necunoscută a Windows.
+13ae6850	NEXUS nu încheie acest program, deoarece Windows îl necesită.
+f4b33e43	Windows nu permite încheierea acestui program.
+2f4213db	Plan de alimentare necunoscut.
+cbe51d0c	Acest computer nu oferă acel plan de alimentare. Multe laptopuri au doar „echilibrat”.
+d00e7ae0	Nu s-a putut găsi folderul Imagini.
+7054a998	Acest fișier este mai mare de 100 MB.
+9850a974	Nu s-a găsit text în acea imagine.
+cd011eeb	Acest fișier este deteriorat și nu a putut fi citit.
+b020dbbd	Nu s-a putut citi acel arhivă.
+9bd5f86a	Apară un fișier binar, pe care NEXUS nu îl poate citi.
+c4f37758	Nu s-a găsit text în acel fișier.
+fa1b4cdd	Se pot atașa doar fișiere.
+4c49837d	Descărcarea a fost întreruptă. Încercați din nou pentru a continua de unde a oprit.
+14b366ae	Fișierul descărcat nu a corespuns sumei de verificare publicate, deci a fost eliminat.
+0f2fd213	Motorul de lumină nu cunoaște acel model.
+29e8d691	Acel model nu este pe acest computer. Puteți să îl instalați din Setări, Modele Locale.
+a9a54177	Motorul AI de pe acest computer nu a putut porni. Închideți unele programe pentru a elibera memorie, apoi încercați din nou.
+bda0b3cc	Motorul AI de pe acest computer nu rulează.
+3848ebcc	Acel model este deja în curs de instalare.
+f85a4ff4	Motorul este incomplet.
+e2a91dec	Acel model nu este pe acest computer.
+772d456c	Windows folosește încă un fișier al motorului. Încercați din nou într-un moment.
+95d8ee43	Nu s-a putut conecta la serviciu. Verificați dacă rulează și dacă sunteți online.
+5cebb2c1	Lista este goală.
+296a5253	Acel text este prea lung pentru un cod QR.
+e67c591e	Acel fișier este prea mare pentru a fi citit.
+78c974da	Această cale nu poate fi utilizată.
+3bf884e5	Prea multe fișiere cu acest nume.
+8d6489a9	Nu se poate comprima mai mult de 4 GB aici.
+96f69f45	Acesta nu este un fișier ZIP citibil.
+c4962103	Această arhivă conține prea multe fișiere.
+89ba9f94	Această arhivă încearcă să scrie în afara directorului său. Nimic nu a fost decompactat.
+43e524b7	Această arhivă se decompactează într-o dimensiune mai mare de 4 GB, așa că NEXUS s-a oprit.
+a3267337	Acest fișier este gol.
+7e393777	Aceste limite sunt prea îndepărtate.
+e9830e58	Vă rugăm să alegeți între 1 și 1440 de minute.
+4d1cc005	Vă rugăm să alegeți o imagine JPG, PNG sau BMP.
+9e890e58	Nu există un document cu acest nume în directorul Documente, NEXUS.
+562ed8b6	Conversația deschisă nu se poate șterge singură.
+a40329b4	NEXUS nu cunoaște această limbă.
+5fa0b188	Opțiune necunoscută.
+05c38d17	Vă rugăm să descrieți ce trebuie să facă NEXUS cu textul.
+af4fbaff	Nu există o voce pentru această limbă pe acest computer.
+64984114	Vocea nu a putut fi decompactată.
+0bd088a4	Vocea este incompletă.
+2f6812fc	Vocea pentru această limbă nu este instalată.
+aa847b08	Nu există nimic de citit.
+4e21b493	Vocea de pe acest computer a durat prea mult.
+be2f65a0	Vocea de pe acest computer nu a putut citi acel text.
+bb82d3f5	Serviciul de shortcut nu s-a pornit.
+7dfe9359	Serviciul de shortcut nu a răspuns.
+9497c965	Alegeți un folder.
+7d1db37d	Alegeți un folder specific, nu un întreg disc sau un folder Windows.
+4006678a	Acest fișier este în afara folderele autorizate în Setări, Confidențialitate.
+c8009bb4	Acest fișier nu a fost găsit.
+07ea76f2	Acesta nu este un fișier de limbă NEXUS.
+49189d24	Această limbă este deja în traducere.
+e33d7f6f	Acțiune necunoscută a ferestrei.
+4edc8be9	Setări invalide.
+79730d82	Nu există nimic de introdus.
+f3535622	Fișierul a fost mutat sau șters. NEXUS păstrează totuși textul din el.
+0edf93ba	Era așteptată o imagine.
+7afd4702	Scrieți o solicitare de până la 20.000 de caractere.
+5533ffae	Alegeți o imagine mai mică de 25 MB.
+77ffaa11	Acest fișier nu este o imagine pe care NEXUS o poate citi.
+b595624b	Această imagine nu poate fi utilizată.
+d1b3a6fb	Se așteaptă sunet.
+35ab5b9b	Acest text nu poate fi citit integral.
+441a9224	Tip de date necunoscut.
+6522c73c	Acest fișier este prea mare pentru un plugin.
+60b950a1	Windows nu are instalată o aplicație de calendar.
+885ef949	O altă copie a NEXUS folosește deja acest director de date.
+af2a8dd5	Ollama nu este instalat. Puteți instala din Setări, Modele Locale.
+422fe594	Ollama a fost pornit, dar nu s-a pregătit.
+4be1b097	Nu există încă un model pe acest computer. Puteți instala unul din Setări, Modele Locale.
+8a42423e	Acesta nu este un nume de model valid.
+59e16387	Descărcarea a fost întreruptă. Începeți din nou pentru a continua de unde a oprit.
+68deae7a	Acest fișier nu se află într-un director de modele.
+007a090f	Numele acestui fișier nu poate fi folosit ca nume de model.
+99b68853	Instalatorul Ollama nu a fost găsit în cea mai recentă versiune.
+31bf2558	Adresă de descărcare neașteptată.
+eab58864	Versiunea nu publică un checksum, deci nu a fost descărcat.
+40e42e39	Instalatorul nu este semnat corect, deci a fost respins.
+9c9a5b25	Instalatorul Ollama nu s-a terminat.
+746b37c7	Acest plugin necesită Node.js. Instalați-l de pe nodejs.org, apoi încercați din nou.
+1006812f	Acest plugin necesită uv, care rulează programe Python. Instalați-l de pe docs.astral.sh/uv, apoi încercați din nou.
+d72b1465	Plugin-ul are nevoie de un răspuns sau de o autentificare pe care NEXUS nu o poate oferi.
+0a7755c0	Plugin-ul a durat prea mult.
+ca97161a	Plugin-ul nu a trimis niciun răspuns.
+735e1850	Plugin-ul și-a uitat conexiunea.
+ef67562b	Răspunsul plugin-ului este prea lung.
+bc0c5dec	Plugin-ul nu are program.
+847cdb37	Programul plugin-ului nu a putut fi pornit.
+15b11d79	Nu există sunet în acel fișier pe care Windows îl poate reda.
+40ae2789	NEXUS notează deja.
+bf755e6a	Microfonul este în utilizare.
+eb4a6203	Asta nu este un număr de telefon.
+82eb621d	Tabelul este gol.
+0ea7f758	Vă rugăm să furnizați între 1 și 100 de fișiere, câte unul pe linie.
+8b4df91a	Utilizatorul nu a selectat niciun fișier.
+1b009558	Utilizatorul nu a selectat niciun director.
+64375494	Fișierele de acest tip nu sunt scrise în acest mod.
+aebb008a	Această coloană nu conține numere.
+e296fb9a	NEXUS nu modifică programe, scripturi sau fișiere foarte mari.
+d3af8e52	Doar fișierele de text simplu pot fi modificate.
+a70c00c4	Aceste cuvinte nu sunt în fișier. Nimic nu a fost modificat.
+862cce31	Nu există un astfel de fișier în arhivă.
+10604c55	Nu s-a putut citi acel fișier.
+84b1faac	Paginile pot fi rotite cu 90, 180 sau 270 de grade.
+f59f8697	Imaginile pot fi rotite cu 90, 180 sau 270 de grade.
+c954157a	Site necunoscut.
+bdbad38f	Aplicație necunoscută.
+7d6bcd62	NEXUS nu ia note în acest moment.
+21f9813e	Nicio model conectat nu are acel nume.
+1815f140	Vocea online naturală nu răspunde în acest moment.
+43185eeb	Microsoft Edge nu este instalat.
+ab4a94a8	Nu există o voce online pentru această limbă.
+06f52963	Nu există rânduri de scris.
+609ede0c	Nu există nimic de pus pe slide-uri.
+cf5259fd	Este necesar Microsoft Edge pentru a scrie fișiere PDF și nu a fost găsit.
+48af7ce9	Pagina nu a putut fi pregătită.
+5ba8282f	Scrierea PDF-ului a durat prea mult.
+4b3cfaac	Microsoft Edge nu a scris PDF-ul.
+c3e144c1	Acest PDF este deteriorat.
+83770a1e	Nu s-a putut citi acest PDF. S-ar putea să fie criptat.
+43a7ddc7	Nu s-a putut citi acest PDF. S-ar putea să fie deteriorat.
+c10b1970	Nu s-a putut citi imaginea. S-ar putea să fie deteriorată sau Windows nu are un cititor pentru acest tip.
+74537e27	Imaginile pot fi salvate ca png, jpg, bmp, tiff sau gif.
+4344b4db	Imaginea este prea mare.
+92871b28	Această parte este în afara imaginii.
+7afeacc4	Windows nu are instalată recunoașterea de text. Adăugați o limbă cu recunoaștere de scris de mână și de text în setările Windows.
+da10332c	Documentul nu are o astfel de pagină.
+3f2415bd	Plugin-ul nu are nume.
+b01b17be	Plugin-ul nu conține acțiuni, comenzi sau server.
+c11c1046	Plugin-ul este prea mare.
+eb88c9fd	O setare a plugin-ului nu are ID.
+f870adb6	Fiecare acțiune a unui plugin necesită un nume și o descriere.
+687cd81a	Un server necesită fie o adresă, fie un program.
+2df5b803	Adresa trebuie să înceapă cu https://.
+5a6feed8	Numele serverului trebuie să fie în adresă și nu poate fi un placeholder.
+6beeb9e4	Plugin-ul nu este instalat.
+9e8bdf02	Nu există un astfel de plugin.
+66bf9569	Plugin-ul nu are server.
+4f41267f	Folosiți o adresă care începe cu https://. Doar dispozitivele din propria dumneavoastră rețea pot fi atinse fără aceasta.
+b1b2ddf1	Plugin-ul nu mai are această acțiune.
+753a2612	Această acțiune nu are cerere.
+31f4060d	Serviciul redirecționează fără adresă.
+af9bac13	Serviciul a primit prea multe solicitări. Încercați din nou mai târziu.
+cad270f9	Serviciul redirecționează prea multe ori.
+73049f7b	Răspunsul serviciului este prea lung.
+61fb40de	Plugin-ul nu are acțiuni de încercat.
+7a469d99	Acesta nu este un plugin sau o adresă. Plugin-urile sunt fișiere JSON.
+dad08b1e	Nu există un server în aceste setări.
+c59f528d	Acest server nu poate funcționa pe Windows fără programe suplimentare.
+5c279e2e	Acea solicitare nu este validă.
+c60adbc1	Acea atașament nu mai există.
+ccec8e1d	Nu s-a putut citi documentul Word. S-ar putea să fie deteriorat sau protejat cu o parolă.
+0b788dae	Nu s-a putut citi prezentarea. S-ar putea să fie deteriorată sau protejată cu o parolă.
+ebe25940	Vă rugăm să introduceți cheia mai întâi.
+d7032fc2	NEXUS nu recunoaște această cheie. Vă rugăm să o copiați din nou complet. Cheile altor servicii pot fi adăugate în Setări, Furnizori AI.
+cc686cd0	Nu a fost găsit niciun difuzor.
+5e56682b	Acest program nu redă nimic. Apare aici odată ce emite un sunet.
+800f978c	Nimic nu se aude într-un program care informează Windows despre asta.
+4c2da662	Modul local-doar este activat, deci vorbitul online este blocat.
+5889867c	Furnizorul de vorbire ales nu mai este conectat. Vă rugăm să alegeți altul în Setări, Voce.
+b35db709	Furnizorul nu a returnat niciun text pentru acea înregistrare.
+8b6982b2	Limita cheii dumneavoastră pentru această voce a fost atinsă pentru moment.
+ba4f7d05	Furnizorul nu a returnat audio.
+569f9d15	Furnizorul a returnat audio deteriorat.
+eb1880d6	Stil necunoscut.
+107ed526	Aceste texte sunt prea lungi pentru a fi comparate.
+1886933e	Format necunoscut.
+67556042	Acest text nu este în acest format.
+8de24339	Nu se poate calcula cu zero.
+9e50de4a	Calcul necunoscut.
+81b743f5	Vă rugăm să folosiți o sumă pozitivă, 1 la 1000 de persoane și o propină de 0 la 100 de procent.
+19307749	Vă rugăm să folosiți sume pozitive, un rată anuală de 0 la 200 de procent și 1 la 1200 de luni.
+fac02415	Vă rugăm să folosiți sume pozitive, o rată de până la 100 de procent și 1 la 100 de ani.
+1b9898bf	Nu există numere în acel text.
+17f23785	Baza trebuie să fie între 2 și 36.
+a7b28f42	Acel nu este un număr întreg în această bază.
+f0221663	Vă rugăm să furnizați o culoare, de exemplu #1E9DFF sau 30, 157, 255.
+3c5349b5	Vă rugăm să folosiți o dată/oră, de exemplu 15:30 sau 2026-01-31T15:30.
+c188f1f3	Această dată este prea îndepărtată.
+e52f5a9e	Vă rugăm să furnizați o dată din trecut, de exemplu 1998-04-23.
+b4e8fefb	Argumentele trebuie să fie un obiect.
+c2cb5bf5	Doar adresele http și https obișnuite pot fi deschise.
+8cd88dac	Windows nu a putut deschide acel element.
+655e7235	NEXUS nu deschide programe sau scripturi prin acest instrument.
+51c990ea	Windows nu a putut muta acel fișier în Coșul de gunoi.
+5e6c87c0	Numele acelui fișier nu poate fi folosit pe Windows.
+d98d0d59	Documentele pot fi .md, .txt, .html sau .csv.
+ba69e459	Folosiți o dată și o oră în formatul 2026-01-31T09:30.
+2d70d5f3	Acea oră nu există în zona dumneavoastră orară.
+389327af	Nu există un flux de lucru cu acel nume.
+b008e302	Doar fișierele individuale pot fi șterse.
+8e271e14	NEXUS este actualizat.
+be3830f0	Această ediție a NEXUS nu se actualizează singură. Vă rugăm să deschideți pagina de lansare.
+d92e4182	Această versiune nu are instalator. Vă rugăm să deschideți pagina de lansare.
+040b2690	Actualizarea descărcată a fost modificată pe disc, deci nu a fost instalată.
+f75ecb82	Motorul de vorbire este incomplet.
+a983c761	Arhiva motorului de vorbire este deteriorată.
+e0261718	Înregistrarea a fost prea scurtă.
+5b5222c0	Înregistrările pot avea o durată de până la zece minute.
+36230ab8	Recunoașterea vocală offline nu este instalată încă.
+7410fddf	Nu a fost recunoscută nicio vorbire în acea înregistrare.
+265ccebd	Recunoașterea vocală a durat prea mult.
+9265a529	Motorul vocal nu a putut procesa înregistrarea.
+196f1493	Adresa web nu a putut fi găsită.
+c11af08f	Această adresă aparține unei rețele private, deci NEXUS nu o citește.
+6a1b3755	Pagina redirecționează fără o adresă.
+eb4ac28d	Pagina redirecționează către o adresă invalidă.
+28f25b49	Această adresă nu este o pagină citibilă.
+709959ad	Această pagină nu are text citibil.
+55db4cf1	Pagina se redirecționează prea multe ori.
+0b79737e	Menționați un oraș sau o localitate. Utilizatorul poate seta și unul în Setări, General.
+889a0295	Serviciul a trimis o răspuns neașteptat.
+f9a2492a	Folosiți coduri de monedă cu trei litere, cum ar fi USD, EUR sau JPY.
+8afd13bd	Folosiți un cod de țară cu două litere, cum ar fi FR, US sau ZA.
+9f9c7102	Dați un singur cuvânt.
+37cafe66	Dați un subiect.
+1b8c33ac	Această adresă nu este un feed RSS sau Atom.
+e1dd2259	Serviciul meteo a trimis un răspuns neașteptat.
+ec8b9928	offline
+5a5d6eb3	blocat
+909c7ecf	în pregătire
+1debb7a7	Se descarcă
+5dc9cb34	Se verifică
+eb5f499b	Se testează
+dcbbada8	Se instalează
+daabef22	Conexiune la rețea activă
+23cb2cac	Conexiune la rețea inactivă
+616417e4	Comanda utilizatorului a fost executată
+02c470a2	Mesajul a fost trimis
+ad36dd2c	Verificarea sistemului finalizată cu avertismente
+abeeffcd	Verificarea sistemului finalizată
+fbe6cdf7	Telemetria în timp real a început.
+0f3845c4	Ollama este gata.
+2121f4ca	Monitorizarea continuă.
+5fb1d815	NEXUS poate citi documente din el.
+a2da0668	Cheile API nu sunt incluse.
+13413319	Este disponibilă o conexiune la rețea.
+d00b3e2f	Conexiunea la rețea a fost pierdută.

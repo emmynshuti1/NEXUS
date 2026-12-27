@@ -124,7 +124,7 @@ impl Session for Chat {
         let mut lines = sse::Lines::new(res);
         let mut out = Reply::default();
         let mut raw_calls = vec![];
-        let mut split = sse::ThinkSplitter::default();
+        let (mut split, mut opening) = (sse::ThinkSplitter::default(), sse::Opening::default());
         let mut finished = false;
         while let Some(l) = lines.next().await? {
             if l.trim().is_empty() {
@@ -142,8 +142,11 @@ impl Session for Chat {
                 if think {
                     let _ = tx.send(Delta::Reasoning(t));
                 } else {
-                    out.text += &t;
-                    let _ = tx.send(Delta::Text(t));
+                    let t = opening.push(&t);
+                    if !t.is_empty() {
+                        out.text += &t;
+                        let _ = tx.send(Delta::Text(t));
+                    }
                 }
             }
             for c in m["tool_calls"].as_array().into_iter().flatten() {
@@ -164,11 +167,10 @@ impl Session for Chat {
                 out.truncated = v["done_reason"] == "length";
             }
         }
-        if let Some((think, t)) = split.finish() {
-            if !think {
-                out.text += &t;
-                let _ = tx.send(Delta::Text(t));
-            }
+        let last = match split.finish() { Some((false, t)) => opening.push(&t), _ => String::new() } + &opening.finish();
+        if !last.is_empty() {
+            out.text += &last;
+            let _ = tx.send(Delta::Text(last));
         }
         if !finished {
             return Err(Error::provider("network", "The local model stopped before finishing. It may have run out of memory."));

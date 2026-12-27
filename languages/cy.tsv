@@ -1,0 +1,1901 @@
+0ac8a560	Ailosod
+6aa63f4e	Mae'r micrôfôn agor. Dymchreuwch "Nexus" a'ch gofyniad.
+cd03e04b	Casglu
+5f92a369	Mae'r micrôfôn agor yn y ognlwm bach.
+08278a70	Casglu'r micrôfôn
+c7af44e6	Gwirio at y cynnwys
+db430c48	Tegesu'r testun
+90d5317c	Sgwrs newydd
+cd86acc3	Cau
+9a1d0a1f	Gosod unrhyw beth. Isodli Escapio i gylo'r ognlwm hwn.
+bd4d0faa	NIDD YMBOLEGU NEXUS ei data
+213e90fa	Ceisiwch eto
+effc114d	Cyflwynwyd eich llun.
+197736c1	Pleisiwch eich llun
+35afca3b	Canslo
+2b439daa	Defnyddiwch y llun hwn
+f4a33e89	Nid yw'r llun hwn yn gallu cael ei ddangos.
+355e5cac	Llun. Dragwch ef, neu defnyddiwch y allweddau cyfodi.
+d2d4c574	Gwdim y llun
+5e43ae4a	Mae'r llun yn aros ar y cyfrif lenyddol hwn.
+1df0eb9f	Cyfreithio llun
+7a138429	Ychwanegu llun
+3a0663bd	Dyfyn eich enw
+fdd15019	Cymeraint
+21a5901d	Tynnu
+f0841f5d	Mae eich enw a llun yn ymddangos mewn sgwrsion a ar y dachu. Mae'r enw yn cael ei ddweud wrth y model cymwys.
+3e8c4150	Mae "{name}" wedi cael ei gyfarchu.
+11364e1c	Mae'r llyfrgell wedi newid cyfniadau.
+828f3e64	Cyfreithio'r llechwedd o "{name}"
+27769f40	Drag i newid y llechwedd
+0de154bb	Cyfarch y llyfrgell i'r ochr hon
+8ae464f2	Cyfarch lle
+954dbe1b	Coelwch ef yma
+0872da01	Cadwch ef yma
+89991387	Coelwch ef unrhyw lle. Ar y canol o rhai mae'r unau yn newid lle, ar benwl mae'n symud i mewn. Esc yn ddarochu.
+0107f1ed	Mae'r llyfrgell ochr wedi cael ei gyfarchu.
+a2e5d767	Llyfrgell ochr
+045aee3c	Ar y chofn
+fe723009	Ar y ddefnydd
+11b4fce4	Unwaith
+9b1b9086	Bob dydd
+eb96947d	Bob dydd gwaith
+bcb1a2a0	Bob wythnos
+30c82d87	Bob saith dydd
+cb5eaf92	Bob mis
+1a1b3f6d	Bob blynedd
+5b9462e0	Dim cofio
+2d85d9eb	Ar y deoch
+760db551	{n} munud cyn
+312a01f9	1 awr cyn
+c95666d5	1 diwrnod cyn
+1a28c026	Yn gydol y dydd
+9e52653f	Calendr
+c2954bc2	Yn ôl
+e7c0775e	Heddiw
+dce2da08	Nesaf
+eee8d2fe	Chwilio digwyddiadau
+5e4baa18	Gwylio
+a8761ba5	Mis
+55f2e27d	Wythnos
+8d2937a1	Rhestr
+798afab1	Digwyddiad newydd
+87b576a4	Calendrôl
+e1eb54ff	Gwaith a'r thynnowiadau
+98870012	Ychwanegu calenldr
+84c8d19e	Denu eich calenldr o Google, Outlook neu Apple, neu'r gwholiadau cyhoeddus eich gwlad.
+81bbcfdf	Nid oes unrhyw benthawen cael ei ddod o hyd
+c80631f3	Siarhau
+0fe07306	Enw
+4d2d5d68	Cadw
+96dccdac	Lliw nesaf
+f8bad986	Gwheru'r thynnowiadau
+9e38cee8	Gwheru'r thynnowiadau i ffwrdd
+e9601784	Diwethu nawr
+66b4551e	Mae'r calenldr wedi'i diwethu.
+88fb5f3e	Cadw fel ffeil
+f96d7856	Cyflwynwyd y calenldr.
+10e6498b	Cyfarch {name}?
+efc4d2b6	Cyfarchir ei {n} benthawen o'r NEXUS.
+e144a41f	Mae'n difagelu o'r NEXUS. Mae'r cynllun yn dal i'n lle.
+8b13d930	Diweddarir {when}
+426f93d3	Calender i'n
+aacb3c6c	Nid arafwyd
+d4d9a89b	Mewnion o {name}
+5f86c1c8	Pwysiad nid oes
+a7ac0303	{n} eitem
+bde06ffc	{n} arall
+66ea2973	Nid oes dim ond y dydd hon.
+9b40d67a	Oerau'r wythnos
+0fa52ba0	Nid oes dim ond planiad
+6aa11692	Mae'r 60 diwrnod nesaf yn rhydd.
+62fada34	Diwsectorwyd y digwyddiad.
+ccbb4457	Diwsector " {name} "?
+5797ea6a	Dileu
+45d5f89b	Helpwch i'n baratoi i'r digwyddiad hwn.
+3d146927	Diwsectorwyd y cyfnodau cyfan.
+a825d3ad	Diwsectorwyd y digwyddiad.
+646cadcd	Diwsector ymlaen
+939772b4	Mae'r un hon yn unig a diwsectorir. Mae'r cyfnodau arall yn aros.
+9bf31b38	Diwsector y honunig yn unig
+bf6f2b9c	Cyfynnwyd i'ch calendr hunan.
+307ea332	Cyfynnwch i'r calendr fy hunan
+86902dbb	Paratoi gyda NEXUS
+29569b13	Datblygu hwn yn unig
+051e56c2	Datblygu holl
+a1de2fdd	Newid
+f6c490db	Cymeredig
+1ce08471	tan {date}
+44a7f051	Map
+2829a33f	Ymddyll â'r cyfarfod
+8f98dc50	Fel o fod
+0d15c5a7	Cyflwynwyd y digwyddiad.
+608ff669	Cyfynnwyd y digwyddiad.
+252a8825	Datblygu'r digwyddiad
+24d471a9	Enw
+c6f86856	Dydd cyfan
+05122297	Mae'n dechrau
+fe231bbb	Mae'n diwedd
+e69c70bf	Frifan fod y diwedd ar ôl y dechrau.
+06626d4a	Cymeredig
+ad4f400f	Atol (gall adeiladu)
+b367b4af	Cofyniad
+9ad2489c	Lleoli
+8e08e589	Bywdd
+1440c15d	Cyfaddefiad
+0610f197	Ar calendar.google.com, agroi Cyfiadau, dewis y calendr ar y chwith, a cofio'r "Cyfeiriad cofyddydfal mewn fformat iCal". Bu i ffail, dewis Cyfiadau, Cyngill a adadrodd, Adadrodd.
+686ed0d0	Ar outlook.com, agroi Cyfiadau, Calendr, Calendrau rhannwig. O dan "Cyhoeddi calendr", dewis y calendr a "Gall gweld holl fanylion", cyhoeddi hyn, a cofio'r llync ICS.
+9b5eef00	Ar y cyfathreftiad Calendr, bwyta'r sgawdd o bedre wrth y calendr, cyfieithiwch "Calendr Cyhoeddus" i allan, a cofio'r llync.
+1373c598	O ffail
+fd095420	Ffail .ics, neu'r .zip o Google. Gallwch hefyd ei droi ar y ffenestr.
+ef68cfc4	O cyfeiriad
+d1ff2ad7	Mae'n yn gymaint o ddathdalfu ei hun. Cynhelwi.
+61133895	Gŵylau Cyhoeddus
+c0c353bc	Ar gyfer {n} wladol.
+ac9fac4c	Calendr rhydd
+385eae7c	Ar gyfer digwyddiadau y byddwch chi'n ysgrifennu'n dychedd.
+9dc3aa14	Ychwanegu
+8deab04c	Cyfynnwyd y calendr.
+a27884bf	Cyfeiriad y calendr
+f69d1cc9	Mae'r modd lleol-lam yn cael ei wasanaethu.
+57d3b2e8	Mae'r cyfeiriad wedi'i storio fel cyfrinyddu yn Windows a'i darllen eto bob awr.
+2d3b0da7	Ble mae'n ymddangos mewn {name}?
+c4c6ba8a	Gŵylau: {country}
+36007daf	Cymerwyd y gŵyliau.
+04f4fe71	Gwlad
+7fc28d8c	Darllen o calendr gŵyliau cyhoeddus Google.
+99fba30d	{a} digwyddiad newydd, {b} wedi'i newidi.
+ee0d2c54	Cymerwyd {n} digwyddiad.
+ff6b7f10	{n} digwyddiad
+22221217	{n} wedi'i dilynol
+63df30a4	I hinaus calenldr
+024a6e61	Calenldr newydd
+573e0af4	CoFianti
+5278978b	YN CYFEIRIAD
+67ef1dc1	Dweud “cofiwch i mi ar 3 PM i ddiflasu”, neu ychwanegu gwaith gyda amser.
+4de1b42a	NODIADAU
+e7c3d42b	Gweld popeth
+016b95c5	Golwi notiliau a ddod i'r Enter
+788c7123	Notiliau newydd
+a561003e	IACHDAN Y CYFRIFIADUR
+0ec24245	Cyfathrebu
+b2bd6b41	Score {n} o 100
+e7516795	Mae popeth yn dda
+42c980e8	NEGES WEDI'STOR
+193034eb	Nid oes unrhyw beth wedi cael ei gymryd
+65b26725	Agor y menu o'r neges a chdewch "Gymryd neges"
+5861c5e6	SOGION O'NG DIGWYDDIADAU
+07cce6a1	Nid oes unrhyw gweithrediad eto
+a7098989	GRAMADWYNEBAU CYDERUS
+c4253b6b	Gramadwyneb
+58f879ce	Cof
+53af8357	Cynnal
+77d7f70c	DREFNIADAU
+e968ba80	{free} o {total}
+d50e04d5	nid yw'n ar gael
+5cb9de83	Cymerodd NEXUS ei gadw
+b2ce827b	Nid oes unrhyw darllenau
+0bdc3965	Cymerodd NEXUS ei gadw neu oedd y cyfrifiadur yn einas.
+0ead9bf6	Ffais wedi'i gysylltu
+c39f2b52	Cadw'r berchen yn {name}...
+d9084d19	Gwyliwch i {name}
+96b9c4d9	Mae'n dangos y ffeil gyda'i dudalenau, tavlyrau neu lluniau. Gallwch ei chwilio a ofyn am unrhyw rhan.
+fc29aaec	Yr hanfod cyntaf yn unig
+feab7316	Cyfarch {name}
+70104d76	Mae'r micrôfôn yn cael ei agor.
+0d76b810	Stop gwyno
+308a798d	Cynhaddu'r berchennau
+957f6511	Cadwch i siarad
+31613029	Siarad
+971550f3	Cyfarwyddiadau
+06e059f8	Cadwch y botwm wrth i siarad, a rhyddwch i'w anfon i'r ffeil neges.
+f45f85eb	Dw i'n gwyno chi…
+0441b098	Gweirio...
+40c7c6ff	Gofynnwch unrhyw beth i {name}...
+3028f266	Neges i NEXUS
+6583f403	Stop cynhodi
+5ec7fe37	Mae'n ddiweddaru'r berthnasol. Mae'r hyn a wedi cael ei ysgrifennu yn parhau.
+f28e14cf	Anfon
+98b50419	Mae'r Enter yn anfon, mae Shift a Enter yn dechrau llin newydd. Cywch slas i'r cyfarwyddiadau.
+2c04fde6	Cyfiadau Sŵn
+ab766b3d	Microfoneg, iaith, sŵn a cyflymder.
+459ab6e8	Cyfiadau'r Gofalwr
+873c321a	Cyflenwyr AI, allau, a sut mae NEXUS yn ateb.
+5ee2b49c	Sgwrs newydd
+1562e49f	Mae'n dechrau cyfathrebu rhydd. Mae'r cyderolefod nesaf yn cael ei gadw.
+8b242db1	Newydd
+e099f4b8	Clirio’r sgwrs
+7228d193	Dinebannu pob neges o'r cyfathrebu cyfwyno, ar ôl ofynchu gennych.
+04a57fc2	Clirio
+04e932a5	Ofyn am fy sgwfh
+b6fb762a	Mwynhewt atod o'r sgwfh heb NEXUS a'i ddibannu i'ch cyfathrebu.
+01ac02eb	Dibannu ffeiliau
+6c79dcd1	Ddogfennau, tafulau, slaidiau, llyfrau, e-bostau, achirfaiddiau, cod, lluniau, scaniau a cyhoeddiadau. Gallwch hefyd droi ffeiliau ar y ffenestr.
+ad13f1e5	Cyfiaddu sylwio sŵn
+1dd4ab8a	Gweirio
+aed3746f	Agor mewn NEXUS
+64e3a354	Dydy dim i ddiflio.
+0c38ccf1	Cleirio'r hadlon hwn?
+b3a42094	Bydd pob neges yn y cyfathrebu hwn yn cael ei ddinannu'n hwyr. Mae'r cyfathrebu ei hun yn parhau.
+27d1a499	Llais
+5e995876	Darllen y atebion yn luan
+799cde92	Mae NEXUS yn siarad ei atebion ac yn ysgrifeu nhw gyda'r sŵn.
+263ad98a	Siarad â NEXUS
+0467bfb7	Siarad ynghylch sŵn: Mae NEXUS yn gwyno, yn ateb yn luan ac yn gwyno eto.
+36a21839	System otendol
+e045ef67	Prosesor
+e789e89f	Cores a threadau
+590c76e2	Architektúr
+b62b9fa8	Graffig
+34eddf06	Storfa
+00182f97	{n} rhydd
+66f6a78c	Enw'r system
+f368a574	Cyfeiriad IP
+28a1effd	Nid wedi gysylltu
+42d976f9	Amser rhedeg
+e97fe308	Gwybodaeth y system
+8c3cd259	Cyflawniwyd y gwiriedd y system.
+7282beff	Rheoli gwiriedd y system
+d95d7a9b	Cyfwynwyd i'r clipboard.
+658f3664	Copïo
+840ae12e	Batri
+ed90e891	Gwefr
+1deca496	Cyflwr
+238b7be2	Yn gwefru
+3d70e596	Cyfuned, nid yn cyflawni
+2838047d	Ar batari
+bbed1728	Amser arnochraf
+2a6b050c	Cyfuned i'r pŵer
+42ef6841	Mae Windows yn dal i'chwanegu
+01ea5f73	Nid oes batari allweddol
+4e3c51a0	Mae'r cyfrifiadur hwn yn cynasu ar pŵer cyfathrebu.
+6974ad65	Rhwydwaith
+005ef20f	Cystatod
+7bf69370	Gysylltiedig
+f33919a0	Rhwydwaith (Lawr)
+5be330ff	Rhwydwaith (Cynghori)
+efd604d5	Tymperatur
+a8bb3e7b	Sônau termigol y system
+e449a7dd	Mae Windows yn adroddeto y sônau termigol ACPI mwyaf cyrraedd. Mae'n dilyn y prosessor yn agos, ond nid yw'n darllen cymeriad crai synder.
+4e7b9c5d	Nid oes sensor tymheredd ar gael
+c54a16dc	Nid yw'r cyfrifol hwn yn cynnig cyfeiriadau tymheredd i'r cyfathrebuon arferol.
+f246563a	Llistdir Prosesau
+c7c6dc23	Defnydd o'r Disg
+71b0d335	Disg lleol
+4f2e90ce	Gwnaeth {a} o {b}
+4240742e	Cyfadaethol
+120ba9e3	Cymerwyd y gweith i'r llinell.
+7f39354a	Dechrau Gweith Newydd
+1812b769	Ychwanegu gweith
+76ef3d8c	Gweith
+4d37a6d5	Dyddiad cau
+5c1fb54d	Gofynwch i mi ar honno
+27419f56	Cyfathrebu
+dcb2c5cf	Nid oes negesau wedi'i cadw
+f5f493c5	Dewch "Cadw neges" yn y menu o ryddiad i ddod o hyd iddo eiliaci.
+395ad4f0	Cyfarch o'r cadw
+c2c45cd3	Dewch cyfarwyddiadau cyflym
+b5eca605	Ychwanegu cyfderolau cyfderol
+f3d04a30	Mae {n} o {max} wedi'i dewis. Ma'n ymddangos ar y dashboard mewn y rhain honno.
+29742e5c	Cynderu
+538b10e9	Agor
+a7b2cec3	Cyfius
+75afe364	Ymddôn
+662057e2	Gweithiau newydd
+c0de4da0	Cymer {title} fel wedi'i gwirio
+7d78a70f	Ar gyfer {d}
+2617e173	Delwi {name}
+d56209fe	Nid oes gwaithiau yma
+e1ee016b	Gosod i mi ei gofyn i...
+b6813586	Testun cyfarwyddyd
+dfe4e404	Amser
+bd972d69	Nid oes cyfarwyddiadau
+ed11243b	Mae NEXUS yn ddawnow, neu yn y barchod system, i ddangos nhw.
+c646a2c9	Chwilio
+c8145bfc	Nid oes dim ond yma.
+3e142d5e	Testun
+d80bd052	Y cyfarwyddyd rydych chi eisiau rhoi'n ailwahanol
+e43732b2	Golwyn yma
+ba1c5c94	Defnyddio
+99b59fb3	Dewis neu greu nodiad
+50332a11	Dewis neu greu cyfarwyddyd
+e7c1c62c	Cyfius {name}.
+66de7a09	Casgraffennu
+0b402beb	Cam {n}
+7e12f48a	Eiliadau
+e6379e41	Yn ôl
+2b87faa8	Imlaen
+4f981135	Cyfarch cam
+7d64a582	Defnyddiwch {{previous}} mewn testun i ychwanegu y canlyniad o'r cam cynhodd ei.
+3a3160ce	Ychwanegu cam
+d5897c1c	Mae cyflawniad yn cynnal eich camau yn y drefn. Nid oedd unrhyw beth yn ei ysgrifennu gan model.
+4ac1594a	Cyflawniad newydd
+07f1a115	Cam {a} o {b}
+4193e800	{n} camau
+3f7f8312	y cyfnodiad diwethaf {d}
+4b7f7705	Stopio
+8d57e66a	Rhedeg
+4688b082	Sgwirio {name}
+881646ee	Nid oes unrhyw cyflawniadau eto
+b83802af	Gwirio bore
+133575fe	Gwirio'r cyfrifiadur a ddweud wrthoch chi'r canlyniad
+8714c8dd	Gwirioodd NEXUS eich sylbun.
+b3281865	Ychwanegu egeirch
+2b40c01b	Din nhw fod yn gyfrifol
+7e60811f	Dewiswch pa sylbunarau y gall NEXUS darllen. Ma'n cael eu rhifennu ar y cyfrifiadur hwn yn unig.
+45de88b6	Offenod Cyfieithiadau
+f1826f2c	Chwilio bênw i'ch ddogmyntau
+a20c0841	Nid oes unrhyw ddogmyntau sy'n cyd-ghyfrif
+75424172	{n} ddogmyntau wedi'u rhifennu.
+3dacce70	Gwirio cyhoeddiadau GitHub...
+2424aa8c	Mae'r fersiwn {v} penodledig i'r cerddiad
+31a2e5cc	Mae'r fersiwn {v} ar gael.
+8ea472c3	Mae hwn yn y fersiwn mwyaf diweddar.
+4f0e0677	Gwirio nawr
+f4fff886	Cerddiad a cerddiad
+1a99173f	Lawru a cerddiad
+1d044433	Offenod dudalen cyhoeddiad
+8eb6a06d	Nid yw'r cynhwyswn hwn o NEXUS wedi'u cerddiad, felly nid all ei cyfuno â'i hun. Mae fersiynau newydd ar fersiwn cyhoeddiad.
+eb33e46a	Fersiynau newydd
+c796e422	Cymerwyd i mewn ar y sylfaenol a gynllunir pan fydd NEXUS yn cau. Mae eich data yn dal.
+7c7942be	Mae'r hyn a ddylai ddangoswyd i chi, a ddod i mewn gyda nhw un clic.
+927603f6	Dim ond marciad ar y dachu. Nid oes unrhyw beth yn cael ei lawru.
+ac4097b9	Cynllunwch yn awtomatig
+9052fefa	Gosodwch i mi ofyn
+738985ac	Dywedwch i mi yn unig
+30b9ed9b	Gwyliwch am fersiynau newydd rheola'r dydd
+345210c7	Cynnwys rhyddiadau cymeriad
+754fdf1d	Mae pob lawru yn cael ei chymrafu â'r checksum a ddangosir gan GitHub cyn iddo gynllunio.
+9c238977	CYNDERU
+e8b2eeaf	Dim rhaglenion.
+eb656aae	Cyfarchwyd data wedi'i deinio.
+9fc113e6	Cleirio Data
+b283eca6	Ie, deinio'n hwyr
+97a78547	Deinio'r gwyrdd wedi'i deinio
+3f80be21	Dewch beth i deinio o'r cyfrifalen hon. Nid gall hyn cael ei ddatblygu. Cynllunwch yn gyntaf os ydych chi'n ddalwedd.
+2a845604	Pwyswch y cymerad eto i gadarnhau.
+b89df01a	Cyngorthwyl
+12f8f721	Documentasiwn
+51325705	Cyfaddefwch broblem
+b71310f9	Derbyn y safodiad
+e96abc15	Mae'n dangos lle mae popeth.
+f8d22287	Ymddiheuriadau cyfarchodol
+f7b604e7	Beth sydd newydd
+265898b1	Y cyfnodsyniad o'r ddiweddar.
+47bf133c	Gwrando a siarad, ar-lein neu'n ddi-lein.
+0ae8097f	Dechrau
+678a3e96	Tynnwch mewn i'r bar ar ôl y sgwrs unrhyw sgwrs. Mae Shift+Enter yn gwneud lledr newydd. Droddwch ffeiliau unrhyw lle i'w ddibochu.
+753c893a	Tynnwch / i'r cyfarwyddiadau a'ch cyfannau wedi'u cadw. Mae cyflaint yn gweithio'n dda'r mwyaf o'nhw gyda'r anoddau AI.
+27d1a714	Ysbryd
+861f56b2	Agor NEXUS
+ca291cd4	Gofalwr cyflym
+e2b2a50e	Chwilio popeth
+304ff7fb	Dim
+ebfa87e7	Cyframa
+26bccc3a	Mae'r nodau lleol yn ateb ar y cyfriflen hwn a nid oes dimeth yn gadael. Defnyddir darwiadwyr ar-lein yn unig ar ôl i chi y hosannu a dewis ei nodel.
+98e7ee8f	Diarlunau'r System
+d02b533f	Sbeion
+61e2a3f8	Ffynhonnell
+afb3e591	Danglu
+4155597d	Lefel
+199573cf	Sgyrsiau
+2b6b68db	Chwilio enwau a negesau
+a280d269	{n} negesau
+1eb1155e	Mewnwyrau i {title}
+79ed1c6f	Nid oes cyfathrebu sy'n cyd-ghubbi
+204fdb6e	Cyfeirio modelau
+d57a0a54	Cyfeirio
+cfbbef5b	Cyfannau
+8c327ee8	Gosod neu ychwanegu baglaisau o leiafau i'w cyfeirio.
+205ccf0a	Model {n}
+16ff8b97	{n} token
+356b923a	Hysbysiadau allanol
+9d641a26	Cyfathrebu
+9e75940c	Gweithgarwch
+84271173	Gosod NEXUS: “{q}”
+ce1a64ad	Chwilio neu cynnal cyfarwyddyd
+9cf82695	Canlyniadau
+8a6979e4	Cadweddol
+2afe0c37	Folder “{name}”
+710ce32b	Cyfarch y folder?
+ca52871e	Mae ei sgwrs yn dal. Mae'r hyn rydych chi wedi ei ysgrifennu i NEXUS am y folder hwn wedi'i ddiflasu.
+3458f736	Cyfarch y folder
+3c72b50c	Beth yr ydych chi eisiau i NEXUS ei ddweud yma
+615eb418	Er enghraifft: Dyma am fy ysgoliad ar ddiffrynni'r dir. Dewiswch yn Ffransawg, enwirwch eich adnoddau, a gadewch i'r fformat APA.
+ef1f86c6	Mae hyn yn gweithio gyda bob cyfrang mewn folder hwn, felly nid oes angen ei esbonio eto. Mae cyfarch y folder yn cadw ei {n} cyfrang.
+483075a5	Diweddariadau
+3dd221a5	Canlyni'r gweithredoedd hwn?
+6a7b5b60	Nad yn canlyni
+fc1f469a	Canlyni pob cam yn y cyfrang hwn
+30a775e2	Canlyni yn y cyfrang hwn
+1de36893	Canlyni unwaith
+9dd51172	Gofynnodd y model AI i NEXUS gwneud hyn. Canlyni hi dim ond os yw'n cyd-fynd â'r hyn yr ydych chi eisiau.
+b21654fe	Mae pob cam yn golygu: Gall NEXUS darllen a weithredu rhaglenni eraill ar gyfer y cyfrang hwn heb ofyn pob fôn. Mae'n ei fod yn ofyn cyn iddo anfon, cymryd neu diflasu rhywbeth. Lleihau'r ffarwydd i ddod i'r cyfrif, penwch Esc dau ddifrif i adolygu.
+3352afdc	Ar y rhagor
+452925ec	Yn cynhali
+ec88aab2	Cwblhawyd
+5579c3d4	Anghywir
+a62b09bc	Canselir
+fdb25855	Gwybodaeth
+37c4fc8f	Gwirionedd
+f38d9cf1	Gwirionedd
+99bf7f3c	yn cyfeiriad
+f4748112	cwblhawyd
+3017562e	Nos da
+e9461a30	Bore da
+183e60ec	Prynhawn da
+f1e04bf4	Noswaith dda
+8c82e9f2	Dfyndwch o gymwysiad
+f7fd1517	Cyfuniadau pŵer
+9ecf41c9	Dewis rhaglenni
+d1571f8e	Cynnyrchu
+f75d96fe	Dfyndwch y Cwbid Cycycleidd?
+93c5a1d2	Mae popeth yn cael ei ddifnadlo'n bob amser.
+7bbd07a5	Mae'r Cwbid Cycycleidd wedi'i gwaledu.
+9a634e55	Nid oes unrhyw beth sydd angen sylwfu.
+f691d28a	dyddiau
+dafcf969	Pobynion iechyd {n} o 100
+3101cf5e	Iechyd y Cyfrifiadur
+5162fccf	Gwirio eto
+a49cb0af	Mae'r cyfrifiadur hwn mewn seiml.
+94ee035e	Byddai rhai pethau yn helpu'r cyfrifiadur hwn.
+5182ba4b	Mae'r cyfrifiadur hwn yn angen sylw.
+bb725971	Mae'n teimlo fel {n}
+4409f606	Data tywydd gan Open-Meteo.com
+9ec2cf82	Yn {place} mae'n {n} dros, {sky}.
+fd0fbc18	Ar y diwrnod
+5779b569	Dyddef nhw unrhyw gweithiau ar y diwrnod.
+e240f62b	Ar ôl
+cf7c064d	Yn eich calendr
+4841b654	Atgoffâu
+2a5da106	Darllen yn ddwfn
+63e56357	{a} gweithiau cyfuned, {b} wedi'i gwherdd yfory chi.
+05df7b46	Mae'r tywydd wedi'i cau mewn mod lleol-wyfrag.
+718560a5	Ychwanhewch eich tân mewn cyfathrebu i weld y tywydd yma.
+e3ad061f	Cyflawniwyd sesiwn focus. Amrywiaeth amser.
+3bed1d2b	Sesiwn focus
+7ed2622a	Sesiwn focus, {n} arnoch
+71057472	Diwedd sesiwn
+e4a965ba	Cadwch â un peth.
+cc5e1935	Hyd
+0a374e03	{n} munud
+36d9968e	Minudau
+153f8a8d	Beth fyddwch chi'n gweithio ar?
+00f80204	Mae cyfarwyddiadau'n deimlo at y diwedd. Mae cofion yn dal yn dod.
+2f2dd703	Dyfyniadauch
+8fd4b30a	Dim ond rhywbeth i ddangos par hawn
+d979e1be	Mae'r defnydd o NEXUS yn ymddangos yma ar ôl y negesau cyntaf.
+0334df12	negesau mewn 12 wythnos
+423d554e	dydd yn dros
+c7cf1ac5	geiriau wedi'rhyfafaenu
+2f4acb90	gweithiau wedi'rddod
+fc58e38e	Yn focus
+a299e1c8	negesau wedi'storwi
+a9e42092	Y 12 wythnos dderudelaf
+286d8b9d	{n} neges mewn y 12 wythnos dderudelaf
+70a27853	Amser y dydd
+58bb93b7	Mae'r mwyaf gweiddi o gwmpas {h}:00
+01cd0fab	Modellau
+e65fb504	Gweithredoedd
+47bb036d	Cyfrifwyd ar y cyfrif lenydd ymynnu hwn wrth ddod i'r gweld hwn. Nid oes dim ond rhywbeth a ddod i'r lle.
+46db8732	Cyflwyno cyflymion
+880c1535	Dod o hyd i gyflym
+2b1d9b64	Maoes
+62399752	Cyfaint
+1c324cfc	Rhywfedd
+0d154e48	CYFLWYNIAD GWEITHGAREDD BYW
+ccb0bed0	GWEITHGARWCH DIWEDDAR
+45424caf	YN FYW
+881c63cf	Yn fyw
+35cb555f	GWEITHREDOEDD CYFLYM
+0d9de45c	Prosesor, eiddo, grafig, achannau a droslesiad Windows.
+908595bd	Canllaw, tŵr, cyflymion a atebau i'r cwestiynau cyffredinol.
+0c041e6c	Nid oes dim ond rhywbeth wedi'i cofnodi eto.
+45570065	Dŵr
+fc321421	Ymadwynebiaeth
+8ad2f8cf	Golau
+94a0f307	Fel Windows
+e9dd1fed	Glas
+2429cabf	Teal
+a953c75c	Gwern
+f03bdf12	Llwyd
+8bb8038d	Portul
+15903060	Amber
+4eaf7c92	Thema
+ac7ce48d	Loleg
+7fa7d2d5	Loleg ei hun
+7ef0ee25	Lolegoleg ei hun
+47889d0f	Croeso i NEXUS
+780ede26	Ynserthdalydd a canolradd cyfarwyddiadau i'r cynghanedd hwn. Dyfannwch ef yn ddifrifol.
+9a73db9b	Iaith
+a9692818	Sut ddylai NEXUS feddwl?
+a4c06b27	Mae NEXUS angen model AI cyn iddo allu ateb. Dewch un o ddau ffordd, mae NEXUS yn gwneud y diolch.
+20c07483	Dim ond un allwedd
+ca8617c0	Mae'r cyflymderau hyn yn gweithio mewn unrhyw beth.
+f8b0b94a	Ffenestr bach i un cyfrin, dros unrhyw beth rydych chi'n wneud.
+512900d7	Sgwriwch a gwynwch, heb ysgrifennu. Mae'n gweithio mewn NEXUS.
+aec59911	Os yw NEXUS wedi'i cau hefyd
+a78ed94a	Gofalwr bach heb ffenestr sy'n dechrau gyda Windows a'n aros i'r dau gyflymderau cyntaf. Mae'n defnyddio rhai megabytes a nid yw ar-lein byth.
+2d1d4ed0	Gwnechu'n dy'ch hun
+7f7080de	Mae popeth yn newid yn unwaith, felly ceisiwch.
+2c041143	Gwycholiwch y llychel
+069aeeb1	Mae ffurflenni, gweld lliw, cyfuniad a mwy yn Ymwybyddiadau, Cyfathrebu.
+0f052b9d	Cyfuned, {name}
+0bca3294	Yn barod
+fe925b4a	Mae safodiad byr yn dang i chi lle mae popeth. Gallwch ei dechrau eto unrhyw pryd o'r gymorth.
+0c42b5af	Cyfuno'r AI nawr
+48dc7a50	Dechrau defnyddio NEXUS
+c197c7e2	Hepgor
+19616170	Termina safodiad
+8dd31791	Wedi gorffen
+83c2c3bb	Newr yn NEXUS {v}
+ab43d664	Parhau
+7ab7cde4	{n} iaith
+1f17b169	Dod o hyd i iaith
+29814279	Nid wedi cyfieithu eto. Dewch un, a all fod yn cyfieithu eich model AI.
+2d107cdd	Nid oes unrhyw iaith yn cyd-ghyfrannu.
+6a95eda7	Mae'r rhif yn dweud pryd pa wrth ydym wedi cael ei gyfieithu. Mae'r camu o'r wyneb yn Gymraeg nes i'r model AI eich cyfleirio, gweld Ymwybyddiadau, Cyffredinol.
+13e38798	Cyfieithiwyd {n} testun.
+192b48da	Cyfieithu gyda'ch model AI?
+67f5f7ea	Mae {model} yn cyfieithu'r gymharhad i {name}. Mae'r testunau o'r botydd yn unig yn cael eu anfon, nid unrhyw beth o'ch. Mae'n cymryd am pau rhagauri a miliwn {n} cyfarchiadau.
+78e3e875	Cyfieithu
+f3cf0edd	Cyfieithiwych hon wedi'i gwneud gydag gofynion.
+6418c1ef	Cyfieithiwych hon wedi'i gwneud gan rhyngweiniog a allai gynnwys camaint. Mae {n}% wedi'i cyfieithu.
+4156cadd	Mae {n} testun yn eich.
+45534c10	Gwahanoli gyda'i model AI
+1b638e95	Cywiro testunau
+2d1922de	Cyfarwyddwyd {n} testun.
+5c395d08	Darllen cynllun
+ae0ab8fe	Cyflwynwyd.
+f521bb80	Ailferwi'r cywiroddion?
+f3e71992	Mae eich testunau eich hunan ar gyfer y iaith hwn wedi'i ddifni.
+0650c681	Ailferwi
+963b3786	Ailferwi gydol
+2e94d725	Dod o hyd i testun wedi'i weld a ysgrifennu'n ddigonach. Mae eich sylwarau yn dod o flaen y rhai a ddod o NEXUS. Aneidio'r cynllun i'r prosiect ar GitHub os bydd yr holl bobl yn ddylu eu cael.
+60b1c400	Dod o hyd i testun
+f9316cf4	cod
+8dc21305	Cyfynnwyd
+d2477e6f	p. {n}
+b0620e11	Nid yw'r cynllun hwn wedi'i gyfynnau i'r sgwrs hwn.
+d3cbf8bb	Dewis y dudalen hwn
+b35135fa	llun
+26f38071	wedi gorffen
+bfbdbd26	nid yn gyfio
+8e8d7511	Mae NEXUS yn cofnodi beth mae'r rhai yn ei ddweud
+2a407f56	Cadw'r nodau cyfarfod yn ysgrifennu…
+dd8654c5	O nodau'r cyfarfod
+d82ed17b	Cyfreithiau {n} wedi'u ychwanegu.
+5c0043b8	Dechrau cofnodi
+5c6ea712	Beth yw'r nodau hyn?
+1f533bc3	Mae'r hyn a ysgrifennwyd honno wedi'u ddifni.
+02e429c3	Ddefnyddio
+a0d29314	Deithlinn yn y sylwedol
+b9a8e44c	Stop a cyfderch
+7f92cffe	Ychwanegu {n} cyfreithiau
+57687af3	Agor yn fy nodau
+35c6ef1b	Nodau'r cyfarfod
+d6c8e5c1	Mae NEXUS yn gwyno eich microfoin a'r ddwyn y cyngor heddiw, er enghraifft, y galwad mewn Teams, Zoom neu'r lleihau. Mae'n ysgrifennu pwy a ddywed beth, ac yn cyfderch y penderfyniadau a'r cyfreithiau ar ôl.
+b834558b	Nid oes unrhyw efo nhw'i cadw, dim ond y gairiau.
+e949fa59	Nid oes unrhyw efo yn ymuno i'ch galwad, ac nid oes unrhyw beth y gall y wain ddangos.
+5c241ff6	Dwecchodd i'r wain ei fod ydych chi'n cofnodi gyda mewn machiner. Yn llawer o wladol, rhaid i chi.
+14271e58	Mae'r gairiau yn cael eu deall ar y cyfrif lenyddyw hwn.
+394f0f98	Mae'r gairiau yn cael eu deall gan y enjin a gewchedig yn y Cyfieithiad, Sŵn.
+0583096b	Cyfad
+b5bdd13c	Chi
+69bad712	Eraidd
+6c2388bd	Mae'r cyfadnenau cyntaf yn ymddangos ar ôl pum haf o ddifrif.
+d1d746ab	Lluniadau
+ef46255c	Gynlluniau
+c258fb47	Yderniadau
+395c1d30	{n} cyfad
+ddc97324	Cyflwyno model
+f605b909	Mae'n dangos holl modelau eich darwiadwyr a'r cyfrif lenyddyw hwn.
+68704aed	DEWIS NODEL
+13a00924	Dod o hyd i model
+ca8edaf5	ar y cyfrif lenyddyw hwn
+8f73308a	ar-lein
+d9867a4a	AR-LEIN
+2db52a46	Nid oes unrhyw darwiadwr yn barod parhaol.
+702992c4	Rheoli modelau
+530aa88c	Pan bydd ystod
+ad4bbd04	Bob
+b2ff2b29	Nid oes
+77fde519	Gallwch hefyd ei drwego gyda'r llin ffoniadol ar ei uchod, a newid ei brif ar ei ben.
+1c5c36fb	Ar gael
+a5f1c79c	Cerdynau o fewn y sgwrs
+ecd3f19a	Cerdynau o fewn y gweithgaredd
+2b5e063b	Tynni unrhyw cerdyn gan ei fphoniad. Pan fydd yn cael ei droi unrhyw lle, mae'n ailadrodd ac gallwch newid ei gwynnam. Ar y canol cerdyn arall, mae'n newid lle, ar ben, mae'n symud i mewn.
+b8774cd0	Coelwch peth i'n lle
+193f4337	Dewis cordd
+984019e6	Sgawdd
+eda043e5	Mae'r cerdynau arall yn cymryd y lle cerdyn camuol. Gallwch hefyd chyloi cerdyn gyda'r tri ddɒt ar ei uchod.
+84fc954b	Arrangleniad
+09ea4ff9	Cyfeiriad
+cc7373e9	Cyfeirio
+af34335c	Rhwydwaith
+72e4a209	Mae'r cyfrifiadur hwn yn cael cyfeiriad rhwydwaith.
+70920613	Mae'r nodau lleol a'r peth i'r cyfrifiadur hwn yn dal yn gweithio.
+0b610402	Model AI
+93eb4cb3	Mae'r gair ar y uchod ddigydd yn cymwys y ddau. Mae'n sôn "Online" dim ond pan yw'r rhwydwaith a'r model AI yn iawn.
+6403136a	Cyfreithiodd {name} y {n}% o'r cyfarchiadau o'r wythnos ddarodiad.
+e094f737	Diwethaf o gysylltu: {when}.
+ca01ad2a	Mae'n cyflawni ei gweithredoedd drwy {host}.
+d34ead21	Mae'n dechrau rhaglen ar y cyfrifalen hon:
+14416cba	Ychwanegu {name}?
+13b8daf1	Mae'r plug-in hwn yn dechrau rhaglen ar y cyfrifalen hon. Mae'n cael ei ladaill o'r rhyngwlad a allai wneud popeth yr ydych chi allai ei wneud.
+fc1467ee	Ymddangosau'ch plug-ins
+29ac3006	Mae'r plug-ins yn rhoi NEXUS fwy o weithredoedd a cyfarwyddiadau. Gadewch ei ddweud beth rydych chi ei angen: Mae NEXUS yn dewis y cynllun iawn.
+d6d19f40	Din nhw plug-ins eto
+0127af9e	Ychwanegwch rhai o'r rhai o dan. Gallai'r unni ddifniwyd eto.
+bf9e4949	Mae'r modd lleol-pethog yn cael ei wasanaethu, felly mae plug-ins sy'n defnyddio'r rhyngwlad yn cysnu.
+5d2a8a05	Ychwanegu fwy
+a9dbb3b1	Dod o hyd yn y cyfrifalen
+07479d10	Anithau o plug-ins a wedi'i cynhyrchu gan eraill i ddelwedd AI.
+7589a310	Ffanol neu gyfeiriad
+51f754b4	Ffanol plug-in, y cyfeiriad o'r gwasanaeth, neu'r cyfuniadau o'r delwedd AI arall.
+4e2147ee	Croeso'ch hunan
+a513bfd6	Cyfeiriwch unrhyw gwasanaeth rhyngwlad gyda ffurfod bach.
+335bbe86	Barod i ddefnyddio
+cb3f23dc	Dod o hyd i plug-in
+3ff50c63	Sogediad
+126913a7	Ymddangos pob sogediad
+65798ad2	mae'n angen eich allwedd
+239b6c0c	Nid oes unrhyw plugin sy'n cyd-ghubwy. Ceisiwch y cywedol uchod.
+68935b7c	Rydych chi wedi ychwanegu holl phaentau.
+3013116a	Gwppaidu
+9258e3b8	Mae eich sylbair i'r gweithredoedd hyn yn cael eu anfon i: {hosts}.
+cf53f195	Mae'r plugin yn gweithio.
+293cb23b	DYCHREUOL
+290bc5a1	YMDDANGOS GAN CHI
+df1ae590	Mae'n dal i: {what}
+846ecd26	Gweithiwch heb ofyn
+a128b402	Os na ydych chi'n wneud hynny, mae NEXUS yn ofyn cyn i phaentau anfon neu newid rhywbeth, ac cyn bob gweithredoedd o phaentau rydych chi wedi'ch ychwanegu'n dy anodd.
+05dc6981	Cyfeiriwch eto
+d788c7ac	Cyflwynwyd y plugin. Gallwch roi'r ffeil i eraill, nid yw eich allweddau ynddo.
+a197a3d8	Wenors
+820786aa	Cyfiadau i {name}
+57734021	Defnyddiwch {name}
+2d66688e	Mae ei allweddau a cyfiadau yn cael eu ddifni.
+f7f62b49	Yn nes ymlaen
+2e6ade76	gall fod yn bot oer
+89cee5f4	Cymaddolwyd, wedi'i derbyn {k}
+f78d2c87	Mae allweddion yn cael eu cadw yn Rheolwr Credentialau Windows ar y cyfrif hon yn unig.
+b428d9b3	Cymerwyd {name}.
+e2e43eb3	Mae'r plug-in hwn yn dechrau rhaglen ar y cyfrif hon. Gall ei wneud popeth yr ydych chi allu ei wneud, felly cymerwch hi'n ymlaen dim ond os ydych chi'n hyderus â'i werddwr.
+82de6cd1	rhaglen ar y cyfrif hon
+6f9a1161	Mae NEXUS yn deall ei ffeiliau plug-in, derbynwyr MCP, a'r cyfuniadau o Claude Desktop, VS Code a rhaglenni AI eraill.
+e714d59a	Cymerwch cyfeiriad neu'r testun o ffeil
+69960bb6	Edrych
+7ccb86d6	Dewis ffeil
+44fc4b67	Y cywedl dirwedd MCP, lle gall unrhyw ymgeisydd i gyhoeddi. Nid yw NEXUS wedi gwirio'r plug-inau hyn, felly mae'n ofyn pob gryf cyn ei defnyddio.
+0bc4ca1e	Er enghraifft calenidar, marchnau, ddata
+3fa341cf	Ni ddilmwyd unrhyw beth
+3e4f6780	Ceisiwch eiriau Saesneg unig.
+adc589d7	Ceisiwch
+ee1cc402	Er enghraifft amstres bus
+03b5cc4a	Beth mae'n ei wneud, a pryd ydd i NEXUS ei ddefnyddio?
+e1031034	Er enghraifft: Busau nesaf ar oestog. Defnyddiwch hi i'r cwestiynau am busau.
+0bb6d984	Cyfeiriad y gwasanaeth
+66ab24e0	Golchwch mewn cawl beth fydd gan NEXUS ei llenwi, fel {example}.
+05b27778	Beth yw “{name}”?
+f7106c4d	Isodlawr i chosi
+2c4dbfa9	Mae'n anfon neu newidio rhywbeth
+c3eea61f	Mae NEXUS yn gofyn i chi cyn bob defnydd.
+95708061	Beth mae wedi cael ei anfon
+20d85316	Enw y ffynhonnell allweddol, os oes un
+cd1ac90c	Allwedd
+b3aa23a3	Pp blwyddyn
+e83d9196	Heddiw
+91f21316	Cymerwch rhif ddawd
+6f88c1e3	Pp allan
+84504ede	Gosod unrhyw beth am y ffeil hwn. Mae'r berthyniad yn ymddangos yma, gyda chynlluniau sy'n cyfeirio at y ddawd.
+ff73f6e6	Y rhan a wedi'ch gyfeirio
+8c120710	Beth ydych chi eisiau gwybod amdano?
+62625b69	Gosod am y ffeil hwn…
+c34dc255	Cyflwynwyd i'ch nodiadau.
+fa553fd0	yn dros ddifrif o minut
+6635cbeb	amros minut
+227cf047	amros {n} minut
+6ccb18be	Dyddiadau
+3e8b91ee	Cyfion
+b6686383	Cyfeiriadau
+9202088e	Cyfeiriadau
+37234bd1	Rhifau ffôn
+7decab7f	Heddiadau
+871f67c3	Cynnwysiad
+793b5d6d	Cymeriad o {name}
+a509e61b	{n} ddalwedd
+856c5927	Dod o hyd yma mewn ffeil
+cb88a42b	Lle'r blaen
+2f356e6b	Lle'r nesaf
+254b864e	Ffeil y blaen
+e3a48d8e	Ffeil y nesaf
+0aadc361	Ffenestr bachor
+d7e1fb19	Pleinio'r ffenestr
+950196fc	Gynlluniau
+b4a10f75	Dod o hyd i'r cynllun
+ad76b35a	Dewis y cynllun
+8570fe3a	Cymwyno'r zoom
+bb2c0f17	Gwdim naturiol
+a3583899	Cymwyno'r zoom
+1f337aa5	Golfa cyfan neu llawr llawn
+13f2879a	Cyflymu
+5c43cbaa	Yn ddiweddar ar faneu {n}.
+97efdde1	O'r deoch
+dfe703f9	Nosaw ynghylch rhan
+c80d2053	Dawdd rhwydo ar faneu, fformwliau neu rywbeth arall, a nosaw i NEXUS ynghylchu.
+61cbd5dd	Mae'n dechrau ar y faneu sydd agor. Mae'r llenyddiaeth a ddyfynir wedi'i bangori.
+35ba2d88	Geiriau yn unig
+1f0f9d08	Mae'n dangos y testun o'r ffeil yn unig, mewn y ffordd y mae'r model AI yn ei darllen.
+5d15ddfa	Agor yn ei gynllun
+22d11cb5	Nosaw ynghylch y ffeil hwn
+7cfd61b2	Nosaw
+2b760ced	Ar y cyflym
+6a494fba	Cyflwyniad
+ee203226	Slais {n}
+e0f82a3c	Nid oes unrhyw beth o ddarganfod.
+419eed08	Tynnwch yr hyn yr ydych chi'n chwilio amdano.
+3cb5f181	Dawdd rhwydo ar yr hyn yr ydych chi eisiau gwybod mwy am.
+0274af2a	Geiriau
+a7c3f998	Amser darllen
+a77b7d32	Dydy rhai gairiau yn y ffeil hwn. Gallwch fod yn dal i ofyn am beth mae'n dangos.
+61c56a94	Nid yw'r ffeil yn y lle oedd. Mae NEXUS yn dangos beth oedd wedi ei gynunio ohono.
+094d0c01	Gwihau lle mae
+da85fa8c	Mae'n cael ei ddweud yn fihle
+4dd870fb	Testun wedi'i dewis
+56ae3bfc	Ofyn...
+743dd6ef	I fy nodau
+de3bfdb0	Ni allai ddangos y llun hon.
+1fdaa851	Ni allai ddrawno'r dudalen hon.
+f97ba4f6	Dudalen {n}
+12172b60	Llun yn y ddogfen
+0ff01b6a	Nodiadau
+021ceae1	Dudlanau
+ce11bcc5	Y cyntaf {n} o {m} lledr
+3cba657c	{n} lledr
+3fd8d248	Cyfro
+48078dc8	Arfer
+5d7dbfdb	Llaethaf
+9487b22f	Uchel
+5a76e068	{n} gwerth wahanol
+0806d7b1	Clychwch lwcelyn i'w drafod a weld ei gymwyso.
+eba70066	Y cyntaf {n} o {m} ffeil. Chwilio i weld eraill.
+3677e7d2	{n} ffeil. Dewch i'w edasiadlu.
+d7b18b4b	Mae Windows yn chwarae'r fath hon yn unig mewn rhaglen arall. Defnyddiwyd y gairau isod o'i.
+0a6b8020	Cyflymder
+3866cfe2	Mae yn dal i'r wherod {m} ar weith
+f3da949d	Mae {name} wedi'i gyfuno a phwyso.
+a6f54640	Dydy rhai allan o'r pryd wedi'i coch. Cochynwch ef ar y dudalen yn gyntaf.
+32bbbab4	Oer, trwy'r rhyngwlad
+65a22c65	Google Gemini. Mae'n cymryd amstun o'r fain.
+fb79614a	Mae modd lleol-wyfrag wedi'i wasanaethu, felly nid yw rhaglen ar-lein yn cael ei defnyddio.
+018cf2f8	Dilynwch modd lleol-wyfrag
+770d4f3e	Oswdeo'r dudalen o Google a cyfrifolwch.
+7116ab11	Oswdeo'r dudalen
+4e1ed06a	Cychwynwch "Creu allwedd API" yno, yna cochynwch y allwedd.
+35bf79f1	Dilynwch yn ôl a cyfwynwch.
+b34a0288	Gludo
+a9af06da	Arall, ysgrifennwch y allwedd yma
+e9efc6ec	Allwedd API
+db89a899	Cysylltu
+0720e154	Mae cyfyngiadau OpenAI, Claude, Groq, OpenRouter a eraill yn gweithio yma hefyd. Mae'r hyn rydych chi'n ysgrifennu yn cael ei anfon i'r gwasanaeth, ac gall Google ei ddefnyddio i'w gwella gyda fyfydd cyfrei.
+ab3de9f4	Cyfadaf, ar y cyfrifawn hwn
+58d30561	Mae'n gweithio heb unrhyw internet. Mae NEXUS yn cyraedd popeth ei hun.
+8a9b2ab6	Gallwch chynu defnyddio NEXUS. Os yw wedi'i cau, mae'r lawr yn parhau ar y dechrau nesaf.
+8285e8fa	Model
+74fda2ac	Cymerirynnol
+6f6e8bf2	Mae'r cyfrifawn hwn yn cael llawer o gymunedau neu gyfartiad cyfderol i'r model hwn.
+e055844b	Cyraedd i mi ({s})
+cf96dbf3	Model cyfrei o Alibaba (cyfrifolwch 2.0) a'r enjin llama.cpp, bobl wedi'i cyflawni gan checksum. Nid yw unrhyw beth rydych chi'n ysgrifennu yn gadael y cyfrifawn hwn.
+ef67bdec	Nid wedi'i ddangos. Mae'r modelau ar y cyfrifawn hwn yn dal i'w gweithio.
+83a3b800	Cyfathrebu cywig
+f1e5ae0f	Cyraeddwyd a penodledig.
+2c9fac75	Mae'n angen i chi siarad yn lle ysgrifennu. Mae model ar-lein yn dod â'i hun.
+013d6ddd	Lawr ({s})
+c7f41969	Micrôfôn
+0abaed3f	Dod
+c131dc4a	Nid cael micrôfôn. Mae ysgrifennu yn gweithio hefyd.
+d75aad01	Gleision cyfmain
+e2e5e671	Mae dim ond {s} yn cyfderol ar y disg.
+f8a66fd7	Mae NEXUS wedi'i baratoi
+bb8c6c4a	Mae {model} yn ateb, {where}.
+e7e63923	trwy {name}
+fc9fd0f9	Anfonwch fy nghwestiwn
+6df29b97	Gwylir hefyd
+9632c2ee	Bethrei NEXUS i fod yn taylach
+0837a3d6	Cyfeirio
+1a1d17e8	Peidiwch â ddangos hyn ar y deochain
+0c06d73e	Ymddangoswyr cyfarchodol
+ea76624f	Mae NEXUS wedi dod o hyd i {m} a'i defnyddio.
+d846cabe	Cynllunio'r model AI: {p}
+6a4b49dc	Nid yw NEXUS yn gallu ateb hi'n ôl, oherwydd nad oes ganddo model AI.
+98bfff6f	Cynllunio
+98ea969b	Cyflwyno'r cywirdeb
+f8f61215	Cyneirio'r gwestiwn trydodiad
+c9b37cc8	Cynllunio
+dcee83c0	Isodoli
+0ff87f71	Ychwanegu |2|Cyfyngu |3|Prif |4|Sônio |5|Esgain |6|Gwylio
+74642b7a	Cyfyngu
+6e230e94	Diweddaroset
+a7c14202	Mae'n dod o hyd i sgwrsioedd, gwaithiau, nodiadau, digwyddiadau, ddogfennau a'r holl cyfarwyddiadau o NEXUS.
+19e3186d	Chwilio...
+2b54531c	Chwilio sgwrs, gweithiau, nodiadau, gweithgaredd a cyfarwyddiadau
+d84134ed	Hysbysiadau, mae {n} angen sylw
+381d190f	Hysbysiadau
+6838e4de	Agor y gweithgaredd. Mae'r rhif yn cyfrinod rhagdynt yn ystod y cyfnodiadau a ydych chi wedi'u gweld.
+4b058728	Gosodiadau
+b01ecacf	Modellau, cyfôn, ymddangosoldeb, cyrraedd, cywaldat fod yn, cyflymderau a diweddaru.
+d5430519	Cyfathrebu: {name}
+cd17328e	Cyfathrebu
+e53ee0f4	Dyfyn eich enw a'ch llun, fel y mae'n cael ei ddangos yn y sgwrs.
+5b0d158c	Popeth ar y llyfrgell. Rhaid i chi dewis pa rhai gartodau sydd yma.
+413fe054	Yn eich sgwrs gyda NEXUS, wedi'i ysgrifennu neu ei ddweud.
+b082350f	Sut mae'r cyfrifiadur hwn yn gweithio, yn fyw ac ar ôl amser.
+c68d509e	Popeth beth a wnaeth NEXUS, gyda'r amser a'r manylion.
+d08919c3	Llywodraeth
+f7e7b262	Drag i symud y cyfathrebu cyfanbarthol
+51707928	Prif
+558413c8	Cyfathrebu holl
+0e48355b	Chwilio, newgreanu, pinnu, sgrafu mewn ffolderau, cywerthu neu ddifni.
+eaa2bc0f	SGYRSIAU
+9b41685b	Enw a cyfarwyddiadau i “{name}”
+2f38cfdb	Beth yr ydych chi eisiau gael i NEXUS ei ddod yn ymwybodol yn y holl sgwrsiau o'r folder hwn.
+0ec36021	Sgwrs newydd mewn “{name}”
+c88fc7cf	Bydd eich sgwrsiau yn ymddangos yma.
+3972b995	A-bairr NEXUS
+a1d697ed	Rhbiad, cychenidio, a datblygiadau.
+b3cc430f	Cystatodol model AI
+660ec0f4	yn barod
+ef402832	Lleoliad cyfrolch eang
+27058882	Lleoliad cyfrolch bach
+4220c9fe	Mae'n siŵr y rhai sgwrsiau a'r sgwrsiau ar y chwithau i iconau, neu'n agor nhw eto.
+49815179	Ar weithloedd
+a3f8077f	Cyflawni eich gyfleoedd
+6ef27cbf	Cysylltu â'ch AI
+eb9ed0ff	Croeso yn ôl, {name}
+11827bdc	Mae NEXUS yn dechrau
+cf936b69	Un munud...
+468242dd	Cadw'n meddwl
+3c88b4f7	Sônio
+740baeaf	Cadw'n ysgrifennu beth rydych chi wedi dweud...
+a8883ef0	Cysro
+24c5991f	Anfon nawr
+856a85a2	Dw i'n glywedchu. Mae cyfnodyn byr yn ei anfon.
+8765c458	Meddwl nawr. Mae cyfnodyn byr yn ei anfon.
+d7611801	Un munud.
+dab7d119	Cysro'n groes y cyfarfod.
+4a5190f5	Diweddolaeth sgwrs
+72ea4baf	Mae eich gairiau ar y clipboard.
+650e72a3	Ddictio
+cf348563	Egolledig hynny
+9f29d8d6	Meddwl. Mae pob cyfnodyn yn ysgrifennu fersiwn lle mae eich cursor.
+b85da36b	Yn ysgrifennu…
+aa5b1da8	Gan ddefnyddio "um", gyda pwyntiau
+4eafbcaf	Mae'r testun ar y clipboard.
+1f2a18ec	Nid oes dim ond rhywbeth wedi'i gymeru. Dymchreuwch beth ddylai NEXUS ysgrifennu, ac mae'n ymddangos ar eich cursor.
+e43cd098	Yn gweithio arni…
+e4d54f63	Cyfwyno
+0f317948	Yn ychwanegu
+58fb56ef	Efferth
+be773fd6	Arloes dymchreuol beth i gyflawni…
+4c9ee9ba	Er en egegymrach: e-bost cyfnewchol sy'n gofyn am dydd off
+c42bdd60	Beth y bydd gan NEXUS ei wneud
+41d0c56b	Hynodi
+8e2f9a9d	Dewis y ffenestr
+c8e05453	Dragwch ef unrhyw lle. Cliciwwch i'w agor eto.
+a9e8c7c5	Dragwch i symud
+50fab492	Gymorth parllen
+4b7aa7f2	Cyfnodoli i ffon
+26df2e16	Mae NEXUS yn aros ar y sclwyd fel buton cyfodol bach ac yn deimlo a siarad.
+5e521e0a	Canlioli pob cam
+22cc43ca	Clicowch y cyfarfod a siaradwch, neu ysgrifennwch isod.
+5858a554	Arloeswch yma…
+975d46f3	Coelwch ef yn ôl i'w lledr
+1dab72ed	Symud i'r chwael
+7537c526	Symud i'r ddu
+924a317a	Coelwch ef yn rhydd
+d5aae6cc	Lleoliad i'r blaen
+76ba4729	Cymer
+85eeaaff	Coelwch i'w ddod i'w unwig
+64cb88d2	Mwy fawr
+3dfa3cdb	Bachorach
+7c6c4fef	Chryfodd y rhaid hon
+cfc8f3c3	Dewis rhai rhai...
+f9a6312b	Mewnion i'r rhaid "{name}"
+bd5eedc9	Mae "{name}" wedi'i chryfodd.
+71fd4acf	Dadwneud
+c63563cd	Sgwdedd cyflym. Mae'n cael ei ddifniant pan fydd NEXUS yn cau.
+5ed1ad94	Rydych chi nawr yn y branc.
+0c5667c2	Neuad enw sgwdedd
+b0b13f81	Ddfwno
+d4479a34	Ddfwno
+0fd3d5fb	Ynodi i folder
+7a8f26cf	Enw'r folder (blyd nawdd i ddim)
+7f2c2a34	Ynodi
+69a45d3e	Cywerthu fel Markdown
+d333dd9e	Difeinio'r sgwdedd?
+c4b2d066	Bydd "{title}" a'i neges {n} yn cael eu difniant yn gyfarchod.
+ac259973	Offechu sgwdedd ar gynt.
+0f379f4a	Dydy rhwngod yn ddim eto.
+bbbba2e1	Gwychwynwch y icon
+6e2f0950	Cyflymder siarad
+145497e5	Cyfarchwyd o'ch negesau wedi'i cadw.
+de060bd8	Cyfarchwyd. Mae'n ymwelitho yn y gwaith cyhoeddus o dan Cadweddol.
+a341722a	Nadafannu rhai yn y berthyniad cynderon.
+b92313e6	Cyfarchwch hyn mewn rhai sylwarau.
+9b56b3c2	Esboniwch hyn mewn gairiau syml, gyda chyfathreimun.
+d8cff534	Dobrech wybod mwy am y pwynt mwyaf pwysig.
+d81fd118	Beth fyddwch chi'n wneud wedyn?
+0694716a	Mae'r berthyniadau yn cael eu darllen yn awtomatig.
+39130352	Nid yw'r berthyniadau yn cael eu darllen yn awtomatig eto.
+94364923	Mae'r cyfeiriad wedi'i gwneud. Mae'r canlyniad yn y gweithgaredd.
+02637fb2	Mae'r cymorthwyr a'r gweithgaredd â llyfrgell o ddodaeth.
+a11fb11c	Darllenwyr byw ar y cynghanedd hwn
+7f97e88c	Ychwanegu gwaith
+f0424499	Cadw nodiad
+0d7ebdd2	Gofynwch i mi, er enghraifft 10m Stretch
+42795d36	Cadw ffeith am sgwrsau diweddar
+a22de0a4	Beth yw'r pwysigrwydd heddiw
+8140bab8	Dechrau sesiwn cyfarwyddyd
+7371ed97	Siarad â {name} heb ysgrifennu
+a471add7	Gynnau atodunedr o'r sgrin
+5bac5ef4	Coed y testun a cael ei coch
+b13222ac	Cyfathreimiad nad yw'n cael ei gadw
+66ea4a42	Cyfarwyddiadau hollol
+fde2f81f	Dydy rhai testun ar y clipboard.
+1c858754	Esboniwch y cod
+5549070e	Esboniwch y cod hwn yn rhagdd
+ab3be7dd	Gynnau'n fwy bot
+a9f3eb02	Cyfieithiwch yn gweithiau
+1e33456a	Esboniwch yn gymplaeth
+94a3b500	Yn mynd i'r dyfnder
+1dcca98d	Beth dilyn?
+951d0cd3	Ymddangoswch {n} gweithiau?
+ff763dee	Ymddangoswch gweithiau
+93ae68c7	Ddoe
+4d56d846	Yfory
+8ef401b7	Mae popeth yn dychwelyd i'r lle.
+acec7179	Cyflwynwyd y llechwedd.
+90c84d42	Mae'r llechwedd arfer yn dychwelyd.
+8f62103e	Yn wytnant y model y cyfleoedd diwethaf.
+33558c7e	CYNNAL
+d4ca83ad	Mae'r model yn dechrau gyda'ch neges nesaf.
+cdda2cd4	YN BAROD
+f73d8dd4	Mae {name} wedi cael ei sefydlu. Mae'n cael ei hysbysu gyda'ch neges nesaf.
+06b6a1c0	CYMERIAD
+e131889d	Nododd {name} nad yw'n gallu ateb am honno. Mae hyn yn bryder ar ei ochr a'n mynd yn rheola'n gyflym. Mae NEXUS yn gwirio eto ar ei hun.
+e0819448	ALL-LEIN
+0f49d818	Nid yw'r rhaglen sy'n cynnal y model lleol yn ateb.
+1416f5d5	Dydymos yn ddim o fwyaint, ac mae'r model hwn yn cael ei cyrraedd drwy'r internet.
+7e4f83d3	BLOCUS
+a6f68efb	DIM MODEL
+2c2801fb	Nid oes unrhyw model AI wedi cael ei dewis eto.
+6b9dd82c	Nid yw {a} yn gallu ateb ar hyn o bryd, felly mae {b} yn helpu. Mae NEXUS yn dychwelyd i'ch dewis ar ei hun.
+bc3b88aa	Ar-lein
+c47c37c8	All-lein
+ed8f55d4	Dydymos yn ddim o fwyaint. Mae'ch model lleol yn dal yn gweithio.
+705f79e1	Dydymos yn ddim o fwyaint. Nid gall y modelau ar lline ateb nes i'n dychwelyd.
+fc161038	AI yn gwynnol
+758b31c0	AI o'lline
+f46384d3	Mae'r cyfeiriad internet yn gweithio, ond nid yw'r model lleol yn ateb.
+cfbe93bb	AI wedi'i blloco
+d0da6f6d	Mae'r cyfeiriad rhyngwladol yn gweithio. Nid oes unrhyw nodel AI wedi cael ei dewis eto.
+f9dfb89d	Mae'r cyfeiriad rhyngwladol yn gweithio a mae'r nodel AI yn barod.
+7fadd481	Mae cyrraedd y microfôn wedi'i blloco. Cau'n caniatâd yn Set Rheoliadau Windows, Cynrwiad a diogelwch, Microfôn.
+7bcd5d33	Nid oes unrhyw microfôn cael ei ddod o hyd.
+8eb7dab4	Mae cyderchigion cywedlunedd yn ei angen nodderol gyda clef, neu lawnlwyddiant cyfarchodol o'r lwyfan. Agor Set Rheoliadau, Sŵr.
+135e1bcd	Nid oes unrhyw un wedi siarad, felly mae'r microfôn wedi'i cau eto.
+82949488	Mae'r cod yn cael ei ddangos ar y sclwyd.
+adca3024	Mae'n yna sŵr wedi'i cynhuno i {language}. Gallwch ei lawnlwyddo yn Set Rheoliadau, Sŵr.
+af2686d1	Nid oes unrhyw sŵr rhyngwladol y gall ei cyrraedd ar hyn o bryd. Mae sŵr Windows yn siarad nes bydd un yn ôl.
+72a2347a	Mae'r sŵr o {a} wedi cyrraedd y cymadrodd eich clef i'r dyddiau. Mae sŵr o {b} yn siarad yn lle hynny.
+aa4654a4	Nid gall y awdydd cael ei chwaraeiddio.
+381f6ed9	Nid oes unrhyw sŵr cyderchigion wedi'i gosod mewn Windows.
+b03407a9	Nid oes unrhyw sŵr ar y cyfrifalen hon sy'n siarad {language}. Gyda cyfeiriad rhyngwladol, mae NEXUS yn ei darllen o'r lwyfan.
+599b0445	Rhodd rhywbeth yn ddifrifol mewn y hanfodol
+1a43a2ac	Cyflawni
+ca2e3400	Cyflawniad y system wedi'i gwhertho'n llwyddiannus.
+3862087d	Lwybr digwyddiadau
+5454ca6a	Nid oes unrhyw digwyddiadau yn cyd-ghonomyr
+a29bda24	Mae cyflawniadau system, negesau, gwaith a warniadau yn ymddangos yma wrth i'rionedd ydynt yn digwydd.
+ee76844f	DIARLIECTAU SYSTEM
+99244977	Cymerwyd y gweithgaredd.
+2f9f1aec	GWEITHGARWCH
+b31b1024	STRAEM CYNGHAENYDD NEXUS
+2c8a2b36	Chwilio a filtro
+1ec75bec	Dod o hyd i wirionedd gan wybodaeth, rhaglen neu ddato.
+e86349d3	Cyhoeddi
+ff3c008d	Cymeru fel CSV
+17cb7691	Cymeru fel JSON
+c788c586	Dod i ddallu'r llyfrgell dyfniadol
+cd3bcc0d	Deidio'r llyfrgell dyfniadol i fod
+eb446100	Mae newidi wirionedd yn ymddangos yma ar ystod ei digwyddiad.
+cfa32b9b	Cleirio'r Gweithgaredd
+1697861c	Dinebannu'r rhai o wirionedd, ar ôl ofynchu chi. Mae sgwrsion a thaler yn parhau.
+fab7f0f3	Cleirio holl gweithgaredd?
+925d1087	Bydd pob wirionedd a gyflwynwyd yn cael ei ddinannedd yn ddosbarth. Nid yw sgwrsion a thaler yn cael eu effeithio.
+ff36a250	Hywidyddiaethau hollinol
+24f5d5d0	Rhan ddato
+77399ff3	Any ddato
+ba4b8279	7 dydd
+49d99847	nid yw ei allwedd wedi cael ei derflego
+a5d24a33	nid oes rhagwyl arall ar eich allwedd
+e09d3847	nid oes ei gyfarfod eto
+5ba69a11	gnydau wrth y cyfathreftio
+fcde5a01	mae'r cymadl eich allwedd wedi cael ei cyrraedd ar hyn o bryd
+4ecd182b	mae'n ymwneud â'r ychwanegiad
+e6b5db93	ni allai cael ei cyrraedd
+9a5e00f5	mae'r sgwrs yn rhy hir o wrth ei fod
+66ec757d	mae'r modd lleol yn cael ei wasanaethu
+b17cf7d8	nid yw ei gynllun wedi cael ei cynllunio
+3c564bba	nid yw'n derflego'r cyfarchiad
+df54f508	Gweithio
+539ee895	Afnodoli eich cymeriad
+56d6cf67	Diarllenwyd
+72101bbb	nid yw {a} wedi adwnella: {why}. Gallwch ei gadarnhau yn y Cyfconfirferiad, Cyflenwyr AI.
+bc142250	mae {b} yn adwnella i {a}
+fea49af5	Codi darllen
+ba7aee6f	Cadw neges
+d5d8a4cf	Cyflawni eto
+066ab176	Cyflawni'r ymateb hwn eto?
+be2f7302	Bydd ymateb hwn a'r mesuadau nesaf yn cael eu cyfdatblygu. Defnyddiwch brin i gadw nhw.
+869d262f	Deiliab o'r de thân
+af92a0a4	Cadw fel nodiad
+e0ac523c	{name} ar {time}
+b1f9eff7	Gweiniadau mesụd
+1795b591	Meddwl...
+8e2e13e7	Ystyriaethu
+3ad2e540	Mae NEXUS yn meddwl
+75405be0	Cynllunio'r cyfnis...
+ac39ad97	CYNHADLEDD
+0d34ae95	CYNHEIRDDIAD
+76984918	DIM ENGYRHYDIAD
+d7e8fab4	ANGHYWIR
+fa51f92e	STOP
+3306b1a2	CYMERWYD
+04c83daf	Gwheru holl
+d7dd5338	Cynnyrchu'r cyfnis a ddangos ymateb cyfan ar unwaith.
+6452aebd	Gwheru Mwy
+d6e9bfad	Gwheru Fawr
+276ba7f7	Ffethodau i ddali
+e13c8d17	Sgwirio a oddefael
+bfeb2eea	Sgwirio neges
+1cdfe80c	Byrynir neges ychwanegol.
+121c8c1e	Oddefael
+e9a3961a	Helo {name}! Dw i'n {bot}, eich trợ AI. Dw i'n yma i helpu â'r cyfathrebu, cyfathrebu, cynllunio, codadu, a mwy.
+c3472c71	Helo! Dw i'n {bot}, eich trợ AI. Dw i'n yma i helpu â'r cyfathrebu, cyfathrebu, cynllunio, codadu, a mwy.
+45cb6570	Mae'r sgwrs hwn yn dechrau yn y folder “{name}”.
+cd22d4fc	Cyfieithiwch model AI i dechrau. Mae cyfarwyddiadau fel /help yn gweithio eisoes.
+81b4a712	Cyfeirio model
+df23dd6f	Beth fyddwch chi eisiau gweithio arno heddiw?
+cbe7b7ea	Dod o hyd yng nghwrs hwn
+ed054c87	Din nhw ddod o hyd
+ca660309	Cymorthiad blaenorol
+2e113a49	Cymorthiad nesaf
+1d3e3ff7	Cyfeirio at neges blaenorol
+fdbcfc86	Sgwirio at y neges olaf
+f2394270	DIM MODEL WEDI'I DEWIS
+3922c5c0	RHEOLREFN HOLLGWNOL LLEOL
+79c6bf2a	RHEOLREFN HOLLGWNOL YN Y NWY
+edd1876c	CYFNOD AI
+48bea6ce	NID WEDI CAEL EI GYFEIRIO
+53a49a10	RHEOLGAR LLM LLEOL
+80771cfa	MODEL
+439d86d4	Y model sy'n ateb eich negesau. Gallwch ei newid gyda'r cyfad defnyddoedd o'r statws.
+43c06abc	Cyfeirio
+90bd9f58	LENIAD CYFEIRIAD
+d6c4ad71	Cyfernau'r testun y gall y model ei gael yn unwaith. Mae token yn cyflebu tri pumpar o gair. Mae negesau cyfnodol yn cael eu gadael pan fydd y sgwrs yn tyfu yn fwy na'r cyfart.
+d945d814	Cyniadol
+fb4932f7	YMATEBION
+8f79e623	Y atebion a wedi'ch derbyn mewn holl sgwrsau.
+9f2cd159	AMSER RHEDEG
+d23e5a32	Cyferbyniad y cyflenwyr hwn yn y ddydd saith o'r diwethaf. Mae pryderau rhyngwlad eich hunan yn cael eu cyfrif hefyd.
+d810d104	Nid wedi cael ei mesurio eto
+bd304b41	STATOD SGWRS
+c7555221	Sgwrsau Cyffredinol
+ef6d2a10	Sgwrsau wedi'u stori ar y cyfrifiadur hwn.
+c69dc346	Negesau Cyfderogedig
+9cb953d0	Eich negesau a'r atebion gyda'i gilydd.
+429eaf67	Amser Atebion Cyfderogedig
+1cf2e12e	Amser o'r anfon at y ateb llawn. Mae modelau lleol ar gyfrifiadur llawer yn ei gwrandn. Nid yw'r deimlad i'ch cydwanu yn cael ei gyfrif.
+e89ce9d2	Taux o Berffaith
+91462981	Rhann o gofyniadau a endo â berthyniad.
+5848d53a	ASSISTANT AI {name}
+6b18eb55	CYNWYD, WEDI'I DDIFLASU AR Y CAU
+9aff19c9	Siarfaenol newydd cyfadafanol
+cca14405	Cyfadafanol nad yw'n cael ei gadw. Mae'n cael ei delio pan fydd NEXUS yn cau.
+76ec545e	Lleoliad cyfadafanol cyfyngedig neu laethog
+e686d5b2	Mae NEXUS ar ôl a'i gwylio'ch system. Mae rhwydweledd lleol yn dal i fod yn gweithio.
+7295751c	Mae NEXUS yn gwylio'ch system. Cyfieithiwch rhwydweledd AI i symud yn siarad.
+fc7c69ca	Mae NEXUS yn gwylio'ch system. Mae'r darbenydd AI wedi'i ychwanegu am wherim a'i bhendi eto'n awtomatig.
+13c9974f	Mae NEXUS ar ôl a'i gwylio'ch system. Yn barod i helpu, ateb, a wneud pethau.
+8ea4428e	Mae NEXUS yn gwylio'ch system. Bydd y rhwydweledd AI yn dechrau pan fyddwch chi'n gofyn rhywbeth.
+3e53ba9a	CANOLR Y CYFARWYDDIADAU AI EICH
+b8b71563	SYSTEM AR ÔL
+843884ef	SYSTEM AR-LEIN
+22cf4ca0	LLINELL AMSER
+bb627aef	Rhanbarth y taimlin
+ed653c72	Dim beth wedi'i cynllunio.
+dc102cf9	Dechrau gwaith
+496159f1	Gweithgaredd y ddisk
+813ebaea	MONITOR Y SYSTEM
+924010f2	Agoroli Ystamol
+0431087a	Storial y rhanol. CPU nawr {cpu}, eiddo {mem}, dysg {disk}, rhwydwaith {net}.
+9b6c02ea	GORCHMYNION CYFLYM
+02a0823e	SGYRSIAU DIWEDDAR
+fc94ca24	Din synhadau hi'n ôl
+cb8a64fd	Gosodwch unrhyw beth i NEXUS isod i symud un.
+740f2048	Defnydd
+c33e4eae	COF
+cf150a46	STORFA
+eef6e76e	BATRI
+54ddeb72	Cyfunedig
+dd1d5397	Din battery
+292f32e3	Mae holl gartodau wedi'i chryfderu
+b6f603d9	Tref i'r tywydd
+7eef5196	I'r cyflwyniad dyddiol. Mae'r enw yn cael ei anfon i Open-Meteo pan fydd y tywydd yn cael ei ddangos.
+2e4705a5	Er enghraifft Lisbon
+508a5841	Iaith a lle
+00c560ff	Ond 200 iaith, o Afar i Zulu.
+bb8d1b9f	Ffformat amser
+a9cbac3a	Dyfynnyddchiad
+2db11ae8	Enw'r dyfynnyddchiad
+6277ad5a	Cymerir yn y sgwrsio. Mae'r geiriau dechrau cywedlaeth yn ailgael "Nexus".
+7fc37623	Rhagleniad y atebion
+c0cc603d	Cytbwys
+63dd1ab9	Furt digon a'n gyflym
+1d9e429e	Mwynheimus
+f838ade2	Cynllunol
+931c451c	Dysgynnydd cyfyrdd
+a9952b88	Creadatif
+0a8987c5	Sugno fforddau i barhau
+2b11376b	Bwrddau bach o dan y cyfarfod mwyaf diweddar.
+ab8e924a	Dechrau
+bd01d08f	Scryn y cyntaf
+11f6d87b	Dangosfwrdd
+da502cc7	Cynorthwyydd
+8f3184bc	System
+4f5b380d	Animasiad cyfeirio
+bf2098b8	Dechrau gyda Windows
+42ab5b28	Dechrau wedi'i chyryddu yn y traysystem
+edc84236	Mae hyn yn cael ei rhoi pan fydd NEXUS yn dechrau gyda Windows.
+031cea9e	Cadw yn cynrychiol pan fydd y ffenestr wedi'i cau
+6638e314	Mae NEXUS yn aros yn y tray system, felly mae'r cofion yn parhau i'r gweithio.
+f6d019f2	Hysbybtwy safonau Windows
+ada3127a	Datgolwch i mi wrth fod ymateb wedi'i gadw yn y sylwedd
+4ef0ddc5	Cyngorion
+07ca54f5	Tônau llachar i fhbarhadau, gweirio a chronau.
+478503eb	Canllaw
+e330a337	Cyfunedig. Mae {n} model ar gael.
+7d1bdd28	LLEOL
+7ce203fe	CYFARCH
+99de775b	Mae ei cyfuniadau cyfeiriad a allwedd API wedi'u ddiflasu. Mae sgwrsion yn parhau.
+6c7ad6ab	Ailiedig gan y modd lleol-wyfrag.
+27e7d69c	Puntfa
+17e29b94	yn cael ei stori mewn Rheolwr Credentialau Windows, yn dyfyn {k}
+967a8349	Cynghori allwedd newydd i'w cyfherenu
+9dfa5840	Cyfniwch eich allwedd
+e0f3b6b7	Cymerwch y cyfeiriad
+8be4effe	Cyfherenu allwedd
+0f070a17	Model cyfudiol
+a37c3866	Dewiswch...
+76898de6	Nid yw'r darbenydd hwn yn cyhoeddi galluoedd. Yn cael eu cymathu o'r enw model.
+274f2b7d	Darbennyddiau
+c599a550	Cyderodod y darbennyddion ar-lein'n derbyn y negesau, ffeion a canlyniadau tyfau o sgwrsiau sy'n defnyddio nhw. Mae'r darbennyddiau lleol yn cadw popeth ar y cyfrif lenwir hwn.
+dff28088	Pan na allaf model gyfreithu
+34115895	Cyflaw i model arall yn awtomatig
+69218e59	Mae model ar-lein yn cael ei dilyn gan at bauf dhwedu model ar-lein arall o'ch darbennyddiau, nid oes un ohonynt yn ddrwgach, ac yna gan y modelau ar y cyfrif lenwir hwn. Mae model lleol yn cael ei dilyn yn unig gan eraill lleol, fel ei fod sgwrs yn bryfaddwy yn ddim yn mynd i'r arlein. Mae pob ymateb yn dweud pa model a ysgrifennodd hi.
+5afedad7	Cymeriad
+46808f2f	Ymdrech y syniad
+75fba398	Ar gyfer modelau sy'n syniad. Cynhelach yw'n llawer ac yn fawr.
+eca203d3	Cyfarchiad model
+b1dd9521	Is
+09be5f96	Canol
+be0a061d	Dau
+47e978a9	Mae'r is yn fwy dibynadwy. Mae'n cael ei ddefnod gan modelau na'chwanelodd hi, gan gynnwys modelau Claude cymwys.
+68afc509	Ymateb mwyaf hir
+8b88de0b	Personoliwch a cyfarwyddiadau
+95a14352	Cymerwyd i bob sgwrs.
+b2f589a8	Er en eihyd: Dewiswch yn byr. Esboniwch y cod yn rhagdd.
+b6e0937b	Rheol cynhwysnol o NEXUS
+de4b2e45	Un penfi yn gosod popeth y mae model cyfrib yn ei angen. Mae'n yn fwy bach na rhai rhagraun ar gyfer AI lleol.
+543a0e8c	SYDD WEDI CAEL EI ARNDWIDEGU
+315033ef	ACTIF
+1caf5a04	Gallwch ei gosod eto unrhyw pryd.
+6b93c9d0	Gosod ({s})
+b3041acc	Gosod {m}?
+0d692689	Mae hyn yn lawru amstrewi amstrewi o {s} o'r llyfrgell Ollama swyddogol.
+37d5b10f	Mae hyn yn lawru'r model o'r llyfrgell Ollama swyddogol.
+9b2951ac	Mae NEXUS yn ei hyrwyddo gyda'r gwestiwn ac yn ei wneud yn model gywir. Gan ei gosod, mae'n cytuno â'i cyfreithiolus.
+81789fcb	Nid yw Ollama, y rhagran sy'n ei rheoli, yma'n ôl. Mae NEXUS yn ei gosod yn gyntaf (amstrewi 2 GB mwy).
+b50cbd40	Gosod
+d300f7e8	Mae {m} yn y model gywir nawr.
+ff796ccb	LLAWER O GYNHYRCHION
+469a199d	CYTBWYS
+ca33a2ac	GŴR ANSAWDD
+10605a1a	Cyfyngiad da
+31953d77	Cyfyngiad da
+72b219ab	Bydd yn ddrwg
+4e6387ed	Nid oes cyflenau hafaliad
+fa0d176a	Ymddangos y cyfrifalen hwn
+84e9f1ae	cof
+8b702f7d	{n} rhydd ar y dysg
+ab211074	Programau eraill ar gyfer AI lleol
+0ca9419a	Yn cynnyrchu, {n} model
+8102634d	Cymeredig, nid yn cynnyrchu
+538c8aac	Nid wedi'i cymerado
+ee3fbfc3	Cymeru Ollama?
+18e5cb12	Mae NEXUS yn lawru'r cynllunwr swyddogol o'r cyhoeddiadau GitHub Ollama (am 2 GB), yn gwirio ei checksum a'i cyfnod cyhoeddedig, ac yn ei cymeru i'ch cyfrif huser.
+8cbb7b03	Dechrau ei wybodaeth lleol mewn LM Studio.
+1f01df71	Chwilio eto
+a42aa979	Modelau cymeredig
+53cda880	CYFLAWNIWYD
+3039287f	Diweddarir {m}
+e4b332b9	Mae hyn yn rhyddhau {s}. Bydd y cyfathrebuon eraill sy'n defnyddio Ollama yn colli'r model hefyd.
+2c21b76b	Nid oes unrhyw modelau lleol eto
+51e79839	Dewiswch un o'r isod. Mae'n parhau i'r gweithio heb gyfuniad rhyngwladol.
+d63d793b	Mae'r modelau yn defnyddio {s} ar y dysg.
+3cd449ee	Sydd wedi'i cyllunio ar gyfer y cyfrifalen hon
+6964bb19	Lawrlwytho
+1206391b	Memoria ofynwyd
+5e828386	Cyflymder y bymod
+5aea8c26	amros {n} token/s
+540c172d	Cynlleithiau
+bde64e3e	testun
+58c031d4	Cyfrifoldeb
+68a76241	Cymerwyd
+7f26d281	Mae'r cyflymder yn cyfrifoldeb o dylunio cyfathrebu eiddo, nid cyllau.
+8bdedc96	Dewis cynlluniau yn unig
+8e4ffdf2	Dewis holl gyngorion
+5e5fd281	Model arall, er enghraifft qwen3.5:9b
+e7f0c23f	Enw model arall
+8ad6f041	Ffais model
+a4868d0a	Gall ddod cychlad refnau GGUF yma i'r Ollama. Mae folder LM Studio yn cael ei gynnwys yn awtomatig.
+25cbc9cf	Cymerwyd {m}.
+de73bb88	Ychwanegu folder
+756aa7cb	Amser cynllunio
+b4b0971e	Dechrau Ollama yn awtomatig
+9e9a559e	Dim ond pan mae model lleol yn gweithio. Mae NEXUS yn nawrthu'n ôl pan fydd yn cau, os nad oedd yn gweithio eisoes.
+3baff198	Leniad cyfaddefn
+34fd903d	Cyfreith ynghylch y cyfathrebu y gall model lleol ei weld. Mae mwy yn fwlogi mwy o eiddo.
+efbf31af	Cadw'r model mewn cofir
+af943fd0	Cyflwyno ar unwaith
+acec3801	5 munudau
+80e4b47f	30 munudau
+dbed26fe	2 awr
+c303739d	Ato casslo
+6a49a9ec	Tynnu graffig
+dd3fdb18	Mae'r awtomatig yn ddelio i'r cyngor cynghigion.
+616a6784	Awtomatig
+0dfb88f7	Prosesor yn unig
+0fde0947	Pannau'r grawn graffig
+1a29ff2a	Lliwiau
+a6478e7c	Gwdim
+6be1467a	Yn gydweith â Ctrl a'r rhywfedd, Ctrl+Plus a Ctrl+Minus. Mae Ctrl+0 yn dychwelyd at 100%.
+5a602a59	Yn gyflicodau yn unig. Mae'r cyllun yn gadael lle ar gyfer nhw.
+8f067d51	Yn symbolau yn unig, ar bob lle yn NEXUS.
+cb2d14ec	Gwediad y negesau
+b89ead86	Cymfyngedig
+77501a0a	Lleithio
+f0582e90	Gwediad cyfan
+e3b6de70	Golau a hwyth
+fd560de5	Cyflymder y glaw
+47318a8a	Animeisionau
+a8f2bb22	Glob
+45622416	Mae glob cyfathrebu yn defnyddio yn ddifrifol o werthwyr.
+361987ac	Gabalus ansawdd
+6dbf9171	Yn ddiffynnu
+0dc6b4aa	Ond
+d612af87	Defnyddiwch y gartref grafigau i ddrawno
+f628ca7b	Mae'n cael effaith ar ôl cyfadaithu. Difniwch hi dim ond os gweldwch anghywir ar y ddarluniad.
+4bdd75bd	Oswdeo'r cyfathrebu cyfathrebu'r cyfathrebu
+100f224d	Mae'n ymosaethu ar y dudalen wrth fod y cyfathrebu arno. Mae'r eion arno'r cyfadn yn gwneud hi yn cyfathrebu neu eang.
+a7193e70	Cyfeiriadau ar y cyfathrebu
+ac082215	Beth mae buton neu gartref yn ei wneud, yn cael ei ddangos ar ôl amser.
+e47e61ec	Enw a cyfeiriad
+25feaf9f	Ynni'r enw
+7ea7cae3	Dod o hyd i'r hyn nad ydych chi'n ei angen. Mae'r gartrefau arall yn cymryd y lle. Gallwch hefyd defnyddio'r tri ddɒt ar y cnosod o gartref.
+5fc82bb3	Dangos pob gartref fel y cyfnodwyd
+5ee7339b	Darllen
+31025b84	Lleoliad y llyfrgrawn
+91e722fb	Cymerwyd Atkinson Hyperlegible a OpenDyslexic i fod yn wleader i ddod yn gyfoes.
+18785ad8	Mae'r llwynog bwnig coch yn neidio dros y ci llai. 0123456789 Il1 O0
+8ce30f97	Cymraeg y llinell mewn negesau
+a0514ee8	Gweld
+dc2a9fd1	Cyfniant Gogledd
+d08884fc	Testun a cyfaregau cryfderach.
+8ad9dc33	Gweld lliw
+276dc1a9	Mae'n newid y lliwiau sy'n gogoes beth, fel ffinyn, rhagdymaeth a camaint. Mae icon neu gair yn dweud yr un pryd.
+0016ab68	Standaer
+7dc4c36b	Mae'n anwyd i ddod o hyd i coch a gwyrdd
+49708981	Mae'n anwyd i ddod o hyd i glas a golaeth
+5d8bc8e3	Dim lliwiau
+54dd77bd	Dŵrau pwysig
+3ccbf5b1	Dim cyfniadau, patrwmau a llachar.
+a2f54b86	Llinellu cysylltuoedd
+5bc7ddc7	Gwihnged cyfniant cryf
+cf069942	Ffram fethgynnus o'r rheolaeth y mae'r ysbryd y blecwau ar.
+fea805ef	Ymladd a ddgwis
+aed7ecc7	Cynnu'r symudiad
+e040873f	Botydd fwy fawr
+d5e1f3fd	Mwy syml i ddod â'r llaw cyfniog neu fis.
+3a94a993	Cnoc y microfôn
+9fb4a441	Pellwch unwaith, yn dal ar ôl cyfnoddi
+e2057a1e	Lleiriadau a darbynnyddion y sclwyni
+58e14769	Gadran y berthyniadau i'r darbynnyddion y sclwyni
+8785ccf3	Glasiwch y ffenestr ar gyfer berthyniadau a cofdero
+2912451c	Un glasiwch meddal yn lle cyndod.
+2f317917	Cyfnoddi'r dudalen hon
+25d74f47	Cyfuniadau cyfathrebu Windows
+8811c2c5	Mae'r cyfnisiau arall yn y telyn onlaith yn ei angen Microsoft Edge a cyfeiriad rhyngwladol.
+1bb24262	Cyflawni'r cyfnisiau naturiol…
+71f00434	Cyfnis naturiol
+8f034ebf	Mae gan bob iaith ei hunan cyfnis, ac mae NEXUS yn newid ei hun. Mae cyfnisiau "Llawer o iaith" yn siarad llawer o iaith gyda un cyndod.
+6803cec6	Wenorsu
+a9e29342	Nid oedd unrhyw cyfnis wedi cael ei gwrando. Gwirio bod hwn yw'r microfôn dyfodol a nad yw wedi'i ddimu.
+4d35eae3	Ceisiwch y microfôn
+6dc366e1	Dymchwch rhywbeth. Mae cyfnis un yn cyfrifol, nid y cyfniadau.
+f3439f53	Mae'n dangos beth mae NEXUS yn ei gwrando a'r gairiau y mae'n ei ddifriftu. Nid oes unrhyw beth wedi'i ysgrifennu neu syndod.
+1c03065f	Cyfnisiau naturiol ar y cyfrifalen hon
+089a1e9d	Maent yn siarad heb y rhyngwladol, ac mae'r testun yn aros yma.
+a7a0c357	Nid oes cyfarfod cyfôn drenwyrol ar gyfer y iaith hon, felly mae hyn yn cael ei defnyddio. Cynhelir ei chyfrifoldeb ar gyfer defnydd cyfrib, nid defnydd cymdeithasol.
+3da845b1	Defnyddir pan nad oes cyfarfod drenwyrol a all ei cyrraedd.
+eff6082b	Lawr cyfnodol o {s}, wedi'i cyflwyno gan checksum.
+c7d4240e	Gallwch lawr y cyfarfod hwn eto unrhyw pryd.
+3f50f8aa	{name} (drenwyrol)
+92b8d84e	{name}, nid wedi'i cyfuno
+2ec7f940	Gyda allwedd Gemini rhydd, gall Google defnyddio'r cyhoeddiadau a'r testunau i ddatblygu ei sản phẩmau.
+9c17ca94	Cyfuno Gemini, OpenAI neu dsyniad sy'n cydweithio i ddefnyddio cyfarfod drenwyrol mewn llawer o iaithoedd. Mae Gemini â rhann rhydd.
+d66582c3	Nid oes gan Claude gwasanaeth i'r gwrando neu siarad. Gall ei fodlo'n ateb: mae gynnor arall neu'r cyfrifol hon yn gwirando a darllen.
+db61155b	Mawrthod
+39e9b73e	Nac: {name}.
+7d16e2ca	y cyfrifol hon
+7f5bc43b	Mae'r rheolwyr drenwyrol yn defnyddio eich gynnor drenwyrol pan yw eich model drenwyrol, a'r cyfrifol hon pan yw eich model lleol.
+f3863567	Mae eich cyfarfod yn cael ei ddagno ar y cyfrifol hon a'r cyhoeddiad yn cael ei ddifni'n gyfhwysfawr.
+9ca2ef35	Mae'r cyhoeddiadau yn cael eu cyrannu i {name} gyda'ch allwedd API.
+1d1df8ac	Ar y cyfrifol hon (Whisper)
+93cb943f	Iaith a'r gwrando
+c6b73371	Nid yw'r rheolwyr lleol yn gwybod y iaith hon. Dewch i ddewis rheolwyr drenwyrol ar gyferni.
+5c6bf62e	Cyfogiad ar gyfer cyhoeddiadau angymwy. Mae'r awtomatig yn rheolaithonol yn gyffredinol.
+c1ba092b	Detechniwch yn awtomatig
+c965fc46	Enwau a gairiau y bydd NEXUS yn eu gwybod
+8ce5b5a4	Enwau pobl, lleoedd a cwmniadau, neu gymorthau arbennig. Mae'r cymeriadau yn eu ysgrifennu yn gywir. Gadarnhew nhw gyda camau.
+ea63bb18	Er enghraifft: Uwimana, Nyabihu, Irembo
+33770061	Gwalr y cymeriad
+1609ab70	Cyflym (32 MB)
+41159b19	Cyd-bwyllt (60 MB)
+aec54bc1	Cywir (190 MB)
+62b3b770	Rheolwr cymeriad ar offlajn
+b73b1bf0	Lawr unig o {s} o'r prosiect whisper.cpp, wedi'i cyflwyno â checksum.
+380be901	Canu cyfathrebu unwaith i weld enwau llyfrgell.
+70dc49e3	Cyfarchnad Windows
+7551c8f2	Canu'r microfoin
+9eba82c1	Anfon ar unwaith i'n ddarhau i'n gadw
+fc38d3b2	Os na ydych chi'n ei wneud, mae'r testun yn aros yn y gyrdaethol, felly gallwch ei ddatblygu.
+e19ef2bb	Gwrando ar unwaith i'r ffenestr cymeriad ddod i'r agored
+a43a5a9e	Os na ydych chi'n ei wneud, mae'r ffenestr yn agor yn ddifrifol, ac mae'r cyfnişion yn agor y microfoin.
+33fbe1c9	Ddeinio'r testun a ddiried
+2d6908d9	Ddiriedu i wybodaeth arall: mae gairiau gwladfa a llosg yn cael eu adael, yn ychwanegu pwyntiau. Mae'r gairiau yn fynu i'ch model AI ar gyfer hyn.
+a03834a7	Gwrando am "Nexus"
+ab9a485b	O'r benn fel arleuad. Mae'n angen y rheolwr ar y cyfriflen hwn. Pan mae'n ar, mae'r microfoin yn ail-agored pan mae'r ffenestr yn ymddangos, mae banner yn dweud hyn, ac mae'r cymeriad yn cael ei gymeriadu yn unig ar y cyfriflen hwn.
+8e562ff4	Cadw'r microfôn agor?
+bf38824d	Bydd NEXUS yn gwyno'n ddiweddar tra bod ei ffenestr yn ymddangos ac yn gweithio ar fwyfarodau sy'n dechrau â "Nexus". Nid yw'r awdydd yn gadael y cyngor hwn.
+65a0c5a7	Gwheru
+ed85a7d4	Cyflwyno'r awdydd
+42ff2852	Ysgrifennu gyda'r awdydd
+bfe248dd	Mae'r awdydd yn dechrau yn gyntaf a'r testun yn ymddangos wrth iddo fod yn cael ei sianto. Pan mae'n oer, mae'r testun yn ymddangos ar unwaith a'r awdydd yn dilyn.
+37d2bc37	Awdydd o
+265ef45c	Awdydd ar-lein naturiol
+609adfd1	O'r ben 300+ awdydd mewn tua 70 iaith, yn rhydd ac heb gyfyngiad. Mae'r testun a gynhyrir yn fynd i Microsoft.
+1b328b49	Mae'r atebion yn cael eu cyndimu i {name} i fod yn cael eu sianto.
+6a929997	Mae'r awdydd a wedi'ch lawnllo'n sianto. Bu i iaithau eraill, mae awdydd Windows yn cael ei defnyddio.
+c5fdb6a6	Awdydd wedi'i gosod mewn Windows. Yn gweithio'n ddi-ghysylltiedig.
+ab7fe202	Cynnyrch y safonau'n cyfangu amstunau siant o'r ddydd i'r model. Ar ôl hynny, mae'r awdydd ar-lein naturiol yn sianto.
+4b1642fc	Windows (di-ghysylltiedig)
+6dbdf7cf	Mae'n sianto'r iaith y testun ar ei hun.
+fd7754d7	Awdydd cyfarchiad Windows
+df9f34c2	Mae'n dilyn y iaith y testun yn awtomatig.
+0923f971	Sianto yn unig heb unrhyw internet, a'ch unig testun mewn ieith ei hun.
+7c24525d	Helo, dwi'n NEXUS. Ysu'r hyn y mae'n sianto.
+60b853ce	Gwyno'r camau
+4ca14ea5	Cadarnhewch pob amser
+546d19d2	Canliwch
+ae175fb4	Gofynwch o'r orffen
+24248a89	Dod o hyd i gweithrediad
+563782a8	{n} gweithrediad
+2ed1652c	Y cyfoed cyfan
+b9a8ef98	Cyfathreiddig
+11d739d5	Nid oes unrhyw gweithrediad yn cyd-ghyfrannu.
+872614fd	Ble mae eich data yn mynd
+045c0837	Mae sgwrsio, gwaithiau, nodiadau a hanes yn parhau mewn ddatabwysiad ar y cyfriflen hon. Nid oes gan NEXUS telemetry neu cyfrif. Mae'n gysylltu â'r rhyngwlad yn unig ar gyfer diweddariannau o GitHub, syniadau y byddwch chi'n ceisio, yr tywydd os byddwch chi'n cytuno tân lle, dudalenau allwedd y byddwch chi'n cymeru, a nodau AI ar-lein y byddwch chi'n ychwanegu.
+fd36c85c	Modd lleol-pethog
+20a4ae31	Mae'n blocusu pob nodau AI ar-lein, cyfathreiddiad ar-lein, y tywydd a darllen dudalenau allwedd.
+b075ef94	Cadw sgwrsio
+d0fa1eb4	Pan mae'n oer, mae sgwrsio newydd yn cael ei ddifni â'r hyn oherwydd i'r NEXUS.
+25267743	Difni sgwrsio a gweithrediad cyfnodol
+badf87cb	Mae sgwrsio wedi'i pinnu yn cael ei gadw.
+e2a215ff	Ar ôl 7 dydd
+1576b3e3	Ar ôl 30 dydd
+4360f3d5	Ar ôl 90 dydd
+604b3367	Ar ôl flwyddyn
+5d91b930	Diwunni log lleol
+17d44ecc	Yn ychwanegu digwyddiadau technigol i ffeil log ar y cyfrifalen hon ar ôl cyfadaithu. Nid yw bynnag yn cynnwys negesau neu fwythnosau ac nid yw bynnag yn cael ei anfon i unrhyw leoliad.
+f999f591	Y gweithredoedd y gall y trợystor ei wneud
+1f3fd471	Canli gweithredoedd y desktop
+d88a19dd	Gall y rhamdaniadau oler ei gofyn i'r gweithredoedd a elencir yma. Nid y gall nhw cynnal cyfarwyddiadau.
+2f3e9195	Mae gweithredoedd sy'n darllen eich ffeiliau hefyd yn gofyn oement cyn fod y rhamdaniad cymwys ar lwybr ar-lein, heb fod yn ddewis "Canli".
+f276bc66	Fwythnosau cywir
+d5af2699	Gall y trợystor ddod o hyd i a darllen dogfennau yn unig mewn fwythnosau hyn.
+3a50d3b8	Diwunni'r index
+a963c300	Defnyddio fy nghodfennau mewn atebion
+668a7527	Yn ychwanegu cynygion cyfannerol i'r cyfathrebu i'r rhamdaniadau lleol. Mae'r rhamdaniadau ar-lein yn ddeall i'r gweithredoedd chwilio.
+f21f8605	Defnyddio ffeithiau a gofynnwyd
+4f8bf5e2	Yn cael ei gynnwys mewn unrhyw cyfathrebu, hefyd gyda'r rhamdaniadau ar-lein.
+3be22f29	Bosod {name}
+e7143122	Rhyw beth y dylai NEXUS ei gofyn
+d5fd049c	Memoriaeth newydd
+0819f3fe	Eich data
+6f95eb47	Cymeradwynta wedi'i creu.
+6ca9123b	Cynnwys yn ôl
+35d26c51	Ynddraetweirio cymeradwynta?
+ce8ea291	Cyfnodir y data hen i'r backup. Mae cynhwysedd o'r data hen yn cael ei gadw o lon nhwddiad.
+6862b8cb	Cyfdatro wedi'i gymryd o'r backup.
+f04bbb8e	Data wedi'i cyhoeddi.
+404fa8ca	Nid yw allweddion API yn rhan o backup neu cyhoeddi.
+40e02810	Meddings
+db4a474f	Cyfnodch pob
+57f57877	Mwy cyfartanti wrth fod y ffenestr wedi'i chrysau.
+f386ffc0	1 eiliad
+2f1f87cc	2 eiliad
+1c820e4d	5 eiliad
+a339de11	10 eiliad
+41d7390f	Cadw'r hanes am
+7a572af9	30 diwrnod
+2d8a9817	90 diwrnod
+4d0a98a5	1 blynedd
+32a7a3ed	Uned tymheredd
+18996e5e	Gaisiau
+0f921e77	Gwrthwynebu'n i mi am defnydd uchel
+3250426a	Ar ôl i'r cyfyngiad fod wedi'i pasannaethu am rhai llythyrau, yn gyfartanti o'r 15 arwynebi.
+dd19dd97	Bateria dan
+69df60e9	Mae {keys} wedi cael ei defnyddio eisoes i "{name}".
+8d1cd927	Yn holl ddau Windows
+8162fd5b	Gofalwr bach heb ffenestr sy'n cyfdero â Windows ac yn aros i'r cyflymderau'r cymaenau cyntaf. Mae'n defnyddio rhai megabytes ac nid yw ar unrhyw pryd ar-lein.
+31eaddb7	Bysellau brys
+4df217bf	Dewiswch cyflymder, yna bwswch y cylydrau newydd. Mae Escape yn kansello ac yn Backspace yn ei symud.
+a654c070	{name}: {keys}. Gallaiwn
+ada7afdb	din nhw
+43b9018e	Bwswch y cylydrau...
+5773f7ab	Cyfnoddiad {v}
+63be0742	Software rhyddol o dan sylanniad MIT.
+c1d51dea	Cymerwyd â Tauri, Rust, React a SQLite. Ffynhonnellau: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible a OpenDyslexic (SIL Open Font License). Data'r Tir: Natural Earth. Tywydd: Open-Meteo. Cyfathrebu: Exchange Rate API.
+611eac08	GOSODIADAU
+307810fe	CYFEIRIAD Y SYSTEM
+1f55080b	Ymlywleiddor a'r camaint yn y cyfnodau diwethaf
+c5e5225a	Cyfnod o'r hanes
+af91da8c	5 min
+0c43fb4a	1 awr
+27b1b222	6 awr
+42929680	24 awr
+ab3b31c9	GWEITHGAREDD Y SYSTEM
+5d18728d	Gweithgaredd y system. CPU {cpu}, eiddo {mem}.
+dcf35875	Nid yw'n ar gael
+77562bd0	TELEMETRY HW A SYSTEM MEWN AMSER MEWN
+25d5553a	DEFNYDD CPU
+671654ae	Sut ydych chi'n gweithio'r prosessor, ei cyflymder fodern a'i rhif o corau.
+3a66edf3	{n} Corau
+3dbd7fb5	DEFNYDD MEMORY
+775a137e	Eiddo gweithio yn cael ei defnyddio. Mae'n cyfarchod pan fyddwch chi'n cau rhaglenni neu tabau lleihau.
+f7e18aed	DEFNYDD STORAN
+02ae0501	Y bachau wedi'u defnyddio o holl drafodau sydd wedi'u adeiladu gyda'i gyd.
+dc1bf35c	Cyflawni'r bateria. Mae'r cyfnod cyfnodol yn cyfrannu gan Windows.
+06bf3609	{t} arnoch
+924fa7cf	STATODAU SYSTEM DRWY'R FYW
+0f3f0437	Tymperatur y CPU
+308481eb	Nid yw llawer o'r cyfrifiwyr yn rhoi'r tymperatur i'r rhaglenni. Ach mae'n dweud "Nid yw'n ar gael".
+cecfab27	Cyfrifoldeb y GPU
+64d891ac	Sut ydych chi'nweithio'r prosessor grafig.
+888978d3	Data y cyfrifiwr hwn yn derbyn pobili ar y cyfnod.
+bdbd2202	Data y cyfrifiwr hwn yn anfon pobili ar y cyfnod.
+2cf11bb1	Amser o'r syniad i Windows dechrau. Gyda sylw cyflym, nid yw cau'r pwysau yn ei ailgyfernu, dim ond ailgyfernu.
+aeba40c4	Disg
+b6bcc402	GWYBODAETH Y SYSTEM
+8d7865d4	PRETENDARDD HARDWARE
+c920690f	Gwirio iechyd
+1f67270d	Cyflawni, statws a pryd arhosod.
+04479d2d	Cyfeiriad, cyflymdeb a gysylltu.
+98726176	Ymrywiaeth o rhagrau yn cynasu gyda'r defnydd o'r prosessor a'r memory.
+62318bc5	Bob disg gyda'r lle wedi'i defnyddio.
+0226e9e2	Y tymheradau y cyfrifol hon yn cybodo.
+956decfc	CHI
+fcaf67ee	Gall sylw gael 10 ffeion. {{n}} wedi cael eu bosibyddu.
+399e986d	Tasgau
+e23d5661	Lwyfddiau gwaith
+a1ce26bb	Bob sgwrs a mesejau
+81739389	Y rhestr digwyddiad a'r diarlunau system
+5d57dc6c	Gan gynnwys rhagrau wedi'i gwherdd
+61638f38	Nodion a cyfarwyddiadau
+ad99ce8c	Bob cytunir yn y gwaithfa
+16819a90	Ymrydderwyr holl gyfarbydau ac isunedd yn NEXUS. Mae'r cynhwyswyr arall yn dal.
+810db216	Memoriaeth
+e566cca0	Ffactau y cyfarchoddwch i NEXUS ei gofyn
+2c1c9b21	Storia'r Cynnyrchdeb
+945327be	Clystodau a Recordau Cyfderwch
+c3fb3b97	Dyfneddau'ch Gweithdrefniadau
+872b8c91	Cymwysiadau Folderau
+32c1fbf8	Folderau Cyfderedig a'u Index. Mae'ch ffeiliau'n bytu.
+e375ac4d	Clyfrau API
+fe543d1f	Clyfrau nodau'r AI a'r plugginiadau yn Rheolwr Credentialau Windows
+29c4a44b	Cyfadennau wedi'stor
+5a036285	Ddogfennau
+57c563e8	Neges wedi'u stori
+84e32d8d	Gwirio'r system
+84fa379e	Agor dailyniad
+b46d8d1c	Enw'r dailyniad
+fd63ae2f	Agor dudalen rhyngwladol
+afeeaa0e	Dewis nodiad
+ae0ed984	Neges
+c1dc4680	Testun Nodiad
+0bd501c0	Ailied
+4a58cb50	Gosodoli'r model AI
+0f66d0bc	Cyfuniadau Cyffredinol
+847d7bcb	Ategion
+97f872ff	Cyfeirio'r AI
+5561fd0b	Cyffredinol
+cf366415	Darparwyr AI
+efcebd62	Modelau lleol
+31018b9f	Golwg
+2a273ae4	Cardiau
+84b3d09f	Hygyrchedd
+bfb3269c	Preifatrwydd a diogelwch
+f0f9fcca	Monitor y system
+ba51bd57	Bysellau brys
+58e096de	Ynghylch
+56fc6dd7	Agor NEXUS a siarad
+c26025c3	Gosod am yr hyn sydd ar y sclwyd
+b5b7e33f	Gosod am y testun a cael ei cochelu
+f6f67a95	Golwi nodiad
+6b49912e	Dewis y cyflwyniad dyddol
+1656a1fd	Dechrau canolbwyntio
+b3bce04a	Dewis y monitor system
+4f4db3c5	Cadw llun cyfathrebu
+3c50939b	Cynnyrchu neu ddynnyrchu'r cyfrifalen
+65a889dd	Deithlin neu stop y cerddoriaeth
+e76273f8	Cadw'r ffenestr fodern ar ôl
+5465ae9b	Cynnyrchu NEXUS
+33c82551	Ddictio i unrhyw rhaglen
+c8419135	Gwarchod neu cyfieithu'r testun wedi'i bangori
+3e566b14	Awdoli i'r ffwyta gwesty
+43caddd2	Stop y berthnasol
+49da178f	Siarad i'r sgwrs nesaf
+7b9fb24f	Siarad i'r sgwrs blaenorol
+25e35b4a	Dechrau'r sgwrs
+47217d0b	Diwedd y sgwrs
+cd8d7208	Neuad enw i'r sgwrs hwn
+139aca38	Gynni neu ddeunydd y sgwrs hwn
+33489075	Ynodi'r sgwrs hwn i ffolder
+e642f6e8	Cyhoeddi'r sgwrs hwn
+14245dc1	Ddeletu'r sgwrs hwn
+fb27c31e	Dewis nodel
+417855e4	Cyfeirio dau nodel
+bfc5594d	Y berthnasol diwethaf
+19c5ce65	Copio'r berthnasol diwethaf
+c5bc5f87	Ynwedi eto
+624fea78	Sgwirio fy neges diwethaf
+e4d4aba1	Cadw'r berthyniad diwethaf
+c25cf78c	Cyfieithu'r berthyniad diwethaf yn nodiad
+db4a7269	Cyfieithu'r berthyniad diwethaf yn gweithiau
+7974ac7c	Branchu o'r berthyniad diwethaf
+24a77d97	Gofyn am fersiwn fwy bot
+5a3b6e42	Gofyn am fersiwn yn gyngerwaith
+87be5867	Gofyn am fwy o fanylion
+abf7bb7b	Gofyn beth i wneud wedyn
+f54ca7ea	Cyfieithu'r berthyniad diwethaf
+897a42e1	Darllen y berthyniad diwethaf, neu ddiflas
+3447d386	Meddwl yn gyflymder
+fcdf16f4	Meddwl yn ddigon
+3130164c	Scryn y nesaf
+4b3d5e0c	Scryn y blaen
+790a7b52	Cyfieithiadau'r darwiadwyr AI
+ac9fc4d9	Cyfieithiadau'r nodau lleol
+d448074c	Cyfieithiadau'r cyfôn
+449d1f50	Cyfieithiadau'r ymddangosiad
+ae9f643f	Cyfieithiadau ar gyfer cyfathrebu
+30397bc4	Cyfieithiadau ar gyfer cyfribydwaith a chymathau
+66484de5	Cyfieithiadau ar gyfer y cyflymderau
+57e2ad87	Chwilio dogfennau
+f5424f0e	Cyflwyniad dyddiol
+f4667182	Rheoli gwirionedd system
+c1fd9977	Chwilio'r gweithgaredd
+0acf4d25	Testun fwy fawr
+3c9ae792	Testun fwy bach
+58e87445	Testun arferol
+eac83670	Iconau fwy fawr
+661db54d	Iconau fwy bach
+a2fb147c	Dewis neu chryfodd y llyfrgell o'r ddydd
+8c1263ec	Llyfrgell i'r ochr arall
+040f5d20	Cadw'r llyfrgell yn rhydd
+7a636063	Co fi'r rhai yn ôl
+4edbbee0	Sgrin llawn
+4c3849e8	Golau neu dawel
+5ff61736	Loleithwedd arall
+34adf28d	Cyngor a ffenestr
+0cc81925	Gwirio Cyngorff
+eedb922d	Diolch i NEXUS
+ca646d3d	Yn ychwanegu gwaith i'ch llinell trosglwyddo, gyda amser os ydych chi eisiau.
+070a37e9	Agor Calenbrad
+2887b6e6	Cymeriad o rhenedd gyda'ch gwaith a'ch cofion.
+cabd73a1	Mae'n chwilio am NEXUS newydd ach yn gallu'i cynhali.
+45fd2802	Dewis beth data wedi'i cadw i ddiflasu. Nid oes dim ond ar ôl fod yn gadarnhau.
+14cc38df	Rheoli'r Llywodraeth
+ae3fdabb	Pethau pa mor ryfn gyda nhon o sgiliau, fel agor y rhaglenni rydych chi'n gweithio gyda nhw.
+d224f856	Gwaith, cofion, tywydd a'r statws y cyfrifiadur ar fersiwn un.
+5c8ca8c6	Cyfrifoldeb cyfnodol sy'n cadw'r hysbysiadau yn ôl wrth i chi gweithio.
+74649ced	Mae'n ysgrifennu beth mae'n cael ei ddweud mewn galw neu ddewisi ac yn cyfuno'r pethau.
+45bd6108	Sut rydych chi'n defnyddio NEXUS, wedi'i cyfrif ynghylch y cyfrifiadur hwn yn unig.
+a65ddba7	Score gyda cyngor o farchnad, eiddo a battery.
+4ef446ac	Ymddesg ddifrifol iawn.
+bec38742	Ymddesg eich cofion, un neu'n dilyn.
+00ff0a02	Sgwdedd yn unig
+5048747d	Sgwf sgwrs sy'n cael ei diflasu pan mae NEXUS yn cau.
+c5d04190	Mae'n gofyn i ddau model y enw un a ddangos y atebion gyda'i ochr.
+02f6f529	Mae'n chwilio'r testun o ffeiliau yn y folderau a gafodd eich caniatâd.
+3a1f9136	Bobyn eich holl gyfeiriadau ar fersiwn.
+791615f3	Gwihau neu chryfau'r cordd o bob fersiwn.
+0f98b6e9	Golwi meddwl mewn lledr un.
+118cf5ef	Programau cynnyrch yn gydag eu defnydd o'r prosessor a'r hanes.
+b7bd08ab	Cyfiadau Windows
+d6f966e0	Agor y cyfiadau Windows.
+c6e978e5	Mae'r atebion yn cael eu ysgrifennu wrth i'r llais siarad.
+8ac3cc5b	Mae'r atebion yn cael eu ysgrifennu yn unwaith, mae'r llais yn dilyn.
+842564b8	Mae'r gweirio am "Nexus" yn dod i'r awdurdod.
+e36084f2	Mae'r gweirio am "Nexus" yn dod i'r awdurdod.
+943157aa	Mae'r cyfniant chorau'n dod i'r awdurdod.
+5430565c	Mae'r cyfniant chorau'n dod i'r awdurdod.
+3f94851b	Croeso a'r byd
+263b28f3	Y cywirwch, y byd a pha i NEXUS yn barod.
+82025830	Gweithgarwch diweddar
+4dbc1681	Y pethau mwyaf diweddar sydd wedi'i wneud gan NEXUS a chi. Cliciwwch lledr i'w manylion.
+16b8639d	Sut ydych chi'n gweithio'r prosessor ar hyn o bryd. Mae'r lledr isod yn dangos y dair o'r munud. Mae'r cyflymuau fersiwn yn arferol.
+231ee12a	Sut mwy o hanes gweithredol sydd yn cael ei defnyddio. Os yw'n dros 85%, gall y cyfrifiadur ddod i'r llyfrau.
+60230054	Sut yn llawn y drefniadau. Mae Windows yn ei angen amstun 10% o leceriaeth rhydd i weithio'n dda.
+dc33ec2f	Cyflawni'r batri, a pha i'r cyfrifiadur yn cael ei ddodl.
+98f1f460	Llinell amser
+2cf07fc4	Ymwysiadau eich, gyda'r amser a'r statws. Cliciw ar un i ddodlaistedd ymisiadau.
+c311652a	Monitor y system
+5ea19b41	Y prosessor, y hanes, y disg a'r rhwydwaith yn y 24 awr cylydder. Mae rhanau wedi'i ddal wedi'i amser pan oedd NEXUS wedi'i cau.
+77c3ddea	Gorchmynion cyflym
+40c0f799	Cnodau ar hyn yr ydych chi'n gwneud yn fihle. Awyr y pen yn awrychi'n dewis paun sydd yma.
+31e5f07e	Sgyrsiau diweddar
+064d2405	Y cyfathrebydau a gafoddwch yn ddiweddar. Cliciw ar un i'w dalu.
+19a1e6eb	Mae'n dod
+2bd351f9	Cofyniadau a ymisiadau gyda'r amser, y cybourneg nesaf yn gyntaf.
+97299e21	Y cyfadenni diweddar iawn. Tachwiwch llen a bwyntiwch Enter i ychwanegu un.
+ade796d8	Score o'r achannau, y hanes, y bateria a'r amser ar gael, gyda cyngor pan mae rhywbeth yn angen gofal.
+df3544d0	Llefeld neges
+1c7d3699	Y llen isod lle rydych chi'n gofyn i NEXUS.
+1a7da36d	Llefel dyfniadol
+a235bc87	Y holl gartodau o'r fynydd y cyfathrebyd. Chuddwch nhw i roi'r cyfathrebyd'r llawr cyfartwch.
+cb01996c	Statws y cored AI
+2f4fcdb8	Y model a ateb, cyfweliad y text y gall ei gael yn un tro, a'r cyferiadoldeb y cyflenwyr wedi ateb.
+b01fff81	Statodau'r cyfathrebyd
+9d17972b	Cyfraniadau ar holl cyfathrebydau eich. Mae'r llinell bach yn dangos y dyddiau diweddar.
+e9ec213f	Gweithredoedd cyflym
+e336b511	Cnodau i'r camau cyffredinol iawn.
+146543cd	Neges a chynhwysiwch â ddolch. Cliciwwch un i ddod i'r sgwrs.
+e02bf3da	Darllenau byw o'r cyfrifiadur hwn, wedi'i newidi wrth bob saithili.
+8c2b352f	Statodau system byw
+4d93869d	Tymperatur, grafig, cyflym reteg a jywio'r cyfrifiadur.
+38294329	Gweithrediad y system
+b17199ff	Y cyfoder a'r hanfod yn y cyfnod. Mae rhanau wedi'u ddal wedi'i amser pan oedd NEXUS wedi'i cau neu'r cyfrifiadur wedi'i gwylio.
+589d7e42	Gwybodaeth y system
+ca864916	Beth yw'r cyfrifiadur hwn wedi'i wneud.
+ab581834	Cyflwyniad hardware
+3c81ae0d	Y pedwar rhan allweddol ar y cyfyniad.
+3208576f	Diarlunau'r system
+93dc5ba9	Sbeionau technigol o NEXUS a'r cyfrifiadur hwn.
+5e4c7441	Cyfnodau manwl o rhanau unigol o'r cyfrifiadur.
+e4363a49	Programau cyderus
+7aeb9145	Y programau sy'n defnyddio'r hanfod mwyaf, wedi'i newidi wrth bob degau eiliad.
+d42b516c	Drives
+2e9e9c74	Bob drive gyda'i lle wedi'i defnyddio a'i lle cyfdered.
+096006d6	Bob gartref o'r blaen o'r rhestr digwyddiadau.
+d56e8468	Cyflwyniad gweithredol
+6448a045	Y digwyddiadau mwyaf nawr mewn ffurf gymhwysoed.
+51646526	Sogion o digwyddiadau
+41eb6082	Sut mae'r digwyddiadau mwyaf nawr yn cael eu cyfuno mewn rhategorïau.
+98107625	Sut ydych chi'n gweithio'r cyfroses ar hyn o bryd.
+90e24aec	Cyf hon o gymnesion gweithlu ar hyn o bryd.
+88f4a237	Y bachau a ddefnyddir ar y drefniadau. Mae'r llin yn y grff yn dangos sut mae'r ddisg yn brysur, sy'n beth arall.
+b9880456	Data a ddod a ddod yn ôl ar y cyfred. Mae'r llin yn cael ei ddrawnu yn erbyn y foment mwyaf brysur mewn gweld.
+3fbad1dc	SYSTEM
+9a301739	MONITORU
+283352d2	CYFARWYDDYD
+23d5135f	AI
+0d076a45	CYFANIAD
+f9c9b96c	GWEITH
+7927e7a8	LLYWODRAETH
+1c3385b4	DIWETHAF
+ef0255cf	ARNWIS
+df22b531	CAMGYMERIAD
+a3253616	Rhaneganegau arall
+d76345b8	Cyfrifalen
+8baa99d9	Cyngor a ddefnyddiadur media
+9bd8c631	Sgrind
+f7f55b38	Rhanbarachau a fennogaethau
+68f399b1	Clipsboard
+e71d1b30	Ffaisiau
+77b65199	Gwaith a pryd
+df886653	Memoria a hanes
+d63c77c9	Rhifau
+c5d671c5	Glawrau testun
+c03e1a31	Dyddiadau a pryd
+2f16973d	Ddelwedd fennogaethau
+ff208777	Cyfynnu'r ffael hwn mewn rhai pwyntiau cyfaddefol.
+414eb5b3	Cyfyniad
+ac2315c4	Beth yw'r ffeithiau, dyddiadau a rhifau mwyaf pwysig yn y ffael hwn?
+943e41d3	Ffeithiau allweddol
+a8ef64f0	Beth ydyn nhw i wneud eto oherwydd y ffael hwn? Cynnyrchu rhai rhai.
+cf2e345d	Beth i wneud
+3b95efe6	Gosodwch i mi'r pumwynau pumpudol saith sy'n cymeradwy bod wedi deall y ffael hwn, un ar ôl y cyffwrdd.
+b0de93b2	Cymeradwch
+99127ffc	Esboniwch
+c2691d0c	Esgeirchni hyn i'r fanylion.
+09e3934f	Cyfarch
+2057ce30	Cyfarch hwn yn bus.
+a66c7023	Cyfieithiw hwn. Os yw mewn iaith fi, cyfieithiw i Saesneg.
+2d3fc191	Cywiro
+420476b5	Mwy glir
+397967e6	Mwy bot
+58f93379	Mwy ffrindol
+f70acc6b	Mwy ffurfiol
+d1ca83c7	Ymateb
+68cbafe3	Nid yw dugaint y cyfrifiadur yn cael ei gynhyrchu, dim ond y microfôn.
+653e722f	Nid yw'r microfôn yn gallu cael ei defnyddio, dim ond dugaint y cyfrifiadur. Cau'n cyfadaith mewn cyfadaith privacy o Windows.
+d20592de	Nid yw cywedlwch wedi cael ei adnabod.
+c2a1ff88	Kinyarwanda
+1b9ae0bb	Saesneg
+7cbd6ca5	Frens
+f39adbfe	Swahili
+b819825b	Espanyladwy
+11100833	Germaneg
+e6d67d5c	Portugeseg
+f039952b	Italian|Italian
+d7e15c29	Arabeg
+a2cb55b3	Hindi
+47592386	Rusania
+4fbe5a5d	Ukrayinsky
+b94e7b5b	Turkish|Türkçe
+aaf50d6c	Polish|Polski
+8a4d7e60	Pedwarren ddarlun
+ed3c0f44	Llyfr-dd, Cynorthwyr, System a Gweithrediad. Ctrl+1 i Ctrl+4 i gymryd rhwst eu.
+ef0c6fa3	Gosod o unrhyw leoliad
+c428afd9	Cyhoeddi yma ar unrhyw sgwrs. Mae cyfodiad yn dangos cyfarwyddiadau, ac gall cynhuddio llyfrau yn gymharfu.
+6dc624f7	Sgwri yn lle cyhoeddi
+dd638c8f	Pwyso, sgwri, a stopio. Gall y llais fod yn eich darbenig on-line neu weithlo'n ddiogel.
+047dbc7c	Un clic i bethau cyffredin. Awyr y pen yn awrychi i ddewis eich saith.
+3386d051	Dyfaisau eich cyfrifiadur ar y cyfathreft
+35faac49	Darllenwyr byw. Cynhwyswch unrhyw gartref gan ei fhair, ac cynhuddwch hi lle rydych chi'n ddeall.
+995ef107	Dod o hyd i bob cytun
+11371646	Sgwriedau, nodiadau, gweithiau, ddogfennau a bob cyfarwyddyd. Mae Ctrl+K yn agor ei.
+3a83853c	Dywig eich, enw a holl setwedd.
+5f1ae8cb	Mae NEXUS yn paratoi
+e47219f5	Mae'n chwilio am yr hyn sydd wedi'i ddefnyddio ar bob dechrau a wneud y gwaith: allwedd an-derbyniol ar-lein mewn tri camau, neu nodel cyhoeddus gyda nhw un penodi.
+1549d386	Mae eich calendr yma
+2f6ae68c	Cadwch Google, Outlook neu Apple i mewn, ychwanegwch y gwholiadau eich gwlad, a gofyn beth bynnag ydych chi'n rhydd. Mae Ctrl+Shift+D yn cyfwyno'n ef.
+98eb0e13	Mae 59 yn barod i ddefnyddio, o rannwgau i Telegram. Mae rhai o gwmpasau mwy yn y rhwydwaith, a mae ffurfod bach yn gwneud eich hun.
+d0c150e2	Enyfawr o 200 iaith
+7ff155b4	Dewch eich hun yn y Cyfieithiadau, Cyffredinol. Gall eich nodel AI ei gyfhori, a allwch chi cywiro bob testun.
+0847b779	Mae nodlau cyhoeddus yn ateb yn gyflym a'n dda
+ce4663d6	Mae nodel bach ar y cyfriflen hon yn ateb nawr. Mae'n clywed am gweithredoedd dim ond pan fyddwch chi'n gofyn i'w wneud.
+1fe4d1ba	Rhwydwaith hwyr
+3c6acdc9	Mae nodel cyhoeddus yn angen 28 MB ar hyn o bryd i'w rhwydwaith yn lle 2 GB.
+1a26577d	Darllenwch fanylion nodŵn
+26afd92c	Ymddangoswr, grafig, eiddo, cyflenwi a drosles Windows y cyfrifol hwn.
+3adc1895	Darllenwch fanylion rhwydwaith
+99b18a64	Cyfeiriad IP lleol, enw cyfrifol a cyflymder rhwydwaith fodern.
+721890ce	Lisiwch y drefniadau
+abe3e8f0	Bobyn gan y cyfathrebu â'i gydefnydd a'i cyfathrebu cyfan.
+3126615d	Gwirio'r cyfrifiadur
+75a51f59	Gwirio'r achannau, y hanes, y batri, a'r amser y mae wedi'i gwiried, ac yn dychweli'r scor iechyd gyda cyngor.
+9588d32a	Canslo'r cau
+37c1ad87	Canslo'r cau neu athffyniad sy'n cyfrifol.
+ffe8b876	Gwyno'r cyfrifiadur
+75cf8285	Gwyno'r sesiwn Windows.
+ecae7084	Coeli'r cyfrifiadur
+fab5fbfc	Mae'n coeli'r cyfrifiadur ar ôl tri sceondeu.
+df22f16b	Cau'r cyfrifiadur
+74d86a07	Mae'n cau Windows ar ôl un dair. Gall ei kanslo yn y cyfnod honno.
+3d38b6c8	Athffynnu'r cyfrifiadur
+798d0818	Mae'n athffynnu Windows ar ôl un dair. Gall ei kanslo yn y cyfnod honno.
+3a8de3f5	Cynnyrchu'r Bynyddu
+29628081	Mae'n ddifni'r holl bethau yn y Bynyddu'n perfnom.
+31638c50	Darllen y bolyum
+d3cd04ed	Y llawr fodern yn oedran mewn cymeriad a phaent rhag y ddibyniad.
+050ce5f8	Cyflwyno'r oedran
+286463bd	Mae'n cyfwyno'r oedran y cyfrifiadur.
+70a5dced	Dibyniad neu ddibyniad
+d35b5832	Mae'r cyngorion yn cael eu symud i allan neu i mewn eto.
+3c1a9e5f	Rheoli cerdd a fideo
+09ee5a7c	Mae'n chwarae, yn cysnu neu'n neidio yn y cheludwr sy'n gweithio ar hyn o bryd.
+a0b851c5	Darllenwch y llachar
+4d32a568	Llachar y sclwyd wedi'i symud i ferchsent.
+3011b0ad	Cyflwynwch y llachar
+d80530c2	Mae'n cyfio'r llachar y sclwyd wedi'i symud.
+0ab4a427	Tynnu llun cyfryngau
+df8a1f69	Mae'n cadw llun o'r holl sclwyd yn y folder Pictures, NEXUS.
+f4919a73	Dewis y desktop
+9a44749f	Mae'n lleihau neu'n gymryd gan y holl ffenestrau.
+7056de46	Lisiwch y cyfathrebuadau a ddefnyddir
+e74df927	Enwau y cyfathrebuadau a ddefnyddir. Cyfeiriwch rhan o enw i hybwyntio'r llist.
+a3cb9352	Lisiwch y ffenestrau agor
+293881a8	Enwau a rhaglenni'r ffenestrau sydd agor.
+332aa3bb	Cyflwynwch i ffenestr
+7200ffc6	Mae'n dod â ffenestr agor i'r dewil.
+022d4944	Cysnu ffenestr
+65962d8b	Mae'n gofyn i ffenestr agor i cysnu, fel ei boton cysnu. Gall y rhaglen fod yn gofyn i gadw.
+5aa4afad	Oesod cyfathrebuadau Windows
+deae0a7a	Agneu pawel o'r cyfuniadau Windows.
+30c4204c	Chwilio'r rhyngwlad
+6f68ac60	Agneu chwilio rhyngwlad yn y lleoliad cyfarchodol.
+5268f163	Darllen pawel rhyngwlad
+a8d9fe9c	Synnu pawel rhyngwlad cyhoeddus a dychwelyd ei thext.
+4a56b758	Cydero'r tywydd
+8d2fd9eb	Y tywydd henteu a cyflwyno cyflawniad o ddau ddinas. Heb lle, mae'n defnyddio'r un yng cyfuniadau.
+d044a8c8	Cymeru lle ar ffonni
+cd86038f	Agneu ffonni o lle neu gyfeiriad yng nghlawr.
+61f1ea7b	Ysgrifennu e-bost
+742a6f58	Agneu neges newydd yng nghyfeiriad e-bost cyfarchodol. Mae'r huser yn ystyried a'i anfon.
+6a878638	Darllen y clippboard
+ff5a7a05	Y text sydd ar weithiau'r clippboard.
+2cd5a258	Copio i'r clippboard
+4b349c88	Coed text ar y clippboard.
+8a38dd0b	Creu cyfrifallt
+af5d428a	Creu cyfrifallt arandwynegan cryf a'i cofnodi ar y clippboard. Nid yw'r cyfrifallt ei ddangos i'r model.
+ff3bafaa	Lisiu folder
+1f0fae33	Ffais a folders bênol mewn folder a'i awgrymu. Heb lwybr, mae'n lisiu'r folders a'i awgrymu.
+8cb5fa76	Dod o hyd i ffais diweddar
+51a0dbfb	Ffwyllau yn y fwyllau cysobarol a chygraed yn y diwrnodau diwethaf.
+3cfbc682	Dod o hyd i fwyllau mawr
+df23623e	Y fwyllau mwyaf yn y fwyllau cysobarol.
+ee1a4322	Agor fwyllau
+2d7f02dd	Agor fwyllau cyfhalodig neu fwyllau cysobarol yn Explorer.
+ba44cf06	Creu fwyllau
+1feff17c	Creu fwyllau o fewn fwyllau cysobarol.
+c70de0d3	Copio fwyllau
+1e193dd5	Copio fwyllau i fwyllau cysobarol arall. Nid oes unrhyw beth sydd wedi'i oerferu.
+a298b703	Ynni fwyllau
+8b781a0e	Ynni fwyllau i fwyllau cysobarol arall. Nid oes unrhyw beth sydd wedi'i oerferu.
+13a800be	Cyfnodoli fwyllau
+59997894	Cyfnodoli fwyllau o fewn fwyllau cysobarol. Mae'r safle fwyllau yn dal yn yr un.
+18190620	Lisi nodau
+10673439	Oên a IDau nodau'r huser. Cyfreiwch geiriau i chwilio.
+c91ebcaa	Darllen nod
+ee4589de	Testun llawn o un nod.
+4e0739fa	Ychwanegu at nod
+872824fd	Ychwanegyn testun i'r botwm o nod.
+0bb86a47	Ddeletu nod
+bfc8aa2b	Drafod cynwys yn baar.
+295225e0	Oerod cynllun
+427e33b5	Mae'n nodi cynllun wedi'i gwhernu fel oerod yn ôl.
+aa9d1c9e	Drafod cynllun
+ab0fe750	Mae'n anwybyddu cynllun.
+df882556	Lisiu cofion
+c453f430	Cofion cyhete arall gyda'u IDau.
+ac1b172d	Drafod cof
+4b6ed0f9	Mae'n anwybyddu cof.
+8dcfbd2d	Dechrau chronomer
+dc114c77	Mae'n cofio'r defnyddiwr ar ôl rhif o bleiflau.
+900cf196	Dechrau cyfrifoldeb cyfwyno yn NEXUS a gaella ei hysbysiadau.
+1731e94e	Paratoi'r cyflwyniad dyddiol
+578e9db1	Cynllunau'r dydd, cofion, tywydd a'r statws y cyfrifiadur mewn un testun.
+2c04db79	Cofio ffein
+7a8cd392	Mae'n cadw ffein am y defnyddiwr i holl sgwrsau dyfodol.
+64118827	Gwuno ffein
+dffec529	Mae'n anwybyddu ffein a ofynir.
+04a7d38f	Chwilio sgwrsau blaenorol
+f8b04800	Mae'n dod o hyd i sgwrsau blaenorol drwy gairau nawrdd y eu.
+d7829b2b	Lisiwch y cyflawniadau
+94a088a9	Enwau y cyflawniadau a gafwyd gan y defnyddiwr.
+7dda733e	Bob dydd
+ec8b9928	all-lein

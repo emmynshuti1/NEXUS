@@ -32,7 +32,7 @@ pub fn online_allowed(st: &AppState) -> Result<()> {
 }
 
 /// A client that can reach only the public address this host has right now.
-async fn client_for(u: &reqwest::Url) -> Result<reqwest::Client> {
+pub async fn client_for(u: &reqwest::Url) -> Result<reqwest::Client> {
     let host = u.host_str().unwrap_or("").trim_matches(['[', ']']).to_string();
     let port = u.port_or_known_default().unwrap_or(443);
     let found: Vec<SocketAddr> = tokio::net::lookup_host((host.as_str(), port)).await.map_err(|_| Error::provider("network", "That web address could not be found."))?.collect();

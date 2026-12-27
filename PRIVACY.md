@@ -12,7 +12,7 @@ Conversations, tasks, reminders, notes, workflows, settings, activity and perfor
 |---|---|---|
 | At start and every six hours, if update checks are on, or when you check | `api.github.com` | A plain request for the list of releases |
 | When an update is downloaded | `github.com` | Nothing about you |
-| When you install a model or Ollama | `registry.ollama.ai`, `github.com` | The name of the model |
+| When you install a model, the light engine or Ollama | `huggingface.co`, `registry.ollama.ai`, `github.com` | The name of the model |
 | When you install offline speech recognition or a voice for this computer | `github.com`, `huggingface.co` | Nothing about you |
 | When a conversation uses an online provider **you added** | That provider | The conversation, attached files, results of actions, your remembered facts, instructions and name |
 | When the chosen online model cannot answer and another one steps in | Another service **you added**, or none if a local model helps | The same as above |
@@ -27,6 +27,10 @@ Conversations, tasks, reminders, notes, workflows, settings, activity and perfor
 | When a word is looked up | `dictionaryapi.dev` | The word |
 | When Wikipedia is read | `wikipedia.org` | The topic |
 | When the internet connection is tested | `cloudflare.com`, `google.com`, `msftconnecttest.com` | A plain request |
+| When a calendar from an address is read, once an hour | The server of that calendar | The address you entered |
+| When public holidays are in your calendar, once a day | `calendar.google.com` | The country and your language |
+| When you search the directory of plugins | `registry.modelcontextprotocol.io` | The words you search for |
+| When a plugin **you added** is used | The service named in its details | The words of the request, and your key for it |
 | When you allow the actions *Read a web page*, *Check a website* or *Read a news feed* | That website | An ordinary page request |
 
 Switching to another service can be turned off in Settings, AI Providers. A conversation with a local model never moves to an online one.
@@ -34,6 +38,14 @@ Switching to another service can be turned off in Settings, AI Providers. A conv
 Local models receive the same information, but on your computer. Models that Ollama marks as cloud models are labelled ONLINE in NEXUS because they run elsewhere.
 
 **Local-only mode** (Settings, Privacy and Security) blocks all online AI, online speech and every lookup in this table from the weather down, in the core of the application.
+
+## Calendars and plugins
+
+Events are stored in the database on your computer. The address of a subscribed calendar works like a password, so it lies in Windows Credential Manager. The assistant asks before the content of your calendar goes to an online model.
+
+The details of a plugin name every server it talks to. A plugin that is a program on your computer can send data wherever it wants, like any other program. Add only those you trust.
+
+When you let your AI model improve a language, the texts of the interface are sent to it, and nothing of yours.
 
 ## Your controls
 

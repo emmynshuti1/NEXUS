@@ -4,7 +4,9 @@ import { ACCENTS, BASE } from '../lib/theme'
 import { useApp } from '../store/app'
 import { ProfileEditor } from './Avatar'
 import { Emblem, Icon } from './Icon'
-import { Button, cx, Dialog, Select, Switch } from './ui'
+import { LanguageButton } from './Languages'
+import { lookAround, SetupView } from './Setup'
+import { Button, cx, Dialog, Switch } from './ui'
 
 /** Themes and accents as small pictures of themselves. */
 export function LookPicker() {
@@ -20,29 +22,29 @@ export function LookPicker() {
   )
 }
 
+/** Kept while the language changes, because all pages are then written anew. */
+let page = 0
 /** Shown once to new users. Every step can be skipped, and everything in it is also found in the settings. */
-export function Guide({ done }: { done: (go?: { tab?: string; tour?: boolean }) => void }) {
+export function Guide({ done }: { done: (go?: { tour?: boolean }) => void }) {
   const { settings, save } = useApp()
-  const [i, setI] = useState(0)
-  const [ai, setAi] = useState<'local' | 'providers' | ''>('')
+  const [i, put] = useState(page), setI = (n: number) => { page = n; put(n) }
+  const none = useApp((x) => x.ai.state === 'none' && !Object.keys(x.installs).length)
   const box = useRef<HTMLDivElement>(null)
   const last = 4
+  // Something may be here already. Then this step says so instead of asking.
+  useEffect(() => { void lookAround(true) }, [])
   useEffect(() => { box.current?.querySelector<HTMLElement>('h1')?.focus() }, [i])
-  const finish = (tour: boolean) => done({ tab: ai || undefined, tour })
+  const finish = (tour: boolean) => { page = 0; done({ tour }) }
   const keys = settings.shortcuts
   const step = [
     <div key="0" className="gd-step">
       <Emblem size={78} /><h1 tabIndex={-1} id="gd-h">{t('Welcome to NEXUS')}</h1><p>{t('Your assistant and command centre for this computer. Let us set it up in a minute.')}</p>
       <ProfileEditor />
-      <div className="set-row"><div><b>{t('Language')}</b></div><Select value={settings.language} label={t('Language')} options={[['en', 'English'], ['fr', 'Français']]} onChange={(language) => void save({ language })} /></div>
+      <div className="set-row"><div><b>{t('Language')}</b></div><LanguageButton /></div>
     </div>,
-    <div key="1" className="gd-step">
-      <Icon name="brain" size={54} stroke={1.2} /><h1 tabIndex={-1} id="gd-h">{t('Choose how NEXUS thinks')}</h1><p>{t('NEXUS can use an AI model on this computer, or an online provider you choose. Nothing is sent anywhere until you add an online provider.')}</p>
-      <div className="wl-opts" role="radiogroup" aria-labelledby="gd-h">
-        <button type="button" role="radio" aria-checked={ai === 'providers'} onClick={() => setAi('providers')}><Icon name="globe" size={30} /><b>{t('Connect an online provider')}</b><small>{t('Google Gemini has a free tier. OpenAI, Claude and compatible services work with your own API key.')}</small></button>
-        <button type="button" role="radio" aria-checked={ai === 'local'} onClick={() => setAi('local')}><Icon name="cpu" size={30} /><b>{t('Use a local model')}</b><small>{t('Private and works offline. NEXUS looks for models you already have and suggests ones that fit this computer.')}</small></button>
-      </div>
-      <p className="hint">{ai ? t('The right settings page opens at the end of this guide.') : t('You can also decide later.')}</p>
+    <div key="1" className="gd-step wide">
+      <h1 tabIndex={-1} id="gd-h">{t('How should NEXUS think?')}</h1><p>{t('NEXUS needs an AI model before it can answer. Choose one of two ways, and NEXUS does the rest.')}</p>
+      <SetupView brief />
     </div>,
     <div key="2" className="gd-step">
       <Icon name="keyboard" size={54} stroke={1.2} /><h1 tabIndex={-1} id="gd-h">{t('Always one key away')}</h1><p>{t('These shortcuts work in every application.')}</p>
@@ -57,7 +59,7 @@ export function Guide({ done }: { done: (go?: { tab?: string; tour?: boolean }) 
     </div>,
     <div key="4" className="gd-step">
       <Emblem size={78} variant="core" /><h1 tabIndex={-1} id="gd-h">{settings.userName ? t('Ready, {name}', { name: settings.userName }) : t('Ready')}</h1><p>{t('A short tour shows where everything is. You can start it again at any time from the help.')}</p>
-      <div className="gd-end"><Button tone="primary" icon="play" onClick={() => finish(true)}>{t('Take the tour')}</Button><Button onClick={() => finish(false)}>{ai ? t('Set up the AI now') : t('Start using NEXUS')}</Button></div>
+      <div className="gd-end"><Button tone="primary" icon="play" onClick={() => finish(true)}>{t('Take the tour')}</Button>{none ? <Button onClick={() => setI(1)}>{t('Set up the AI now')}</Button> : <Button onClick={() => finish(false)}>{t('Start using NEXUS')}</Button>}</div>
     </div>,
   ][i]
   return (
@@ -117,14 +119,12 @@ export function Tour({ done }: { done: () => void }) {
 }
 
 const NEWS: [string, string, string][] = [
-  ['mic', 'A microphone that hears a voice, not noise', 'It opens only when you ask for it and closes with its window. Noise, tones and the voice of NEXUS no longer become words.'],
-  ['speaker', 'One voice at a time', 'Whatever window it comes from, only one voice speaks, and a voice that you stop stays silent.'],
-  ['wave', 'Short answers when you talk', 'Spoken questions get answers the length of a conversation. Ask for more whenever you want more.'],
-  ['download', 'Natural voices without internet', 'Settings, Voice offers natural voices for this computer in 14 languages, among them a real voice for Kinyarwanda.'],
-  ['grid', 'Every card in your size', 'Pull the edge between two cards, between two rows or beside a column. A double click brings the usual size back.'],
-  ['search', 'A better look into files', 'Type any page number, see all pages at a glance, find words on every page, and ask questions beside the document.'],
-  ['folder', 'Folders that know what they are about', 'Tell NEXUS once what a folder of conversations is for, and it keeps to that in each of them.'],
-  ['edit', 'Your names, written correctly', 'Enter names and special words in Settings, Voice, and speech recognition writes them as you do.'],
+  ['download', 'NEXUS gets itself ready', 'It looks for what is missing at every start and does the work: a free online key in three steps, or a private model with one press.'],
+  ['calendar', 'Your calendar is here', 'Bring in Google, Outlook or Apple, add the holidays of your country, and ask when you are free. Ctrl+Shift+D opens it.'],
+  ['layers', 'Plugins', '59 are ready to use, from recipes to Telegram. Thousands more are in a directory, and a small form makes your own.'],
+  ['globe', 'More than 200 languages', 'Choose yours in Settings, General. Your AI model can complete it, and you can correct every text.'],
+  ['bolt', 'Private models answer sooner and better', 'A small model on this computer now simply answers. It hears of actions only when you ask for something to be done.'],
+  ['cpu', 'A light engine', 'A private model now needs 28 MB for its engine instead of 2 GB.'],
 ]
 export function News({ onClose }: { onClose: () => void }) {
   const { version, set, go } = useApp()

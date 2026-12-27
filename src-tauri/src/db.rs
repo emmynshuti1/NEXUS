@@ -61,6 +61,21 @@ const MIGRATIONS: &[&str] = &[
     CREATE INDEX messages_starred ON messages(starred) WHERE starred=1;
     CREATE TABLE focus(id INTEGER PRIMARY KEY, started_at INTEGER NOT NULL, minutes INTEGER NOT NULL, label TEXT NOT NULL DEFAULT '');
     "#,
+    r#"
+    CREATE TABLE calendars(
+      id INTEGER PRIMARY KEY, name TEXT NOT NULL, hue INTEGER NOT NULL DEFAULT 205, kind TEXT NOT NULL, host TEXT NOT NULL DEFAULT '',
+      visible INTEGER NOT NULL DEFAULT 1, alert INTEGER NOT NULL DEFAULT -1, synced_at INTEGER, error TEXT NOT NULL DEFAULT '', created_at INTEGER NOT NULL);
+    CREATE TABLE events(
+      id INTEGER PRIMARY KEY, calendar_id INTEGER NOT NULL REFERENCES calendars(id) ON DELETE CASCADE, uid TEXT NOT NULL,
+      title TEXT NOT NULL, place TEXT NOT NULL DEFAULT '', note TEXT NOT NULL DEFAULT '', url TEXT NOT NULL DEFAULT '',
+      start_at INTEGER NOT NULL, end_at INTEGER NOT NULL, all_day INTEGER NOT NULL DEFAULT 0, zone TEXT NOT NULL DEFAULT '',
+      rule TEXT NOT NULL DEFAULT '', skip TEXT NOT NULL DEFAULT '[]', also TEXT NOT NULL DEFAULT '[]', instead INTEGER,
+      cancelled INTEGER NOT NULL DEFAULT 0, alarm INTEGER, updated_at INTEGER NOT NULL);
+    CREATE INDEX events_calendar ON events(calendar_id, uid);
+    CREATE TABLE plugins(
+      id TEXT PRIMARY KEY, source TEXT NOT NULL, manifest TEXT NOT NULL, enabled INTEGER NOT NULL DEFAULT 1, trusted INTEGER NOT NULL DEFAULT 0,
+      options TEXT NOT NULL DEFAULT '{}', tools TEXT NOT NULL DEFAULT '[]', error TEXT NOT NULL DEFAULT '', created_at INTEGER NOT NULL);
+    "#,
 ];
 
 pub struct Db {

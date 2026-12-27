@@ -1,0 +1,3363 @@
+[
+ {
+  "id": "wikipedia",
+  "name": "Wikipedia",
+  "category": "Knowledge",
+  "icon": "book",
+  "description": "Searches Wikipedia in any language and tells what happened on a day in history.",
+  "homepage": "https://www.wikipedia.org",
+  "actions": [
+   {
+    "name": "search",
+    "title": "Search Wikipedia",
+    "description": "Finds articles of the English Wikipedia with a short extract.",
+    "words": "encyclopedia article who what history",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Words to look for",
+      "examples": [
+       "Kigali"
+      ]
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://en.wikipedia.org/w/api.php",
+     "query": {
+      "action": "query",
+      "format": "json",
+      "formatversion": "2",
+      "generator": "search",
+      "gsrsearch": "{query}",
+      "gsrlimit": "5",
+      "prop": "extracts|info",
+      "exintro": "1",
+      "explaintext": "1",
+      "exsentences": "3",
+      "exlimit": "5",
+      "inprop": "url"
+     }
+    },
+    "result": {
+     "path": "query/pages",
+     "fields": [
+      "title",
+      "extract",
+      "link=fullurl"
+     ],
+     "limit": 5
+    }
+   },
+   {
+    "name": "on_this_day",
+    "title": "What happened on this day",
+    "description": "Important events in history on a day of the year.",
+    "words": "history today anniversary event",
+    "parameters": {
+     "month": {
+      "type": "string",
+      "description": "Two digits",
+      "examples": [
+       "12"
+      ]
+     },
+     "day": {
+      "type": "string",
+      "description": "Two digits",
+      "examples": [
+       "26"
+      ]
+     }
+    },
+    "required": [
+     "month",
+     "day"
+    ],
+    "request": {
+     "url": "https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/selected/{month}/{day}"
+    },
+    "result": {
+     "path": "selected",
+     "fields": [
+      "year",
+      "text"
+     ],
+     "limit": 12
+    }
+   }
+  ]
+ },
+ {
+  "id": "books",
+  "name": "Books",
+  "category": "Knowledge",
+  "icon": "book",
+  "description": "Finds books, authors and years in Open Library, and free audiobooks of LibriVox.",
+  "homepage": "https://openlibrary.org",
+  "actions": [
+   {
+    "name": "search",
+    "title": "Find books",
+    "description": "Finds books by title, author or subject.",
+    "words": "book author novel read library isbn",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Title, author or subject",
+      "examples": [
+       "Things Fall Apart"
+      ]
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://openlibrary.org/search.json",
+     "query": {
+      "q": "{query}",
+      "limit": "6",
+      "fields": "title,author_name,first_publish_year,key,number_of_pages_median,ratings_average"
+     }
+    },
+    "result": {
+     "path": "docs",
+     "fields": [
+      "title",
+      "author=author_name",
+      "year=first_publish_year",
+      "pages=number_of_pages_median",
+      "rating=ratings_average",
+      "page=key"
+     ],
+     "limit": 6
+    }
+   },
+   {
+    "name": "audiobooks",
+    "title": "Find free audiobooks",
+    "description": "Finds free audiobooks that volunteers have read aloud.",
+    "words": "audiobook listen free classic",
+    "parameters": {
+     "title": {
+      "type": "string",
+      "description": "Beginning of the title",
+      "examples": [
+       "Alice"
+      ]
+     }
+    },
+    "required": [
+     "title"
+    ],
+    "request": {
+     "url": "https://librivox.org/api/feed/audiobooks/",
+     "query": {
+      "title": "^{title}",
+      "format": "json",
+      "limit": "5"
+     }
+    },
+    "result": {
+     "path": "books",
+     "fields": [
+      "title",
+      "length=totaltime",
+      "link=url_librivox"
+     ],
+     "limit": 5
+    }
+   }
+  ]
+ },
+ {
+  "id": "science",
+  "name": "Science papers",
+  "category": "Knowledge",
+  "icon": "chart",
+  "description": "Finds scientific papers with their authors and links in Crossref and Europe PMC.",
+  "homepage": "https://www.crossref.org",
+  "actions": [
+   {
+    "name": "search",
+    "title": "Find papers",
+    "description": "Finds scientific papers on any subject.",
+    "words": "science paper study research article doi journal",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Subject or title",
+      "examples": [
+       "malaria vaccine"
+      ]
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://api.crossref.org/works",
+     "query": {
+      "query": "{query}",
+      "rows": "6",
+      "select": "title,author,DOI,published,container-title,is-referenced-by-count"
+     }
+    },
+    "result": {
+     "path": "message/items",
+     "fields": [
+      "title",
+      "journal=container-title",
+      "year=published/date-parts/0/0",
+      "cited=is-referenced-by-count",
+      "doi=DOI"
+     ],
+     "limit": 6
+    }
+   },
+   {
+    "name": "medicine",
+    "title": "Find medical papers",
+    "description": "Finds papers about medicine and biology with their summaries.",
+    "words": "medicine health biology study disease treatment",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Subject",
+      "examples": [
+       "sickle cell treatment"
+      ]
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+     "query": {
+      "query": "{query}",
+      "format": "json",
+      "pageSize": "5",
+      "resultType": "core"
+     }
+    },
+    "result": {
+     "path": "resultList/result",
+     "fields": [
+      "title",
+      "authors=authorString",
+      "year=pubYear",
+      "summary=abstractText",
+      "doi"
+     ],
+     "limit": 5
+    }
+   }
+  ]
+ },
+ {
+  "id": "words",
+  "name": "Words and rhymes",
+  "category": "Knowledge",
+  "icon": "edit",
+  "description": "Synonyms, opposites, rhymes and words that fit a meaning, in English.",
+  "homepage": "https://www.datamuse.com/api/",
+  "actions": [
+   {
+    "name": "synonyms",
+    "title": "Find synonyms",
+    "description": "Words with the same or a similar meaning.",
+    "words": "synonym similar word thesaurus",
+    "parameters": {
+     "word": {
+      "type": "string",
+      "description": "An English word",
+      "examples": [
+       "happy"
+      ]
+     }
+    },
+    "required": [
+     "word"
+    ],
+    "request": {
+     "url": "https://api.datamuse.com/words",
+     "query": {
+      "rel_syn": "{word}",
+      "max": "20"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "word"
+     ],
+     "limit": 20
+    }
+   },
+   {
+    "name": "opposites",
+    "title": "Find opposites",
+    "description": "Words with the opposite meaning.",
+    "words": "antonym opposite word",
+    "parameters": {
+     "word": {
+      "type": "string",
+      "description": "An English word",
+      "examples": [
+       "happy"
+      ]
+     }
+    },
+    "required": [
+     "word"
+    ],
+    "request": {
+     "url": "https://api.datamuse.com/words",
+     "query": {
+      "rel_ant": "{word}",
+      "max": "20"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "word"
+     ],
+     "limit": 20
+    }
+   },
+   {
+    "name": "rhymes",
+    "title": "Find rhymes",
+    "description": "Words that rhyme.",
+    "words": "rhyme poem song lyrics",
+    "parameters": {
+     "word": {
+      "type": "string",
+      "description": "An English word",
+      "examples": [
+       "light"
+      ]
+     }
+    },
+    "required": [
+     "word"
+    ],
+    "request": {
+     "url": "https://api.datamuse.com/words",
+     "query": {
+      "rel_rhy": "{word}",
+      "max": "30"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "word"
+     ],
+     "limit": 30
+    }
+   },
+   {
+    "name": "meaning",
+    "title": "Find a word for a meaning",
+    "description": "The word somebody is looking for, from a description.",
+    "words": "word forgot meaning description tongue",
+    "parameters": {
+     "description": {
+      "type": "string",
+      "description": "What the word means",
+      "examples": [
+       "fear of high places"
+      ]
+     }
+    },
+    "required": [
+     "description"
+    ],
+    "request": {
+     "url": "https://api.datamuse.com/words",
+     "query": {
+      "ml": "{description}",
+      "max": "12"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "word"
+     ],
+     "limit": 12
+    }
+   }
+  ]
+ },
+ {
+  "id": "translator",
+  "name": "Translator",
+  "category": "Knowledge",
+  "icon": "globe",
+  "description": "Translates short texts between many languages with MyMemory, also when the AI model does not know the language well.",
+  "homepage": "https://mymemory.translated.net",
+  "actions": [
+   {
+    "name": "translate",
+    "title": "Translate with MyMemory",
+    "description": "Translates a short text, up to 500 letters.",
+    "words": "translate translation language traduire",
+    "parameters": {
+     "text": {
+      "type": "string",
+      "description": "The text",
+      "examples": [
+       "Good morning"
+      ]
+     },
+     "from": {
+      "type": "string",
+      "description": "Language code",
+      "examples": [
+       "en"
+      ]
+     },
+     "to": {
+      "type": "string",
+      "description": "Language code",
+      "examples": [
+       "rw"
+      ]
+     }
+    },
+    "required": [
+     "text",
+     "from",
+     "to"
+    ],
+    "request": {
+     "url": "https://api.mymemory.translated.net/get",
+     "query": {
+      "q": "{text}",
+      "langpair": "{from}|{to}"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "translation=responseData/translatedText",
+      "quality=responseData/match"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "nature",
+  "name": "Animals and plants",
+  "category": "Knowledge",
+  "icon": "heart",
+  "description": "Names, families and pictures of animals and plants from iNaturalist.",
+  "homepage": "https://www.inaturalist.org",
+  "actions": [
+   {
+    "name": "species",
+    "title": "Find an animal or plant",
+    "description": "Common and scientific names, number of sightings and a short text.",
+    "words": "animal plant species bird tree insect flower",
+    "parameters": {
+     "name": {
+      "type": "string",
+      "description": "Name in any language",
+      "examples": [
+       "gorilla"
+      ]
+     }
+    },
+    "required": [
+     "name"
+    ],
+    "request": {
+     "url": "https://api.inaturalist.org/v1/taxa/autocomplete",
+     "query": {
+      "q": "{name}",
+      "per_page": "4"
+     }
+    },
+    "result": {
+     "path": "results",
+     "fields": [
+      "name=preferred_common_name",
+      "scientific=name",
+      "rank",
+      "sightings=observations_count",
+      "status=conservation_status/status_name",
+      "link=wikipedia_url"
+     ],
+     "limit": 4
+    }
+   }
+  ]
+ },
+ {
+  "id": "worlddata",
+  "name": "Countries in numbers",
+  "category": "Knowledge",
+  "icon": "globe",
+  "description": "Population, economy, life expectancy and more for every country, from the World Bank.",
+  "homepage": "https://data.worldbank.org",
+  "actions": [
+   {
+    "name": "number",
+    "title": "Numbers of a country",
+    "description": "One figure of a country over the last years.",
+    "words": "country population gdp economy statistics inflation poverty internet world bank",
+    "parameters": {
+     "country": {
+      "type": "string",
+      "description": "Two-letter country code",
+      "examples": [
+       "rw"
+      ]
+     },
+     "figure": {
+      "type": "string",
+      "description": "What to look up",
+      "examples": [
+       "SP.POP.TOTL"
+      ],
+      "enum": [
+       "SP.POP.TOTL",
+       "NY.GDP.MKTP.CD",
+       "NY.GDP.PCAP.CD",
+       "NY.GDP.MKTP.KD.ZG",
+       "FP.CPI.TOTL.ZG",
+       "SP.DYN.LE00.IN",
+       "SE.ADT.LITR.ZS",
+       "IT.NET.USER.ZS",
+       "SL.UEM.TOTL.ZS",
+       "EG.ELC.ACCS.ZS",
+       "EN.POP.DNST",
+       "AG.SRF.TOTL.K2"
+      ]
+     }
+    },
+    "required": [
+     "country",
+     "figure"
+    ],
+    "request": {
+     "url": "https://api.worldbank.org/v2/country/{country}/indicator/{figure}",
+     "query": {
+      "format": "json",
+      "per_page": "8"
+     }
+    },
+    "result": {
+     "path": "1",
+     "fields": [
+      "figure=indicator/value",
+      "country=country/value",
+      "year=date",
+      "value"
+     ],
+     "limit": 8
+    }
+   }
+  ]
+ },
+ {
+  "id": "bible",
+  "name": "Bible",
+  "category": "Knowledge",
+  "icon": "book",
+  "description": "Reads verses and passages of the Bible in several translations.",
+  "homepage": "https://bible-api.com",
+  "actions": [
+   {
+    "name": "read",
+    "title": "Read a Bible passage",
+    "description": "The text of a verse or passage.",
+    "words": "bible verse scripture gospel psalm jesus",
+    "parameters": {
+     "passage": {
+      "type": "string",
+      "description": "For example John 3:16 or Psalm 23",
+      "examples": [
+       "John 3:16"
+      ]
+     },
+     "translation": {
+      "type": "string",
+      "description": "Translation",
+      "examples": [
+       "web"
+      ],
+      "enum": [
+       "web",
+       "kjv",
+       "asv",
+       "bbe",
+       "darby",
+       "almeida",
+       "rccv"
+      ]
+     }
+    },
+    "required": [
+     "passage"
+    ],
+    "request": {
+     "url": "https://bible-api.com/{passage}",
+     "query": {
+      "translation": "{translation}"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "passage=reference",
+      "text",
+      "translation=translation_name"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "quran",
+  "name": "Quran",
+  "category": "Knowledge",
+  "icon": "book",
+  "description": "Reads verses of the Quran in Arabic and in translation.",
+  "homepage": "https://alquran.cloud",
+  "actions": [
+   {
+    "name": "read",
+    "title": "Read a verse of the Quran",
+    "description": "The text of one verse.",
+    "words": "quran koran verse surah ayah islam",
+    "parameters": {
+     "verse": {
+      "type": "string",
+      "description": "Chapter and verse, for example 2:255",
+      "examples": [
+       "2:255"
+      ]
+     },
+     "edition": {
+      "type": "string",
+      "description": "Language of the text",
+      "examples": [
+       "en.asad"
+      ],
+      "enum": [
+       "en.asad",
+       "en.sahih",
+       "fr.hamidullah",
+       "de.aburida",
+       "es.cortes",
+       "tr.ates",
+       "sw.barwani",
+       "ar.muyassar",
+       "quran-uthmani"
+      ]
+     }
+    },
+    "required": [
+     "verse",
+     "edition"
+    ],
+    "request": {
+     "url": "https://api.alquran.cloud/v1/ayah/{verse}/{edition}"
+    },
+    "result": {
+     "path": "data",
+     "fields": [
+      "chapter=surah/englishName",
+      "number=numberInSurah",
+      "text"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "art",
+  "name": "Art",
+  "category": "Knowledge",
+  "icon": "palette",
+  "description": "Works of art with artist and year from the Art Institute of Chicago.",
+  "homepage": "https://www.artic.edu",
+  "actions": [
+   {
+    "name": "search",
+    "title": "Find works of art",
+    "description": "Finds paintings and other works by artist, title or subject.",
+    "words": "art painting artist museum picture",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Artist, title or subject",
+      "examples": [
+       "Monet"
+      ]
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://api.artic.edu/api/v1/artworks/search",
+     "query": {
+      "q": "{query}",
+      "limit": "6",
+      "fields": "title,artist_display,date_display,medium_display,place_of_origin"
+     }
+    },
+    "result": {
+     "path": "data",
+     "fields": [
+      "title",
+      "artist=artist_display",
+      "year=date_display",
+      "made of=medium_display"
+     ],
+     "limit": 6
+    }
+   }
+  ]
+ },
+ {
+  "id": "technews",
+  "name": "Tech news",
+  "category": "News",
+  "icon": "terminal",
+  "description": "What people in technology are reading: Hacker News and DEV.",
+  "homepage": "https://news.ycombinator.com",
+  "actions": [
+   {
+    "name": "front_page",
+    "title": "Read the front page of Hacker News",
+    "description": "The most read technology stories of today.",
+    "words": "tech news technology startup hacker programming today",
+    "parameters": {},
+    "required": [],
+    "request": {
+     "url": "https://hn.algolia.com/api/v1/search",
+     "query": {
+      "tags": "front_page",
+      "hitsPerPage": "12"
+     }
+    },
+    "result": {
+     "path": "hits",
+     "fields": [
+      "title",
+      "points",
+      "comments=num_comments",
+      "link=url"
+     ],
+     "limit": 12
+    }
+   },
+   {
+    "name": "search",
+    "title": "Search technology stories",
+    "description": "Finds stories and discussions about technology.",
+    "words": "tech news story discussion search",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Subject",
+      "examples": [
+       "rust"
+      ]
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://hn.algolia.com/api/v1/search",
+     "query": {
+      "query": "{query}",
+      "tags": "story",
+      "hitsPerPage": "8"
+     }
+    },
+    "result": {
+     "path": "hits",
+     "fields": [
+      "title",
+      "points",
+      "date=created_at",
+      "link=url"
+     ],
+     "limit": 8
+    }
+   },
+   {
+    "name": "articles",
+    "title": "Find articles for developers",
+    "description": "New articles on DEV about a subject.",
+    "words": "dev article tutorial programming blog",
+    "parameters": {
+     "tag": {
+      "type": "string",
+      "description": "One word, such as python",
+      "examples": [
+       "python"
+      ]
+     }
+    },
+    "required": [
+     "tag"
+    ],
+    "request": {
+     "url": "https://dev.to/api/articles",
+     "query": {
+      "tag": "{tag}",
+      "per_page": "8",
+      "top": "30"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "title",
+      "description",
+      "author=user/name",
+      "link=url"
+     ],
+     "limit": 8
+    }
+   }
+  ]
+ },
+ {
+  "id": "space",
+  "name": "Space",
+  "category": "News",
+  "icon": "star",
+  "description": "Rocket launches, news from space, and where the space station is now.",
+  "homepage": "https://spaceflightnewsapi.net",
+  "actions": [
+   {
+    "name": "news",
+    "title": "Read news from space",
+    "description": "The latest articles about spaceflight.",
+    "words": "space news nasa spacex rocket astronaut",
+    "parameters": {},
+    "required": [],
+    "request": {
+     "url": "https://api.spaceflightnewsapi.net/v4/articles/",
+     "query": {
+      "limit": "6"
+     }
+    },
+    "result": {
+     "path": "results",
+     "fields": [
+      "title",
+      "summary",
+      "date=published_at",
+      "link=url"
+     ],
+     "limit": 6
+    }
+   },
+   {
+    "name": "launches",
+    "title": "Next rocket launches",
+    "description": "The next rocket launches in the world.",
+    "words": "rocket launch space spacex schedule",
+    "parameters": {},
+    "required": [],
+    "request": {
+     "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/",
+     "query": {
+      "limit": "6",
+      "mode": "list"
+     }
+    },
+    "result": {
+     "path": "results",
+     "fields": [
+      "name",
+      "when=net",
+      "state=status/name",
+      "place=location"
+     ],
+     "limit": 6
+    }
+   },
+   {
+    "name": "station",
+    "title": "Where is the space station",
+    "description": "Position, height and speed of the International Space Station.",
+    "words": "iss space station position now",
+    "parameters": {},
+    "required": [],
+    "request": {
+     "url": "https://api.wheretheiss.at/v1/satellites/25544"
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "latitude",
+      "longitude",
+      "height km=altitude",
+      "speed km/h=velocity",
+      "visibility"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "earthquakes",
+  "name": "Earthquakes",
+  "category": "News",
+  "icon": "alert",
+  "description": "The latest earthquakes in the world, reported by the USGS.",
+  "homepage": "https://earthquake.usgs.gov",
+  "actions": [
+   {
+    "name": "latest",
+    "title": "Latest earthquakes",
+    "description": "Earthquakes of the last days, newest first.",
+    "words": "earthquake quake seismic magnitude tremor",
+    "parameters": {
+     "least": {
+      "type": "string",
+      "description": "Smallest magnitude, normally 5",
+      "examples": [
+       "5"
+      ]
+     }
+    },
+    "required": [
+     "least"
+    ],
+    "request": {
+     "url": "https://earthquake.usgs.gov/fdsnws/event/1/query",
+     "query": {
+      "format": "geojson",
+      "orderby": "time",
+      "limit": "10",
+      "minmagnitude": "{least}"
+     }
+    },
+    "result": {
+     "path": "features",
+     "fields": [
+      "place=properties/title",
+      "time in ms=properties/time",
+      "link=properties/url"
+     ],
+     "limit": 10
+    }
+   }
+  ]
+ },
+ {
+  "id": "recipes",
+  "name": "Recipes",
+  "category": "Home",
+  "icon": "flame",
+  "description": "Recipes from all over the world with ingredients and steps.",
+  "homepage": "https://www.themealdb.com",
+  "actions": [
+   {
+    "name": "search",
+    "title": "Find a recipe",
+    "description": "Finds recipes by the name of the dish.",
+    "words": "recipe cook food meal dish dinner recette cuisine",
+    "parameters": {
+     "dish": {
+      "type": "string",
+      "description": "Name of the dish in English",
+      "examples": [
+       "chicken"
+      ]
+     }
+    },
+    "required": [
+     "dish"
+    ],
+    "request": {
+     "url": "https://www.themealdb.com/api/json/v1/1/search.php",
+     "query": {
+      "s": "{dish}"
+     }
+    },
+    "result": {
+     "path": "meals",
+     "fields": [
+      "name=strMeal",
+      "kitchen=strArea",
+      "kind=strCategory",
+      "steps=strInstructions",
+      "i1=strIngredient1",
+      "i2=strIngredient2",
+      "i3=strIngredient3",
+      "i4=strIngredient4",
+      "i5=strIngredient5",
+      "i6=strIngredient6",
+      "i7=strIngredient7",
+      "i8=strIngredient8",
+      "video=strYoutube"
+     ],
+     "limit": 3
+    }
+   },
+   {
+    "name": "surprise",
+    "title": "Suggest a dish",
+    "description": "A random recipe for people who do not know what to cook.",
+    "words": "recipe cook random idea dinner tonight",
+    "parameters": {},
+    "required": [],
+    "request": {
+     "url": "https://www.themealdb.com/api/json/v1/1/random.php"
+    },
+    "result": {
+     "path": "meals",
+     "fields": [
+      "name=strMeal",
+      "kitchen=strArea",
+      "steps=strInstructions",
+      "i1=strIngredient1",
+      "i2=strIngredient2",
+      "i3=strIngredient3",
+      "i4=strIngredient4",
+      "i5=strIngredient5",
+      "i6=strIngredient6",
+      "video=strYoutube"
+     ],
+     "limit": 1
+    }
+   },
+   {
+    "name": "with",
+    "title": "Cook with an ingredient",
+    "description": "Dishes that use an ingredient.",
+    "words": "ingredient recipe have fridge cook",
+    "parameters": {
+     "ingredient": {
+      "type": "string",
+      "description": "One ingredient in English",
+      "examples": [
+       "rice"
+      ]
+     }
+    },
+    "required": [
+     "ingredient"
+    ],
+    "request": {
+     "url": "https://www.themealdb.com/api/json/v1/1/filter.php",
+     "query": {
+      "i": "{ingredient}"
+     }
+    },
+    "result": {
+     "path": "meals",
+     "fields": [
+      "name=strMeal"
+     ],
+     "limit": 15
+    }
+   }
+  ]
+ },
+ {
+  "id": "food",
+  "name": "Food products",
+  "category": "Home",
+  "icon": "heart",
+  "description": "Ingredients, nutrition and the Nutri-Score of packaged food, by barcode, from Open Food Facts.",
+  "homepage": "https://world.openfoodfacts.org",
+  "actions": [
+   {
+    "name": "barcode",
+    "title": "Look up a food product",
+    "description": "Ingredients and nutrition of a product by its barcode.",
+    "words": "food barcode nutrition calories sugar ingredients product",
+    "parameters": {
+     "barcode": {
+      "type": "string",
+      "description": "The digits under the barcode",
+      "examples": [
+       "3017620422003"
+      ]
+     }
+    },
+    "required": [
+     "barcode"
+    ],
+    "request": {
+     "url": "https://world.openfoodfacts.org/api/v2/product/{barcode}.json",
+     "query": {
+      "fields": "product_name,brands,nutriscore_grade,ingredients_text,nutriments,allergens"
+     }
+    },
+    "result": {
+     "path": "product",
+     "fields": [
+      "name=product_name",
+      "brand=brands",
+      "score=nutriscore_grade",
+      "energy kcal/100g=nutriments/energy-kcal_100g",
+      "sugar/100g=nutriments/sugars_100g",
+      "fat/100g=nutriments/fat_100g",
+      "salt/100g=nutriments/salt_100g",
+      "protein/100g=nutriments/proteins_100g",
+      "ingredients=ingredients_text",
+      "allergens"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "music",
+  "name": "Music and podcasts",
+  "category": "Free time",
+  "icon": "wave",
+  "description": "Finds songs, albums and podcasts in the catalogue of Apple.",
+  "homepage": "https://www.apple.com/itunes/",
+  "actions": [
+   {
+    "name": "songs",
+    "title": "Find songs",
+    "description": "Songs by title or artist, with album and year.",
+    "words": "song music artist album track singer",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Title or artist",
+      "examples": [
+       "Stromae"
+      ]
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://itunes.apple.com/search",
+     "query": {
+      "term": "{query}",
+      "entity": "song",
+      "limit": "8"
+     }
+    },
+    "result": {
+     "path": "results",
+     "fields": [
+      "title=trackName",
+      "artist=artistName",
+      "album=collectionName",
+      "date=releaseDate",
+      "link=trackViewUrl"
+     ],
+     "limit": 8
+    }
+   },
+   {
+    "name": "podcasts",
+    "title": "Find podcasts",
+    "description": "Podcasts about a subject.",
+    "words": "podcast listen show episode",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Subject or name",
+      "examples": [
+       "history"
+      ]
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://itunes.apple.com/search",
+     "query": {
+      "term": "{query}",
+      "media": "podcast",
+      "limit": "8"
+     }
+    },
+    "result": {
+     "path": "results",
+     "fields": [
+      "name=collectionName",
+      "by=artistName",
+      "kind=primaryGenreName",
+      "link=collectionViewUrl"
+     ],
+     "limit": 8
+    }
+   }
+  ]
+ },
+ {
+  "id": "radio",
+  "name": "Radio",
+  "category": "Free time",
+  "icon": "speaker",
+  "description": "More than 50,000 radio stations of the world, played in your browser.",
+  "homepage": "https://www.radio-browser.info",
+  "actions": [
+   {
+    "name": "search",
+    "title": "Find radio stations",
+    "description": "Finds radio stations by name.",
+    "words": "radio station listen live music news",
+    "parameters": {
+     "name": {
+      "type": "string",
+      "description": "Name or a part of it",
+      "examples": [
+       "jazz"
+      ]
+     }
+    },
+    "required": [
+     "name"
+    ],
+    "request": {
+     "url": "https://de1.api.radio-browser.info/json/stations/search",
+     "query": {
+      "name": "{name}",
+      "limit": "8",
+      "hidebroken": "true",
+      "order": "votes",
+      "reverse": "true"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "name",
+      "country",
+      "kind=tags",
+      "stream=url_resolved"
+     ],
+     "limit": 8
+    }
+   },
+   {
+    "name": "country",
+    "title": "Radio stations of a country",
+    "description": "The best liked radio stations of a country.",
+    "words": "radio station country listen local",
+    "parameters": {
+     "code": {
+      "type": "string",
+      "description": "Two-letter country code",
+      "examples": [
+       "RW"
+      ]
+     }
+    },
+    "required": [
+     "code"
+    ],
+    "request": {
+     "url": "https://de1.api.radio-browser.info/json/stations/search",
+     "query": {
+      "countrycode": "{code}",
+      "limit": "10",
+      "hidebroken": "true",
+      "order": "votes",
+      "reverse": "true"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "name",
+      "kind=tags",
+      "stream=url_resolved"
+     ],
+     "limit": 10
+    }
+   }
+  ]
+ },
+ {
+  "id": "tv",
+  "name": "TV series",
+  "category": "Free time",
+  "icon": "monitor",
+  "description": "Series with their plot, state and next episode, from TVmaze.",
+  "homepage": "https://www.tvmaze.com",
+  "actions": [
+   {
+    "name": "search",
+    "title": "Find a TV series",
+    "description": "What a series is about, when it runs and how it is rated.",
+    "words": "tv series show episode season actor watch",
+    "parameters": {
+     "name": {
+      "type": "string",
+      "description": "Name of the series",
+      "examples": [
+       "Dark"
+      ]
+     }
+    },
+    "required": [
+     "name"
+    ],
+    "request": {
+     "url": "https://api.tvmaze.com/search/shows",
+     "query": {
+      "q": "{name}"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "name=show/name",
+      "kind=show/genres",
+      "state=show/status",
+      "began=show/premiered",
+      "ended=show/ended",
+      "rating=show/rating/average",
+      "about=show/summary"
+     ],
+     "limit": 4
+    }
+   },
+   {
+    "name": "episodes",
+    "title": "Next and last episode",
+    "description": "The last and the next episode of a series.",
+    "words": "tv series next episode when",
+    "parameters": {
+     "name": {
+      "type": "string",
+      "description": "Name of the series",
+      "examples": [
+       "The Simpsons"
+      ]
+     }
+    },
+    "required": [
+     "name"
+    ],
+    "request": {
+     "url": "https://api.tvmaze.com/singlesearch/shows",
+     "query": {
+      "q": "{name}",
+      "embed[]": "nextepisode"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "name",
+      "state=status",
+      "next=_embedded/nextepisode/name",
+      "date=_embedded/nextepisode/airdate",
+      "season=_embedded/nextepisode/season",
+      "episode=_embedded/nextepisode/number"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "games",
+  "name": "Video games",
+  "category": "Free time",
+  "icon": "target",
+  "description": "Prices and offers of PC games on Steam and other shops.",
+  "homepage": "https://www.cheapshark.com",
+  "actions": [
+   {
+    "name": "offers",
+    "title": "Find offers for a game",
+    "description": "The cheapest price of a PC game.",
+    "words": "game price deal offer steam cheap pc",
+    "parameters": {
+     "title": {
+      "type": "string",
+      "description": "Name of the game",
+      "examples": [
+       "Portal"
+      ]
+     }
+    },
+    "required": [
+     "title"
+    ],
+    "request": {
+     "url": "https://www.cheapshark.com/api/1.0/deals",
+     "query": {
+      "title": "{title}",
+      "pageSize": "8"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "title",
+      "price USD=salePrice",
+      "normal USD=normalPrice",
+      "rating=steamRatingPercent"
+     ],
+     "limit": 8
+    }
+   },
+   {
+    "name": "steam",
+    "title": "Find a game on Steam",
+    "description": "Finds games in the shop of Steam with their price.",
+    "words": "game steam shop price",
+    "parameters": {
+     "name": {
+      "type": "string",
+      "description": "Name of the game",
+      "examples": [
+       "Portal"
+      ]
+     }
+    },
+    "required": [
+     "name"
+    ],
+    "request": {
+     "url": "https://store.steampowered.com/api/storesearch/",
+     "query": {
+      "term": "{name}",
+      "l": "english",
+      "cc": "US"
+     }
+    },
+    "result": {
+     "path": "items",
+     "fields": [
+      "name",
+      "number=id",
+      "price in cents=price/final"
+     ],
+     "limit": 6
+    }
+   }
+  ]
+ },
+ {
+  "id": "fun",
+  "name": "Jokes and quizzes",
+  "category": "Free time",
+  "icon": "star",
+  "description": "Clean jokes, quiz questions, wise sayings and useless facts.",
+  "homepage": "https://opentdb.com",
+  "actions": [
+   {
+    "name": "joke",
+    "title": "Tell a joke",
+    "description": "A clean joke.",
+    "words": "joke funny laugh blague",
+    "parameters": {},
+    "required": [],
+    "request": {
+     "url": "https://v2.jokeapi.dev/joke/Any",
+     "query": {
+      "safe-mode": "1",
+      "type": "single"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "joke"
+     ]
+    }
+   },
+   {
+    "name": "quiz",
+    "title": "Ask quiz questions",
+    "description": "Quiz questions with the right and the wrong answers. Ask them one after the other and do not give the answer away.",
+    "words": "quiz trivia question game",
+    "parameters": {
+     "number": {
+      "type": "integer",
+      "description": "How many, up to 10",
+      "examples": [
+       3
+      ]
+     }
+    },
+    "required": [
+     "number"
+    ],
+    "request": {
+     "url": "https://opentdb.com/api.php",
+     "query": {
+      "amount": "{number}",
+      "type": "multiple"
+     }
+    },
+    "result": {
+     "path": "results",
+     "fields": [
+      "question",
+      "right=correct_answer",
+      "wrong=incorrect_answers",
+      "subject=category",
+      "difficulty"
+     ],
+     "limit": 10
+    }
+   },
+   {
+    "name": "saying",
+    "title": "Quote a wise saying",
+    "description": "A saying of a well-known person.",
+    "words": "quote saying inspiration motivation",
+    "parameters": {},
+    "required": [],
+    "request": {
+     "url": "https://zenquotes.io/api/random"
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "text=q",
+      "by=a"
+     ],
+     "limit": 1
+    }
+   },
+   {
+    "name": "fact",
+    "title": "Tell a useless fact",
+    "description": "A surprising fact.",
+    "words": "fact random curious did you know",
+    "parameters": {},
+    "required": [],
+    "request": {
+     "url": "https://uselessfacts.jsph.pl/api/v2/facts/random",
+     "query": {
+      "language": "en"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "text"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "crypto",
+  "name": "Cryptocurrency prices",
+  "category": "Money",
+  "icon": "chart",
+  "description": "Current prices of Bitcoin and thousands of other coins, from CoinGecko. For information only.",
+  "homepage": "https://www.coingecko.com",
+  "actions": [
+   {
+    "name": "price",
+    "title": "Read coin prices",
+    "description": "Current price and the change over 24 hours.",
+    "words": "bitcoin crypto coin price ethereum",
+    "parameters": {
+     "coins": {
+      "type": "string",
+      "description": "Names as CoinGecko writes them, separated by commas",
+      "examples": [
+       "bitcoin,ethereum"
+      ]
+     },
+     "currency": {
+      "type": "string",
+      "description": "Currency code",
+      "examples": [
+       "usd"
+      ]
+     }
+    },
+    "required": [
+     "coins",
+     "currency"
+    ],
+    "request": {
+     "url": "https://api.coingecko.com/api/v3/simple/price",
+     "query": {
+      "ids": "{coins}",
+      "vs_currencies": "{currency}",
+      "include_24hr_change": "true",
+      "include_market_cap": "true"
+     }
+    }
+   },
+   {
+    "name": "find",
+    "title": "Find a coin",
+    "description": "The name under which CoinGecko knows a coin.",
+    "words": "crypto coin search symbol",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Name or sign",
+      "examples": [
+       "sol"
+      ]
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://api.coingecko.com/api/v3/search",
+     "query": {
+      "query": "{query}"
+     }
+    },
+    "result": {
+     "path": "coins",
+     "fields": [
+      "name",
+      "sign=symbol",
+      "id",
+      "rank=market_cap_rank"
+     ],
+     "limit": 6
+    }
+   }
+  ]
+ },
+ {
+  "id": "jobs",
+  "name": "Remote jobs",
+  "category": "Work",
+  "icon": "person",
+  "description": "Open positions that can be done from anywhere, from Remotive.",
+  "homepage": "https://remotive.com",
+  "actions": [
+   {
+    "name": "search",
+    "title": "Find remote jobs",
+    "description": "Open remote positions for a profession.",
+    "words": "job work remote career hiring position emploi travail",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Profession or skill",
+      "examples": [
+       "python"
+      ]
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://remotive.com/api/remote-jobs",
+     "query": {
+      "search": "{query}",
+      "limit": "8"
+     }
+    },
+    "result": {
+     "path": "jobs",
+     "fields": [
+      "title",
+      "company=company_name",
+      "place=candidate_required_location",
+      "pay=salary",
+      "date=publication_date",
+      "link=url"
+     ],
+     "limit": 8
+    }
+   }
+  ]
+ },
+ {
+  "id": "github",
+  "name": "GitHub",
+  "category": "Developers",
+  "icon": "branch",
+  "description": "Finds projects, releases and issues on GitHub. With a token it can also write issues.",
+  "homepage": "https://github.com",
+  "options": [
+   {
+    "id": "token",
+    "label": "Access token",
+    "help": "Only needed to write issues and to see private projects. GitHub, Settings, Developer settings, Personal access tokens.",
+    "secret": true,
+    "optional": true
+   }
+  ],
+  "actions": [
+   {
+    "name": "search",
+    "title": "Find projects on GitHub",
+    "description": "Finds open-source projects.",
+    "words": "github repository project open source code",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Subject or name",
+      "examples": [
+       "tauri"
+      ]
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://api.github.com/search/repositories",
+     "query": {
+      "q": "{query}",
+      "per_page": "6"
+     },
+     "headers": {
+      "Authorization": "Bearer {option.token}"
+     }
+    },
+    "result": {
+     "path": "items",
+     "fields": [
+      "name=full_name",
+      "about=description",
+      "stars=stargazers_count",
+      "language",
+      "link=html_url"
+     ],
+     "limit": 6
+    }
+   },
+   {
+    "name": "release",
+    "title": "Latest release of a project",
+    "description": "Version, date and notes of the latest release.",
+    "words": "github release version changelog",
+    "parameters": {
+     "project": {
+      "type": "string",
+      "description": "owner",
+      "examples": [
+       "tauri-apps"
+      ]
+     },
+     "name": {
+      "type": "string",
+      "description": "Name of the project",
+      "examples": [
+       "tauri"
+      ]
+     }
+    },
+    "required": [
+     "project",
+     "name"
+    ],
+    "request": {
+     "url": "https://api.github.com/repos/{project}/{name}/releases/latest",
+     "headers": {
+      "Authorization": "Bearer {option.token}"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "version=tag_name",
+      "date=published_at",
+      "notes=body",
+      "link=html_url"
+     ]
+    }
+   },
+   {
+    "name": "issues",
+    "title": "Read issues of a project",
+    "description": "Open issues of a project.",
+    "words": "github issue bug report open",
+    "parameters": {
+     "project": {
+      "type": "string",
+      "description": "owner",
+      "examples": [
+       "tauri-apps"
+      ]
+     },
+     "name": {
+      "type": "string",
+      "description": "Name of the project",
+      "examples": [
+       "tauri"
+      ]
+     }
+    },
+    "required": [
+     "project",
+     "name"
+    ],
+    "request": {
+     "url": "https://api.github.com/repos/{project}/{name}/issues",
+     "query": {
+      "state": "open",
+      "per_page": "8"
+     },
+     "headers": {
+      "Authorization": "Bearer {option.token}"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "number",
+      "title",
+      "by=user/login",
+      "comments",
+      "link=html_url"
+     ],
+     "limit": 8
+    }
+   },
+   {
+    "name": "write_issue",
+    "title": "Write an issue on GitHub",
+    "description": "Creates a new issue in a project. Needs a token.",
+    "words": "github issue create report bug",
+    "parameters": {
+     "project": {
+      "type": "string",
+      "description": "owner"
+     },
+     "name": {
+      "type": "string",
+      "description": "Name of the project"
+     },
+     "title": {
+      "type": "string",
+      "description": "Title"
+     },
+     "text": {
+      "type": "string",
+      "description": "Text of the issue"
+     }
+    },
+    "required": [
+     "project",
+     "name",
+     "title",
+     "text"
+    ],
+    "request": {
+     "url": "https://api.github.com/repos/{project}/{name}/issues",
+     "method": "POST",
+     "headers": {
+      "Authorization": "Bearer {option.token}"
+     },
+     "body": {
+      "title": "{title}",
+      "body": "{text}"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "number",
+      "link=html_url"
+     ]
+    },
+    "writes": true
+   }
+  ]
+ },
+ {
+  "id": "packages",
+  "name": "Code packages",
+  "category": "Developers",
+  "icon": "layers",
+  "description": "Versions and descriptions of packages for JavaScript, Python and Rust.",
+  "homepage": "https://www.npmjs.com",
+  "actions": [
+   {
+    "name": "npm",
+    "title": "Find JavaScript packages",
+    "description": "Finds packages on npm.",
+    "words": "npm javascript package node library version",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Name or subject",
+      "examples": [
+       "react"
+      ]
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://registry.npmjs.org/-/v1/search",
+     "query": {
+      "text": "{query}",
+      "size": "6"
+     }
+    },
+    "result": {
+     "path": "objects",
+     "fields": [
+      "name=package/name",
+      "version=package/version",
+      "about=package/description",
+      "link=package/links/npm"
+     ],
+     "limit": 6
+    }
+   },
+   {
+    "name": "pypi",
+    "title": "Look up a Python package",
+    "description": "Version and description of a package on PyPI.",
+    "words": "python pypi pip package library version",
+    "parameters": {
+     "name": {
+      "type": "string",
+      "description": "Exact name",
+      "examples": [
+       "requests"
+      ]
+     }
+    },
+    "required": [
+     "name"
+    ],
+    "request": {
+     "url": "https://pypi.org/pypi/{name}/json"
+    },
+    "result": {
+     "path": "info",
+     "fields": [
+      "name",
+      "version",
+      "about=summary",
+      "needs=requires_python",
+      "licence=license",
+      "link=package_url"
+     ]
+    }
+   },
+   {
+    "name": "crates",
+    "title": "Find Rust packages",
+    "description": "Finds packages on crates.io.",
+    "words": "rust crate cargo package library version",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Name or subject",
+      "examples": [
+       "serde"
+      ]
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://crates.io/api/v1/crates",
+     "query": {
+      "q": "{query}",
+      "per_page": "6"
+     }
+    },
+    "result": {
+     "path": "crates",
+     "fields": [
+      "name",
+      "version=max_stable_version",
+      "about=description",
+      "downloads"
+     ],
+     "limit": 6
+    }
+   }
+  ]
+ },
+ {
+  "id": "stackoverflow",
+  "name": "Stack Overflow",
+  "category": "Developers",
+  "icon": "chat",
+  "description": "Questions and answers of programmers.",
+  "homepage": "https://stackoverflow.com",
+  "actions": [
+   {
+    "name": "search",
+    "title": "Search Stack Overflow",
+    "description": "Finds questions with their number of answers.",
+    "words": "programming question error code stack overflow",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Error or question",
+      "examples": [
+       "python list index out of range"
+      ]
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://api.stackexchange.com/2.3/search/advanced",
+     "query": {
+      "order": "desc",
+      "sort": "relevance",
+      "q": "{query}",
+      "site": "stackoverflow",
+      "pagesize": "6"
+     }
+    },
+    "result": {
+     "path": "items",
+     "fields": [
+      "title",
+      "answers=answer_count",
+      "solved=is_answered",
+      "votes=score",
+      "link"
+     ],
+     "limit": 6
+    }
+   }
+  ]
+ },
+ {
+  "id": "domains",
+  "name": "Internet names",
+  "category": "Developers",
+  "icon": "wifi",
+  "description": "Who registered an internet name, until when, and to which address it leads.",
+  "homepage": "https://dns.google",
+  "actions": [
+   {
+    "name": "owner",
+    "title": "Look up an internet name",
+    "description": "Registration dates and state of a domain.",
+    "words": "domain whois registered expires owner website",
+    "parameters": {
+     "domain": {
+      "type": "string",
+      "description": "For example example.com",
+      "examples": [
+       "example.com"
+      ]
+     }
+    },
+    "required": [
+     "domain"
+    ],
+    "request": {
+     "url": "https://rdap.org/domain/{domain}"
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "name=ldhName",
+      "state=status",
+      "e1=events/0/eventAction",
+      "d1=events/0/eventDate",
+      "e2=events/1/eventAction",
+      "d2=events/1/eventDate"
+     ]
+    }
+   },
+   {
+    "name": "address",
+    "title": "Look up the address of a name",
+    "description": "DNS entries of a domain.",
+    "words": "dns ip address domain mx record",
+    "parameters": {
+     "domain": {
+      "type": "string",
+      "description": "For example example.com",
+      "examples": [
+       "example.com"
+      ]
+     },
+     "kind": {
+      "type": "string",
+      "description": "Kind of entry",
+      "examples": [
+       "A"
+      ],
+      "enum": [
+       "A",
+       "AAAA",
+       "MX",
+       "TXT",
+       "NS",
+       "CNAME"
+      ]
+     }
+    },
+    "required": [
+     "domain",
+     "kind"
+    ],
+    "request": {
+     "url": "https://dns.google/resolve",
+     "query": {
+      "name": "{domain}",
+      "type": "{kind}"
+     }
+    },
+    "result": {
+     "path": "Answer",
+     "fields": [
+      "name",
+      "value=data"
+     ],
+     "limit": 12
+    }
+   }
+  ]
+ },
+ {
+  "id": "shortlinks",
+  "name": "Short links",
+  "category": "Everyday",
+  "icon": "clip",
+  "description": "Makes a short address out of a long one with is.gd.",
+  "homepage": "https://is.gd",
+  "actions": [
+   {
+    "name": "shorten",
+    "title": "Shorten a link",
+    "description": "Makes a short address. The long one is sent to is.gd and becomes public.",
+    "words": "short link url shorten",
+    "parameters": {
+     "address": {
+      "type": "string",
+      "description": "The long address"
+     }
+    },
+    "required": [
+     "address"
+    ],
+    "request": {
+     "url": "https://is.gd/create.php",
+     "query": {
+      "format": "json",
+      "url": "{address}"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "short=shorturl"
+     ]
+    },
+    "writes": true
+   }
+  ]
+ },
+ {
+  "id": "postcodes",
+  "name": "Postal codes",
+  "category": "Everyday",
+  "icon": "pin",
+  "description": "Which town belongs to a postal code.",
+  "homepage": "https://api.zippopotam.us",
+  "actions": [
+   {
+    "name": "find",
+    "title": "Look up a postal code",
+    "description": "Town and region of a postal code.",
+    "words": "postal code zip town city post",
+    "parameters": {
+     "country": {
+      "type": "string",
+      "description": "Two-letter country code",
+      "examples": [
+       "us"
+      ]
+     },
+     "code": {
+      "type": "string",
+      "description": "Postal code",
+      "examples": [
+       "90210"
+      ]
+     }
+    },
+    "required": [
+     "country",
+     "code"
+    ],
+    "request": {
+     "url": "https://api.zippopotam.us/{country}/{code}"
+    },
+    "result": {
+     "path": "places",
+     "fields": [
+      "town=place name",
+      "region=state",
+      "latitude",
+      "longitude"
+     ],
+     "limit": 6
+    }
+   }
+  ]
+ },
+ {
+  "id": "elevation",
+  "name": "Heights and rivers",
+  "category": "Everyday",
+  "icon": "pin",
+  "description": "Height above the sea, waves and the flow of rivers for any point on the map, from Open-Meteo.",
+  "homepage": "https://open-meteo.com",
+  "actions": [
+   {
+    "name": "height",
+    "title": "Height above the sea",
+    "description": "Height of a place in metres.",
+    "words": "altitude elevation height mountain sea level",
+    "parameters": {
+     "latitude": {
+      "type": "string",
+      "description": "Degrees",
+      "examples": [
+       "-1.94"
+      ]
+     },
+     "longitude": {
+      "type": "string",
+      "description": "Degrees",
+      "examples": [
+       "30.06"
+      ]
+     }
+    },
+    "required": [
+     "latitude",
+     "longitude"
+    ],
+    "request": {
+     "url": "https://api.open-meteo.com/v1/elevation",
+     "query": {
+      "latitude": "{latitude}",
+      "longitude": "{longitude}"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "metres=elevation"
+     ]
+    }
+   },
+   {
+    "name": "waves",
+    "title": "Waves at a coast",
+    "description": "Height and direction of the waves now.",
+    "words": "wave sea surf ocean beach swim",
+    "parameters": {
+     "latitude": {
+      "type": "string",
+      "description": "Degrees",
+      "examples": [
+       "54.5"
+      ]
+     },
+     "longitude": {
+      "type": "string",
+      "description": "Degrees",
+      "examples": [
+       "10.2"
+      ]
+     }
+    },
+    "required": [
+     "latitude",
+     "longitude"
+    ],
+    "request": {
+     "url": "https://marine-api.open-meteo.com/v1/marine",
+     "query": {
+      "latitude": "{latitude}",
+      "longitude": "{longitude}",
+      "current": "wave_height,wave_direction,wave_period"
+     }
+    },
+    "result": {
+     "path": "current",
+     "fields": [
+      "height m=wave_height",
+      "direction=wave_direction",
+      "seconds=wave_period"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "places",
+  "name": "Places on the map",
+  "category": "Everyday",
+  "icon": "pin",
+  "description": "Finds addresses and places with their position in OpenStreetMap.",
+  "homepage": "https://www.openstreetmap.org",
+  "actions": [
+   {
+    "name": "find",
+    "title": "Find a place",
+    "description": "Address and position of a place.",
+    "words": "place address map location coordinates where",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Name or address",
+      "examples": [
+       "Kigali Convention Centre"
+      ]
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "query": {
+      "q": "{query}",
+      "format": "json",
+      "limit": "5"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "name=display_name",
+      "kind=type",
+      "latitude=lat",
+      "longitude=lon"
+     ],
+     "limit": 5
+    }
+   }
+  ]
+ },
+ {
+  "id": "phone",
+  "name": "Messages to my phone",
+  "category": "Connected",
+  "icon": "send",
+  "description": "Sends messages from NEXUS to your phone with the free app ntfy. No account needed.",
+  "homepage": "https://ntfy.sh",
+  "options": [
+   {
+    "id": "topic",
+    "label": "Your secret topic",
+    "help": "Install the app ntfy on your phone, press plus and enter a long word that nobody can guess. Enter the same word here.",
+    "secret": true,
+    "placeholder": "nexus-7hf3k2"
+   }
+  ],
+  "actions": [
+   {
+    "name": "send",
+    "title": "Send a message to my phone",
+    "description": "Sends a short message to the user's own phone.",
+    "words": "phone message notify push send mobile",
+    "parameters": {
+     "title": {
+      "type": "string",
+      "description": "Title"
+     },
+     "message": {
+      "type": "string",
+      "description": "Text"
+     }
+    },
+    "required": [
+     "title",
+     "message"
+    ],
+    "request": {
+     "url": "https://ntfy.sh/",
+     "method": "POST",
+     "headers": {
+      "Content-Type": "application/json"
+     },
+     "body": {
+      "topic": "{option.topic}",
+      "title": "{title}",
+      "message": "{message}"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "sent=id"
+     ]
+    },
+    "writes": true
+   }
+  ]
+ },
+ {
+  "id": "telegram",
+  "name": "Telegram",
+  "category": "Connected",
+  "icon": "send",
+  "description": "Sends messages to yourself or a group through your own Telegram bot.",
+  "homepage": "https://core.telegram.org/bots",
+  "options": [
+   {
+    "id": "token",
+    "label": "Token of your bot",
+    "help": "Write to @BotFather in Telegram, send /newbot and copy the token.",
+    "secret": true
+   },
+   {
+    "id": "chat",
+    "label": "Number of the chat",
+    "help": "Write to your bot first. @userinfobot tells you your own number."
+   }
+  ],
+  "actions": [
+   {
+    "name": "send",
+    "title": "Send a Telegram message",
+    "description": "Sends a message through the user's bot.",
+    "words": "telegram message send chat bot",
+    "parameters": {
+     "text": {
+      "type": "string",
+      "description": "The message"
+     }
+    },
+    "required": [
+     "text"
+    ],
+    "request": {
+     "url": "https://api.telegram.org/bot{option.token}/sendMessage",
+     "method": "POST",
+     "body": {
+      "chat_id": "{option.chat}",
+      "text": "{text}"
+     }
+    },
+    "result": {
+     "path": "result",
+     "fields": [
+      "sent=message_id"
+     ]
+    },
+    "writes": true
+   }
+  ]
+ },
+ {
+  "id": "discord",
+  "name": "Discord",
+  "category": "Connected",
+  "icon": "chat",
+  "description": "Posts messages in a channel of your Discord server.",
+  "homepage": "https://discord.com",
+  "options": [
+   {
+    "id": "webhook",
+    "label": "Address of the webhook",
+    "help": "In Discord open the settings of the channel, Integrations, Webhooks, and copy the address.",
+    "secret": true
+   }
+  ],
+  "actions": [
+   {
+    "name": "send",
+    "title": "Post on Discord",
+    "description": "Posts a message in the user's channel.",
+    "words": "discord message channel post server",
+    "parameters": {
+     "text": {
+      "type": "string",
+      "description": "The message"
+     }
+    },
+    "required": [
+     "text"
+    ],
+    "request": {
+     "url": "{option.webhook}",
+     "method": "POST",
+     "body": {
+      "content": "{text}"
+     }
+    },
+    "writes": true
+   }
+  ]
+ },
+ {
+  "id": "slack",
+  "name": "Slack",
+  "category": "Connected",
+  "icon": "chat",
+  "description": "Posts messages in a channel of your Slack workspace.",
+  "homepage": "https://slack.com",
+  "options": [
+   {
+    "id": "webhook",
+    "label": "Address of the webhook",
+    "help": "At api.slack.com/apps create an app, switch on Incoming Webhooks and copy the address.",
+    "secret": true
+   }
+  ],
+  "actions": [
+   {
+    "name": "send",
+    "title": "Post on Slack",
+    "description": "Posts a message in the user's channel.",
+    "words": "slack message channel post team",
+    "parameters": {
+     "text": {
+      "type": "string",
+      "description": "The message"
+     }
+    },
+    "required": [
+     "text"
+    ],
+    "request": {
+     "url": "{option.webhook}",
+     "method": "POST",
+     "body": {
+      "text": "{text}"
+     }
+    },
+    "writes": true
+   }
+  ]
+ },
+ {
+  "id": "todoist",
+  "name": "Todoist",
+  "category": "Connected",
+  "icon": "checkbox",
+  "description": "Reads and adds tasks in Todoist.",
+  "homepage": "https://www.todoist.com",
+  "options": [
+   {
+    "id": "token",
+    "label": "API token",
+    "help": "Todoist, Settings, Integrations, Developer.",
+    "secret": true
+   }
+  ],
+  "actions": [
+   {
+    "name": "list",
+    "title": "Read my Todoist tasks",
+    "description": "The open tasks of the user in Todoist.",
+    "words": "todoist task todo list due",
+    "parameters": {},
+    "required": [],
+    "request": {
+     "url": "https://api.todoist.com/api/v1/tasks",
+     "query": {
+      "limit": "40"
+     },
+     "headers": {
+      "Authorization": "Bearer {option.token}"
+     }
+    },
+    "result": {
+     "path": "results",
+     "fields": [
+      "id",
+      "task=content",
+      "due=due/date",
+      "priority"
+     ],
+     "limit": 40
+    }
+   },
+   {
+    "name": "add",
+    "title": "Add a task to Todoist",
+    "description": "Adds a task in Todoist.",
+    "words": "todoist task add new todo",
+    "parameters": {
+     "task": {
+      "type": "string",
+      "description": "The task"
+     },
+     "due": {
+      "type": "string",
+      "description": "When, in ordinary English words, such as tomorrow at 9"
+     }
+    },
+    "required": [
+     "task"
+    ],
+    "request": {
+     "url": "https://api.todoist.com/api/v1/tasks",
+     "method": "POST",
+     "headers": {
+      "Authorization": "Bearer {option.token}"
+     },
+     "body": {
+      "content": "{task}",
+      "due_string": "{due}"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "id",
+      "task=content"
+     ]
+    },
+    "writes": true
+   }
+  ]
+ },
+ {
+  "id": "notion",
+  "name": "Notion",
+  "category": "Connected",
+  "icon": "document",
+  "description": "Searches your pages in Notion and adds notes.",
+  "homepage": "https://www.notion.so",
+  "options": [
+   {
+    "id": "token",
+    "label": "Secret of the integration",
+    "help": "At notion.so/my-integrations create an integration and copy its secret. Then share your pages with it.",
+    "secret": true
+   },
+   {
+    "id": "page",
+    "label": "Id of the page for new notes",
+    "help": "The last 32 signs in the address of the page.",
+    "optional": true
+   }
+  ],
+  "actions": [
+   {
+    "name": "search",
+    "title": "Search in Notion",
+    "description": "Finds pages the user has shared with this connection.",
+    "words": "notion page note search find",
+    "parameters": {
+     "query": {
+      "type": "string",
+      "description": "Words in the title"
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "request": {
+     "url": "https://api.notion.com/v1/search",
+     "method": "POST",
+     "headers": {
+      "Authorization": "Bearer {option.token}",
+      "Notion-Version": "2022-06-28"
+     },
+     "body": {
+      "query": "{query}",
+      "page_size": 10
+     }
+    },
+    "result": {
+     "path": "results",
+     "fields": [
+      "id",
+      "link=url",
+      "edited=last_edited_time"
+     ],
+     "limit": 10
+    }
+   },
+   {
+    "name": "add",
+    "title": "Add a page in Notion",
+    "description": "Adds a page with a text below the chosen page.",
+    "words": "notion page add note write create",
+    "parameters": {
+     "title": {
+      "type": "string",
+      "description": "Title"
+     },
+     "text": {
+      "type": "string",
+      "description": "Text, up to 2000 letters"
+     }
+    },
+    "required": [
+     "title",
+     "text"
+    ],
+    "request": {
+     "url": "https://api.notion.com/v1/pages",
+     "method": "POST",
+     "headers": {
+      "Authorization": "Bearer {option.token}",
+      "Notion-Version": "2022-06-28"
+     },
+     "body": {
+      "parent": {
+       "page_id": "{option.page}"
+      },
+      "properties": {
+       "title": {
+        "title": [
+         {
+          "text": {
+           "content": "{title}"
+          }
+         }
+        ]
+       }
+      },
+      "children": [
+       {
+        "object": "block",
+        "type": "paragraph",
+        "paragraph": {
+         "rich_text": [
+          {
+           "type": "text",
+           "text": {
+            "content": "{text}"
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "link=url"
+     ]
+    },
+    "writes": true
+   }
+  ]
+ },
+ {
+  "id": "homeassistant",
+  "name": "Home Assistant",
+  "category": "Connected",
+  "icon": "home",
+  "description": "Lights, plugs, heating and sensors of your home.",
+  "homepage": "https://www.home-assistant.io",
+  "options": [
+   {
+    "id": "address",
+    "label": "Address",
+    "help": "For example http://homeassistant.local:8123",
+    "placeholder": "http://homeassistant.local:8123"
+   },
+   {
+    "id": "token",
+    "label": "Long-lived access token",
+    "help": "In Home Assistant open your profile, Security, Long-lived access tokens.",
+    "secret": true
+   }
+  ],
+  "actions": [
+   {
+    "name": "state",
+    "title": "Read a device at home",
+    "description": "State of a lamp, plug or sensor in the user's home.",
+    "words": "home light temperature sensor smart device state",
+    "parameters": {
+     "device": {
+      "type": "string",
+      "description": "Id such as light.kitchen"
+     }
+    },
+    "required": [
+     "device"
+    ],
+    "request": {
+     "url": "{option.address}/api/states/{device}",
+     "headers": {
+      "Authorization": "Bearer {option.token}"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "name=attributes/friendly_name",
+      "state",
+      "unit=attributes/unit_of_measurement",
+      "changed=last_changed"
+     ]
+    }
+   },
+   {
+    "name": "devices",
+    "title": "List devices at home",
+    "description": "All devices with their state.",
+    "words": "home devices list smart lights",
+    "parameters": {},
+    "required": [],
+    "request": {
+     "url": "{option.address}/api/states",
+     "headers": {
+      "Authorization": "Bearer {option.token}"
+     }
+    },
+    "result": {
+     "path": "",
+     "fields": [
+      "id=entity_id",
+      "name=attributes/friendly_name",
+      "state"
+     ],
+     "limit": 50
+    }
+   },
+   {
+    "name": "switch",
+    "title": "Switch a device at home",
+    "description": "Turns a device on or off.",
+    "words": "home light turn on off switch lamp plug",
+    "parameters": {
+     "device": {
+      "type": "string",
+      "description": "Id such as light.kitchen"
+     },
+     "what": {
+      "type": "string",
+      "description": "What to do",
+      "enum": [
+       "turn_on",
+       "turn_off",
+       "toggle"
+      ]
+     }
+    },
+    "required": [
+     "device",
+     "what"
+    ],
+    "request": {
+     "url": "{option.address}/api/services/homeassistant/{what}",
+     "method": "POST",
+     "headers": {
+      "Authorization": "Bearer {option.token}"
+     },
+     "body": {
+      "entity_id": "{device}"
+     }
+    },
+    "writes": true
+   }
+  ]
+ },
+ {
+  "id": "webhook",
+  "name": "Zapier, Make and IFTTT",
+  "category": "Connected",
+  "icon": "bolt",
+  "description": "Starts your own automations in Zapier, Make, n8n or IFTTT, which reach thousands of other services.",
+  "homepage": "https://zapier.com",
+  "options": [
+   {
+    "id": "address",
+    "label": "Address of the webhook",
+    "help": "Create a trigger of the kind “Webhook” there and copy its address.",
+    "secret": true
+   }
+  ],
+  "actions": [
+   {
+    "name": "start",
+    "title": "Start my automation",
+    "description": "Sends a text to the automation the user has built.",
+    "words": "automation zapier make ifttt webhook trigger start",
+    "parameters": {
+     "text": {
+      "type": "string",
+      "description": "What the automation receives"
+     }
+    },
+    "required": [
+     "text"
+    ],
+    "request": {
+     "url": "{option.address}",
+     "method": "POST",
+     "body": {
+      "text": "{text}",
+      "value1": "{text}",
+      "from": "NEXUS"
+     }
+    },
+    "writes": true
+   }
+  ]
+ },
+ {
+  "id": "deepl",
+  "name": "DeepL",
+  "category": "Connected",
+  "icon": "globe",
+  "description": "Very good translations with your own free DeepL key.",
+  "homepage": "https://www.deepl.com",
+  "options": [
+   {
+    "id": "key",
+    "label": "Key of DeepL API Free",
+    "help": "At deepl.com/pro-api create a free account and copy the key.",
+    "secret": true
+   }
+  ],
+  "actions": [
+   {
+    "name": "translate",
+    "title": "Translate with DeepL",
+    "description": "Translates a text.",
+    "words": "translate translation deepl language",
+    "parameters": {
+     "text": {
+      "type": "string",
+      "description": "The text"
+     },
+     "to": {
+      "type": "string",
+      "description": "Language code such as FR, DE, EN-GB"
+     }
+    },
+    "required": [
+     "text",
+     "to"
+    ],
+    "request": {
+     "url": "https://api-free.deepl.com/v2/translate",
+     "method": "POST",
+     "headers": {
+      "Authorization": "DeepL-Auth-Key {option.key}"
+     },
+     "body": {
+      "text": [
+       "{text}"
+      ],
+      "target_lang": "{to}"
+     }
+    },
+    "result": {
+     "path": "translations",
+     "fields": [
+      "text",
+      "from=detected_source_language"
+     ],
+     "limit": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "wolfram",
+  "name": "Wolfram Alpha",
+  "category": "Connected",
+  "icon": "chart",
+  "description": "Exact answers in mathematics, physics and facts, with your own free key.",
+  "homepage": "https://www.wolframalpha.com",
+  "options": [
+   {
+    "id": "key",
+    "label": "App ID",
+    "help": "At developer.wolframalpha.com create an app for the LLM API and copy the App ID.",
+    "secret": true
+   }
+  ],
+  "actions": [
+   {
+    "name": "ask",
+    "title": "Ask Wolfram Alpha",
+    "description": "Calculates and answers questions with facts.",
+    "words": "math calculate physics equation wolfram integral",
+    "parameters": {
+     "question": {
+      "type": "string",
+      "description": "The question in English"
+     }
+    },
+    "required": [
+     "question"
+    ],
+    "request": {
+     "url": "https://www.wolframalpha.com/api/v1/llm-api",
+     "query": {
+      "input": "{question}",
+      "appid": "{option.key}",
+      "maxchars": "3000"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "study",
+  "name": "Study helper",
+  "category": "Commands",
+  "icon": "book",
+  "description": "Commands for learning: quiz me, flash cards, explain like a teacher, learning plan.",
+  "homepage": "",
+  "commands": [
+   {
+    "key": "quiz",
+    "title": "Test me on a subject",
+    "prompt": "Test me on the following subject. Ask one question at a time, wait for my answer, tell me whether it is right and why, and then ask the next one. Begin easy and become harder. Subject: "
+   },
+   {
+    "key": "cards",
+    "title": "Make flash cards",
+    "prompt": "Make 12 flash cards from the following subject or text as a table with the columns Question and Answer. Keep the answers short. Subject: "
+   },
+   {
+    "key": "teach",
+    "title": "Explain like a patient teacher",
+    "prompt": "Explain the following as a patient teacher would: begin with an everyday example, then the idea itself, then one exercise with its solution hidden at the end. Subject: "
+   },
+   {
+    "key": "plan",
+    "title": "Make a learning plan",
+    "prompt": "Make a learning plan with daily steps of at most 30 minutes for the following goal. Ask me first how much time I have and what I already know. Goal: "
+   },
+   {
+    "key": "summary",
+    "title": "Summarise for an exam",
+    "prompt": "Summarise the following for an exam: the most important points, the terms with a short definition, and three likely questions with answers. Text: "
+   }
+  ]
+ },
+ {
+  "id": "writing",
+  "name": "Writing helper",
+  "category": "Commands",
+  "icon": "edit",
+  "description": "Commands for texts: correct, make polite, shorten, answer an email.",
+  "homepage": "",
+  "commands": [
+   {
+    "key": "correct",
+    "title": "Correct a text",
+    "prompt": "Correct spelling, grammar and punctuation of the following text. Keep my style and my language. Give the corrected text first, then a short list of the changes. Text: "
+   },
+   {
+    "key": "polite",
+    "title": "Make a text polite",
+    "prompt": "Rewrite the following text so that it sounds friendly and professional. Keep its language and its meaning. Text: "
+   },
+   {
+    "key": "shorten",
+    "title": "Make a text shorter",
+    "prompt": "Shorten the following text to about half without losing anything important. Keep its language. Text: "
+   },
+   {
+    "key": "email",
+    "title": "Write an email",
+    "prompt": "Write an email from these notes, with a subject line, in the language of the notes. Ask me if something important is missing. Notes: "
+   },
+   {
+    "key": "reply",
+    "title": "Answer an email",
+    "prompt": "Write a polite answer to the following email in its language. First ask me what I want to say if that is not clear. Email: "
+   }
+  ]
+ },
+ {
+  "id": "career",
+  "name": "Job search",
+  "category": "Commands",
+  "icon": "person",
+  "description": "Commands for applications: CV, cover letter, practice interview.",
+  "homepage": "",
+  "commands": [
+   {
+    "key": "cv",
+    "title": "Improve my CV",
+    "prompt": "Improve the following CV for the position I name. Say first what is missing or unclear, then write the improved version. Do not invent anything. CV and position: "
+   },
+   {
+    "key": "letter",
+    "title": "Write a cover letter",
+    "prompt": "Write a cover letter of at most one page for the following position, based only on what I tell you about myself. Ask for what is missing. Position and facts: "
+   },
+   {
+    "key": "interview",
+    "title": "Practise an interview",
+    "prompt": "Practise a job interview with me for the following position. Ask one question at a time, wait for my answer, and give me short advice before the next question. Position: "
+   }
+  ]
+ },
+ {
+  "id": "developer",
+  "name": "Programming helper",
+  "category": "Commands",
+  "icon": "terminal",
+  "description": "Commands for code: review, explain, tests, find the mistake.",
+  "homepage": "",
+  "commands": [
+   {
+    "key": "review",
+    "title": "Review code",
+    "prompt": "Review the following code. Name real mistakes first, then risks, then style, each with the line and a repaired version. Code: "
+   },
+   {
+    "key": "tests",
+    "title": "Write tests",
+    "prompt": "Write tests for the following code. Cover ordinary use, borders and errors. Code: "
+   },
+   {
+    "key": "debug",
+    "title": "Find the mistake",
+    "prompt": "Help me to find the cause of the following error. Name the most likely cause first and how to check it, before you propose a repair. Error and code: "
+   },
+   {
+    "key": "regex",
+    "title": "Write a search pattern",
+    "prompt": "Write a regular expression for the following purpose, explain each part, and show three texts that fit and three that do not. Purpose: "
+   }
+  ]
+ },
+ {
+  "id": "planning",
+  "name": "Work and planning",
+  "category": "Commands",
+  "icon": "list",
+  "description": "Commands for the office: minutes, decision, plan, ideas.",
+  "homepage": "",
+  "commands": [
+   {
+    "key": "minutes",
+    "title": "Write minutes",
+    "prompt": "Write minutes from the following notes: people present, subjects, decisions, and tasks with person and date. Notes: "
+   },
+   {
+    "key": "decide",
+    "title": "Help me to decide",
+    "prompt": "Help me to decide between the following choices. Ask what matters to me, compare the choices in a table, and give a clear recommendation with its reason. Choices: "
+   },
+   {
+    "key": "project",
+    "title": "Plan a project",
+    "prompt": "Make a project plan with phases, tasks, duration and risks for the following. Goal: "
+   },
+   {
+    "key": "ideas",
+    "title": "Collect ideas",
+    "prompt": "Give me 15 different ideas for the following, from obvious to unusual, each in one sentence. Then name the three best and why. Subject: "
+   }
+  ]
+ },
+ {
+  "id": "languages",
+  "name": "Language lessons",
+  "category": "Commands",
+  "icon": "globe",
+  "description": "Commands for learning a language: conversation, vocabulary, corrections.",
+  "homepage": "",
+  "commands": [
+   {
+    "key": "talkwithme",
+    "title": "Practise a conversation",
+    "prompt": "Have a simple conversation with me in the language I name. Write short sentences, wait for my answer, correct my mistakes kindly in my own language, and go on. Language and level: "
+   },
+   {
+    "key": "vocabulary",
+    "title": "Learn vocabulary",
+    "prompt": "Give me 15 useful words with an example sentence and its translation for the following subject and language. Then test me. Subject and language: "
+   }
+  ]
+ },
+ {
+  "id": "deepwiki",
+  "name": "DeepWiki",
+  "category": "Servers",
+  "icon": "book",
+  "description": "Answers questions about any public project on GitHub.",
+  "homepage": "https://deepwiki.com",
+  "server": {
+   "url": "https://mcp.deepwiki.com/mcp"
+  }
+ },
+ {
+  "id": "microsoft",
+  "name": "Microsoft Learn",
+  "category": "Servers",
+  "icon": "document",
+  "description": "The official documentation of Windows, Office, Azure and .NET.",
+  "homepage": "https://learn.microsoft.com",
+  "server": {
+   "url": "https://learn.microsoft.com/api/mcp"
+  }
+ },
+ {
+  "id": "context7",
+  "name": "Context7",
+  "category": "Servers",
+  "icon": "terminal",
+  "description": "Current documentation of thousands of programming libraries.",
+  "homepage": "https://context7.com",
+  "server": {
+   "url": "https://mcp.context7.com/mcp"
+  }
+ },
+ {
+  "id": "huggingface",
+  "name": "Hugging Face",
+  "category": "Servers",
+  "icon": "brain",
+  "description": "Finds AI models, data sets and papers.",
+  "homepage": "https://huggingface.co",
+  "server": {
+   "url": "https://huggingface.co/mcp"
+  }
+ },
+ {
+  "id": "exa",
+  "name": "Exa web search",
+  "category": "Servers",
+  "icon": "search",
+  "description": "Searches the web and reads the pages it finds.",
+  "homepage": "https://exa.ai",
+  "server": {
+   "url": "https://mcp.exa.ai/mcp"
+  }
+ },
+ {
+  "id": "flights",
+  "name": "Kiwi flights",
+  "category": "Servers",
+  "icon": "send",
+  "description": "Finds flights with prices and links for booking.",
+  "homepage": "https://www.kiwi.com",
+  "server": {
+   "url": "https://mcp.kiwi.com"
+  }
+ },
+ {
+  "id": "hotels",
+  "name": "Trivago hotels",
+  "category": "Servers",
+  "icon": "home",
+  "description": "Finds hotels with prices for your dates.",
+  "homepage": "https://www.trivago.com",
+  "server": {
+   "url": "https://mcp.trivago.com/mcp"
+  }
+ },
+ {
+  "id": "awsdocs",
+  "name": "AWS documentation",
+  "category": "Servers",
+  "icon": "cloud",
+  "description": "The official documentation of Amazon Web Services.",
+  "homepage": "https://docs.aws.amazon.com",
+  "server": {
+   "url": "https://knowledge-mcp.global.api.aws"
+  }
+ },
+ {
+  "id": "cloudflare",
+  "name": "Cloudflare documentation",
+  "category": "Servers",
+  "icon": "cloud",
+  "description": "The official documentation of Cloudflare.",
+  "homepage": "https://developers.cloudflare.com",
+  "server": {
+   "url": "https://docs.mcp.cloudflare.com/mcp"
+  }
+ },
+ {
+  "id": "browser",
+  "name": "Playwright browser",
+  "category": "Programs",
+  "icon": "globe",
+  "description": "Lets the assistant operate a browser of its own: open pages, click and fill in forms. Needs Node.js.",
+  "homepage": "https://playwright.dev",
+  "server": {
+   "command": "npx",
+   "args": [
+    "-y",
+    "@playwright/mcp@latest"
+   ]
+  }
+ },
+ {
+  "id": "files",
+  "name": "File server",
+  "category": "Programs",
+  "icon": "folder",
+  "description": "Reads and writes files in one folder you choose. Needs Node.js.",
+  "homepage": "https://github.com/modelcontextprotocol/servers",
+  "options": [
+   {
+    "id": "folder",
+    "label": "Folder",
+    "help": "The assistant can read and change everything in it.",
+    "placeholder": "C:\\Users\\Me\\Documents\\Work"
+   }
+  ],
+  "server": {
+   "command": "npx",
+   "args": [
+    "-y",
+    "@modelcontextprotocol/server-filesystem",
+    "{option.folder}"
+   ]
+  }
+ },
+ {
+  "id": "knowledge",
+  "name": "Knowledge graph",
+  "category": "Programs",
+  "icon": "brain",
+  "description": "Remembers people, things and how they belong together. Needs Node.js.",
+  "homepage": "https://github.com/modelcontextprotocol/servers",
+  "server": {
+   "command": "npx",
+   "args": [
+    "-y",
+    "@modelcontextprotocol/server-memory"
+   ]
+  }
+ },
+ {
+  "id": "thinking",
+  "name": "Step-by-step thinking",
+  "category": "Programs",
+  "icon": "layers",
+  "description": "Helps a model to work on hard problems in small steps. Needs Node.js.",
+  "homepage": "https://github.com/modelcontextprotocol/servers",
+  "server": {
+   "command": "npx",
+   "args": [
+    "-y",
+    "@modelcontextprotocol/server-sequential-thinking"
+   ]
+  }
+ }
+]

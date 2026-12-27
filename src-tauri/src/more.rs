@@ -110,7 +110,7 @@ defs! {
     "write_whatsapp" web Act "Prepare a WhatsApp message" "Opens WhatsApp with a message. The user sends it." ["text"] r#"{"text":{"type":"string"},"number":{"type":"string","description":"With the country code. Empty to choose the person in WhatsApp"}}"# "whatsapp message chat write envoyer";
     "write_sms" web Act "Prepare a text message" "Opens the program for text messages with a message. The user sends it." ["number", "text"] r#"{"number":{"type":"string"},"text":{"type":"string"}}"# "sms text message phone texto";
     "call_number" web Act "Prepare a call" "Opens the telephone program of Windows with a number. The user starts the call." ["number"] r#"{"number":{"type":"string"}}"# "call phone number dial appeler téléphone";
-    "add_calendar_event" web Act "Add an event to the calendar" "Creates a calendar file and opens it in the calendar program, where the user saves it." ["title", "start"] r#"{"title":{"type":"string"},"start":{"type":"string","description":"YYYY-MM-DDTHH:MM"},"minutes":{"type":"integer","description":"Normally 60"},"place":{"type":"string"},"note":{"type":"string"}}"# "calendar event appointment meeting outlook google rendez-vous";
+    "add_calendar_event" web Act "Hand an event to another calendar program" "Opens an event in Outlook or another calendar program of Windows, where the user saves it. Only when the user names such a program. Otherwise use create_event." ["title", "start"] r#"{"title":{"type":"string"},"start":{"type":"string","description":"YYYY-MM-DDTHH:MM"},"minutes":{"type":"integer","description":"Normally 60"},"place":{"type":"string"},"note":{"type":"string"}}"# "calendar event appointment meeting outlook google rendez-vous";
     "create_contact" web Act "Create a contact card" "Creates a contact file and opens it, so that it can be saved." ["name"] r#"{"name":{"type":"string"},"phone":{"type":"string"},"email":{"type":"string"},"company":{"type":"string"}}"# "contact person vcard phone address carte";
     "search_site" web Act "Search on a website" "Opens the search of a well-known site in the browser." ["site", "query"] r#"{"site":{"type":"string","enum":["youtube","amazon","ebay","github","stackoverflow","wikipedia","reddit","linkedin","x","facebook","instagram","tiktok","pinterest","netflix","imdb","maps","scholar","gmail","drive","booking"]},"query":{"type":"string"}}"# "search site youtube amazon github reddit linkedin shop chercher";
     "open_web_app" web Act "Open a web application" "Opens a well-known web application, or a new empty document in one." ["app"] r#"{"app":{"type":"string","enum":["gmail","google_calendar","google_drive","new_google_doc","new_google_sheet","new_google_slides","outlook","onedrive","whatsapp","chatgpt","gemini","claude","github","notion","canva","google_photos","youtube","google_translate","google_meet","zoom"]}}"# "open gmail drive docs calendar outlook web app ouvrir";
@@ -141,7 +141,7 @@ const APPS: &[(&str, &str)] = &[
     ("notion", "https://www.notion.so/"), ("canva", "https://www.canva.com/"), ("google_photos", "https://photos.google.com/"), ("youtube", "https://www.youtube.com/"), ("google_translate", "https://translate.google.com/"), ("google_meet", "https://meet.google.com/"), ("zoom", "https://app.zoom.us/wc/"),
 ];
 
-fn encoded(s: &str) -> String {
+pub fn encoded(s: &str) -> String {
     s.bytes().map(|b| if b.is_ascii_alphanumeric() || b"-_.~".contains(&b) { (b as char).to_string() } else { format!("%{b:02X}") }).collect()
 }
 fn phone(s: &str) -> Result<String> {

@@ -1,35 +1,20 @@
 name: Languages
-# Translates texts of the interface that have no translation yet, with free models on machines of GitHub.
+# Translates texts of the interface that have no translation yet, with a free model on machines of GitHub.
 # The result is an artifact. It is looked at and put into the folder languages by hand.
 on:
   workflow_dispatch:
     inputs:
-      gemma: { description: 'Jobs for the larger model, as JSON such as ["de 1/1"]', default: '[]' }
-      madlad: { description: 'Jobs for the smaller model, as JSON such as ["to,sm"]', default: '[]' }
+      gemma: { description: 'Jobs as JSON, such as ["de 1/2", "de 2/2", "xh,mi check"]', required: true }
 permissions: { contents: read }
 jobs:
   gemma:
-    if: inputs.gemma != '[]'
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 350
     strategy: { fail-fast: false, matrix: { job: '${{ fromJSON(inputs.gemma) }}' } }
     steps:
       - uses: actions/checkout@v4
       - run: echo "NAME=$(echo '${{ matrix.job }}' | tr ' /,' '---')" >> $GITHUB_ENV
-      - run: python3 scripts/translate.py gemma ${{ matrix.job }}
+      - run: python3 scripts/translate.py ${{ matrix.job }}
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'gemma-${{ env.NAME }}', path: out }
-  madlad:
-    if: inputs.madlad != '[]'
-    runs-on: ubuntu-latest
-    timeout-minutes: 350
-    strategy: { fail-fast: false, matrix: { job: '${{ fromJSON(inputs.madlad) }}' } }
-    steps:
-      - uses: actions/checkout@v4
-      - run: echo "NAME=$(echo '${{ matrix.job }}' | cut -c1-60 | tr ' /,' '---')" >> $GITHUB_ENV
-      - run: pip install -q ctranslate2 sentencepiece huggingface_hub
-      - run: python3 scripts/translate.py madlad ${{ matrix.job }}
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: 'madlad-${{ env.NAME }}', path: out }

@@ -1,0 +1,3154 @@
+0ac8a560	Lähtesta
+6aa63f4e	Mikrofon on avatud. Sanake "Nexus" ja oma taotlus.
+cd03e04b	Lülita välja
+5f92a369	Mikrofon on avatud väikses aknas.
+08278a70	Sulge mikrofon
+c7af44e6	Suunata sisule
+db430c48	Tekst kooditud
+90d5317c	Uus vestlus
+cd86acc3	Sulge
+9a1d0a1f	Küsi midagi. Vajuta Escape peale selle aknaga peitma.
+bd4d0faa	NEXUS ei suudanud oma andmeid laadida
+213e90fa	Prouba uuesti
+effc114d	Sinu pilt muutis.
+197736c1	Asesta oma pilt
+35afca3b	Loobu
+2b439daa	Kasuta seda pilti
+f4a33e89	Seda pilti ei saa kuvada.
+355e5cac	Pilt. Vedada seda või kasutada nuppekoodi.
+d2d4c574	Pildi suurust
+5e43ae4a	Pilt jääb sellele arvutile.
+1df0eb9f	Vauta pilti
+7a138429	Lisa pilt
+3a0663bd	Teie nimi
+fdd15019	Valikuline
+21a5901d	Eemalda
+f0841f5d	Teie nimi ja pilt ilmuvad vestlustes ja ülaosas. Nimi üles annatakse ka aktiivsele mudelile.
+3e8c4150	"{name}" on liigutatud.
+11364e1c	Säiliku on muutunud pool.
+828f3e64	Muuda "{name}" suurust
+27769f40	Vedage suuruse muutmiseks
+0de154bb	Liiguta säiliku selle pool
+8ae464f2	Vända kohad
+954dbe1b	Lisa siia
+0872da01	Jäta siia
+89991387	Laske igasse kohas. Kaardile keskel muutuvad mõlemad kohad, kārdi üla/ala/poolel liigub see sisse. Esc tühistab.
+0107f1ed	Säiliku on liigutatud.
+a2e5d767	Säiliku
+045aee3c	Vasakool
+fe723009	Põhikool
+11b4fce4	Kord
+9b1b9086	Iga päev
+eb96947d	Iga tööpäev
+bcb1a2a0	Iga nädal
+30c82d87	Iga kahe nädalas
+cb5eaf92	Iga kuu
+1a1b3f6d	Iga aasta
+5b9462e0	Mälestus pole
+2d85d9eb	Alguses
+760db551	{n} minutit enne
+312a01f9	1 tund enne
+c95666d5	1 päev enne
+1a28c026	Kogu päeva jooksul
+9e52653f	Kalender
+c2954bc2	Tagasi
+e7c0775e	Täna
+dce2da08	Edasi
+eee8d2fe	Otsi sündmusi
+5e4baa18	Vaata
+a8761ba5	Kuu
+55f2e27d	Nädal
+8d2937a1	Loend
+798afab1	Uus sündmus
+87b576a4	Kalendrid
+e1eb54ff	Ülesanded ja mälestused
+98870012	Lisa kalender
+84c8d19e	Viige oma kalender Googleist, Outlookist või Appleist, või oma riigi pühed NEXUS'sse.
+81bbcfdf	Sündmusi ei leitud
+c80631f3	Nimeenda
+0fe07306	Nimi
+4d2d5d68	Salvesta
+96dccdac	Järgmine värv
+f8bad986	Lülita mälestused sisse
+9e38cee8	Lülita mälestused välja
+e9601784	Märgi nüüd
+66b4551e	Kalender on uuendatud.
+88fb5f3e	Salvesta failina
+f96d7856	Kalender salvestatud.
+10e6498b	Vähendada {name}?
+efc4d2b6	Selle {n} sündmust on kustutatud NEXUS'st.
+e144a41f	See kaob NEXUS'st. Algne jääb oma kohale.
+8b13d930	Muudatud {when}
+426f93d3	Minu kalender
+aacb3c6c	Ei saavutatud
+d4d9a89b	{name} valikud
+5f86c1c8	Ei pealeääget
+a7ac0303	{n} elemendi
+bde06ffc	Veel {n}
+66ea2973	Tänapäeval ei ole midagi.
+9b40d67a	Õppepäevad
+0fa52ba0	Ei ole planeeritud
+6aa11692	Järgmine 60 päeva on vaba.
+62fada34	Sündmus kustutatud.
+ccbb4457	Kustutada "{name}"?
+5797ea6a	Kustuta
+45d5f89b	Aita mul valmistuda selle sündmuseks.
+3d146927	Kõik korduvused on kustutatud.
+a825d3ad	Sündmus on kustutatud.
+646cadcd	Kustuta kõik
+939772b4	Kustutatakse ainult see. Teised korduvused jäävad.
+9bf31b38	Kustuta ainult see
+bf6f2b9c	Kopioitud teie kalendisse.
+307ea332	Kopioi minu kalendisse
+86902dbb	Valmistuge NEXUSiga
+29569b13	Muuda ainult see
+051e56c2	Muuda kõik
+a1de2fdd	Muuda
+f6c490db	Korduv
+1ce08471	niistele {date}
+44a7f051	Kaart
+2829a33f	Liitu kohtumisele
+8f98dc50	Kuidu
+0d15c5a7	Sündmus muudetud.
+608ff669	Sündmus lisatud.
+252a8825	Muuda sündmust
+24d471a9	Pealkiri
+c6f86856	Kogu päev
+05122297	Algab
+fe231bbb	Lõppeb
+e69c70bf	Lõpp peab tulema pärast algust.
+06626d4a	Korduv
+ad4f400f	Kuni (võib jääda tühi)
+b367b4af	Mälestus
+9ad2489c	Asukoht
+8e08e589	Link
+1440c15d	Märkused
+0610f197	Ava calendar.google.com, valige vasakpoolse kalendri ja kopeeri "Secret address in iCal format". Faili puhul valige Settings, Import and export, Export.
+686ed0d0	Ava outlook.com, Settings, Calendar, Shared calendars. Valige "Publish a calendar" allpool kalender ja "Can view all details", avaldage see ja kopeeri ICS-link.
+9b5eef00	Ava Kalendri rakendus, vajuta kalendri kõrval oleva ikooni, lülita sisse "Public calendar" ja kopeeri link.
+1373c598	Failist
+fd095420	.ics fail, või Google .zip. Võite seda ka akendile pudeldada.
+ef68cfc4	Adresst alt
+d1ff2ad7	Uuendub endal. Vaatamine ainult.
+61133895	Riiklikud pühed
+c0c353bc	{n} riigi jaoks.
+ac9fac4c	Tühja kalender
+385eae7c	Sinu enda kirjutatud sündmuste jaoks.
+9dc3aa14	Lisa
+8deab04c	Kalender on lisatud.
+a27884bf	Kalendri aadress
+f69d1cc9	Kohalik-ainult režiim on sisse lülitatud.
+57d3b2e8	Adres on salvestatud Windowsis paroolina ja lugetud uuesti iga tunni järel.
+2d3b0da7	Kus leida see {name}is?
+c4c6ba8a	Pühed: {country}
+36007daf	Pausid on lisatud.
+04f4fe71	Riik
+7fc28d8c	Luge Google'i rahvapauside kalendrist.
+99fba30d	{a} uut sündmust, {b} värskendatud.
+ee0d2c54	Lisati {n} sündmust.
+ff6b7f10	{n} sündmust
+22221217	{n} korduvad
+63df30a4	Millasse kalendri
+024a6e61	Uus kalender
+573e0af4	Import
+5278978b	TULEVASED
+67ef1dc1	Sähsta "mälda mulle kell 15:00 venitamiseks" või lisa ülesanne ajaga.
+4de1b42a	MÄRKMED
+e7c3d42b	Vaata kõiki
+016b95c5	Kirjuta märk ja vajuta Enteri
+788c7123	Uus märk
+a561003e	ARVUTI TERVISEOLEK
+0ec24245	Detaljid
+b2bd6b41	Skoor {n}/100
+e7516795	Kõik on korras
+42c980e8	SALVESTATUD SÕNUMID
+193034eb	Muhu ei ole salvestatud
+65b26725	Ava sõnumi menüü ja valige "Salvesta sõnum".
+5861c5e6	SÜNDMUSTE TÜÜBID
+07cce6a1	Ei aktiivsust veel
+a7098989	PARIMAD PROGRAMMID
+c4253b6b	Program
+58f879ce	Mälu
+53af8357	Laadimine
+77d7f70c	DRAIVID
+e968ba80	{free} vaba {total}
+d50e04d5	ei ole saadaval
+5cb9de83	NEXUS on sulgitud
+b2ce827b	Ei lugemisi
+0bdc3965	NEXUS oli sulgitud või arvuti oli uni.
+0ead9bf6	Lisafailid
+c39f2b52	Kirjutatakse puhe {name}…
+d9084d19	Vaata {name}
+96b9c4d9	Näitab faili selle lehtidega, tabelitega või pildidega. Sa saad selle otsida ja küsida igast osast.
+fc29aaec	Ainult esimene osa
+feab7316	Usu mine {name}
+70104d76	Mikrofon avatakse.
+0d76b810	Kuulamine peata
+308a798d	Ärgekeeluga tunnistamine
+957f6511	Hoidke rääkimiseks
+31613029	Sõnele
+971550f3	Hutus
+06e059f8	Hoidke nuppu hoidmas rääkeses ja vabastage, et saad teie sõnad sõnumikampaasse.
+b4d3cc6b	Pressige kord ja räägi. Teie sõnad ilmuvad sõnumikampaasse pärast lühikest pauki.
+f45f85eb	Kuulan teid...
+0441b098	Kuuleb...
+40c7c6ff	Küsi {name} käest mida tahes...
+3028f266	Sõnum NEXUSile
+6583f403	Looimine peata
+5ec7fe37	Lõpestab vastuse. Kirjutatud jääb.
+f28e14cf	Saada
+98b50419	Sisestamine saadetakse, Shift ja Enter alustavad uue rida. Kirjutage kohviku hutuseni.
+2c04fde6	Hääle seaded
+ab766b3d	Mikrofoon, keel, hääle ja kiirus.
+459ab6e8	Asistendi seaded
+873c321a	AI pakkujaid, võtmeid ja kuidas NEXUS vastab.
+5ee2b49c	Uus vestlus
+1562e49f	Alustab tühi vestluse. Aega vestlus säilitatakse.
+8b242db1	Uus
+e099f4b8	Tühjenda vestlus
+7228d193	Ülevaabastab kõik avatud vestluse sõnumid, pärast küsimust.
+04a57fc2	Tühjenda
+04e932a5	Küsi minu ekraani kohta
+b6fb762a	Tarteb pildi ekraanist NEXUSi ilma ja lisab selle oma küsimusele.
+01ac02eb	Lisa failid
+6c79dcd1	Dokumendid, tabelid, sildid, raamatud, e-kirjad, arhiivid, kood, pildid, skaanid ja salvestused. Sa ka saadad failid aknasse.
+ad13f1e5	Määri hääle tunnistus
+1dd4ab8a	Kuustamine
+aed3746f	Ava NEXUSis
+64e3a354	Puhastatav sisaldab midagi.
+0c38ccf1	Puhastada see vestlus?
+b3a42094	Kõik sõnumid selles vestluses kustutatakse püsivaliselt. Vestlus ise jääb.
+27d1a499	Hääl
+5e995876	Lee vastused kõnele
+799cde92	NEXUS kõneleb oma vastuseid ja kirjutab need hääleuga.
+263ad98a	Kõnele NEXUSiga
+0467bfb7	Kõneleva vestlus: NEXUS kuulab, vastab kõnele ja kuulab uuesti.
+36a21839	Operatsioonisüsteem
+e045ef67	Protsessor
+e789e89f	Terdud ja kiired
+590c76e2	Arhitektuur
+b62b9fa8	Grafika
+34eddf06	Salvestusruum
+00182f97	{n} vaba
+66f6a78c	Hostnimi
+f368a574	IP-aadress
+28a1effd	Ei ühendatud
+42d976f9	Tööaeg
+e97fe308	Süsteemi info
+8c3cd259	Süsteemi kontroll lõppes.
+7282beff	Tee süsteemi kontroll
+d95d7a9b	Kopikoole püsiv.
+658f3664	Kopeeri
+840ae12e	Aku
+ed90e891	Laetus
+1deca496	Olek
+238b7be2	Laeb
+3d70e596	Ühendatud, ei laadi
+2838047d	Akkuvoolu peal
+bbed1728	Jäänud aeg
+2a6b050c	Ühendatud toitega
+42ef6841	Windows hinnastab veel
+01ea5f73	Akku ei leitav
+4e3c51a0	See arvuti töötab pistiktoitega.
+6974ad65	Võrk
+005ef20f	Oleku
+7bf69370	Ühendatud
+f33919a0	Võrk (Laadimine)
+5be330ff	Võrk (Ülaolemine)
+efd604d5	Temperatuur
+a8bb3e7b	Süsteemi termilise piirkond
+e449a7dd	Windows raportib kuumima ACPI termilise piirkonna. See jälgib protsessori lähedalt, kuid ei ole otse lõiku mõõt.
+4e7b9c5d	Temperatuursensor ei ole saadaval
+c54a16dc	See arvuti ei pakkuda temperatuurimõtmisi tavaliste rakendustele.
+f246563a	Protsessi loend
+c7c6dc23	Diskijaotus
+71b0d335	Kohalik disk
+4f2e90ce	{a} / {b} kasutatud
+4240742e	Ümberpaikne
+120ba9e3	Teht lisati ajagraafikusse.
+7f39354a	Alusta uus tehtävä
+1812b769	Lisa tehtävä
+76ef3d8c	Tehtävä
+4d37a6d5	Tähtaeg
+5c1fb54d	Mälusta mulle sellel ajal
+27419f56	Tööruum
+dcb2c5cf	Ei salvestatud sõnumeid
+f5f493c5	Valige vastuse menüst "Salvesta sõnum", et leida see siin.
+395ad4f0	Vähenda salvestatud
+c2c45cd3	Valige kiire käsud
+b5eca605	Taasta vaikimisi
+f3d04a30	Valiti {n} / {max}. Need ilmuvad ülevaates järjepäraselt.
+29742e5c	Näita
+538b10e9	Ava
+a7b2cec3	Lõpitatud
+75afe364	Kõik
+662057e2	Uus ülesanne
+c0de4da0	Märgi {title} tehtudeks
+7d78a70f	Määärde {d}
+2617e173	Küste {name}
+d56209fe	Siin ei ole ülesandeid
+e1ee016b	Mälusta mulle...
+b6813586	Mälestus teksti
+dfe4e404	Aeg
+bd972d69	Ei mälestusi
+ed11243b	NEXUS peab töötama või olema süsteemikoonus, et neid näidata.
+c646a2c9	Otsi
+c8145bfc	Siin veel midagi ei ole.
+3e142d5e	Tekst
+d80bd052	Korduv prompt
+e43732b2	Kirjutage siia
+ba1c5c94	Kasuta
+99b59fb3	Vali või luu märkus
+50332a11	Vali või luu vihje
+e7c1c62c	{name} on lõppenud.
+66de7a09	Kirjeldus
+0b402beb	Samm {n}
+7e12f48a	Sekundid
+e6379e41	Liige üles
+2b87faa8	Liige alla
+4f981135	Vähenda samm
+7d64a582	Kasuta {{previous}} tekstis, et lisada sammu enne seda tulemus.
+3a3160ce	Lisa samm
+d5897c1c	Töövoeg ajastab teie sammud järjepäraselt. Ostja ei kirjutanud midagi.
+4ac1594a	Uus töövarustus
+07f1a115	Samm {a} {b}
+4193e800	{n} sammu
+3f7f8312	Viimane käivitus {d}
+4b7f7705	Peata
+8d57e66a	Käivita
+4688b082	Redigeeri {name}
+881646ee	Ei ole veel töövarustusi
+b83802af	Hommikukontroll
+133575fe	Kontrollib arvutit ja teeb teile tulemust
+8714c8dd	NEXUS kontrollis teie süsteemi.
+b3281865	Lisa näide
+2b40c01b	Ei ole volitatud kansioida
+7e60811f	Valige, millised kansiid NEXUS võib lugeda. Need on indekseeritud ainult selle arvutiga.
+45de88b6	Ava seaded
+f1826f2c	Hae oma dokumentide hulgas
+a20c0841	Dokumente ei vasta
+75424172	{n} dokumenti indekseeritud.
+3dacce70	Kontrollitud GitHub väljaandeid...
+2424aa8c	Versioon {v} on installimiseks valmis
+31a2e5cc	Versioon {v} on saadaval.
+8ea472c3	See on uusim versioon.
+4f0e0677	Kontrolli nüüd
+f4fff886	Taatahenda ja installige
+1a99173f	Laadige alla ja installige
+1d044433	Ava väljaande leht
+8eb6a06d	See NEXUS kopia ei ole installitud, seega ei saa seda endast asendada. Uued versioonid on väljaande lehel.
+eb33e46a	Uued versioonid
+c796e422	Laaditud taustal ja installitud, kui NEXUS sulgeb. Teie andmed jäävad.
+7c7942be	Teile teatatakse, ja ühe klikiga laadib ja installib.
+927603f6	Ainult märk üla. Mid ei laadita.
+ac4097b9	Installi automaatselt
+9052fefa	Küsi mul enne
+738985ac	Teata mulle ainult
+30b9ed9b	Kontrollige regulaarselt uusi versioone
+345210c7	Lõbuvade versioonide kaasa
+754fdf1d	Iga laadimine võrreldakse GitHubi publikuga checksumiga enne installimist.
+9c238977	EELVAADE
+e8b2eeaf	Ei märkmeid.
+eb656aae	Valitud andmed on kustutatud.
+9fc113e6	Klari data
+b283eca6	Jah, kustuta püsivalt
+97a78547	Kustuta valitud
+3f80be21	Valige, mida sellest arvutist kustutada. Seda ei saa tagasiastada. Kui olete ebamõistlik, tehke esmalt varukoopia.
+2a845604	Klõpsake nuppu uuesti kinnitamiseks.
+b89df01a	Abi
+12f8f721	Dokumentatsioon
+51325705	Teavita probleemist
+b71310f9	Alusta reisi
+e96abc15	Näitab, kus kõik on.
+f8d22287	Kõik lühikoodid
+f7b604e7	Uusad omadused
+265898b1	Viimase versiooni ülevaatlus.
+47bf133c	Kuuleb ja räägib, online või offline.
+0ae8097f	Alusta
+678a3e96	Kirjutage alumise baari kuju igal ekraanil. Shift+Enter loob uue rida. Laske failid kuhanähtsi lisamiseks.
+753c893a	Kirjutage / käskude ja salvestatud vihjete jaoks. Kebbi neist toimivad ilma AI-mudeli taega.
+27d1a714	Klaviatuur
+861f56b2	Ava NEXUS
+ca291cd4	Kiire assistent
+e2b2a50e	Otsi kõike
+304ff7fb	Muhu
+ebfa87e7	Privaatsus
+26bccc3a	Kohalikud mudelid vastavad selle arvuti peal ja midagi ei lahku. Online pakkujaid kasutatakse ainult pärast seda, kui olete lisanud ühte ja valinud selle mudeli.
+98e7ee8f	Süsteemi logid
+d02b533f	Sündmus
+61e2a3f8	Allikas
+afb3e591	Kategooria
+4155597d	Tase
+199573cf	Vestlused
+2b6b68db	Otsige pealkondi ja sõnumeid
+a280d269	{n} sõnumit
+1eb1155e	Valikud {title} jaoks
+79ed1c6f	Muid keskustlusi ei vastata
+204fdb6e	Vertaile malle
+d57a0a54	Vertaale
+cfbbef5b	Uuring
+8c327ee8	Installige või lisage vähemalt kaks malli, et neid võrgleda.
+205ccf0a	Malli {n}
+16ff8b97	{n} tokenit
+356b923a	Kolmepoolsete teavete vahestus
+9d641a26	Keskustlus
+9e75940c	Tegevus
+84271173	Küsi NEXUSilt: “{q}”
+ce1a64ad	Otsige või käivita käsk
+9cf82695	Tulemused
+8a6979e4	Salvestatud
+2afe0c37	Kahtler “{name}”
+710ce32b	Korentada kausta?
+ca52871e	Konversatsioonid jäävad. See, mida olete NEXUSi kohta selle kausta osas kirjutanud, kustutatakse.
+3458f736	Korentada kausta
+3c72b50c	Mida NEXUSi siin peab teadma
+615eb418	Näiteks: See puhead maaperemeeroosiooniga seotud töö. Vasta pransi, nimetage allikaid ja järgige APA-stiili.
+ef1f86c6	See kaasneb iga küsimusega selles kaustas, seega ei vaja seda uuesti selgitada. Kausta kustutamine säilitab selle {n} konversatsiooni.
+483075a5	Uuendused
+3dd221a5	Luba see tegevus?
+6a7b5b60	Ärvesta
+fc1f469a	Luba kõik sammud selles konversatsioonis
+30a775e2	Luba selles konversatsioonis
+1de36893	Luba üksi
+9dd51172	AI-mudel palus NEXUSilt seda teha. Luba see ainult siis, kui see vastab teie soovile.
+b21654fe	Kõik sammud tähendab: NEXUS võib lugeda ja töötada teiste programmidega selle konversatsiooni jaoks ilma iga kord küsima. See küsib edasi enne, kui see midagi saatab, ostab või kustutab. Liige hiirega, et võtta üle, vajuta Esc kaks korda peatamiseks.
+3352afdc	Ootab
+452925ec	Töödeldas
+ec88aab2	Lõpetatud
+5579c3d4	Vaigast
+a62b09bc	Tühistatud
+fdb25855	Teave
+37c4fc8f	Hoiatus
+f38d9cf1	Viga
+99bf7f3c	Ootab
+f4748112	lõpetatud
+3017562e	Head ööd
+e9461a30	Tere hommikust
+183e60ec	Tere päevast
+f1e04bf4	Tere õhtust
+8c82e9f2	Vabasta ruumi
+f7fd1517	Toitevõimalused
+9ecf41c9	Näita programmid
+d1571f8e	Tühista
+f75d96fe	Tühjendada taaskäibik?
+93c5a1d2	Kõik selles kustutatakse lõplikult.
+7bbd07a5	Taaskäibik on tühja.
+9a634e55	Ei ole midagi tähelepanu nõuva.
+f691d28a	päeva
+dafcf969	Tervise skoor {n} / 100
+3101cf5e	Arvuti terviseolek
+5162fccf	Kontrolli uuesti
+a49cb0af	See arvuti on hea seisus.
+94ee035e	Mõned asjad aitaksid selle arvutiga.
+5182ba4b	Selle arvutiga on vaja tähelepanu.
+bb725971	tundub nagu {n}
+4409f606	Ilmadata Open-Meteo.com-ilt
+9ec2cf82	{place} on {n} kraadi, {sky}.
+fd0fbc18	Tänapäeva tehtud
+5779b569	Tänapäeva tehtud ei ole.
+cf7c064d	Sua kalendris
+4841b654	Meeldetuletused
+2a5da106	Lee nähtavale
+63e56357	{a} aktiivset tehtavat, {b} täidetud eile.
+05df7b46	Ilm on välja loll-moodis.
+718560a5	Lisa oma linn seadetes, et näha ilm siin.
+e3ad061f	Keskendumishetk lõppes. Aja puhkuseks.
+3bed1d2b	Keskendumisseinik
+7ed2622a	Keskendumishetk, {n} jäe
+71057472	Lõpeta seinik
+e4a965ba	Püsige ühes asjas.
+cc5e1935	Kestus
+0a374e03	{n} min
+36d9968e	Minutid
+153f8a8d	Mida te teeksite?
+00f80204	Teavitused ootavad lõppu. Meenutused tulevad edasi.
+2f2dd703	Sinu uuringud
+8fd4b30a	Ei ole veel näidata
+d979e1be	Sinu NEXUS kasutamine ilmneb siin esimese sõnumi järel.
+0334df12	sõnumid 12 nädalat
+423d554e	päeva ráfis
+c7cf1ac5	kirjutatud sõnad
+2f4acb90	viivitamatud ülesanded
+fc58e38e	Keskendumises
+a299e1c8	salvestatud sõnumid
+a9e42092	Viimased 12 nädalat
+286d8b9d	{n} sõnumit viimaste 12 nädalat
+70a27853	Aja päevas
+58bb93b7	Tegevus kõige rohkem umbes {h}:00
+01cd0fab	Mudelid
+e65fb504	Tegevused
+47bb036d	Arvutis arvestatud, kui avate selle vaate. Midagi ei saata kulla.
+46db8732	Muuda kiirvaru
+880c1535	Leida kiirvaru
+2b1d9b64	Hiir
+62399752	Suurendus
+1c324cfc	Rool
+0d154e48	REAALAJA TEGEVUSKORD
+ccb0bed0	TEGEVUSTE VOOG
+45424caf	OTSE
+881c63cf	Otse
+35cb555f	KIIRE TEGEVUSED
+0d9de45c	Protsessor, memori, graafika, salvestus ja Windowsi versioon.
+908595bd	Juhend, reisi, kiirvarud ja vastused tavalistele küsimustele.
+0c041e6c	Ei ole veel registreeritud.
+45570065	Tumed
+fc321421	Pooltund
+8ad2f8cf	Valged
+94a0f307	Sarnane Windowsiga
+e9dd1fed	Sinine
+2429cabf	Turkoonikas
+a953c75c	Roheline
+f03bdf12	Violet
+8bb8038d	Roosa
+15903060	Amber
+4eaf7c92	Teema
+ac7ce48d	Aktsentsivärv
+7fa7d2d5	Omavärv
+7ef0ee25	Omavärvne aktsentsivärv
+47889d0f	Tere tulemud NEXUS'sse
+780ede26	Teie assistent ja käskukeskus selle arvuti jaoks. Lase me seda minutis seadistada.
+9a73db9b	Keel
+a9692818	Kuidas NEXUS peaks mõtlema?
+a4c06b27	NEXUS vajab AI-malli, enne kui see saab vastata. Valige kaks viisust ja NEXUS teeb üliku.
+20c07483	Alati ühe klavi tõstmaks
+ca8617c0	Need kiirsaadud toimingud töötavad igas rakenduses.
+f8b0b94a	Väike aken ühele küsimusele, olenemata sellest, mida te teete.
+512900d7	Puhu ja kuule, ilma tippimiseta. Töeb NEXUS'i sises.
+aec59911	Ka kui NEXUS on sulgatud
+a78ed94a	Väike abistaja ilma akenita käivitub Windows'iga ja ootab esimesi kahte kiirsaadet. See kasutab mõne megabaaiti ja ei kosta kunagi ühendust.
+2d1d4ed0	Loo see oma
+7f7080de	Kõik muutub üha, seega proovi.
+2c041143	Teksti suurust
+069aeeb1	Fontid, värinägevus, kontrasti ja palju muud on Seadetes, Saavutamata.
+0f052b9d	Valmis, {name}
+0bca3294	Valmis
+fe925b4a	Lühike reisi näitab, kus kõik on. Sa kausta abil saad selle alustada igal ajal uuesti.
+0c42b5af	Määri AI nüüd
+48dc7a50	Alusta NEXUSi kasutamine
+c197c7e2	Jäta vahele
+19616170	Lõpeta reisi
+8dd31791	Valmis
+83c2c3bb	Uus NEXUSis {v}
+ab43d664	Jätka
+7ab7cde4	{n} keelt
+1f17b169	Leia keel
+29814279	Ei tõlkatud veel. Valige üks, ja teie AI-mudel saab selle tõlkida.
+2d107cdd	Keelt ei vastata.
+6a95eda7	Numbr on määratud, kui palju on tõlkinud. Jäänük on inglise keeles, kuni teie AI mudel selle täiendab, vaadake Seadete, Üldine.
+13e38798	Tõlkinud oli {n} teksti.
+192b48da	Tõlgi oma AI mudeliga?
+67f5f7ea	{model} tõlgib liidese {name} keelde. Saadmitakse ainult nuppude tekste, mitte teie. See võtab mõni minutit ja kuni {n} taotluse.
+78e3e875	Tõlgi
+f3cf0edd	See tõlge tuli inimestega hoolikalt.
+6418c1ef	See tõlge tuli masinast ja võib sisaldada vigu. {n}% on tõlkinud.
+4156cadd	Teil on {n} teksti.
+45534c10	Paranda minu AI mudeli abil
+1b638e95	Parandada tekste
+2d1922de	Lueni {n} teksti.
+5c395d08	Loe fail
+ae0ab8fe	Salvestatud.
+f521bb80	Tagastada kõik korrigendid?
+f3e71992	Teie omad tekstitel selle keeles kustutatakse.
+0650c681	Tagastada
+963b3786	Tagastada kõik
+2e94d725	Leige tekst, mida olete näinud, ja kirjutage seda paremini. Teie sõnad eeldavad NEXUSi sõnu. Saage fail GitHubi projektisse, kui kõigilt peaksid need olema.
+60b1c400	Leige tekst
+f9316cf4	kood
+8dc21305	Kopeeritud
+d2477e6f	l. {n}
+b0620e11	See fail ei ole liitunud sellega vestlusega.
+d3cbf8bb	Näita see leht
+b35135fa	pilt
+26f38071	valmis
+bfbdbd26	ei valmis
+8e8d7511	NEXUS kirjutab maha, mida öeldakse
+2a407f56	Üldistatakse kohtumise märkmeid...
+dd8654c5	Kohtumise märkmetes
+d82ed17b	Lisati {n} ülesannet.
+5c0043b8	Alusta märkmete võtmist
+5c6ea712	Väta need märkmed ära?
+1f533bc3	Kõik kunihetu kirjutatud materjal kustutatakse.
+02e429c3	Hävitada
+a0d29314	Töötab taustal
+b9a8e44c	Pisa ja kokkuvõte
+7f92cffe	Lisa {n} ülesannet
+57687af3	Ava oma märkmetes
+35c6ef1b	Kohtumise märkmed
+d6c8e5c1	NEXUS kuuleb teie mikrofüooni ja selle arvuti helist, näiteks Teamsi, Zoomi või brauseri kõnet. See kirjutab maha, kes mida ütles ja kokkuvõtet otsustustest ja ülesannetest lõpus.
+b834558b	Rekordimist ei salvestata, vaid sõnu.
+e949fa59	Küsitamist teie kõe huldas ei liitu, ja teised ei näe midagi.
+5c241ff6	Õitage teistele, et te kirjutate masinaga. Paljudes riikides on see nõue.
+14271e58	Sõnad on tunnustatud selle arvuti jagu.
+394f0f98	Sõnad on tunnustatud seadetes valitud mootoriga, Hääle.
+0583096b	Transkript
+b5bdd13c	Teie
+69bad712	Muud
+6c2388bd	Esimed sõnad ilmuvad umbes pool minuti pärast.
+d1d746ab	Pildid
+ef46255c	Instrumentid
+c258fb47	Arutelu
+395c1d30	{n} kontekst
+ddc97324	Muuda mudelit
+f605b909	Näitab kõik teie pakkuja ja selle arvu mudelite.
+68704aed	VALIGE MUDEL
+13a00924	Leia mudel
+ca8edaf5	selle arvutil
+8f73308a	võrgus
+d9867a4a	VÕRGUS
+2db52a46	Muidugi ei ole veel pakkuja valmis.
+702992c4	Hoida mudelite andmeid
+530aa88c	Kui on ruumi
+ad4bbd04	Alati
+b2ff2b29	Nikko tund
+77fde519	Vette seda ka üla poolse lühna vahel ja muuta selle laega ääres.
+1c5c36fb	Vaba
+a5f1c79c	Kaardid vestluse kõrval
+ecd3f19a	Kaardid tegevuse kõrval
+2b5e063b	Viige igane kaard oma pealkirja kaudu. Kui seda asetatakse kuhu igaspool, jääb see sinna ja sa saad muuta selle suurust. Teisega kaardi keskel vahetuvad need kohad, ääres liigub see sisse.
+b8774cd0	Pane kõik tagasi oma kohale
+193f4337	Valige kaardid
+984019e6	Ekraanid
+eda043e5	Muud kaardid võtavad piirkonda peidetud kaardi asemel. Sa saad ka kaardi peituda kolme pünktiga sündmuste nurkas.
+84fc954b	Rangendus
+09ea4ff9	Ühendus
+cc7373e9	Määri see üles
+af34335c	Internet
+72e4a209	Selle arvutil on võrguühendus.
+70920613	Kohalikud mudelid ja kõik selle arvuti peal toimivad veel.
+0b610402	AI mudel
+93eb4cb3	Ülaõpensuguline sõna kokkuvõtab mõleist. See näitab "Online" ainult siis, kui internet ja AI mudel on korras.
+6403136a	{name} vastas viimase nädalal {n}% küsimustest.
+e094f737	Viimane kontakt: {when}.
+ca01ad2a	Pakub tegevusi {host} kaudu.
+d34ead21	Alustab programmi selle arvuti peal:
+14416cba	Lisa {name}?
+13b8daf1	See plugin alustab programmi selle arvuti peal. See on allitud internetist ja võib teha kõik, mis te saate teha.
+fc1467ee	Selle teie pluginid
+29ac3006	Pluginid annavad NEXUS'ile lisategevusi ja käskeid. Küsi lihtsalt, mida te vajate: NEXUS valib õige enda.
+d6d19f40	Puuduvad pluginid
+0127af9e	Lisa mõned allpool olevast loendist. Kõiki saab uuesti eemaldada.
+bf9e4949	Kohalik-ainult režiim on sisse, seega on interneti kasutavad pluginid peatunud.
+5d2a8a05	Lisa rohkem
+a9dbb3b1	Hae direktoriumis
+07479d10	Tuhatud pluginid, mida teised on AI-programmide jaoks valmis lase.
+7589a310	Fail või aadress
+51f754b4	Pluginfail, serveri aadress või teise AI-programmi seaded.
+4e2147ee	Loo oma
+a513bfd6	Ühenda igavest veebteenuse väikese vormi abil.
+335bbe86	Valmis kasutamiseks
+cb3f23dc	Hae plugin
+3ff50c63	Tüüp
+126913a7	Kõik tüübid
+65798ad2	vajab teie võtmet
+239b6c0c	Muidugi plugin ei vasta. Proovige ülaltoodud direktoriat.
+68935b7c	Olete lisanud need kõik.
+3013116a	Veebisait
+9258e3b8	Teie sõnad nende tegevuste jaoks saadetakse: {hosts}.
+cf53f195	Plugin töötab.
+293cb23b	TEIE
+290bc5a1	LISATUD TEIE POOLT
+df1ae590	Vastab veel: {what}
+846ecd26	Tee tegevus ilma küsimata
+a128b402	Muutaselt küsib NEXUS enne, kui plugin midagi saadetseb või muudab, ja enne iga lisatud plugini tegevust.
+05dc6981	Ühenduge uuesti
+d788c7ac	Plugin salvestatud. Te saate faili teistele anda, teie võtmed ei ole selles.
+a197a3d8	Vähem
+820786aa	{name} seaded
+57734021	Kasutage {name}
+2d66688e	Selle võtmed ja seaded ka kustutatakse.
+f7f62b49	Hiljem
+2e6ade76	võib jääda tühi
+89cee5f4	Salvestatud, lõpetades {k}
+f78d2c87	Andmed säilitatakse ainult selle arvuti Windows tunniste haldajas.
+b428d9b3	{name} lisati.
+e2e43eb3	See plugin käivitat programmi selle arvutil. See võib teha kõike, mida te saate, seega lisage see ainult siis, kui te usudevate selle loomakogus.
+82de6cd1	program selle arvutil
+6f9a1161	NEXUS mõistab oma pluginifaili, MCP serveridid ja Claude Desktopi, VS Code'i ning teiste AI programmide seadete.
+e714d59a	Lisa aadress või faili tekst
+69960bb6	Vaata
+7ccb86d6	Vali fail
+44fc4b67	MCP avatud direktoor, millel igal on võimalus publikada. NEXUS ei ole neid pluginid kontrollinud, seega küsib see alati enne nende kasutamist.
+0bc4ca1e	Näiteks kalender, kaardid, andmebaas
+3fa341cf	Midagi ei leitud
+3e4f6780	Prouba üks ingliskeelne sõna.
+adc589d7	Prouba
+ee1cc402	Näiteks busside ajastulded
+03b5cc4a	Mida see teeb ja millal NEXUS peaks seda kasutama?
+e1031034	Näiteks: Järgmine buss peatel. Kasuta seda busside kohta küsimuste jaoks.
+0bb6d984	Teenuse aadress
+05b27778	Mis on "{name}"?
+f7106c4d	Näide proovimiseks
+2c4dbfa9	Saate rakendada või muuta midagi
+c3eea61f	NEXUS küsib teilt iga kasutamise enne.
+95708061	Mis saadetakse
+20d85316	Peamaleeldse saba nimi, kui see on olemas
+cd1ac90c	Võti
+b3aa23a3	Eelmine leht
+e83d9196	Lehe
+91f21316	Kirjutage lehtinumber
+6f88c1e3	Järgmine leht
+84504ede	Küpsake miski selle faili kohta. Vastus ilmub siia, lehtide märkidega.
+ff73f6e6	Märgitud osa
+8c120710	Mida soovite selle kohta teada?
+62625b69	Küpsake selle faili kohta...
+c34dc255	Salvestatud teie märkidesse.
+fa553fd0	Mõlemine minut
+6635cbeb	Umbes minut
+227cf047	Umbes {n} minutit
+6ccb18be	Kuupäed
+3e8b91ee	Summad
+b6686383	Kontakte
+9202088e	Linkid
+37234bd1	Telefoninumerid
+7decab7f	Lehted
+871f67c3	Sisukord
+793b5d6d	{name} ülevaade
+a509e61b	{n} lehte
+856c5927	Hoidmine selles failis
+cb88a42b	Eelmine koht
+2f356e6b	Järgne koht
+254b864e	Eelmine fail
+e3a48d8e	Järgne fail
+0aadc361	Vähem osa
+d7e1fb19	Täida aken
+950196fc	Ristuvad
+b4a10f75	Peida ülevaade
+ad76b35a	Näita ülevaade
+8570fe3a	Zoomi vähendamine
+bb2c0f17	Normaalne suurust
+a3583899	Zoomi suurendamine
+1f337aa5	Kogu leht või täispuudus
+13f2879a	Keri
+5c43cbaa	Jätkub lehel {n}.
+97efdde1	Algusest
+dfe703f9	Küsi osa kohta
+c80d2053	Joonista raami diagrami, kaudu või millekoha igas tahes ja küsi NEXUSilt selle kohta.
+61cbd5dd	Alustab avatud lehel. Ümber lugesatud lause on märgitud.
+35ba2d88	Ainult sõnad
+1f0f9d08	Näitab ainult faili teksti, nii nagu AI-mudel selle lugeb.
+5d15ddfa	Ava oma programmas
+22d11cb5	Küsi selle faili kohta
+7cfd61b2	Küsi
+2b760ced	Üldine ülevaatus
+6a494fba	Ülevaade
+ee203226	Slaid {n}
+e0f82a3c	Mida ei leitud.
+419eed08	Kirjuta, mida sa otsid.
+3cb5f181	Joonista raami selle üle, millest sa rohkem tahad teada.
+0274af2a	Sõnad
+a7c3f998	Lugemisaeg
+a77b7d32	Selles failis ei ole sõnu. Te saate ikkagi küsida, mida see näitab.
+61c56a94	Fail ei asju enää seal, kus see oli. NEXUS näitab, mida see sellest luges.
+094d0c01	Näita asukoht
+da85fa8c	Tihti mainitud
+4dd870fb	Valitud tekst
+56ae3bfc	Küsi...
+743dd6ef	Minu märkmetes
+de3bfdb0	Pilt ei saanud näidata.
+1fdaa851	Lehe ei saanud joonista.
+f97ba4f6	Lehe {n}
+12172b60	Pilt dokumendis
+0ff01b6a	Märkmed
+021ceae1	Lehted
+ce11bcc5	Esimene {n} {m} ridast
+3cba657c	{n} rida
+3fd8d248	Summa
+48078dc8	Keskmine
+5d7dbfdb	Halvim
+9487b22f	Korksam
+5a76e068	{n} erinevat väärtust
+0806d7b1	Klõpsake sarga sorteerimiseks ja summa nägemiseks.
+eba70066	Esimene {n} {m} failist. Otsige, et näha teised.
+3677e7d2	{n} faili. Valige üks, et seda vaadata.
+d7b18b4b	Windows toeb seda tüüpi ainult teises programmis. Sõnad võeti sellest.
+0a6b8020	Kiirus
+3866cfe2	Järvu {m} min
+f3da949d	{name} on ühendatud ja vastanud.
+a6f54640	Kopiootud esemete hulgas ei ole võtit. Kopieeerige see esmalt lehele.
+32bbbab4	Tasuta, interneti kaudu
+65a22c65	Google Gemini. Võtab umbes minutit.
+fb79614a	Kohalik-ainult režiim on sisse lülitatud, seega ei kasutata veebimodelleid.
+018cf2f8	Lülitage kohalik-ainult režiim välja
+770d4f3e	Avage Google leht ja sisse logige.
+7116ab11	Ava leht
+4e1ed06a	Klõpsake seal "Loo API-võti", seejärel kopieerige võti.
+35bf79f1	Tagaskege ja klõpsake Paste.
+b34a0288	Kleebi
+a9af06da	Või tippige võti siia
+e9efc6ec	API võti
+db89a899	Ühenda
+0720e154	OpenAI, Claude, Groq, OpenRouter ja teiste võtmed töötavad siin ka. Te külastatud teksti saadetakse teenusele ja Google võib seda tasuta võtmega oma tooteid parandamiseks kasutada.
+ab3de9f4	Privaat, selle arvuti peal
+58d30561	Töeb ilma interneti taega. NEXUS installib kõik endal.
+8a9b2ab6	Saate NEXUSi kasutada. Kui see on sulgatud, jätkub allalaadimine järgmise käivitamise ajal.
+8285e8fa	Mudel
+74fda2ac	Soovitatav
+6f6e8bf2	Selle mudeli jaoks on selles arvutis liiga vähe mälust või vaba ruumi.
+e055844b	Installi mulle ({s})
+cf96dbf3	Alibaba (Apache 2.0 litsents) ja llama.cpp mudel tasuta, mõlemad kontrollitud checksumiga. Miks sa kirjutad, ei lahk selle arvutist.
+ef67bdec	Ei ühendatud. Selle arvutis olevad mudelid edasi tööd.
+83a3b800	Hääle eristamine
+f1e5ae0f	Installeeritud ja valmis.
+2c9fac75	Vajalik rääkimise asemel tippimise jaoks. Online mudel toob oma.
+013d6ddd	Allalaadimine ({s})
+c7f41969	Mikrofon
+0abaed3f	Lejutatud
+c131dc4a	Mikrofoni ei leitud. Tippimine töötab ka.
+d75aad01	Vaba ruang
+e2e5e671	Diskis on vaba ainult {s}.
+f8a66fd7	NEXUS on valmis
+bb8c6c4a	{model} vastused, {where}.
+e7e63923	{name} kaudu
+fc9fd0f9	Saada minu küsimus
+6df29b97	Samuti kontrollitud
+9632c2ee	Mida NEXUS valmisel
+0837a3d6	Seadistus
+1a1d17e8	Ärge näita alguses
+0c06d73e	Kõik mudelid
+ea76624f	NEXUS leidis {m} ja kasutab seda.
+d846cabe	AI mudeli installimine: {p}
+6a4b49dc	NEXUS ei saa veel vastata, kuna tal ei ole AI mudelit.
+98bfff6f	Valmistamine
+98ea969b	Integriteeti kontrollimine
+f8f61215	Testiküsimuse esitamine
+c9b37cc8	Installimine
+dcee83c0	Minimiseer
+0ff87f71	Taasta
+74642b7a	Maksimiseer
+6e230e94	Uuendamine
+a7c14202	Leib küsimused, ülesanded, märkused, sündmuste, dokumendid ja iga NEXUS käsu.
+19e3186d	Otsi...
+2b54531c	Otsi vestlusi, ülesandeid, märkmeid, tegevust ja käskeid
+d84134ed	Teavitused, {n} vajavad tähelepanu
+381d190f	Teavitused
+6838e4de	Ava tegevus. Number näitab hoiatusi ja vigu, mida te veel ei ole näinud.
+4b058728	Seaded
+b01ecacf	Mudelid, hääle, välimus, kättesaadavus, privaatsus, kiirväljad ja uuendused.
+d5430519	Profiil: {name}
+cd17328e	Profiil
+e53ee0f4	Sinu nimi ja pilt, nagu need näidatakse vestlustes.
+5b0d158c	Kõik ühel vaadel. Sa valivad, millised kaardid siin on.
+413fe054	Sinu vestlused NEXUSiga, tippitud või kõneldud.
+b082350f	Kuidas see arvuti töötab, reaalajas ja ajaga.
+c68d509e	Kõik, mida NEXUS tegi, ajaga ja detailidega.
+d08919c3	Navigeerimine
+f7e7b262	Vedage sivuka liigutamiseks
+51707928	Peamine
+558413c8	Kõik vestlused
+0e48355b	Otsi, ümbernimea, kinnita, sorteeri kausta, eksporteeri või kustuta.
+eaa2bc0f	VESTLUSED
+9b41685b	"{name}" nimi ja juhised
+2f38cfdb	Mida NEXUS peab teadma selle kausta kõigis vestlustes.
+0ec36021	Uus vestlus "{name}"
+c88fc7cf	Selleks kuvatakse teie vestlused.
+3972b995	Tõeles NEXUS
+a1d697ed	Versioon, litsents, privaatsus ja uuendused.
+b3cc430f	AI mudeli olek
+660ec0f4	valmis
+ef402832	Laialdne sivukaard
+27058882	Kõikuv sivukaard
+4220c9fe	Võrga vasakpoolse ekraanide ja vestluste loend ikoonideks või avab selle uuesti.
+49815179	Alustamine
+a3f8077f	Töökeskkonna laadimine
+6ef27cbf	Ühendamine teie AI-ga
+eb9ed0ff	Tere tagasi, {name}
+11827bdc	NEXUS käib alude
+cf936b69	Hetke...
+468242dd	Mõtleb
+3c88b4f7	Sõnublus
+740baeaf	Kirjutab, mida te öksendasite...
+a8883ef0	Ümberlõikamine
+24c5991f	Saada nüüd
+856a85a2	Kuulan teid. Lühike pauze saab seda saata.
+8765c458	Älasege nüüd. Lühike pauze saab seda saata.
+d7611801	Hetkeks
+dab7d119	Pressige kruvi ümberlõikamiseks.
+4a5190f5	Lõpetage vestlus
+72ea4baf	Sõnad on kordastamise lövhis.
+650e72a3	Diktatsioon
+cf348563	Kiri kirjutatud
+9f29d8d6	Älasege. Iga pauze kirjutab lause sinna, kuhu teie kursori on.
+b85da36b	Kirjutatakse...
+aa5b1da8	Ilma "um"-ilt, täpsustega
+4eafbcaf	Tekst on kordastamise lövhis.
+1f2a18ec	Muhu ei ole märkatud. Öelge, mida NEXUS peaks kirjutama, ja see ilmub teie kursori juurde.
+e43cd098	Tehename seda...
+e4d54f63	Asendada
+0f317948	Lisada
+58fb56ef	Uu
+be773fd6	Või öelge, mida muuta...
+4c9ee9ba	Näiteks: kohtulik e-posti, mis palub tööpäeva vabadust
+c42bdd60	Mida NEXUS peaks tegema
+41d0c56b	Lähipa
+8e2f9a9d	Näita aken
+c8e05453	Vedage seda kuhu igdevõrgi. Klõpsake, et seda uuesti avada.
+a9e8c7c5	Vedage liigutamiseks
+50fab492	Kirjutamise abi
+4b7aa7f2	Vähenda nuppu
+26df2e16	NEXUS jää ekraanil väikese ümmardise nuppuks ja algab kuulama ja rääkima.
+5e521e0a	Luba kõik sammud
+22cc43ca	Pressige ümmardist ja rääkige või tippige allpool.
+5858a554	Või tippige siia...
+975d46f3	Pane tagasi rida
+1dab72ed	Liige vasakule
+7537c526	Liige paremale
+924a317a	Aseta vaba
+d5aae6cc	Samba teisele poole
+76ba4729	Avata
+85eeaaff	Koorige pealkirja
+64cb88d2	Suurem
+3dfa3cdb	Vähem
+7c6c4fef	Peida see kaard
+cfc8f3c3	Valige kaardid...
+f9a6312b	Valikud kaardile “{name}”
+bd5eedc9	“{name}” on peidetud.
+71fd4acf	Võta tagasi
+c63563cd	Privaatne vestlus. See kustutatakse, kui NEXUS sulgeb.
+5ed1ad94	Olete nüüd haarus.
+0c5667c2	Venda vestluse nime
+b0b13f81	Vastavaljuta
+d4479a34	Pinna
+0fd3d5fb	Liista korda
+7a8f26cf	Kausta nimi (tühja ei ole märk)
+7f2c2a34	Liista
+69a45d3e	Eksporteeri Markdownina
+d333dd9e	Kustutada vestlus?
+c4b2d066	“{title}” ja selle {n} sõnumi kustutatakse püsivaliselt.
+ac259973	Ava esmalt vestlus.
+0f379f4a	Vastust pole veel saanud.
+bbbba2e1	Ikonite suurust
+6e2f0950	Önealduskiirus
+145497e5	Eemaldatud salvestatud sõnumitest.
+de060bd8	Salvestatud. Otsige tööruumas all "Salvestatud".
+a341722a	Viimane vastus ei sisalda loendit.
+b92313e6	Kokkuvõtte mõne lauseks.
+9b56b3c2	Selgita see lihtsate sõnadega, näitega.
+d8cff534	Kõnda rohkem kõige olulisest punktist.
+d81fd118	Mida teeks järgmisena?
+0694716a	Vastused lugebakse kõnele.
+39130352	Vastused ei luge nữa kõnele.
+94364923	Kontroll on tehtud. Tulemus on tegevuses.
+02637fb2	Asistendi ja tegevuse on parem kolonn.
+a11fb11c	Selle arvuti reaalajas lugemine
+7f97e88c	Lisa ülesanne
+f0424499	Salvesta märkuse
+0d7ebdd2	Mälta mulle, näiteks 10m Venitus
+42795d36	Hoida fakt hilisemate vestluste jaoks
+a22de0a4	Mis on täna oluline
+8140bab8	Alusta keskendumisosa
+7371ed97	Keila {name} vestlusega ilma tippimisteta
+a471add7	Lisa ekraani pilt
+5bac5ef4	Lisage kopeeritud tekst
+b13222ac	Konversatsioon, mida ei salvestata
+66ea4a42	Kõik käsud
+fde2f81f	Kopipõhjal ei ole teksti.
+1c858754	Selgita kood
+5549070e	Selgita see kood sammudega.
+ab3be7dd	Lõikake lühidikuks
+a9f3eb02	Muuta ülesandeks
+1e33456a	Selgita lihtsalt
+94a3b500	Mene sügavemalt
+1dcca98d	Mida järgmisena?
+951d0cd3	Lisa {n} ülesande?
+ff763dee	Lisa ülesandeid
+93ae68c7	Eile
+4d56d846	Homme
+8ef401b7	Kõik on oma kohas.
+acec7179	Suurets on muudetud.
+90c84d42	Normaalne suur on tagum.
+8f62103e	Mudel vastas viimasele taotlusele.
+33558c7e	OOTUSTULEK
+d4ca83ad	Mudel alustab teie järgmise sõnumiga.
+cdda2cd4	VALMIS
+f73d8dd4	{name} on seadistatud. Sellega ühendatakse teie järgmise sõnumiga.
+06b6a1c0	TEGEVUS
+e131889d	{name} ei suudanud hetkel vastata. See on selle poolt probleem ja tavaliselt lahtub mõni minut. NEXUS kontrollib uuesti endal.
+e0819448	VÕRGUTA
+0f49d818	Lokaalset mudelit ajastav programma ei vasta.
+1416f5d5	Internetühendust ei ole, ja selle mudeli saab interneti kaudu.
+7e4f83d3	BLOKKAD
+a6f68efb	EI MUDELIT
+2c2801fb	Muidel ei ole veel valitud.
+6b9dd82c	{a} ei saa hetkel vastata, seega aitab {b}. NEXUS pöördub endal tagasi teie valiku juurde.
+bc3b88aa	Võrgus
+c47c37c8	Võrguta
+ed8f55d4	Internetühendust ei ole. Teie lokaalne mudel toimib edasi.
+705f79e1	Internetühendust ei ole. Online mudelid ei saa vastata, kuni see tagastub.
+fc161038	AI tööl
+758b31c0	AI offline
+f46384d3	Internetühendus toimib, kuid lokaalne mudel ei vasta.
+cfbe93bb	AI blokeeritud
+d0da6f6d	Internetühendus toimib. AI-malli ei ole veel valitud.
+f9dfb89d	Internetühendus toimib ja AI-mudel on valmis.
+7fadd481	Mikrofooni juurdepääs on blokeeritud. Luba see Windowsi seadetes, Privaatsus ja turvalisus, Mikrofon.
+7bcd5d33	Mikrofooni ei leitud.
+8eb7dab4	Põhjalikku tunnustamist vajab ühendusega pakkuja, millel on võti, või ühekordse offline allalaadimise. Ava Seaded, Hääle.
+135e1bcd	Keegi ei rääkinud, seega on mikrofon uuesti sulgitud.
+82949488	Kood näidatakse ekraanil.
+adca3024	On hääle, mis on loodud {language} jaoks. Sa kaaluvad seda Seadetes, Hääle.
+af2686d1	Hetkel ei saa ühendada veebipõhjalist häält. Windowsi hääle räägib, kuni üks on tagum.
+72a2347a	{a} hääle on saavutatud teie võti piir täna. Selle asemel räägib {b} hääle.
+aa4654a4	Äritu ei saanud toita.
+381f6ed9	Windowsil ei ole installitud hääle.
+b03407a9	Tuleb selle arvuti hääle ei räägi {language}. Internetühendusega lugeb NEXUS seda kõnald.
+599b0445	Liideses juhtus midagi viga
+1a43a2ac	Uuendamine
+ca2e3400	Süsteemi kontroll lõppes edukalt.
+3862087d	Sündmustool
+5454ca6a	Ei ole sündmusi, mis sobivad
+a29bda24	Süsteemi kontrollid, sõnumid, ülesanded ja varujooned ilmuvad siia, kui nad toimuvad.
+ee76844f	SÜSTEEMI LOGID
+99244977	Tegevus eksporditud.
+2f9f1aec	TEGEVUS
+b31b1024	NEXUS TÖÖKOHTSEBAAR
+2c8a2b36	Otsing ja filtreerimine
+1ec75bec	Leia sündmused sõnadega, kategooriaga või kuupäevaga.
+e86349d3	Eksportida
+ff3c008d	Ekspordige CSV-ena
+17cb7691	Ekspordige JSON-ena
+c788c586	Peita parem kolonn
+cd3bcc0d	Näita parem kolonn
+eb446100	Uued sündmused ilmuvad siia kohe, kui nad toimuvad.
+cfa32b9b	Klari tegevus
+1697861c	Ülevaabastab sündmuste loend, pärast küsimust. Konversatsioonid ja ülesanded jäävad.
+fab7f0f3	Klari kõik tegevus?
+925d1087	Kõik salvestatud sündmuste kustutatakse püsivaliselt. Konversatsioonid ja ülesanded ei ole mõjutatud.
+ff36a250	Kõik kategooriad
+24f5d5d0	Kuupäe vahemik
+77399ff3	Mõni igasugune kuupäev
+ba4b8279	7 päeva
+49d99847	Sleuse ei vastatud
+a5d24a33	Sellele ei jää jäligumist
+e09d3847	See ei ole enam saadaval
+5ba69a11	See võttis liiga kaua
+fcde5a01	Sellele on hetkel jõudnud teie sleuse piir
+4ecd182b	See on ülekoormatud
+e6b5db93	See ei saavutatud
+9a5e00f5	Keskiga on liiga pikka
+66ec757d	Kohalik režiim on sisse lülitatud
+b17cf7d8	Selle programmi ei ole installitud
+3c564bba	See ei vastu taotlust
+df54f508	Töös olev
+539ee895	Ootame teie kinnitust
+56d6cf67	Hüvitatud
+72101bbb	{a} ei vastanud: {why}. Seda saate muuta Seadetes, AI Kujutajad.
+bc142250	{b} vastab {a} eest
+fea49af5	Hoi taemine
+ba7aee6f	Salvesta sõnum
+d5d8a4cf	Uusenda
+066ab176	Uusenda see vastus?
+be2f7302	See vastus ja kõik hilisemad sõnumid ümberkätteldatakse. Kasuta haarahaarusid, et neid salvestada.
+869d262f	Hinnastada siit
+af92a0a4	Salvesta märkmana
+e0ac523c	{name} kell {time}
+b1f9eff7	Sõnumi tegevused
+1795b591	Mõtleb...
+8e2e13e7	Mõtlemine
+3ad2e540	NEXUS mõtleb
+75405be0	Hääle ettevalmistamine...
+ac39ad97	RÄÄKIMINE
+0d34ae95	GENEREERIMINE
+76984918	EI VASTUST
+d7e8fab4	VAHE ÜHEL
+fa51f92e	PEATUNUD
+3306b1a2	TEIDETUD
+04c83daf	Näita kõik
+d7dd5338	Päidab hääle ja näitab kogu vastuse ühekordseks.
+6452aebd	Näita rohkem
+d6e9bfad	Näita vähem
+276ba7f7	Jätkamise viisid
+e13c8d17	Redigeeri ja saata uuesti
+bfeb2eea	Redigeeri sõnum
+1cdfe80c	Hiljem olevad sõnumid asendatakse.
+121c8c1e	Saata uuesti
+e9a3961a	Tere {name}! Ma olen {bot}, teie AI assistent. Ma olen siin, et aidata teid küsimustes, analüüsides, planeerimisega, koodiga ja veel.
+c3472c71	Tere! Ma olen {bot}, teie AI assistent. Ma olen siin, et aidata teid küsimustes, analüüsides, planeerimisega, koodiga ja veel.
+45cb6570	See vestlus algab kaustas “{name}”.
+cd22d4fc	Määri üles AI mudel, et alustada. Määrded nagu /help töötavad juba.
+81b4a712	Moodeli seadistamine
+df23dd6f	Mida soovite täna teha?
+cbe7b7ea	Leia selles vestluses
+ed054c87	Ei vastaja
+ca660309	Eelmine vastaja
+2e113a49	Järgmine vastaja
+1d3e3ff7	Laadi varemad sõnumid
+fdbcfc86	Skeerige viimase sõnumi
+f2394270	MOODELIT EI VALITUD
+3922c5c0	KOHALIK INTELLEKTI LIIDES
+79c6bf2a	PILVI INTELLEKTI LIIDES
+edd1876c	AI LÕIKUV OLEK
+48bea6ce	EI KONFIGUREERITUD
+53a49a10	KOHALIK LLM LIIDES
+80771cfa	MOODEL
+439d86d4	Modell, mis vastab teie sõnumitele. Muuge seda näidiseni olevate nuppu abil.
+43c06abc	Seadista
+90bd9f58	KONTEKSTI PIKKUS
+d6c4ad71	Ku palju teksti modell samal ajal hoida suudab. Token on umbes kolm kvartli sõna. Vanemad sõnumid jäävad välja, kui vestlus ületab selle.
+d945d814	Ei publikatud
+fb4932f7	VASTUSED
+8f79e623	Vastused, mida olete kõikides vestlustes saanud.
+9f2cd159	TÖÖAEG
+d23e5a32	Kui tihti see pakkuja vastas viimaste seitsepäevade jooksul. Teie omadset interneti probleemid laskuvad ka.
+d810d104	Ei mõõditud veel
+bd304b41	KESKIGAVERSIOONIDE STATISTIKA
+c7555221	Kogus vestlusi
+ef6d2a10	Vestlused, mis on salvestatud selle arvutile.
+c69dc346	Vahetatud sõnumid
+9cb953d0	Teie sõnumid ja vastused koos.
+429eaf67	Keskmine vastusaja
+1cf2e12e	Aeg saatamisest täieliku vastuni. Paikalikud mudelid aeglasel arvutil tõstavad seda. Teie luba ootamine ei lasku.
+e89ce9d2	Täpmetusaste
+91462981	Taalendus, mis lõppes vastusega.
+5848d53a	{name} AI ASSISTANT
+6b18eb55	PRIVAATNE, KUSTUTATAKSE SULGEMISEL
+9aff19c9	Uus privaatne vestlus
+cca14405	Vestlus, mida ei salvestata. See kustutatakse, kui NEXUS sulgeb.
+76ec545e	Üksiline või laialdne sivukaard
+e686d5b2	NEXUS on offline ja jälgib teie süsteemi. Kohalikud mudelid toimivad.
+7295751c	NEXUS jälgib teie süsteemi. Seadistage AI-mudel, et alustada vestlust.
+fc7c69ca	NEXUS jälgib teie süsteemi. AI-pakkuja on hetkeksi ülekoormatud ja kontrollitakse uuesti automaatselt.
+13c9974f	NEXUS on online ja jälgib teie süsteemi. Valmis aitama, vastama ja asjad teema.
+8ea4428e	NEXUS jälgib teie süsteemi. AI-mudel hakkab, kui te küsite midagi.
+3e53ba9a	TEIE AI KÄSKUKESKUS
+b8b71563	SÜSTEEM OFFLINE
+843884ef	SÜSTEEM ON VÕRGUS
+22cf4ca0	AJAJOON
+bb627aef	Ajalinvahemik
+ed653c72	Muhu plaanitud.
+dc102cf9	Alusta ülesanne
+496159f1	Diskitegevus
+813ebaea	SÜSTEEMI JÄLGIMINE
+924010f2	Ava süsteem
+0431087a	Resursside ajalugu. CPU nüüd {cpu}, mem {mem}, disk {disk}, võrk {net}.
+9b6c02ea	KIIRKÄSUD
+02a0823e	HILJUTISED VESTLUSED
+fc94ca24	Ei ole veel kaasloovelu
+cb8a64fd	Küsi NEXUSilt mis tahe, et alustada.
+740f2048	Kasutus
+c33e4eae	MÄLU
+cf150a46	SALVESTUSRUUM
+eef6e76e	AKU
+54ddeb72	Ühendatud
+dd1d5397	Ei akku
+292f32e3	Kõik kaardid on peidetud
+b6f603d9	Ilmiku jaoks
+7eef5196	Päevase ülevaate jaoks. Nimi saadetakse Open-Meteo'le, kui ilm näidatakse.
+2e4705a5	Näiteks Lisboa
+508a5841	Keel ja paigal
+00c560ff	Võib olla üle 200 keelt, Afarist Zuluni.
+bb8d1b9f	Aegumuudutus
+a9cbac3a	Sinu assistent
+2db11ae8	Assistendi nimi
+6277ad5a	Nähtav vestlustes. Kõnelev sõna jääb "Nexus".
+7fc37623	Vastuste stiil
+c0cc603d	Tasakaalus
+63dd1ab9	Lühike ja otse
+1d9e429e	Liitlik
+f838ade2	Professionaalne
+931c451c	Pasientslik õpetaja
+a9952b88	Loomulik
+0a8987c5	Pakku viise jätkata
+2b11376b	Väikesed nuppide viimase vastuse all.
+ab8e924a	Alustamine
+bd01d08f	Esimene ekraan
+11f6d87b	Töölaud
+da502cc7	Abiline
+8f3184bc	Süsteem
+4f5b380d	Avaamise animatsioon
+bf2098b8	Alusta Windowsiga
+42ab5b28	Alusta peidetud süsteemikoonus
+edc84236	Rakendatakse, kui NEXUS käivitub Windowsiga.
+031cea9e	Jätka tööd akna sulgemisel
+6638e314	NEXUS jääb süsteemikku, seega jätkuvad mälestused töötamise.
+f6d019f2	Windowsi teavitused
+ada3127a	Meeldige mulle, kui vastus taustal lõpeb
+4ef0ddc5	Hääled
+07ca54f5	Hiljemelised toonid sõnumite, kuulamise ja ajastaimete jaoks.
+478503eb	Juhend
+e330a337	Ühendatud. Saadaval on {n} mudelit.
+7d1bdd28	LOKAALNE
+7ce203fe	VASTAVUS
+99de775b	Selle ühendusasetused ja salvestatud API-võti kustutatakse. Konversatsioonid jäävad.
+6c7ad6ab	Blokkantud kohalikulel ainult režiimiga.
+27e7d69c	Lõpppunkt
+17e29b94	salvestatud Windowsi tunniste haldjas, lõppeb {k}
+967a8349	Sisestage uus võti selle asendamiseks
+9dfa5840	Liimake oma võti
+e0f3b6b7	Testige ühendust
+8be4effe	Kustuta võti
+0f070a17	Vahakane mudel
+a37c3866	Vali...
+76898de6	See pakkuja ei publiku võimekusi. Need on hinnatud mudeli nime põhjal.
+274f2b7d	Pakkujad
+c599a550	Online pakkujad saavad vestluste sõnumid, failid ja tööriikide tulemused, mis neid kasutavad. Kohalikud pakkujad hoidavad kõike selle arvuti.
+dff28088	Kui mudel ei saa vastata
+34115895	Lülita automaatselt teisele mudelile
+69218e59	Online mudelit järgneb kuni viis teist online mudelit teie pakkujatelt, millest ükski ei ole kalliim, ja seejärel arvutis mudelid. Kohalik mudel järgneb ainult teiste kohalikute mudelite, nii et privaatne vestlus ei keda ka online. Iga vastus näitab, milline mudel selle kirjutas.
+5afedad7	Generatsioon
+46808f2f	Mõtlemise pingutus
+75fba398	Mudelite jaoks, mis mõtlevad. Kõrgem on aeglasem ja põhjalikum.
+eca203d3	Mudeli vaikimisi
+b1dd9521	Madal
+09be5f96	Keskmine
+be0a061d	Kõrge
+47e978a9	Mõhem on ennustamatum. Ignitseeritud mudelite poolt, mis seda ei nõustu, sealhulgas praegune Claude mudelid.
+68afc509	Pikkusimmas vastus
+8b88de0b	Isikupärane ja juhised
+95a14352	Lisatud igasse vestlusse.
+b2f589a8	Näiteks: Vasta lühidalt. Selgita kood sammudega.
+b6e0937b	NEXUS-i kerge mootor
+de4b2e45	Ühes klõpss installitakse kõik, mida privaatne mudel vajab. See on palju väiksem kui teiste kohalikke AI-programmete.
+543a0e8c	SOOVITATAV
+315033ef	AKTIIVNE
+1caf5a04	Saate seda igal ajal uuesti installida.
+6b93c9d0	Installi ({s})
+b3041acc	Installida {m}?
+0d692689	See laadib umbes {s} ametlikust Ollama-bibliotekast.
+37d5b10f	See laadib mudeli ametlikust Ollama-bibliotekast.
+9b2951ac	NEXUS testib seda siis küsimusega ja teeb sellest teie aktiivse mudeli. Installides nõustute selle litsentsiaga.
+81789fcb	Ollama, see programma, mis seda töötab, ei ole veel siin. NEXUS installib selle esmalt (umbes veel 2 GB).
+b50cbd40	Paigalda
+d300f7e8	{m} on nüüd aktiivne mudel.
+ff796ccb	KERG
+469a199d	TASAKAALUS
+ca33a2ac	KÕRGE KVALITEET
+10605a1a	Väga sobiv
+31953d77	Sobiv
+72b219ab	Oleb aeglane
+4e6387ed	Ei ole piisavalt mälust
+fa0d176a	See arvuti
+84e9f1ae	mälu
+8b702f7d	{n} vaba diskis
+ab211074	Muud programmid kohalikku AI-i jaoks
+0ca9419a	Töötab, {n} mudelit
+8102634d	Installeeritud, ei tööta
+538c8aac	Ei installeeritud
+ee3fbfc3	Installeerida Ollama?
+18e5cb12	NEXUS laadib ametliku installeri Ollama's GitHub rilasest (umbes 2 GB), kontrollib selle avaldatud kontrollsumma ja allkirja ning installeerib selle teie kasutajakontile.
+8cbb7b03	Alusta selle kohalik server LM Studio's selles.
+1f01df71	Uu esitamine
+a42aa979	Installeeritud mudelid
+53cda880	LAADITUD
+3039287f	Uuenda {m}
+e4b332b9	See vabastab {s}. Muud rakendused, mis kasutavad Ollama't, kaotavad mudeli.
+2c21b76b	Ei kohalikke mudeleid veel
+51e79839	Valige alati üles. See töötab ilma interneti ühenduse taega.
+d63d793b	Mudelid kasutavad {s} diskis.
+3cd449ee	Soovitatav selle arvuti jaoks
+6964bb19	Laadi alla
+1206391b	Vajalik mälust</p>
+5e828386	Ootatav kiirus
+5aea8c26	umbes {n} tokeni/s
+540c172d	Võimalused
+bde64e3e	Tekst
+58c031d4	Litsents
+68a76241	Installeeritud
+7f26d281	Kiirus on hinnang, tüüpilisest mäluaegaubandist, mitte mõõtmine.
+8bdedc96	Näita soovituslikud ainult
+8e4ffdf2	Näita kõik soovitused
+5e5fd281	Teine mudel, näiteks qwen3.5:9b
+e7f0c23f	Teine mudeli nimi
+8ad6f041	Mudelifailid
+a4868d0a	GGUF failid nendes folderites saab lisada Ollama. LM Studio's folder lisatakse automaatselt.
+25cbc9cf	Lisati {m}.
+de73bb88	Lisa folder
+756aa7cb	Töödud
+b4b0971e	Alusta Ollama automaatselt
+9e9a559e	Ainult siis, kui kohalik mudel on aktiivne. NEXUS peatab selle uuesti, kui see sulgeb, välja arvatud kui see oli juba käimas.
+3baff198	Konteksti pikkus
+34fd903d	Ku, milles vestluses kohalik mudel saab näha. Kogemine nõuab rohkem mälust.
+efbf31af	Hoidke mudel mämisel
+af943fd0	Laadige välja kohe
+acec3801	5 minutit
+80e4b47f	30 minutit
+dbed26fe	2 tundi
+c303739d	Kuni sulgemine
+6a49a9ec	Grafiikakseleerimine
+dd3fdb18	Automaatne sobib kõige rohkem arvutitele.
+616a6784	Automaatne
+0dfb88f7	Protsessor ainult
+0fde0947	Kõik grafiikakaardil
+1a29ff2a	Värvid
+a6478e7c	Suurus
+6be1467a	Samuti Ctrl ja hiire rattaega, Ctrl+Plus ja Ctrl+Minus. Ctrl+0 naaseb 100% kätte.
+5a602a59	Ainult kirjutused. Displei jätab neile taha.
+8f067d51	Ainult sümbolid, kõigis NEXUS'is.
+cb2d14ec	Sõnumite laius
+b89ead86	Kompaktne
+77501a0a	Laialdne
+f0582e90	Täi laius
+e3b6de70	Valgus ja liikumine
+fd560de5	Siru intensiivsus
+47318a8a	Animatsioonid
+a8f2bb22	Gloob
+45622416	Stabiilne gloob kasutab praktiliselt vähe energia.
+361987ac	Keskemine kvaliteet
+6dbf9171	Stabiilne
+0dc6b4aa	Lülitatud
+d612af87	Kasuta grafiikakaarti joonistamiseks
+f628ca7b	Tundub uuesti käivitamise järel. Lülita välja ainult, kui näete kuvamise vigu.
+4bdd75bd	Ava nüansuupalk, kui peegeldatakse
+100f224d	See asub lehe päivad, kui näpunäpp on selle peal. Alalõpule asuv nupp ajastab selle nüansiks või laialdaselt.
+a7193e70	Selgitused näpunäppil
+ac082215	Näitab, mida nupp või kaard teeb, pärast hetke.
+e47e61ec	Nimi ja selgitus
+25feaf9f	Ainult nimi
+7ea7cae3	Peista ära, mida te ei vaja. Teised kaardid võtavad taha. Sa ka kasutada kolme pünktit kaardi nurkas.
+5fc82bb3	Näita kõik kaardid nagu on mõeldud
+5ee7339b	Lugemine
+31025b84	Kirjastand
+91e722fb	Atkinson Hyperlegible ja OpenDyslexic on loodud lihtsamaks lugemiseks.
+18785ad8	Kiire pruun rebane hüppab lentsel kooli. 0123456789 Il1 O0
+8ce30f97	Kirjades rida vahemik
+a0514ee8	Nägemine
+dc2a9fd1	Kõrge kontrast
+d08884fc	Tugevam tekst ja piirid.
+8ad9dc33	Värvi nägemine
+276dc1a9	Muudab värvid, mis on tähendusega, nagu fine, varu ja viga. Ikoon või sõna on alati sama.
+0016ab68	Standardne
+7dc4c36b	Punane ja roheline on raske eristada
+49708981	Sinine ja kollane on raske eristada
+5d8bc8e3	Muid värveid ei ole
+54dd77bd	Siled pinnad
+3ccbf5b1	Ilutmata, mustriteta ja säravata.
+a2f54b86	Alalekendatud lingid
+5bc7ddc7	Tugev fokusraam
+cf069942	Paksu raam klaviaturi üleval on.
+fea805ef	Liikumine ja vajutamine
+aed7ecc7	Vähenda liikumist
+e040873f	Suuremad nuppud
+d5e1f3fd	Lahamaha käega või sormiga lihtsam.
+3a94a993	Mikrofooni nupp
+9fb4a441	Pressige ühekordselt, peatub pärast pauki
+e2057a1e	Kuulmis- ja ekraanilugejad
+58e14769	Teavita vastust ekraanilugejatele
+8785ccf3	Värvake aken vastuste ja mälestuste jaoks
+2912451c	Üks pehme värvamine sündmuse asemel.
+2f317917	Taasenda see leht
+25d74f47	Windowsi kättesaadavuse seaded
+8811c2c5	Tärised veebipõhised hääled vajavad Microsoft Edge'i ja internethupltikku.
+1bb24262	Laaditakse tahedlad hääled...
+71f00434	Tahedlas hääle
+8f034ebf	Iga keelel on oma hääle, ja NEXUS muutub endal. "Multilingse" hääled räägivad mitu keelt ühe äga.
+6803cec6	Kuulake
+a9e29342	Häält ei kuulnud. Kontrollige, et see oleks õige mikrofon ja et see ei ole muteeritud.
+4d35eae3	Proovige mikrofooni
+6dc366e1	Ärge räägi. Ainult häält arvutatakse, mitte kohina.
+f3439f53	Näitab, mida NEXUS kuulab ja milliseid sõnu see mõistab. Mid ei kirjutata ega saata.
+1c03065f	Tahedlad hääled selle arvuti peal
+089a1e9d	Nad räägivad ilma internetita, ja tekst jää siia.
+a7a0c357	Ei ole olemas veebipõhinevat häält, mis räägib seda keelt, seega kasutatakse seda. Selle litsents jaotab isiklikult kasutamise, mitte kaubandusliku.
+3da845b1	Kasutatakse, kui veebipõhinevat häält ei saa ühendada.
+eff6082b	Ühekordne allalaadimine {s}, kontrollitud checksumiga.
+c7d4240e	Saate seda häält kuhanada millal iganumagi.
+3f50f8aa	{name} (veebipõhine)
+92b8d84e	{name}, mitte ühendatud
+2ec7f940	Vaba Gemini-võtmega võib Google salvestusi ja tekste kasutada oma tooteid parandamiseks.
+9c17ca94	Ühendage Gemini, OpenAI või ühilduv teenus, et kasutada veebipõhiseid hääli mitmes keelt. Gemini on vaba tasu.
+d66582c3	Claude ei oma teenust kuulamise või rääkimise jaoks. See võib silt veel vastata: teine pakkuja või see arv kuulab ja loeb.
+db61155b	Mootor
+39e9b73e	Nüüd: {name}.
+7d16e2ca	see arv
+7f5bc43b	Automaatiliselt kasutab see teie veebipõhise pakkuja, kui teie mudel on veebipõhine, ja seda arvu, kui teie mudel on kohalik.
+f3863567	Teie häält tunnistatakse selles arvus ja salvestus kustutatakse kohe.
+9ca2ef35	Salvestused saadetakse {name} teie API-võtmega.
+1d1df8ac	Selles arvus (Whisper)
+93cb943f	Räägitav keel
+c6b73371	Offline mootor ei tunne seda keelt. Valige selle jaoks veebipõhine mootor.
+5c6bf62e	Võige nõuade keeruliste salvestuste jaoks. Automaatiline on tavaliselt õige.
+c1ba092b	Tunnista automaatselt
+c965fc46	Nimi ja sõnad, mida NEXUS peaks teadma
+8ce5b5a4	Iisikute, paikade ja ettevõtete või erispetsiifiliste termide nime. Keelsoovitamine kirjutab need siis õigesti. Eralista koma.
+ea63bb18	Näiteks: Uwimana, Nyabihu, Irembo
+33770061	Tunnistamise kvaliteet
+1609ab70	Kiire (32 MB)
+41159b19	Tasakaalune (60 MB)
+aec54bc1	Täpsus (190 MB)
+62b3b770	Offline kõneulatusmootor
+b73b1bf0	Ühekordne allalaadimine {s} whisper.cpp projektist, kontrollitud summa.
+380be901	Luba kord ajalt juurdepääs näha seadmete nimetused.
+70dc49e3	Windowsi vaikimisi
+7551c8f2	Luba mikrofon
+9eba82c1	Saada kohe, kui lõpetan rääkimise
+fc38d3b2	Poisest muga teksti ootab sõnumikajas, et sa saaksid seda parandada.
+e19ef2bb	Kuulake kohe, kui vestluskassa avaneb
+a43a5a9e	Poisest avaneb aken vaikselt ja ünemine nupp avab mikrofooni.
+33fbe1c9	Korralda dikteeritud tekst
+2d6908d9	Dikteerimine teiste programmide hulka: täitmiskujundid ja vigu eemaldatakse, lisatakse punktuatsioon. Sõnad läheb teie AI mudeli hulka selleks.
+a03834a7	Kuulake "Nexus"
+ab9a485b	Vaikimisi. Vajab mootri selle arvuti. Kui see on päON, jääb mikrofon avatud, kui aken on nähtav, banner seda ütleb ja kõne tunnistatakse ainult selle arvutil.
+8e562ff4	Hoidma mikrofon avatud?
+bf38824d	NEXUS kuuleb pidevalt, kui selle aken on nähtav, ja reageerib fraasidel, mis algavad "Nexus"iga. Hel ei liigu kunagi selle arvuti välja.
+65a0c5a7	Sisse lülita
+ed85a7d4	Hääle väljund
+42ff2852	Kirjutada hääle koos
+bfe248dd	Hääle algab esimaalne ja tekst ilmub, kui see kõlab. Kui see on välja lülitatud, ilmub tekst ühtlaseks ja hääle järgneb.
+37d2bc37	Hääle allikas
+265ef45c	Natuurlikud veebihääled
+609adfd1	Võib olla üle 300 häält üle 70 keeles, tasuta ja ilma piiranguta. Loodud tekst läheb Microsoftile.
+1b328b49	Vastused saadetakse {name}ile kõnelemiseks.
+6a929997	Sinu allalaaditud hääled kõnelevad. Teiste keelte jaoks kasutatakse Windowsi häält.
+c5fdb6a6	Windowsi installitud hääled. Need toimivad offline.
+ab7fe202	Tasuta võtmed lubavad umbes 10 kõnelevat teksti päevas iga mudeli kohta. Seejärel kõnelevad natuurlikud veebihääled.
+4b1642fc	Windows (offline)
+6dbdf7cf	See kõneleb teksti keeles endanummas.
+fd7754d7	Windowsi varahääle
+df9f34c2	Automaatiliselt järgib teksti keelt.
+0923f971	Kõneleb ainult ilma interneti taega ja ainult oma keeles olevat teksti.
+7c24525d	Tere, ma olen NEXUS. Nii ma kõlan.
+60b853ce	Kuule näidis
+4ca14ea5	Küsi alati
+546d19d2	Luba
+ae175fb4	Küsi esmalt
+24248a89	Venda tegevuse
+563782a8	{n} tegevust
+2ed1652c	Kogu rühm
+b9a8ef98	Segamatu
+11d739d5	Muid tegevusi ei vastata.
+872614fd	Kuda teie andmed lähevad
+045c0837	Keskustlused, ülesanded, märkused ja ajalugu säilitatakse selle arvuti andmebaasis. NEXUS ei oma telemetria ega konto. See ühendub internetiga ainult GitHubi uuenduste, teie poolt taotlete allalaadimiste, ilmaga, kui nimetate linna, teie poolt heakskiitatud veebilehted ja lisatud veebipõhise AI-teenustega.
+fd36c85c	Vain kohalik režiim
+20a4ae31	Blokkeer kogu veebipõhise AI-teenuse, veebipõhise kõne, ilm ja veebilehtede lugemise.
+b075ef94	Säästa keskustlused
+d0fa1eb4	Kui on välja lülitatud, kustutatakse uued keskustlused kohe, kui NEXUS sulgeb.
+25267743	Küstele vanad keskustlused ja tegevus
+badf87cb	Pinnavad keskustlused säilitatakse.
+e2a215ff	7 päeva pärast
+1576b3e3	30 päeva pärast
+4360f3d5	90 päeva pärast
+604b3367	Aasta pärast
+5d91b930	Detailne kohalik log
+17d44ecc	Lisab tehnilised sündmused logifaili selle arvutile pärast uuesti käivitamist. See ei sisalda kunagi sõnumeid ega võtmeid ega saata kulla panevasti.
+f999f591	Asjad, mida assistent võib teha
+1f3fd471	Luba tööpult toimingud
+d88a19dd	Mudelid võivad taotleda ainult siin loetletud toiminguid. Nad ei saa käskeid täita.
+2f3e9195	Toimingud, mis lugevad teie failesid, küsivad ka esmalt, kui aktiivne mudel on ühendatud, välja arvatud kui valite Luba.
+f276bc66	Luba palgud
+d5af2699	Assistent võib leida ja lugeda dokumente ainult nendes folderites.
+3a50d3b8	Määra indeks
+a963c300	Kasuta minu dokumente vastustes
+668a7527	Lisab sobivad lõikud küsimustele kohalike mudelite jaoks. Ühendatud mudelite peab küsima otsingutoimingu kaudu.
+f21f8605	Kasuta meemdatud fakte
+4f8bf5e2	Sisaldab iga vestluse, ka ühendatud mudelitega.
+3be22f29	Unsti {name}
+e7143122	Midagi, mida NEXUS peaks mäletama
+d5fd049c	Uus mälestus
+0819f3fe	Teie andmed
+6f95eb47	Varustus loodud.
+6ca9123b	Varundamine
+35d26c51	Taastada varustus?
+ce8ea291	Praegune andmed ikksub tasuppa. Praeguste andmete kopia säilitatakse andmebaasi kõrval.
+6862b8cb	Tasupp on taastatud.
+f04bbb8e	Andmed väljadatud.
+404fa8ca	API võtmed ei kuulu tunduks ega väljadamisele.
+40e02810	Mõõtmised
+db4a474f	Uuenda iga
+57f57877	Hobe, kui aken on peidetud.
+f386ffc0	1 sekund
+2f1f87cc	2 sekundit
+1c820e4d	5 sekundit
+a339de11	10 sekundit
+41d7390f	Säili ajalugu
+7a572af9	30 päeva
+2d8a9817	90 päeva
+4d0a98a5	1 aasta
+32a7a3ed	Temperatuuri ühik
+18996e5e	Häiretellised
+0f921e77	Häireda mulle kõrge kasutamise kohta
+3250426a	Nahel pärast piiri ületamist mitme paljude mõõtmiste jooksul, kõige rohkem iga 15 minuti järel.
+dd19dd97	Akku alla
+69df60e9	{keys} on juba kasutatud "{name}" jaoks.
+8d1cd927	Kõik Windowsis
+8162fd5b	Väike abivahendus ilma aknaga, mis algab Windowsiga ja ootab esimese rühma kiirsaid. See kasutab mõne megabaiti ja ei ühendu kunagi internetiga.
+31eaddb7	Kiirklahvid
+4df217bf	Valige kiirsa, seejärel vajutage uusi klaviatuurikoodi. Escape tühistab ja Backspace kustutab selle.
+a654c070	{name}: {keys}. Muuda
+ada7afdb	Ei ole valitud
+43b9018e	Vajutage klaviatuurikoodi...
+5773f7ab	Versioon {v}
+63be0742	Tasuta tarkvara MIT litsentsiga.
+c1d51dea	Konstrueritud Tauri, Rust, React ja SQLite abil. Kirjufontid: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible ja OpenDyslexic (SIL Open Font License). Maa andmed: Natural Earth. Ilmamine: Open-Meteo. Valutamiskursid: Exchange Rate API.
+611eac08	SEADED
+307810fe	SÜSTEEMI SEADISTUSED
+1f55080b	Protsessor ja mälust viimaste minutite jooksul
+c5e5225a	Arvutusajalegevus
+af91da8c	5 min
+0c43fb4a	1 tund
+27b1b222	6 tundi
+42929680	24 tundi
+ab3b31c9	SÜSTEEMI TEGEVUS
+5d18728d	Süsteemi tegevus. CPU {cpu}, mem {mem}.
+dcf35875	Saadavus puudub
+77562bd0	REAALAJAS SEADME- JA SÜSTEEMTELEMETRIA
+25d5553a	CPU KASUTAMINE
+671654ae	Kuidas protsessor on tööd, selle ajakogu ja lõikemäär.
+3a66edf3	{n} lõiket
+3dbd7fb5	MEMORI KASUTAMINE
+775a137e	Kasutatud töömälu. Programmile või brauseri lehted sulgemine vabastab selle.
+f7e18aed	SALVESTUSRUUMI KASUTAMINE
+02ae0501	Kõik sisemiste draivide kasutatud ruum koos.
+dc1bf35c	Bateria laadimine. Jäägev aeg on Windowsi hinnang.
+06bf3609	{t} jäe
+924fa7cf	SÜSTEEMI AJAKOHASED STATISTIISTIKA
+0f3f0437	CPU temperatuur
+308481eb	Paljud arvutid ei teatada rakendustele oma temperatuuri. Siis näitab see "Saadav ei ole".
+cecfab27	GPU koormus
+64d891ac	Kuidas graafika protsessor on tööd.
+888978d3	Andmed, mida see arvuti sekundi kohta saab.
+bdbd2202	Andmed, mida see arvuti sekundi kohta saänd.
+2cf11bb1	Aeg, mis on möödunud Windowsi käivitamisest. Kiire käivitus ei nullita seda, vaid uuesti käivitus.
+aeba40c4	Ketas
+b6bcc402	SÜSTEEMI TEAVETLUS
+8d7865d4	RAKENDUSE ÜLEVAADE
+c920690f	Tervisekontroll
+1f67270d	Laadimine, olek ja jäljellä olev aeg.
+04479d2d	Adressee, kiirus ja ühendus.
+98726176	Kõik käivitatud programmid nende protsessori ja memori kasutusega.
+62318bc5	Kõik vedjad nende kasutatud ruumiga.
+0226e9e2	Temperatuurid, mida see arvuti teavitab.
+956decfc	TEIE
+fcaf67ee	Sõnum võib sisaldada 10 faili. {n} jäi välja.
+399e986d	Ülesanded
+e23d5661	Töövooarhitektuurid
+a1ce26bb	Kõik vestlused ja sõnumid
+81739389	Sündmustoog ja süsteemilogni
+5d57dc6c	Lõpmitud ülesannete kaudu
+61638f38	Märkused ja vihjeed
+ad99ce8c	Kõik, mis on salvestatud töökohas
+16819a90	Kõik kalendrid ja sündmuste NEXUS-is. Vanemad kohapeal jäävad.
+810db216	Mälestused
+e566cca0	Teie poolt NEXUS-ile mälestatud teadmised
+2c1c9b21	Suorituse ajalugu
+945327be	Diagrammid ja kättesaadavuse salvestused
+c3fb3b97	Selles luuakse töövoo
+872b8c91	Kausta luba
+32c1fbf8	Luba kaustad ja nende indeks. Sinu failid jäävad.
+e375ac4d	API võtmed
+fe543d1f	AI-teenustuste ja pluginide võtmed Windows Credential Manageris
+29c4a44b	Salvestatud viiped
+5a036285	Dokumendid
+57c563e8	Salvestatud sõnumid
+84e32d8d	Kontrolli süsteemi
+84fa379e	Ava rakendus
+b46d8d1c	Rakenduse nimi
+fd63ae2f	Ava veebileht
+afeeaa0e	Näita teavitus
+ae0ed984	Sõnum
+c1dc4680	Märkuse tekst
+0bd501c0	Oota
+4a58cb50	Küsi AI mudelilt
+0f66d0bc	Üldised seaded
+847d7bcb	Pistikprogrammid
+97f872ff	Määri AI
+5561fd0b	Üldine
+cf366415	Tehisintellekti pakkujad
+efcebd62	Kohalikud mudelid
+31018b9f	Välimus
+2a273ae4	Kaardid
+84b3d09f	Hõlbustus
+bfb3269c	Privaatsus ja turvalisus
+f0f9fcca	Süsteemi jälgimine
+ba51bd57	Kiirklahvid
+58e096de	Teave
+56fc6dd7	Ava NEXUS ja räägi
+c26025c3	Uuri, mis on ekraanil
+b5b7e33f	Uuri kopeeritud teksti kohta
+f6f67a95	Kirjuta märkusega
+6b49912e	Näita ainepäevantlus
+1656a1fd	Alusta keskendumine
+b3bce04a	Näita süsteemi jälgija
+4f4db3c5	Salvesta ekraanilugu
+3c50939b	Mute või unmute arvuti
+65a889dd	Kuerta või pauga muusika
+e76273f8	Hoi kunagi akna üla
+5465ae9b	Kuerta NEXUS
+33c82551	Diktööri programmi sisse
+c8419135	Parandage või tõlgi märgitud tekst
+3e566b14	Mene sõnumivälgi
+43caddd2	Pisa vastus
+49da178f	Järgne dialoog
+7b9fb24f	Eelmine dialoog
+25e35b4a	Dialoogi algus
+47217d0b	Dialoogi lõpp
+cd8d7208	Nime anna selle dialoogile
+139aca38	Pinna või eemalda selle dialoog
+33489075	Viige selle dialoogi välja kausta
+e642f6e8	Eksporteeri see dialoog
+14245dc1	Küste selle dialoogi
+fb27c31e	Valige mudel
+417855e4	Vertailege kahte mudelit
+bfc5594d	Viimane vastus
+19c5ce65	Kopeeri viimane vastus
+c5bc5f87	Vastusta uuesti
+624fea78	Redigeeri minu viimast sõnumit
+e4d4aba1	Salvesta viimane vastus
+c25cf78c	Muuta viimane vastus märkiks
+db4a7269	Muuta viimane vastus ülesanneteks
+7974ac7c	Haara viimast vastust
+24a77d97	Paluge lühisem versioon
+5a3b6e42	Paluge lihtsam versioon
+87be5867	Paluge rohkem detaili
+abf7bb7b	Paluge, mida edasi teha
+f54ca7ea	Tõlgi viimane vastus
+897a42e1	Lee viimane vastus või tästa
+3447d386	Sõnele kiiremini
+fcdf16f4	Sõnele aeglasemalt
+3130164c	Järgmine ekraan
+4b3d5e0c	Eelmine ekraan
+790a7b52	AI-pakkujate seaded
+ac9fc4d9	Kohalikute mudelite seaded
+d448074c	Hääle seaded
+449d1f50	Välimuse seaded
+ae9f643f	Saavutmaturuse seaded
+30397bc4	Privaatsuse ja luba seaded
+66484de5	Kiirvaid toiminguid seaded
+57e2ad87	Dokumentide otsing
+f5424f0e	Päevane ülevaatlus
+f4667182	Süsteemi kontrolli käivitamine
+c1fd9977	Tegevuse otsing
+0acf4d25	Suurem tekst
+3c9ae792	Vähem tekst
+58e87445	Normaalne tekst
+eac83670	Suuremad ikoonid
+661db54d	Vähemad ikoonid
+a2fb147c	Näita või peita parem kolonn
+8c1263ec	Sidemuur teisele poole
+040f5d20	Lase sidemuur olla vaba
+7a636063	Pane kõik kaardid tagasi oma kohale
+4edbbee0	Täisekraan
+4c3849e8	Valgus või tumed
+5ff61736	Järgmine aktsentsivärv
+34adf28d	Abi ja aken
+0cc81925	Kontrolli uuendusi
+eedb922d	Lõpeta NEXUS
+ca646d3d	Lisa ülesanne oma ajagraafikus, kui soovite ajaga.
+070a37e9	Ava kalender
+2887b6e6	Kuuvaade teie ülesannetega ja mälestustega.
+cabd73a1	Otsib uue NEXUSi ja installib selle.
+45fd2802	Valige, millise salvestatud andmete kustutada. Mida ei kustutata enne kinnitamist.
+14cc38df	Tööloeha käivita
+ae3fdabb	Mitme samal kliki mitmed sammud, nagu tööprogrammile avamine.
+d224f856	Ülesanded, mälestused, ilm ja arvuti olek ühes lehel.
+5c8ca8c6	Lõpparvamine, mis takistab teavitusi töövõet ajal.
+74649ced	Kirjutab alla, mida kõnetatakse kõnes või õppses, ja kokkuvõtet.
+45bd6108	Kuidas te NEXUSi kasutate, ainult selle arvutiga.
+a65ddba7	Skoor nõuandega salvestamise, memori ja batarei kohta.
+4ef446ac	Kõik teie märkused.
+bec38742	Kõik teie mälestused, ühekordne või korduv.
+00ff0a02	Privaatne vestlus
+5048747d	Vestlus, mis kustutatakse NEXUSi sulgemisel.
+c5d04190	Küsib kahe mudeli tahtmiset ja näitab vastused rinnakujundselt.
+02f6f529	Otsib failide teksti luba palunud kaustades.
+3a1f9136	Kõik klaviiturikombinatsioonid ühes lehel.
+791615f3	Näita või peita iga ekraani kaardid.
+0f98b6e9	Kirjuta mõte ühes reas.
+118cf5ef	Töötavad programmid nende protsessori ja memori kasutusega.
+b7bd08ab	Windowsi seaded
+d6f966e0	Ava Windowsi seaded.
+c6e978e5	Vastused kirjutatakse hääle kõne ajal.
+8ac3cc5b	Vastused kirjutatakse ühekordseks, hääle järgneb.
+842564b8	Kuulemine "Nexus"i jaoks on sisse lülitatud.
+e36084f2	Kuulemine "Nexus"i jaoks on välja lülitatud.
+943157aa	Kõrge kontrasti on sisse lülitatud.
+5430565c	Kõrge kontrasti on välja lülitatud.
+3f94851b	Tere tulemast ja gloob
+263b28f3	Tere tulemast, gloob ja kas NEXUS on valmis.
+82025830	Tegevuste voog
+4dbc1681	Viimased asjad, mida NEXUS ja te olete teinud. Klõpsake rida detailide saamiseks.
+16b8639d	Kuiku, milles protsessoril hetkel on tööd. Rida all näitab viimast minutit. Lühikesed hüppejärged on normaalsed.
+231ee12a	Kuiku, kui palju töömälu on kasutuses. Kui see on üle 85%, võib arvuti aeglaseks muutuda.
+60230054	Kuiku, kui täis on kettimed. Windows vajab töökohaks umbes 10% vaba ruumi.
+dc33ec2f	Bateria laadimine ja kas arvuti on ühendatud.
+98f1f460	Ajajoon
+2cf07fc4	Sinu ülesanded nende ajaga ja staatiga. Klõpsake üht, et avada ülesandlista.
+c311652a	Süsteemi jälgimine
+5ea19b41	Protsessor, mälust, diskist ja võrgust viimaste 24 tundi jooksul. Punteeritud osad on ajad, mil NEXUS oli sulgatud.
+77c3ddea	Kiirkäsud
+40c0f799	Snupped selle jaoks, mida sa sageli teed. Pliiats letsab sind valida, millised on siin.
+31e5f07e	Hiljutised vestlused
+064d2405	Vestlused, mida sa viimast kasutasid. Klõpsake üht, et jätkata.
+19a1e6eb	Tulevane
+2bd351f9	Mälestused ja ülesanded ajaga, järgmine esimesena.
+97299e21	Sinu uusimad märkused. Kirjake rida ja vajuta Enter lisamiseks.
+ade796d8	Skoor salvestusest, mälust, bateriast ja tööajast, nõuete, kui midagi vajab hooldust.
+df3544d0	Sõnumi väljamine
+1c7d3699	Rida allal, kus sa küsid NEXUSilt.
+1a7da36d	Õvapilast
+a235bc87	Kõik kaardid vestluse kõrval. Peita need, et anda vestlusele kogu laius.
+cb01996c	AI lõikemuse staatus
+2f4fcdb8	Mudel, mis vastab, kui palju teksti see ühtlaske võimeb ja kui usaldusväärselt selle pakkuja on vastanud.
+b01fff81	Keskigaversed
+9d17972b	Arvutab kõigede teie keskigaverste. Väikesed laendid näitavad viimast päevaid.
+e9ec213f	Kiired tegevused
+e336b511	Nupud kõige tavalisemate sammudega.
+146543cd	Sõnumid, mille te tähistasite tähega. Klõpsake ühte, et avada selle keskigaverse.
+e02bf3da	Selle arvuti reaalajas lugemised, värskendatakse iga kahe sekundi järel.
+8c2b352f	Reaalajas süsteemstatistika
+4d93869d	Temperatuur, grafika, võrguvägus ja kui kaua arvuti on tööd teinud.
+38294329	Süsteemi tegevus
+b17199ff	Protsessor ja RAM ajaga. Katkedavad osad on ajad, mil NEXUS oli sulgedud või arvuti olnud uni.
+589d7e42	Süsteemi teavendused
+ca864916	Millest arvuti on tehtud.
+ab581834	Rakenduse ülevaade
+3c81ae0d	Neli peamist osa ülevaatlusena.
+3208576f	Süsteemlogid
+93dc5ba9	NEXUSi ja selle arvuti tehnilised sündmuste.
+5e4c7441	Arvuti üksi osade üksikasjalikud vaate.
+e4363a49	Ülemad programmid
+7aeb9145	Programmid, mis kasutavad kõige rohkem mälust, värskendatakse iga kümne sekundi järel.
+d42b516c	Draivid
+2e9e9c74	Iga draiv oma kasutatud ja vaba ruumiga.
+096006d6	Kõik kaardid sündmuste oogu kõrval.
+d56e8468	Reaalaja tegevuse süit
+6448a045	Viimased sündmuste lühikese vormi.
+51646526	Sündmuste tüübid
+41eb6082	Kuidas viimased sündmuste kategooriates levivad.
+98107625	Kuidas protsessor nüüd on tööd teinud.
+90e24aec	Kuidas töömälu nüüd on kasutatud.
+88f4a237	Ruum draividel. Diagrammi viisk näitab, kui palju draivi on tööd teinud, mis on midagi muud.
+b9880456	Andmed saatud ja vastuvõetud sekundi kohta. Viisk on piiratud kõige kiirema hetke vastuvõetud.
+3fbad1dc	SÜSTEEM
+9a301739	JÄLGIMINE
+283352d2	HÄIRE
+23d5135f	AI
+0d076a45	INFO
+f9c9b96c	TÖÖ
+7927e7a8	TÖÖVOOG
+1c3385b4	VÄRSKENDAMINE
+ef0255cf	HOIATUS
+df22b531	VIGA
+a3253616	Muud programmid
+d76345b8	Arvuti
+8baa99d9	Hel ja meedia
+9bd8c631	Ekraan
+f7f55b38	Programmid ja aknad
+68f399b1	Kopiatable
+e71d1b30	Failid
+77b65199	Tegevused ja aeg
+df886653	Mälestused ja ajalugu
+d63c77c9	Numbrid
+c5d671c5	Tekstitoovid
+c03e1a31	Kuupäevad ja ajad
+2f16973d	Akna paigutus
+ff208777	Kokkuvõtte pange sellest failist mõne selge punkt.
+414eb5b3	Kokkuvõte
+ac2315c4	Millised on selle faili kõige olulisemad teated, kuupäevad ja numbrid?
+943e41d3	Peamised teated
+a8ef64f0	Mida ma pean selle faili põhjal järgmisena tegema? Loo lühike loend.
+cf2e345d	Mida teha
+3b95efe6	Küsi mul viis küsimust, et kontrollida, kas ma olen selle faili mõistanud, üks järgna teisele.
+b0de93b2	Testi mulle
+99127ffc	Selgita
+c2691d0c	Selgita see lihtsate sõnadega.
+09e3934f	Kokkuvõte
+2057ce30	Kokkuvõte lühidalt.
+a66c7023	Tõlgi see. Kui see on minu keeles, tõlgi see inglise keelele.
+2d3fc191	Parandada
+420476b5	Selgemalt
+397967e6	Lühidalt
+58f93379	Liikumisemaalt
+f70acc6b	Formaalsemalt
+d1ca83c7	Vastata
+68cbafe3	Arvuti helga ei kuuldane, vaid mikrofüooni.
+653e722f	Mikrofüooni ei saa kasutada, vaid arvuti helga. Luba see Windowsi privaatsusseadetes.
+d20592de	Keelt ei tunnustatud.
+c2a1ff88	Kinyarwanda
+1b9ae0bb	Inglise
+7cbd6ca5	Prantsi
+f39adbfe	Swahili
+b819825b	Spanish
+11100833	German
+e6d67d5c	Portuguese
+f039952b	Italian
+d7e15c29	Arabic
+a2cb55b3	Hindi
+47592386	Russian
+4fbe5a5d	Ukrainian
+b94e7b5b	Turkish
+aaf50d6c	Polish
+8a4d7e60	Neliikud
+ed3c0f44	Nähtavad, Asistent, Süsteem ja Tegevus. Ctrl+1 kuni Ctrl+4 liigub nende vahel.
+ef0c6fa3	Küsi mis tahes kohas
+c428afd9	Kirjuta siia mis tahes ekraanil. Sirk kuvastab käskeid, failide saab lihtsalt pudendada.
+6dc624f7	Puhu asemel tippige
+dd638c8f	Pressa, räägi ja pauga. Hääle võib olla teie veebipakkja või töötada offline.
+047dbc7c	Üks klõps tihti esinevate asjade jaoks. Sivel võimaldab see teil valida oma kuus.
+3386d051	Teie arvuti ülevaatlus
+35faac49	Reaalse lugemine. Võta igane kaard selle pealkirjaga liigutamiseks ja pudenda seda, kuhu soovite.
+995ef107	Leia kõik
+11371646	Keskustlused, märkused, ülesanded, dokumendid ja iga käsk. Ctrl+K avab selle.
+3a83853c	Sua pilt, nimi ja kõik seaded.
+5f1ae8cb	NEXUS valmistub
+e47219f5	See otsib iga käivitamisel puuduvat ja teeb tööd: tasuta veebipõhine võti kolmes sammudes või isiklik mudel ühe klõpsiga.
+1549d386	Sua kalender on siin
+2f6ae68c	Toola sisse Google, Outlook või Apple, lisa oma riigi pühed ja küsi, millal sa oled vaba. Ctrl+Shift+D avab selle.
+98eb0e13	59 on valmis kasutamiseks, retseptidest Telegramini kuni. Tusandeid rohkem on direktööriis ja väike vorm võimaldab ise luua.
+d0c150e2	Võetud üle 200 keelt
+7ff155b4	Vali see Seadetes, Üldine. Sinu AI mudel võib selle täita ja sa saad iga teksti parandada.
+0847b779	Privaatsed mudelid vastavad kiiremini ja paremini
+ce4663d6	Väike mudel selle arvutiga vastab nüüd lihtsalt. See kuulab tegevust ainult siis, kui te palgute midagi teha.
+1fe4d1ba	Kergem mootor
+3c6acdc9	Isiklik mudel vajab nüüd oma mootorile 28 MB asemel 2 GB.
+1a26577d	Lee hardware-andmed
+26afd92c	Protsessor, grafika, RAM, salvestus ja Windowsi versioon selle arvuti kohta.
+3adc1895	Lee võrguandmed
+99b18a64	Kohalik IP-aadress, arvuti nimi ja praegune võrguuba.
+721890ce	Loeta vedjad
+abe3e8f0	Iga vedj oma kasutatud ja kogukohastuvusega.
+3126615d	Kontrolli arvuti
+75a51f59	Kontrollib salvestust, RAM-i, akku ja tööaja ning annab tervisehindamise nõuandega.
+9588d32a	Tühista ta)}")
+37c1ad87	Tühistab ta)}")
+ffe8b876	Lukka arvuti
+75cf8285	Lukkab Windowsi seans.
+ecae7084	Lisa arvuti ümagule
+fab5fbfc	Lisa arvuti ümagule pärast kolme sekundi.
+df22f16b	Lülita arvuti välja
+74d86a07	Lülitab Windowsi välja pärast üht minutit. Selle saab ajal tühistada.
+3d38b6c8	Taata arvuti uuesti üles
+798d0818	Taatab Windowsi uuesti üles pärast üht minutit. Selle saab ajal tühistada.
+3a8de3f5	Tühista pildimaine
+29628081	Üksikuid kustutab pildimainest.
+31638c50	Lee volume
+d3cd04ed	Praegune kõlarõhku protsentis ja kas helikord on sulgatud.
+050ce5f8	Muuda volümi
+286463bd	Seadistab arvuti kõlarõhku.
+70a5dced	Sulgata või avada
+d35b5832	Lülitab heli välja või tagasi sisse.
+3c1a9e5f	Kontrolli muusika ja videot
+09ee5a7c	Soeb, paukab või loob uut mängijas, mis on aktiivne.
+a0b851c5	Lee kohta helerust
+4d32a568	Sisemiseekriini helerus protsentisina.
+3011b0ad	Muuda helerust
+d80530c2	Seadistab sisemiseekriini heleruse.
+0ab4a427	Tee ekraani kuvustus
+df8a1f69	Salvestab pildi kogu ekraanist faili Pictures, NEXUS koha.
+f4919a73	Näita tööd esitus
+9a44749f	Minimiseerib või taastab kõik aknad.
+7056de46	Loetlista installitud rakenduste
+e74df927	Installitud rakenduste nimetused. Anna osa nimest loetlist sudernud.
+a3cb9352	Loetlista avatud aknad
+293881a8	Avatud akendite pealkirjad ja programmid.
+332aa3bb	Lülita akendisse
+7200ffc6	Viib avatud akna esile.
+022d4944	Sulge akna
+65962d8b	Palub avatud akna sulgeda, nagu selle sulgemisnupp. Program võib edasi nõuda salvestamist.
+5aa4afad	Ava Windows seaded
+deae0a7a	Ava Windows seadete leht.
+30c4204c	Hae veebist
+6f68ac60	Avaab veebipõhjaotse nüüdsebrausis.
+5268f163	Lee webleht
+a8d9fe9c	Laadleb avaliku weblehe ja tagastab selle teksti.
+4a56b758	Hae ilm
+8d2fd9eb	Nupes ja nelipäevane prognoos linnast. Kui asukohta puudub, kasutab see seadetes oleva.
+d044a8c8	Näita asukoht kaardil
+cd86038f	Avaab asukohta või aadressi kaardi nüüdsebrausis.
+61f1ea7b	Kirjuta e-post
+742a6f58	Avaab uue sõnumi nüüdsebrausis. Kasutaja hindab ja saatab selle.
+6a878638	Lee klippbordilt
+ff5a7a05	Tekst, mis on hetkel klippbordil.
+2cd5a258	Kopeeri klippbordile
+4b349c88	Paneb teksti klippbordile.
+8a38dd0b	Loo salasõna
+af5d428a	Loo tugev juhusõna ja paneb selle klippbordile. Salasõna ei näita mudelle.
+ff3bafaa	Lista kahtler
+1f0fae33	Failid ja kahtler lubatud kahtleris. Kui teekonna puudub, listab see lubatud kahtlerid.
+8cb5fa76	Hae hiljutisi faili
+51a0dbfb	Failid lubatud kahtleris, mis on muutunud viimaste päevade jooksul.
+3cfbc682	Leia suured failid
+df23623e	Suurimad failid volitatud kataliigides.
+ee1a4322	Ava kataloog
+2d7f02dd	Ava Exploreris tuntud või volitatud kataloog.
+ba44cf06	Loo kataloog
+1feff17c	Loo kataloog volitatud kataloogi sisse.
+c70de0d3	Kopeeri fail
+1e193dd5	Kopeerib fail muusse volitatud kataloogi. Mid ei ümberkirjutata.
+a298b703	Liista fail
+8b781a0e	Liistab fail muusse volitatud kataloogi. Mid ei ümberkirjutata.
+13a800be	Nimeenda fail
+59997894	Nimeendab fail volitatud kataloogi sisse. Failtüüp jääb samaks.
+18190620	Loeta märkmeid
+10673439	Kasutaja märkmete pealkonnad ja ID-d. Anna otsingusõnadeid.
+c91ebcaa	Lee märkme
+ee4589de	Üks märkme täistekst.
+4e0739fa	Lisa märkme
+872824fd	Lisab teksti märkme lõppu.
+0bb86a47	Küste märkme
+bfc8aa2b	Ülikõrvaliselt kustutab märkme.
+295225e0	Uuendage ülesannet
+427e33b5	Märkab lõppenud ülesande uuesti avatud.
+aa9d1c9e	Küste ülesande
+ab0fe750	Eemaldab ülesande.
+df882556	Näita mälestused
+c453f430	Tulevikku mälestused nende ID-ga.
+ac1b172d	Küste mälestuse
+4b6ed0f9	Eemaldab mälestuse.
+8dcfbd2d	Alusta ajastaimer
+dc114c77	Mäletab kasutajat pärast mõne minuti.
+900cf196	Alustab NEXUS'is keskendumise aftluse ja takistab selle teavitused.
+1731e94e	Valmistage päevane ülevaatlus
+578e9db1	Tänapäeva ülesanded, mälestused, ilm ja arvuti olek ühes tekstis.
+2c04db79	Mälesta fakt
+7a8cd392	Hoidab teabest kasutajast kõigede tuleviste vestluste jaoks.
+64118827	Unusta fakt
+dffec529	Eemaldab mälestatud fakti. Anna sõnad, mis selles esinevad.
+04a7d38f	Hae minevates vestlustes
+f8b04800	Leiab varasemad vestlused selle põhjal, milles neis sõnad on.
+d7829b2b	Näita töövoogud
+94a088a9	Kasutaja salvestatud töövoogude nimetused.
+7b098b7c	Ava NEXUS ekraan
+e70872a3	Näitab ühe NEXUS ekraanist.
+cbdd2a14	Muuda NEXUS välimust
+5829892b	Muudab NEXUS teemat või aktsentsivärvi.
+35b0f52b	Näitab Windowsi teavituse antud tekstit.
+baab2b9b	Sõta midagi kõnele
+af07bef6	Lestab konkreetse teksti kõnele, ainult siis, kui kasutaja palub täpselt seda. Vastused lugeb endad, seega mitte kasutada vastuste jaoks.
+ec0dfecf	Arvuta
+7d3fcc91	Täpsed aritmeetika + - * / ^ % mod, sulged, sqrt, round, ln, log, sin, cos, tan, pi. Kasuta kõigi arvutuste jaoks.
+535897bf	Muuda tühjude ühikud
+5585fcf9	Muudab pikkuse, kaalu, temperatuuri, tilma, kiiruse, andmete ja aja ühikud.
+1155482e	Arvuta päive vahemikus kuupäevade vahel
+79de782c	Pägid kahe kuupäeva vahel ja teise päeva nädalapäev. Ilma algusega arvutab tänapäevast.
+4c5ac445	Arvuta sõnad
+599e2220	Arvutab sõnad, tähtsad, laused ja lõikud, koos lugemisaeguga.
+e403c057	Muuda suur- ja väikekirdu
+f971a454	Umberkirjutab teksti suurte, väikekirdu, pealkirjaks, lauseks või koodi nimeks.
+5aca648e	Järjestada ridadeid
+db8b3fdd	Järjestab teksti ridadeid abjaalmärgi järgi või väärtuse järgi, kui need on numbrid.
+d45672de	Eemalda korduvad rida
+63737d4c	Hoidab iga teksti rida vaid ühel kord.
+943841f0	Otselda ja asenda tekstis
+33a06770	Asendab teksti mõned sõnad ja laskeb neid arvutada.
+49f69c5e	Otselda e-posti aadressid
+cba45fa8	Loetleb e-posti aadressid tekstis.
+e04c51ef	Otselda lingid
+4fe1cfde	Loetleb veebiaadressid tekstis.
+1968b5d8	Otselda numbrid
+22c4c773	Loetleb numbrid tekstis koos nende summaga.
+75ea5300	Korralda tekst
+01d98f2f	Eemaldab lisavõrgu, tühja rida ja nähtamatud tähti.
+74b372ce	Vertaile kahte teksti
+701eea95	Näitab, millised rida lisati ja eemaldati kahe teksti vahel.
+45bdd6f3	Koodi tekst
+7d7a3480	Kirjutab teksti Base64, URL, heksadesina, binnaarina, HTML või Morsekoodina.
+0811c9db	Dekoodi tekst
+4368ca45	Lestab Base64, URL, heksadesina, binnaarina, HTML või Morsekoodina.
+d048dc12	Arvuta teksti kontrollsumma
+f41e6181	Teksti SHA-256 kontrollsumma.
+c6800e10	Formata JSON
+0584ebd6	Kontrollib JSON-i ja salvestab selle selgega lõikusega.
+4d371e5e	Loo QR-kood
+fd5f8dad	Salvestab QR-koodi lingi või teksti jaoks kuvapiltide, NEXUS-kahele ja avab selle.
+6de6e3bc	Arvuta protsent
+b381185c	of: b protsentist a. jagada: a kui protsent b-st. muutlus: kasv a-st b-ni.
+53201bc5	Jauta lasku
+f37e658f	Jaeb summa inimestele, lisades soovisalt tipp.
+ef83affe	Arvuta laen
+bc6bf8e0	Kuuelnõu ja kogukulu fikseeritud saadavusega laenil.
+e0ba4e18	Arvuta sääst
+c8542dc6	Mida sääst kasvavad kuuelnõude ja konstantse saadavusega.
+19d72ad1	Kokkuvõte numbrite kohta
+f4b581d9	Summa, keskmine, mediaan, väiksem, suurim ja levik tekstis olevate numbrite kohta.
+8ea3eb2d	Konverteer numbrisüsteem
+d758d670	Konverteer täisnumrid binääri, desimaali, heksadesimaali ja teiste põhijärgedes.
+e146ca57	Vali juhuslik number
+ac969f11	Tasakaalune juhuslik täisnumber kahe piirde vahel, näiteks loovuskastiga.
+eb7814dd	Vali loendist
+090f1dbc	Valib loendist üks või több kirjet juhuslikult. Kirjed on eraldatud virgudega või ribadel.
+0f049e29	Konverteeri värvi
+70ecc2ca	Annab värvi hex-, RGB- ja HSL-formaatis.
+6d98d2eb	Lee puhul teine aeg
+3244d0fe	Praegune aeg ja kuupäev linnas või riigis ning erinevus siit.
+ff2c06f8	Konverteeri aeg paigude vahel
+e80e31da	Mida on aeg ühes kohas teises. Tühi koht tähendab siit.
+99cf65b8	Arvuta kuupäev
+ceb22382	Kuupäev ja viikupäev mõned päevad, nägid või kuu enne või pärast teist kuupäeva.
+becd7523	Lee nädalanumber
+c8d0224f	Kuupäev ja aastapäev kuupäeva jaoks.
+115cb565	Arvuta vanus
+037d116b	Vanus aastates ja päevades ning päevad järgmisele sünnipäevale.
+d757c06d	Näita kuu
+3dcbf8ff	Kuud päevad väikese kalendri vormis.
+133b73fe	Lee kuu faas
+84deaea7	Kuu faas kuupäeva jaoks, arvutatud ilma interneti abil.
+f2e4165a	Lee aku andmed
+b3de4e84	Laadimise, oleku ja eeldatava jäljellä olevate aku aja.
+3fea5271	Lee ekraani andmed
+2232e44b	Mõõt ja skaalimine igas ühendatud ekraanil.
+fdb286ba	Lee võimsuse plaan
+78558037	Windowsi kasutatav võimsuse plaan.
+5124bda2	Muuda võimsuse plaan
+eefe3ac9	Lülitab Windowsi tasakaalustatud, kõrge jõudlusega ja säästeva võimsuse vahel, kus arvuti pakub.
+9cc662be	Lülita ekraan välja
+a0af99db	Lülitab ekraani välja kahe sekundi pärast. Iks või liikumine lülitab selle uuesti sisse.
+33e3a9b7	Hoida arvuti aktiivse
+42c99b73	Tõkitab arvuti unelemise NEXUSi käivitamisel või lubab selle uuesti.
+a9b93bc0	Loetle programmid, mis algavad Windowsiga
+e8dc5d2c	Programmide nimetused, mis on registreeritud algama Windowsiga.
+07961898	Tõestu, mis arvuti kasutab
+aad0b2c8	Programmid, mis kasutavad kõige rohkem protsessori aega või mämeti.
+0ffce36f	Lee arvuti eelmine kasutamine
+1d1fb8da	Protsessori ja mäeme keskmine ja kõrge kasutamine viimaste tundide jooksul, nagu NEXUSi salvestab.
+59cdd939	Lõpetada programm
+7fecd7e6	Lõpetab programmi, mis ei enam reageeri. Selle sisse ei salvestatud tö on kadunud.
+a2c26727	Hibernate arvuti
+aefaccd7	Salvestab kõike diskiile ja lülitab arvuti välja kolme sekundi pärast, kui Windows lubab.
+e1e328db	Lülita hiljem välja
+4d287c7b	Lülitab arvuti välja mõne minutiga. Selle saab enne seda tühistada.
+14af96ea	Lee Korrutuskorvi
+f7c81f02	Korrutuskorvi sisalduvate esemete arv ja suurus.
+256c347f	Ava Windows tööriist
+fae654f5	Ava üks Windowsiga kaasasolevaid tööriistu.
+6b8bdc41	Testi interneti ühendus
+b94961e0	Mõtab, kui kiiresti tuntud saidid vastavad.
+c2669503	Lõgastage või vähendage
+7548a738	Tõsteb või vähendab häält protsentiga.
+7139a1aa	Lee mikrofon
+810d154f	Mikrofoni tase ja see, kas see on sulgatud.
+2fc54aa1	Sulgage mikrofon
+ca2259aa	Lülitab mikrofooni kõigi programmide jaoks välja või sisse.
+68f4c074	Muuda mikrofooni taset
+f7c99fdd	Määra, kui tundlik mikrofon on.
+ca3f767b	Muuda ekraani sävit helimaks või tumedamaks
+9c30fe33	Tõsteb või vähendab sisemise ekraani sävit protsentiga.
+63c398e6	Muuda Windows teemat
+0109fe54	Lülitab Windowsi ja selle programmide valge või tumeda.
+bc0716f0	Muuda tööpultipilt
+b78063c9	Kasutab volitatud kausta pilti tööpultipiltina.
+225c5979	Minimise aakenuse
+e1e5564e	Aakenuse minimeerimine.
+b37e6cb7	Maksimiseeri akenuse
+05d42e02	Luba aakenuse täita ekraani.
+de899c3e	Taasta akenus
+1c310e7b	Annab minimeeritud või maksimiseeritud akenusele normaalkoorma.
+cac5e7c5	Asesta akenus
+8fdfac72	Liigutab akenuse ekraani poolkõrge, nurk või keskpunkti.
+832481a0	Aseta kaks akenust rinnast
+a0b879ea	Asetab ühe akenuse vasakule poolkõrge ja teise paremale poolkõrge.
+2111ad6e	Suurenda akenust
+fe1dbdca	Annab akenusele suuruse pikselite ja keskendab selle.
+8cb3f0ed	Liiguta akenus teisele ekraanile
+5a9d6f00	Liigutab akenuse järgmisele ühendatud ekraanile.
+845c866d	Hoi akenus ülal
+579a3731	Hoi akenus kõigi teiste ülal või lõpetab seda.
+d8170dbe	Minimeeri kõik aknad
+1e02cd78	Minimeerab kõik aknad.
+1431bb18	Ava ülesandlause vaade
+93edca5c	Näitab kõik aknad ja virtuaalkomputeerid.
+64e46425	Loo virtuaalne tööpind
+db2576b5	Loo uus virtuaalne tööpind ja liiguge sellele.
+8cb2ad09	Liiguge virtuaalsel tööpindil
+0560e81d	Liigub järgmine või eelnev virtuaalne tööpind.
+234009ba	Ava kiirpingustus
+c45890ad	Ava Windows kiirpingustus Wi-Fi, helile ja säbraluselle.
+2563d866	Ava Windows teated
+a68976ba	Näitab teatekeskuse ja Windows kalendri.
+76ad5f3c	Ava klipplaudhistoria
+0bceebce	Näitab varem kopeeritud tekste ja pildid, kui Windows neid salvestab.
+398e45c3	Lõika osa ekraanist
+672db62a	Alustab Windows tööriista, mis kopeerib valitud osa ekraanist.
+2f9ff899	Otsi pildid
+66e68596	Ava pildide otsing brauseris.
+8373c956	Otsi videod
+37c1f81c	Ava videote otsing YouTube'is brauseris.
+2bb56e65	Otsi uudel
+07ff70e2	Ava uudel otsing brauseris.
+6962e4e9	Otsi muusika
+72dd6c8f	Ava otsing Spotify's või YouTube Music'is brauseris.
+20ccde85	Ava tõlge
+81af8ee7	Ava Google Tõlgend veebisaitil tekstiega.
+62572e75	Ava suunnikud
+6bba7e9b	Ava marsruut Google Mapsis veebisaitil.
+97b6dede	Lee Wikipedia
+3b729756	Lühike tutvustus Wikipedia artiklist. Teema saadetakse Wikipedia'le.
+f63606a4	Hae sõna
+f866fc2a	Inglise sõna tähendus vabast sõnastikust. Sõna saadetakse dictionaryapi.dev'le.
+bec079fc	Konverteeri raha
+8de7c654	Konverteer valuutad tänašega kursiga, exchangerate-api.com-ist.
+c243e51f	Lee kooma- ja laskeaja
+645a3125	Kooma- ja laskeaja ning päivasõnunäga linnas.
+44a6e89b	Lee õhukvaliteet
+4d6408b0	Õhukvaliteedi indeks, fine pöök ja UV linnas.
+e39ca6c7	Lista avalikud pühed
+327efdc2	Tulevat avalikud pühed riigis.
+252276f1	Kontrolli veebisaidi
+2268aa9f	Töstab, kas avalik veebisait vastab ja kui kiiresti.
+9e57088f	Lee uudestikk
+be394e73	Viimased pealkirjad RSS või Atom feedis.
+5b4d7ea8	Lisage klippardi
+2b7ff015	Lisab teksti klippardi oleva teksti allapoole.
+871a8fb3	Tühista klippard
+5ed811e7	Eemaldab klippardist oleva, näiteks parooli.
+69fdeda6	Korralda kopeeritud teksti
+c6a7a7f7	Eemaldab klippardist formaati, lisavahehoiut ja tühja ridade.
+046aff35	Salvesta kopeeritud tekst märkmana
+c5bd91e3	Loo märk tekstist klippardis.
+b6b63293	Loe faili andmed
+4239f754	Faili või kausta suuruse, tüubi ja kuupäevad volitatud kausta sises.
+f973c238	Mõõta kausta
+0f1054cb	Kausta suuruse, failide arvu ja suurimad allkaustad.
+be490628	Loo failid tüubi järgi
+edabee43	Kui palju faili tüubeid kausta sisaldab ja nende suurused.
+77909548	Loo duplikaatfailid
+d9ceae09	Failid, millel on täpselt sama sisu volitatud kaustades.
+b199a283	Loo failid tüubi järgi
+dca5f63c	Failid volitatud kaustades, millel on lõpp, nagu pdf või jpg, uusimast esimene.
+d4cdabac	Loo vanad failid
+6b70ea9a	Failid, mis ei ole muutunud kaua, suurimast esimene.
+4bf43a1e	Hae tühja kansid
+0577f0d4	Kansid, mis ei sisalda autoriseeritud kansides.
+365d3b77	Hae failis
+062607db	Tekstifaili rijidid, mis sisaldavad mõneid sõnu.
+255fe0e2	Lee tabel
+a9992c29	CSV-faili sütunid, rijidite arv ja esimesed rijidid.
+c1dfc6b5	Vertaile kahte faili
+15eb4df3	Rijid, mis erinevad kahe tekstifaili vahel.
+7b40c027	Arvuta faili kontrollsum
+cbaa35b8	SHA-256 kontrollsum, allalaadimise kontrollimiseks.
+0ac9c1c3	Lisa dokumenti
+01f48c41	Lisa tekst dokumenti lõppu kansis Documents, NEXUS.
+97d442d4	Kopeeri fail varustusena
+242f3afe	Labi koopia faili kõrvale tänapealise kuvausega.
+7fdfaa16	Krimpida ZIP-iks
+5b81a6a6	Pakendab faili või kansi ZIP-iks selle kõrvale. Midagi ei ümberkirjuta.
+4c9ad327	Pakenda ZIP-st
+9da33b0d	Pakendab ZIP-i uuele kansile selle kõrvale. Programmid selle sinnitus ei käivita.
+730cc53a	Järgjata kansi
+794b5fe5	Liigutab kansi failid alikansidesse pildide, dokumentide, muusika jne jaoks. Midagi ei kustuta ega ümberkirjuta.
+6214a55c	Näita faili selle kausta
+c22bc113	Ava Explorer valitud failiga.
+0d205d52	Muuda märkust
+68c55fe1	Anna märkusele uus pealkiri või tekst.
+b3eeda93	Loo mitmeid ülesandeid
+75d272ad	Lisa üks ülesanne iga teksti rida jaoks.
+c412472d	Muuda ülesande nime
+dc8a4c36	Anna ülesandele uus pealkiri.
+9026cca4	Anna ülesandele aeg
+18f49823	Määra või kustuta ülesande aeg.
+1a661ebb	Märgi ülesanne käivitatuksena.
+d23d6f6d	Näita, mis on määratud
+40fc2b76	Ava viivitunud või täna määratud ülesanded.
+86e2bf6b	Otsi ülesandeid
+081df2bb	Ülesanded, mille pealkirjas või detailides on mõned sõnad.
+da08f6ae	Kokkuvõte ülesandestest
+ad6906af	Kui palju ülesandeid on avatud, viivitunud ja tehtud sel nädalal.
+585d8332	Küste ülesanded
+7a9c0d72	Kustuta kõik täidetud ja tühistatud ülesanded lõplikult.
+d8bc094f	Liista mälestus
+5b95bba0	Liiguta mälestus mõne minutiga tulevikku.
+8c8262dd	Lõpeta keskendumisosa
+ae6fb482	Lõpeta ajakohane keskendumisosa varasemalt.
+3ac2f201	Loenda salvestatud vihjeid
+87feb509	Kasutaja salvestatud vihjeid pealkirjad.
+b59e33cf	Salvesta vihje
+1c9b8e3d	Hoidab vihje hilisemad kasutamiseks. See ilmub kättesaadavusväljefälgis / tähisega.
+27aeac66	Loenda meemdatud teated
+590835c0	Kõik, mida NEXUS paluti meendada.
+b8400616	Loenda salvestatud sõnumeid
+c9391314	Sõnumid, mille kasutaja märkis tähega.
+3e41fbf9	Loe, kuidas NEXUS kasutatakse
+f0783ab7	Sõnumid, päivad rida, sõnad, keskendumisaeg ja kõige sagedamini kasutatud mudelid.
+b3280e2d	Loenda vestlused
+6f07b627	Viimased vestlused nende ID-ga.
+b487a6bf	Muuda vestluse nime
+49c5d128	Ann vestlusele uue pealkirja.
+7670eec6	Pinna vestlus
+25bad7e8	Hoidab vestluse loendil üla või lõpetab seda.
+1ad0e010	Liiguta vestlus kausta
+e61d73ea	Rangib vestluse korda loendisse. Tühi nimi eemaldab selle kordisest.
+0c7d3c38	Löö vestlus kustu
+78764321	Kustab vestluse ja selle sõnumid püsivaliselt
+18235bd7	Salvesta vestlus märkmana
+e6b1c575	Kopeerib vestluse kõik sõnumid uue märkmana
+afbc50d2	Ava NEXUS seaded
+05084212	Ava NEXUS seadete üks leht
+93ba7bde	Ava NEXUS tööriist
+d6190f2a	Ava NEXUS vaade
+4278639f	Muuda NEXUS suurust
+7a72e62f	Määra NEXUS zooma, teksti või ikooni suuruse protsentisena.
+9cbbf0fe	Näita või peita kaard
+07100c49	Näita või peita üks NEXUS ekraanide kaard
+3bd1cfde	Lülita esitamise sisse või välja
+01c915d0	Luba NEXUS rääkida vastusest või hoida seda vaikseks ja määra kiirus. Vain kui kasutaja palub hääle sisse või välja lülitada või selle kiirust muuta, mitte kui ta palub keelt.
+f5c0554f	Muuda, kuidas NEXUS vastab
+00aef3ab	Vali kõik järgmiste vastuste stiil
+a255680e	Muuda NEXUS keelt
+77d974c1	Lülita programmi menüü ja nupud muusse üle 200 keele hulka. Vain kui kasutaja palub menüü või liideset. Ei kunagi, kui ta soovib vastata või rääkida keeles: siis vasta lihtsalt selles keeles.
+fa4f8260	Muuda kättesaadavuse seadistust
+0fb5af4a	Lülitab NEXUSi kättesaadavuse abi sisse või välja.
+bea3b39e	Lülitab NEXUSi teavitused sisse või välja
+aca15e09	Määra, kas NEXUS näitab Windowsi teavitusid ja mängib vaikseid helisi.
+945c2be4	Määra ilmakaasa jaoks linn
+857424e2	Linn, mida ilmakaasa jaoks juhib ülevaatlus. Selle nimi saadetakse Open-Meteo-le.
+b457ff79	Häldi rääkimist
+48154e2a	Kuivab NEXUSi hääle kohe.
+b11a2886	Kontrolli uut NEXUSi
+500e38df	Küsib GitHubilt, kas on olemas uuem NEXUSi versioon.
+09985d5b	Lee NEXUSi kohta
+eee6c01e	Versioon, tegevuste ja kiirsaadetiste arv ning NEXUSi kõige olulisemad seaded.
+c7189025	Lista AI mudelite
+1e736de6	Ühendatud pakkujaid ja selle kaudu tuntud mudeleid selle arvuti.
+12537912	Lee aken
+a62287fd	Kõik programmikuva akenis: selle tekstit, väljendi, nuppude ja linkidega numbritega. Lee see enne, kui vajutate või täite midagi, ja uuesti pärast seda, kui aken on muutunud.
+e0ddb2e2	Lee ekraan
+aa906473	Kõik ekraanil nähtavad sõnad, tunnistatud selle arvuti pildis. Programmide jaoks, mis ei saa leeda_windowi, ei saa.
+dc2c566c	Leia midagi ekraanil
+a4be05df	Teatab, kus nupp või mõned sõnad on, pikselitega.
+eaaacd0c	Lee, milline aken on ees
+516fc9ac	Pealkiri, programmi, suuruse ja akna asukoht, milles kasutaja töötab.
+8596c62e	Lee valitud tekst
+79e326e3	Tekst, mille kasutaja on tehes teises programmis.
+dd44254b	Lee, mis on spoiteri all
+ae982707	Nimi ja tüüp asja, millele hiir spoiter on suunatud.
+be3c4ad2	Oota, kuni midagi ilmub
+5caba048	Ootab, kuni akna sisse nähtavad nupp või mõned sõnad.
+cd70a541	Oota hetke
+94b05e7b	Ei tee midagi mõne sekundi jooksul, näiteks programmi käivitamisel.
+febe9c1e	Klõpsa nuppu või linki
+3a26ffd2	Klõpsab aknas midagi nime või numbriga, mille on lugev akna.
+24bd83cb	Klõpsab ekraanil mõne sõna
+f2287bdb	Klõpsab kohas, kus mõned sõnad on nähtavad, programmides, millel akna ei saa lugeda.
+b8e2e8a7	Klõpsab ekraanil punkti
+ac5ccbeb	Klõpsab kohas, mis on antud pikselitega, nagu on öeldud ekraanil leidmine.
+8d2ca44d	Liiguta hiire spoiteri
+f837d167	Liigutab spoiteri pikselitega kohale, näiteks tooltipi näitamiseks.
+3a5ee0ed	Vedada hiiriga
+9891c011	Hoidab hiire nuppu ühes kohas ja vabastab selle teises, et liigutada, märkida või joonestada midagi.
+25dca54c	Skeerda
+69922f91	Skeerib aknas.
+967c9650	Kirjuta teksti
+5930fb0d	Kirjuta teksti teises programmis olevasse kursorisse.
+f8e29cac	Lisab või asendab teksti
+5d5f2ac2	Paneb teksti kursorisse ühekordseks või märkitud teksti asemel. Paremini kui tippimine üle ühe lause.
+53e7f5c8	Täitab väljundi
+249e5c7a	Kirjutab väljundi aknas, mis on määratud selle nime või numbriga read_windowist.
+f013b212	Täitab vormi
+9517aea6	Täitab mitmeid väljundeid. Ühel reaalil igaühe jaoks, nagu Nimi: Ann.
+e24fe528	Põrgitab klahveid
+0917223f	Põrgitab klahvi või kombinatsiooni aknas, nagu Enter, Tab, Escape, F5 või Ctrl+Shift+T.
+aeb9aa08	Kasutab tavalist käsku
+e817700b	Täeb käsku, mida praktiliselt kõik programmid või brauserid on omaanud: kopeeri, kleebi, tühista, salvesta, otsi, rihmad, tagasi, värskenda jne.
+0b664035	Valib pudakohast
+5ca2737b	Avab pudakoha aknas ja valib sisendit.
+bd32aec9	Seadistab täplistiku
+e3edb3c5	Lülitab täplistiku või lülit aknas sisse või välja.
+f90bb5da	Kasutab menüüd
+ce6238d9	Liigub programmi menüüdes, nagu Fail > Salvesta kui.
+c8c8abc9	Näitab, kus midagi on
+7420b44d	Vajuta nuppu või sõna piiriga, et näidata kasutajale, kuhu vajutada.
+318659d9	Joonista ekraanil
+2e4c8f7b	Joonistab piiri, sümangi, noole, viiva või lühikese teksti kõigi päriba. See kadub endal ja klikkide lähes läb.
+ef5d66b1	Usu minevad joonistused
+94863504	Usuvad kõik, mis NEXUS ekraanil on joonistanud.
+0aa7e3dc	Hae veebist valitud tekst
+64a61d08	Ava veebiphõtsv valitud teksti jaoks.
+ff93f949	Lee valitud tekst kõneleliselt
+d4eefa80	Kõnele valitud tekst programmis
+f5f88c1a	Salvesta valitud tekst märkmana
+98586920	Teha märk valitud tekstist
+e39c6e9d	Liista aken
+713e2a5d	Aseta akeni ülaoluline vasakuggi pikselite kohta.
+62a8a1d9	Rangesta kõik aknad
+24bf7d80	Asesta kõik avatud aknad ükste kõrvale ja all.
+d9b07570	Minimise kõik teised aknad
+79e1f551	Jätab avatud ühe akna ja minimise ülejäänud.
+31f4e669	Sulge programmi kõik aknad
+2624d7c7	Palub programmi iga akna sulgeda.
+423919c2	Tee aken läbipaistevaks
+fc2dfffb	Anna peegelduda. 0 teeb selle uuesti kindlak.
+6a00788f	Sulge virtuaalne tööpult
+6d734726	Sulgeb täisuvõrku tööpult. Selle aknad liiguvad järgminele.
+6be6cb29	Ava Käivitusmenüü
+e9443a90	Ava või sulge Käivitusmenüü.
+e9faed76	Ava emojide valik
+f0529ebe	Ava aken emojidega, sümbolidega ja pildidega Windowsi jaoks.
+f451552e	Vali, kuidas ekraane kasutatakse
+87c01d18	Ava valik ühe, mõlemate või laiendatud ekraani vahel.
+711cff04	Tee pilt ühe aknast
+2c6c821f	Salvestab ühe akna pildi Pildides, NEXUS.
+f33098be	Loeta programmide hulgas
+c8f8333c	Programmid, mis kasutavad kõlaratast, omad volume.
+f92a864d	Muuda ühe programmi volume
+9ea5d6b0	Teeb ühe programmi kõrgemaks või madalamaks.
+14b5789c	Mute üks programm
+fee7611d	Häilis ühe programmi või annab selle uuesti kuulda.
+57e6d1d9	Lee, mis mängib
+2b72f118	Mängiva muusika või video pealkiri, kunstnik ja asukoht.
+70b58de8	Liista tehtemise palki nuppe
+92725ad0	Asendab tehtandripalki nuppide vasakule või kesksele.
+c21ae19f	Näita või peita failide lõiked
+30d4d1ad	Määra, kas Explorer näitab lõikeid nagu .docx.
+97ef5236	Näita või peita peidetud failid
+33c6ca3b	Määra, kas Explorer näitab peidetud failide.
+37e5636e	Muuda hiire kiirust
+abaaa937	Teeb hiire spikk kiiremini või aeglasemaks.
+4cb332b3	Vaheta hiire nuppide paiki
+36399abf	Vahetab vasaku ja parema hiire nuppu vasakukätteiste jaoks või viib need tagasi.
+0309dd77	Lisa lingi tööpägid ontooll
+64bb39c0	Loo lingi veebilehele tööpägid ontooll.
+e3e88657	Lee date ja aeg
+a654cdfc	Kuupäev, aeg, ajamärgi ja kalendri nädal.
+9d630e78	Lase kasutaja valida fail
+7139b7f1	Avab Windowsi failiakna. Valitud faili lugeb ja seda võib kasutada seansi jooksul.
+ef6489ee	Lase kasutaja lubada kausta
+1b7e9dfb	Avab Windowsi kaustaakna. NEXUS võib seda kausta failide kasutada.
+3db45afb	Loo Word dokument
+049fcc92	Kirjutab Word faili Markdownist pealkirjadega, loendidega ja tabelitega Dokumentides, NEXUS.
+111cea19	Loo Excel tabel
+2b86784b	Kirjutab Excel-faili ridade või semikoolidega eraldatud ridade või Markdown-tabelist. Rida # Nimi algab uue lehel, ja = algab kaavat.
+52f9dc21	Loo PowerPoint-esüsteem
+c2e72ab5	Kirjutab slaidid Markdownist. Iga pealkiri # või ## algab slaidit.
+7fb986cc	Loo PDF
+b8dbe64e	Kirjutab PDF-i Markdownist pealkirjadega, loenditega ja tabelidega Dokumentides, NEXUS.
+411b5491	Loo tekstifail
+b3d49354	Kirjutab tekstifaili igast harimast tüüpist, nagu json, xml, yaml, svg, tex, ics või srt. Programmid ja skriptid on keeldud.
+0e6f0428	Konverteer dokument
+0664171e	Kirjutab igast läbibarest dokumentist uuesti Wordina, PDF-ina, HTML-ina, Markdownina, tekstina, Excelina või CSV-ina selle kõrvale.
+3c9a29b8	Leedvärvi tabel
+319d38cc	Ridade ühes Exceli või OpenDocument-faili lehel, kõigi lehtede nimetustega.
+4afbf8ee	Kokkuvõte sütunast
+f179ee4f	Summa, keskmine, väiksem ja suurim number sütunis Exceli või CSV-failis.
+8d615e58	Asusta sõnad failis
+13d40b2b	Asustab sõnad tekstifailis, tehes selle kopeendi.
+4d3b34b8	Lisa faili
+d7e939ea	Lisab teksti tekstifaili lõppu volitatud kahel.
+f556593c	Nimeenda mitmeid faili
+91d9ff43	Asustab kõigi failide osast nimi. Midagi ei ümberkirjutata.
+8917e50f	Loetle, mis on arhiivis
+99864fbe	Failide nimetused ja suurused ZIP-is.
+781bdef8	Lee faail arhiivis
+e42d9f88	Lee üks faail ZIP-is ilma pakata.
+f9d91b4c	Liita PDF-failid
+273c2aca	Paneb mitu ühesest PDF-failist järgmisele uues. Üks teekond iga rida kohta.
+d6f9475e	Võta lehti PDF-st
+f89f7b10	Kirjutab mõned PDF-lehted uuse faili.
+b8b7fe07	Keri PDF-lehti
+c43042aa	Keri kõik PDF-lehted ja kirjutab uue faili.
+57494299	Arvesta PDF-lehted
+1e55141f	PDF-lehted arv.
+ecfac3b0	Lisa pildid PDF-sse
+0a4ec024	Loo PDF ühes pildis iga lehel. Üks teekond iga rida kohta.
+91f9d2e1	Lee tekst pildis
+fcc92aa7	Tunnistab sõnad pildist, skannist või ekraanipiltist selle arvuti.
+41595e35	Lee pildi andmed
+df75fc64	Pildi laius, kõrgus ja suurus.
+a1a1dd45	Konverteer pilt
+4033fbbb	Kirjutab pildi uuesti png, jpg, bmp, tiff või gif vormina. Loo ka HEIC-pildid, kui Windows seda teeb.
+c28618c8	Suureta pilt
+0ef818cd	Loo pildi väiksem või suurem kopia.
+037e933f	Keri pilt
+00540977	Loo pildi keeratud kopia.
+5217723f	Lõika pildi osa
+06fd4680	Kirjuta pildi osa uusse faili.
+300f9d70	Kirjuta salvestus
+be15079e	Konverteer kõne audios- või videofaili tekstiks, kasutades seadetes valitud kõneääne tunnistust.
+132719bc	Valmistage WhatsApp-sõnum
+a9ed144e	Ava WhatsApp sõnumiga. Kasutaja saate selle.
+7ea81559	Valmistage tekstisõnum
+6b71db07	Ava tekstisõnumite programma sõnumiga. Kasutaja saate selle.
+878c3ec1	Valmistage kõne
+52c88f3d	Ava Windowsi telefoniprogramm numbriga. Kasutaja alustab kõnet.
+766976fb	Antke sündmus teisele kalendriprogrammile
+bd6919df	Ava sündmus Outlookis või Windowsi teises kalendriprogrammis, kus kasutaja selle salvestab. Vain kui kasutaja nimetab sellise programmi. Muutas siis kasutage create_event.
+07286c78	Loo kontaktikaart
+24a5d38c	Loo kontakti fail ja avage see, et seda saab salvestada.
+e34c3db8	Otsi veebisaidil
+57cb87e0	Ava väljamine tuntud saidi otsingus brauseris.
+1aeeee5a	Ava veebipika
+f4ae910e	Avaeb väljatud veebikuigi või uue tühi dokumenti selles.
+31b2a9f9	Alusta kõnelevat vestlust
+44554e2c	Avaab väikese akenet, kus NEXUS kuulab ja vastab kõnekeelt.
+951488ca	Kirjuta kohtumise märkmeid
+f10a24c4	Kirjutab alla, mida kõnes, kohtumisel või õppimisel, mikrofonist ja arvutise helist, ja kokkuvõtte, kui see peatatakse. Kasuta "peata" lõpetamiseks.
+124aecf2	Rangusta NEXUS akna
+31a9407e	Liiguta sivupalk vasakule, paremale või anna selle vaba, või viie kõik kaardid tagasi oma kohale.
+b6ad6719	Muuda AI mudelit
+99c37e07	Muudab vastava mudeli osa nimega.
+1cfecbb7	Lülita automaatne mudeli vahetamine sisse või välja
+9ad2c23e	Määra, kas muu mudel vastab, kui valitud mudel ei saa.
+16a1f6fa	Muuda sivupalk
+acc606d8	Teeb NEXUS sivupalki laia või kampa.
+7cf2e5ef	Selge taevas
+82a4ba39	Osalt pilves
+ec159250	Pilves
+047e09df	Uht
+8e2c1e4d	Sissevood
+09d001f3	Sade
+04b0f712	Lõhn
+77b394c8	Vihrvad
+e135e0f1	Lõhnavade vihrvad
+851893f2	Mälestorm
+cc200e59	Tundmatu
+9232fda1	Salvestus on praktiliselt täis
+327fa1ae	Salvestus täisneb
+03228ef9	Muistmed on praktiliselt täis
+6e363a91	Muistme kasutamine on kõrge
+a4346501	Protsessor on väga kiire
+fd9aa960	Akku on madal
+3fca2efb	Arvuti kuumeb
+da1824f1	Uusstart aitaks
+190d4dbb	Pöörake tühjaks sampah
+67751f62	Keskendumisosa käivitatud
+884a395f	Keskendumisosa lõppenud
+ccb7e1a4	Loo süsteemi olek
+d6b70e5f	Loeta käivitatud programmi
+bbcfff6c	Ava kalender
+cd7294c1	Leia failid
+53c0467c	Ava fail
+dba6ac72	Loo märkuse
+ef84df6b	Loo ülesanne
+e55b3b13	Ülesannete loetelu
+040ec436	Viimistle ülesanne
+18ad97b8	Loo mälestus
+c59f267c	Kirjuta dokument
+cfd2091e	Täita töövoog
+24453b09	Küste faili
+088d7200	Tulemused arvuti CPU, memori, diski, akku, võrgu ja tööaja kohta. Kasuta seda iga küsimuse jaoks, kuidas arvuti töötab.
+b0d3d4b5	Töötavad programmid nende CPU ja memori kasutusega, suurimast memori alates.
+8e5d9cdf	Ava installitud rakendus Start menüüst.
+706f11c3	Ava veebileht vaikimaises brauseris.
+b52a00e7	Näita NEXUS kalender ülesannetega ja mälestustega.
+d44af8ec	Leienda failid nime järgi kasutaja lubatud kaustades.
+970338bd	Hoienda dokumentide teksti kasutaja lubatud kaustades. Tagastab sobivad lõikud.
+ef909075	Lee tekst, kood, PDF või Word fail kasutaja lubatud kaustas.
+c2606425	Ava fail vaikimaises rakenduses. Programmid ja skriptid on keeldud.
+c6b41f28	Salvesta märkuse NEXUS's.
+eb638be6	Lisa ülesanne misioonilooni.
+7d7d6e57	Näita kasutaja ülesannete nende ID-ga ja staatusiga.
+c45a3cea	Märkib ülesande tehtudks.
+0903123d	Loo mäletus, mis näitab Windowsi teavitust antud ajal.
+0d43e5ee	Loo uus dokument NEXUS-kahedas Dokumentides. Olevaid faili ei ümberkirjuta.
+66dbddf5	Tämbab ühe kasutaja salvestatud töövoo nimega.
+0dc54fd8	Viib faili Korrutuskorvi.
+37ff9bf7	Väga väike ja kiire. Sobib lühikeste küsimuste jaoks.
+9c7bc964	Kiire üldassistents, mis võib kasutada tööpäevakomputeri tööriistu.
+f4667ea4	Tugev loogiline mõtlemine ja matemaatika oma suuruse jaoks.
+871e1e70	Väike mitmeerikaline mudel, mis lugeb pildi.
+867d7aad	Kompaktne assistent pildide sisendiga ja tööriistadega.
+691b6c44	Hea tasakaalustatud: tööriistad, pildid, kood ja mitmedele keeltadele.
+e18d7d5e	Lõhus kirjutamine ja pildide sisend. Ei saa kasutada tööpäevakomputeri tööriistu.
+9a59e38e	Tugev uuem Gemma pildidega ja tööriistadega.
+52f82a3d	Kõrgema kvaliteetiga vastused. Tuleb võimegaid arvuti.
+9289729f	Tugev loogiline mõtlemine ja koodimine.
+efed2b2c	Kõrge kvaliteetiga kirjutamine ja pildide mõistmine.
+328e82ae	Töeb täielikult grafiikakaardil
+d05f0757	Töeb protsessoril
+7b8865f7	Töeb protsessoril, kasutades palju mälust
+027a3f9c	Tuleb rohkem mälust kui selle arvuti on
+623c7f5d	Tehtmine lõpmas
+9717ae35	Töövoog alustati
+d0504421	Töövoog lõppes
+07bcf239	Uus vestlus alustati
+81d72bb9	AI vastus saades
+41dd92ae	Vastus peatati
+1f7b826c	Vestluse kontekst uuendatud
+4049a6fc	Mudel installitud
+c00ac2bf	Mudelile allalaadimine peatatud
+2aacceaa	Mudel eemaldatud
+ac15192b	Hääle installitud
+639d1671	Keelt parandati
+4e52cadc	Tehtmine luuakse
+7a16e1d1	Kahtler tulemuslikuks tehti
+74884fd3	Varustus luuakse
+0f8fcec7	Varustus taastati
+228d76f1	Andmed puhastati
+a6757b5d	Kalendari imporditud
+0aa1783f	Kohalik AI ajalauha alustati
+02e2824a	Mudelifail lisati
+920d5d9c	Lokaalne AI-töötaja installitud
+f26b1a52	Kohtuvõtu märkimised alustatud
+cc559192	Kohtuvõtu märkimised valmis
+3b99e078	Süsteemi jälgija aktiivne
+ef93f211	Põhjaloolitud
+86a1de51	Süsteemi teavet uuendatud
+ce0bdf74	Lisaplugin lisatud
+ed96531b	AI-mudel leitud ja valitud
+40729b73	AI-teenuse pakkujaga ühendatud
+ee802df5	Uuendus allalaaditud
+676409df	Uuendus saadaval
+a41be8c3	Offline-puudutuse tunnustamine installitud
+980ac055	Kahjustatud andmed eraldatud
+3055a4dc	Kõrge CPU-kasutus
+16728147	Kõrge memori kasutus
+55dd3c28	Madal diskiruumi
+e774d890	Bateria madal
+32bc0ad0	Lee calendar
+d02f0168	Kasutage seda iga küsimuse jaoks plaanitud asjade kohta, nagu täna, hommik või järgmine nädal, kõigist calendaritest NEXUS-is.
+3e842db9	Leia sündmus
+e40d3916	Otsib kasutaja kalendrist sõnu pealkirjas, kohas või märkmes.
+980487c5	Leia vaba aeg
+40a9b6c4	Vaba aeg päevas kalendris olevate sündmuste vahel.
+f91f77ab	Lisa sündmus
+5b98f10a	Kirjutab sündmuse kasutaja kalendisse NEXUS-is.
+5d014549	Usu sündmus
+df6437cc	Usu sündmuse kasutaja oma kalendist. Korduvad sündmused kustutatakse täielikult.
+d3ad49bd	Väga väike ja sageli valed. Ainult arvutite jaoks vähe memoriaga.
+1707daaa	Kiired vastused mitmes keelt tavalisel läppariil.
+2d4225e2	Paremad vastused ja parem tegevuste kasutamine. 16 GB RAM või grafiikakaardiga arvutite jaoks.
+7dda733e	Igapäevane
+ab55c08b	Teadmised
+cbf40866	Uudised
+52f50eae	Kodu
+d1d11cf8	Vaba aeg
+dbc51e80	Töö
+b34b4bef	Rahad
+7bef93ba	Arendajad
+cd0cf113	Serverid
+de9c06c8	Programmid
+a1f3dd10	Wikipedia
+ecfe9578	Otsib Wikipedia igas keeles ja teeb teada, mis toimus ajalooonespäeval.
+cebbdd9a	Otsib Wikipedia
+78ecd07d	Leib artikleid inglise keelse Wikipedia'st lühikese väljakutsega.
+c379fce1	Mis toimus täna
+41720ade	Tähtsad sündmuste ajalugu aastapäeval.
+d9d036b1	Raamatud
+bc4bcc35	Leib raamatuid, autoriid ja aastaid Open Library'st ning tasuta audioraamatu LibriVox'ilt.
+b0147df0	Leib raamatuid
+b0bffbc6	Leib raamatuid nime, autori või teema järgi.
+3fbb04e0	Leib tasuta audioraamatu
+d037fa22	Leib tasuta audioraamatu, mida vabatahtlikud lugesid.
+bace9260	Teaduskirjad
+043ba4c8	Leib teaduskirju nende autoritega ja linkidega Crossref'is ja Europe PMC's.
+e3dd2009	Leib kirju
+b24d4804	Leib teaduskirju igast teemast.
+8fb818f8	Leib meditsiinikirju
+e85e82e1	Leib kirju meditsiini ja bioloogia kohta nende kokkuvõttega.
+3b0abd79	Sõnad ja rimmid
+c5b738e2	Synoniimid, vastandi, rimmid ja sõnad, mis sobivad tähendusele, inglise keeles.
+b92b1078	Hae synoniime
+e2bf4f47	Sõnad samast või sarnas tähendusega.
+5062452c	Hae vastandi
+4bd58935	Sõnad vastandi tähendusega.
+c6914d06	Hae rimmisõnu
+c5fd764a	Sõnad, mis rimmivad.
+986cc064	Hae sõna tähenduse jaoks
+4fe22f2f	Sõna, mida keegi otsib, kirjeldusest.
+55d54d8f	Tõlgend
+f8634350	Tõlgend lühikesi tekste mitmeelestega mitmes keeles, ka kui AI-mudel ei tunne keelt hästi.
+a412eafc	Tõlgend MyMemoryga
+ab0a7618	Tõlgend lühikeske teksti, kuni 500 tähest.
+55913b33	Loomad ja taime
+bb0a916e	Nime, perekonnad ja pildid loomadest ja taimedest iNaturalistist.
+243b4f99	Hae loomast või taimest
+57e3c86b	Üldised ja tieteelised nimetused, nähtude arv ja lühike tekst.
+3436d982	Riigid numbritega
+61b4af45	Popsus, majandus, eluamet ja palju muud iga riigi kohta, Maailma bankist.
+cce100fb	Riigi numbrid
+5a81df50	Üks riigi andmete viimaste aastate jooksul.
+39b6eb2d	Biblia
+a887b55b	Leeb Biblese verssid ja passaa erinevates tõlgetes.
+371c5b8c	Lee Biblese passaa
+d4a64bf3	Versi või passaa tekst.
+428be4a0	Koraan
+781cdd67	Leeb Koraani verssid arabikas ja tõlken.
+a9993c80	Lee Koraani vers
+9bfb7719	Ühe vers tekst.
+91fb442a	Kunst
+2cb0782a	Kunstiteose, kunstniku ja aastaaeg Art Institute of Chicago.
+ed4dd808	Leia kunstiteose
+419be4d2	Leiab maalinge ja teose kunstniku, pealkirja või teema järgi.
+eebe77c0	Tehnoloogia uudised
+bc387346	Mida tehnoloogia inimesed loevad: Hacker News ja DEV.
+48bd97e0	Lee Hacker News esmes lehel
+1c1da77a	Tänapäeva kõige luhedad tehnoloogiatalud.
+9468af8c	Otsi tehnoloogiatalud
+2f4e6433	Leiab tehnoloogia kohta lugude ja arutluste.
+47076a29	Leia artiklid arengujäte jaoks
+ef2890e6	Uued artiklid DEV-is teema kohta.
+c1c43225	Ruum
+7aa5823c	Raketite lauksed, uudvus avaruusest ja kus avaruusstantsioon asub.
+4445ada2	Leege avaruusuahendust
+3190ad23	Viimased artiklid avaruuslennustest.
+a732b7fb	Järgmine raketite lauk
+39740cf4	Järgmine raketite lauk maailmas.
+e2ad92a9	Kus asub avaruusstantsioon
+dec1b995	Rahvusvahelise avaruusstantsiooni asukoht, kõrgus ja kiirus.
+85232ea9	Maavaarded
+d9c1a766	Viimased maavaarded maailmas, USGSi andmed.
+c33ffc5c	Viimased maavaarded
+db160344	Viimased päevad maavaarded, uuesti esimesena.
+1ea50394	Retseptid
+f1b16994	Retseptid üle maailma ingrediendidega ja sammudega.
+d919c9f1	Leia retsept
+600c29ff	Leia retseptid toote nime järgi.
+5131c78e	Pakku toode
+61d53fd5	Random retsept neile, kes ei tea, mida öelda.
+1e4b5eb5	Keeldu ingrediendiga
+866ba05b	Tooted, mis kasutavad ingrediendi.
+b557c263	Toidetoodmed
+b9e592d9	Toistevimate toodetega koostisosa, toiteaine ja Nutri-Score pakendatud toidust, barkoodi abil, Open Food Facts-ist.
+942e4bef	Otsige toidetoodmet
+a3d1877c	Toote koostisosa ja toiteaine barkoodi abil.
+7eb9f802	Muusika ja podcasterid
+ad34f4a7	Leiab laulud, albumid ja podcasterid Applei kataloogis.
+62a04824	Leiab laulud
+7080a35f	Laulud nime või kunstniku järgi, albumiga ja aastaga.
+5a879a33	Leiab podcasterid
+0fe713f4	Podcasterid teema järgi.
+5675f954	Raadio
+770e0f9f	Enemast 50 000 maailma radiostantsiooni, toistatakse teie brauseris.
+7bb91dca	Leiab raadiojaamade
+b48ad6a9	Leiab raadiojaamade nime järgi.
+6fe4297b	Riigi raadiojaamad
+56e61833	Riigi parimad raadiojaamad.
+aad6b358	TV-sarjad
+a4d8c71e	Sarjad nende juhandega, staatiga ja järgmise episoodiga, TVmaze-ist.
+ba3d854e	Leiab TV-sarja
+d160ec4d	Mida sarja käsitleb, millal see on ja kuidas seda hinnatakse.
+9c1f25de	Järgmine ja viimane episood
+d3733a51	Tunniste viimane ja järgmine episood.
+92f82c07	Videopõlad
+1071c3b7	PC-mängude hinnad ja pakkumised Steamis ja teistes kauplustes.
+42a6bcf9	Hae pakkumisi mängu jaoks
+93c08837	PC-mängu halvim hind.
+cf29479e	Hae mäng Steamis
+7e7c5c88	Hae mängud Steamile kaupluses koos hinnaga.
+fc920d67	Huumor ja küsimused
+53dc11e6	Puhad huumorid, küsimused, viisad sõnad ja täpse arvamata teadmised.
+fe662c3c	Kära huumor
+c223847e	Puhas huumor.
+ea7aee76	Küsi küsimusi
+27e1c501	Küsimused ja vastused õiged ja valed. Küsi neid ükste järgi ja ära anna vastust.
+f26ab581	Tsita viisat sõna
+832c6010	Tunniste viisav sõna.
+e48e33d7	Kära täpse arvamata teadmise
+d0299af0	Üllatav teadmise.
+15baa96f	Kriptovaluuta hinnad
+ef43ba35	Bitcoinile ja tuhansid teiste koinade ajakohased hinnad CoinGeckost. Ainult teabe eesmärgil.
+03608acc	Lee kripteide hinnad
+6eeaf09a	Praegune hind ja muutlus 24 tundi jooksul.
+b0071a7a	Leia kriptode
+bd9ea282	Nimi, millega CoinGecko kripteid teab.
+aacbb2c9	Etävaldkondsete tööd
+4d9debc9	Avatud ametikohad, mida saab teha igast kohast, Remotiveist.
+ee00dbac	Leia etävaldkondsete tööd
+8e796455	Leia etävaldkondsete ametikohad erialdaga.
+b22dd5f2	GitHub
+e6633d07	Leiab projekte, uued versioonid ja probleeme GitHubil. Tokeniga saab kirjutada probleeme.
+7e4e0506	Saavutuse token
+df148d49	Vajalik ainult probleemate kirjutamiseks ja privaatsete projektide nägemiseks. GitHub, Seaded, Arendaja seaded, Isiklikud juppetokenid.
+fbde25ac	Leia projekte GitHubil
+6bb8c839	Leiab avatud lähtekoodi projekte.
+6c0a6166	Projekti uusim uued versioon
+bf30f92b	Versioon, kuupäev ja märkimised uusimast uued versioonist.
+307a610a	Lee projekti probleeme
+54a79ba8	Projekti avatud probleemid.
+1c9fa384	Kirjuta probleem GitHubil
+2d68f728	Loo uus probleem projektis. Vajab tokeni.
+124f4ba5	Koodpakendid
+3972c86b	Pakendite versioonid ja kirjeldused JavaScripti, Pythoni ja Rusti jaoks.
+9d92c002	Hae JavaScripti pakette
+012dc306	Hae pakette npm-i kohta.
+2da952d2	Hae Pythoni pakett
+2e26b0e5	Pakendite versioon ja kirjeldus PyPI-l.
+36ca144d	Hae Rusti pakette
+b1825707	Hae pakette crates.io-l.
+f6ac2f83	Stack Overflow
+63858f9a	Programmeerijate küsimused ja vastused.
+8f3226ed	Hae Stack Overflow-i
+106a24f7	Hae küsimusi ja nende vastuste arvu.
+df948dd4	Internetinimead
+78c37503	Kes registreeris internetinime, kuni milliseeni ja kuhu see viib.
+30e7e1aa	Hae internetinime
+45a667f7	Domaiini registreerimiskupsed ja staat.
+fb790e2d	Hae nimenaad
+e0de1e64	Domaiini DNS-kirjendused.
+be79dfb0	Lühikesed lingid
+fc6c4634	Loo lühike aadress pika aadressist is.gd abil.
+66ee3d7b	Lõikka lingi
+c32d5b48	Loomab lühikese aadressi. Pika lingi saadetakse is.gd-le ja muutub avalikuks.
+76aec480	Postiindeksid
+7f5b3fda	Millist linna kuulub postiindeks.
+99a7a8b8	Otsi postiindeksi
+d7346438	Postiindeksi linn ja piirkond.
+cb87b431	Kõrgeused ja jõed
+5b02fb1b	Kõrge merest, nõlud ja jõete voolu iga kaardi punkti jaoks, Open-Meteo-st.
+2c64be33	Kõrgus merest
+e5fba194	Kohal asukoht meetrites.
+533b541f	Nõlud rannal
+ba124cd0	Nõlude kõrgus ja suund nüüd.
+bd7b8ef7	Kohad kaardil
+d086e00b	Leiab aadressid ja kohad nende asukohaga OpenStreetMapis.
+47ba9456	Leia koht
+cd06fe54	Koha aadress ja asukoht.
+30f020ac	Sõnumid oma telefonile
+640085c9	Saadab sõnumeid NEXUS-ist teie telefonile ilma rakendusega ntfy. Konto ei ole vajalik.
+2b6d6fa5	Teie salane teema
+f65b4450	Installige rakendus ntfy oma telefonile, vajutage plusi ja sisestage pika sõna, mida keegi ei saa arvata. Sisestage sama sõna siia.
+82436d4e	Saada sõnum oma telefonile
+5f114359	Saada lühike sõnum kasutaja oma telefonile.
+888a3b76	Telegram
+5574b4dd	Saada sõnumeid endale või rühmas oma Telegram boti kaudu.
+c8306daf	Sua boti token
+9e2d4838	Kirjuta @BotFather Telegramis, saata /newbot ja kopeeri token.
+2d38b5bc	Chati number
+68ab4f10	Kirjuta esmalt oma botile. @userinfobot teada oma numbriga.
+2258ed1c	Saada Telegram sõnum
+748ed404	Saada sõnum kasutaja boti kaudu.
+c839636f	Discord
+77f93d68	Postida sõnumeid oma Discord serveri kanalisse.
+10370e46	Webhooki aadress
+355ebf47	Ava Discordis kanali seaded, Integratsioonid, Webhookid ja kopeeri aadress.
+72ebb7d0	Postida Discordis
+0ef36088	Postida sõnum kasutaja kanalisse.
+90582dc7	Slack
+f830da7c	Postida sõnumeid oma Slack tööruumi kanalisse.
+6467ecf4	Vaheta api.slack.com/apps, luu app, lülita sisse Incoming Webhooks ja kopeeri aadress.
+c906d840	Postida Slackis
+6ac8f76b	Todoist
+3e9e74b0	Leeb ja lisab ülesandeid Todoistis.
+b72c4cb2	API token
+52155fa1	Todoist, Seaded, Integreerimisega, Arendaja.
+721ae497	Lee minu Todoist ülesanded
+5fa85de4	Kasutaja avatud ülesanded Todoistis.
+d5f82efd	Lisa ülesanne Todoistisse
+4d4ca234	Lisab ülesande Todoistisse.
+ffaa2524	Notion
+054b5bec	Otsib teie lehti Notionis ja lisab märkmeid.
+42e06673	Integreerimise salajõe
+16d43b2d	Loo Notionis aadressil notion.so/my-integrations integreerimine ja kopeeri selle salajõe. Jagage see seejärel oma lehtidega.
+f31a5da1	Lehe ID uute märkmete jaoks
+2c8bc1be	Lehe aadressi viimased 32 tähestikku.
+63fe69e9	Otsi Notionis
+7beb977a	Leiab lehted, mida kasutaja selle ühendusega jagas.
+3592cdde	Lisa leht Notionisse
+6a04f4ca	Lisab lehe teksti koos valitud lehe all.
+36a11db6	Home Assistant
+bd0dac70	Teie kodus valgustid, pistikud, kütmine ja sensorid.
+700560f3	Võta ühendust
+942cfdec	Näiteks http://homeassistant.local:8123
+765ca26f	Pikaajalise juppe pääsakood
+8c0a7f72	Avage Home Assistantis oma profiil, Turvalisus, Pikaajalised pääsakodid.
+dda3e6a4	Loo oma kodus seadet
+c2db76e1	Lambe, pistikuga või anduri olek oma kodus.
+6c6c62b6	Loista seadmed kodus
+2056c922	Kõik seadmed nende olekuga.
+2a9fd088	Lülita seade kodus
+501556ed	Lülitab seadet sisse või välja.
+7c15fe1e	Zapier, Make ja IFTTT
+b221856b	Alustab oma automaatika Zapieris, Makes või IFTTT-s, mis jõuab tuhatesse teisele teenusele.
+126c56ce	Loo seal "Webhook" tüüp ja kopeeri selle aadress.
+7d64200e	Alusta minu automaatika
+1d6d7077	Saate teksti automaatika, mida kasutaja on loomistanud.
+ffa34bf9	DeepL
+5452296a	Väga head tõlkimed oma tasuta DeepL-võtmega.
+35201ffb	DeepL API tasuta võti
+082a9440	Loo deepl.com/pro-api tasuta konto ja kopeeri võti.
+795913e9	Tõlgi DeepLiga
+32dc3442	Tõlgi tekst
+a33cfafb	Wolfram Alpha
+03b09a4b	Täpsed vastused matemaatikas, füüsikas ja faktides, teie isikliku vungiandega.
+df5f2d89	Rakenduse ID
+c8b1f2d7	Loo developer.wolframalpha.com-il rakendus LLM API jaoks ja kopeeri Rakenduse ID.
+c436672e	Küsi Wolfram Alpha-lt
+a623d7b0	Arvestab ja vastab küsimustega faktidega.
+9336685e	Õppimishäilis
+22a8befc	Õppimiskohad: küsi mul, flash-kaartide, selgita nagu õpperaamat, õppeplan.
+d5e00d09	Testi mul teema kohta
+b6410212	Loo flash-kaartide
+2d93c7fb	Selgita nagu kannatlik õpperaamat
+48308951	Loo õppeplan
+de5b772a	Kokkuvõte eksaminiks
+96ffa6e5	Kirjutamise abivahend
+8ad0583d	Teksti käskud: korrigeeri, tee kohteluslikuks, lühenda, vasta e-kirjale.
+ba2df939	Korrigeeri tekst
+b40f99f0	Tee tekst kohteluslikuks
+4a56b842	Lühenda tekst
+e6bd7a26	Vasta e-kirjale
+22cf2e68	Töökohapetsing
+b64c57a3	Rakenduste käsud: CV, motiveeriv sai, harjoitlusintervju.
+d3d0037c	Paranda oma CV
+482f1058	Kirjuta motiveeriv sai
+d61ce834	Harjutage intervju
+8ec4b7fe	Programmeerimise abivahend
+8608275f	Koodi käsud: ülevaatus, selgitus, testid, viga leidmine.
+543d196a	Ülevaata kood
+c8b606d9	Kirjuta testid
+04e7f201	Leia viga
+5bdac40b	Kirjuta otsingumust
+0aa30322	Töö ja planeerimine
+eeefc10b	Rahvusarbürokraatia käsud: protokoll, otsus, plaan, ideed.
+8649ae75	Kirjuta protokoll
+7b63a7a7	Aita mul otsustada
+cdda302c	Planeeri projekt
+c6ed8519	Kogu ideed
+85d7453a	Keelõpetused
+aace47a1	Keele õppimise käsud: vestlus, sanastik, korrigendumed.
+f4688822	Harjutage vestlust
+155c54a7	Õpi sõnuvarust
+ebde1bb3	DeepWiki
+20b746f8	Vastab küsimustele igast avalikust projektist GitHubis.
+16c0b535	Microsoft Learn
+6cb9a4a4	Windowsi, Office'i, Azure'i ja .NETi ametlik dokumentatsioon.
+ffeb30b1	Kontekst7
+6d8e194d	Tuhatide programmeerimisbibliotekate ajakohane dokumentatsioon.
+b0894345	Hugging Face
+b2109eda	Leiab AI mudelite, andmehulked ja artiklid.
+8bd426bf	Exa veebipõhine otsing
+92a3810a	Otsib veebist ja lugeb leidud lehted.
+6ac2bd16	Kiwi lennud
+95c1daf0	Leiab lennud hinnadega ja broneerimiskaitega.
+bd587d20	Trivago hotellid
+0ff3d4df	Leiab hotellid hinnadega teie kuupäevade jaoks.
+f32ff204	AWS dokumentatsioon
+61ac6c48	Amazon Web Services ametlik dokumentatsioon.
+9026dadc	Cloudflare dokumentatsioon
+9e318ba3	Cloudflare ametlik dokumentatsioon.
+c3061116	Playwright brauser
+7d05583a	Luba assistentile kasutada oma brauserit: avab lehti, klõpsab ja täitab vorme. Ta vajab Node.js.
+28fd109e	Failserver
+50fec5a1	Leb ja kirjutab failide valmis kausta. Ta vajab Node.js.
+06357afd	Kaht
+f49fd418	Asistent võib selle sisu alles lugeda ja muuta.
+4ce8c433	Teadmiste graaf
+f7add3b5	Mäeb inimesi, asju ja kuidas need ükstega seotud on. Ta vajab Node.js.
+d4d78d0c	Samm-sammeline mõtlemine
+12d589f6	Aitab mudeli töödelda raskete probleemidega väikeste sammudega. Ta vajab Node.js.
+0ac47ed5	Tunnistamata seadete leht.
+7795d265	Need ühikud mõõtavad erinevaid asju.
+57164945	See ühik ei ole teada. Kasuta sümboleid nagu km, mi, kg, lb, c, f, l, gb.
+acd29b7d	Kasuta kuupäevi nagu 2026-01-31.
+beca70a0	See ei ole kaht.
+d64f21a9	Lihtset faili saab liigutada või kopeerida.
+8c3ee828	Fail selle nimega on juba seal. Mid ei muudetud.
+96d3227e	Selle nime ei saa kasutada Windowsis.
+1340a74a	Keskendumisosa kestus on 1 kuni 240 minutit.
+19bb9aa3	See otsing ei ole kehtiv.
+8e4af69c	See koht ei ole kehtiv.
+b49016c1	Mida linnas olete? Paluge kasutajalt või lasege nad seadistada see Settings, General-is.
+eeb4bbcb	Windowsil ei ole e-posti rakendust seadistatud.
+99e632bd	See kahtler ei ole veel olemas.
+d77a134e	See kahtler on juba olemas.
+983d061f	Andke faili täielik teekonn.
+22882aac	Failitipi ei saa muuta.
+a1ac69b7	See ülesanne ei ole enää olemas.
+5203b890	See mälestus ei ole enää olemas.
+a7d07659	Aegaandur toimib 1 ja 1440 minuti vahel.
+854c6549	Muhu mälestuses ei ole neid sõnu.
+bc92d512	See märk ei ole enää olemas.
+cce2fc02	See ei ole kehtiv e-posti aadress.
+f562ebca	Tundmatu ülesandekohustus.
+0f33e947	Valige tulevikku aeg.
+a359f997	Tundmatu loend.
+f9548a58	Töövoog vajab 1 ja 30 sammud.
+fbbe2354	Ootamine võib olla kõige rohkem ühe tunni.
+312fe8a7	See töövoog ei ole enää olemas.
+d9fae5a6	See töövoog on juba käimas.
+8f3deae8	See kalender ei ole enää olemas.
+e6b181ab	Anna kalendrille nimi.
+76670775	See kalender tuleb mõnest teisest kohast, seega muutuvad selle sündmuste seal. Sa saad sündmuse kopeerida oma kalendrisse.
+43e74f9e	See sündmus ei ole enää olemas.
+0c83fc28	Sündmuse vajab nime.
+b5f5875d	Täisündmus ei ole mõistetav.
+0dd9577d	Selles failis ei ole sündmusi. NEXUS lugeb kalendrifaile .ics lõppega ja Google Kalendri .zip arhiivi.
+6b008053	Vali fail uuesti.
+72f9855c	See ei ole kehtiv veebiaadress.
+9a5c6c5a	Kasuta aadressi, mis algab https:// või webcal://.
+bf607b8b	See on kalendri leht, mitte selle andmed. Ava Google Kalendris kalendri seaded ja kopeeri "Secret address in iCal format".
+bbcd93b7	See kalender on liiga suur.
+7c409df1	Selle aadressil ei ole kalendrit. See peab viima kalendiannedele, tavaliselt .ics lõppega.
+1e627aa3	Selle riigi jaoks ei ole pühipäevi.
+6af51231	Need pühipäevad on juba teie kalendris.
+2e494542	Kohalik-ainult režiim on sisse lülitatud, seega ei luge NEXUS internetist.
+9cd7960b	Selle kalendri aadress puudub. Lisa see uuesti.
+20002a15	Kasuta kuupäeva nagu 2026-01-31.
+4cea2fbb	Viimane päev peab tulema esimese pärast, aasta jooksul.
+62a76378	Kasuta aega nagu 08:30.
+e6dc9376	See AI pakkuja ei ole konfigureeritud.
+653a0818	Muid AI-mudelit ei ole häivatud. Avage Seaded, Lokalised mudelid, et ühte installida või lisada teenuse.
+73c7da7d	Kasutage vormi nagu `/remind 10m Stretch`.
+c3adf12c	Kirjutage esmalt sõnum.
+092391aa	Sõnum on liiga pikk. Lisage see asemel failina.
+c483b7bb	Ootake, kuni tägevata vastus lõpeb, või peatage see esmalt.
+7301fe81	Uusaks saab genereerida ainult vastus.
+67d699b8	Ainult teie omad sõnumid saab redigeerida, ja need ei tohi olla tühjad.
+831b8ed0	Teenus võttis vastamise liiga kaua.
+ef703d97	Konversatsioonil ei ole mudelit.
+7ea1d1b3	Mudel andis tühja vastuse. Proovige uuesti või valige teine mudel.
+cd438f70	Mudel andis tühja vastuse.
+9ec63b33	Kasutaja kasutab hiiret või klaviaturit, seega ei sekkunud NEXUS. Külgge enne jätkamist.
+13494758	Windows ei luba NEXUS-ile teiste programmide lugemist.
+dfe674b6	Windows ei vastanud.
+571f13ac	See programma ei vasta.
+23da97ba	Muid programme ei ole avatud.
+675d18f0	NEXUS ei toimi endal selliselt.
+f538dc1b	Windows ei vastu võtmist. Programa võib toimida administratorina.
+425fc107	Kasutaja võttis üle hiire või klaviaturi, seega peatas NEXUS siin. Külgge, kas jätkata.
+3db69ef8	NEXUS asub selle paika päivad. See ei toimi endal.
+21449e7b	NEXUS sulgeb ja muudab aknaid oma tegevusega, mitte näppimisega.
+d5653ea4	See programma ei näita oma sisu teistele programmidele. Proovige kasutada find_on_screen või read_screen.
+5576957e	See on salasõna väljamine. NEXUS ei sisestu sinna. Kasutaja peab seda tegema.
+b9cc237c	See on käskuvindu. NEXUS ei sisestu käske.
+4e79de17	Kirjutage üks rida iga väljamine jaoks, näiteks Nimi: Ann.
+41944bc2	Tunnistamata käsk.
+0f90c7d9	Andke viis menüüst, näiteks Fail > Salvesta kui.
+fafe2ee0	See programma on sulgenud.
+9512fc70	NEXUS ei viidud sinna midagi.
+2a82134d	Ekraanil ei näe teksti.
+24478930	Telle kohale ei teada midagi.
+33581776	Ärge öelge, millised sõnad peavad ilmuma.
+4688ff9d	See vestlus ei ole enää olemas.
+a754334f	Vestlus vajab pealkirja.
+4abf55ed	See sõnum ei ole enää olemas.
+63eecac6	See ei näe käesoleva API võtmena.
+625f17bb	Seda andmeid on luua uuem NEXUS versioon. Uuendage NEXUS, et seda avada.
+a52864c7	See fail ei ole kasutatav NEXUS varustus.
+e5f7b2ad	Windows ei vastu võtme vajutust.
+50665f49	Tunnistamata meedia tegevus.
+6bd8c6dc	See ekraan ei luba rakendustele muuta säbralust.
+611192ab	Teine rakendus kasutab kordusloendit.
+9cca2896	Kordusloend ei ole saadaval.
+81c81910	NEXUS ei sulge end nii.
+90a6da80	Lülitamist ei ole plaanitud.
+d335ce56	Windows keeldus taotluse.
+1d34c696	Windows ei lubanud ekraani pilti.
+9b2f29ad	Monitori ei saanud lugeda.
+92402b28	Windows ei luba seda akenit liikutada. See võib toimida administratorina.
+5b877b0a	Tundmatu pool.
+81a97ff2	Üks ekraan on ühendatud.
+1a260dfd	Windows ei luba seda akeni muuta.
+54ab3094	Muid akenid ei ole ees.
+b8e6a300	Tundmatu Windows osa.
+13ae6850	NEXUS ei lõpetu seda programmi, kuna Windows vajab seda.
+f4b33e43	Windows ei luba seda programmi lõpetada.
+2f4213db	Tundmatu võimsusplaan.
+cbe51d0c	See arvuti ei pakkuda seda võimsusplaanit. Paljud bæptelefonid on ainult "tasavõi".
+d00e7ae0	Piltide kausta ei saanud leida.
+7054a998	See fail on suurem kui 100 MB.
+9850a974	Pildis ei leitud teksti.
+cd011eeb	See fail on rikkunud ja seda ei suudata lugeda.
+b020dbbd	See arhivi ei suudata lugeda.
+9bd5f86a	See näib olevat binäärifail, mida NEXUS ei suuda lugeda.
+c4f37758	Selles failis ei leitud teksti.
+fa1b4cdd	Lisa saab lisada ainult failide.
+4c49837d	Laadimine katkestati. Prouba uuesti, et jätkata kohalt, kus see peatas.
+14b366ae	Laaditud fail ei vasta avaldatud kontrollsumale, seega see hülgiti.
+0f2fd213	Valgusmootor ei tea seda mudelit.
+29e8d691	Seda mudelit ei ole selle arvuti. Sa saad selle installida Seadistused, Kohalikud mudelid.
+a9a54177	Tekoäneloomu mootor ei suudanud käivitada selle arvutis. Suldi mõned programmid, et vaba mälu, ja prouba uuesti.
+bda0b3cc	Tekoäneloomu mootor ei tööta selle arvutis.
+3848ebcc	Seda mudelit installitakse juba.
+f85a4ff4	Mootor on ebamelnud.
+e2a91dec	Seda mudelit ei ole selle arvutis.
+772d456c	Windows kasutab veel mootori faili. Prouba hetki hiljem uuesti.
+95d8ee43	Servitsi ühendamisele ei suudanud. Kontrolli, et see töötab ja et oled ühendatud.
+5cebb2c1	Loend on tühi.
+296a5253	See tekst on liiga pikk QR-koodi jaoks.
+e67c591e	See fail on liiga suur lugemiseks.
+78c974da	Selle teekonda ei saa kasutada.
+3bf884e5	Liiga palju failiid selle nimega.
+8d6489a9	Siin ei saa kompressida üle 4 GB.
+96f69f45	See ei ole lugevilik ZIP-fail.
+c4962103	Selle arhivi on liiga palju failiid.
+89ba9f94	See arhivi üritab kirjutada oma kausta välja. Ei ole üritatud lahti pakata.
+43e524b7	Selle arhivi lahti pakkmine on üle 4 GB, seega on NEXUS peatunud.
+a3267337	See fail on tühi.
+7e393777	Need piirud on liiga kauge.
+e9830e58	Valige 1 ja 1440 minuti vahel.
+4d1cc005	Valige JPG, PNG või BMP pilt.
+9e890e58	Dokumendi selle nimega ei ole kaustas Documents, NEXUS.
+562ed8b6	Avatud vestlus ei saa endal kustutada.
+a40329b4	NEXUS ei tunne seda keelt.
+5fa0b188	Tunnistamata valik.
+05c38d17	Kirjutage, mida NEXUS tekstiga peaks tegema.
+af4fbaff	Selle keele händi ei ole selle arvuti jaoks.
+64984114	Händi ei saanud lahti pakata.
+0bd088a4	Händi on ebaoctrlik.
+2f6812fc	Selle keele händi ei ole installitud.
+aa847b08	Ei ole lugemiseks midagi.
+4e21b493	See arvuti hääle kasutus võttis liiga kaua.
+be2f65a0	See arvuti hääle ei lünenud seda teksti.
+bb82d3f5	Lõikepuudutusteenus ei käivitanud.
+7dfe9359	Lõikepuudutusteenus ei vastanud.
+9497c965	Valige kahtudes.
+7d1db37d	Valige konkreetne kahtudes, mitte kogu draiv või Windowsi kahtudes.
+4006678a	See fail on poza kahtudes, mida olete Seadetes, Privaatsuses volitatud.
+c8009bb4	Seda faili ei leitud.
+07ea76f2	See ei ole NEXUSi kehtiv fail.
+49189d24	Seda keelt tõlgitakse juba.
+e33d7f6f	Tunnistamata akna toiming.
+4edc8be9	Vigane seadistus.
+79730d82	Lisada ei ole midagi.
+f3535622	Fail on liigutatud või kustutatud. NEXUSil on veel tekst, mida see sellest luges.
+0edf93ba	Ootati pilti.
+7afd4702	Kirjutage vihje maksimaalselt 20 000 tähestikuga.
+5533ffae	Valige pilt väiksem kui 25 MB.
+77ffaa11	See fail ei ole pilt, mida NEXUS lugeda võib.
+b595624b	Seda pilti ei saa kasutada.
+d1b3a6fb	Ootatav heli.
+35ab5b9b	See tekst ei saa ühes osas loetleda.
+441a9224	Tunnistamata andmete tüüp.
+6522c73c	See fail on liiga suur pluginile.
+60b950a1	Windowsil ei ole kalendri rakendust installitud.
+885ef949	Teine NEXUS-kopia kasutab juba seda andmete kausta.
+af2a8dd5	Ollama ei ole installitud. Te saate selle installida Seadistused, Kohalikud mudelid.
+422fe594	Ollama käivitati, kuid ei ole valmis.
+4be1b097	Sel arvuti ei ole veel mudelit. Te saate selle installida Seadistused, Kohalikud mudelid.
+8a42423e	See ei ole kehtiv mudeli nimi.
+59e16387	Laadimine katkestati. Alustage uuesti, et jätkata seal, kus peatuti.
+68deae7a	See fail ei asu mudelide kaustas.
+007a090f	Selle failinimi ei saa kasutada mudeli nimeks.
+99b68853	Ollama installeri ei leitud viimases väljaandmisel.
+31bf2558	Ootamatult allalaadimise aadress.
+eab58864	Väljaandm ei publiku kontrollsummat, seega ei laaditud.
+40e42e39	Installeri ei ole õigesti allkirjastatud, seega hülgitati.
+9c9a5b25	Ollama installeri ei lõppenud.
+746b37c7	Selle pluginile vajalik on Node.js. Installige see nodejs.org-ilt ja proovige uuesti.
+1006812f	Selle pluginile vajalik on uv, mis ajab Pythoni programme. Installige see docs.astral.sh/uv-ilt ja proovige uuesti.
+d72b1465	Lisend vajab vastust või sisselogimist, mida NEXUS ei saa anda.
+0a7755c0	Lisend võttis liiga kaua.
+ca97161a	Lisend ei saanud vastust.
+735e1850	Lisend on unustanud ühenduse.
+ef67562b	Lisendi vastus on liiga pikk.
+bc0c5dec	Lisendil ei ole programmi.
+847cdb37	Lisendi programmi ei saanud käivitada.
+15b11d79	Selles failis ei ole helikut, mida Windows mängiks.
+40ae2789	NEXUS teeb juba märkmeid.
+bf755e6a	Mikrofon on kasutuses.
+eb4a6203	See ei ole telefoninumber.
+82eb621d	Tabel on tühi.
+0ea7f758	Andke 1–100 faili, üks iga rida.
+8b4df91a	Kasutaja ei valinud faili.
+1b009558	Kasutaja ei valinud kausta.
+64375494	Selle tüüpi failid ei ole kirjutatud nii.
+aebb008a	Selles säli ei ole nummere.
+e296fb9a	NEXUS ei muuta programme, skripte ega väga suuri faili.
+d3af8e52	Muuta saab ainult tavalisi tekstituid faili.
+a70c00c4	Need sõnad ei ole failis. Midagi ei muudetud.
+862cce31	Arhivimis täienduses ei ole sellist faili.
+10604c55	Sellist faili ei saanud lugeda.
+84b1faac	Lehti saab pöörata 90, 180 või 270 kraadi.
+f59f8697	Pildid saab pöörata 90, 180 või 270 kraadi.
+c954157a	Tunnistamata veebisait.
+bdbad38f	Tunnistamata rakendus.
+7d6bcd62	NEXUS ei võta hetkel märkmeid.
+21f9813e	Üksikuga ei ole sellist nime.
+1815f140	Natuurlik veebisõna ei vasta hetkel.
+43185eeb	Microsoft Edge ei ole installitud.
+ab4a94a8	Selle keele jaoks ei ole veebisõna.
+06f52963	Kirjutamiseks ei ole rikke.
+609ede0c	Slaididele ei ole midagi panetav.
+cf5259fd	PDF-failide kirjutamiseks vajalik Microsoft Edge ei leitud.
+48af7ce9	Lehte ei saanud ette valmistada.
+5ba8282f	PDF-i kirjutamine võttis liiga kaua.
+4b3cfaac	Microsoft Edge ei kirjutanud PDF-i.
+c3e144c1	See PDF on rikkunud.
+83770a1e	Selle PDF-i ei saanud lugeda. See võib olla kripteeritud.
+43a7ddc7	Selle PDF-i ei saanud lugeda. See võib olla rikkunud.
+c10b1970	Pildi ei saastatud. See võib olla rikkunud või Windowsil ei ole lugejat selle tüübile.
+74537e27	Pildid saab kirjutada png, jpg, bmp, tiff või gif formaatides.
+4344b4db	Pilt on liiga suur.
+92871b28	See osa asub pildi üritusest.
+7afeacc4	Windowsil ei ole teksti tunnustamist installitud. Lisage Windowsi seadetes kädesinnu- ja teksti tunnustamise keel.
+da10332c	Dokumendis ei ole sellist lehte.
+3f2415bd	Lisal on nimi.
+b01b17be	Lisal ei ole tegevusi, käske ega serveri.
+c11c1046	Lis on liiga suur.
+eb88c9fd	Lisaseadetes puudub ID.
+f870adb6	Lisase tegevusele vajalik on nimi ja kirjeldus.
+687cd81a	Serveri vajab eelnevalt aadress või programmi.
+2df5b803	Aadress peab algama https://.
+5a6feed8	Serveri nimi peab olema aadressis ja ei tohi olla paigalduskoht.
+6beeb9e4	Selle lis ei ole installitud.
+9e8bdf02	Sellist lisast ei ole.
+66bf9569	Selle lisal ei ole serveri.
+4f41267f	Kasutage aadressi, mis algab https://. Selle ilma korral on saavutamisega piiratud ainult teie võrgu seadmed.
+b1b2ddf1	Selle lisal ei ole enää seda tegevust.
+753a2612	Selle tegevusel ei ole taotlust.
+31f4060d	Teenus suunab uuesti ilma aadressita.
+af9bac13	Teenus on saanud liiga palju taarde. Proovige uuesti hiljem.
+cad270f9	Teenus suunab uuesti liiga korduselt.
+73049f7b	Teenuse vastus on liiga pikk.
+61fb40de	Lisaplakgi tal ei ole tegevust proovida.
+7a469d99	See ei ole lisaplakgi ega aadress. Lisaplakgid on JSON failid.
+dad08b1e	Nähtmed ei sisalda serveri.
+c59f528d	Selle serveri ei saa töödelda Windowsi peal ilma lisaprogrammide tahtumisega.
+5c279e2e	See taotlus ei ole kehtiv.
+c60adbc1	See lisane ei ole enää olemas.
+ccec8e1d	Selle Word dokumendi ei saanud lugeda. See võib olla rikkunud või salasemega kaitstud.
+0b788dae	Selle esindamise ei saanud lugeda. See võib olla rikkunud või salasemega kaitstud.
+ebe25940	Paste võti esmalt.
+d7032fc2	NEXUS ei tunnista seda võtit. Kopeeri see uuesti täielikult. Teiste teenuste võtmed saab lisada Seadistus, AI-teenuseandjad.
+cc686cd0	Ei leitud kaiutaja.
+5e56682b	See programmi ei toita midagi. See ilmub siia, kui see on helist lupanud.
+800f978c	Programmis, mis teeb Windowsile sellest teada, ei toita midagi.
+4c2da662	Kohalik-ainult režiim on sisse, seega on veebiprüdju kõne peatatud.
+5889867c	Valitud kõneteenuseandja ei ole enää ühendatud. Valige Seadistus, Hääle kohta teine.
+b35db709	Teenuseandja ei andnud selle salvestuse kohta teksti.
+8b6982b2	Selle hääle võti piir on hetkel saavutatud.
+ba4f7d05	Pakkuja ei taganud heli.
+569f9d15	Pakkuja tagandas kahjustatud heli.
+eb1880d6	Tundmatu stiil.
+107ed526	Need tekstitud on liiga pikad võrreldamiseks.
+1886933e	Tundmatu formaat.
+67556042	See tekst ei ole selles formaatis.
+8de24339	Seda ei saa nulliga arvutada.
+9e50de4a	Tundmatu arvutus.
+81b743f5	Kasutage positiivset summa, 1 kuni 1000 inimest ja soovitust 0 kuni 100 protsenti.
+19307749	Kasutage positiivseid summaid, aastakastet 0 kuni 200 protsenti ja 1 kuni 1200 kuud.
+fac02415	Kasutage positiivseid summaid, korda 100 protsendini ja 1 kuni 100 aastat.
+1b9898bf	Selles tekstis ei ole nummere.
+17f23785	Põhiline peab olema vahemikus 2 ja 36.
+a7b28f42	See ei ole täisnumber selles põhjas.
+f0221663	Andke värv nagu #1E9DFF või 30, 157, 255.
+3c5349b5	Andke aeg nagu 15:30 või 2026-01-31T15:30.
+c188f1f3	See kuupäev on liiga kaugem.
+e52f5a9e	Andke kuupäev minevikus, nagu 1998-04-23.
+b4e8fefb	Arguumendid peavad olema objekt.
+c2cb5bf5	Avaada saab ainult tavalised http ja https aadressid.
+8cd88dac	Windows ei suudanud seda elemendi avada.
+655e7235	NEXUS ei avage programme ega skripte selle tööriistani.
+51c990ea	Windows ei suudanud seda faili taaskülgse peti viia.
+5e6c87c0	Selle failinime ei saa kasutada Windowsis.
+d98d0d59	Dokumendid võivad olla .md, .txt, .html või .csv.
+ba69e459	Kasutage kuupäeva ja aja formaati nagu 2026-01-31T09:30.
+2d70d5f3	See aeg ei ole teie ajamärgis.
+389327af	Tähtimisprotsess ei ole selle nimega.
+b008e302	Saab kustutada ainult üksi fail.
+8e271e14	NEXUS on uuendatud.
+be3830f0	Selle NEXUS versiooni ei uuenda end. Avage selle asemel väljaandmise leht.
+d92e4182	Selle väljaandmisel ei ole installeri. Avage selle asemel väljaandmise leht.
+040b2690	Laaditud uuendus muutub diski peal, seega ei installunud.
+f75ecb82	Häälemootor on puudulikult installitud.
+a983c761	Häälemootori arhiiv on rikkunud.
+e0261718	See salvestus oli liiga lühike.
+5b5222c0	Salvestused võivad olla kuni kümme minutit pikad.
+36230ab8	Offline hääle eristamine ei ole veel installitud.
+7410fddf	Selle salvestuse puhul ei tunnistatud häält.
+265ccebd	Äane tunnistamine võttis liiga kaua.
+9265a529	Äane väljundmotor ei suvenna rekordingi.
+196f1493	Web-aadressi ei rakendatud.
+c11af08f	See aadress kuulub privaatselle võrgu, seega NEXUS ei luge seda.
+6a1b3755	Lehe suunatakse uuesti ilma aadressita.
+eb4ac28d	Lehe suunatakse uuesti tühja aadressile.
+28f25b49	See aadress ei ole lugekorrav page.
+709959ad	Lehel ei ole lugekorrav teksti.
+55db4cf1	Lehe suunatakse liiga korduselt.
+0b79737e	Nimege linn või piirkond. Kasutaja saab seda ka seadistada Seadistused, Üldine.
+889a0295	Teenus saatis ootamatult vastuse.
+f9a2492a	Kasutage kolme tähtiga valuutakoodi, nagu USD, EUR või JPY.
+8afd13bd	Kasutage kahe tähtiga riikukoodi, nagu FR, US või ZA.
+9f9c7102	Andke üks sõna.
+37cafe66	Andke teema.
+1b8c33ac	See aadress ei ole RSS või Atom feed.
+e1dd2259	Ilmange teenus saatis ootamatult vastuse.
+ec8b9928	võrguta
+5a5d6eb3	blokeeritud
+909c7ecf	valmistub
+1debb7a7	Laadimine
+5dc9cb34	Kontrollimine
+eb5f499b	Testimine
+dcbbada8	Installimine
+daabef22	Võrk ühendatud
+23cb2cac	Võrk katkestatud
+616417e4	Kasutaja käsk täidetud
+02c470a2	Sõnumi saadetud
+ad36dd2c	Süsteemi kontroll lõppes varujärjestusega
+abeeffcd	Süsteemi kontroll lõppes
+fbe6cdf7	Reaalajas telemetria käivitatud.
+0f3845c4	Ollama on valmis.
+2121f4ca	Jälgimine jätkutud.
+5fb1d815	NEXUS võib selle dokumentide lugeda.
+a2da0668	API võtmed ei sisalda.
+13413319	Võrguühendus on saadaval.
+d00b3e2f	Võrguühendus kadus.

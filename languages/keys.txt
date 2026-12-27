@@ -1,0 +1,3156 @@
+Reset
+The microphone is open. Say “Nexus” and your request.
+Turn off
+The microphone is open in the small window.
+Close the microphone
+Skip to content
+Copied text
+New conversation
+Close
+Ask anything. Press Escape to hide this window.
+NEXUS could not load its data
+Try again
+Your picture was changed.
+Place your picture
+Cancel
+Use this picture
+That picture cannot be displayed.
+Picture. Drag it, or use the arrow keys.
+Size of the picture
+The picture stays on this computer.
+Change picture
+Add a picture
+Your name
+Optional
+Remove
+Your name and picture appear in conversations and at the top. The name is also told to the active model.
+“{name}” has been moved.
+The column has changed sides.
+Change the size of “{name}”
+Drag to change the size
+Move the column to this side
+Swap places
+Put it here
+Leave it here
+Drop it anywhere. On the middle of a card both change places, at an edge it moves in. Esc cancels.
+The sidebar has been moved.
+Sidebar
+On the left
+On the right
+Once
+Every day
+Every working day
+Every week
+Every two weeks
+Every month
+Every year
+No reminder
+At the start
+{n} minutes before
+1 hour before
+1 day before
+all day
+Calendar
+Back
+Today
+Next
+Search events
+View
+Month
+Week
+List
+New event
+Calendars
+Tasks and reminders
+Add calendar
+Bring in your calendar from Google, Outlook or Apple, or the public holidays of your country.
+No event was found
+Rename
+Name
+Save
+Next colour
+Turn reminders on
+Turn reminders off
+Update now
+The calendar is up to date.
+Save as file
+Calendar saved.
+Remove {name}?
+Its {n} events are deleted from NEXUS.
+It disappears from NEXUS. The original stays where it is.
+Updated {when}
+My calendar
+Not reached
+Options of {name}
+No title
+{n} items
+{n} more
+Nothing on this day.
+Hours of the week
+Nothing is planned
+The next 60 days are free.
+Event deleted.
+Delete “{name}”?
+Delete
+Help me to prepare for this event.
+All repetitions are deleted.
+The event is deleted.
+Delete all
+Only this one is deleted. The other repetitions stay.
+Delete only this one
+Copied into your own calendar.
+Copy into my calendar
+Prepare with NEXUS
+Change only this one
+Change all
+Change
+Repeated
+until {date}
+Map
+Join the meeting
+As before
+Event changed.
+Event added.
+Change event
+Title
+Whole day
+Begins
+Ends
+The end must come after the start.
+Repeat
+Until (may stay empty)
+Reminder
+Place
+Link
+Note
+On calendar.google.com open Settings, choose the calendar on the left, and copy the “Secret address in iCal format”. For a file choose Settings, Import and export, Export.
+On outlook.com open Settings, Calendar, Shared calendars. Under “Publish a calendar” choose the calendar and “Can view all details”, publish it, and copy the ICS link.
+In the Calendar app press the icon beside the calendar, switch on “Public calendar”, and copy the link.
+From a file
+An .ics file, or the .zip of Google. You can also drop it on the window.
+From an address
+Stays up to date by itself. Read only.
+Public holidays
+For {n} countries.
+Empty calendar
+For events you write yourself.
+Add
+The calendar has been added.
+Address of the calendar
+Local-only mode is on.
+The address is stored like a password in Windows and read again every hour.
+Where do I find it in {name}?
+Holidays: {country}
+The holidays have been added.
+Country
+Read from the public holiday calendars of Google.
+{a} new events, {b} renewed.
+{n} events added.
+{n} events
+{n} repeated
+Into which calendar
+New calendar
+Import
+COMING UP
+Say “remind me at 3 PM to stretch”, or add a task with a time.
+NOTES
+View All
+Write a note and press Enter
+New note
+COMPUTER HEALTH
+Details
+Score {n} of 100
+Everything looks good
+SAVED MESSAGES
+Nothing saved yet
+Open the menu of a message and choose “Save message”.
+KINDS OF EVENTS
+No activity yet
+TOP PROGRAMS
+Program
+Memory
+Loading
+DRIVES
+{free} free of {total}
+not available
+NEXUS was closed
+No readings
+NEXUS was closed or the computer was asleep.
+Attached files
+Writing down the speech in {name}…
+Look into {name}
+Shows the file with its pages, tables or pictures. You can search it and ask about any part.
+first part only
+Remove {name}
+The microphone is being opened.
+Stop listening
+Recognising speech
+Hold to talk
+Speak
+Commands
+Hold the button while you speak, and release it to send your words to the message field.
+Press once and speak. Your words appear in the message field after a short pause.
+I hear you…
+Listening...
+Ask {name} anything...
+Message to NEXUS
+Stop generating
+Ends the reply. What has been written stays.
+Send
+Enter sends, Shift and Enter start a new line. Type a slash for commands.
+Voice settings
+Microphone, language, voice and speed.
+Assistant settings
+AI providers, keys, and how NEXUS answers.
+New Conversation
+Starts an empty conversation. The current one is kept.
+New
+Clear Chat
+Deletes all messages of the open conversation, after asking you.
+Clear
+Ask about my screen
+Takes a picture of the screen without NEXUS and attaches it to your question.
+Attach files
+Documents, tables, slides, books, emails, archives, code, pictures, scans and recordings. You can also drop files on the window.
+Set up speech recognition
+Listening
+Open in NEXUS
+There is nothing to clear.
+Clear this chat?
+All messages in this conversation will be permanently deleted. The conversation itself stays.
+Voice
+Read replies aloud
+NEXUS speaks its replies and writes them along with the voice.
+Talk with NEXUS
+A spoken conversation: NEXUS listens, answers aloud and listens again.
+Operating system
+Processor
+Cores and threads
+Architecture
+Graphics
+Storage
+{n} free
+Hostname
+IP Address
+Not connected
+Uptime
+System Info
+System check completed.
+Run system check
+Copied to the clipboard.
+Copy
+Battery
+Charge
+State
+Charging
+Plugged in, not charging
+On battery
+Time remaining
+Connected to power
+Windows is still estimating
+No battery detected
+This computer runs on mains power.
+Network
+Status
+Connected
+Network (Download)
+Network (Upload)
+Temperature
+System thermal zone
+Windows reports the hottest ACPI thermal zone. It follows the processor closely but is not a direct core reading.
+No temperature sensor available
+This computer does not offer temperature readings to normal applications.
+Process List
+Disk Usage
+Local disk
+{a} of {b} used
+Removable
+Task added to the timeline.
+Start New Task
+Add task
+Task
+Due
+Remind me at that time
+Workspace
+No saved messages
+Choose “Save message” in the menu of a reply to find it here.
+Remove from saved
+Choose quick commands
+Restore defaults
+{n} of {max} chosen. They appear on the dashboard in this order.
+Show
+Open
+Finished
+All
+New task
+Mark {title} as done
+due {d}
+Delete {name}
+No tasks here
+Remind me to...
+Reminder text
+Time
+No reminders
+NEXUS must be running, or in the system tray, to show them.
+Search
+Nothing here yet.
+Text
+The prompt you want to reuse
+Write here
+Use
+Select or create a note
+Select or create a prompt
+{name} finished.
+Description
+Step {n}
+Seconds
+Move up
+Move down
+Remove step
+Use {{previous}} in a text to insert the result of the step before it.
+Add step
+A workflow runs your own steps in order. Nothing in it was written by a model.
+New workflow
+Step {a} of {b}
+{n} steps
+last run {d}
+Stop
+Run
+Edit {name}
+No workflows yet
+Morning check
+Checks the computer and tells you the result
+NEXUS checked your system.
+Add an example
+No folders authorised
+Choose which folders NEXUS may read. They are indexed on this computer only.
+Open Settings
+Search inside your documents
+No documents match
+{n} documents indexed.
+Checking GitHub releases...
+Version {v} is ready to install
+Version {v} is available.
+This is the latest version.
+Check now
+Restart and install
+Download and install
+Open release page
+This copy of NEXUS is not installed, so it cannot replace itself. New versions are on the release page.
+New versions
+Downloaded in the background and installed when NEXUS closes. Your data stays.
+You are told, and one click downloads and installs.
+Only a mark at the top. Nothing is downloaded.
+Install automatically
+Ask me first
+Only tell me
+Look for new versions regularly
+Include preview releases
+Every download is compared with the checksum GitHub publishes before it is installed.
+PREVIEW
+No notes.
+Selected data was deleted.
+Clear Data
+Yes, delete permanently
+Delete selected
+Choose what to delete from this computer. This cannot be undone. Make a backup first if you are unsure.
+Press the button again to confirm.
+Help
+Documentation
+Report an issue
+Take the tour
+Shows where everything is.
+All shortcuts
+What is new
+The latest version at a glance.
+Listening and speaking, online or offline.
+Start
+Type in the bar at the bottom of any screen. Shift+Enter makes a new line. Drop files anywhere to attach them.
+Type / for commands and your saved prompts. Most of them work without an AI model.
+Keyboard
+Open NEXUS
+Quick assistant
+Search everything
+None
+Privacy
+Local models answer on this computer and nothing leaves it. Online providers are used only after you add one and choose its model.
+System Logs
+Event
+Source
+Category
+Level
+Conversations
+Search titles and messages
+{n} messages
+Options for {title}
+No conversations match
+Compare models
+Compare
+Prompt
+Install or add at least two models to compare them.
+Model {n}
+{n} tokens
+Third-party notices
+Conversation
+Activity
+Ask NEXUS: “{q}”
+Search or run a command
+Results
+Saved
+Folder “{name}”
+Remove the folder?
+Its conversations stay. What you have written for NEXUS about this folder is deleted.
+Remove the folder
+What NEXUS should know here
+For example: This is about my thesis on soil erosion. Answer in French, name your sources, and keep to the APA style.
+This goes along with every question in this folder, so you need not explain it again. Removing the folder keeps its {n} conversations.
+Updates
+Allow this action?
+Do not allow
+Allow all steps in this conversation
+Allow in this conversation
+Allow once
+The AI model asked NEXUS to do this. Allow it only if it matches what you want.
+All steps means: NEXUS may read and operate other programs for this conversation without asking each time. It still asks before it sends, buys or deletes something. Move the mouse to take over, press Esc twice to stop.
+Pending
+Running
+Completed
+Failed
+Cancelled
+Information
+Warning
+Error
+pending
+completed
+Good night
+Good morning
+Good afternoon
+Good evening
+Free up space
+Power settings
+Show programs
+Empty
+Empty the Recycle Bin?
+Everything in it is deleted permanently.
+The Recycle Bin is empty.
+Nothing needs attention.
+days
+Health score {n} of 100
+Computer health
+Check again
+This computer is in good shape.
+A few things would help this computer.
+This computer needs some attention.
+feels like {n}
+Weather data by Open-Meteo.com
+In {place} it is {n} degrees, {sky}.
+Due today
+No tasks are due today.
+Overdue
+In your calendar
+Reminders
+Read aloud
+{a} open tasks, {b} completed yesterday.
+Weather is off in local-only mode.
+Add your town in the settings to see the weather here.
+Focus session finished. Time for a break.
+Focus session
+Focus session, {n} left
+End session
+Stay with one thing.
+Length
+{n} min
+Minutes
+What will you work on?
+Notifications wait until the end. Reminders still come through.
+Your insights
+Nothing to show yet
+Your use of NEXUS appears here after the first messages.
+messages in 12 weeks
+days in a row
+words written
+tasks completed
+in focus
+saved messages
+The last 12 weeks
+{n} messages in the last 12 weeks
+Time of day
+Most active around {h}:00
+Models
+Actions
+Counted on this computer when you open this view. Nothing is sent anywhere.
+Change shortcuts
+Find a shortcut
+Mouse
+Zoom
+wheel
+LIVE ACTIVITY FEED
+ACTIVITY FEED
+LIVE
+Live
+QUICK ACTIONS
+Processor, memory, graphics, storage and Windows version.
+Guide, tour, shortcuts and answers to common questions.
+Nothing logged yet.
+Dark
+Midnight
+Light
+Like Windows
+Blue
+Teal
+Green
+Violet
+Pink
+Amber
+Theme
+Accent colour
+Own colour
+Own accent colour
+Welcome to NEXUS
+Your assistant and command centre for this computer. Let us set it up in a minute.
+Language
+How should NEXUS think?
+NEXUS needs an AI model before it can answer. Choose one of two ways, and NEXUS does the rest.
+Always one key away
+These shortcuts work in every application.
+A small window for one question, over whatever you are doing.
+Speak and listen, without typing. Works inside NEXUS.
+Also when NEXUS is closed
+A tiny helper without a window starts with Windows and waits for the first two shortcuts. It uses a few megabytes and never goes online.
+Make it yours
+Everything changes at once, so just try.
+Text size
+Fonts, colour vision, contrast and more are in Settings, Accessibility.
+Ready, {name}
+Ready
+A short tour shows where everything is. You can start it again at any time from the help.
+Set up the AI now
+Start using NEXUS
+Skip
+End tour
+Done
+New in NEXUS {v}
+Continue
+{n} languages
+Find a language
+Not translated yet. Choose one, and your AI model can translate it.
+No language matches.
+The number says how much is translated. The rest is in English until your AI model completes it, see Settings, General.
+{n} texts were translated.
+Translate with your AI model?
+{model} translates the interface into {name}. Only the texts of the buttons are sent, nothing of yours. It takes a few minutes and up to {n} requests.
+Translate
+This translation was made with care by people.
+This translation was made by a machine and may contain mistakes. {n}% is translated.
+{n} texts are yours.
+Improve with my AI model
+Correct texts
+{n} texts were read.
+Read a file
+Saved.
+Take back all corrections?
+Your own texts for this language are deleted.
+Take back
+Take back all
+Find a text you have seen and write it better. Your words go before the ones NEXUS brings. Send the file to the project on GitHub if everybody should have them.
+Find a text
+code
+Copied
+p. {n}
+That file is not attached to this conversation.
+Show this page
+image
+done
+not done
+NEXUS takes notes of what is said
+Writing the meeting notes…
+From meeting notes
+{n} tasks added.
+Start taking notes
+Throw these notes away?
+What was written down so far is deleted.
+Throw away
+Go on in the background
+Stop and sum up
+Add {n} tasks
+Open in my notes
+Meeting notes
+NEXUS listens to your microphone and to the sound of this computer, for example a call in Teams, Zoom or the browser. It writes down who said what, and sums up decisions and tasks at the end.
+The recording itself is never saved, only the words.
+Nobody joins your call, and the others see nothing.
+Tell the others that you take notes with a machine. In many countries you have to.
+The words are recognised on this computer.
+The words are recognised by the engine chosen in Settings, Voice.
+Transcript
+You
+Others
+The first words appear after about half a minute.
+images
+tools
+reasoning
+{n} context
+Change model
+Shows all models of your providers and of this computer.
+CHOOSE MODEL
+Find a model
+on this computer
+online
+ONLINE
+No provider is ready yet.
+Manage models
+When there is room
+Always
+Never
+You can also drag it by the short line at its top, and change its width at its edge.
+Free
+Cards beside the conversation
+Cards beside the activity
+Take any card by its title. Dropped anywhere it stays there and you can change its size. On the middle of another card both change places, at an edge it moves in.
+Put everything back in its place
+Choose cards
+Screens
+The other cards take the space of a hidden one. You can also hide a card with the three dots in its corner.
+Arrangement
+Connection
+Set it up
+Internet
+This computer has a network connection.
+Local models and everything on this computer still work.
+AI model
+The word at the top right sums up both. It says “Online” only when the internet and the AI model are fine.
+{name} answered {n}% of the requests of the last week.
+Last contact: {when}.
+Offers its actions through {host}.
+Starts a program on this computer:
+Add {name}?
+This plugin starts a program on this computer. It is loaded from the internet and can do everything you can do.
+Your plugins
+Plugins give NEXUS further actions and commands. Just ask for what you need: NEXUS chooses the right one by itself.
+No plugins yet
+Add some from the list below. Every one can be removed again.
+Local-only mode is on, so plugins that use the internet rest.
+Add more
+Find in the directory
+Thousands of plugins that others have made for AI programs.
+File or address
+A plugin file, the address of a server, or the settings of another AI program.
+Make your own
+Connect any web service with a small form.
+Ready to use
+Find a plugin
+Kind
+All kinds
+needs your key
+No plugin matches. Try the directory above.
+You have added all of them.
+Website
+Your words for these actions are sent to: {hosts}.
+The plugin works.
+YOURS
+ADDED BY YOU
+Still needs: {what}
+Act without asking
+Otherwise NEXUS asks before a plugin sends or changes something, and before every action of a plugin you have added yourself.
+Connect again
+Plugin saved. You can give the file to others, your keys are not in it.
+Less
+Settings of {name}
+Use {name}
+Its keys and settings are deleted as well.
+Later
+may stay empty
+Stored, ending {k}
+Keys are kept in Windows Credential Manager on this computer only.
+{name} was added.
+This plugin starts a program on this computer. It can do everything you can do, so add it only if you trust its maker.
+program on this computer
+NEXUS understands its own plugin files, MCP servers, and the settings of Claude Desktop, VS Code and other AI programs.
+Paste an address or the text of a file
+Look
+Choose file
+The open directory of MCP, in which anybody can publish. NEXUS has not checked these plugins, so it always asks before it uses them.
+For example calendar, maps, database
+Nothing was found
+Try one English word.
+Try it
+For example Bus times
+What does it do, and when should NEXUS use it?
+For example: Next buses at a stop. Use it for questions about buses.
+Address of the service
+Write in braces what NEXUS should fill in, such as {example}.
+What is “{name}”?
+Example for trying
+It sends or changes something
+NEXUS then asks you before every use.
+What is sent
+Name of the key field, if there is one
+Key
+Previous page
+Page
+Type a page number
+Next page
+Ask anything about this file. The answer appears here, with marks that lead to the page.
+The part you marked
+What do you want to know about it?
+Ask about this file…
+Saved to your notes.
+less than a minute
+about a minute
+about {n} minutes
+Dates
+Amounts
+Addresses
+Links
+Phone numbers
+Pages
+Contents
+Preview of {name}
+{n} pages
+Find in this file
+Previous place
+Next place
+Previous file
+Next file
+Smaller window
+Fill the window
+Tools
+Hide the overview
+Show the overview
+Zoom out
+Normal size
+Zoom in
+Whole page or full width
+Turn
+Continued on page {n}.
+From the beginning
+Ask about a part
+Draw a frame around a chart, a formula or anything else, and ask NEXUS about it.
+Begins at the page that is open. The line that is spoken is marked.
+Words only
+Shows only the text of the file, in the way the AI model reads it.
+Open in its own program
+Ask about this file
+Ask
+At a glance
+Overview
+Slide {n}
+Nothing found.
+Type what you are looking for.
+Draw a frame around what you want to know more about.
+Words
+Reading time
+There are no words in this file. You can still ask about what it shows.
+The file is no longer where it was. NEXUS shows what it read from it.
+Show where it stands
+Often mentioned
+Selected text
+Ask…
+To my notes
+That picture could not be shown.
+This page could not be drawn.
+Page {n}
+Picture in the document
+Notes
+Sheets
+The first {n} of {m} rows
+{n} rows
+Sum
+Average
+Lowest
+Highest
+{n} different values
+Click a column to sort it and see its sum.
+The first {n} of {m} files. Search to see others.
+{n} files. Choose one to look into it.
+Windows plays this type only in another program. The words below were taken from it.
+Speed
+about {m} min left
+{name} is connected and answered.
+There is no key among the copied things. Copy it on the page first.
+Free, through the internet
+Google Gemini. Takes about a minute.
+Local-only mode is on, so online models are not used.
+Turn off local-only mode
+Open the page of Google and sign in.
+Open the page
+Press “Create API key” there, then copy the key.
+Come back and press Paste.
+Paste
+Or type the key here
+API key
+Connect
+Keys of OpenAI, Claude, Groq, OpenRouter and others work here too. What you write is sent to the service, and with a free key Google may use it to improve its products.
+Private, on this computer
+Works without internet. NEXUS installs everything itself.
+You can go on using NEXUS. If it is closed, the download continues at the next start.
+Model
+recommended
+This computer has too little memory or free space for this model.
+Install for me ({s})
+A free model of Alibaba (Apache 2.0 licence) and the engine llama.cpp, both verified by checksum. Nothing you write leaves this computer.
+Not connected. Models on this computer still work.
+Speech recognition
+Installed and ready.
+Needed to speak instead of typing. An online model brings its own.
+Download ({s})
+Microphone
+Found
+No microphone was found. Typing works as well.
+Free space
+Only {s} are free on the disk.
+NEXUS is ready
+{model} answers, {where}.
+through {name}
+Send my question
+Also checked
+Let us get NEXUS ready
+Setup
+Do not show this at the start
+All models
+NEXUS found {m} and uses it.
+Installing the AI model: {p}
+NEXUS cannot answer yet, because it has no AI model.
+Preparing
+Verifying integrity
+Asking a test question
+Installing
+Minimise
+Restore
+Maximise
+Update
+Finds conversations, tasks, notes, events, documents and every command of NEXUS.
+Search...
+Search conversations, tasks, notes, activity and commands
+Notifications, {n} need attention
+Notifications
+Opens the activity. The number counts warnings and errors you have not seen yet.
+Settings
+Models, voice, appearance, accessibility, privacy, shortcuts and updates.
+Profile: {name}
+Profile
+Your name and picture, as they are shown in conversations.
+Everything at a glance. You choose which cards are here.
+Your conversations with NEXUS, typed or spoken.
+How this computer is doing, live and over time.
+Everything NEXUS did, with time and details.
+Navigation
+Drag to move the sidebar
+Main
+All conversations
+Search, rename, pin, sort into folders, export or delete.
+CONVERSATIONS
+Name and instructions of “{name}”
+What NEXUS should know in all conversations of this folder.
+New conversation in “{name}”
+Your conversations will appear here.
+About NEXUS
+Version, licence, privacy and updates.
+State of the AI model
+ready
+Wide sidebar
+Narrow sidebar
+Shrinks the list of screens and conversations on the left to icons, or opens it again.
+Starting
+Loading your workspace
+Connecting to your AI
+Welcome back, {name}
+NEXUS is starting
+One moment…
+Thinking
+Speaking
+Writing down what you said…
+Interrupt
+Send now
+I hear you. A short pause sends it.
+Speak now. A short pause sends it.
+One moment.
+Press the circle to interrupt.
+End conversation
+Your words are on the clipboard.
+Dictate
+Written so far
+Speak. Every pause writes a sentence where your cursor is.
+Writing…
+Without “um”, with punctuation
+The text is on the clipboard.
+Nothing is marked. Say what NEXUS should write, and it appears at your cursor.
+Working on it…
+Replace
+Insert
+Again
+Or say what to change…
+For example: a polite email that asks for a day off
+What NEXUS should do
+Go
+Show the window
+Drag it anywhere. Click to open it again.
+Drag to move
+Writing help
+Shrink to a button
+NEXUS stays on the screen as a small round button and goes on listening and speaking.
+Allow all steps
+Press the circle and speak, or type below.
+Or type here…
+Put it back in its row
+Move left
+Move right
+Place it freely
+Column to the other side
+Unfold
+Fold to its title
+Larger
+Smaller
+Hide this card
+Choose cards…
+Options for the card “{name}”
+“{name}” is hidden.
+Undo
+Private conversation. It is deleted when NEXUS closes.
+You are now in the branch.
+Rename conversation
+Unpin
+Pin
+Move to folder
+Folder name (empty for none)
+Move
+Export as Markdown
+Delete conversation?
+“{title}” and its {n} messages will be permanently deleted.
+Open a conversation first.
+There is no reply yet.
+Icon size
+Speaking speed
+Removed from your saved messages.
+Saved. Find it in the workspace under Saved.
+The last reply contains no list.
+Summarise that in a few sentences.
+Explain that in simple words, with an example.
+Tell me more about the most important point.
+What would you do next?
+Replies are read aloud.
+Replies are no longer read aloud.
+The check is done. The result is in the activity.
+The assistant and the activity have a right column.
+Live readings of this computer
+Add a task
+Save a note
+Remind me, for example 10m Stretch
+Keep a fact for later conversations
+What matters today
+Start a focus session
+Speak with {name} without typing
+Attach a picture of the screen
+Insert the copied text
+Conversation that is not kept
+All commands
+There is no text on the clipboard.
+Explain the code
+Explain this code step by step.
+Make it shorter
+Turn into tasks
+Explain simply
+Go deeper
+What next?
+Add {n} tasks?
+Add tasks
+Yesterday
+Tomorrow
+Everything is back in its place.
+The size has been changed.
+The usual size is back.
+The model answered the last request.
+STANDBY
+The model starts with your next message.
+READY
+{name} is set up. It is contacted with your next message.
+BUSY
+{name} could not answer a moment ago. This is a problem on its side and usually passes within minutes. NEXUS checks again by itself.
+OFFLINE
+The program that runs the local model does not answer.
+There is no internet connection, and this model is reached over the internet.
+BLOCKED
+NO MODEL
+No AI model has been chosen yet.
+{a} cannot answer at the moment, so {b} helps out. NEXUS returns to your choice by itself.
+Online
+Offline
+No internet connection. Your local model still works.
+No internet connection. Online models cannot answer until it is back.
+AI busy
+AI offline
+The internet connection works, but the local model does not answer.
+AI blocked
+The internet connection works. No AI model has been chosen yet.
+The internet connection works and the AI model is ready.
+Microphone access is blocked. Allow it in Windows Settings, Privacy and security, Microphone.
+No microphone was found.
+Speech recognition needs an online provider with a key, or a one-time offline download. Open Settings, Voice.
+Nobody spoke, so the microphone is closed again.
+Code is shown on screen.
+There is a voice made for {language}. You can download it in Settings, Voice.
+No online voice can be reached at the moment. A voice of Windows speaks until one is back.
+The voice of {a} has reached the limit of your key for today. The voice of {b} speaks instead.
+The audio could not be played.
+Windows has no speech voice installed.
+No voice on this computer speaks {language}. With an internet connection NEXUS reads it aloud.
+Something went wrong in the interface
+Reload
+System check completed successfully.
+Event stream
+No events match
+System checks, messages, tasks and warnings appear here as they happen.
+SYSTEM LOGS
+Activity exported.
+ACTIVITY
+NEXUS OPERATIONAL EVENT STREAM
+Search and filter
+Find events by words, category or date.
+Export
+Export as CSV
+Export as JSON
+Hide the right column
+Show the right column
+New events appear here the moment they happen.
+Clear Activity
+Deletes the list of events, after asking you. Conversations and tasks stay.
+Clear all activity?
+Every recorded event will be permanently deleted. Conversations and tasks are not affected.
+All categories
+Date range
+Any date
+7 days
+its key was not accepted
+your key has no quota left for it
+it is no longer offered
+it took too long
+the limit of your key is reached for now
+it is overloaded
+it could not be reached
+the conversation is too long for it
+local-only mode is on
+its program is not installed
+it did not accept the request
+Working
+Waiting for your approval
+Declined
+{a} did not answer: {why}. You can turn this off in Settings, AI Providers.
+{b} answers for {a}
+Stop reading
+Save message
+Regenerate
+Regenerate this reply?
+This reply and all later messages will be replaced. Use a branch to keep them.
+Branch from here
+Save as note
+{name} at {time}
+Message actions
+Thinking...
+Reasoning
+NEXUS is thinking
+Preparing the voice…
+SPEAKING
+GENERATING
+NO ANSWER
+FAILED
+STOPPED
+GENERATED
+Show all
+Stops the voice and shows the whole reply at once.
+Show More
+Show Less
+Ways to continue
+Edit and resend
+Edit message
+Later messages will be replaced.
+Resend
+Hello {name}! I'm {bot}, your AI assistant. I'm here to help you with questions, analysis, planning, coding, and more.
+Hello! I'm {bot}, your AI assistant. I'm here to help you with questions, analysis, planning, coding, and more.
+This conversation begins in the folder “{name}”.
+Set up an AI model to begin. Commands such as /help already work.
+Set up a model
+What would you like to work on today?
+Find in this conversation
+No match
+Previous match
+Next match
+Load earlier messages
+Scroll to the latest message
+NO MODEL SELECTED
+LOCAL INTELLIGENCE INTERFACE
+CLOUD INTELLIGENCE INTERFACE
+AI CORE STATUS
+NOT CONFIGURED
+LOCAL LLM INTERFACE
+MODEL
+The model that answers your messages. Change it with the button beside the state.
+Set up
+CONTEXT LENGTH
+How much text the model can hold at once. A token is about three quarters of a word. Older messages are left out when a conversation grows beyond it.
+Not published
+RESPONSES
+Replies you have received in all conversations.
+UPTIME
+How often this provider answered in the last seven days. Your own internet problems count as well.
+Not measured yet
+CONVERSATION STATS
+Total Conversations
+Conversations stored on this computer.
+Messages Exchanged
+Your messages and the replies together.
+Avg Response Time
+Time from sending to the complete reply. Local models on a slow computer raise it. Waiting for your permission is not counted.
+Success Rate
+Share of requests that ended with a reply.
+{name} AI ASSISTANT
+PRIVATE, DELETED ON CLOSING
+New private conversation
+A conversation that is not kept. It is deleted when NEXUS closes.
+Narrow or wide sidebar
+NEXUS is offline and monitoring your system. Local models still work.
+NEXUS is monitoring your system. Set up an AI model to start talking.
+NEXUS is monitoring your system. The AI provider is overloaded for a moment and is checked again automatically.
+NEXUS is online and monitoring your system. Ready to help, answer, and get things done.
+NEXUS is monitoring your system. The AI model will start when you ask something.
+YOUR AI COMMAND CENTER
+SYSTEM OFFLINE
+SYSTEM ONLINE
+MISSION TIMELINE
+Timeline range
+Nothing planned.
+Start a task
+Disk activity
+SYSTEM MONITOR
+Open System
+Resource history. CPU now {cpu}, memory {mem}, disk {disk}, network {net}.
+QUICK COMMANDS
+RECENT CONVERSATIONS
+No conversations yet
+Ask NEXUS anything below to start one.
+Usage
+MEMORY
+STORAGE
+BATTERY
+Plugged in
+No battery
+All cards are hidden
+Town for the weather
+For the daily briefing. The name is sent to Open-Meteo when the weather is shown.
+For example Lisbon
+Language and place
+More than 200 languages, from Afar to Zulu.
+Time format
+Your assistant
+Name of the assistant
+Shown in conversations. The spoken wake word stays “Nexus”.
+Style of the answers
+Balanced
+Short and direct
+Friendly
+Professional
+Patient teacher
+Creative
+Suggest ways to continue
+Small buttons under the latest reply.
+Startup
+First screen
+Dashboard
+Assistant
+System
+Opening animation
+Start with Windows
+Start hidden in the system tray
+Applies when NEXUS starts with Windows.
+Keep running when the window is closed
+NEXUS stays in the system tray, so reminders keep working.
+Windows notifications
+Tell me when a reply finishes in the background
+Sounds
+Quiet tones for messages, listening and timers.
+Guide
+Connected. {n} models available.
+LOCAL
+DEFAULT
+Its connection settings and stored API key are deleted. Conversations stay.
+Blocked by local-only mode.
+Endpoint
+stored in Windows Credential Manager, ending {k}
+Enter a new key to replace it
+Paste your key
+Test connection
+Remove key
+Default model
+Choose...
+This provider does not publish capabilities. They are estimated from the model name.
+Providers
+Online providers receive the messages, files and tool results of conversations that use them. Local providers keep everything on this computer.
+When a model cannot answer
+Switch to another model automatically
+An online model is followed by up to five other online models of your providers, none of them dearer, and then by the models on this computer. A local model is followed only by other local ones, so a private conversation never goes online. Each reply says which model wrote it.
+Generation
+Reasoning effort
+For models that reason. Higher is slower and more thorough.
+Model default
+Low
+Medium
+High
+Lower is more predictable. Ignored by models that do not accept it, including current Claude models.
+Longest reply
+Personality and instructions
+Added to every conversation.
+For example: Answer briefly. Explain code step by step.
+Light engine of NEXUS
+One press installs everything a private model needs. It is much smaller than other programs for local AI.
+RECOMMENDED
+ACTIVE
+You can install it again at any time.
+Install ({s})
+Install {m}?
+This downloads about {s} from the official Ollama library.
+This downloads the model from the official Ollama library.
+NEXUS then tests it with a question and makes it your active model. By installing it you accept its licence.
+Ollama, the program that runs it, is not here yet. NEXUS installs it first (about 2 GB more).
+Install
+{m} is now the active model.
+LIGHTWEIGHT
+BALANCED
+HIGH QUALITY
+Excellent fit
+Good fit
+Will be slow
+Not enough memory
+This computer
+memory
+{n} free on disk
+Other programs for local AI
+Running, {n} models
+Installed, not running
+Not installed
+Install Ollama?
+NEXUS downloads the official installer from Ollama's GitHub releases (about 2 GB), checks its published checksum and signature, and installs it for your user account.
+Start its local server in LM Studio.
+Search again
+Installed models
+LOADED
+Update {m}
+This frees {s}. Other applications that use Ollama will lose the model too.
+No local models yet
+Choose one below. It keeps working without an internet connection.
+Models use {s} on disk.
+Recommended for this computer
+Download
+Memory needed
+Expected speed
+about {n} tokens/s
+Abilities
+text
+Licence
+Installed
+Speed is an estimate from typical memory bandwidth, not a measurement.
+Show recommendations only
+Show all suggestions
+Other model, for example qwen3.5:9b
+Other model name
+Model files
+GGUF files in these folders can be added to Ollama. LM Studio's folder is included automatically.
+{m} was added.
+Add folder
+Runtime
+Start Ollama automatically
+Only when a local model is active. NEXUS stops it again when it closes, unless it was already running.
+Context length
+How much of a conversation a local model can see. More needs more memory.
+Keep model in memory
+Unload at once
+5 minutes
+30 minutes
+2 hours
+Until closed
+Graphics acceleration
+Automatic is right for most computers.
+Automatic
+Processor only
+Everything on the graphics card
+Colours
+Size
+Also with Ctrl and the mouse wheel, Ctrl+Plus and Ctrl+Minus. Ctrl+0 returns to 100%.
+Only the letters. The layout makes room for them.
+Only the symbols, everywhere in NEXUS.
+Width of messages
+Compact
+Wide
+Full width
+Light and motion
+Glow intensity
+Animations
+Globe
+A still globe uses almost no energy.
+High quality
+Still
+Off
+Use the graphics card for drawing
+Takes effect after a restart. Turn it off only if you see display faults.
+Open the narrow sidebar when pointed at
+It lies over the page while the pointer is on it. The arrow at its lower end always makes it narrow or wide.
+Explanations at the pointer
+What a button or a card does, shown after a moment.
+Name and explanation
+Only the name
+Hide what you do not need. The other cards take the space. You can also use the three dots in the corner of a card.
+Show all cards as designed
+Reading
+Typeface
+Atkinson Hyperlegible and OpenDyslexic are made to be easier to read.
+The quick brown fox jumps over the lazy dog. 0123456789 Il1 O0
+Line spacing in messages
+Seeing
+High contrast
+Stronger text and borders.
+Colour vision
+Changes the colours that carry a meaning, such as fine, warning and error. An icon or word always says the same.
+Standard
+Red and green are hard to tell apart
+Blue and yellow are hard to tell apart
+No colours
+Plain surfaces
+Without gradients, patterns and glow.
+Underline links
+Strong focus frame
+A thick frame around the control the keyboard is on.
+Moving and pressing
+Reduce motion
+Larger buttons
+Easier to hit with a shaky hand or a finger.
+Microphone button
+Press once, stops after a pause
+Hearing and screen readers
+Announce replies to screen readers
+Flash the window for replies and reminders
+One soft flash instead of a sound.
+Reset this page
+Windows accessibility settings
+The natural online voices need Microsoft Edge and an internet connection.
+Loading the natural voices…
+Natural voice
+Each language has its own voice, and NEXUS changes by itself. “Multilingual” voices speak many languages with one sound.
+Listen
+No voice was heard. Check that this is the right microphone and that it is not muted.
+Try the microphone
+Say something. Only a voice counts, noise does not.
+Shows what NEXUS hears and which words it understands. Nothing is written or sent.
+Natural voices on this computer
+They speak without internet, and the text stays here.
+No online voice speaks this language, so this one is then used for it. Its licence allows private use, not commercial use.
+Used when no online voice can be reached.
+One-time download of {s}, verified by checksum.
+You can download this voice again at any time.
+{name} (online)
+{name}, not connected
+With a free Gemini key, Google may use the recordings and texts to improve its products.
+Connect Gemini, OpenAI or a compatible service to use online voices in many languages. Gemini has a free tier.
+Claude has no service for hearing or speaking. It can still answer: another provider or this computer then does the listening and reading.
+Engine
+Now: {name}.
+this computer
+Automatic uses your online provider when your model is online, and this computer when your model is local.
+Your voice is recognised on this computer and the recording is deleted immediately.
+Recordings are sent to {name} with your API key.
+On this computer (Whisper)
+Spoken language
+The offline engine does not know this language. Choose an online engine for it.
+A hint for difficult recordings. Automatic is usually right.
+Detect automatically
+Names and words NEXUS should know
+Names of people, places and firms, or special terms. Speech recognition then writes them correctly. Separate them with commas.
+For example: Uwimana, Nyabihu, Irembo
+Recognition quality
+Fast (32 MB)
+Balanced (60 MB)
+Accurate (190 MB)
+Offline speech engine
+One-time download of {s} from the whisper.cpp project, verified by checksum.
+Allow access once to see device names.
+Windows default
+Allow microphone
+Send as soon as I stop speaking
+Otherwise the text waits in the message field, so you can correct it.
+Listen as soon as the talk window opens
+Otherwise the window opens quietly, and the round button opens the microphone.
+Tidy up dictated text
+Dictating into other programs: filler words and slips are left out, punctuation is added. The words go to your AI model for this.
+Listen for “Nexus”
+Off by default. Needs the engine on this computer. While on, the microphone stays open whenever the window is visible, a banner says so, and speech is recognised only on this computer.
+Keep the microphone open?
+NEXUS will listen continuously while its window is visible and act on phrases that begin with “Nexus”. Audio never leaves this computer.
+Turn on
+Speech output
+Write along with the voice
+The voice begins first and the text appears as it is spoken. When off, the text appears at once and the voice follows.
+Voice from
+Natural online voices
+More than 300 voices in over 70 languages, free and without a limit. The text that is read goes to Microsoft.
+Replies are sent to {name} to be spoken.
+The voices you have downloaded speak. For other languages a voice of Windows is used.
+Voices installed in Windows. They work offline.
+Free keys allow about 10 spoken texts a day per model. After that the natural online voices speak.
+Windows (offline)
+It speaks the language of the text by itself.
+Backup voice of Windows
+Automatic follows the language of the text.
+Speaks only without internet, and only texts in its own language.
+Hello, I am NEXUS. This is how I sound.
+Listen to a sample
+Always ask
+Allow
+Ask first
+Find an action
+{n} actions
+The whole group
+Mixed
+No action matches.
+Where your data goes
+Conversations, tasks, notes and history stay in a database on this computer. NEXUS has no telemetry and no account. It connects to the internet only for updates from GitHub, downloads you ask for, the weather if you name a town, web pages you approve, and online AI providers you add.
+Local-only mode
+Blocks every online AI provider, online speech, the weather and reading web pages.
+Save conversations
+When off, new conversations are deleted as soon as NEXUS closes.
+Delete old conversations and activity
+Pinned conversations are kept.
+After 7 days
+After 30 days
+After 90 days
+After a year
+Detailed local log
+Adds technical events to a log file on this computer after a restart. It never contains messages or keys and is never sent anywhere.
+Actions the assistant may take
+Allow desktop actions
+Models can only request the actions listed here. They cannot run commands.
+Actions that read your files also ask first when the active model is online, unless you choose Allow.
+Authorised folders
+The assistant can find and read documents only in these folders.
+Update index
+Use my documents in answers
+Adds matching excerpts to questions for local models. Online models have to ask through the search action.
+Use remembered facts
+Included in every conversation, also with online models.
+Forget {name}
+Something NEXUS should remember
+New memory
+Your data
+Backup created.
+Back up
+Restore a backup?
+Current data is replaced by the backup. A copy of the current data is kept next to the database.
+Backup restored.
+Data exported.
+API keys are never part of a backup or an export.
+Measurements
+Refresh every
+Slower while the window is hidden.
+1 second
+2 seconds
+5 seconds
+10 seconds
+Keep history for
+30 days
+90 days
+1 year
+Temperature unit
+Alerts
+Warn me about high usage
+After a limit has been exceeded for several readings, at most every 15 minutes.
+Battery below
+{keys} is already used for “{name}”.
+Everywhere in Windows
+A tiny helper without a window starts with Windows and waits for the shortcuts of the first group. It uses a few megabytes and never goes online.
+Keyboard shortcuts
+Select a shortcut, then press the new keys. Escape cancels and Backspace removes it.
+{name}: {keys}. Change
+none
+Press keys...
+Version {v}
+Free software under the MIT licence.
+Built with Tauri, Rust, React and SQLite. Typefaces: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible and OpenDyslexic (SIL Open Font License). Land data: Natural Earth. Weather: Open-Meteo. Exchange rates: Exchange Rate API.
+SETTINGS
+SYSTEM CONFIGURATION
+Processor and memory over the last minutes
+History range
+5 min
+1 hour
+6 hours
+24 hours
+SYSTEM ACTIVITY
+System activity. CPU {cpu}, memory {mem}.
+Not available
+REAL-TIME HARDWARE AND SYSTEM TELEMETRY
+CPU USAGE
+How busy the processor is, its current speed and its number of cores.
+{n} Cores
+MEMORY USAGE
+Working memory in use. Closing programs or browser tabs frees it.
+STORAGE USAGE
+Used space of all built-in drives together.
+Charge of the battery. The time left is an estimate by Windows.
+{t} remaining
+LIVE SYSTEM STATISTICS
+CPU Temperature
+Many computers do not tell applications their temperature. Then it says “Not available”.
+GPU Load
+How busy the graphics processor is.
+Data this computer receives per second.
+Data this computer sends per second.
+Time since Windows was started. With fast startup, shutting down does not reset it, only a restart does.
+Disk
+SYSTEM INFORMATION
+HARDWARE OVERVIEW
+Health check
+Charge, state and time left.
+Address, speed and connection.
+All running programs with their use of processor and memory.
+Every drive with its used space.
+Temperatures this computer reports.
+YOU
+A message can hold 10 files. {n} were left out.
+Tasks
+Workflows
+All conversations and messages
+The event stream and system logs
+Including finished tasks
+Notes and prompts
+Everything saved in the workspace
+All calendars and events in NEXUS. Originals elsewhere stay.
+Memories
+Facts you asked NEXUS to remember
+Performance history
+Charts and availability records
+Your saved workflows
+Folder permissions
+Authorised folders and their index. Your files stay.
+API keys
+Keys of AI providers and plugins in Windows Credential Manager
+Saved prompts
+Documents
+Saved messages
+Check the system
+Open an application
+Application name
+Open a web page
+Show a notification
+Message
+Note text
+Wait
+Ask the AI model
+General settings
+Plugins
+Set up the AI
+General
+AI Providers
+Local Models
+Appearance
+Cards
+Accessibility
+Privacy and Security
+System Monitor
+Keyboard Shortcuts
+About
+Open NEXUS and talk
+Ask about what is on the screen
+Ask about the copied text
+Write a note
+Show the daily briefing
+Start focusing
+Show the system monitor
+Save a screenshot
+Mute or unmute the computer
+Play or pause music
+Keep the current window on top
+Silence NEXUS
+Dictate into any program
+Improve or translate marked text
+Go to the message field
+Stop the reply
+Next conversation
+Previous conversation
+Start of the conversation
+End of the conversation
+Rename this conversation
+Pin or unpin this conversation
+Move this conversation to a folder
+Export this conversation
+Delete this conversation
+Choose a model
+Compare two models
+Last reply
+Copy the last reply
+Answer again
+Edit my last message
+Save the last reply
+Turn the last reply into a note
+Turn the last reply into tasks
+Branch from the last reply
+Ask for a shorter version
+Ask for a simpler version
+Ask for more detail
+Ask what to do next
+Translate the last reply
+Read the last reply, or stop
+Speak faster
+Speak more slowly
+Next screen
+Previous screen
+Settings of the AI providers
+Settings of the local models
+Settings of the voice
+Settings of the appearance
+Settings for accessibility
+Settings of privacy and permissions
+Settings of the shortcuts
+Search documents
+Daily briefing
+Run a system check
+Search the activity
+Larger text
+Smaller text
+Normal text
+Larger icons
+Smaller icons
+Show or hide the right column
+Sidebar to the other side
+Let the sidebar lie freely
+Put all cards back in their place
+Full screen
+Light or dark
+Next accent colour
+Help and window
+Check Updates
+Quit NEXUS
+Adds a task to your timeline, with a time if you like.
+Open Calendar
+A month view with your tasks and reminders.
+Looks for a newer NEXUS and installs it.
+Choose which stored data to delete. Nothing is deleted before you confirm.
+Run Workflow
+Several steps with one click, such as opening the programs you work with.
+Tasks, reminders, weather and the state of the computer on one page.
+A countdown that holds back notifications while you work.
+Writes down what is said in a call or a lesson and sums it up.
+How you use NEXUS, counted on this computer only.
+A score with advice for storage, memory and battery.
+All your notes.
+All your reminders, once or repeated.
+Private chat
+A conversation that is deleted when NEXUS closes.
+Asks two models the same question and shows the answers side by side.
+Searches the text of files in the folders you have allowed.
+Every key combination on one page.
+Show or hide the cards of each screen.
+Write down a thought in one line.
+Running programs with their use of processor and memory.
+Windows settings
+Opens the settings of Windows.
+Replies are written while the voice speaks.
+Replies are written at once, the voice follows.
+Listening for “Nexus” is on.
+Listening for “Nexus” is off.
+High contrast is on.
+High contrast is off.
+Welcome and globe
+The greeting, the globe and whether NEXUS is ready.
+Activity feed
+The latest things NEXUS and you have done. Click a line for its details.
+How busy the processor is right now. The line below shows the last minute. Short peaks are normal.
+How much working memory is in use. Above 85% the computer may become slow.
+How full the drives are. Windows needs about 10% of free space to work well.
+Charge of the battery, and whether the computer is plugged in.
+Mission timeline
+Your tasks with their time and state. Click one to open the task list.
+System monitor
+Processor, memory, disk and network over the last 24 hours. Dashed parts are times when NEXUS was closed.
+Quick commands
+Buttons for what you do often. The pencil lets you choose which ones are here.
+Recent conversations
+The conversations you used last. Click one to continue it.
+Coming up
+Reminders and tasks with a time, the next one first.
+Your latest notes. Type a line and press Enter to add one.
+A score from storage, memory, battery and uptime, with advice when something needs care.
+Message field
+The line at the bottom where you ask NEXUS.
+Right column
+All cards beside the conversation. Hide them to give the conversation the whole width.
+AI core status
+The model that answers, how much text it can hold at once, and how reliably its provider has answered.
+Conversation stats
+Counts over all your conversations. The small lines show the last days.
+Quick actions
+Buttons for the most common steps.
+Messages you marked with a star. Click one to open its conversation.
+Live readings of this computer, renewed every two seconds.
+Live system statistics
+Temperature, graphics, network speed and how long the computer has been running.
+System activity
+Processor and memory over time. Dashed parts are times when NEXUS was closed or the computer was asleep.
+System information
+What this computer is made of.
+Hardware overview
+The four main parts at a glance.
+System logs
+Technical events of NEXUS and this computer.
+Detailed views of single parts of the computer.
+Top programs
+The programs that use the most memory, renewed every ten seconds.
+Drives
+Every drive with its used and free space.
+All cards beside the event stream.
+Live activity feed
+The latest events in short form.
+Kinds of events
+How the latest events are spread over the categories.
+How busy the processor is right now.
+How much working memory is in use right now.
+Space used on the drives. The line in the chart shows how busy the disk is, which is something else.
+Data sent and received per second. The line is drawn against the busiest moment in view.
+SYSTEM
+MONITOR
+COMMAND
+AI
+INFO
+TASK
+WORKFLOW
+UPDATE
+WARNING
+ERROR
+Other programs
+Computer
+Sound and media
+Screen
+Programs and windows
+Clipboard
+Files
+Tasks and time
+Memory and history
+Numbers
+Text tools
+Dates and times
+Window layout
+Summarise this file in a few clear points.
+Summary
+What are the most important facts, dates and numbers in this file?
+Key facts
+What should I do next because of this file? Make a short list.
+What to do
+Ask me five questions that test whether I have understood this file, one after the other.
+Quiz me
+Explain
+Explain this in simple words.
+Summarise
+Summarise this briefly.
+Translate this. If it is in my language, translate it into English.
+Correct
+Clearer
+Shorter
+Friendlier
+More formal
+Reply
+The sound of the computer cannot be heard, only the microphone.
+The microphone cannot be used, only the sound of the computer. Allow it in the privacy settings of Windows.
+No speech was recognised.
+Kinyarwanda
+English
+French
+Swahili
+Spanish
+German
+Portuguese
+Italian
+Arabic
+Hindi
+Russian
+Ukrainian
+Turkish
+Polish
+Four screens
+Dashboard, Assistant, System and Activity. Ctrl+1 to Ctrl+4 switch between them.
+Ask from anywhere
+Type here on any screen. A slash shows commands, and files can simply be dropped.
+Speak instead of typing
+Press, speak, and pause. The voice can be your online provider or work offline.
+One click for frequent things. The pencil lets you choose your own six.
+Your computer at a glance
+Live readings. Take any card by its title to move it, and drop it where you like.
+Find everything
+Conversations, notes, tasks, documents and every command. Ctrl+K opens it.
+Your picture, name and all settings.
+NEXUS gets itself ready
+It looks for what is missing at every start and does the work: a free online key in three steps, or a private model with one press.
+Your calendar is here
+Bring in Google, Outlook or Apple, add the holidays of your country, and ask when you are free. Ctrl+Shift+D opens it.
+59 are ready to use, from recipes to Telegram. Thousands more are in a directory, and a small form makes your own.
+More than 200 languages
+Choose yours in Settings, General. Your AI model can complete it, and you can correct every text.
+Private models answer sooner and better
+A small model on this computer now simply answers. It hears of actions only when you ask for something to be done.
+A light engine
+A private model now needs 28 MB for its engine instead of 2 GB.
+Read hardware details
+Processor, graphics, memory, storage and Windows version of this computer.
+Read network details
+Local IP address, computer name and current network speed.
+List drives
+Every drive with its used and total space.
+Check the computer
+Checks storage, memory, battery and uptime, and returns a health score with advice.
+Cancel a shutdown
+Cancels a shutdown or restart that is counting down.
+Lock the computer
+Locks the Windows session.
+Put the computer to sleep
+Puts the computer to sleep after three seconds.
+Shut down the computer
+Shuts Windows down after one minute. It can be cancelled during that time.
+Restart the computer
+Restarts Windows after one minute. It can be cancelled during that time.
+Empty the Recycle Bin
+Permanently deletes everything in the Recycle Bin.
+Read the volume
+Current loudness in percent and whether sound is muted.
+Change the volume
+Sets the loudness of the computer.
+Mute or unmute
+Turns the sound off or on again.
+Control music and video
+Plays, pauses or skips in the player that is currently active.
+Read the brightness
+Brightness of the built-in screen in percent.
+Change the brightness
+Sets the brightness of the built-in screen.
+Take a screenshot
+Saves a picture of the whole screen in the folder Pictures, NEXUS.
+Show the desktop
+Minimises or restores all windows.
+List installed applications
+Names of installed applications. Give part of a name to narrow the list.
+List open windows
+Titles and programs of the windows that are open.
+Switch to a window
+Brings an open window to the front.
+Close a window
+Asks an open window to close, like its close button. The program may still ask to save.
+Open Windows settings
+Opens a page of the Windows settings.
+Search the web
+Opens a web search in the default browser.
+Read a web page
+Downloads a public web page and returns its text.
+Get the weather
+Current weather and a four-day forecast for a town. Without a place it uses the one in the settings.
+Show a place on a map
+Opens a map of a place or address in the browser.
+Write an email
+Opens a new message in the default mail application. The user reviews and sends it.
+Read the clipboard
+Text that is currently on the clipboard.
+Copy to the clipboard
+Puts text on the clipboard.
+Create a password
+Creates a strong random password and puts it on the clipboard. The password itself is not shown to the model.
+List a folder
+Files and folders inside an authorised folder. Without a path it lists the authorised folders.
+Find recent files
+Files in the authorised folders that changed in the last days.
+Find large files
+The largest files in the authorised folders.
+Open a folder
+Opens a well-known or an authorised folder in Explorer.
+Create a folder
+Creates a folder inside an authorised folder.
+Copy a file
+Copies a file to another authorised folder. Nothing is overwritten.
+Move a file
+Moves a file to another authorised folder. Nothing is overwritten.
+Rename a file
+Renames a file inside an authorised folder. The file type stays the same.
+List notes
+Titles and ids of the user's notes. Give words to search for.
+Read a note
+Full text of one note.
+Add to a note
+Adds text to the end of a note.
+Delete a note
+Permanently deletes a note.
+Reopen a task
+Marks a finished task as open again.
+Delete a task
+Removes a task.
+List reminders
+Upcoming reminders with their ids.
+Delete a reminder
+Removes a reminder.
+Start a timer
+Reminds the user after a number of minutes.
+Starts a focus countdown in NEXUS and holds back its notifications.
+Prepare the daily briefing
+Today's tasks, reminders, weather and the state of the computer in one text.
+Remember a fact
+Keeps a fact about the user for all future conversations.
+Forget a fact
+Removes a remembered fact. Give words that appear in it.
+Search past conversations
+Finds earlier conversations by words in them.
+List workflows
+Names of the user's saved workflows.
+Open a screen of NEXUS
+Shows one of the NEXUS screens.
+Change how NEXUS looks
+Changes the theme or accent colour of NEXUS.
+Shows a Windows notification with the given text.
+Say something aloud
+Reads a certain text aloud, only when the user asks for exactly that. Replies are read by themselves, so never use it for the reply.
+Calculate
+Exact arithmetic with + - * / ^ % mod, brackets, sqrt, round, ln, log, sin, cos, tan, pi. Use it for every calculation.
+Convert units
+Converts length, weight, temperature, volume, speed, data and time units.
+Count days between dates
+Days between two dates, and the weekday of the second. Without a start it counts from today.
+Count words
+Counts words, characters, sentences and paragraphs, with the reading time.
+Change upper and lower case
+Rewrites a text in capitals, small letters, as a title, a sentence, or as a name for code.
+Sort lines
+Sorts the lines of a text by alphabet, or by value if they are numbers.
+Remove repeated lines
+Keeps every line of a text only once.
+Find and replace in a text
+Replaces every occurrence of some words in a text and counts them.
+Find email addresses
+Lists the email addresses in a text.
+Find links
+Lists the web addresses in a text.
+Find numbers
+Lists the numbers in a text with their sum.
+Tidy up a text
+Removes extra spaces, empty lines and invisible characters.
+Compare two texts
+Shows which lines were added and removed between two texts.
+Encode a text
+Writes a text as Base64, URL, hexadecimal, binary, HTML or Morse code.
+Decode a text
+Reads Base64, URL, hexadecimal, binary, HTML or Morse code.
+Calculate a checksum of a text
+SHA-256 checksum of a text.
+Format JSON
+Checks JSON and writes it with clear indentation.
+Create a QR code
+Saves a QR code for a link or text in the folder Pictures, NEXUS and opens it.
+Calculate a percentage
+of: a percent of b. share: a as a percentage of b. change: growth from a to b.
+Split a bill
+Divides an amount between people, with a tip if wanted.
+Calculate a loan
+Monthly payment and total interest of a loan with a fixed rate.
+Calculate savings
+What savings grow to with monthly payments and a constant rate.
+Summarise numbers
+Sum, mean, median, smallest, largest and spread of the numbers in a text.
+Convert a number system
+Converts whole numbers between binary, decimal, hexadecimal and other bases.
+Pick a random number
+A fair random whole number between two limits, for example to roll a die.
+Pick from a list
+Draws one or more entries of a list at random. Entries are separated by commas or lines.
+Convert a colour
+Gives a colour as hex, RGB and HSL.
+Read the time elsewhere
+Current time and date in a city or country, and the difference to here.
+Convert a time between places
+What a time in one place is in another. An empty place means here.
+Calculate a date
+The date and weekday some days, weeks or months before or after another date.
+Read the week number
+Calendar week and day of the year of a date.
+Calculate an age
+Age in years and days, and the days until the next birthday.
+Show a month
+The days of a month as a small calendar.
+Read the phase of the moon
+Phase of the moon on a date, calculated without the internet.
+Read battery details
+Charge, state and estimated time left of the battery.
+Read screen details
+Size and scaling of every connected screen.
+Read the power plan
+The power plan Windows is using.
+Change the power plan
+Switches Windows between balanced, high performance and power saver, where the computer offers them.
+Turn the screen off
+Turns the screen off after two seconds. Any key or movement turns it on again.
+Keep the computer awake
+Stops the computer from sleeping while NEXUS runs, or allows it again.
+List programs that start with Windows
+Names of the programs registered to start with Windows.
+Find what uses the computer
+The programs that use the most processor time or memory.
+Read past use of the computer
+Average and highest use of processor and memory in the last hours, as recorded by NEXUS.
+End a program
+Ends a program that no longer reacts. Unsaved work in it is lost.
+Hibernate the computer
+Saves everything to the disk and turns the computer off after three seconds, where Windows allows it.
+Shut down later
+Shuts the computer down after some minutes. It can be cancelled until then.
+Read the Recycle Bin
+Number and size of the items in the Recycle Bin.
+Open a Windows tool
+Opens one of the tools that come with Windows.
+Test the internet connection
+Measures how quickly well-known sites answer.
+Make it louder or quieter
+Raises or lowers the volume by some percent.
+Read the microphone
+Level of the microphone and whether it is muted.
+Mute the microphone
+Turns the microphone off or on for all programs.
+Change the microphone level
+Sets how sensitive the microphone is.
+Make the screen brighter or darker
+Raises or lowers the brightness of the built-in screen by some percent.
+Change the Windows theme
+Switches Windows and its programs to light or dark.
+Change the desktop picture
+Uses a picture from an authorised folder as desktop background.
+Minimise a window
+Minimises an open window.
+Maximise a window
+Lets an open window fill the screen.
+Restore a window
+Gives a minimised or maximised window its normal size.
+Place a window
+Moves a window to a half, a corner or the middle of the screen.
+Put two windows side by side
+Places one window on the left half and another on the right half of the screen.
+Resize a window
+Gives a window a size in pixels and centres it.
+Move a window to the other screen
+Moves a window to the next connected screen.
+Keep a window on top
+Keeps a window above all others, or ends that.
+Minimise all windows
+Minimises every window.
+Open the task view
+Shows all windows and virtual desktops.
+Create a virtual desktop
+Creates a new virtual desktop and switches to it.
+Switch the virtual desktop
+Goes to the next or previous virtual desktop.
+Open the quick settings
+Opens the quick settings of Windows for Wi-Fi, sound and brightness.
+Open the notifications of Windows
+Shows the notification centre and the calendar of Windows.
+Open the clipboard history
+Shows the texts and pictures copied earlier, if Windows keeps them.
+Cut out a part of the screen
+Starts the Windows tool that copies a chosen part of the screen.
+Search for pictures
+Opens an image search in the browser.
+Search for videos
+Opens a video search on YouTube in the browser.
+Search for news
+Opens a news search in the browser.
+Search for music
+Opens a search on Spotify or YouTube Music in the browser.
+Open a translation
+Opens Google Translate in the browser with a text.
+Open directions
+Opens a route in Google Maps in the browser.
+Read Wikipedia
+Short introduction of a Wikipedia article. The topic is sent to Wikipedia.
+Look up a word
+Meaning of an English word from a free dictionary. The word is sent to dictionaryapi.dev.
+Convert money
+Converts between currencies with the rate of the day, from exchangerate-api.com.
+Read sunrise and sunset
+Sunrise, sunset and hours of daylight in a town.
+Read the air quality
+Air quality index, fine dust and UV in a town.
+List public holidays
+Coming public holidays of a country.
+Check a website
+Tells whether a public website answers, and how quickly.
+Read a news feed
+Latest headlines of an RSS or Atom feed.
+Add to the clipboard
+Adds text below what is already on the clipboard.
+Empty the clipboard
+Removes what is on the clipboard, for example a password.
+Tidy up the copied text
+Removes formatting, extra spaces and empty lines from the text on the clipboard.
+Save the copied text as a note
+Creates a note from the text on the clipboard.
+Read file details
+Size, type and dates of a file or folder inside an authorised folder.
+Measure a folder
+Size of a folder, its number of files, and its largest subfolders.
+Count files by type
+How many files of each type a folder contains, and their size.
+Find duplicate files
+Files with exactly the same content in the authorised folders.
+Find files of a type
+Files with an ending such as pdf or jpg in the authorised folders, newest first.
+Find old files
+Files that have not changed for a long time, the largest first.
+Find empty folders
+Folders without any content in the authorised folders.
+Search in a file
+Lines of a text file that contain some words.
+Read a table
+Columns, number of rows and first rows of a CSV file.
+Compare two files
+Lines that differ between two text files.
+Calculate the checksum of a file
+SHA-256 checksum, to check a download.
+Add to a document
+Adds text to the end of a document in the folder Documents, NEXUS.
+Copy a file as a backup
+Makes a copy beside the file with today's date in its name.
+Compress to a ZIP
+Packs a file or folder into a ZIP beside it. Nothing is overwritten.
+Unpack a ZIP
+Unpacks a ZIP into a new folder beside it. Programs inside are not started.
+Sort a folder
+Moves the files of a folder into subfolders for pictures, documents, music and so on. Nothing is deleted or overwritten.
+Show a file in its folder
+Opens Explorer with the file selected.
+Change a note
+Gives a note a new title or text.
+Create several tasks
+Adds one task for every line of a text.
+Rename a task
+Gives a task a new title.
+Give a task a time
+Sets or removes the time of a task.
+Marks a task as being worked on.
+List what is due
+Open tasks that are late or due today.
+Search tasks
+Tasks whose title or details contain some words.
+Summarise the tasks
+How many tasks are open, late and done this week.
+Delete finished tasks
+Permanently deletes all completed and cancelled tasks.
+Move a reminder
+Moves a reminder by some minutes from now.
+End the focus session
+Ends the running focus session early.
+List saved prompts
+Titles of the user's saved prompts.
+Save a prompt
+Keeps a prompt for later use. It then appears after a slash in the message field.
+List remembered facts
+Everything NEXUS was asked to remember.
+List saved messages
+Messages the user marked with a star.
+Read how NEXUS is used
+Messages, days in a row, words, focus time and most used models.
+List conversations
+The latest conversations with their ids.
+Rename a conversation
+Gives a conversation a new title.
+Pin a conversation
+Keeps a conversation at the top of the list, or ends that.
+Move a conversation to a folder
+Sorts a conversation into a folder of the list. An empty name removes it from its folder.
+Delete a conversation
+Permanently deletes a conversation and its messages.
+Save a conversation as a note
+Copies all messages of a conversation into a new note.
+Open the NEXUS settings
+Opens one page of the settings of NEXUS.
+Open a tool of NEXUS
+Opens one of the views of NEXUS.
+Change the size of NEXUS
+Sets the zoom, the text size or the icon size of NEXUS in percent.
+Show or hide a card
+Shows or hides one card of the NEXUS screens.
+Turn reading aloud on or off
+Lets NEXUS speak its replies, or keeps it silent, and sets the speed. Only when the user asks to turn the voice on or off or to change its speed, not when they ask for a language.
+Change how NEXUS answers
+Chooses the style of all following answers.
+Change the language of NEXUS
+Switches the menus and buttons of the program to another of more than 200 languages. Only when the user asks for the menus or the interface. Never when they want to be answered or spoken to in a language: then just answer in it.
+Change an accessibility setting
+Turns one of the accessibility helps of NEXUS on or off.
+Turn NEXUS notifications on or off
+Decides whether NEXUS shows Windows notifications and plays its quiet sounds.
+Set the town for the weather
+The town used for the weather in the briefing. Its name is sent to Open-Meteo.
+Stop speaking
+Silences the voice of NEXUS at once.
+Check for a new NEXUS
+Asks GitHub whether a newer version of NEXUS exists.
+Read about NEXUS
+Version, number of actions and shortcuts, and the most important settings of NEXUS.
+List AI models
+The connected providers and the models known on this computer.
+Read a window
+Everything in a program's window: its texts, fields, buttons and links with numbers. Read it before you press or fill in something, and again after the window has changed.
+Read the screen
+All words visible on the screen, recognised in a picture on this computer. For programs that read_window cannot read.
+Find something on the screen
+Tells where a button or some words are, in pixels.
+Read which window is in front
+Title, program, size and place of the window the user is working in.
+Read the selected text
+The text the user has marked in another program.
+Read what is under the pointer
+Name and kind of the thing the mouse points at.
+Wait until something appears
+Waits until a button or some words can be seen in a window.
+Wait a moment
+Does nothing for some seconds, for example while a program starts.
+Press a button or link
+Presses something in a window by its name, or by its number from read_window.
+Press some words on the screen
+Presses the place where some words can be seen, in programs that read_window cannot read.
+Press a point on the screen
+Presses a place given in pixels, as told by find_on_screen.
+Move the mouse pointer
+Moves the pointer to a place in pixels, for example to show a tooltip.
+Drag with the mouse
+Holds the mouse button at one place and lets it go at another, to move, mark or draw something.
+Scroll
+Scrolls in a window.
+Type text
+Types text where the cursor is in another program.
+Insert or replace text
+Puts a text at the cursor at once, or in place of the marked text. Better than typing for more than a sentence.
+Fill in a field
+Writes into a field of a window, given by its name or its number from read_window.
+Fill in a form
+Fills in several fields. One line for each, such as Name: Ann.
+Press keys
+Presses a key or a combination in a window, such as Enter, Tab, Escape, F5 or Ctrl+Shift+T.
+Use a usual command
+Carries out a command nearly every program or browser has: copy, paste, undo, save, find, tabs, back, refresh and so on.
+Choose from a drop-down list
+Opens a drop-down list in a window and chooses an entry.
+Set a checkbox
+Turns a checkbox or switch in a window on or off.
+Use a menu
+Goes through the menus of a program, such as File > Save as.
+Show where something is
+Draws a frame around a button or some words, to show the user where to press.
+Draw on the screen
+Draws a frame, circle, arrow, line or short text over everything. It disappears by itself and clicks go through it.
+Remove the drawings
+Removes everything NEXUS has drawn on the screen.
+Search the web for the selected text
+Opens a web search for the text the user has marked.
+Read the selected text aloud
+Speaks the text the user has marked in another program.
+Save the selected text as a note
+Makes a note of the text the user has marked.
+Move a window
+Puts the upper left corner of a window at a place in pixels.
+Arrange all windows
+Places all open windows beside and below each other.
+Minimise all other windows
+Leaves only one window open and minimises the rest.
+Close all windows of a program
+Asks every window of a program to close.
+Make a window transparent
+Lets what is behind a window shine through. 0 makes it solid again.
+Close the virtual desktop
+Closes the current virtual desktop. Its windows move to the next one.
+Open the Start menu
+Opens or closes the Start menu.
+Open the emoji picker
+Opens the window with emoji, symbols and pictures of Windows.
+Choose how screens are used
+Opens the choice between one screen, both, or an extended screen.
+Take a picture of one window
+Saves a picture of a single window in Pictures, NEXUS.
+List the volume of programs
+Programs that use the loudspeaker, with their own volume.
+Change the volume of one program
+Makes a single program louder or quieter.
+Mute one program
+Silences a single program or lets it be heard again.
+Read what is playing
+Title, artist and position of the music or video that is playing.
+Move the taskbar buttons
+Places the buttons of the taskbar on the left or in the middle.
+Show or hide file endings
+Decides whether Explorer shows endings such as .docx.
+Show or hide hidden files
+Decides whether Explorer shows hidden files.
+Change the speed of the mouse
+Makes the mouse pointer faster or slower.
+Swap the mouse buttons
+Exchanges the left and right mouse button for left-handed people, or puts them back.
+Put a link on the desktop
+Creates a link to a web page on the desktop.
+Read date and time
+Date, time, time zone and calendar week.
+Let the user choose a file
+Opens the file window of Windows. The chosen file is then read and may be used for the rest of the session.
+Let the user allow a folder
+Opens the folder window of Windows. NEXUS may then use the files in the chosen folder.
+Create a Word document
+Writes a Word file from Markdown with headings, lists and tables into Documents, NEXUS.
+Create an Excel spreadsheet
+Writes an Excel file from rows separated by lines and semicolons, or a Markdown table. A line # Name begins another sheet, and = begins a formula.
+Create a PowerPoint presentation
+Writes slides from Markdown. Every heading # or ## begins a slide.
+Create a PDF
+Writes a PDF from Markdown with headings, lists and tables into Documents, NEXUS.
+Create a text file
+Writes a text file of any harmless kind, such as json, xml, yaml, svg, tex, ics or srt. Programs and scripts are refused.
+Convert a document
+Writes any readable document again as Word, PDF, HTML, Markdown, text, Excel or CSV beside it.
+Read a spreadsheet
+Rows of one sheet of an Excel or OpenDocument file, with the names of all sheets.
+Summarise a column
+Sum, average, smallest and largest number of a column in a spreadsheet or CSV file.
+Replace words in a file
+Replaces words in a text file after making a copy of it.
+Add to a file
+Adds text to the end of a text file in an authorised folder.
+Rename several files
+Replaces a part of the names of all files in a folder. Nothing is overwritten.
+List what is in an archive
+Names and sizes of the files in a ZIP.
+Read a file in an archive
+Reads one file in a ZIP without unpacking it.
+Join PDF files
+Puts several PDF files one after the other into a new one. One path per line.
+Take pages out of a PDF
+Writes some pages of a PDF into a new file.
+Turn the pages of a PDF
+Turns all pages of a PDF and writes a new file.
+Count the pages of a PDF
+Number of pages of a PDF.
+Put pictures into a PDF
+Makes a PDF with one picture on each page. One path per line.
+Read the text in a picture
+Recognises the words in a photo, scan or screenshot on this computer.
+Read picture details
+Width, height and size of a picture.
+Convert a picture
+Writes a picture again as png, jpg, bmp, tiff or gif. Also reads HEIC photos if Windows can.
+Resize a picture
+Writes a smaller or larger copy of a picture.
+Turn a picture
+Writes a turned copy of a picture.
+Cut out a part of a picture
+Writes a part of a picture into a new file.
+Write down a recording
+Turns the speech in an audio or video file into text, with the speech recognition chosen in the settings.
+Prepare a WhatsApp message
+Opens WhatsApp with a message. The user sends it.
+Prepare a text message
+Opens the program for text messages with a message. The user sends it.
+Prepare a call
+Opens the telephone program of Windows with a number. The user starts the call.
+Hand an event to another calendar program
+Opens an event in Outlook or another calendar program of Windows, where the user saves it. Only when the user names such a program. Otherwise use create_event.
+Create a contact card
+Creates a contact file and opens it, so that it can be saved.
+Search on a website
+Opens the search of a well-known site in the browser.
+Open a web application
+Opens a well-known web application, or a new empty document in one.
+Start a spoken conversation
+Opens the small window in which NEXUS listens and answers aloud.
+Take meeting notes
+Writes down what is said in a call, meeting or lesson, from the microphone and the sound of the computer, and sums it up when it is stopped. Use stop to end it.
+Arrange the window of NEXUS
+Moves the sidebar to the left, to the right or lets it lie freely, or puts all cards back in their place.
+Change the AI model
+Changes the model that answers, by a part of its name.
+Turn automatic model switching on or off
+Decides whether another model answers when the chosen one cannot.
+Change the sidebar
+Makes the sidebar of NEXUS wide or narrow.
+Clear sky
+Partly cloudy
+Overcast
+Fog
+Drizzle
+Rain
+Snow
+Showers
+Snow showers
+Thunderstorm
+Unknown
+Storage is almost full
+Storage is filling up
+Memory is almost full
+Memory use is high
+The processor is very busy
+Battery is low
+The computer is running hot
+A restart would help
+The Recycle Bin can be emptied
+Focus session started
+Focus session finished
+Read system status
+List running programs
+Open the calendar
+Find files
+Open a file
+Create a note
+Create a task
+List tasks
+Complete a task
+Create a reminder
+Write a document
+Run a workflow
+Delete a file
+Current CPU, memory, disk, battery, network and uptime readings of this computer. Use it for any question about how the computer is doing.
+Running programs with their CPU and memory use, largest memory first.
+Opens an installed application from the Start menu.
+Opens a web page in the default browser.
+Shows the NEXUS calendar with tasks and reminders.
+Finds files by name inside the folders the user has authorised.
+Searches the text of documents in the folders the user has authorised. Returns matching excerpts.
+Reads a text, code, PDF or Word file inside an authorised folder.
+Opens a file in its default application. Programs and scripts are refused.
+Saves a note in NEXUS.
+Adds a task to the mission timeline.
+Lists the user's tasks with their ids and status.
+Marks a task as completed.
+Creates a reminder that shows a Windows notification at the given time.
+Creates a new document in the NEXUS folder inside Documents. Existing files are never overwritten.
+Runs one of the user's saved workflows by name.
+Moves a file to the Recycle Bin.
+Very small and quick. Good for short questions.
+Fast general assistant that can use desktop tools.
+Strong reasoning and maths for its size.
+Small multilingual model that reads images.
+Compact assistant with image input and tools.
+Well balanced: tools, images, code and many languages.
+Pleasant writing and image input. Cannot use desktop tools.
+Efficient newer Gemma with images and tools.
+Higher quality answers. Needs a capable computer.
+Strong reasoning and coding.
+High quality writing and image understanding.
+Runs fully on the graphics card
+Runs on the processor
+Runs on the processor, using much of the memory
+Needs more memory than this computer has
+Task completed
+Workflow started
+Workflow completed
+New conversation started
+AI response received
+Reply stopped
+Updated conversation context
+Model installed
+Model download stopped
+Model removed
+Voice installed
+Language improved
+Task created
+Folder authorised
+Backup created
+Backup restored
+Data cleared
+Calendar imported
+Local AI runtime started
+Model file added
+Local AI runtime installed
+Meeting notes started
+Meeting notes are ready
+System monitor active
+Resumed from sleep
+System information updated
+Plugin added
+AI model found and chosen
+AI provider connected
+Update downloaded
+Update available
+Offline speech recognition installed
+Damaged data was set aside
+High CPU usage
+High memory usage
+Low disk space
+Battery low
+Read the calendar
+The user's appointments and events between two dates, from all calendars in NEXUS. Use it for every question about what is planned, such as today, tomorrow or next week.
+Find an event
+Searches the user's calendars for words in the title, place or note.
+Find free time
+Free hours of a day between the events in the calendar.
+Add an event
+Writes an event into the user's calendar in NEXUS.
+Delete an event
+Deletes an event from the user's own calendar. Repeated events are deleted completely.
+Very small and often mistaken. Only for computers with little memory.
+Quick answers in many languages on an ordinary laptop.
+Better answers and better use of actions. For computers with 16 GB of memory or a graphics card.
+Everyday
+Knowledge
+News
+Home
+Free time
+Work
+Money
+Developers
+Servers
+Programs
+Wikipedia
+Searches Wikipedia in any language and tells what happened on a day in history.
+Search Wikipedia
+Finds articles of the English Wikipedia with a short extract.
+What happened on this day
+Important events in history on a day of the year.
+Books
+Finds books, authors and years in Open Library, and free audiobooks of LibriVox.
+Find books
+Finds books by title, author or subject.
+Find free audiobooks
+Finds free audiobooks that volunteers have read aloud.
+Science papers
+Finds scientific papers with their authors and links in Crossref and Europe PMC.
+Find papers
+Finds scientific papers on any subject.
+Find medical papers
+Finds papers about medicine and biology with their summaries.
+Words and rhymes
+Synonyms, opposites, rhymes and words that fit a meaning, in English.
+Find synonyms
+Words with the same or a similar meaning.
+Find opposites
+Words with the opposite meaning.
+Find rhymes
+Words that rhyme.
+Find a word for a meaning
+The word somebody is looking for, from a description.
+Translator
+Translates short texts between many languages with MyMemory, also when the AI model does not know the language well.
+Translate with MyMemory
+Translates a short text, up to 500 letters.
+Animals and plants
+Names, families and pictures of animals and plants from iNaturalist.
+Find an animal or plant
+Common and scientific names, number of sightings and a short text.
+Countries in numbers
+Population, economy, life expectancy and more for every country, from the World Bank.
+Numbers of a country
+One figure of a country over the last years.
+Bible
+Reads verses and passages of the Bible in several translations.
+Read a Bible passage
+The text of a verse or passage.
+Quran
+Reads verses of the Quran in Arabic and in translation.
+Read a verse of the Quran
+The text of one verse.
+Art
+Works of art with artist and year from the Art Institute of Chicago.
+Find works of art
+Finds paintings and other works by artist, title or subject.
+Tech news
+What people in technology are reading: Hacker News and DEV.
+Read the front page of Hacker News
+The most read technology stories of today.
+Search technology stories
+Finds stories and discussions about technology.
+Find articles for developers
+New articles on DEV about a subject.
+Space
+Rocket launches, news from space, and where the space station is now.
+Read news from space
+The latest articles about spaceflight.
+Next rocket launches
+The next rocket launches in the world.
+Where is the space station
+Position, height and speed of the International Space Station.
+Earthquakes
+The latest earthquakes in the world, reported by the USGS.
+Latest earthquakes
+Earthquakes of the last days, newest first.
+Recipes
+Recipes from all over the world with ingredients and steps.
+Find a recipe
+Finds recipes by the name of the dish.
+Suggest a dish
+A random recipe for people who do not know what to cook.
+Cook with an ingredient
+Dishes that use an ingredient.
+Food products
+Ingredients, nutrition and the Nutri-Score of packaged food, by barcode, from Open Food Facts.
+Look up a food product
+Ingredients and nutrition of a product by its barcode.
+Music and podcasts
+Finds songs, albums and podcasts in the catalogue of Apple.
+Find songs
+Songs by title or artist, with album and year.
+Find podcasts
+Podcasts about a subject.
+Radio
+More than 50,000 radio stations of the world, played in your browser.
+Find radio stations
+Finds radio stations by name.
+Radio stations of a country
+The best liked radio stations of a country.
+TV series
+Series with their plot, state and next episode, from TVmaze.
+Find a TV series
+What a series is about, when it runs and how it is rated.
+Next and last episode
+The last and the next episode of a series.
+Video games
+Prices and offers of PC games on Steam and other shops.
+Find offers for a game
+The cheapest price of a PC game.
+Find a game on Steam
+Finds games in the shop of Steam with their price.
+Jokes and quizzes
+Clean jokes, quiz questions, wise sayings and useless facts.
+Tell a joke
+A clean joke.
+Ask quiz questions
+Quiz questions with the right and the wrong answers. Ask them one after the other and do not give the answer away.
+Quote a wise saying
+A saying of a well-known person.
+Tell a useless fact
+A surprising fact.
+Cryptocurrency prices
+Current prices of Bitcoin and thousands of other coins, from CoinGecko. For information only.
+Read coin prices
+Current price and the change over 24 hours.
+Find a coin
+The name under which CoinGecko knows a coin.
+Remote jobs
+Open positions that can be done from anywhere, from Remotive.
+Find remote jobs
+Open remote positions for a profession.
+GitHub
+Finds projects, releases and issues on GitHub. With a token it can also write issues.
+Access token
+Only needed to write issues and to see private projects. GitHub, Settings, Developer settings, Personal access tokens.
+Find projects on GitHub
+Finds open-source projects.
+Latest release of a project
+Version, date and notes of the latest release.
+Read issues of a project
+Open issues of a project.
+Write an issue on GitHub
+Creates a new issue in a project. Needs a token.
+Code packages
+Versions and descriptions of packages for JavaScript, Python and Rust.
+Find JavaScript packages
+Finds packages on npm.
+Look up a Python package
+Version and description of a package on PyPI.
+Find Rust packages
+Finds packages on crates.io.
+Stack Overflow
+Questions and answers of programmers.
+Search Stack Overflow
+Finds questions with their number of answers.
+Internet names
+Who registered an internet name, until when, and to which address it leads.
+Look up an internet name
+Registration dates and state of a domain.
+Look up the address of a name
+DNS entries of a domain.
+Short links
+Makes a short address out of a long one with is.gd.
+Shorten a link
+Makes a short address. The long one is sent to is.gd and becomes public.
+Postal codes
+Which town belongs to a postal code.
+Look up a postal code
+Town and region of a postal code.
+Heights and rivers
+Height above the sea, waves and the flow of rivers for any point on the map, from Open-Meteo.
+Height above the sea
+Height of a place in metres.
+Waves at a coast
+Height and direction of the waves now.
+Places on the map
+Finds addresses and places with their position in OpenStreetMap.
+Find a place
+Address and position of a place.
+Messages to my phone
+Sends messages from NEXUS to your phone with the free app ntfy. No account needed.
+Your secret topic
+Install the app ntfy on your phone, press plus and enter a long word that nobody can guess. Enter the same word here.
+Send a message to my phone
+Sends a short message to the user's own phone.
+Telegram
+Sends messages to yourself or a group through your own Telegram bot.
+Token of your bot
+Write to @BotFather in Telegram, send /newbot and copy the token.
+Number of the chat
+Write to your bot first. @userinfobot tells you your own number.
+Send a Telegram message
+Sends a message through the user's bot.
+Discord
+Posts messages in a channel of your Discord server.
+Address of the webhook
+In Discord open the settings of the channel, Integrations, Webhooks, and copy the address.
+Post on Discord
+Posts a message in the user's channel.
+Slack
+Posts messages in a channel of your Slack workspace.
+At api.slack.com/apps create an app, switch on Incoming Webhooks and copy the address.
+Post on Slack
+Todoist
+Reads and adds tasks in Todoist.
+API token
+Todoist, Settings, Integrations, Developer.
+Read my Todoist tasks
+The open tasks of the user in Todoist.
+Add a task to Todoist
+Adds a task in Todoist.
+Notion
+Searches your pages in Notion and adds notes.
+Secret of the integration
+At notion.so/my-integrations create an integration and copy its secret. Then share your pages with it.
+Id of the page for new notes
+The last 32 signs in the address of the page.
+Search in Notion
+Finds pages the user has shared with this connection.
+Add a page in Notion
+Adds a page with a text below the chosen page.
+Home Assistant
+Lights, plugs, heating and sensors of your home.
+Address
+For example http://homeassistant.local:8123
+Long-lived access token
+In Home Assistant open your profile, Security, Long-lived access tokens.
+Read a device at home
+State of a lamp, plug or sensor in the user's home.
+List devices at home
+All devices with their state.
+Switch a device at home
+Turns a device on or off.
+Zapier, Make and IFTTT
+Starts your own automations in Zapier, Make, n8n or IFTTT, which reach thousands of other services.
+Create a trigger of the kind “Webhook” there and copy its address.
+Start my automation
+Sends a text to the automation the user has built.
+DeepL
+Very good translations with your own free DeepL key.
+Key of DeepL API Free
+At deepl.com/pro-api create a free account and copy the key.
+Translate with DeepL
+Translates a text.
+Wolfram Alpha
+Exact answers in mathematics, physics and facts, with your own free key.
+App ID
+At developer.wolframalpha.com create an app for the LLM API and copy the App ID.
+Ask Wolfram Alpha
+Calculates and answers questions with facts.
+Study helper
+Commands for learning: quiz me, flash cards, explain like a teacher, learning plan.
+Test me on a subject
+Make flash cards
+Explain like a patient teacher
+Make a learning plan
+Summarise for an exam
+Writing helper
+Commands for texts: correct, make polite, shorten, answer an email.
+Correct a text
+Make a text polite
+Make a text shorter
+Answer an email
+Job search
+Commands for applications: CV, cover letter, practice interview.
+Improve my CV
+Write a cover letter
+Practise an interview
+Programming helper
+Commands for code: review, explain, tests, find the mistake.
+Review code
+Write tests
+Find the mistake
+Write a search pattern
+Work and planning
+Commands for the office: minutes, decision, plan, ideas.
+Write minutes
+Help me to decide
+Plan a project
+Collect ideas
+Language lessons
+Commands for learning a language: conversation, vocabulary, corrections.
+Practise a conversation
+Learn vocabulary
+DeepWiki
+Answers questions about any public project on GitHub.
+Microsoft Learn
+The official documentation of Windows, Office, Azure and .NET.
+Context7
+Current documentation of thousands of programming libraries.
+Hugging Face
+Finds AI models, data sets and papers.
+Exa web search
+Searches the web and reads the pages it finds.
+Kiwi flights
+Finds flights with prices and links for booking.
+Trivago hotels
+Finds hotels with prices for your dates.
+AWS documentation
+The official documentation of Amazon Web Services.
+Cloudflare documentation
+The official documentation of Cloudflare.
+Playwright browser
+Lets the assistant operate a browser of its own: open pages, click and fill in forms. Needs Node.js.
+File server
+Reads and writes files in one folder you choose. Needs Node.js.
+Folder
+The assistant can read and change everything in it.
+Knowledge graph
+Remembers people, things and how they belong together. Needs Node.js.
+Step-by-step thinking
+Helps a model to work on hard problems in small steps. Needs Node.js.
+Unknown settings page.
+Those units measure different things.
+That unit is not known. Use symbols such as km, mi, kg, lb, c, f, l, gb.
+Use dates like 2026-01-31.
+That is not a folder.
+Only single files can be moved or copied.
+A file with that name is already there. Nothing was changed.
+That name cannot be used on Windows.
+A focus session lasts between 1 and 240 minutes.
+That search is not valid.
+That place is not valid.
+No place is known. Ask the user for their town, or let them set it in Settings, General.
+Windows has no mail application set up.
+That folder does not exist yet.
+That folder already exists.
+Give the full path of a file.
+The file type cannot be changed.
+That task no longer exists.
+That reminder no longer exists.
+A timer runs between 1 and 1440 minutes.
+Nothing remembered contains those words.
+That note no longer exists.
+That is not a valid email address.
+Unknown task status.
+Choose a time in the future.
+Unknown list.
+A workflow needs between 1 and 30 steps.
+A wait can be at most one hour.
+That workflow no longer exists.
+That workflow is already running.
+That calendar no longer exists.
+Give the calendar a name.
+This calendar comes from somewhere else, so its events are changed there. You can copy an event into your own calendar.
+That event no longer exists.
+An event needs a title.
+That repetition is not understood.
+There are no events in that file. NEXUS reads calendar files that end in .ics, and the .zip archive of Google Calendar.
+Choose the file again.
+That is not a valid web address.
+Use an address that begins with https:// or webcal://.
+This is the page of the calendar, not its data. In Google Calendar open the settings of the calendar and copy the “Secret address in iCal format”.
+That calendar is too large.
+There is no calendar at this address. It must lead to calendar data, normally ending in .ics.
+There are no holidays for that country.
+These holidays are already in your calendar.
+Local-only mode is on, so NEXUS does not read from the internet.
+The address of this calendar is missing. Add it again.
+Use a date like 2026-01-31.
+The last day must come after the first, within a year.
+Use a time like 08:30.
+That AI provider is not configured.
+No AI model is set up yet. Open Settings, Local Models to install one, or add a provider.
+Use a form like `/remind 10m Stretch`.
+Write a message first.
+That message is too long. Attach it as a file instead.
+Wait for the current reply to finish, or stop it first.
+Only a reply can be regenerated.
+Only your own messages can be edited, and they cannot be empty.
+The service took too long to respond.
+The conversation has no model.
+The model returned an empty reply. Try again, or choose another model.
+The model returned an empty reply.
+The user is using the mouse or the keyboard, so NEXUS did not interfere. Ask before you go on.
+Windows does not allow NEXUS to read other programs.
+Windows did not answer.
+That program does not answer.
+No other program is open.
+NEXUS does not operate itself this way.
+Windows did not accept the input. The program may run as administrator.
+The user took over the mouse or the keyboard, so NEXUS stopped here. Ask whether to go on.
+NEXUS lies on top of that place. It does not operate itself.
+NEXUS closes and changes windows with its own actions, not with these keys.
+That program does not show its contents to other programs. Try find_on_screen or read_screen instead.
+That is a password field. NEXUS never types into those. The user has to do it.
+That is a command window. NEXUS never types commands.
+Write one line for every field, such as Name: Ann.
+Unknown command.
+Give the way through the menu, such as File > Save as.
+That program has been closed.
+NEXUS does not drag anything there.
+No text can be seen on the screen.
+Nothing is known about that place.
+Say which words should appear.
+That conversation no longer exists.
+A conversation needs a title.
+That message no longer exists.
+That does not look like a valid API key.
+This data was created by a newer version of NEXUS. Update NEXUS to open it.
+That file is not a usable NEXUS backup.
+Windows did not accept the key press.
+Unknown media action.
+This screen does not let applications change its brightness.
+Another application is using the clipboard.
+The clipboard is not available.
+NEXUS does not close itself this way.
+No shutdown is planned.
+Windows refused the request.
+Windows did not allow a picture of the screen.
+The monitor could not be read.
+Windows does not allow this window to be moved. It may run as administrator.
+Unknown side.
+Only one screen is connected.
+Windows does not allow this window to be changed.
+No window is in front.
+Unknown part of Windows.
+NEXUS does not end this program, because Windows needs it.
+Windows does not allow this program to be ended.
+Unknown power plan.
+This computer does not offer that power plan. Many laptops only have “balanced”.
+The Pictures folder could not be found.
+That file is larger than 100 MB.
+No text was found in that picture.
+That file is damaged and could not be read.
+That archive could not be read.
+That looks like a binary file, which NEXUS cannot read.
+No text was found in that file.
+Only files can be attached.
+The download was interrupted. Try again to continue where it stopped.
+The downloaded file did not match its published checksum, so it was discarded.
+The light engine does not know that model.
+That model is not on this computer. You can install it from Settings, Local Models.
+The AI engine on this computer could not start. Close some programs to free memory, then try again.
+The AI engine on this computer is not running.
+That model is already being installed.
+The engine is incomplete.
+That model is not on this computer.
+Windows still uses a file of the engine. Try again in a moment.
+Could not connect to the service. Check that it is running and that you are online.
+The list is empty.
+That text is too long for a QR code.
+That file is too large to read.
+That path cannot be used.
+Too many files with that name.
+More than 4 GB cannot be compressed here.
+That is not a readable ZIP file.
+That archive contains too many files.
+That archive tries to write outside its folder. Nothing more was unpacked.
+That archive unpacks to more than 4 GB, so NEXUS stopped.
+That file is empty.
+These limits are too far apart.
+Choose between 1 and 1440 minutes.
+Choose a JPG, PNG or BMP picture.
+There is no document with that name in the folder Documents, NEXUS.
+The open conversation cannot delete itself.
+NEXUS does not know that language.
+Unknown option.
+Write what NEXUS should do with the text.
+There is no voice for this language on this computer.
+The voice could not be unpacked.
+The voice is incomplete.
+The voice for this language is not installed.
+There is nothing to read aloud.
+The voice on this computer took too long.
+The voice on this computer could not read that text.
+The shortcut service did not start.
+The shortcut service did not answer.
+Choose a folder.
+Choose a specific folder, not a whole drive or a Windows folder.
+That file is outside the folders you have authorised in Settings, Privacy.
+That file was not found.
+That is not a language file of NEXUS.
+This language is already being translated.
+Unknown window action.
+Invalid settings.
+There is nothing to insert.
+The file has been moved or deleted. NEXUS still has the text it read from it.
+Expected a picture.
+Write a prompt of up to 20,000 characters.
+Choose a picture smaller than 25 MB.
+That file is not a picture NEXUS can read.
+That picture cannot be used.
+Expected audio.
+That text cannot be read aloud in one piece.
+Unknown kind of data.
+That file is too large for a plugin.
+Windows has no calendar application installed.
+Another copy of NEXUS is already using this data folder.
+Ollama is not installed. You can install it from Settings, Local Models.
+Ollama was started but did not become ready.
+There is no model on this computer yet. You can install one from Settings, Local Models.
+That is not a valid model name.
+The download was interrupted. Start it again to continue where it stopped.
+That file is not in a model folder.
+That file name cannot be used as a model name.
+The Ollama installer was not found in its latest release.
+Unexpected download address.
+The release does not publish a checksum, so it was not downloaded.
+The installer is not correctly signed, so it was discarded.
+The Ollama installer did not finish.
+This plugin needs Node.js. Install it from nodejs.org, then try again.
+This plugin needs uv, which runs Python programs. Install it from docs.astral.sh/uv, then try again.
+The plugin needs an answer or a sign-in that NEXUS cannot give it.
+The plugin took too long.
+The plugin sent no answer.
+The plugin has forgotten the connection.
+The answer of the plugin is too long.
+The plugin has no program.
+The program of the plugin could not be started.
+There is no sound in that file that Windows can play.
+NEXUS is already taking notes.
+The microphone is in use.
+That is not a telephone number.
+The table is empty.
+Give between 1 and 100 files, one on each line.
+The user chose no file.
+The user chose no folder.
+Files of this kind are not written this way.
+That column contains no numbers.
+NEXUS does not change programs, scripts or very large files.
+Only plain text files can be changed.
+These words are not in the file. Nothing was changed.
+There is no such file in the archive.
+That file could not be read.
+Pages can be turned by 90, 180 or 270 degrees.
+Pictures can be turned by 90, 180 or 270 degrees.
+Unknown site.
+Unknown application.
+NEXUS is not taking notes at the moment.
+No connected model has that name.
+The natural online voice does not answer at the moment.
+Microsoft Edge is not installed.
+There is no online voice for this language.
+There are no rows to write.
+There is nothing to put on the slides.
+Microsoft Edge is needed to write PDF files and was not found.
+The page could not be prepared.
+Writing the PDF took too long.
+Microsoft Edge did not write the PDF.
+That PDF is damaged.
+That PDF could not be read. It may be encrypted.
+That PDF could not be read. It may be damaged.
+That picture could not be read. It may be damaged, or Windows has no reader for this type.
+Pictures can be written as png, jpg, bmp, tiff or gif.
+That picture is too large.
+That part lies outside the picture.
+Windows has no text recognition installed. Add a language with handwriting and text recognition in the settings of Windows.
+The document has no such page.
+The plugin has no name.
+The plugin contains no actions, no commands and no server.
+The plugin is too large.
+A setting of the plugin has no id.
+Every action of a plugin needs a name and a description.
+A server needs either an address or a program.
+the address must begin with https://.
+the name of the server must stand in the address and cannot be a placeholder.
+That plugin is not installed.
+There is no such plugin.
+That plugin has no server.
+Use an address that begins with https://. Only devices in your own network may be reached without it.
+That plugin no longer has this action.
+That action has no request.
+The service redirects without an address.
+The service has had too many requests. Try again in a while.
+The service redirects too many times.
+The answer of the service is too long.
+The plugin has no action to try.
+This is neither a plugin nor an address. Plugins are JSON files.
+There is no server in these settings.
+This server cannot run on Windows without further programs.
+That request is not valid.
+That attachment is no longer there.
+That Word document could not be read. It may be damaged or protected with a password.
+That presentation could not be read. It may be damaged or protected with a password.
+Paste the key first.
+NEXUS does not recognise this key. Copy it again completely. Keys of other services can be added in Settings, AI Providers.
+No loudspeaker was found.
+That program is not playing anything. It appears here once it has made a sound.
+Nothing is playing in a program that tells Windows about it.
+Local-only mode is on, so online speech is blocked.
+The chosen speech provider is no longer connected. Choose another one in Settings, Voice.
+The provider returned no text for that recording.
+The limit of your key for this voice is reached for now.
+The provider returned no audio.
+The provider returned damaged audio.
+Unknown style.
+These texts are too long to compare.
+Unknown format.
+That text is not in this format.
+This cannot be calculated with zero.
+Unknown calculation.
+Use a positive amount, 1 to 1000 people and a tip of 0 to 100 percent.
+Use a positive amount, a yearly rate of 0 to 200 percent and 1 to 1200 months.
+Use positive amounts, a rate up to 100 percent and 1 to 100 years.
+There are no numbers in that text.
+The base must be between 2 and 36.
+That is not a whole number in this base.
+Give a colour such as #1E9DFF or 30, 157, 255.
+Use a time like 15:30 or 2026-01-31T15:30.
+That date is too far away.
+Give a date in the past, like 1998-04-23.
+Arguments must be an object.
+Only ordinary http and https addresses can be opened.
+Windows could not open that item.
+NEXUS does not open programs or scripts through this tool.
+Windows could not move that file to the Recycle Bin.
+That file name cannot be used on Windows.
+Documents can be .md, .txt, .html or .csv.
+Use a date and time like 2026-01-31T09:30.
+That time does not exist in your time zone.
+No workflow has that name.
+Only single files can be deleted.
+NEXUS is up to date.
+This edition of NEXUS does not update itself. Open the release page instead.
+This release has no installer. Open the release page instead.
+The downloaded update was changed on disk, so it was not installed.
+The speech engine is incomplete.
+The speech engine archive is damaged.
+That recording was too short.
+Recordings can be up to ten minutes long.
+Offline speech recognition is not installed yet.
+No speech was recognised in that recording.
+Speech recognition took too long.
+The speech engine could not process that recording.
+That web address could not be found.
+That address belongs to a private network, so NEXUS does not read it.
+The page redirects without an address.
+The page redirects to an invalid address.
+That address is not a readable page.
+That page has no readable text.
+The page redirects too many times.
+Name a town or city. The user can also set one in Settings, General.
+The service sent an unexpected answer.
+Use currency codes of three letters, such as USD, EUR or JPY.
+Use a country code of two letters, such as FR, US or ZA.
+Give one word.
+Give a topic.
+That address is not an RSS or Atom feed.
+The weather service sent an unexpected answer.
+offline
+blocked
+preparing
+downloading
+verifying
+testing
+installing
+Network connected
+Network disconnected
+User command executed
+Message sent
+System check completed with warnings
+System check completed
+Real-time telemetry started.
+Ollama is ready.
+Monitoring continued.
+NEXUS may read documents in it.
+API keys are not included.
+A network connection is available.
+The network connection was lost.

@@ -1,0 +1,3155 @@
+0ac8a560	Återställ
+6aa63f4e	Mikrofonen är aktiv. Säg "Nexus" och din begäran.
+cd03e04b	Stäng av
+5f92a369	Mikrofonen är aktiv i det lilla fönstret.
+08278a70	Stäng mikrofonen
+c7af44e6	Hoppa till innehåll
+db430c48	Kopierad text
+90d5317c	Ny konversation
+cd86acc3	Stäng
+9a1d0a1f	Fråga vad som helst. Tryck på Esc för att dölja detta fönster.
+bd4d0faa	NEXUS kunde inte ladda sina data
+213e90fa	Försök igen
+effc114d	Din bild har ändrats.
+197736c1	Placera din bild
+35afca3b	Avbryt
+2b439daa	Använd denna bild
+f4a33e89	Den bilden kan inte visas.
+355e5cac	Bild. Dra den eller använd piltangenterna.
+d2d4c574	Bildstorlek
+5e43ae4a	Bilden sparas på denna dator.
+1df0eb9f	Ändra bild
+7a138429	Lägg till bild
+3a0663bd	Ditt namn
+fdd15019	Valfritt
+21a5901d	Ta bort
+f0841f5d	Ditt namn och bild visas i konversationer och högst upp. Namnet meddelas också till den aktiva modellen.
+3e8c4150	"{name}" har flyttats.
+11364e1c	Kolumnen har ändrat sida.
+828f3e64	Ändra storleken på "{name}"
+27769f40	Dra för att ändra storlek
+0de154bb	Flytta kolumnen till denna sida
+8ae464f2	Byt plats
+954dbe1b	Placera här
+0872da01	Lämna det här
+89991387	Släpp var som helst. I mitten av ett kort byter båda plats, vid en kant flyttas det in. Esc avbryter.
+0107f1ed	Sidopanelen har flyttats.
+a2e5d767	Sidopanel
+045aee3c	Till vänster
+fe723009	Till höger
+11b4fce4	En gång
+9b1b9086	Varje dag
+eb96947d	Varje arbetsdag
+bcb1a2a0	Varje vecka
+30c82d87	Varannan vecka
+cb5eaf92	Varje månad
+1a1b3f6d	Varje år
+5b9462e0	Ingen påminnelse
+2d85d9eb	Vid start
+760db551	{n} minuter innan
+312a01f9	1 timme innan
+c95666d5	1 dag innan
+1a28c026	Hela dagen
+9e52653f	Kalender
+c2954bc2	Tillbaka
+e7c0775e	Idag
+dce2da08	Nästa
+eee8d2fe	Sök händelser
+5e4baa18	Visa
+a8761ba5	Månad
+55f2e27d	Vecka
+8d2937a1	Lista
+798afab1	Ny händelse
+87b576a4	Kalendrar
+e1eb54ff	Uppgifter och påminnelser
+98870012	Lägg till kalender
+84c8d19e	Importera din kalender från Google, Outlook eller Apple, eller ditt lands helgdagar.
+81bbcfdf	Inga händelser hittades
+c80631f3	Omdöp
+0fe07306	Namn
+4d2d5d68	Spara
+96dccdac	Nästa färg
+f8bad986	Slå på påminnelser
+9e38cee8	Slå av påminnelser
+e9601784	Uppdatera nu
+66b4551e	Kalendern är uppdaterad.
+88fb5f3e	Spara som fil
+f96d7856	Kalender sparad.
+10e6498b	Ta bort {name}?
+efc4d2b6	Dess {n} händelser har raderats från NEXUS.
+e144a41f	Det försvinner från NEXUS. Originalet finns kvar där det är.
+8b13d930	Uppdaterat {when}
+426f93d3	Min kalender
+aacb3c6c	Ej nådd
+d4d9a89b	Alternativ för {name}
+5f86c1c8	Ingen titel
+a7ac0303	{n} objekt
+bde06ffc	{n} fler
+66ea2973	Ingenting den här dagen.
+9b40d67a	Dagens timmar
+0fa52ba0	Ingenting är planerat
+6aa11692	De närmaste 60 dagarna är lediga.
+62fada34	Evenemanget raderat.
+ccbb4457	Radera "{name}"?
+5797ea6a	Radera
+45d5f89b	Hjälp mig förbereda för detta evenemang.
+3d146927	Alla upprepningar är raderade.
+a825d3ad	Evenemanget är raderat.
+646cadcd	Radera allt
+939772b4	Bara detta raderas. Andra upprepningar kvarstår.
+9bf31b38	Radera bara detta
+bf6f2b9c	Kopierat till din kalender.
+307ea332	Kopiera till min kalender
+86902dbb	Förbered med NEXUS
+29569b13	Ändra bara denna
+051e56c2	Ändra alla
+a1de2fdd	Ändra
+f6c490db	Upprepad
+1ce08471	fram till {date}
+44a7f051	Karta
+2829a33f	Gå med i mötet
+8f98dc50	Som tidigare
+0d15c5a7	Händelse ändrad.
+608ff669	Händelse tillagd.
+252a8825	Ändra händelse
+24d471a9	Titel
+c6f86856	Hela dagen
+05122297	Börjar
+fe231bbb	Slutar
+e69c70bf	Slutet måste komma efter starten.
+06626d4a	Upprepa
+ad4f400f	Tills (kan vara tomt)
+b367b4af	Påminnelse
+9ad2489c	Plats
+8e08e589	Länk
+1440c15d	Anteckning
+0610f197	På calendar.google.com, öppna Inställningar, välj kalendern till vänster och kopiera ”Hemlig adress i iCal-format”. För en fil, välj Inställningar, Importera och exportera, Exportera.
+686ed0d0	På outlook.com, öppna Inställningar, Kalender, Delade kalendrar. Under ”Publicera en kalender” välj kalendern och ”Kan se alla detaljer”, publicera den och kopiera ICS-länken.
+9b5eef00	I Kalenderappen, tryck på ikonen bredvid kalendern, slå på ”Offentlig kalender” och kopiera länken.
+1373c598	Från en fil
+fd095420	En .ics-fil, eller .zip från Google. Du kan också dra den till fönstret.
+ef68cfc4	Från en adress
+d1ff2ad7	Uppdateras automatiskt. Endast läsning.
+61133895	Helgdagar
+c0c353bc	För {n} länder.
+ac9fac4c	Tom kalender
+385eae7c	För händelser du skriver själv.
+9dc3aa14	Lägg till
+8deab04c	Kalendern har lagts till.
+a27884bf	Kalenderadress
+f69d1cc9	Lokalt läge är aktiverat.
+57d3b2e8	Adressen sparas som ett lösenord i Windows och läses igen varje timme.
+2d3b0da7	Var hittar jag det i {name}?
+c4c6ba8a	Helgdagar: {country}
+36007daf	Helgdagarna har lagts till.
+04f4fe71	Land
+7fc28d8c	Läs från Googles helgdagskalendrar.
+99fba30d	{a} nya händelser, {b} uppdaterade.
+ee0d2c54	{n} händelser tillagda.
+ff6b7f10	{n} händelser
+22221217	{n} upprepade
+63df30a4	Till vilken kalender
+024a6e61	Ny kalender
+573e0af4	Importera
+5278978b	KOMMANDE
+67ef1dc1	Säg ”påminn mig kl 15 för att stretcha”, eller lägg till en uppgift med tid.
+4de1b42a	ANTECKNINGAR
+e7c3d42b	Visa alla
+016b95c5	Skriv en anteckning och tryck Enter
+788c7123	Ny anteckning
+a561003e	DATORHÄLSA
+0ec24245	Detaljer
+b2bd6b41	Poäng {n} av 100
+e7516795	Allt ser bra ut
+42c980e8	SPARADE MEDDELANDEN
+193034eb	Inget sparat än
+65b26725	Öppna menyen för ett meddelande och välj "Spara meddelande".
+5861c5e6	TYP AV HÄNDELSER
+07cce6a1	Ingen aktivitet än
+a7098989	TOPPPROGRAM
+c4253b6b	Program
+58f879ce	Minne
+53af8357	Laddar
+77d7f70c	ENHETER
+e968ba80	{free} ledigt av {total}
+d50e04d5	Inte tillgängligt
+5cb9de83	NEXUS stängdes
+b2ce827b	Inga avläsningar
+0bdc3965	NEXUS var stängt eller datorn var i viloläge.
+0ead9bf6	Bilagor
+c39f2b52	Transkriberar talet i {name}…
+d9084d19	Titta på {name}
+96b9c4d9	Visar filen med dess sidor, tabeller eller bilder. Du kan söka i den och fråga om vilken del som helst.
+fc29aaec	Endast första delen
+feab7316	Ta bort {name}
+70104d76	Mikrofonen öppnas.
+0d76b810	Stoppa lyssning
+308a798d	Bearbetar tal
+957f6511	Håll för att tala
+31613029	Tala
+971550f3	Befäl
+06e059f8	Håll ner knappen medan du talar och släpp den för att skicka dina ord till meddelandefältet.
+b4d3cc6b	Tryck en gång och tala. Dina ord visas i meddelandefältet efter en kort paus.
+f45f85eb	Jag hör dig...
+0441b098	Lyssnar...
+40c7c6ff	Fråga {name} vad som helst...
+3028f266	Meddelande till NEXUS
+6583f403	Sluta generera
+5ec7fe37	Avslutar svaret. Det som skrivits kvarstår.
+f28e14cf	Skicka
+98b50419	Enter skickar, Shift och Enter startar en ny rad. Skriv ett slash för befäl.
+2c04fde6	Röstinställningar
+ab766b3d	Mikrofon, språk, röst och hastighet.
+459ab6e8	Assistentinställningar
+873c321a	AI-leverantörer, nycklar och hur NEXUS svarar.
+5ee2b49c	Ny konversation
+1562e49f	Startar en tom konversation. Den nuvarande sparas.
+8b242db1	Ny
+e099f4b8	Rensa chatten
+7228d193	Tar bort alla meddelanden i den öppna konversationen, efter att ha frågat dig.
+04a57fc2	Rensa
+04e932a5	Fråga om min skärm
+b6fb762a	Tar en bild av skärmen utan NEXUS och bifogar den till din fråga.
+01ac02eb	Bifoga filer
+6c79dcd1	Dokument, tabeller, presentationer, böcker, e-post, arkiv, kod, bilder, skanningar och inspelningar. Du kan också dra filer till fönstret.
+ad13f1e5	Ställ in taligenkänning
+1dd4ab8a	Lyssna
+aed3746f	Öppna i NEXUS
+64e3a354	Det finns inget att rensa.
+0c38ccf1	Rensa denna chatt?
+b3a42094	Alla meddelanden i denna konversation kommer att raderas permanent. Själva konversationen behålls.
+27d1a499	Röst
+5e995876	Läs svar högt
+799cde92	NEXUS uttalar sina svar och skriver dem samtidigt.
+263ad98a	Prata med NEXUS
+0467bfb7	En talad konversation: NEXUS lyssnar, svarar högt och lyssnar igen.
+36a21839	Operativsystem
+e045ef67	Processor
+e789e89f	Kärnor och trådar
+590c76e2	Arkitektur
+b62b9fa8	Grafik
+34eddf06	Lagring
+00182f97	{n} ledigt
+66f6a78c	Värdnamn
+f368a574	IP-adress
+28a1effd	Inte ansluten
+42d976f9	Drifttid
+e97fe308	Systeminformation
+8c3cd259	Systemkontroll slutförd.
+7282beff	Kör systemkontroll
+d95d7a9b	Kopierat till urklipp.
+658f3664	Kopiera
+840ae12e	Batteri
+ed90e891	Laddning
+1deca496	Status
+238b7be2	Laddar
+3d70e596	Ansluten, inte laddar
+2838047d	På batteri
+bbed1728	Återstående tid
+2a6b050c	Ansluten till ström
+42ef6841	Windows uppskattar fortfarande
+01ea5f73	Inget batteri upptäckt
+4e3c51a0	Denna dator drivs av vägguttag.
+6974ad65	Nätverk
+005ef20f	Status
+7bf69370	Ansluten
+f33919a0	Nätverk (Nedladdning)
+5be330ff	Nätverk (Uppladdning)
+efd604d5	Temperatur
+a8bb3e7b	Systemets termiska zon
+e449a7dd	Windows rapporterar den hetaste ACPI-termiska zonen. Den följer processorn nära men är inte en direkt kärnläsning.
+4e7b9c5d	Ingen temperatursensor tillgänglig
+c54a16dc	Denna dator tillhandahåller inte temperaturavläsningar till vanliga applikationer.
+f246563a	Processlista
+c7c6dc23	Diskutnyttjande
+71b0d335	Lokal disk
+4f2e90ce	{a} av {b} används
+4240742e	Borttagbar
+120ba9e3	Uppgift tillagd i tidslinjen.
+7f39354a	Starta ny uppgift
+1812b769	Lägg till uppgift
+76ef3d8c	Uppgift
+4d37a6d5	Förfaller
+5c1fb54d	Påminn mig vid den tiden
+27419f56	Arbetsyta
+dcb2c5cf	Inga sparade meddelanden
+f5f493c5	Välj ”Spara meddelande” i svarets meny för att hitta det här.
+395ad4f0	Ta bort från sparade
+c2c45cd3	Välj snabbkommandon
+b5eca605	Återställ standardinställningar
+f3d04a30	{n} av {max} valda. De visas på instrumentpanelen i denna ordning.
+29742e5c	Visa
+538b10e9	Öppna
+a7b2cec3	Klar
+75afe364	Alla
+662057e2	Ny uppgift
+c0de4da0	Markera {title} som klar
+7d78a70f	Förfaller {d}
+2617e173	Ta bort {name}
+d56209fe	Inga uppgifter här
+e1ee016b	Påminn mig om att...
+b6813586	Påminnelsetext
+dfe4e404	Tid
+bd972d69	Inga påminnelser
+ed11243b	NEXUS måste köras, eller finnas i systembakgrunden, för att visa dem.
+c646a2c9	Sök
+c8145bfc	Inget här än.
+3e142d5e	Text
+d80bd052	Prompten du vill återanvända
+e43732b2	Skriv här
+ba1c5c94	Använd
+99b59fb3	Välj eller skapa en anteckning
+50332a11	Välj eller skapa en prompt
+e7c1c62c	{name} är klar.
+66de7a09	Beskrivning
+0b402beb	Steg {n}
+7e12f48a	Sekunder
+e6379e41	Flytta upp
+2b87faa8	Flytta ner
+4f981135	Ta bort steg
+7d64a582	Använd {{previous}} i en text för att infoga resultatet från föregående steg.
+3a3160ce	Lägg till steg
+d5897c1c	Ett arbetsflöde kör dina egna steg i ordning. Inget i det är skrivet av en modell.
+4ac1594a	Nytt arbetsflöde
+07f1a115	Steg {a} av {b}
+4193e800	{n} steg
+3f7f8312	Senaste körning {d}
+4b7f7705	Stoppa
+8d57e66a	Kör
+4688b082	Redigera {name}
+881646ee	Inga arbetsflöden ännu
+b83802af	Morgonkontroll
+133575fe	Kontrollerar datorn och meddelar dig resultatet
+8714c8dd	NEXUS har kontrollerat ditt system.
+b3281865	Lägg till ett exempel
+2b40c01b	Inga mappar godkända
+7e60811f	Välj vilka mappar NEXUS får läsa. De indexeras endast på denna dator.
+45de88b6	Öppna inställningar
+f1826f2c	Sök i dina dokument
+a20c0841	Inga dokument matchar
+75424172	{n} dokument indexerade.
+3dacce70	Kontrollerar GitHub-utgåvor...
+2424aa8c	Version {v} är redo att installeras
+31a2e5cc	Version {v} finns tillgänglig.
+8ea472c3	Detta är den senaste versionen.
+4f0e0677	Kontrollera nu
+f4fff886	Starta om och installera
+1a99173f	Ladda ner och installera
+1d044433	Öppna utgivningssida
+8eb6a06d	Denna kopia av NEXUS är inte installerad, så den kan inte ersätta sig själv. Nya versioner finns på utgivningssidan.
+eb33e46a	Nya versioner
+c796e422	Nedladdas i bakgrunden och installeras när NEXUS stängs. Dina data sparas.
+7c7942be	Du får veta, och ett klick laddar ner och installerar.
+927603f6	Bara en markering högst upp. Inget laddas ner.
+ac4097b9	Installera automatiskt
+9052fefa	Fråga mig först
+738985ac	Berätta bara för mig
+30b9ed9b	Kontrollera regelbundet efter nya versioner
+345210c7	Inkludera förhandsgranskningsutgåvor
+754fdf1d	Varje nedladdning jämförs med checksumman GitHub publicerar innan den installeras.
+9c238977	FÖRHANDSGRANSKA
+e8b2eeaf	Inga anteckningar.
+eb656aae	Väljer data har raderats.
+9fc113e6	Rensa data
+b283eca6	Ja, radera permanent
+97a78547	Radera valda
+3f80be21	Välj vad du vill radera från denna dator. Detta kan inte ångras. Gör en säkerhetskopia först om du är osäker.
+2a845604	Tryck på knappen igen för att bekräfta.
+b89df01a	Hjälp
+12f8f721	Dokumentation
+51325705	Rapportera ett problem
+b71310f9	Ta rundvandring
+e96abc15	Visar var allt finns.
+f8d22287	Alla genvägar
+f7b604e7	Vad är nytt
+265898b1	Senaste versionen i ett ögonkast.
+47bf133c	Lyssna och prata, online eller offline.
+0ae8097f	Starta
+678a3e96	Skriv i fältet längst ner på vilken skärm som helst. Shift+Enter gör en ny rad. Dra och släpp filer var som helst för att bifoga dem.
+753c893a	Skriv / för kommandon och dina sparade prompts. De flesta fungerar utan en AI-modell.
+27d1a714	Tangentbord
+861f56b2	Öppna NEXUS
+ca291cd4	Snabba assistent
+e2b2a50e	Sök i allt
+304ff7fb	Ingen
+ebfa87e7	Integritet
+26bccc3a	Lokala modeller svarar på denna dator och inget lämnar den. Online-leverantörer används först efter att du har lagt till en och valt dess modell.
+98e7ee8f	Systemloggar
+d02b533f	Händelse
+61e2a3f8	Källa
+afb3e591	Kategori
+4155597d	Prioritet
+199573cf	Konversationer
+2b6b68db	Sök titlar och meddelanden
+a280d269	{n} meddelanden
+1eb1155e	Alternativ för {title}
+79ed1c6f	Inga samtal matchar
+204fdb6e	Jämför modeller
+d57a0a54	Jämför
+cfbbef5b	Prompt
+8c327ee8	Installera eller lägg till minst två modeller för att jämföra dem.
+205ccf0a	Modell {n}
+16ff8b97	{n} tokens
+356b923a	Tredjepartsinformation
+9d641a26	Samtal
+9e75940c	Aktivitet
+84271173	Fråga NEXUS: “{q}”
+ce1a64ad	Sök eller kör ett kommando
+9cf82695	Resultat
+8a6979e4	Sparade
+2afe0c37	Mapp “{name}”
+710ce32b	Ta bort mappen?
+ca52871e	Samtalen sparas. Det du har skrivit för NEXUS om denna mapp raderas.
+3458f736	Ta bort mappen
+3c72b50c	Vad NEXUS ska veta här
+615eb418	Exempel: Detta gäller min uppsats om jorderosion. Svara på franska, ange dina källor och håll dig till APA-stilen.
+ef1f86c6	Detta gäller för varje fråga i denna mapp, så du behöver inte förklara det igen. Att ta bort mappen behåller dess {n} samtal.
+483075a5	Uppdateringar
+3dd221a5	Tillåta denna åtgärd?
+6a7b5b60	Tillåt inte
+fc1f469a	Tillåt alla steg i detta samtal
+30a775e2	Tillåt i detta samtal
+1de36893	Tillåt en gång
+9dd51172	AI-modellen bad NEXUS att göra detta. Tillåt det endast om det stämmer överens med vad du vill.
+b21654fe	Alla steg innebär: NEXUS kan läsa och interagera med andra program för detta samtal utan att fråga varje gång. Det frågar fortfarande innan det skickar, köper eller raderar något. Flytta musen för att ta över, tryck Esc två gånger för att stoppa.
+3352afdc	Väntar
+452925ec	Pågår
+ec88aab2	Slutfört
+5579c3d4	Misslyckades
+a62b09bc	Avbruten
+fdb25855	Information
+37c4fc8f	Varning
+f38d9cf1	Fel
+99bf7f3c	Väntar
+f4748112	slutfört
+3017562e	God natt
+e9461a30	God morgon
+183e60ec	God eftermiddag
+f1e04bf4	God kväll
+8c82e9f2	Frigör utrymme
+f7fd1517	Ströminställningar
+9ecf41c9	Visa program
+d1571f8e	Töm
+f75d96fe	Töm papperskorgen?
+93c5a1d2	Allt i den raderas permanent.
+7bbd07a5	Papperskorgen är tom.
+9a634e55	Ingenting behöver uppmärksamhet.
+f691d28a	dagar
+dafcf969	Hälsopoäng {n} av 100
+3101cf5e	Datorhälsa
+5162fccf	Kontrollera igen
+a49cb0af	Denna dator är i gott skick.
+94ee035e	Några saker skulle hjälpa denna dator.
+5182ba4b	Denna dator behöver lite uppmärksamhet.
+bb725971	känns som {n}
+4409f606	Väderdata från Open-Meteo.com
+9ec2cf82	I {place} är det {n} grader, {sky}.
+fd0fbc18	Förfaller idag
+5779b569	Inga uppgifter förfaller idag.
+e240f62b	Försenad
+cf7c064d	I din kalender
+4841b654	Påminnelser
+2a5da106	Läs högt
+63e56357	{a} öppna uppgifter, {b} slutförda igår.
+05df7b46	Väder är avstängt i lokalt läge.
+718560a5	Lägg till din stad i inställningarna för att se vädret här.
+e3ad061f	Fokuspasset är klart. Dags för en paus.
+3bed1d2b	Fokuspass
+7ed2622a	Fokuspass, {n} kvar
+71057472	Avsluta session
+e4a965ba	Håll dig till en sak.
+cc5e1935	Längd
+0a374e03	{n} min
+36d9968e	Minuter
+153f8a8d	Vad ska du arbeta med?
+00f80204	Notifikationer väntar till slutet. Påminnelser kommer ändå igenom.
+2f2dd703	Dina insikter
+8fd4b30a	Ingenting att visa än
+d979e1be	Din användning av NEXUS visas här efter de första meddelandena.
+0334df12	meddelanden under 12 veckor
+423d554e	dagar i rad
+c7cf1ac5	skrivna ord
+2f4acb90	slutförda uppgifter
+fc58e38e	Fokuserad
+a299e1c8	sparade meddelanden
+a9e42092	De senaste 12 veckorna
+286d8b9d	{n} meddelanden under de senaste 12 veckorna
+70a27853	Tid på dygnet
+58bb93b7	Mest aktiv runt {h}:00
+01cd0fab	Modeller
+e65fb504	Åtgärder
+47bb036d	Antal på denna dator när du öppnar denna vy. Inget skickas någonstans.
+46db8732	Ändra genvägar
+880c1535	Hitta en genväg
+2b1d9b64	Mus
+62399752	Zooma
+1c324cfc	Rulle
+0d154e48	LIVE-AKTIVITETSFLÖDE
+ccb0bed0	AKTIVITETSFLÖDE
+45424caf	LIVE
+881c63cf	Live
+35cb555f	SNABBA ÅTGÄRDER
+0d9de45c	Processor, minne, grafik, lagring och Windows-version.
+908595bd	Guide, tur, genvägar och svar på vanliga frågor.
+0c041e6c	Inget loggat än.
+45570065	Mörkt
+fc321421	Midnatt
+8ad2f8cf	Ljust
+94a0f307	Som Windows
+e9dd1fed	Blå
+2429cabf	Turkos
+a953c75c	Grön
+f03bdf12	Violett
+8bb8038d	Rosa
+15903060	Bärnsten
+4eaf7c92	Tema
+ac7ce48d	Accentfärg
+7fa7d2d5	Egen färg
+7ef0ee25	Egen accentfärg
+47889d0f	Välkommen till NEXUS
+780ede26	Din assistent och kommandocentral för denna dator. Låt oss ställa in den på en minut.
+9a73db9b	Språk
+a9692818	Hur ska NEXUS tänka?
+a4c06b27	NEXUS behöver en AI-modell innan den kan svara. Välj ett av två sätt, och NEXUS sköter resten.
+20c07483	Alltid ett tangenttryck bort
+ca8617c0	Dessa genvägar fungerar i alla applikationer.
+f8b0b94a	Ett litet fönster för en fråga, över vad du gör.
+512900d7	Prata och lyssna, utan att skriva. Fungerar inuti NEXUS.
+aec59911	Även när NEXUS är stängt
+a78ed94a	En liten hjälpare utan fönster startar med Windows och väntar på de två första genvägarna. Den använder några megabyte och går aldrig online.
+2d1d4ed0	Gör den till din egen
+7f7080de	Allt förändras samtidigt, så prova bara.
+2c041143	Textstorlek
+069aeeb1	Typsnitt, färgsyn, kontrast och mer finns i Inställningar, Tillgänglighet.
+0f052b9d	Klar, {name}
+0bca3294	Redo
+fe925b4a	En kort genomgång visar var allt finns. Du kan starta den igen när som helst från hjälp.
+0c42b5af	Ställ in AI nu
+48dc7a50	Börja använda NEXUS
+c197c7e2	Hoppa över
+19616170	Avsluta genomgång
+8dd31791	Klar
+83c2c3bb	Nytt i NEXUS {v}
+ab43d664	Fortsätt
+7ab7cde4	{n} språk
+1f17b169	Hitta ett språk
+29814279	Inte översatt än. Välj ett, så kan din AI-modell översätta det.
+2d107cdd	Inget språk matchar.
+6a95eda7	Siffran anger hur mycket som översatts. Resten är på engelska tills din AI-modell är klar, se Inställningar, Allmänt.
+13e38798	{n} texter översattes.
+192b48da	Översätta med din AI-modell?
+67f5f7ea	{model} översätter gränssnittet till {name}. Endast knapptexterna skickas, inget av ditt. Det tar några minuter och upp till {n} förfrågningar.
+78e3e875	Översätt
+f3cf0edd	Denna översättning har gjorts med omsorg av människor.
+6418c1ef	Denna översättning gjordes av en maskin och kan innehålla fel. {n}% är översatt.
+4156cadd	Du har {n} texter.
+45534c10	Förbättra med min AI-modell
+1b638e95	Korrigera texter
+2d1922de	{n} texter har lästs.
+5c395d08	Läs en fil
+ae0ab8fe	Sparat.
+f521bb80	Ångra alla ändringar?
+f3e71992	Dina egna texter för detta språk raderas.
+0650c681	Ångra
+963b3786	Ångra alla
+2e94d725	Hitta en text du sett och skriv den bättre. Dina ord går före de NEXUS ger. Skicka filen till projektet på GitHub om alla ska ha dem.
+60b1c400	Hitta en text
+f9316cf4	kod
+8dc21305	Kopierat
+d2477e6f	s. {n}
+b0620e11	Den filen är inte bifogad i detta samtal.
+d3cbf8bb	Visa denna sida
+b35135fa	bild
+26f38071	klar
+bfbdbd26	Ej klar
+8e8d7511	NEXUS antecknar vad som sägs
+2a407f56	Skriver ner mötesanteckningar...
+dd8654c5	Från mötesanteckningar
+d82ed17b	{n} uppgifter har lagts till.
+5c0043b8	Börja anteckna
+5c6ea712	Slänga dessa anteckningar?
+1f533bc3	Det som skrivits ner hittills raderas.
+02e429c3	Släng bort
+a0d29314	Fortsätt i bakgrunden
+b9a8e44c	Stoppa och sammanfatta
+7f92cffe	Lägg till {n} uppgifter
+57687af3	Öppna i mina anteckningar
+35c6ef1b	Mötesanteckningar
+d6c8e5c1	NEXUS lyssnar på din mikrofon och på ljudet från denna dator, till exempel ett samtal i Teams, Zoom eller webbläsaren. Det skriver ner vem som sa vad och sammanfattar beslut och uppgifter i slutet.
+b834558b	Själva inspelningen sparas aldrig, bara orden.
+e949fa59	Ingen ansluter sig till ditt samtal, och de andra ser ingenting.
+5c241ff6	Meddela de andra att du antecknar med en maskin. I många länder måste du.
+14271e58	Orden känns igen på denna dator.
+394f0f98	Orden känns igen av motorn som valts i Inställningar, Röst.
+0583096b	Transkription
+b5bdd13c	Du
+69bad712	Andra
+6c2388bd	De första orden dyker upp efter ungefär en halv minut.
+d1d746ab	Bilder
+ef46255c	Verktyg
+c258fb47	Resonemang
+395c1d30	{n} kontext
+ddc97324	Ändra modell
+f605b909	Visar alla modeller från dina leverantörer och från denna dator.
+68704aed	VÄLJ MODELL
+13a00924	Hitta en modell
+ca8edaf5	på denna dator
+8f73308a	online
+d9867a4a	ONLINE
+2db52a46	Ingen leverantör är redo än.
+702992c4	Hantera modeller
+530aa88c	När det finns utrymme
+ad4bbd04	Alltid
+b2ff2b29	Aldrig
+77fde519	Ni kan också dra det med den korta linjen högst upp och ändra dess bredd vid kanten.
+1c5c36fb	Ledigt
+a5f1c79c	Kort bredvid konversationen
+ecd3f19a	Kort bredvid aktiviteten
+2b5e063b	Ta vilket kort som helst med dess titel. Släpp det var som helst så stannar det där och ni kan ändra dess storlek. I mitten av ett annat kort byter de plats, vid en kant flyttar det in.
+b8774cd0	Sätt allt på plats igen
+193f4337	Välj kort
+984019e6	Skärmar
+eda043e5	De andra korten tar platsen för ett dolt. Ni kan också dölja ett kort med de tre prickarna i hörnet.
+84fc954b	Arrangemang
+09ea4ff9	Anslutning
+cc7373e9	Ställ in
+af34335c	Internet
+72e4a209	Denna dator har en nätverksanslutning.
+70920613	Lokala modeller och allt på denna dator fungerar fortfarande.
+0b610402	AI-modell
+93eb4cb3	Texten uppe till höger sammanfattar båda. Den säger "Online" endast när internet och AI-modellen fungerar bra.
+6403136a	{name} svarade på {n}% av förfrågningarna förra veckan.
+e094f737	Senaste kontakt: {when}.
+ca01ad2a	Erbjuder sina funktioner via {host}.
+d34ead21	Startar ett program på denna dator:
+14416cba	Lägga till {name}?
+13b8daf1	Denna plugin startar ett program på denna dator. Den laddas ner från internet och kan göra allt du kan göra.
+fc1467ee	Dina plugins
+29ac3006	Plugins ger NEXUS ytterligare funktioner och kommandon. Be bara om vad du behöver: NEXUS väljer rätt själv.
+d6d19f40	Inga plugins än
+0127af9e	Lägg till några från listan nedan. Alla kan tas bort igen.
+bf9e4949	Lokalt läge är aktiverat, så plugins som använder internet är inaktiva.
+5d2a8a05	Lägg till fler
+a9dbb3b1	Hitta i katalogen
+07479d10	Tusentals plugins som andra har skapat för AI-program.
+7589a310	Fil eller adress
+51f754b4	En plugin-fil, en serveradress eller inställningarna för ett annat AI-program.
+4e2147ee	Skapa din egen
+a513bfd6	Anslut vilken webbtjänst som helst med ett litet formulär.
+335bbe86	Klar att använda
+cb3f23dc	Hitta en plugin
+3ff50c63	Typ
+126913a7	Alla typer
+65798ad2	Behöver din nyckel
+239b6c0c	Inget plugin matchar. Prova katalogen ovan.
+68935b7c	Du har lagt till alla.
+3013116a	Webbplats
+9258e3b8	Dina ord för dessa åtgärder skickas till: {hosts}.
+cf53f195	Plugin fungerar.
+293cb23b	DITT
+290bc5a1	TILLAGD AV DIG
+df1ae590	Saknar fortfarande: {what}
+846ecd26	Agera utan att fråga
+a128b402	Annars frågar NEXUS innan ett plugin skickar eller ändrar något, och innan varje åtgärd från ett plugin du själv har lagt till.
+05dc6981	Anslut igen
+d788c7ac	Plugin sparad. Du kan ge filen till andra, dina nycklar finns inte i den.
+a197a3d8	Mindre
+820786aa	Inställningar för {name}
+57734021	Använd {name}
+2d66688e	Dess nycklar och inställningar raderas också.
+f7f62b49	Senare
+2e6ade76	kan förbli tom
+89cee5f4	Lagrat, slutar {k}
+f78d2c87	Nycklar sparas i Windows Credential Manager endast på denna dator.
+b428d9b3	{name} har lagts till.
+e2e43eb3	Denna plugin startar ett program på denna dator. Den kan göra allt du kan, så lägg till den endast om du litar på dess skapare.
+82de6cd1	program på denna dator
+6f9a1161	NEXUS förstår sina egna plugin-filer, MCP-servrar och inställningarna för Claude Desktop, VS Code och andra AI-program.
+e714d59a	Klistra in en adress eller text från en fil
+69960bb6	Titta
+7ccb86d6	Välj fil
+44fc4b67	MCP:s öppna katalog, där vem som helst kan publicera. NEXUS har inte kontrollerat dessa plugins, så den frågar alltid innan den använder dem.
+0bc4ca1e	Till exempel kalender, kartor, databas
+3fa341cf	Ingenting hittades
+3e4f6780	Prova ett engelskt ord.
+adc589d7	Prova det
+ee1cc402	Till exempel busscheman
+03b5cc4a	Vad gör det, och när ska NEXUS använda det?
+e1031034	Till exempel: Nästa bussar vid en hållplats. Använd det för frågor om bussar.
+0bb6d984	Tjänstens adress
+05b27778	Vad är "{name}"?
+f7106c4d	Exempel för att prova
+2c4dbfa9	Skickar eller ändrar något
+c3eea61f	NEXUS frågar dig innan varje användning.
+95708061	Vad som skickas
+20d85316	Namn på fältet, om det finns ett
+cd1ac90c	Nyckel
+b3aa23a3	Föregående sida
+e83d9196	Sida
+91f21316	Skriv ett sidnummer
+6f88c1e3	Nästa sida
+84504ede	Fråga vad som helst om denna fil. Svaret visas här, med markeringar som leder till sidan.
+ff73f6e6	Delen du markerade
+8c120710	Vad vill du veta om den?
+62625b69	Fråga om denna fil…
+c34dc255	Sparat i dina anteckningar.
+fa553fd0	mindre än en minut
+6635cbeb	ungefär en minut
+227cf047	ungefär {n} minuter
+6ccb18be	Datum
+3e8b91ee	Belopp
+b6686383	Adresser
+9202088e	Länkar
+37234bd1	Telefonnummer
+7decab7f	Sidor
+871f67c3	Innehållsförteckning
+793b5d6d	Förhandsgranskning av {name}
+a509e61b	{n} sidor
+856c5927	Hitta i denna fil
+cb88a42b	Föregående plats
+2f356e6b	Nästa plats
+254b864e	Föregående fil
+e3a48d8e	Nästa fil
+0aadc361	Mindre fönster
+d7e1fb19	Fyll fönstret
+950196fc	Verktyg
+b4a10f75	Dölj översikten
+ad76b35a	Visa översikten
+8570fe3a	Zooma ut
+bb2c0f17	Normal storlek
+a3583899	Zooma in
+1f337aa5	Hela sidan eller full bredd
+13f2879a	Vrid
+5c43cbaa	Fortsätter på sidan {n}.
+97efdde1	Från början
+dfe703f9	Fråga om en del
+c80d2053	Rita en ram runt ett diagram, en formel eller något annat, och fråga NEXUS om det.
+61cbd5dd	Börjar på den öppna sidan. Den talade raden markeras.
+35ba2d88	Endast ord
+1f0f9d08	Visar endast texten i filen, som AI-modellen läser den.
+5d15ddfa	Öppna i eget program
+22d11cb5	Fråga om denna fil
+7cfd61b2	Fråga
+2b760ced	Överblick
+6a494fba	Sammanfattning
+ee203226	Bild {n}
+e0f82a3c	Ingenting hittades.
+419eed08	Skriv vad du söker.
+3cb5f181	Rita en ram runt det du vill veta mer om.
+0274af2a	Ord
+a7c3f998	Lästid
+a77b7d32	Det finns inga ord i denna fil. Du kan ändå fråga vad den visar.
+61c56a94	Filen finns inte längre där den var. NEXUS visar vad den läste från den.
+094d0c01	Visa var den står
+da85fa8c	Ofta nämnt
+4dd870fb	Markerad text
+56ae3bfc	Fråga...
+743dd6ef	Till mina anteckningar
+de3bfdb0	Den bilden kunde inte visas.
+1fdaa851	Denna sida kunde inte ritas.
+f97ba4f6	Sida {n}
+12172b60	Bild i dokumentet
+0ff01b6a	Anteckningar
+021ceae1	Ark
+ce11bcc5	De första {n} raderna av {m}
+3cba657c	{n} rader
+3fd8d248	Summa
+48078dc8	Medelvärde
+5d7dbfdb	Lägst
+9487b22f	Högst
+5a76e068	{n} olika värden
+0806d7b1	Klicka på en kolumn för att sortera och se dess summa.
+eba70066	De första {n} av {m} filerna. Sök för att se andra.
+3677e7d2	{n} filer. Välj en för att titta på den.
+d7b18b4b	Windows spelar denna typ endast i ett annat program. Orden nedan är tagna ifrån det.
+0a6b8020	Hastighet
+3866cfe2	Cirka {m} min kvar
+f3da949d	{name} är ansluten och svarar.
+a6f54640	Det finns inget nyckel bland de kopierade sakerna. Kopiera det till sidan först.
+32bbbab4	Gratis, via internet
+65a22c65	Google Gemini. Tar cirka en minut.
+fb79614a	Lokalt läge är på, så online-modeller används inte.
+018cf2f8	Stäng av lokalt läge
+770d4f3e	Öppna Google-sidan och logga in.
+7116ab11	Öppna sidan
+4e1ed06a	Tryck på "Skapa API-nyckel" där, och kopiera sedan nyckeln.
+35bf79f1	Kom tillbaka och tryck på Klistra in.
+b34a0288	Klistra in
+a9af06da	Eller skriv in nyckeln här
+e9efc6ec	API-nyckel
+db89a899	Anslut
+0720e154	Nycklar för OpenAI, Claude, Groq, OpenRouter och andra fungerar här också. Det du skriver skickas till tjänsten, och med en gratis nyckel kan Google använda det för att förbättra sina produkter.
+ab3de9f4	Privat, på denna dator
+58d30561	Fungerar utan internet. NEXUS installerar allt själv.
+8a9b2ab6	Du kan fortsätta använda NEXUS. Om det stängs, fortsätter nedladdningen vid nästa uppstart.
+8285e8fa	Modell
+74fda2ac	Rekommenderat
+6f6e8bf2	Denna dator har för lite minne eller ledigt utrymme för denna modell.
+e055844b	Installera åt mig ({s})
+cf96dbf3	En gratis modell från Alibaba (Apache 2.0-licens) och motorn llama.cpp, båda verifierade med kontrollsumma. Inget du skriver lämnar denna dator.
+ef67bdec	Inte ansluten. Modeller på denna dator fungerar fortfarande.
+83a3b800	Taligenkänning
+f1e5ae0f	Installerad och redo.
+2c9fac75	Behövs för att tala istället för att skriva. En online-modell medför sin egen.
+013d6ddd	Ladda ner ({s})
+c7f41969	Mikrofon
+0abaed3f	Hittad
+c131dc4a	Ingen mikrofon hittades. Att skriva fungerar också.
+d75aad01	Ledigt utrymme
+e2e5e671	Endast {s} är ledigt på disken.
+f8a66fd7	NEXUS är redo
+bb8c6c4a	{model} svar, {where}.
+e7e63923	via {name}
+fc9fd0f9	Skicka min fråga
+6df29b97	Kontrollerat även
+9632c2ee	Låt oss förbereda NEXUS
+0837a3d6	Inställningar
+1a1d17e8	Visa inte vid start
+0c06d73e	Alla modeller
+ea76624f	NEXUS hittade {m} och använder det.
+d846cabe	Installerar AI-modell: {p}
+6a4b49dc	NEXUS kan inte svara än, eftersom det saknar AI-modell.
+98bfff6f	Förbereder
+98ea969b	Verifierar integritet
+f8f61215	Ställer en testfråga
+c9b37cc8	Installerar
+dcee83c0	Minimera
+0ff87f71	Återställ
+74642b7a	Maximerar
+6e230e94	Uppdatera
+a7c14202	Hittar konversationer, uppgifter, anteckningar, händelser, dokument och alla kommandon i NEXUS.
+19e3186d	Sök...
+2b54531c	Sök konversationer, uppgifter, anteckningar, aktivitet och kommandon
+d84134ed	Notifikationer, {n} behöver uppmärksamhet
+381d190f	Notifikationer
+6838e4de	Öppnar aktiviteten. Antalet räknar varningar och fel du inte har sett än.
+4b058728	Inställningar
+b01ecacf	Modeller, röst, utseende, tillgänglighet, integritet, genvägar och uppdateringar.
+d5430519	Profil: {name}
+cd17328e	Profil
+e53ee0f4	Ditt namn och bild, som visas i konversationer.
+5b0d158c	Allt i ett ögonkast. Du väljer vilka kort som ska vara här.
+413fe054	Dina konversationer med NEXUS, skrivna eller talade.
+b082350f	Hur datorn mår, i realtid och över tid.
+c68d509e	Allt NEXUS har gjort, med tid och detaljer.
+d08919c3	Navigering
+f7e7b262	Dra för att flytta sidofältet
+51707928	Huvudområde
+558413c8	Alla konversationer
+0e48355b	Sök, döp om, pinnar, sortera i mappar, exportera eller ta bort.
+eaa2bc0f	KONVERSATIONER
+9b41685b	Namn och instruktioner för "{name}"
+2f38cfdb	Vad NEXUS ska veta i alla konversationer i denna mapp.
+0ec36021	Ny konversation i "{name}"
+c88fc7cf	Dina konversationer visas här.
+3972b995	Om NEXUS
+a1d697ed	Version, licens, integritet och uppdateringar.
+b3cc430f	AI-modellens status
+660ec0f4	redo
+ef402832	Bred sidopanel
+27058882	Smal sidopanel
+4220c9fe	Minskar listan över skärmar och konversationer till ikoner på vänster sida, eller öppnar den igen.
+49815179	Startar
+a3f8077f	Laddar ditt arbetsområde
+6ef27cbf	Ansluter till din AI
+eb9ed0ff	Välkommen tillbaka, {name}
+11827bdc	NEXUS startar
+cf936b69	Ett ögonblick…
+468242dd	Tänker
+3c88b4f7	Pratar
+740baeaf	Antecknar vad du sa…
+a8883ef0	Avbryt
+24c5991f	Skicka nu
+856a85a2	Jag hör dig. En kort paus skickar det.
+8765c458	Tala nu. En kort paus skickar det.
+d7611801	Ett ögonblick.
+dab7d119	Tryck på cirkeln för att avbryta.
+4a5190f5	Avsluta samtalet
+72ea4baf	Dina ord finns i urklipp.
+650e72a3	Diktatera
+cf348563	Skrivet hittills
+9f29d8d6	Tala. Varje paus skriver en mening där din markör är.
+b85da36b	Skriver…
+aa5b1da8	Utan ”öh”, med skiljetecken
+4eafbcaf	Texten finns i urklipp.
+1f2a18ec	Ingenting är markerat. Säg vad NEXUS ska skriva, och det visas vid din markör.
+e43cd098	Arbetar på det…
+e4d54f63	Ersätt
+0f317948	Infoga
+58fb56ef	Igen
+be773fd6	Eller säg vad som ska ändras…
+4c9ee9ba	Till exempel: ett artigt e-postmeddelande som ber om ledigt från arbetet
+c42bdd60	Vad NEXUS ska göra
+41d0c56b	Gå
+8e2f9a9d	Visa fönstret
+c8e05453	Dra det var som helst. Klicka för att öppna det igen.
+a9e8c7c5	Dra för att flytta
+50fab492	Skrivhjälp
+4b7aa7f2	Minska till en knapp
+26df2e16	NEXUS stannar på skärmen som en liten rund knapp och börjar lyssna och tala.
+5e521e0a	Tillåt alla steg
+22cc43ca	Tryck på cirkeln och tala, eller skriv nedan.
+5858a554	Eller skriv här…
+975d46f3	Sätt tillbaka det i sin rad
+1dab72ed	Flytta vänster
+7537c526	Flytta höger
+924a317a	Placera fritt
+d5aae6cc	Kolumn till andra sidan
+76ba4729	Expandera
+85eeaaff	Vik ihop till titeln
+64cb88d2	Större
+3dfa3cdb	Mindre
+7c6c4fef	Dölj detta kort
+cfc8f3c3	Välj kort…
+f9a6312b	Alternativ för kortet "{name}"
+bd5eedc9	"{name}" är dolt.
+71fd4acf	Ångra
+c63563cd	Privat konversation. Den raderas när NEXUS stängs.
+5ed1ad94	Du är nu i grenen.
+0c5667c2	Omdöp konversation
+b0b13f81	Avpinna
+d4479a34	Pina
+0fd3d5fb	Flytta till mapp
+7a8f26cf	Mappnamn (tomt för ingen)
+7f2c2a34	Flytta
+69a45d3e	Exportera som Markdown
+d333dd9e	Radera konversation?
+c4b2d066	"{title}" och dess {n} meddelanden kommer att raderas permanent.
+ac259973	Öppna en konversation först.
+0f379f4a	Det finns inget svar än.
+bbbba2e1	Ikonstorlek
+6e2f0950	Talhastighet
+145497e5	Borttagen från dina sparade meddelanden.
+de060bd8	Sparat. Hitta det i arbetsytan under Sparat.
+a341722a	Svar innehåller ingen lista.
+b92313e6	Sammanfatta det i några meningar.
+9b56b3c2	Förklara det med enkla ord, med ett exempel.
+d8cff534	Berätta mer om den viktigaste punkten.
+d81fd118	Vad ska jag göra härnäst?
+0694716a	Svar läses upp.
+39130352	Svar läses inte upp längre.
+94364923	Kontrollen är klar. Resultatet finns i aktiviteten.
+02637fb2	Assistanten och aktiviteten har en höger kolumn.
+a11fb11c	Liveläsning av denna dator
+7f97e88c	Lägg till en uppgift
+f0424499	Spara en anteckning
+0d7ebdd2	Påminn mig, till exempel 10m Sträck
+42795d36	Spara ett fakta för senare samtal
+a22de0a4	Vad är viktigt idag
+8140bab8	Starta ett fokuspass
+7371ed97	Prata med {name} utan att skriva
+a471add7	Fäst en skärmbild
+5bac5ef4	Infoga kopierad text
+b13222ac	Osparad konversation
+66ea4a42	Alla kommandon
+fde2f81f	Ingen text i urklipp.
+1c858754	Förklara koden
+5549070e	Förklara denna kod steg för steg.
+ab3be7dd	Gör det kortare
+a9f3eb02	Omvandla till uppgifter
+1e33456a	Förklara enkelt
+94a3b500	Gå djupare
+1dcca98d	Vad nu?
+951d0cd3	Lägga till {n} uppgifter?
+ff763dee	Lägg till uppgifter
+93ae68c7	Igår
+4d56d846	I morgon
+8ef401b7	Allt är tillbaka på plats.
+acec7179	Storleken har ändrats.
+90c84d42	Normal storlek är återställd.
+8f62103e	Modellen svarade på den senaste förfrågan.
+33558c7e	VÄNTAR
+d4ca83ad	Modellen startar med ditt nästa meddelande.
+cdda2cd4	REDO
+f73d8dd4	{name} är inställt. Den kontaktas med ditt nästa meddelande.
+06b6a1c0	UPPTAGEN
+e131889d	{name} kunde inte svara för en stund sedan. Detta är ett problem på dess sida och löser sig vanligtvis inom några minuter. NEXUS kontrollerar igen av sig själv.
+e0819448	OFFLINE
+0f49d818	Programmet som kör den lokala modellen svarar inte.
+1416f5d5	Det finns ingen internetanslutning, och denna modell nås via internet.
+7e4f83d3	BLOCKERAD
+a6f68efb	INGET MODELL
+2c2801fb	Ingen AI-modell har valts än.
+6b9dd82c	{a} kan inte svara just nu, så {b} hjälper till. NEXUS återgår till ditt val av sig själv.
+bc3b88aa	Online
+c47c37c8	Offline
+ed8f55d4	Ingen internetanslutning. Din lokala modell fungerar fortfarande.
+705f79e1	Ingen internetanslutning. Online-modeller kan inte svara förrän den är tillbaka.
+fc161038	AI upptagen
+758b31c0	AI offline
+f46384d3	Internetanslutningen fungerar, men den lokala modellen svarar inte.
+cfbe93bb	AI blockerad
+d0da6f6d	Internetanslutningen fungerar. Ingen AI-modell har valts än.
+f9dfb89d	Internetanslutningen fungerar och AI-modellen är redo.
+7fadd481	Mikrofonåtkomst är blockerad. Tillåt den i Windows Inställningar, Sekretess och säkerhet, Mikrofon.
+7bcd5d33	Ingen mikrofon hittades.
+8eb7dab4	Taligenkänning behöver en online-leverantör med nyckel, eller en engångs offline-nedladdning. Öppna Inställningar, Röst.
+135e1bcd	Ingen talade, så mikrofonen stängdes igen.
+82949488	Kod visas på skärmen.
+adca3024	Det finns en röst för {language}. Du kan ladda ner den i Inställningar, Röst.
+af2686d1	Ingen online-röst kan nås just nu. En Windows-röst talar tills en är tillbaka.
+72a2347a	Rösten {a} har nått gränsen för din nyckel för idag. Rösten {b} talar istället.
+aa4654a4	Ljudet kunde inte spelas upp.
+381f6ed9	Windows har ingen talröst installerad.
+b03407a9	Ingen röst på denna dator talar {language}. Med en internetanslutning läser NEXUS upp det.
+599b0445	Något gick fel i gränssnittet
+1a43a2ac	Ladda om
+ca2e3400	Systemkontroll slutförd framgångsrikt.
+3862087d	Händelseström
+5454ca6a	Inga händelser matchar
+a29bda24	Systemkontroller, meddelanden, uppgifter och varningar visas här när de inträffar.
+ee76844f	SYSTEMLOGGAR
+99244977	Aktivitet exporterad.
+2f9f1aec	AKTIVITET
+b31b1024	NEXUS DRIFTSHÄNDELSESFLÖDE
+2c8a2b36	Sök och filtrera
+1ec75bec	Hitta händelser efter ord, kategori eller datum.
+e86349d3	Exportera
+ff3c008d	Exportera som CSV
+17cb7691	Exportera som JSON
+c788c586	Dölj högerkolumnen
+cd3bcc0d	Visa högerkolumnen
+eb446100	Nya händelser dyker upp här i samma ögonblick de inträffar.
+cfa32b9b	Rensa aktivitet
+1697861c	Raderar listan över händelser efter att ha frågat dig. Samtal och uppgifter behålls.
+fab7f0f3	Rensa all aktivitet?
+925d1087	Alla inspelade händelser kommer att raderas permanent. Samtal och uppgifter påverkas inte.
+ff36a250	Alla kategorier
+24f5d5d0	Datumintervall
+77399ff3	Vilket som helst datum
+ba4b8279	7 dagar
+49d99847	Nyckeln accepterades inte
+a5d24a33	Din nyckel har ingen kvot kvar för den
+e09d3847	Det erbjuds inte längre
+5ba69a11	Det tog för lång tid
+fcde5a01	Nyckelns gräns är uppnådd för tillfället
+4ecd182b	Det är överbelastat
+e6b5db93	Det kunde inte nås
+9a5e00f5	Konversationen är för lång för det
+66ec757d	Lokalt läge är aktiverat
+b17cf7d8	Programmet är inte installerat
+3c564bba	Det accepterade inte begäran
+df54f508	Arbetar
+539ee895	Väntar på ditt godkännande
+56d6cf67	Avslaget
+72101bbb	{a} svarade inte: {why}. Du kan stänga av detta i Inställningar, AI-leverantörer.
+bc142250	{b} svarar för {a}
+fea49af5	Sluta läsa
+ba7aee6f	Spara meddelande
+d5d8a4cf	Generera om
+066ab176	Generera om detta svar?
+be2f7302	Detta svar och alla efterföljande meddelanden kommer att ersättas. Använd en gren för att behålla dem.
+869d262f	Gren från här
+af92a0a4	Spara som anteckning
+e0ac523c	{name} vid {time}
+b1f9eff7	Meddelandeåtgärder
+1795b591	Tänker...
+8e2e13e7	Resonemang
+3ad2e540	NEXUS tänker
+75405be0	Förbereder röst…
+ac39ad97	PRATAR
+0d34ae95	GENERERAR
+76984918	INGET SVAR
+d7e8fab4	MISSLYCKADES
+fa51f92e	STOPPAD
+3306b1a2	GENERERAD
+04c83daf	Visa alla
+d7dd5338	Stoppar rösten och visar hela svaret på en gång.
+6452aebd	Visa mer
+d6e9bfad	Visa mindre
+276ba7f7	Sätt att fortsätta
+e13c8d17	Redigera och skicka igen
+bfeb2eea	Redigera meddelande
+1cdfe80c	Senare meddelanden kommer att ersättas.
+121c8c1e	Skicka igen
+e9a3961a	Hej {name}! Jag är {bot}, din AI-assistent. Jag är här för att hjälpa dig med frågor, analys, planering, kodning och mer.
+c3472c71	Hej! Jag är {bot}, din AI-assistent. Jag är här för att hjälpa dig med frågor, analys, planering, kodning och mer.
+45cb6570	Denna konversation påbörjas i mappen "{name}".
+cd22d4fc	Ställ in en AI-modell för att börja. Kommandon som /help fungerar redan.
+81b4a712	Ställ in en modell
+df23dd6f	Vad vill du arbeta med idag?
+cbe7b7ea	Hitta i denna konversation
+ed054c87	Ingen matchning
+ca660309	Föregående matchning
+2e113a49	Nästa matchning
+1d3e3ff7	Ladda tidigare meddelanden
+fdbcfc86	Scrolla till senaste meddelandet
+f2394270	INGEN MODELL VALD
+3922c5c0	LOKAL INTELLIGENSGRÄNSSNITT
+79c6bf2a	MOLNINTELLIGENSGRÄNSSNITT
+edd1876c	AI-KÄRNSTATUS
+48bea6ce	EJ KONFIGURERAD
+53a49a10	LOKAL LLM-GRÄNSSNITT
+80771cfa	MODELL
+439d86d4	Modellen som svarar på dina meddelanden. Ändra den med knappen bredvid statusen.
+43c06abc	Inställningar
+90bd9f58	KONTEXTLÄNGD
+d6c4ad71	Hur mycket text modellen kan hantera samtidigt. Ett token är ungefär tre fjärdedelar av ett ord. Äldre meddelanden exkluderas när ett samtal överstiger detta.
+d945d814	Inte publicerad
+fb4932f7	SVAR
+8f79e623	Svar du har mottagit i alla konversationer.
+9f2cd159	DRIFTTID
+d23e5a32	Hur ofta denna leverantör svarade under de senaste sju dagarna. Dina egna internetproblem räknas också.
+d810d104	Inte mätt ännu
+bd304b41	KONVERSATIONSSTATISTIK
+c7555221	Totalt antal konversationer
+ef6d2a10	Konversationer sparade på denna dator.
+c69dc346	Utbytta meddelanden
+9cb953d0	Dina meddelanden och svaren tillsammans.
+429eaf67	Genomsnittlig svarstid
+1cf2e12e	Tid från sändning till komplett svar. Lokala modeller på en långsam dator ökar den. Väntan på ditt godkännande räknas inte.
+e89ce9d2	Framgångsfrekvens
+91462981	Andel förfrågningar som avslutades med ett svar.
+5848d53a	{name} AI ASSISTANT
+6b18eb55	PRIVAT, RADERAS VID STÄNGNING
+9aff19c9	Ny privat konversation
+cca14405	En konversation som inte sparas. Den raderas när NEXUS stängs.
+76ec545e	Smal eller bred sidopanel
+e686d5b2	NEXUS är offline och övervakar ditt system. Lokala modeller fungerar fortfarande.
+7295751c	NEXUS övervakar ditt system. Ställ in en AI-modell för att börja prata.
+fc7c69ca	NEXUS övervakar ditt system. AI-leverantören är överbelastad ett ögonblick och kontrolleras igen automatiskt.
+13c9974f	NEXUS är online och övervakar ditt system. Redo att hjälpa, svara och få saker gjorda.
+8ea4428e	NEXUS övervakar ditt system. AI-modellen startar när du frågar något.
+3e53ba9a	DITT AI-KONTROLLCENTER
+b8b71563	SYSTEMET ÄR OFFLINE
+843884ef	SYSTEMET ÄR ONLINE
+22cf4ca0	TIDSLINJE
+bb627aef	Tidsram
+ed653c72	Ingenting planerat.
+dc102cf9	Starta en uppgift
+496159f1	Diskaktivitet
+813ebaea	SYSTEMÖVERVAKNING
+924010f2	Öppna system
+0431087a	Resursförlopp. CPU nu {cpu}, minne {mem}, disk {disk}, nätverk {net}.
+9b6c02ea	SNABBKOMMANDON
+02a0823e	SENASTE KONVERSATIONER
+fc94ca24	Inga konversationer än
+cb8a64fd	Fråga NEXUS vad som helst nedan för att starta en.
+740f2048	Användning
+c33e4eae	MINNE
+cf150a46	LAGRING
+eef6e76e	BATTERI
+54ddeb72	Ansluten
+dd1d5397	Ingen batteri
+292f32e3	Alla kort är dolda
+b6f603d9	Stad för väder
+7eef5196	För daglig briefing. Namnet skickas till Open-Meteo när vädret visas.
+2e4705a5	Till exempel Lissabon
+508a5841	Språk och plats
+00c560ff	Över 200 språk, från Afar till Zulu.
+bb8d1b9f	Tidsformat
+a9cbac3a	Din assistent
+2db11ae8	Assistentens namn
+6277ad5a	Visas i konversationer. Det talade uppvakningsordet förblir ”Nexus”.
+7fc37623	Svarstil
+c0cc603d	Balanserad
+63dd1ab9	Kort och koncist
+1d9e429e	Vänlig
+f838ade2	Professionell
+931c451c	Tålmodig lärare
+a9952b88	Kreativ
+0a8987c5	Föreslå fortsättningssätt
+2b11376b	Små knappar under senaste svaret.
+ab8e924a	Starta
+bd01d08f	Första skärmen
+11f6d87b	Översikt
+da502cc7	Assistent
+8f3184bc	System
+4f5b380d	Startanimations
+bf2098b8	Starta med Windows
+42ab5b28	Starta dolt i systembakgrunden
+edc84236	Gäller när NEXUS startar med Windows.
+031cea9e	Fortsätt köra när fönstret är stängt
+6638e314	NEXUS stannar i systembakgrunden, så påminnelser fortsätter att fungera.
+f6d019f2	Windows-aviseringar
+ada3127a	Meddela mig när ett svar är klart i bakgrunden
+4ef0ddc5	Ljud
+07ca54f5	Tysta toner för meddelanden, lyssnande och timrar.
+478503eb	Guide
+e330a337	Ansluten. {n} modeller tillgängliga.
+7d1bdd28	LOKALT
+7ce203fe	STANDARD
+99de775b	Dess anslutningsinställningar och sparade API-nyckel raderas. Samtalen sparas.
+6c7ad6ab	Blockerat av lokal-endast-läge.
+27e7d69c	Slutpunkt
+17e29b94	sparad i Windows Credential Manager, slutar med {k}
+967a8349	Ange en ny nyckel för att ersätta den
+9dfa5840	Klistra in din nyckel
+e0f3b6b7	Testa anslutning
+8be4effe	Ta bort nyckel
+0f070a17	Standardmodell
+a37c3866	Välj...
+76898de6	Denna leverantör publicerar inga kapaciteter. De uppskattas från modellnamnet.
+274f2b7d	Leverantörer
+c599a550	Online-leverantörer tar emot meddelanden, filer och verktygsresultat från konversationer som använder dem. Lokala leverantörer behåller allt på denna dator.
+dff28088	När en modell inte kan svara
+34115895	Byt automatiskt till en annan modell
+69218e59	En online-modell följs av upp till fem andra online-modeller från dina leverantörer, ingen av dem dyrare, och sedan av modellerna på denna dator. En lokal modell följs endast av andra lokala, så en privat konversation går aldrig online. Varje svar anger vilken modell som skrev det.
+5afedad7	Generering
+46808f2f	Tänkningsansträngning
+75fba398	För modeller som resonerar. Högre är långsammare och mer grundlig.
+eca203d3	Modellstandard
+b1dd9521	Låg
+09be5f96	Medel
+be0a061d	Hög
+47e978a9	Lägre är mer förutsägbart. Ignoreras av modeller som inte accepterar det, inklusive nuvarande Claude-modeller.
+68afc509	Längsta svar
+8b88de0b	Personlighet och instruktioner
+95a14352	Läggs till i varje konversation.
+b2f589a8	Exempel: Svara kortfattat. Förklara kod steg för steg.
+b6e0937b	NEXUS:s lätta motor
+de4b2e45	Ett tryck installerar allt ett privat modell behöver. Det är mycket mindre än andra program för lokal AI.
+543a0e8c	REKOMMENDERAD
+315033ef	AKTIV
+1caf5a04	Ni kan installera det igen när som helst.
+6b93c9d0	Installera ({s})
+b3041acc	Installera {m}?
+0d692689	Detta laddar ner cirka {s} från den officiella Ollama-biblioteket.
+37d5b10f	Detta laddar ner modellen från den officiella Ollama-biblioteket.
+9b2951ac	NEXUS testar sedan den med en fråga och gör den till er aktiva modell. Genom att installera den accepterar ni dess licens.
+81789fcb	Ollama, programmet som kör den, finns inte här än. NEXUS installerar det först (cirka 2 GB mer).
+b50cbd40	Installera
+d300f7e8	{m} är nu den aktiva modellen.
+ff796ccb	LÄTTVIKTIG
+469a199d	BALANSERAD
+ca33a2ac	HÖG KVALITET
+10605a1a	Utmärkt passform
+31953d77	Bra passform
+72b219ab	Kommer att vara långsam
+4e6387ed	Inte tillräckligt med minne
+fa0d176a	Denna dator
+84e9f1ae	minne
+8b702f7d	{n} ledigt på disk
+ab211074	Andra program för lokal AI
+0ca9419a	Körande, {n} modeller
+8102634d	Installerade, inte körande
+538c8aac	Inte installerat
+ee3fbfc3	Installera Ollama?
+18e5cb12	NEXUS laddar ner den officiella installatorn från Ollamas GitHub-utgivningar (cirka 2 GB), kontrollerar dess publicerade kontrollsumma och signatur, och installerar den för ditt användarkonto.
+8cbb7b03	Starta dess lokala server i LM Studio.
+1f01df71	Sök igen
+a42aa979	Installerade modeller
+53cda880	LADDAD
+3039287f	Uppdatera {m}
+e4b332b9	Detta frigör {s}. Andra applikationer som använder Ollama kommer också att förlora modellen.
+2c21b76b	Inga lokala modeller än
+51e79839	Välj en nedan. Det fortsätter att fungera utan internetanslutning.
+d63d793b	Modeller använder {s} på disk.
+3cd449ee	Rekommenderas för denna dator
+6964bb19	Ladda ner
+1206391b	Behövt minne
+5e828386	Förväntad hastighet
+5aea8c26	cirka {n} tokens/s
+540c172d	Funktioner
+bde64e3e	Text
+58c031d4	Licens
+68a76241	Installerad
+7f26d281	Hastigheten är en uppskattning baserad på typisk minnesbandbredd, inte ett mått.
+8bdedc96	Visa endast rekommendationer
+8e4ffdf2	Visa alla förslag
+5e5fd281	Annat modell, till exempel qwen3.5:9b
+e7f0c23f	Namn på annan modell
+8ad6f041	Modellfiler
+a4868d0a	GGUF-filer i dessa mappar kan läggas till i Ollama. LM Studio:s mapp inkluderas automatiskt.
+25cbc9cf	{m} har lagts till.
+de73bb88	Lägg till mapp
+756aa7cb	Körning
+b4b0971e	Starta Ollama automatiskt
+9e9a559e	Endast när en lokal modell är aktiv. NEXUS stoppar den igen när den stängs, om den inte redan kördes.
+3baff198	Kontextlängd
+34fd903d	Hur mycket av ett samtal en lokal modell kan se. Mer kräver mer minne.
+efbf31af	Behåll modell i minnet
+af943fd0	Ladda ur direkt
+acec3801	5 minuter
+80e4b47f	30 minuter
+dbed26fe	2 timmar
+c303739d	Tills stängs
+6a49a9ec	Grafikaccelerering
+dd3fdb18	Automatisk passar de flesta datorer.
+616a6784	Automatisk
+0dfb88f7	Processor endast
+0fde0947	Allt på grafikkortet
+1a29ff2a	Färger
+a6478e7c	Storlek
+6be1467a	Även med Ctrl och musens hjul, Ctrl+Plus och Ctrl+Minus. Ctrl+0 återgår till 100%.
+5a602a59	Endast bokstäverna. Layouten gör plats för dem.
+8f067d51	Endast symbolerna, överallt i NEXUS.
+cb2d14ec	Bredd på meddelanden
+b89ead86	Kompakt
+77501a0a	Bred
+f0582e90	Full bredd
+e3b6de70	Ljus och rörelse
+fd560de5	Glowintensitet
+47318a8a	Animationer
+a8f2bb22	Glob
+45622416	En stilla glob använder nästan ingen energi.
+361987ac	Hög kvalitet
+6dbf9171	Stilla
+0dc6b4aa	Av
+d612af87	Använd grafikkortet för ritning
+f628ca7b	Träder i kraft efter omstart. Stäng av endast om du ser skärmfel.
+4bdd75bd	Öppna den smala sidopanelen när pekaren är över den
+100f224d	Den ligger över sidan medan pekaren är på den. Pilen i dess nedre ände gör den alltid smal eller bred.
+a7193e70	Förklaringar vid pekaren
+ac082215	Vad en knapp eller ett kort gör, visas efter ett ögonblick.
+e47e61ec	Namn och förklaring
+25feaf9f	Endast namn
+7ea7cae3	Dölj det du inte behöver. De andra korten tar utrymmet. Du kan också använda de tre prickarna i ett korts hörn.
+5fc82bb3	Visa alla kort som avsett
+5ee7339b	Läsa
+31025b84	Typsnitt
+91e722fb	Atkinson Hyperlegible och OpenDyslexic är utformade för att vara lättare att läsa.
+18785ad8	Den snabba bruna räven hoppar över den lata hunden. 0123456789 Il1 O0
+8ce30f97	Radavstånd i meddelanden
+a0514ee8	Se
+dc2a9fd1	Hög kontrast
+d08884fc	Starkare text och ramar.
+8ad9dc33	Färgseende
+276dc1a9	Ändrar färger som har en betydelse, till exempel fin, varning och fel. En ikon eller ett ord säger alltid samma sak.
+0016ab68	Standard
+7dc4c36b	Rött och grönt är svårt att skilja åt
+49708981	Blått och gult är svårt att skilja åt
+5d8bc8e3	Inga färger
+54dd77bd	Enkla ytor
+3ccbf5b1	Utan gradienter, mönster och glöd.
+a2f54b86	Understryk länkar
+5bc7ddc7	Stark fokusram
+cf069942	En tjock ram runt kontrollen tangentbordet är på.
+fea805ef	Flytta och tryck
+aed7ecc7	Minska rörelse
+e040873f	Större knappar
+d5e1f3fd	Enklare att trycka med skakig hand eller finger.
+3a94a993	Mikrofonknapp
+9fb4a441	Tryck en gång, stoppar efter en paus
+e2057a1e	Hör- och skärmläsare
+58e14769	Meddela svar till skärmläsare
+8785ccf3	Blinka fönstret för svar och påminnelser
+2912451c	En mjuk blinkning istället för ett ljud.
+2f317917	Återställ denna sida
+25d74f47	Windows tillgänglighetsinställningar
+8811c2c5	De naturliga rösterna online kräver Microsoft Edge och en internetanslutning.
+1bb24262	Laddar naturliga röster…
+71f00434	Naturlig röst
+8f034ebf	Varje språk har sin egen röst, och NEXUS ändras automatiskt. "Flerspråkiga" röster talar många språk med ett ljud.
+6803cec6	Lyssna
+a9e29342	Ingen röst hördes. Kontrollera att detta är rätt mikrofon och att den inte är tystad.
+4d35eae3	Testa mikrofonen
+6dc366e1	Säg något. Endast en röst räknas, inte brus.
+f3439f53	Visar vad NEXUS hör och vilka ord den förstår. Inget skrivs eller skickas.
+1c03065f	Naturliga röster på denna dator
+089a1e9d	De talar utan internet, och texten stannar här.
+a7a0c357	Ingen online röst talar detta språk, så denna används istället. Dess licens tillåter privat användning, inte kommersiell.
+3da845b1	Används när ingen online röst kan nås.
+eff6082b	Engångsdownload av {s}, verifierad med checksumma.
+c7d4240e	Du kan ladda ner denna röst igen när som helst.
+3f50f8aa	{name} (online)
+92b8d84e	{name}, inte ansluten
+2ec7f940	Med en gratis Gemini-nyckel kan Google använda inspelningarna och texterna för att förbättra sina produkter.
+9c17ca94	Anslut Gemini, OpenAI eller en kompatibel tjänst för att använda online röster i många språk. Gemini har en gratis nivå.
+d66582c3	Claude har ingen tjänst för att höra eller tala. Den kan fortfarande svara: en annan leverantör eller denna dator gör lyssnandet och läsningen.
+db61155b	Motor
+39e9b73e	Nu: {name}.
+7d16e2ca	denna dator
+7f5bc43b	Använder automatiskt din online-leverantör när din modell är online, och denna dator när din modell är lokal.
+f3863567	Din röst känns igen på denna dator och inspelningen raderas omedelbart.
+9ca2ef35	Inspelningar skickas till {name} med din API-nyckel.
+1d1df8ac	På denna dator (Whisper)
+93cb943f	Talspråk
+c6b73371	Den offline-motorn känner inte till detta språk. Välj en online-motor för det.
+5c6bf62e	Ett tips för svåra inspelningar. Automatiskt är oftast rätt.
+c1ba092b	Upptäck automatiskt
+c965fc46	Namn och ord som NEXUS ska känna till
+8ce5b5a4	Namn på personer, platser och företag, eller speciella termer. Taligenkänningen skriver dem då korrekt. Separera dem med kommatecken.
+ea63bb18	Till exempel: Uwimana, Nyabihu, Irembo
+33770061	Talenkänningskvalitet
+1609ab70	Snabbt (32 MB)
+41159b19	Balanserat (60 MB)
+aec54bc1	Exakt (190 MB)
+62b3b770	Offline talmotor
+b73b1bf0	Engångsdownload av {s} från whisper.cpp-projektet, verifierad med kontrollsumma.
+380be901	Tillåt åtkomst en gång för att se enhetsnamn.
+70dc49e3	Windows standard
+7551c8f2	Tillåt mikrofon
+9eba82c1	Skicka så snart jag slutar tala
+fc38d3b2	Annars väntar texten i meddelandefältet, så att du kan korrigera den.
+e19ef2bb	Lyssna så snart talfönstret öppnas
+a43a5a9e	Annars öppnas fönstret tyst, och rundknappen aktiverar mikrofonen.
+33fbe1c9	Rensa dikterad text
+2d6908d9	Diktat till andra program: fyllnadsord och misstag tas bort, skiljetecken läggs till. Orden skickas till din AI-modell för detta.
+a03834a7	Lyssna efter "Nexus"
+ab9a485b	Avstängt som standard. Kräver motorn på denna dator. När den är på förblir mikrofonen öppen när fönstret är synligt, en banner indikerar detta, och taligenkänning sker endast på denna dator.
+8e562ff4	Hålla mikrofonen öppen?
+bf38824d	NEXUS lyssnar kontinuerligt medan fönstret är synligt och agerar på fraser som börjar med "Nexus". Ljud lämnar aldrig denna dator.
+65a0c5a7	Slå på
+ed85a7d4	Talutgång
+42ff2852	Skriv samtidigt som du talar
+bfe248dd	Talet börjar först och texten visas när den talas. När det är av visas texten direkt och talet följer.
+37d2bc37	Röst från
+265ef45c	Naturliga online-röster
+609adfd1	Mer än 300 röster i över 70 språk, gratis och utan gräns. Texten som läses skickas till Microsoft.
+1b328b49	Svar skickas till {name} att läsas upp.
+6a929997	De röster du har laddat ner talar. För andra språk används en Windows-röst.
+c5fdb6a6	Röster installerade i Windows. De fungerar offline.
+ab7fe202	Gratis nycklar tillåter cirka 10 talade texter per dag per modell. Därefter talar de naturliga online-rösterna.
+4b1642fc	Windows (offline)
+6dbdf7cf	Den talar språk som texten själv.
+fd7754d7	Reservröst från Windows
+df9f34c2	Automatisk följer språk i texten.
+0923f971	Talar endast utan internet, och endast texter på sitt eget språk.
+7c24525d	Hej, jag är NEXUS. Så här låter jag.
+60b853ce	Lyssna på ett exempel
+4ca14ea5	Fråga alltid
+546d19d2	Tillåt
+ae175fb4	Fråga först
+24248a89	Hitta en åtgärd
+563782a8	{n} åtgärder
+2ed1652c	Hela gruppen
+b9a8ef98	Blandat
+11d739d5	Ingen åtgärd matchar.
+872614fd	Var dina data hamnar
+045c0837	Konversationer, uppgifter, anteckningar och historik sparas i en databas på denna dator. NEXUS har ingen telemetri och inget konto. Det ansluter till internet endast för uppdateringar från GitHub, nedladdningar du ber om, vädret om du anger en stad, webbsidor du godkänner och online AI-leverantörer du lägger till.
+fd36c85c	Lokalt-endast läge
+20a4ae31	Blockerar alla online AI-leverantörer, online tal, väder och läsning av webbsidor.
+b075ef94	Spara konversationer
+d0fa1eb4	När det är avstängt raderas nya konversationer så snart NEXUS stängs.
+25267743	Radera gamla konversationer och aktivitet
+badf87cb	Fästade konversationer sparas.
+e2a215ff	Efter 7 dagar
+1576b3e3	Efter 30 dagar
+4360f3d5	Efter 90 dagar
+604b3367	Efter ett år
+5d91b930	Detaljerad lokal logg
+17d44ecc	Lägger till tekniska händelser i en loggfil på denna dator efter omstart. Innehåller aldrig meddelanden eller nycklar och skickas aldrig någonstans.
+f999f591	Åtgärder assistenten kan utföra
+1f3fd471	Tillåt skrivbordsåtgärder
+d88a19dd	Modeller kan endast begära de åtgärder som listas här. De kan inte köra kommandon.
+2f3e9195	Åtgärder som läser dina filer frågar också först när den aktiva modellen är online, om du inte väljer Tillåt.
+f276bc66	Godkända mappar
+d5af2699	Assistanten kan hitta och läsa dokument endast i dessa mappar.
+3a50d3b8	Uppdatera index
+a963c300	Använd mina dokument i svar
+668a7527	Lägger till matchande utdrag i frågor för lokala modeller. Online-modeller måste fråga via sökåtgärden.
+f21f8605	Använd sparade fakta
+4f8bf5e2	Inkluderat i varje konversation, även med online-modeller.
+3be22f29	Glöm {name}
+e7143122	Något NEXUS bör komma ihåg
+d5fd049c	Nytt minne
+0819f3fe	Dina data
+6f95eb47	Backup skapad.
+6ca9123b	Säkerhetskopiera
+35d26c51	Återställa en säkerhetskopia?
+ce8ea291	Nuvarande data ersätts av säkerhetskopian. En kopia av nuvarande data sparas bredvid databasen.
+6862b8cb	Säkerhetskopia återställd.
+f04bbb8e	Data exporterad.
+404fa8ca	API-nycklar ingår aldrig i en säkerhetskopia eller en export.
+40e02810	Mätvärden
+db4a474f	Uppdatera var
+57f57877	Långsammare när fönstret är dolt.
+f386ffc0	1 sekund
+2f1f87cc	2 sekunder
+1c820e4d	5 sekunder
+a339de11	10 sekunder
+41d7390f	Behåll historik i
+7a572af9	30 dagar
+2d8a9817	90 dagar
+4d0a98a5	1 år
+32a7a3ed	Temperaturenhet
+18996e5e	Varningar
+0f921e77	Varna mig vid hög användning
+3250426a	Efter att ett gränsvärde har överskridits för flera mätningar, högst var 15:e minut.
+dd19dd97	Batterinivå under
+69df60e9	{keys} används redan för "{name}".
+8d1cd927	Överallt i Windows
+8162fd5b	En liten assistent utan fönster som startar med Windows och väntar på genvägarna för första gruppen. Den använder några megabyte och går aldrig online.
+31eaddb7	Kortkommandon
+4df217bf	Välj en genväg, tryck sedan på de nya tangenterna. Esc avbryter och Backspace tar bort den.
+a654c070	{name}: {keys}. Ändra
+ada7afdb	Ingen nyckel vald
+43b9018e	Tryck på tangenterna...
+5773f7ab	Version {v}
+63be0742	Gratis programvara under MIT-licensen.
+c1d51dea	Byggt med Tauri, Rust, React och SQLite. Typsnitt: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible och OpenDyslexic (SIL Open Font License). Landdata: Natural Earth. Väder: Open-Meteo. Växelkurs: Exchange Rate API.
+611eac08	INSTÄLLNINGAR
+307810fe	SYSTEMKONFIGURATION
+1f55080b	Processor och minne de senaste minuterna
+c5e5225a	Historieomfång
+af91da8c	5 min
+0c43fb4a	1 timme
+27b1b222	6 timmar
+42929680	24 timmar
+ab3b31c9	SYSTEMAKTIVITET
+5d18728d	Systemaktivitet. CPU {cpu}, minne {mem}.
+dcf35875	Inte tillgängligt
+77562bd0	REALTIDSDATA OM HÅRDVARA OCH SYSTEM
+25d5553a	CPU-ANVÄNDNING
+671654ae	Hur upptagen processorn är, dess nuvarande hastighet och antalet kärnor.
+3a66edf3	{n} Kärnor
+3dbd7fb5	MINNESANVÄNDNING
+775a137e	Arbetsminne i bruk. Att stänga program eller webbläsarflikar frigör det.
+f7e18aed	LAGRINGSANVÄNDNING
+02ae0501	Använt utrymme på alla inbyggda enheter tillsammans.
+dc1bf35c	Batteriladdning. Återstående tid är en uppskattning från Windows.
+06bf3609	{t} kvar
+924fa7cf	LIVE SYSTEMSTATISTIK
+0f3f0437	CPU-temperatur
+308481eb	Många datorer meddelar inte sina applikationer sin temperatur. Då visas ”Inte tillgängligt”.
+cecfab27	GPU-Belastning
+64d891ac	Hur upptagen grafikkretsloppet är.
+888978d3	Data som denna dator tar emot per sekund.
+bdbd2202	Data som denna dator skickar per sekund.
+2cf11bb1	Tid sedan Windows startades. Med snabbstart nollställs det inte vid avstängning, bara vid omstart.
+aeba40c4	Disk
+b6bcc402	SYSTEMINFORMATION
+8d7865d4	HÅRDVARUÖVERSIKT
+c920690f	Kontrollera hälsa
+1f67270d	Laddning, status och återstående tid.
+04479d2d	Adress, hastighet och anslutning.
+98726176	Alla körande program med deras användning av processor och minne.
+62318bc5	Varje enhet med dess använda utrymme.
+0226e9e2	Temperaturer som denna dator rapporterar.
+956decfc	DU
+fcaf67ee	Ett meddelande kan innehålla 10 filer. {n} utelämnades.
+399e986d	Uppgifter
+e23d5661	Arbetsflöden
+a1ce26bb	Alla konversationer och meddelanden
+81739389	Händelseström och systemloggar
+5d57dc6c	Inklusive avslutade uppgifter
+61638f38	Anteckningar och påminnelser
+ad99ce8c	Allt sparat i arbetsområdet
+16819a90	Alla kalendrar och händelser i NEXUS. Originalen finns någon annanstans.
+810db216	Minnen
+e566cca0	Fakta du bad NEXUS att komma ihåg
+2c1c9b21	Prestandahistorik
+945327be	Diagram och tillgänglighetsloggar
+c3fb3b97	Dina sparade arbetsflöden
+872b8c91	Mappbehörigheter
+32c1fbf8	Godkända mappar och deras index. Dina filer förblir.
+e375ac4d	API-nycklar
+fe543d1f	Nycklar för AI-leverantörer och plugins i Windows Credential Manager
+29c4a44b	Sparade prompts
+5a036285	Dokument
+57c563e8	Sparade meddelanden
+84e32d8d	Kontrollera systemet
+84fa379e	Öppna en applikation
+b46d8d1c	Applikationsnamn
+fd63ae2f	Öppna en webbsida
+afeeaa0e	Visa ett meddelande
+ae0ed984	Meddelande
+c1dc4680	Anteckningstext
+0bd501c0	Väntar
+4a58cb50	Fråga AI-modellen
+0f66d0bc	Allmänna inställningar
+847d7bcb	Tillägg
+97f872ff	Ställ in AI:n
+5561fd0b	Allmänt
+cf366415	AI-leverantörer
+efcebd62	Lokala modeller
+31018b9f	Utseende
+2a273ae4	Kort
+84b3d09f	Tillgänglighet
+bfb3269c	Integritet och säkerhet
+f0f9fcca	Systemövervakning
+ba51bd57	Kortkommandon
+58e096de	Om
+56fc6dd7	Öppna NEXUS och prata
+c26025c3	Fråga om vad som visas på skärmen
+b5b7e33f	Fråga om den kopierade texten
+f6f67a95	Skriv en anteckning
+6b49912e	Visa daglig sammanfattning
+1656a1fd	Börja fokusera
+b3bce04a	Visa systemmonitor
+4f4db3c5	Spara skärmdump
+3c50939b	Stäng av eller slå på ljud på datorn
+65a889dd	Spela upp eller pausa musik
+e76273f8	Håll det aktuella fönstret överst
+5465ae9b	Tysta NEXUS
+33c82551	Diktatera i vilket program som helst
+c8419135	Förbättra eller översätt markerad text
+3e566b14	Gå till meddelandefältet
+43caddd2	Avbryt svaret
+49da178f	Nästa konversation
+7b9fb24f	Föregående konversation
+25e35b4a	Början av konversationen
+47217d0b	Slutet av konversationen
+cd8d7208	Döp om denna konversation
+139aca38	Fäst eller avfäst denna konversation
+33489075	Flytta denna konversation till en mapp
+e642f6e8	Exportera denna konversation
+14245dc1	Ta bort denna konversation
+fb27c31e	Välj en modell
+417855e4	Jämför två modeller
+bfc5594d	Senaste svaret
+19c5ce65	Kopiera det senaste svaret
+c5bc5f87	Svara igen
+624fea78	Redigera mitt senaste meddelande
+e4d4aba1	Spara det senaste svaret
+c25cf78c	Gör om det senaste svaret till en anteckning
+db4a7269	Gör om det senaste svaret till uppgifter
+7974ac7c	Förgrena från det senaste svaret
+24a77d97	Be om en kortare version
+5a3b6e42	Be om en enklare version
+87be5867	Be om mer detaljer
+abf7bb7b	Fråga vad jag ska göra härnäst
+f54ca7ea	Översätt det senaste svaret
+897a42e1	Läs det senaste svaret, eller stoppa
+3447d386	Prata snabbare
+fcdf16f4	Prata långsammare
+3130164c	Nästa skärm
+4b3d5e0c	Föregående skärm
+790a7b52	Inställningar för AI-leverantörer
+ac9fc4d9	Inställningar för lokala modeller
+d448074c	Inställningar för röst
+449d1f50	Inställningar för utseende
+ae9f643f	Inställningar för tillgänglighet
+30397bc4	Inställningar för integritet och behörigheter
+66484de5	Inställningar för genvägar
+57e2ad87	Sök dokument
+f5424f0e	Daglig sammanfattning
+f4667182	Kör systemkontroll
+c1fd9977	Sök i aktivitet
+0acf4d25	Större text
+3c9ae792	Mindre text
+58e87445	Normal text
+eac83670	Större ikoner
+661db54d	Mindre ikoner
+a2fb147c	Visa eller dölj höger kolumn
+8c1263ec	Sidopanel till andra sidan
+040f5d20	Låt sidopanelen vara fri
+7a636063	Sätt tillbaka alla kort på plats
+4edbbee0	Helsskärm
+4c3849e8	Ljus eller mörkt
+5ff61736	Nästa accentfärg
+34adf28d	Hjälp och fönster
+0cc81925	Kontrollera uppdateringar
+eedb922d	Avsluta NEXUS
+ca646d3d	Lägger till en uppgift i din tidslinje, med tid om du vill.
+070a37e9	Öppna kalender
+2887b6e6	En månadsvy med dina uppgifter och påminnelser.
+cabd73a1	Letar efter en nyare NEXUS och installerar den.
+45fd2802	Välj vilken lagrad data du vill ta bort. Inget tas bort förrän du bekräftar.
+14cc38df	Kör arbetsflöde
+ae3fdabb	Flera steg med ett klick, till exempel att öppna programmen du arbetar med.
+d224f856	Uppgifter, påminnelser, väder och datorns status på en sida.
+5c8ca8c6	En nedräkning som håller tillbaka notiser medan du arbetar.
+74649ced	Antecknar vad som sägs i ett samtal eller en lektion och sammanfattar det.
+45bd6108	Hur du använder NEXUS, räknat på denna dator endast.
+a65ddba7	Ett betyg med råd för lagring, minne och batteri.
+4ef446ac	Alla dina anteckningar.
+bec38742	Alla dina påminnelser, engångs eller återkommande.
+00ff0a02	Privat chatt
+5048747d	Ett samtal som raderas när NEXUS stängs.
+c5d04190	Ställer samma fråga till två modeller och visar svaren sida vid sida.
+02f6f529	Söker i texten i filer i de mappar du har tillåtit.
+3a1f9136	Alla tangentkombinationer på en sida.
+791615f3	Visa eller dölj korten på varje skärm.
+0f98b6e9	Skriv ner en tanke på en rad.
+118cf5ef	Körande program med deras användning av processor och minne.
+b7bd08ab	Windows-inställningar
+d6f966e0	Öppnar Windows-inställningarna.
+c6e978e5	Svar skrivs medan rösten talar.
+8ac3cc5b	Svar skrivs samtidigt, rösten följer.
+842564b8	Lyssning efter "Nexus" är på.
+e36084f2	Lyssning efter "Nexus" är av.
+943157aa	Hög kontrast är på.
+5430565c	Hög kontrast är av.
+3f94851b	Välkommen och jordklot
+263b28f3	Hälsningen, jordklotet och om NEXUS är redo.
+82025830	Aktivitetsflöde
+4dbc1681	De senaste sakerna NEXUS och du har gjort. Klicka på en rad för detaljer.
+16b8639d	Hur upptagen processorn är just nu. Linjen nedan visar den senaste minuten. Korta toppar är normalt.
+231ee12a	Hur mycket arbetsminne som används. Över 85% kan datorn bli långsam.
+60230054	Hur fulla drivrutinerna är. Windows behöver cirka 10% ledigt utrymme för att fungera bra.
+dc33ec2f	Batteriladdning och om datorn är ansluten.
+98f1f460	Tidslinje
+2cf07fc4	Dina uppgifter med tid och status. Klicka på en för att öppna uppgiftslistan.
+c311652a	Systemövervakning
+5ea19b41	Processor, minne, disk och nätverk under de senaste 24 timmarna. Streckade delar är tider då NEXUS var stängd.
+77c3ddea	Snabbkommandon
+40c0f799	Knappar för vad du ofta gör. Pennan låter dig välja vilka som ska finnas här.
+31e5f07e	Senaste konversationer
+064d2405	De konversationer du använde sist. Klicka på en för att fortsätta den.
+19a1e6eb	Kommande
+2bd351f9	Påminnelser och uppgifter med tid, nästa först.
+97299e21	Dina senaste anteckningar. Skriv en rad och tryck Enter för att lägga till en.
+ade796d8	Ett betyg från lagring, minne, batteri och upptid, med råd när något behöver vård.
+df3544d0	Meddelandefält
+1c7d3699	Raden längst ner där du frågar NEXUS.
+1a7da36d	Höger kolumn
+a235bc87	Alla kort bredvid konversationen. Dölj dem för att ge konversationen hela bredden.
+cb01996c	AI-kärnstatus
+2f4fcdb8	Modellen som svarar, hur mycket text den kan hantera åt gången och hur tillförlitligt dess leverantör har svarat.
+b01fff81	Konversationsstatistik
+9d17972b	Antal över alla dina konversationer. De små linjerna visar de senaste dagarna.
+e9ec213f	Snabba åtgärder
+e336b511	Knappar för de vanligaste stegen.
+146543cd	Meddelanden du markerat med en stjärna. Klicka på ett för att öppna konversationen.
+e02bf3da	Liveläsningar av denna dator, uppdateras varannan sekund.
+8c2b352f	Live systemstatistik
+4d93869d	Temperatur, grafik, nätverkshastighet och hur länge datorn har varit igång.
+38294329	Systemaktivitet
+b17199ff	Processor och minne över tid. Streckade delar är tider då NEXUS var stängt eller datorn var i viloläge.
+589d7e42	Systeminformation
+ca864916	Vad denna dator består av.
+ab581834	Hårdvaruöversikt
+3c81ae0d	De fyra huvuddelarna i översikt.
+3208576f	Systemloggar
+93dc5ba9	Tekniska händelser för NEXUS och denna dator.
+5e4c7441	Detaljerade vyer av enskilda delar av datorn.
+e4363a49	Toppprogram
+7aeb9145	Programmen som använder mest minne, uppdateras var tionde sekund.
+d42b516c	Enheter
+2e9e9c74	Varje enhet med dess använda och lediga utrymme.
+096006d6	Alla kort bredvid händelseströmmen.
+d56e8468	Live-aktivitetsflöde
+6448a045	Senaste händelser i kort form.
+51646526	Typer av händelser
+41eb6082	Hur de senaste händelserna är fördelade över kategorier.
+98107625	Hur upptagen processorn är just nu.
+90e24aec	Hur mycket arbetsminne som används just nu.
+88f4a237	Utrymme som används på enheterna. Linjen i diagrammet visar hur upptagen disken är, vilket är något annat.
+b9880456	Data skickad och mottagen per sekund. Linjen dras mot den mest hektiska stunden i vyn.
+3fbad1dc	SYSTEM
+9a301739	ÖVERVAKNING
+283352d2	BEFÄL
+23d5135f	AI
+0d076a45	INFO
+f9c9b96c	UPPGIFT
+7927e7a8	ARBETSFLÖDE
+1c3385b4	UPPDATERA
+ef0255cf	VARNING
+df22b531	FEL
+a3253616	Andra program
+d76345b8	Dator
+8baa99d9	Ljud och media
+9bd8c631	Skärm
+f7f55b38	Program och fönster
+68f399b1	Urklipp
+e71d1b30	Filer
+77b65199	Uppgifter och tid
+df886653	Minne och historik
+d63c77c9	Siffror
+c5d671c5	Textverktyg
+c03e1a31	Datum och tider
+2f16973d	Fönsterlayout
+ff208777	Sammanfatta denna fil i några tydliga punkter.
+414eb5b3	Sammanfattning
+ac2315c4	Vilka är de viktigaste fakta, datum och siffrorna i denna fil?
+943e41d3	Viktiga fakta
+a8ef64f0	Vad ska jag göra härnäst baserat på denna fil? Gör en kort lista.
+cf2e345d	Vad kan jag göra
+3b95efe6	Ställ fem frågor som testar om jag har förstått denna fil, en efter en.
+b0de93b2	Testa mig
+99127ffc	Förklara
+c2691d0c	Förklara detta med enkla ord.
+09e3934f	Sammanfatta
+2057ce30	Sammanfatta kortfattat.
+a66c7023	Översätt detta. Om det är på mitt språk, översätt det till engelska.
+2d3fc191	Korrigera
+420476b5	Tydligare
+397967e6	Kortare
+58f93379	Vänligare
+f70acc6b	Mer formellt
+d1ca83c7	Svara
+68cbafe3	Datorljudet kan inte höras, endast mikrofonen.
+653e722f	Mikrofonen kan inte användas, endast datorljudet. Tillåt det i Windows integritetsinställningar.
+d20592de	Ingen talning upptäcktes.
+c2a1ff88	Kinyarwanda
+1b9ae0bb	Engelska
+7cbd6ca5	Franska
+f39adbfe	Swahili
+b819825b	Spanish
+11100833	German
+e6d67d5c	Portuguese
+f039952b	Italian
+d7e15c29	Arabic
+a2cb55b3	Hindi
+47592386	Russian
+4fbe5a5d	Ukrainian
+b94e7b5b	Turkish
+aaf50d6c	Polish
+8a4d7e60	Fyra skärmar
+ed3c0f44	Instrumentpanel, Assistent, System och Aktivitet. Ctrl+1 till Ctrl+4 växlar mellan dem.
+ef0c6fa3	Fråga var som helst
+c428afd9	Skriv här på vilken skärm som helst. Ett slash visar kommandon, och filer kan enkelt släppas.
+6dc624f7	Prata istället för att skriva
+dd638c8f	Tryck, prata och pausa. Rösten kan vara din onlineleverantör eller fungera offline.
+047dbc7c	Ett klick för frekventa saker. Pennan låter dig välja dina egna sex.
+3386d051	Din dator i ett ögonkast
+35faac49	Levande läsningar. Ta vilket kort som helst genom dess titel för att flytta det, och släpp det där du vill.
+995ef107	Hitta allt
+11371646	Samtal, anteckningar, uppgifter, dokument och alla kommandon. Ctrl+K öppnar det.
+3a83853c	Ditt foto, ditt namn och alla inställningar.
+5f1ae8cb	NEXUS förbereder sig
+e47219f5	Den letar efter vad som saknas vid varje start och gör jobbet: en gratis online-nyckel i tre steg, eller en privat modell med ett tryck.
+1549d386	Din kalender finns här
+2f6ae68c	Integrera Google, Outlook eller Apple, lägg till dina nationella helgdagar och fråga när du är ledig. Ctrl+Shift+D öppnar det.
+98eb0e13	59 är redo att användas, från recept till Telegram. Tusentals fler finns i en katalog, och ett enkelt formulär låter dig skapa din egen.
+d0c150e2	Över 200 språk
+7ff155b4	Välj ditt i Inställningar, Allmänt. Din AI-modell kan slutföra det, och du kan korrigera varje text.
+0847b779	Privata modeller svarar snabbare och bättre
+ce4663d6	En liten modell på denna dator svarar nu bara. Den hör av sig om handlingar först när du ber om något.
+1fe4d1ba	En lätt motor
+3c6acdc9	En privat modell behöver nu 28 MB för sin motor istället för 2 GB.
+1a26577d	Läs hårdvarudetaljer
+26afd92c	Processor, grafik, minne, lagring och Windows-version av denna dator.
+3adc1895	Läs nätverksdetaljer
+99b18a64	Lokal IP-adress, datornamn och nuvarande nätverkshastighet.
+721890ce	Lista enheter
+abe3e8f0	Varje enhet med dess använda och totala utrymme.
+3126615d	Kontrollera datorn
+75a51f59	Kontrollerar lagring, minne, batteri och upptid, och ger en hälsopoäng med råd.
+9588d32a	Avbryt avstängning
+37c1ad87	Avbryter en pågående nedräkning för avstängning eller omstart.
+ffe8b876	Lås datorn
+75cf8285	Låser Windows-sessionen.
+ecae7084	Lägg datorn i viloläge
+fab5fbfc	Lägger datorn i viloläge efter tre sekunder.
+df22f16b	Stäng av datorn
+74d86a07	Stänger av Windows efter en minut. Kan avbrytas under den tiden.
+3d38b6c8	Starta om datorn
+798d0818	Startar om Windows efter en minut. Kan avbrytas under den tiden.
+3a8de3f5	Töm papperskorgen
+29628081	Raderar allt i papperskorgen permanent.
+31638c50	Läs volymen
+d3cd04ed	Nuvarande ljudstyrka i procent och om ljudet är tystat.
+050ce5f8	Ändra volymen
+286463bd	Ställer in datorns ljudstyrka.
+70a5dced	Tysta eller tysta inte
+d35b5832	Slår ljudet på eller av igen.
+3c1a9e5f	Kontrollera musik och video
+09ee5a7c	Spelar, pausar eller hoppar i den aktiva spelaren.
+a0b851c5	Läs ljusstyrkan
+4d32a568	Ljusstyrkan på den inbyggda skärmen i procent.
+3011b0ad	Ändra ljusstyrkan
+d80530c2	Ställer in ljusstyrkan på den inbyggda skärmen.
+0ab4a427	Ta en skärmdump
+df8a1f69	Sparar en bild av hela skärmen i mappen Pictures, NEXUS.
+f4919a73	Visa skrivbordet
+9a44749f	Minimerar eller återställer alla fönster.
+7056de46	Lista installerade applikationer
+e74df927	Namn på installerade applikationer. Ange en del av namnet för att smalna av listan.
+a3cb9352	Lista öppna fönster
+293881a8	Titlar och program för de öppna fönstren.
+332aa3bb	Byt till ett fönster
+7200ffc6	Tar ett öppet fönster fram.
+022d4944	Stäng ett fönster
+65962d8b	Ber ett öppet fönster att stängas, som dess stängningsknapp. Programmet kan fortfarande fråga om sparande.
+5aa4afad	Öppna Windows-inställningar
+deae0a7a	Öppnar en sida i Windows-inställningarna.
+30c4204c	Sök på webben
+6f68ac60	Öppnar en webbsökning i standardwebbläsaren.
+5268f163	Läs en webbsida
+a8d9fe9c	Laddar ner en offentlig webbsida och returnerar dess text.
+4a56b758	Hämta väder
+8d2fd9eb	Aktuellt väder och prognos för fyra dagar för en stad. Utan plats använder den den i inställningarna.
+d044a8c8	Visa en plats på en karta
+cd86038f	Öppnar en karta över en plats eller adress i webbläsaren.
+61f1ea7b	Skriv ett e-postmeddelande
+742a6f58	Öppnar ett nytt meddelande i standarde-postapplikationen. Användaren granskar och skickar det.
+6a878638	Läs urklipp
+ff5a7a05	Texten som för närvarande finns i urklipp.
+2cd5a258	Kopiera till urklipp
+4b349c88	Lägger text i urklipp.
+8a38dd0b	Skapa ett lösenord
+af5d428a	Skapar ett starkt slumpmässigt lösenord och lägger det i urklipp. Själva lösenordet visas inte för modellen.
+ff3bafaa	Lista en mapp
+1f0fae33	Filer och mappar i en auktoriserad mapp. Utan sökväg listar den de auktoriserade mapparna.
+8cb5fa76	Hitta nyligen ändrade filer
+51a0dbfb	Filer i de auktoriserade mapparna som ändrats under de senaste dagarna.
+3cfbc682	Hitta stora filer
+df23623e	De största filerna i de behöriga mapparna.
+ee1a4322	Öppna en mapp
+2d7f02dd	Öppnar en känd eller behörig mapp i Utforskaren.
+ba44cf06	Skapa en mapp
+1feff17c	Skapar en mapp inuti en behörig mapp.
+c70de0d3	Kopiera en fil
+1e193dd5	Kopierar en fil till en annan behörig mapp. Inget skrivs över.
+a298b703	Flytta en fil
+8b781a0e	Flyttar en fil till en annan behörig mapp. Inget skrivs över.
+13a800be	Omdöp en fil
+59997894	Omdöper en fil inuti en behörig mapp. Filtypen förblir densamma.
+18190620	Lista anteckningar
+10673439	Titlar och ID:n för användarens anteckningar. Ange sökord.
+c91ebcaa	Läs en anteckning
+ee4589de	Hela texten i en anteckning.
+4e0739fa	Lägg till i en anteckning
+872824fd	Lägger till text i slutet av en anteckning.
+0bb86a47	Ta bort en anteckning
+bfc8aa2b	Tar permanent bort en anteckning.
+295225e0	Öppna uppgift igen
+427e33b5	Markerar en slutförd uppgift som öppen igen.
+aa9d1c9e	Ta bort uppgift
+ab0fe750	Tar bort en uppgift.
+df882556	Lista påminnelser
+c453f430	Kommande påminnelser med deras ID:n.
+ac1b172d	Ta bort påminnelse
+4b6ed0f9	Tar bort en påminnelse.
+8dcfbd2d	Starta timer
+dc114c77	Påminner användaren efter ett antal minuter.
+900cf196	Startar en fokusräknare i NEXUS och håller tillbaka dess notiser.
+1731e94e	Förbered daglig sammanfattning
+578e9db1	Dagens uppgifter, påminnelser, väder och datorns status i ett textmeddelande.
+2c04db79	Kom ihåg ett faktum
+7a8cd392	Sparar ett faktum om användaren för alla framtida konversationer.
+64118827	Glöm ett faktum
+dffec529	Tar bort ett sparat faktum. Ange orden som finns i det.
+04a7d38f	Sök tidigare konversationer
+f8b04800	Hittar tidigare konversationer baserat på ord i dem.
+d7829b2b	Lista arbetsflöden
+94a088a9	Namn på dina sparade arbetsflöden.
+7b098b7c	Öppna NEXUS-skärmen
+e70872a3	Visar en av NEXUS-skärmarna.
+cbdd2a14	Ändra utseendet på NEXUS
+5829892b	Ändrar NEXUS:s tema eller accentfärg.
+35b0f52b	Visar ett Windows-meddelande med angiven text.
+baab2b9b	Säg något högt
+af07bef6	Läser upp en viss text, endast när användaren specifikt ber om det. Svar läses upp av sig själva, så använd det aldrig för svar.
+ec0dfecf	Beräkna
+7d3fcc91	Exakt aritmetik med + - * / ^ % mod, parenteser, sqrt, rund, ln, log, sin, cos, tan, pi. Använd det för alla beräkningar.
+535897bf	Konvertera enheter
+5585fcf9	Konverterar längd, vikt, temperatur, volym, hastighet, data- och tidsenheter.
+1155482e	Beräkna dagar mellan datum
+79de782c	Dagar mellan två datum, och veckodagen för det andra. Utan start räknas från idag.
+4c5ac445	Räkna ord
+599e2220	Räknar ord, tecken, meningar och stycken, inklusive lästid.
+e403c057	Ändra versaler och gemener
+f971a454	Skriver om en text i versaler, gemener, som rubrik, mening eller som kodnamn.
+5aca648e	Sortera rader
+db8b3fdd	Sorterar textens rader alfabetiskt, eller efter värde om de är siffror.
+d45672de	Ta bort upprepade rader
+63737d4c	Behåller varje rad i en text endast en gång.
+943841f0	Hitta och ersätt i en text
+33a06770	Ersätter varje förekomst av vissa ord i en text och räknar dem.
+49f69c5e	Hitta e-postadresser
+cba45fa8	Listar e-postadresser i en text.
+e04c51ef	Hitta länkar
+4fe1cfde	Listar webbadresser i en text.
+1968b5d8	Hitta siffror
+22c4c773	Listar siffror i en text med deras summa.
+75ea5300	Städa en text
+01d98f2f	Tar bort extra mellanslag, tomma rader och osynliga tecken.
+74b372ce	Jämför två texter
+701eea95	Visar vilka rader som lades till och togs bort mellan två texter.
+45bdd6f3	Kodifiera en text
+7d7a3480	Skriver en text som Base64, URL, hexadecimal, binär, HTML eller Morsekod.
+0811c9db	Avkoda en text
+4368ca45	Läser Base64, URL, hexadecimal, binär, HTML eller Morsekod.
+d048dc12	Beräkna en kontrollsumma för en text
+f41e6181	SHA-256 kontrollsumma för en text.
+c6800e10	Formatera JSON
+0584ebd6	Kontrollerar JSON och skriver det med tydlig indragning.
+4d371e5e	Skapa en QR-kod
+fd5f8dad	Spara en QR-kod för en länk eller text i mappen Pictures, NEXUS och öppna den.
+6de6e3bc	Beräkna en procentandel
+b381185c	av: a procent av b. andel: a som procent av b. förändring: tillväxt från a till b.
+53201bc5	Dela räkningen
+f37e658f	Delar en summa mellan personer, med dricks om önskas.
+ef83affe	Beräkna ett lån
+bc6bf8e0	Månadsbetalning och total ränta för ett lån med fast ränta.
+e0ba4e18	Beräkna sparande
+c8542dc6	Vad sparande växer till med månadsbetalningar och en konstant ränta.
+19d72ad1	Sammanfatta siffror
+f4b581d9	Summa, medelvärde, median, lägsta, högsta och spridning av siffror i en text.
+8ea3eb2d	Konvertera ett talsystem
+d758d670	Konverterar heltal mellan binär, decimal, hexadecimal och andra baser.
+e146ca57	Välj ett slumpmässigt nummer
+ac969f11	Ett rättvist slumpmässigt heltal mellan två gränser, till exempel för att slå tärning.
+eb7814dd	Välj från en lista
+090f1dbc	Väljer ett eller flera poster från en lista slumpmässigt. Posterna separeras med kommatecken eller radbrytningar.
+0f049e29	Konvertera färg
+70ecc2ca	Ger färgen som hex, RGB och HSL.
+6d98d2eb	Läs tid någon annanstans
+3244d0fe	Aktuell tid och datum i en stad eller ett land, och skillnaden till här.
+ff2c06f8	Konvertera tid mellan platser
+e80e31da	Vad är tiden på en plats i en annan. En tom plats betyder här.
+99cf65b8	Beräkna ett datum
+ceb22382	Datum och veckodag några dagar, veckor eller månader före eller efter ett annat datum.
+becd7523	Läs veckonummer
+c8d0224f	Kalendervecka och veckodag för ett datum.
+115cb565	Beräkna ålder
+037d116b	Ålder i år och dagar, och dagar till nästa födelsedag.
+d757c06d	Visa en månad
+3dcbf8ff	Dagarna i en månad som en liten kalender.
+133b73fe	Läs månfask
+84deaea7	Månfask på ett datum, beräknat utan internet.
+f2e4165a	Läs batteridetaljer
+b3de4e84	Laddning, status och uppskattad återstående tid för batteriet.
+3fea5271	Läs skärmdetaljer
+2232e44b	Storlek och skalning för varje ansluten skärm.
+fdb286ba	Läs strömplanen
+78558037	Strömplanen Windows använder.
+5124bda2	Ändra strömplan
+eefe3ac9	Byter Windows mellan balanserat, hög prestanda och strömspar, där datorn erbjuder dem.
+9cc662be	Stäng av skärmen
+a0af99db	Stänger av skärmen efter två sekunder. Alla tangenter eller rörelser slår på den igen.
+33e3a9b7	Håll datorn vaken
+42c99b73	Förhindrar datorn från att gå i viloläge medan NEXUS körs, eller tillåter det igen.
+a9b93bc0	Lista program som startar med Windows
+e8dc5d2c	Namn på program som är registrerade att starta med Windows.
+07961898	Hitta vad som använder datorn
+aad0b2c8	Programmen som använder mest processor- eller minneskraft.
+0ffce36f	Läs tidigare användning av datorn
+1d1fb8da	Genomsnittlig och högsta användning av processor och minne under de senaste timmarna, som registrerats av NEXUS.
+59cdd939	Avsluta ett program
+7fecd7e6	Avslutar ett program som inte längre svarar. Osparade ändringar i det går förlorade.
+a2c26727	Hiberna datorn
+aefaccd7	Sparar allt till disken och stänger av datorn efter tre sekunder, där Windows tillåter det.
+e1e328db	Stäng av senare
+4d287c7b	Stänger av datorn efter några minuter. Kan avbrytas tills dess.
+14af96ea	Läs papperskorgen
+f7c81f02	Antal och storlek på objekt i papperskorgen.
+256c347f	Öppna ett Windows-verktyg
+fae654f5	Öppnar ett av verktygen som följer med Windows.
+6b8bdc41	Testa internetanslutningen
+b94961e0	Mäter hur snabbt välkända webbplatser svarar.
+c2669503	Gör det högre eller lägre
+7548a738	Höjer eller sänker volymen med en viss procent.
+7139a1aa	Läs mikrofonen
+810d154f	Mikrofonens nivå och om den är tystad.
+2fc54aa1	Tysta mikrofonen
+ca2259aa	Slår på eller av mikrofonen för alla program.
+68f4c074	Ändra mikrofonnivån
+f7c99fdd	Ställer in mikrofonens känslighet.
+ca3f767b	Gör skärmen ljusare eller mörkare
+9c30fe33	Höjer eller sänker ljusstyrkan på den inbyggda skärmen med en viss procent.
+63c398e6	Ändra Windows-tema
+0109fe54	Byter Windows och dess program till ljust eller mörkt.
+bc0716f0	Ändra bakgrundsbild
+b78063c9	Använder en bild från en auktoriserad mapp som bakgrund.
+225c5979	Minimera fönster
+e1e5564e	Minimerar ett öppet fönster.
+b37e6cb7	Maximera fönster
+05d42e02	Låter ett öppet fönster fylla skärmen.
+de899c3e	Återställ fönster
+1c310e7b	Ger ett minimerat eller maximerat fönster dess normala storlek.
+cac5e7c5	Placera fönster
+8fdfac72	Flyttar ett fönster till halva, ett hörn eller mitten av skärmen.
+832481a0	Placera två fönster bredvid varandra
+a0b879ea	Placerar ett fönster på vänster halva och ett annat på höger halva av skärmen.
+2111ad6e	Ändra storlek på fönster
+fe1dbdca	Ger ett fönster en storlek i pixlar och centrerar det.
+8cb3f0ed	Flytta fönster till annan skärm
+5a9d6f00	Flyttar ett fönster till nästa anslutna skärm.
+845c866d	Håll fönster överst
+579a3731	Håller ett fönster över alla andra, eller avslutar det.
+d8170dbe	Minimera alla fönster
+1e02cd78	Minimerar alla fönster.
+1431bb18	Öppna uppgiftsvy
+93edca5c	Visar alla fönster och virtuella skrivbord.
+64e46425	Skapa ett virtuellt skrivbord
+db2576b5	Skapar ett nytt virtuellt skrivbord och växlar till det.
+8cb2ad09	Växla skrivbord
+0560e81d	Går till nästa eller föregående virtuellt skrivbord.
+234009ba	Öppna snabbinställningar
+c45890ad	Öppnar Windows snabbinställningar för Wi-Fi, ljud och ljusstyrka.
+2563d866	Öppna Windows-aviseringar
+a68976ba	Visar Windows-meddelandehanteraren och kalendern.
+76ad5f3c	Öppna urklighistorik
+0bceebce	Visar tidigare kopierade texter och bilder, om Windows sparar dem.
+398e45c3	Klippa ut en del av skärmen
+672db62a	Startar Windows-verktyget som kopierar en vald del av skärmen.
+2f9ff899	Sök efter bilder
+66e68596	Öppnar en bildsökning i webbläsaren.
+8373c956	Sök efter videor
+37c1f81c	Öppnar en videosökning på YouTube i webbläsaren.
+2bb56e65	Sök efter nyheter
+07ff70e2	Öppnar en nyhetssökning i webbläsaren.
+6962e4e9	Sök efter musik
+72dd6c8f	Öppnar en sökning på Spotify eller YouTube Music i webbläsaren.
+20ccde85	Öppna översättning
+81af8ee7	Öppnar Google Translate i webbläsaren med en text.
+62572e75	Öppna vägbeskrivning
+6bba7e9b	Öppnar en rutt i Google Maps i webbläsaren.
+97b6dede	Läs Wikipedia
+3b729756	Kort introduktion till en Wikipedia-artikel. Ämnet skickas till Wikipedia.
+f63606a4	Slå upp ett ord
+f866fc2a	Betydelsen av ett engelskt ord från en gratis ordbok. Ordet skickas till dictionaryapi.dev.
+bec079fc	Konvertera valuta
+8de7c654	Konverterar mellan valutor med dagens växelkurs, från exchangerate-api.com.
+c243e51f	Läs soluppgång och solnedgång
+645a3125	Soluppgång, solnedgång och dagsljusstunder i en stad.
+44a6e89b	Läs luftkvalitet
+4d6408b0	Luftkvalitetsindex, fint damm och UV i en stad.
+e39ca6c7	Lista helgdagar
+327efdc2	Kommande helgdagar i ett land.
+252276f1	Kontrollera en webbplats
+2268aa9f	Säger om en offentlig webbplats svarar och hur snabbt.
+9e57088f	Läs nyhetsflöde
+be394e73	Senaste rubrikerna från ett RSS- eller Atomflöde.
+5b4d7ea8	Lägg till i urklipp
+2b7ff015	Lägger till text under det som redan finns i urklippet.
+871a8fb3	Töm urklippet
+5ed811e7	Tar bort innehållet i urklippet, till exempel ett lösenord.
+69fdeda6	Rensa kopierad text
+c6a7a7f7	Tar bort formatering, extra mellanslag och tomma rader från texten i urklippet.
+046aff35	Spara kopierad text som anteckning
+c5bd91e3	Skapar en anteckning från texten i urklippet.
+b6b63293	Läs filinformation
+4239f754	Storlek, typ och datum för en fil eller mapp i en behörig mapp.
+f973c238	Mät en mapp
+0f1054cb	Storlek på en mapp, dess antal filer och dess största undermappar.
+be490628	Räkna filer efter typ
+edabee43	Hur många filer av varje typ en mapp innehåller, och deras storlek.
+77909548	Hitta dubbletter
+d9ceae09	Filer med exakt samma innehåll i de behöriga mapparna.
+b199a283	Hitta filer efter typ
+dca5f63c	Filer med en ändelse som pdf eller jpg i de behöriga mapparna, nyast först.
+d4cdabac	Hitta gamla filer
+6b70ea9a	Filer som inte har ändrats på länge, störst först.
+4bf43a1e	Hitta tomma mappar
+0577f0d4	Mapper utan innehåll i de behöriga mapparna.
+365d3b77	Sök i en fil
+062607db	Rader i en textfil som innehåller vissa ord.
+255fe0e2	Läs en tabell
+a9992c29	Kolumner, antal rader och första raderna i en CSV-fil.
+c1dfc6b5	Jämför två filer
+15eb4df3	Rader som skiljer sig mellan två textfiler.
+7b40c027	Beräkna filens kontrollsumma
+cbaa35b8	SHA-256 kontrollsumma, för att kontrollera en nedladdning.
+0ac9c1c3	Lägg till i ett dokument
+01f48c41	Lägger till text i slutet av ett dokument i mappen Documents, NEXUS.
+97d442d4	Kopiera en fil som säkerhetskopia
+242f3afe	Skapar en kopia bredvid filen med dagens datum i namnet.
+7fdfaa16	Komprimera till ZIP
+5b81a6a6	Packar en fil eller mapp till en ZIP bredvid den. Inget skrivs över.
+4c9ad327	Pakka upp en ZIP
+9da33b0d	Pakkar upp en ZIP till en ny mapp bredvid den. Program inuti startas inte.
+730cc53a	Sortera en mapp
+794b5fe5	Flyttar filerna i en mapp till undermappar för bilder, dokument, musik och så vidare. Inget raderas eller skrivs över.
+6214a55c	Visa filen i dess mapp
+c22bc113	Öppnar Utforskaren med den valda filen.
+0d205d52	Ändra en anteckning
+68c55fe1	Ger en anteckning ett nytt namn eller text.
+b3eeda93	Skapa flera uppgifter
+75d272ad	Lägger till en uppgift för varje rad i en text.
+c412472d	Byt namn på en uppgift
+dc8a4c36	Ger en uppgift ett nytt namn.
+9026cca4	Ge en uppgift en tid
+18f49823	Sätter eller tar bort tiden för en uppgift.
+1a661ebb	Markerar en uppgift som pågående.
+d23d6f6d	Lista vad som är förfallt
+40fc2b76	Öppna uppgifter som är försenade eller förfaller idag.
+86e2bf6b	Sök uppgifter
+081df2bb	Uppgifter vars titel eller detaljer innehåller vissa ord.
+da08f6ae	Sammanfatta uppgifterna
+ad6906af	Hur många uppgifter som är öppna, försenade och slutförda denna vecka.
+585d8332	Ta bort slutförda uppgifter
+7a9c0d72	Tar permanent bort alla slutförda och avbrutna uppgifter.
+d8bc094f	Flytta en påminnelse
+5b95bba0	Flytta på en påminnelse med några minuter från nu.
+8c8262dd	Avsluta fokuspasset
+ae6fb482	Avsluta det pågående fokuspasset tidigt.
+3ac2f201	Lista sparade prompts
+87feb509	Titlar på användarens sparade prompts.
+b59e33cf	Spara en prompt
+1c9b8e3d	Sparar en prompt för senare användning. Den visas sedan efter ett slash i meddelandefältet.
+27aeac66	Lista sparade fakta
+590835c0	Allt NEXUS har blivit ombedd att komma ihåg.
+b8400616	Lista sparade meddelanden
+c9391314	Meddelanden användaren markerat med en stjärna.
+3e41fbf9	Läs hur NEXUS används
+f0783ab7	Meddelanden, dagar i rad, ord, fokus tid och mest använda modeller.
+b3280e2d	Lista konversationer
+6f07b627	Senaste konversationerna med deras ID:n.
+b487a6bf	Omdöp en konversation
+49c5d128	Ger en konversation en ny titel.
+7670eec6	Fäst en konversation
+25bad7e8	Håller en konversation högst upp i listan, eller avslutar det.
+1ad0e010	Flytta en konversation till en mapp
+e61d73ea	Sorterar ett samtal till en mapp i listan. Ett tomt namn tar bort det från dess mapp.
+0c7d3c38	Ta bort ett samtal
+78764321	Tar permanent bort ett samtal och dess meddelanden.
+18235bd7	Spara ett samtal som en anteckning
+e6b1c575	Kopierar alla meddelanden från ett samtal till en ny anteckning.
+afbc50d2	Öppna NEXUS-inställningar
+05084212	Öppnar en sida av NEXUS-inställningarna.
+93ba7bde	Öppna ett NEXUS-verktyg
+d6190f2a	Öppnar en av vyerna i NEXUS.
+4278639f	Ändra storleken på NEXUS
+7a72e62f	Ställer in zoom, textstorlek eller ikonstorlek för NEXUS i procent.
+9cbbf0fe	Visa eller dölj ett kort
+07100c49	Visar eller döljer ett kort i NEXUS-skärmarna.
+3bd1cfde	Slå på eller av läs högt
+01c915d0	Låter NEXUS tala sina svar, eller håller det tyst, och ställer in hastigheten. Endast när användaren ber om att slå på eller av rösten eller ändra hastigheten, inte när de ber om ett språk.
+f5c0554f	Ändra hur NEXUS svarar
+00aef3ab	Väljer stilen för alla efterföljande svar.
+a255680e	Ändra språket för NEXUS
+77d974c1	Byter programmets menyer och knappar till ett av över 200 språk. Endast när användaren ber om menyer eller gränssnittet. Aldrig när de vill bli svarade eller talade till på ett språk: svara bara på det.
+fa4f8260	Ändra ett tillgänglighetsinställning
+0fb5af4a	Slå på eller av ett av tillgänglighetsfunktionerna i NEXUS.
+bea3b39e	Slå på eller av NEXUS-aviseringar
+aca15e09	Bestäm om NEXUS ska visa Windows-aviseringar och spela sina tysta ljud.
+945c2be4	Ange stad för vädret
+857424e2	Staden som används för vädret i sammanfattningen. Namnet skickas till Open-Meteo.
+b457ff79	Sluta prata
+48154e2a	Tystar NEXUS:s röst omedelbart.
+b11a2886	Kontrollera efter ny NEXUS
+500e38df	Frågar GitHub om en nyare version av NEXUS finns.
+09985d5b	Läs om NEXUS
+eee6c01e	Version, antal åtgärder och genvägar, samt de viktigaste inställningarna för NEXUS.
+c7189025	Lista AI-modeller
+1e736de6	De anslutna leverantörerna och modellerna som är kända på denna dator.
+12537912	Läs ett fönster
+a62287fd	Allt i ett programs fönster: dess texter, fält, knappar och länkar med nummer. Läs det innan du trycker eller fyller i något, och igen efter att fönstret har ändrats.
+e0ddb2e2	Läs skärmen
+aa906473	Alla ord synliga på skärmen, igenkända i en bild på denna dator. För program som read_window kan inte läsa.
+dc2c566c	Hitta något på skärmen
+a4be05df	Säger var en knapp eller vissa ord är, i pixlar.
+eaaacd0c	Läs vilket fönster som är i förgrunden
+516fc9ac	Titel, program, storlek och plats för det fönster du arbetar i.
+8596c62e	Läs den markerade texten
+79e326e3	Texten du har markerat i ett annat program.
+dd44254b	Läs vad pekaren pekar på
+ae982707	Namn och typ av det pekaren pekar på.
+be3c4ad2	Vänta tills något visas
+5caba048	Väntar tills en knapp eller några ord kan ses i ett fönster.
+cd70a541	Vänta en stund
+94b05e7b	Gör ingenting i några sekunder, till exempel medan ett program startar.
+febe9c1e	Tryck på en knapp eller länk
+3a26ffd2	Trycker på något i ett fönster efter namn eller nummer från read_window.
+24bd83cb	Trycker på några ord på skärmen
+f2287bdb	Trycker på en plats där några ord kan ses, i program som read_window inte kan läsa.
+b8e2e8a7	Trycker på en punkt på skärmen
+ac5ccbeb	Trycker på en plats angiven i pixlar, som meddelats av find_on_screen.
+8d2ca44d	Flytta muspekaren
+f837d167	Flyttar pekaren till en plats i pixlar, till exempel för att visa en verktygstips.
+3a5ee0ed	Dra med musen
+9891c011	Håller musknappen på en plats och släpper den på en annan, för att flytta, markera eller rita något.
+25dca54c	Rulla
+69922f91	Rullar i ett fönster.
+967c9650	Skriv text
+5930fb0d	Skriver text där markören är i ett annat program.
+f8e29cac	Infoga eller ersätta text
+5d5f2ac2	Placerar text vid markören direkt, eller ersätter markerad text. Bättre än att skriva för mer än en mening.
+53e7f5c8	Fyll i ett fält
+249e5c7a	Skriver i ett fält i ett fönster, specificerat av dess namn eller dess nummer från read_window.
+f013b212	Fyll i ett formulär
+9517aea6	Fyll i flera fält. En rad för varje, till exempel Namn: Ann.
+e24fe528	Tryck på tangenttryckningar
+0917223f	Trycker på en tangent eller en kombination i ett fönster, till exempel Enter, Tab, Escape, F5 eller Ctrl+Shift+T.
+aeb9aa08	Använd ett vanligt kommando
+e817700b	Utför ett kommando som nästan alla program eller webbläsare har: kopiera, klistra in, ångra, spara, hitta, flikar, tillbaka, uppdatera och så vidare.
+0b664035	Välj från en rullgardinsmeny
+5ca2737b	Öppnar en rullgardinsmeny i ett fönster och väljer ett alternativ.
+bd32aec9	Ställ in en kryssruta
+e3edb3c5	Slår på eller av en kryssruta eller omkoppling i ett fönster.
+f90bb5da	Använd en meny
+ce6238d9	Går igenom menyerna i ett program, till exempel Fil > Spara som.
+c8c8abc9	Visa var något är
+7420b44d	Rita en ram runt en knapp eller ord för att visa var du ska trycka.
+318659d9	Rita på skärmen
+2e4c8f7b	Rita en ram, cirkel, pil, linje eller kort text över allt. Den försvinner själv och klickar igenom den.
+ef5d66b1	Ta bort ritningar
+94863504	Tar bort allt NEXUS har ritat på skärmen.
+0aa7e3dc	Sök på webben efter den markerade texten
+64a61d08	Öppnar en webbsökning för den text du har markerat.
+ff93f949	Läs upp den markerade texten
+d4eefa80	Talar upp den markerade texten i ett annat program.
+f5f88c1a	Spara den markerade texten som en anteckning
+98586920	Skapar en anteckning av den markerade texten.
+e39c6e9d	Flytta ett fönster
+713e2a5d	Placerar det övre vänstra hörnet av ett fönster på en viss pixelposition.
+62a8a1d9	Organisera alla fönster
+24bf7d80	Placerar alla öppna fönster bredvid och under varandra.
+d9b07570	Minimera alla andra fönster
+79e1f551	Lämna endast ett fönster öppet och minimerar resten.
+31f4e669	Stäng alla fönster för ett program
+2624d7c7	Ber alla fönster i ett program att stängas.
+423919c2	Gör ett fönster transparent
+fc2dfffb	Låt det som är bakom ett fönster skina igenom. 0 gör det solitt igen.
+6a00788f	Stäng virtuellt skrivbord
+6d734726	Stänger det aktuella virtuella skrivbordet. Dess fönster flyttas till nästa.
+6be6cb29	Öppna Startmenyn
+e9443a90	Öppnar eller stänger Startmenyn.
+e9faed76	Öppna emoji-väljaren
+f0529ebe	Öppnar fönstret med emojis, symboler och bilder från Windows.
+f451552e	Välj hur skärmarna används
+87c01d18	Öppnar valet mellan en skärm, båda eller en utökad skärm.
+711cff04	Ta en bild av ett fönster
+2c6c821f	Sparar en bild av ett enskilt fönster i Bilder, NEXUS.
+f33098be	Lista programvolymer
+c8f8333c	Program som använder högtalaren, med egen volym.
+f92a864d	Ändra volymen för ett program
+9ea5d6b0	Gör ett enskilt program högre eller tystare.
+14b5789c	Stäng av ljud för ett program
+fee7611d	Tystar ett enskilt program eller låter det höras igen.
+57e6d1d9	Läs vad som spelas
+2b72f118	Titel, artist och position för den musik eller video som spelas.
+70b58de8	Flytta aktivitetsfältknappar
+92725ad0	Placerar aktivitetsfältets knappar till vänster eller i mitten.
+c21ae19f	Visa eller dölj filändelser
+30d4d1ad	Bestämmer om Explorer visar ändelser som .docx.
+97ef5236	Visa eller dölj dolda filer
+33c6ca3b	Bestämmer om Explorer visar dolda filer.
+37e5636e	Ändra musens hastighet
+abaaa937	Gör muspekaren snabbare eller långsammare.
+4cb332b3	Byt musknappar
+36399abf	Byter vänster och höger musknapp för vänsterhänta, eller återställer dem.
+0309dd77	Placera en länk på skrivbordet
+64bb39c0	Skapar en länk till en webbsida på skrivbordet.
+e3e88657	Läs datum och tid
+a654cdfc	Datum, tid, tidszon och veckodag.
+9d630e78	Låt användaren välja en fil
+7139b7f1	Öppnar Windows filfönster. Den valda filen läses sedan och kan användas under resten av sessionen.
+ef6489ee	Låt användaren välja en mapp
+1b7e9dfb	Öppnar Windows mappfönster. NEXUS kan sedan använda filerna i den valda mappen.
+3db45afb	Skapa ett Word-dokument
+049fcc92	Skriver en Word-fil från Markdown med rubriker, listor och tabeller till Dokument, NEXUS.
+111cea19	Skapa ett Excel-ark
+2b86784b	Skapar en Excel-fil från rader separerade med radbrytningar och semikolon, eller en Markdown-tabell. En rad # Namn påbörjar ett nytt ark, och = inleder en formel.
+52f9dc21	Skapa en PowerPoint-presentation
+c2e72ab5	Skapar bilder från Markdown. Varje rubrik # eller ## inleder en bild.
+7fb986cc	Skapa en PDF
+b8dbe64e	Skapar en PDF från Markdown med rubriker, listor och tabeller i Documents, NEXUS.
+411b5491	Skapa en textfil
+b3d49354	Skapar en textfil av vilken ofarlig typ som helst, såsom json, xml, yaml, svg, tex, ics eller srt. Program och skript avvisas.
+0e6f0428	Konvertera ett dokument
+0664171e	Skapar igen vilket läsbart dokument som helst som Word, PDF, HTML, Markdown, text, Excel eller CSV bredvid det.
+3c9a29b8	Läs ett kalkylblad
+319d38cc	Rader i ett ark i en Excel- eller OpenDocument-fil, med namnen på alla ark.
+4afbf8ee	Sammanfatta en kolumn
+f179ee4f	Summerar, medelvärde, minsta och största nummer i en kolumn i ett kalkylblad eller CSV-fil.
+8d615e58	Ersätt ord i en fil
+13d40b2b	Ersätter ord i en textfil efter att ha gjort en kopia av den.
+4d3b34b8	Lägg till i en fil
+d7e939ea	Lägger till text i slutet av en textfil i en behörig mapp.
+f556593c	Omdöp flera filer
+91d9ff43	Ersätter en del av namnen på alla filer i en mapp. Inget skrivs över.
+8917e50f	Lista vad som finns i ett arkiv
+99864fbe	Namn och storlekar på filer i en ZIP.
+781bdef8	Läs en fil i ett arkiv
+e42d9f88	Läser en fil i en ZIP utan att packa upp den.
+f9d91b4c	Slå ihop PDF-filer
+273c2aca	Lägger flera PDF-filer efter varandra i en ny. En sökväg per rad.
+d6f9475e	Ta ut sidor ur en PDF
+f89f7b10	Skriver ut vissa sidor från en PDF till en ny fil.
+b8b7fe07	Bläddra igenom sidorna i en PDF
+c43042aa	Bläddrar igenom alla sidor i en PDF och skriver till en ny fil.
+57494299	Antal sidor i en PDF
+1e55141f	Antal sidor i en PDF.
+ecfac3b0	Lägg till bilder i en PDF
+0a4ec024	Skapar en PDF med en bild på varje sida. En sökväg per rad.
+91f9d2e1	Läs text i en bild
+fcc92aa7	Känner igen ord i ett foto, skanning eller skärmdump på denna dator.
+41595e35	Läs bilddetaljer
+df75fc64	Bredd, höjd och storlek på en bild.
+a1a1dd45	Konvertera en bild
+4033fbbb	Sparar en bild igen som png, jpg, bmp, tiff eller gif. Läser även HEIC-bilder om Windows kan.
+c28618c8	Ändra storlek på en bild
+0ef818cd	Skapar en mindre eller större kopia av en bild.
+037e933f	Vänd en bild
+00540977	Skapar en vänd kopia av en bild.
+5217723f	Klipp ut en del av en bild
+06fd4680	Spara en del av en bild i en ny fil.
+300f9d70	Spela in ett meddelande
+be15079e	Omvandlar tal i en ljud- eller videofil till text, med taligenkänning vald i inställningarna.
+132719bc	Förbereder ett WhatsApp-meddelande
+a9ed144e	Öppnar WhatsApp med ett meddelande. Du skickar det.
+7ea81559	Förbereder ett SMS
+6b71db07	Öppnar meddelandeprogrammet för SMS med ett meddelande. Du skickar det.
+878c3ec1	Förbereder ett samtal
+52c88f3d	Öppnar Windows telefonsamtal med ett nummer. Du initierar samtalet.
+766976fb	Överför ett evenemang till ett annat kalenderprogram
+bd6919df	Öppnar ett evenemang i Outlook eller ett annat kalenderprogram i Windows, där du sparar det. Endast om du anger ett sådant program. Annars använd create_event.
+07286c78	Skapa ett kontaktkort
+24a5d38c	Skapar en kontaktfil och öppnar den, så att den kan sparas.
+e34c3db8	Sök på en webbplats
+57cb87e0	Öppnar sökningen på en känd sida i webbläsaren.
+1aeeee5a	Öppna en webbapplikation
+f4ae910e	Öppnar en känd webbapplikation eller ett nytt tomt dokument i den.
+31b2a9f9	Starta ett talat samtal
+44554e2c	Öppnar det lilla fönstret där NEXUS lyssnar och svarar högt.
+951488ca	Ta mötesanteckningar
+f10a24c4	Antecknar vad som sägs i ett samtal, möte eller lektion, från mikrofonen och datorljudet, och sammanfattar när det avslutas. Använd stopp för att avsluta.
+124aecf2	Arrangera NEXUS-fönstret
+31a9407e	Flytta sidopanelen åt vänster, åt höger eller låt den vara fri, eller placera alla kort på plats igen.
+b6ad6719	Ändra AI-modell
+99c37e07	Ändrar modellen som svarar, efter en del av dess namn.
+1cfecbb7	Slå på eller av automatisk modellbyte
+9ad2c23e	Bestämmer om en annan modell svarar när den valda inte kan.
+16a1f6fa	Ändra sidopanel
+acc606d8	Gör NEXUS-sidopanelen bred eller smal.
+7cf2e5ef	Klart himmel
+82a4ba39	Delvis molnigt
+ec159250	Molnigt
+047e09df	Dimma
+8e2c1e4d	Drizzle
+09d001f3	Regn
+04b0f712	Snö
+77b394c8	Regn
+e135e0f1	Snöfall
+851893f2	Åska
+cc200e59	Okänt
+9232fda1	Lagring är nästan full
+327fa1ae	Lagring fylls på
+03228ef9	Minne är nästan fullt
+6e363a91	Minnesanvändningen är hög
+a4346501	Processorn är mycket upptagen
+fd9aa960	Batteriet är lågt
+3fca2efb	Datorn blir varm
+da1824f1	En omstart skulle hjälpa
+190d4dbb	Papperskorgen kan tömmas
+67751f62	Fokuspass startat
+884a395f	Fokuspass avslutat
+ccb7e1a4	Visa systemstatus
+d6b70e5f	Lista körande program
+bbcfff6c	Öppna kalendern
+cd7294c1	Hitta filer
+53c0467c	Öppna en fil
+dba6ac72	Skapa anteckning
+ef84df6b	Skapa uppgift
+e55b3b13	Lista uppgifter
+040ec436	Slutför uppgift
+18ad97b8	Skapa påminnelse
+c59f267c	Skriv dokument
+cfd2091e	Kör arbetsflöde
+24453b09	Ta bort fil
+088d7200	Aktuell CPU-, minnes-, disk-, batteri-, nätverks- och upptidssammanfattning för denna dator. Använd den för alla frågor om hur datorn mår.
+b0d3d4b5	Körande program med deras CPU- och minnesanvändning, störst minne först.
+8e5d9cdf	Öppnar en installerad applikation från Startmenyn.
+706f11c3	Öppnar en webbsida i standardwebbläsaren.
+b52a00e7	Visar NEXUS-kalendern med uppgifter och påminnelser.
+d44af8ec	Hittar filer efter namn i de mappar användaren har godkänt.
+970338bd	Söker i texten i dokument i de mappar användaren har godkänt. Returnerar matchande utdrag.
+ef909075	Läser en text-, kod-, PDF- eller Word-fil i en godkänd mapp.
+c2606425	Öppnar en fil i dess standardapplikation. Program och skript nekas.
+c6b41f28	Spara en anteckning i NEXUS.
+eb638be6	Lägger till en uppgift i uppdragslinjen.
+7d7d6e57	Visar användarens uppgifter med deras ID och status.
+c45a3cea	Markera uppgift som slutförd.
+0903123d	Skapar en påminnelse som visar ett Windows-meddelande vid angiven tid.
+0d43e5ee	Skapar ett nytt dokument i NEXUS-mappen i Dokument. Befintliga filer skrivs aldrig över.
+66dbddf5	Kör ett av användarens sparade arbetsflöden efter namn.
+0dc54fd8	Flyttar en fil till papperskorgen.
+37ff9bf7	Mycket liten och snabb. Bra för korta frågor.
+9c7bc964	Snabb allmän assistent som kan använda skrivbordsverktyg.
+f4667ea4	Stark resonemang och matematik för sin storlek.
+871e1e70	Liten flerspråkig modell som läser bilder.
+867d7aad	Kompakt assistent med bildinmatning och verktyg.
+691b6c44	Välbalanserad: verktyg, bilder, kod och många språk.
+e18d7d5e	Trevlig skrivning och bildinmatning. Kan inte använda skrivbordsverktyg.
+9a59e38e	Effektivare nyare Gemma med bilder och verktyg.
+52f82a3d	Högre kvalitet på svar. Kräver en kapabel dator.
+9289729f	Starkt resonemang och kodning.
+efed2b2c	Hög kvalitet på skrivning och bildförståelse.
+328e82ae	Kör helt på grafikkortet
+d05f0757	Kör på processorn
+7b8865f7	Kör på processorn, använder mycket av minnet
+027a3f9c	Kräver mer minne än vad denna dator har
+623c7f5d	Uppgift slutförd
+9717ae35	Arbetsflöde påbörjat
+d0504421	Arbetsflöde slutfört
+07bcf239	Ny konversation påbörjad
+81d72bb9	AI-svar mottaget
+41dd92ae	Svar stoppat
+1f7b826c	Kontext uppdaterad
+4049a6fc	Modell installerad
+c00ac2bf	Modellnedladdning stoppad
+2aacceaa	Modell borttagen
+ac15192b	Röst installerad
+639d1671	Språk förbättrat
+4e52cadc	Uppgift skapad
+7a16e1d1	Mapp auktoriserad
+74884fd3	Backup skapad
+0f8fcec7	Backup återställd
+228d76f1	Data rensad
+a6757b5d	Kalender importerad
+0aa1783f	Lokal AI-körning påbörjad
+02e2824a	Modellfil tillagd
+920d5d9c	Lokal AI-körtid installerad
+f26b1a52	Mötesanteckningar påbörjade
+cc559192	Mötesanteckningar är klara
+3b99e078	Systemövervakning aktiv
+ef93f211	Återupptaget från viloläge
+86a1de51	Systeminformation uppdaterad
+ce0bdf74	Tillägg installerat
+ed96531b	AI-modell hittad och vald
+40729b73	AI-leverantör ansluten
+ee802df5	Uppdatering nedladdad
+676409df	Uppdatering tillgänglig
+a41be8c3	Offline taligenkänning installerad
+980ac055	Skadad data har avsatts
+3055a4dc	Hög CPU-användning
+16728147	Hög minnesanvändning
+55dd3c28	Lågt diskutrymme
+e774d890	Låg batterinivå
+32bc0ad0	Läs kalendern
+d02f0168	Användarens möten och händelser mellan två datum, från alla kalendrar i NEXUS. Använd den för alla frågor om vad som är planerat, till exempel idag, imorgon eller nästa vecka.
+3e842db9	Hitta en händelse
+e40d3916	Söker i användarens kalendrar efter ord i titel, plats eller anteckning.
+980487c5	Hitta ledig tid
+40a9b6c4	Lediga timmar under dagen mellan händelser i kalendern.
+f91f77ab	Lägg till en händelse
+5b98f10a	Skriver en händelse i användarens kalender i NEXUS.
+5d014549	Ta bort en händelse
+df6437cc	Tar bort en händelse från användarens egen kalender. Upprepade händelser tas bort helt.
+d3ad49bd	Mycket liten och ofta felaktig. Endast för datorer med lite minne.
+1707daaa	Snabba svar på många språk på en vanlig laptop.
+2d4225e2	Bättre svar och bättre användning av funktioner. För datorer med 16 GB minne eller grafikkort.
+7dda733e	Dagligt
+ab55c08b	Kunskap
+cbf40866	Nyheter
+52f50eae	Hem
+d1d11cf8	Ledig tid
+dbc51e80	Arbete
+b34b4bef	Pengar
+7bef93ba	Utvecklare
+cd0cf113	Servrar
+de9c06c8	Program
+a1f3dd10	Wikipedia
+ecfe9578	Söker i Wikipedia på vilket språk som helst och berättar vad som hände en viss dag i historien.
+cebbdd9a	Sök på Wikipedia
+78ecd07d	Hittar artiklar från engelska Wikipedia med ett kort utdrag.
+c379fce1	Vad hände idag
+41720ade	Viktiga historiska händelser på en viss dag i året.
+d9d036b1	Böcker
+bc4bcc35	Hittar böcker, författare och år i Open Library, samt gratis ljudböcker från LibriVox.
+b0147df0	Hitta böcker
+b0bffbc6	Hittar böcker efter titel, författare eller ämne.
+3fbb04e0	Hitta gratis ljudböcker
+d037fa22	Hittar gratis ljudböcker som volontärer har läst upp.
+bace9260	Vetenskapliga artiklar
+043ba4c8	Hittar vetenskapliga artiklar med deras författare och länkar i Crossref och Europe PMC.
+e3dd2009	Hitta artiklar
+b24d4804	Hittar vetenskapliga artiklar om vilket ämne som helst.
+8fb818f8	Hitta medicinska artiklar
+e85e82e1	Hittar artiklar om medicin och biologi med deras sammanfattningar.
+3b0abd79	Ord och rim
+c5b738e2	Synonymer, motsatser, rim och ord som passar en betydelse, på engelska.
+b92b1078	Hitta synonymer
+e2bf4f47	Ord med samma eller liknande betydelse.
+5062452c	Hitta motsatser
+4bd58935	Ord med motsatt betydelse.
+c6914d06	Hitta rim
+c5fd764a	Ord som rimmar.
+986cc064	Hitta ett ord för en betydelse
+4fe22f2f	Ordet någon söker, från en beskrivning.
+55d54d8f	Översättare
+f8634350	Översätter korta texter mellan många språk med MyMemory, även när AI-modellen inte känner till språket väl.
+a412eafc	Översätt med MyMemory
+ab0a7618	Översätter en kort text, upp till 500 tecken.
+55913b33	Djur och växter
+bb0a916e	Namn, familjer och bilder på djur och växter från iNaturalist.
+243b4f99	Hitta ett djur eller en växt
+57e3c86b	Vanliga och vetenskapliga namn, antal observationer och en kort text.
+3436d982	Länder i siffror
+61b4af45	Befolkning, ekonomi, medellivslängd och mer för varje land, från Världsbanken.
+cce100fb	Ländernas siffror
+5a81df50	En statistik över ett lands utveckling under de senaste åren.
+39b6eb2d	Bibeln
+a887b55b	Läser bibelverser och stycken i flera översättningar.
+371c5b8c	Läs ett bibelstycke
+d4a64bf3	Texten i en vers eller ett stycke.
+428be4a0	Koranen
+781cdd67	Läser koranverser på arabiska och översatta.
+a9993c80	Läs en koranvers
+9bfb7719	Texten i en vers.
+91fb442a	Konst
+2cb0782a	Konstverk med konstnär och år från Art Institute of Chicago.
+ed4dd808	Hitta konstverk
+419be4d2	Hittar målningar och andra verk efter konstnär, titel eller ämne.
+eebe77c0	Tekniknyheter
+bc387346	Vad folk inom teknik läser: Hacker News och DEV.
+48bd97e0	Läs startsidan på Hacker News
+1c1da77a	Dagens mest lästa teknikhistorier.
+9468af8c	Sök teknikhistorier
+2f4e6433	Hittar historier och diskussioner om teknik.
+47076a29	Hitta artiklar för utvecklare
+ef2890e6	Nya artiklar på DEV om ett ämne.
+c1c43225	Rymden
+7aa5823c	Raketuppskjutningar, rymdnyheter och var rymdstationen befinner sig nu.
+4445ada2	Läs rymdnyheter
+3190ad23	Senaste artiklarna om rymdfart.
+a732b7fb	Nästa raketuppskjutningar
+39740cf4	Nästa raketuppskjutningar i världen.
+e2ad92a9	Var är rymdstationen
+dec1b995	Position, höjd och hastighet för Internationella rymdstationen.
+85232ea9	Jordbävningar
+d9c1a766	Senaste jordbävningarna i världen, rapporterade av USGS.
+c33ffc5c	Senaste jordbävningar
+db160344	Jordbävningar från de senaste dagarna, nyast först.
+1ea50394	Recept
+f1b16994	Recept från hela världen med ingredienser och steg.
+d919c9f1	Hitta ett recept
+600c29ff	Hittar recept efter rättens namn.
+5131c78e	Föreslå en rätt
+61d53fd5	Ett slumpmässigt recept för de som inte vet vad de ska laga.
+1e4b5eb5	Laga med en ingrediens
+866ba05b	Rätter som använder en ingrediens.
+b557c263	Livsmedel
+b9e592d9	Ingredienser, näring och Nutri-Score för förpackade livsmedel, via streckkod, från Open Food Facts.
+942e4bef	Sök efter ett livsmedel
+a3d1877c	Ingredienser och näring för ett produkt via dess streckkod.
+7eb9f802	Musik och podcaster
+ad34f4a7	Hittar låtar, album och podcaster i Apples katalog.
+62a04824	Hitta låtar
+7080a35f	Låtar efter titel eller artist, med album och år.
+5a879a33	Hitta podcaster
+0fe713f4	Podcaster om ett ämne.
+5675f954	Radio
+770e0f9f	Över 50 000 radiostationer från hela världen, uppspelade i din webbläsare.
+7bb91dca	Hitta radiostationer
+b48ad6a9	Hittar radiostationer efter namn.
+6fe4297b	Radiostationer i ett land
+56e61833	De mest populära radiostationerna i ett land.
+aad6b358	TV-serier
+a4d8c71e	Serier med handling, status och nästa avsnitt, från TVmaze.
+ba3d854e	Hitta en TV-serie
+d160ec4d	Vad en serie handlar om, när den sänds och hur den bedöms.
+9c1f25de	Nästa och senaste avsnitt
+d3733a51	Det senaste och nästa avsnittet av en serie.
+92f82c07	Videospel
+1071c3b7	Priser och erbjudanden på PC-spel på Steam och andra butiker.
+42a6bcf9	Hitta erbjudanden för ett spel
+93c08837	Det billigaste priset på ett PC-spel.
+cf29479e	Hitta ett spel på Steam
+7e7c5c88	Hittar spel i Steam-butiken med deras pris.
+fc920d67	Skämt och quiz
+53dc11e6	Snygga skämt, quizfrågor, kloka ordspråk och meningslösa fakta.
+fe662c3c	Berätta ett skämt
+c223847e	Ett snyggt skämt.
+ea7aee76	Ställ quizfrågor
+27e1c501	Quizfrågor med rätt och fel svar. Ställ dem en efter en och avslöja inte svaret.
+f26ab581	Citat ett klokt ordspråk
+832c6010	Ett ordspråk från en känd person.
+e48e33d7	Berätta ett meningslöst fakta
+d0299af0	Ett överraskande fakta.
+15baa96f	Kryptovalutapriser
+ef43ba35	Aktuella priser för Bitcoin och tusentals andra mynt, från CoinGecko. Endast för information.
+03608acc	Läs myntpriser
+6eeaf09a	Aktuellt pris och förändring under 24 timmar.
+b0071a7a	Hitta ett mynt
+bd9ea282	Namnet som CoinGecko känner till för ett mynt.
+aacbb2c9	Distansjobb
+4d9debc9	Öppna positioner som kan utföras var som helst, från Remotive.
+ee00dbac	Hitta distansjobb
+8e796455	Hitta öppna distanspositioner för ett yrke.
+b22dd5f2	GitHub
+e6633d07	Hittar projekt, releaser och ärenden på GitHub. Med ett token kan det också skriva ärenden.
+7e4e0506	Access-token
+df148d49	Endast nödvändigt för att skriva ärenden och se privata projekt. GitHub, Inställningar, Utvecklarinställningar, Personliga åtkomsttokens.
+fbde25ac	Hitta projekt på GitHub
+6bb8c839	Hittar open-source-projekt.
+6c0a6166	Senaste releasen av ett projekt
+bf30f92b	Version, datum och anteckningar för senaste releasen.
+307a610a	Läs projektets ärenden
+54a79ba8	Öppna ärenden för ett projekt.
+1c9fa384	Skriv ett ärende på GitHub
+2d68f728	Skapar ett nytt ärende i ett projekt. Kräver ett token.
+124f4ba5	Kodpaket
+3972c86b	Versioner och beskrivningar av paket för JavaScript, Python och Rust.
+9d92c002	Hitta JavaScript-paket
+012dc306	Hittar paket på npm.
+2da952d2	Sök efter ett Python-paket
+2e26b0e5	Version och beskrivning av ett paket på PyPI.
+36ca144d	Hitta Rust-paket
+b1825707	Hittar paket på crates.io.
+f6ac2f83	Stack Overflow
+63858f9a	Frågor och svar från programmerare.
+8f3226ed	Sök på Stack Overflow
+106a24f7	Hittar frågor med antal svar.
+df948dd4	Internettnamn
+78c37503	Vem registrerade ett internetnamn, till när och till vilken adress det leder.
+30e7e1aa	Sök efter ett internetnamn
+45a667f7	Registreringsdatum och status för en domän.
+fb790e2d	Sök efter namnets adress
+e0de1e64	DNS-poster för en domän.
+be79dfb0	Korta länkar
+fc6c4634	Skapar en kort adress av en lång med is.gd.
+66ee3d7b	Förkortar en länk
+c32d5b48	Skapar en kort adress. Den långa skickas till is.gd och blir offentlig.
+76aec480	Postnummer
+7f5b3fda	Vilken stad hör till ett postnummer.
+99a7a8b8	Sök ett postnummer
+d7346438	Stad och region för ett postnummer.
+cb87b431	Höjder och floder
+5b02fb1b	Höjd över havet, vågor och flöde för vilken punkt på kartan som helst, från Open-Meteo.
+2c64be33	Höjd över havet
+e5fba194	Höjd på en plats i meter.
+533b541f	Vågor vid en kust
+ba124cd0	Våghöjd och riktning just nu.
+bd7b8ef7	Platser på kartan
+d086e00b	Hittar adresser och platser med deras position i OpenStreetMap.
+47ba9456	Hitta en plats
+cd06fe54	Adress och position för en plats.
+30f020ac	Meddelanden till min telefon
+640085c9	Skickar meddelanden från NEXUS till din telefon med den kostnadsfria appen ntfy. Inget konto behövs.
+2b6d6fa5	Ditt hemliga ämne
+f65b4450	Installera appen ntfy på din telefon, tryck på plus och ange ett långt ord som ingen kan gissa. Ange samma ord här.
+82436d4e	Skicka meddelande till min telefon
+5f114359	Skickar ett kort meddelande till användarens egen telefon.
+888a3b76	Telegram
+5574b4dd	Skickar meddelanden till dig själv eller en grupp via din egen Telegram-bot.
+c8306daf	Din bots token
+9e2d4838	Skriv till @BotFather i Telegram, skicka /newbot och kopiera token.
+2d38b5bc	Chattnummer
+68ab4f10	Skriv till din bot först. @userinfobot berättar ditt eget nummer.
+2258ed1c	Skicka ett Telegram-meddelande
+748ed404	Skickar ett meddelande via användarens bot.
+c839636f	Discord
+77f93d68	Postar meddelanden i en kanal på din Discord-server.
+10370e46	Webhook-adress
+355ebf47	I Discord, öppna kanalens inställningar, Integrationer, Webhooks och kopiera adressen.
+72ebb7d0	Posta på Discord
+0ef36088	Postar ett meddelande i användarens kanal.
+90582dc7	Slack
+f830da7c	Postar meddelanden i en kanal på ditt Slack-arbetsutrymme.
+6467ecf4	På api.slack.com/apps, skapa en app, slå på Incoming Webhooks och kopiera adressen.
+c906d840	Posta på Slack
+6ac8f76b	Todoist
+3e9e74b0	Läser och lägger till uppgifter i Todoist.
+b72c4cb2	API-token
+52155fa1	Todoist, Inställningar, Integrationer, Utvecklare.
+721ae497	Läs mina Todoist-uppgifter
+5fa85de4	Användarens öppna uppgifter i Todoist.
+d5f82efd	Lägg till en uppgift i Todoist
+4d4ca234	Lägger till en uppgift i Todoist.
+ffaa2524	Notion
+054b5bec	Söker i dina sidor i Notion och lägger till anteckningar.
+42e06673	Integrationens hemlighet
+16d43b2d	Skapa en integration på notion.so/my-integrations och kopiera dess hemlighet. Dela sedan dina sidor med den.
+f31a5da1	ID för sida för nya anteckningar
+2c8bc1be	De senaste 32 tecknen i sidans adress.
+63fe69e9	Sök i Notion
+7beb977a	Hittar sidor som användaren har delat med denna anslutning.
+3592cdde	Lägg till en sida i Notion
+6a04f4ca	Lägger till en sida med text under den valda sidan.
+36a11db6	Home Assistant
+bd0dac70	Lampor, uttag, uppvärmning och sensorer i ditt hem.
+700560f3	Adress
+942cfdec	Exempelvis http://homeassistant.local:8123
+765ca26f	Långvarigt åtkomsttoken
+8c0a7f72	I Home Assistant, öppna din profil, Säkerhet, Långvariga åtkomsttokens.
+dda3e6a4	Läs en enhet hemma
+c2db76e1	Status för en lampa, stickkontakt eller sensor i användarens hem.
+6c6c62b6	Lista enheter hemma
+2056c922	Alla enheter med deras status.
+2a9fd088	Styr en enhet hemma
+501556ed	Slår på eller av en enhet.
+7c15fe1e	Zapier, Make och IFTTT
+b221856b	Starta dina egna automationer i Zapier, Make, n8n eller IFTTT, som når tusentals andra tjänster.
+126c56ce	Skapa en trigger av typen "Webhook" där och kopiera dess adress.
+7d64200e	Starta min automation
+1d6d7077	Skickar en text till den automation användaren har byggt.
+ffa34bf9	DeepL
+5452296a	Mycket bra översättningar med din egen gratis DeepL-nyckel.
+35201ffb	DeepL API Gratisnyckel
+082a9440	Skapa ett gratis konto på deepl.com/pro-api och kopiera nyckeln.
+795913e9	Översätt med DeepL
+32dc3442	Översätt text
+a33cfafb	Wolfram Alpha
+03b09a4b	Exakta svar inom matematik, fysik och fakta, med din egen gratisnyckel.
+df5f2d89	App-ID
+c8b1f2d7	Skapa en app för LLM API på developer.wolframalpha.com och kopiera App-ID:t.
+c436672e	Fråga Wolfram Alpha
+a623d7b0	Beräknar och svarar på frågor med fakta.
+9336685e	Studiehjälp
+22a8befc	Lärande-kommandon: testa mig, flashkort, förklara som lärare, lärandeplan.
+d5e00d09	Testa mig i ett ämne
+b6410212	Skapa flashkort
+2d93c7fb	Förklara som en tålmodig lärare
+48308951	Skapa en lärandeplan
+de5b772a	Sammanfatta inför ett prov
+96ffa6e5	Skrivhjälp
+8ad0583d	Textkommandon: korrigera, gör artigt, förkorta, svara på ett e-postmeddelande.
+ba2df939	Korrigerar en text
+b40f99f0	Gör en text artig
+4a56b842	Gör en text kortare
+e6bd7a26	Svara på ett e-postmeddelande
+22cf2e68	Jobbsökning
+b64c57a3	Kommandotexter för applikationer: CV, personligt brev, övningsintervju.
+d3d0037c	Förbättra mitt CV
+482f1058	Skriv ett personligt brev
+d61ce834	Öva intervju
+8ec4b7fe	Programmeringshjälp
+8608275f	Kommandotexter för kod: granska, förklara, tester, hitta fel.
+543d196a	Granska kod
+c8b606d9	Skriv tester
+04e7f201	Hitta fel
+5bdac40b	Skriv ett sökmönster
+0aa30322	Arbete och planering
+eeefc10b	Kommandotexter för kontoret: protokoll, beslut, plan, idéer.
+8649ae75	Skriv protokoll
+7b63a7a7	Hjälp mig att bestämma
+cdda302c	Planera ett projekt
+c6ed8519	Samla idéer
+85d7453a	Språklektioner
+aace47a1	Kommandotexter för språkinlärning: konversation, ordförråd, korrigeringar.
+f4688822	Öva konversation
+155c54a7	Lär dig ordförråd
+ebde1bb3	DeepWiki
+20b746f8	Svarar på frågor om alla publika projekt på GitHub.
+16c0b535	Microsoft Learn
+6cb9a4a4	Den officiella dokumentationen för Windows, Office, Azure och .NET.
+ffeb30b1	Kontext7
+6d8e194d	Aktuell dokumentation för tusentals programmeringsbibliotek.
+b0894345	Hugging Face
+b2109eda	Hittar AI-modeller, datamängder och artiklar.
+8bd426bf	Exa webbsökning
+92a3810a	Söker på webben och läser de sidor den hittar.
+6ac2bd16	Kiwi flyg
+95c1daf0	Hittar flyg med priser och bokningslänkar.
+bd587d20	Trivago hotell
+0ff3d4df	Hittar hotell med priser för dina datum.
+f32ff204	AWS dokumentation
+61ac6c48	Den officiella dokumentationen för Amazon Web Services.
+9026dadc	Cloudflare dokumentation
+9e318ba3	Den officiella dokumentationen för Cloudflare.
+c3061116	Playwright webbläsare
+7d05583a	Låter assistenten hantera en egen webbläsare: öppna sidor, klicka och fylla i formulär. Kräver Node.js.
+28fd109e	Filserver
+50fec5a1	Läser och skriver filer i en mapp du väljer. Kräver Node.js.
+06357afd	Mapp
+f49fd418	Assistenten kan läsa och ändra allt i den.
+4ce8c433	Kunskapsgraf
+f7add3b5	Kommer ihåg personer, saker och hur de hänger ihop. Kräver Node.js.
+d4d78d0c	Stegvis tänkande
+12d589f6	Hjälper en modell att arbeta med svåra problem i små steg. Kräver Node.js.
+0ac47ed5	Okänd inställningssida.
+7795d265	Dessa enheter mäter olika saker.
+57164945	Den enheten är okänd. Använd symboler som km, mi, kg, lb, c, f, l, gb.
+acd29b7d	Använd datum som 2026-01-31.
+beca70a0	Det är ingen mapp.
+d64f21a9	Endast enskilda filer kan flyttas eller kopieras.
+8c3ee828	En fil med det namnet finns redan där. Inget ändrades.
+96d3227e	Det namnet kan inte användas på Windows.
+1340a74a	En fokusperiod varar mellan 1 och 240 minuter.
+19bb9aa3	Den sökningen är inte giltig.
+8e4af69c	Den platsen är inte giltig.
+b49016c1	Ingen plats är känd. Fråga användaren om deras stad, eller låt dem ställa in den i Inställningar, Allmänt.
+eeb4bbcb	Windows har ingen e-postapplikation inställd.
+99e632bd	Den mappen existerar ännu inte.
+d77a134e	Den mappen existerar redan.
+983d061f	Ange den fullständiga sökvägen till en fil.
+22882aac	Filtypen kan inte ändras.
+a1ac69b7	Den uppgiften existerar inte längre.
+5203b890	Påminnelsen existerar inte längre.
+a7d07659	En timer körs mellan 1 och 1440 minuter.
+854c6549	Ingen påminnelse innehåller dessa ord.
+bc92d512	Den anteckningen existerar inte längre.
+cce2fc02	Det är ingen giltig e-postadress.
+f562ebca	Okänd uppgiftstatus.
+0f33e947	Välj en tid i framtiden.
+a359f997	Okänd lista.
+f9548a58	Ett arbetsflöde behöver mellan 1 och 30 steg.
+fbbe2354	En väntan kan vara högst en timme.
+312fe8a7	Det arbetsflödet existerar inte längre.
+d9fae5a6	Det arbetsflödet körs redan.
+8f3deae8	Den kalendern existerar inte längre.
+e6b181ab	Ge kalendern ett namn.
+76670775	Denna kalender kommer från någon annanstans, så dess händelser ändras där. Du kan kopiera en händelse till din egen kalender.
+43e74f9e	Den händelsen existerar inte längre.
+0c83fc28	En händelse behöver en titel.
+b5f5875d	Den upprepningen förstås inte.
+0dd9577d	Det finns inga händelser i den filen. NEXUS läser kalenderfiler som slutar på .ics, och .zip-arkivet från Google Kalender.
+6b008053	Välj filen igen.
+72f9855c	Det är ingen giltig webbadress.
+9a5c6c5a	Använd en adress som börjar med https:// eller webcal://.
+bf607b8b	Detta är kalenderns sida, inte dess data. I Google Kalender öppna kalenderns inställningar och kopiera ”Hemlig adress i iCal-format”.
+bbcd93b7	Den kalendern är för stor.
+7c409df1	Det finns ingen kalender på den adressen. Den måste leda till kalenderdata, normalt som slutar på .ics.
+1e627aa3	Det finns inga helgdagar för det landet.
+6af51231	Dessa helgdagar finns redan i din kalender.
+2e494542	Lokalt läge är aktiverat, så NEXUS läser inte från internet.
+9cd7960b	Adressen till denna kalender saknas. Lägg till den igen.
+20002a15	Använd ett datum som 2026-01-31.
+4cea2fbb	Sista dagen måste komma efter den första, inom ett år.
+62a76378	Använd en tid som 08:30.
+e6dc9376	Den AI-leverantören är inte konfigurerad.
+653a0818	Ingen AI-modell är inställd än. Öppna Inställningar, Lokala modeller för att installera en, eller lägg till en leverantör.
+73c7da7d	Använd ett format som `/påminn 10m Sträck`.
+c3adf12c	Skriv ett meddelande först.
+092391aa	Det meddelandet är för långt. Bifoga det som en fil istället.
+c483b7bb	Vänta på att det aktuella svaret ska avslutas, eller stoppa det först.
+7301fe81	Endast ett svar kan genereras på nytt.
+67d699b8	Endast dina egna meddelanden kan redigeras, och de får inte vara tomma.
+831b8ed0	Tjänsten tog för lång tid att svara.
+ef703d97	Konversationen har ingen modell.
+7ea1d1b3	Modellen returnerade ett tomt svar. Försök igen, eller välj en annan modell.
+cd438f70	Modellen returnerade ett tomt svar.
+9ec63b33	Användaren använder musen eller tangentbordet, så NEXUS ingrep inte. Fråga innan du fortsätter.
+13494758	Windows tillåter inte NEXUS att läsa andra program.
+dfe674b6	Windows svarade inte.
+571f13ac	Det programmet svarar inte.
+23da97ba	Inget annat program är öppet.
+675d18f0	NEXUS fungerar inte på det sättet.
+f538dc1b	Windows accepterade inte inmatningen. Programmet kan köras som administratör.
+425fc107	Användaren tog över musen eller tangentbordet, så NEXUS stannade här. Fråga om du ska fortsätta.
+3db69ef8	NEXUS ligger ovanpå den platsen. Det fungerar inte på egen hand.
+21449e7b	NEXUS stänger och ändrar fönster genom sina egna åtgärder, inte med dessa tangenter.
+d5653ea4	Det programmet visar inte sitt innehåll för andra program. Försök istället med find_on_screen eller read_screen.
+5576957e	Det är ett lösenordsfält. NEXUS skriver aldrig i sådana. Användaren måste göra det.
+b9cc237c	Det är ett kommandofönster. NEXUS skriver aldrig kommandon.
+4e79de17	Skriv en rad för varje fält, till exempel Namn: Ann.
+41944bc2	Okänd kommando.
+0f90c7d9	Ange vägen via menyn, till exempel Fil > Spara som.
+fafe2ee0	Det programmet har stängts.
+9512fc70	NEXUS drar ingenting dit.
+2a82134d	Ingen text kan ses på skärmen.
+24478930	Ingenting är känt om den platsen.
+33581776	Ange vilka ord som ska visas.
+4688ff9d	Det samtalet existerar inte längre.
+a754334f	Ett samtal behöver en titel.
+4abf55ed	Det meddelandet existerar inte längre.
+63eecac6	Det där ser inte ut som en giltig API-nyckel.
+625f17bb	Denna data skapades av en nyare version av NEXUS. Uppdatera NEXUS för att öppna den.
+a52864c7	Den filen är ingen användbar NEXUS-backup.
+e5f7b2ad	Windows accepterade inte tangenttrycket.
+50665f49	Okänd medieåtgärd.
+6bd8c6dc	Denna skärm tillåter inte applikationer att ändra ljusstyrkan.
+611192ab	En annan applikation använder urklipp.
+9cca2896	Urklipp är inte tillgängligt.
+81c81910	NEXUS stänger inte sig på det sättet.
+90a6da80	Ingen avstängning är planerad.
+d335ce56	Windows nekade begäran.
+1d34c696	Windows tillät inte en skärmbild.
+9b2f29ad	Skärmen kunde inte läsas.
+92402b28	Windows tillåter inte att detta fönster flyttas. Det kan köras som administratör.
+5b877b0a	Okänd sida.
+81a97ff2	Endast en skärm är ansluten.
+1a260dfd	Windows tillåter inte att detta fönster ändras.
+54ab3094	Inget fönster är i förgrunden.
+b8e6a300	Okänd del av Windows.
+13ae6850	NEXUS avslutar inte detta program, eftersom Windows behöver det.
+f4b33e43	Windows tillåter inte att detta program avslutas.
+2f4213db	Okänd strömförvaltning.
+cbe51d0c	Denna dator erbjuder inte den strömförvaltningen. Många bärbara datorer har bara "balanserad".
+d00e7ae0	Mappen Bilder kunde inte hittas.
+7054a998	Den filen är större än 100 MB.
+9850a974	Ingen text hittades i bilden.
+cd011eeb	Den filen är skadad och kunde inte läsas.
+b020dbbd	Arkivet kunde inte läsas.
+9bd5f86a	Det ser ut som en binär fil, som NEXUS inte kan läsa.
+c4f37758	Ingen text hittades i filen.
+fa1b4cdd	Endast filer kan bifogas.
+4c49837d	Nedladdningen avbröts. Försök igen för att fortsätta där du slutade.
+14b366ae	Den nedladdade filen matchade inte dess publicerade kontrollsumma, så den kastades.
+0f2fd213	Ljusmotorn känner inte till den modellen.
+29e8d691	Den modellen finns inte på denna dator. Du kan installera den från Inställningar, Lokala modeller.
+a9a54177	AI-motorn på denna dator kunde inte starta. Stäng några program för att frigöra minne, och försök igen.
+bda0b3cc	AI-motorn på denna dator körs inte.
+3848ebcc	Den modellen installeras redan.
+f85a4ff4	Motorn är ofullständig.
+e2a91dec	Den modellen finns inte på denna dator.
+772d456c	Windows använder fortfarande en fil av motorn. Försök igen om ett ögonblick.
+95d8ee43	Kunde inte ansluta till tjänsten. Kontrollera att den körs och att du är online.
+5cebb2c1	Listan är tom.
+296a5253	Den texten är för lång för en QR-kod.
+e67c591e	Den filen är för stor att läsa.
+78c974da	Denna sökväg kan inte användas.
+3bf884e5	För många filer med det namnet.
+8d6489a9	Mer än 4 GB kan inte komprimeras här.
+96f69f45	Det är ingen läsbar ZIP-fil.
+c4962103	Detta arkiv innehåller för många filer.
+89ba9f94	Detta arkiv försöker skriva utanför sin mapp. Inget mer packades upp.
+43e524b7	Detta arkiv packas upp till mer än 4 GB, så NEXUS stoppade.
+a3267337	Denna fil är tom.
+7e393777	Dessa gränser är för långt ifrån varandra.
+e9830e58	Välj mellan 1 och 1440 minuter.
+4d1cc005	Välj en JPG-, PNG- eller BMP-bild.
+9e890e58	Det finns inget dokument med det namnet i mappen Dokument, NEXUS.
+562ed8b6	Det öppna samtalet kan inte radera sig självt.
+a40329b4	NEXUS känner inte till det språket.
+5fa0b188	Okänd alternativ.
+05c38d17	Skriv vad NEXUS ska göra med texten.
+af4fbaff	Det finns ingen röst för detta språk på denna dator.
+64984114	Rösten kunde inte packas upp.
+0bd088a4	Rösten är ofullständig.
+2f6812fc	Rösten för detta språk är inte installerad.
+aa847b08	Det finns inget att läsa upp.
+4e21b493	Röstens på denna dator tog för lång tid.
+be2f65a0	Röstens på denna dator kunde inte läsa den texten.
+bb82d3f5	Genvägstjänsten startade inte.
+7dfe9359	Genvägs tjänsten svarade inte.
+9497c965	Välj en mapp.
+7d1db37d	Välj en specifik mapp, inte en hel drivrutin eller en Windows-mapp.
+4006678a	Den filen ligger utanför de mappar du har godkänt i Inställningar, Sekretess.
+c8009bb4	Den filen hittades inte.
+07ea76f2	Det är inte en NEXUS språkfil.
+49189d24	Detta språk översätts redan.
+e33d7f6f	Okänd fönsteråtgärd.
+4edc8be9	Ogiltiga inställningar.
+79730d82	Det finns inget att infoga.
+f3535622	Filen har flyttats eller raderats. NEXUS har fortfarande texten den läste ifrån.
+0edf93ba	Förväntade en bild.
+7afd4702	Skriv en prompt på upp till 20 000 tecken.
+5533ffae	Välj en bild mindre än 25 MB.
+77ffaa11	Den filen är ingen bild som NEXUS kan läsa.
+b595624b	Den bilden kan inte användas.
+d1b3a6fb	Förväntat ljud.
+35ab5b9b	Den texten kan inte läsas upp i ett svep.
+441a9224	Okänd datatyp.
+6522c73c	Denna fil är för stor för ett plugin.
+60b950a1	Windows har ingen kalenderapplikation installerad.
+885ef949	En annan kopia av NEXUS använder redan denna datamapp.
+af2a8dd5	Ollama är inte installerat. Du kan installera det från Inställningar, Lokala modeller.
+422fe594	Ollama startades men blev inte redo.
+4be1b097	Det finns ingen modell på denna dator än. Du kan installera en från Inställningar, Lokala modeller.
+8a42423e	Det är inte ett giltigt modellnamn.
+59e16387	Nedladdningen avbröts. Starta den igen för att fortsätta där den slutade.
+68deae7a	Denna fil finns inte i en modellmapp.
+007a090f	Detta filnamn kan inte användas som ett modellnamn.
+99b68853	Ollama-installatorn hittades inte i dess senaste utgåva.
+31bf2558	Oväntad nedladdningsadress.
+eab58864	Utgåvan publicerar inget kontrollsumma, så den laddades inte ner.
+40e42e39	Installatorn är inte korrekt signerad, så den avfärdades.
+9c9a5b25	Ollama-installatorn avslutades inte.
+746b37c7	Detta plugin kräver Node.js. Installera det från nodejs.org, och försök sedan igen.
+1006812f	Detta plugin kräver uv, som kör Python-program. Installera det från docs.astral.sh/uv, och försök sedan igen.
+d72b1465	Tillägget behöver ett svar eller inloggning som NEXUS inte kan ge.
+0a7755c0	Tillägget tog för lång tid.
+ca97161a	Tillägget skickade inget svar.
+735e1850	Tillägget har glömt anslutningen.
+ef67562b	Tilläggets svar är för långt.
+bc0c5dec	Tillägget har inget program.
+847cdb37	Tilläggets program kunde inte startas.
+15b11d79	Det finns inget ljud i den filen som Windows kan spela upp.
+40ae2789	NEXUS antecknar redan.
+bf755e6a	Mikrofonen används.
+eb4a6203	Det är inte ett telefonnummer.
+82eb621d	Tabellen är tom.
+0ea7f758	Ange mellan 1 och 100 filer, en per rad.
+8b4df91a	Användaren valde ingen fil.
+1b009558	Användaren valde ingen mapp.
+64375494	Filer av denna typ skrivs inte på det sättet.
+aebb008a	Den kolumnen innehåller inga siffror.
+e296fb9a	NEXUS ändrar inte program, skript eller mycket stora filer.
+d3af8e52	Endast textfiler kan ändras.
+a70c00c4	Dessa ord finns inte i filen. Inget ändrades.
+862cce31	Ingen sådan fil i arkivet.
+10604c55	Den filen kunde inte läsas.
+84b1faac	Sidor kan roteras med 90, 180 eller 270 grader.
+f59f8697	Bilder kan roteras med 90, 180 eller 270 grader.
+c954157a	Okänt webbplats.
+bdbad38f	Okänt program.
+7d6bcd62	NEXUS antecknar inte just nu.
+21f9813e	Ingen ansluten modell har det namnet.
+1815f140	Den naturliga röstassistenten svarar inte just nu.
+43185eeb	Microsoft Edge är inte installerat.
+ab4a94a8	Det finns ingen röstassistent för detta språk.
+06f52963	Det finns inga rader att skriva.
+609ede0c	Det finns inget att lägga på bilderna.
+cf5259fd	Microsoft Edge behövs för att skriva PDF-filer och hittades inte.
+48af7ce9	Sidan kunde inte förberedas.
+5ba8282f	Att skriva PDF tog för lång tid.
+4b3cfaac	Microsoft Edge skrev inte PDF:en.
+c3e144c1	Den PDF:en är skadad.
+83770a1e	Den PDF:en kunde inte läsas. Den kan vara krypterad.
+43a7ddc7	Den PDF:en kunde inte läsas. Den kan vara skadad.
+c10b1970	Den bilden kunde inte läsas. Den kan vara skadad, eller så har Windows ingen läsare för denna typ.
+74537e27	Bilder kan sparas som png, jpg, bmp, tiff eller gif.
+4344b4db	Den bilden är för stor.
+92871b28	Den delen ligger utanför bilden.
+7afeacc4	Windows har ingen textigenkänning installerad. Lägg till ett språk med handskrift och textigenkänning i Windows inställningar.
+da10332c	Dokumentet har ingen sådan sida.
+3f2415bd	Tillägget har inget namn.
+b01b17be	Tillägget innehåller inga åtgärder, inga kommandon och ingen server.
+c11c1046	Tillägget är för stort.
+eb88c9fd	En inställning i tillägget saknar ID.
+f870adb6	Varje åtgärd i ett tillägg behöver ett namn och en beskrivning.
+687cd81a	En server behöver antingen en adress eller ett program.
+2df5b803	Adressen måste börja med https://.
+5a6feed8	Serverns namn måste finnas i adressen och får inte vara en platshållare.
+6beeb9e4	Det tillägget är inte installerat.
+9e8bdf02	Det finns inget sådant tillägg.
+66bf9569	Det tillägget har ingen server.
+4f41267f	Använd en adress som börjar med https://. Endast enheter i ditt eget nätverk kan nås utan det.
+b1b2ddf1	Det tillägget har inte längre denna åtgärd.
+753a2612	Den åtgärden har ingen begäran.
+31f4060d	Tjänsten omdirigerar utan adress.
+af9bac13	Tjänsten har fått för många förfrågningar. Försök igen om ett tag.
+cad270f9	Tjänsten omdirigerar för många gånger.
+73049f7b	Tjänstens svar är för långt.
+61fb40de	Tillägget har ingen åtgärd att försöka.
+7a469d99	Detta är varken ett tillägg eller en adress. Tillägg är JSON-filer.
+dad08b1e	Det finns ingen server i dessa inställningar.
+c59f528d	Denna server kan inte köras på Windows utan ytterligare program.
+5c279e2e	Den förfrågan är inte giltig.
+c60adbc1	Det bifogade finns inte längre.
+ccec8e1d	Det dokumentet kunde inte läsas. Det kan vara skadat eller skyddat med ett lösenord.
+0b788dae	Den presentationen kunde inte läsas. Det kan vara skadat eller skyddat med ett lösenord.
+ebe25940	Klistra in nyckeln först.
+d7032fc2	NEXUS känner inte igen denna nyckel. Kopiera den igen helt. Nycklar för andra tjänster kan läggas till i Inställningar, AI-leverantörer.
+cc686cd0	Ingen högtalare hittades.
+5e56682b	Det programmet spelar ingenting. Det visas här när det har gjort ett ljud.
+800f978c	Inget spelas i ett program som meddelar Windows om det.
+4c2da662	Lokalt läge är på, så online-tal är blockerat.
+5889867c	Den valda talleverantören är inte längre ansluten. Välj en annan i Inställningar, Röst.
+b35db709	Leverantören returnerade ingen text för den inspelningen.
+8b6982b2	Gränsen för din nyckel för denna röst har nåtts för tillfället.
+ba4f7d05	Leverantören returnerade inget ljud.
+569f9d15	Leverantören returnerade skadat ljud.
+eb1880d6	Okänd stil.
+107ed526	Dessa texter är för långa för att jämföra.
+1886933e	Okänt format.
+67556042	Den texten är inte i detta format.
+8de24339	Detta kan inte beräknas med noll.
+9e50de4a	Okänd beräkning.
+81b743f5	Använd ett positivt belopp, 1 till 1000 personer och ett tips på 0 till 100 procent.
+19307749	Använd positiva belopp, en årlig ränta på 0 till 200 procent och 1 till 1200 månader.
+fac02415	Använd positiva belopp, en ränta upp till 100 procent och 1 till 100 år.
+1b9898bf	Det finns inga siffror i den texten.
+17f23785	Basen måste vara mellan 2 och 36.
+a7b28f42	Det är inte ett heltal i denna bas.
+f0221663	Ange en färg som #1E9DFF eller 30, 157, 255.
+3c5349b5	Ange en tid som 15:30 eller 2026-01-31T15:30.
+c188f1f3	Det datumet är för långt bort.
+e52f5a9e	Ange ett datum i det förflutna, som 1998-04-23.
+b4e8fefb	Argumenten måste vara ett objekt.
+c2cb5bf5	Endast vanliga http- och https-adresser kan öppnas.
+8cd88dac	Windows kunde inte öppna det objektet.
+655e7235	NEXUS öppnar inte program eller skript via detta verktyg.
+51c990ea	Windows kunde inte flytta den filen till papperskorgen.
+5e6c87c0	Det filnamnet kan inte användas i Windows.
+d98d0d59	Dokument kan vara .md, .txt, .html eller .csv.
+ba69e459	Använd ett datum och en tid som 2026-01-31T09:30.
+2d70d5f3	Den tiden existerar inte i din tidszon.
+389327af	Ingen arbetsflöde har det namnet.
+b008e302	Endast enskilda filer kan raderas.
+8e271e14	NEXUS är uppdaterad.
+be3830f0	Denna utgåva av NEXUS uppdaterar sig inte själv. Öppna utgivningssidan istället.
+d92e4182	Denna utgåva har ingen installationsfil. Öppna utgivningssidan istället.
+040b2690	Den nedladdade uppdateringen ändrades på disken, så den installerades inte.
+f75ecb82	Talmotor är ofullständig.
+a983c761	Talmotorarkivet är skadat.
+e0261718	Den inspelningen var för kort.
+5b5222c0	Inspelningar kan vara upp till tio minuter långa.
+36230ab8	Offline taligenkänning är inte installerad än.
+7410fddf	Ingen tal upptäcktes i den inspelningen.
+265ccebd	Taligenkänning tog för lång tid.
+9265a529	Talmotorn kunde inte bearbeta den inspelningen.
+196f1493	Den webbadressen kunde inte hittas.
+c11af08f	Den adressen tillhör ett privat nätverk, så NEXUS läser den inte.
+6a1b3755	Sidan omdirigeras utan adress.
+eb4ac28d	Sidan omdirigeras till en ogiltig adress.
+28f25b49	Den adressen är ingen läsbar sida.
+709959ad	Den sidan har ingen läsbar text.
+55db4cf1	Sidan omdirigeras för många gånger.
+0b79737e	Ange en stad eller ort. Du kan också ställa in en i Inställningar, Allmänt.
+889a0295	Tjänsten skickade ett oväntat svar.
+f9a2492a	Använd trebokstaviga valuta-koder, såsom USD, EUR eller JPY.
+8afd13bd	Använd en tvåbokstavig landskod, såsom FR, US eller ZA.
+9f9c7102	Ange ett ord.
+37cafe66	Ange ett ämne.
+1b8c33ac	Den adressen är inte ett RSS- eller Atomflöde.
+e1dd2259	Väder-tjänsten skickade ett oväntat svar.
+ec8b9928	offline
+5a5d6eb3	blockerad
+909c7ecf	förbereder
+1debb7a7	Laddar ner
+5dc9cb34	Verifierar
+eb5f499b	Testar
+dcbbada8	Installerar
+daabef22	Nätverket är anslutet
+23cb2cac	Nätverket är bortkopplat
+616417e4	Användarkommando exekverat
+02c470a2	Meddelande skickat
+ad36dd2c	Systemkontroll slutförd med varningar
+abeeffcd	Systemkontroll slutförd
+fbe6cdf7	Realtidstelemetri påbörjad.
+0f3845c4	Ollama är redo.
+2121f4ca	Övervakning fortsätter.
+5fb1d815	NEXUS kan läsa dokument i det.
+a2da0668	API-nycklar ingår inte.
+13413319	En nätverksanslutning finns tillgänglig.
+d00b3e2f	Nätverksanslutningen förlorades.

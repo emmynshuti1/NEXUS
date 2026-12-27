@@ -10,6 +10,7 @@ pub struct Briefing {
     pub open: usize,
     pub done_yesterday: usize,
     pub reminders: Vec<automation::Reminder>,
+    pub events: Vec<crate::calendar::Shown>,
     pub weather: Option<Weather>,
     pub findings: Vec<Finding>,
     pub score: u8,
@@ -36,7 +37,7 @@ pub fn briefing(st: &AppState, weather: Option<Weather>) -> Result<Briefing> {
     today.sort_by_key(|t| t.due_at);
     let reminders = automation::reminders(st)?.into_iter().filter(|r| !r.done && r.due_at < b).collect();
     let findings = health(st.snap().as_ref(), desktop::recycle_bin().map_or(0, |b| b.1));
-    Ok(Briefing { overdue, today, open: n, done_yesterday, reminders, weather, score: score(&findings), findings })
+    Ok(Briefing { overdue, today, open: n, done_yesterday, reminders, events: crate::calendar::today(st)?, weather, score: score(&findings), findings })
 }
 impl Briefing {
     pub fn words(&self) -> String {
@@ -49,6 +50,10 @@ impl Briefing {
         o.push(format!("Open tasks in total: {}. Completed yesterday: {}.", self.open, self.done_yesterday));
         if !self.reminders.is_empty() {
             o.push(format!("Reminders today: {}", self.reminders.iter().map(|r| clip(&r.text, 80)).collect::<Vec<_>>().join("; ")));
+        }
+        if !self.events.is_empty() {
+            let at = |e: &crate::calendar::Shown| if e.all_day { String::new() } else { use chrono::TimeZone; chrono::Local.timestamp_millis_opt(e.start).earliest().map(|d| d.format("%H:%M ").to_string()).unwrap_or_default() };
+            o.push(format!("In the calendar today: {}", self.events.iter().map(|e| format!("{}{}", at(e), clip(&e.title, 80))).collect::<Vec<_>>().join("; ")));
         }
         if let Some(w) = &self.weather {
             o.push(format!("Weather in {}", w.words()));

@@ -4,7 +4,7 @@ Working notes for whoever continues this project. Results of testing are in [TES
 
 ## Phase
 
-1.4.0 release.
+1.6.0 release.
 
 ## Requirements checklist
 
@@ -33,7 +33,7 @@ Working notes for whoever continues this project. Results of testing are in [TES
 | Global shortcuts while NEXUS is closed | Implemented and verified |
 | Updates that install themselves | Implemented and verified |
 | Themes, profile picture, guide, tour, opening screen | Implemented and verified |
-| 308 desktop actions | Implemented and run in the real program. Power actions and emptying the Recycle Bin were not triggered |
+| 313 desktop actions | Implemented and run in the real program. Power actions and emptying the Recycle Bin were not triggered |
 | Cards that can be hidden, folded and shown when there is room | Implemented and verified |
 | Layout at every zoom, text and icon size | Implemented and verified |
 | Voice first, text along with it | Implemented and verified with a stand-in voice, awaiting the owner's key |
@@ -45,11 +45,15 @@ Working notes for whoever continues this project. Results of testing are in [TES
 | Document search and memory | Implemented and verified |
 | Quick assistant, tray, notifications, command palette, shortcuts | Implemented and verified |
 | English and French | Implemented and verified |
+| 214 further languages | Implemented. 50 are translated completely by a machine, 33 in everything the screens show, 13 partly, the rest by the user's own model. The layout was checked in eleven of them. People who speak them have not checked them |
+| Setup that finds and installs what is missing | Implemented and verified on a clean machine |
+| Calendars: files, addresses, holidays, own events | Implemented and verified with files in the forms of Google, Outlook and Apple |
+| Plugins and MCP servers | Implemented and verified live with every service that needs no account. Those with an account await their users |
 | Accessibility | Automated checks pass. A real screen reader awaits verification |
 | Installer, executable, portable edition | Implemented and verified on Windows 11 |
 | Code signing | Blocked: no certificate |
 | Windows 10 | Implemented, awaiting live verification |
-| ARM64, plugins, deep links | Not implemented |
+| ARM64, deep links, OAuth for plugins | Not implemented |
 
 ## Decisions
 
@@ -73,15 +77,25 @@ Working notes for whoever continues this project. Results of testing are in [TES
 | Two small detectors of speech in the program instead of one large model | Each of them alone let far more noise through. Together 26 false alarms in 480, without an extra download |
 | Voices from Piper and MMS through one downloaded engine | One program for both families. Faster-Whisper was not added, because whisper.cpp runs the same models without Python |
 | OpenAI speech uses the speech endpoint while its models exist, then audio chat | OpenAI ends those models on 6 January 2027 |
-| Local models hear of at most 16 actions, online ones of 44 and a search | 308 descriptions would fill the context, cost money with every message, and exceed the limit of some services |
+| Local models hear of at most 16 actions, online ones of 44 and a search | 313 descriptions would fill the context, cost money with every message, and exceed the limit of some services |
+| Small models see actions only when something has to be done, and NEXUS decides that by words | Shown actions, Qwen 3.5 2B used them for questions about the world and was right in fewer than half of 28 everyday questions. Asked to decide by itself, it was wrong in a third. With plain words and no actions it was right in 94% |
 | A local model is never replaced by an online one | People choose it to keep a conversation on their computer |
 | Buttons and fields are found by name through UI Automation, pictures only as a second way | Works with every model, also without image input, and is exact. A live video of the screen, as some assistants use, would need a special model and send much more |
 | NEXUS marks its own key presses | Everything else, also from a remote desktop, counts as the user and stops it |
 | Breakpoints follow text and icon size, not only the window | Media queries cannot know that text is 1.5 times larger |
 | An overloaded online provider is "busy" for three minutes, never "offline" | One failed request says nothing about its state later |
 
+| A light engine beside Ollama | The installer of Ollama has 2.1 GB. For a beginner with a slow connection that was the end of the way. llama.cpp has 28 MB |
+| Plugins are descriptions, not code | Nothing has to be trusted that could do more than NEXUS allows. Programs are possible through MCP, which is the common standard, after a clear yes |
+| Own client for MCP | It speaks the revision of July 2026 and the older ones, and stays within the rules of NEXUS for addresses, keys and time |
+| Languages as small files with a number for each text | A changed text does not disturb the others, and people can correct one language without knowing the program |
+| The most visible words of 68 languages are written by hand | They stand in every window, and a machine guesses worst where it sees one word without a sentence |
+| Gemma 4 E4B translates the languages | Measured against the French written by people, it reached 0.83 (chrF), TranslateGemma 12B 0.80 and MADLAD-400 3B 0.69. Texts in rare languages are kept only if a translation back into English gives the same meaning |
+
 ## Problems found and fixed during development
 
+- The dashboard kept most of a processor core busy with a line of 80 pixels that was redrawn 60 times a second
+- The recommended private model wrote a note when asked who wrote Hamlet. Tests had only asked questions that the smallest model happened to answer
 - Context menus were hidden behind the main area, and dialogs focused the close button instead of the safe choice
 - "Notepad" could open Notepad++, because punctuation was ignored when matching names
 - The first system check blamed the load of starting NEXUS itself
@@ -94,7 +108,7 @@ Working notes for whoever continues this project. Results of testing are in [TES
 - Code signing: no certificate is available
 - Live tests of OpenAI and Claude, and of Gemini speech: no keys were available. Their adapters are tested against a mock server
 - Snap layout flyout when hovering over the maximise button: Windows offers it only for native title bars. Dragging to edges and Win+arrow keys work
-- ARM64 build, plugins, deep links
+- ARM64 build, deep links, OAuth for plugins
 
 ## Next steps
 

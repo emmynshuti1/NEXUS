@@ -103,7 +103,7 @@ pub fn def(name: &str) -> Option<&'static Def> {
     all().find(|d| d.name == name)
 }
 pub fn all() -> impl Iterator<Item = &'static Def> {
-    TOOLS.iter().chain(crate::actions::MORE).chain(crate::extra::EXTRA).chain(crate::more::MORE2)
+    TOOLS.iter().chain(crate::actions::MORE).chain(crate::extra::EXTRA).chain(crate::more::MORE2).chain(crate::calendar::TOOLS).chain(crate::plugins::defs())
 }
 
 #[derive(Debug, Clone, Copy, PartialEq)]
@@ -130,6 +130,7 @@ pub fn permission(d: &Def, chosen: Option<&str>, cloud: bool) -> Permission {
 const CORE: &[&str] = &["get_system_status", "open_application", "create_task", "create_reminder", "create_note", "calculate"];
 const STEPS: &[&str] = &["read_window", "click_control", "fill_field", "type_text", "press_keys", "scroll_window"];
 const LOCAL_MAX: usize = 16;
+const EXTRA_MAX: usize = 4;
 /// Online models read quickly, but every description is sent with every message. Some services also refuse more than 128.
 const CLOUD_MAX: usize = 44;
 /// Two helpers with which an online model reaches every other action. They are resolved in `chat` and never run themselves.
@@ -142,7 +143,11 @@ pub fn relevance(d: &Def, topic: &[String]) -> usize {
     topic.iter().map(|t| if own.contains(t) { 3 } else { usize::from(t.len() >= 5 && own.iter().any(|o| o.len() >= 4 && (o.starts_with(t.as_str()) || t.starts_with(o.as_str())))) }).sum()
 }
 pub fn split(s: &str) -> Vec<String> {
-    const COMMON: &[&str] = &["the", "and", "for", "you", "can", "with", "this", "that", "what", "how", "please", "are", "from", "une", "des", "les", "est", "que", "pour"];
+    // Words that stand in every sentence say nothing about what is wanted.
+    const COMMON: &[&str] = &[
+        "the", "and", "for", "you", "can", "with", "this", "that", "what", "how", "please", "are", "from", "of", "is", "in", "on", "to", "an", "or", "it", "its", "me", "my", "do", "does", "be", "by", "if", "as", "at", "so", "we", "was", "which", "who", "why",
+        "there", "about", "tell", "your", "not", "but", "has", "have", "would", "could", "should", "one", "short", "answer", "question", "sentence", "une", "un", "des", "les", "le", "la", "de", "du", "est", "que", "qui", "pour", "dans", "sur", "et", "en", "ce", "cette", "mon", "ma",
+    ];
     let mut v: Vec<String> = s.to_lowercase().split(|c: char| !c.is_alphanumeric()).filter(|w| w.chars().count() > 1 && !COMMON.contains(w)).map(str::to_string).collect();
     v.sort();
     v.dedup();
@@ -156,7 +161,7 @@ pub fn usable(st: &AppState) -> impl Fn(&Def) -> bool {
     move |d: &Def| {
         permission(d, c.tool_permissions.get(d.name).map(String::as_str), false) != Permission::Deny
             && (has_folders || d.group != "files" || matches!(d.name, "write_document" | "open_folder" | "add_to_document") || crate::more::FREE.contains(&d.name))
-            && !(c.local_only && crate::extra::ONLINE.contains(&d.name))
+            && !(c.local_only && (crate::extra::ONLINE.contains(&d.name) || crate::plugins::online(d.name)))
     }
 }
 /// Tools offered to the model: those that fit the topic. An online model can look up all others by itself. A small
@@ -169,18 +174,58 @@ pub fn offered(st: &AppState, topic: &str, cloud: bool) -> Vec<ToolSpec> {
     let mut rank: Vec<(usize, &Def)> = all().filter(|d| usable(st)(d)).map(|d| (relevance(d, &words) * 10 + usize::from(CORE.contains(&d.name)) * 5, d)).filter(|x| x.0 > 0).collect();
     rank.sort_by_key(|x| std::cmp::Reverse(x.0));
     // Working in another program is a chain of steps. Whoever is told about one of them needs the others as well.
-    if rank.iter().take(6).any(|x| x.1.group == crate::more::TOGETHER) {
+    // “Write a poem” is not such a wish, so for a small model those two words alone do not count,
+    // nor does a part of a word, such as “drag” in “dragon”.
+    let plain: Vec<String> = words.iter().filter(|w| cloud || !matches!(w.as_str(), "write" | "read")).cloned().collect();
+    let top = rank.first().map_or(0, |x| x.0);
+    if rank.iter().enumerate().filter(|(i, x)| *i < 6 || x.0 >= top).any(|(_, x)| x.1.group == crate::more::TOGETHER && relevance(x.1, &plain) >= if cloud { 1 } else { 3 }) {
         let steps: Vec<_> = STEPS.iter().filter_map(|n| def(n)).filter(|d| usable(st)(d)).map(|d| (usize::MAX, d)).collect();
         rank.retain(|x| !STEPS.contains(&x.1.name));
         rank.splice(0..0, steps);
     }
-    rank.truncate(if cloud { CLOUD_MAX } else { LOCAL_MAX });
+    if cloud {
+        rank.truncate(CLOUD_MAX);
+    } else {
+        // The usual ones are always there. Of the others only those that fit well, because a small model reaches for
+        // whatever it is shown.
+        let best = rank.first().map_or(0, |x| x.0.min(1000));
+        let (mut usual, mut more): (Vec<_>, Vec<_>) = rank.into_iter().partition(|x| CORE.contains(&x.1.name));
+        more.retain(|x| x.0 >= best / 3);
+        // Every further description costs seconds of reading. A chain of steps in another program needs all of them.
+        more.truncate(if more.first().is_some_and(|x| x.0 == usize::MAX) { LOCAL_MAX - usual.len() } else { EXTRA_MAX });
+        usual.extend(more);
+        rank = usual;
+        // Always in the same order, the usual ones first: what a local model has read before, it need not read again.
+        rank.sort_by_key(|x| (CORE.iter().position(|c| *c == x.1.name).unwrap_or(CORE.len()), x.1.name));
+    }
     let mut v: Vec<ToolSpec> = rank.into_iter().map(|x| ToolSpec { name: x.1.name, description: x.1.description, schema: schema(x.1) }).collect();
     if cloud {
         v.push(ToolSpec { name: FIND, description: "Looks up further actions on this computer. There are more than 300, for reading and operating other programs, windows, sound, files, text, dates, money, the internet, notes, tasks and NEXUS itself. Use it before you say that something is not possible.", schema: json!({"type":"object","properties":{"words":{"type":"string","description":"What should be done, in a few English words"}},"required":["words"],"additionalProperties":false}) });
         v.push(ToolSpec { name: USE, description: "Runs an action that find_actions returned.", schema: json!({"type":"object","properties":{"action":{"type":"string"},"arguments":{"type":"string","description":"The arguments of the action as a JSON object, for example {\"name\":\"Notepad\"}"}},"required":["action"],"additionalProperties":false}) });
     }
     v
+}
+
+/// Actions whose own words appear in a wish, the best first, and whether a plugin of the user is meant.
+pub fn fitting(st: &AppState, wish: &str) -> (Vec<&'static str>, bool) {
+    let words: Vec<String> = split(wish);
+    let score = |d: &Def| {
+        let (name, more) = (split(&format!("{} {}", d.name.replace('_', " "), d.title)), split(d.words));
+        words.iter().map(|w| if name.contains(w) { 3 } else { usize::from(more.contains(w)) * 2 }).sum::<usize>()
+    };
+    let mut v: Vec<(usize, &Def)> = all().filter(|d| usable(st)(d)).map(|d| (score(d), d)).filter(|x| x.0 > 0).collect();
+    v.sort_by_key(|x| std::cmp::Reverse(x.0));
+    let plugin = v.iter().any(|x| x.1.group == "plugins");
+    v.retain(|x| !plugin || x.1.group == "plugins");
+    let best = v.first().map_or(0, |x| x.0);
+    (v.into_iter().filter(|x| x.0 * 2 > best).take(5).map(|x| x.1.name).collect(), plugin)
+}
+/// Descriptions for a small model, which is shown only what a wish needs.
+pub fn chosen(st: &AppState, names: &[String]) -> Vec<ToolSpec> {
+    if !st.cfg().tools_enabled {
+        return vec![];
+    }
+    names.iter().filter_map(|n| def(n)).filter(|d| usable(st)(d)).take(8).map(|d| ToolSpec { name: d.name, description: d.description, schema: schema(d) }).collect()
 }
 
 pub fn validate(d: &Def, args: &Value) -> Result<()> {
@@ -199,7 +244,10 @@ pub fn validate(d: &Def, args: &Value) -> Result<()> {
                 Some("integer") => v.is_i64(),
                 Some("number") => v.is_number(),
                 Some("boolean") => v.is_boolean(),
-                _ => false,
+                // Plugins may ask for lists and objects, or leave the type open. They check the content themselves.
+                Some("array") => d.group == "plugins" && v.is_array(),
+                Some("object") => d.group == "plugins" && v.is_object(),
+                _ => d.group == "plugins",
             };
         if !ok {
             return Err(Error::invalid(format!("Argument {k} has the wrong type.")));
@@ -438,6 +486,12 @@ pub fn parse_when(s: &str) -> Result<i64> {
 }
 
 pub async fn execute(app: &AppHandle, name: &str, a: &Value) -> Result<String> {
+    if let Some(r) = crate::plugins::run(app, name, a).await {
+        return r;
+    }
+    if let Some(r) = crate::calendar::run(app, name, a) {
+        return r;
+    }
     let st = app.state::<AppState>();
     let s = |k: &str| a[k].as_str().unwrap_or("").to_string();
     Ok(match name {
@@ -557,6 +611,13 @@ mod tests {
             assert!(n.contains(&want) && n.len() <= LOCAL_MAX, "{ask}: {n:?}");
         }
         assert_eq!(names("hello").len(), CORE.len());
+        // An ordinary question brings hardly anything beside the usual ones, and those always come first in the same order.
+        for q in ["Write a poem about the sea", "Wite umusozi muremure mu Rwanda?", "How do I cook rice?", "Tell me a story about a dragon"] {
+            let n = names(q);
+            assert!(n[..CORE.len()] == *CORE && n.len() <= CORE.len() + 4, "{q}: {n:?}");
+        }
+        let (a, b) = (names("type hello into the window"), names("Write a poem about the sea"));
+        assert!(a.contains(&"type_text") && !b.contains(&"click_control"), "{a:?} {b:?}");
         let n = names("click on the save button in Notepad");
         assert!(STEPS.iter().all(|s| n.contains(s)) && n.len() <= LOCAL_MAX, "{n:?}");
         let cloud = offered(&st, "read page about the weather, move the file, sound louder window task note", true);

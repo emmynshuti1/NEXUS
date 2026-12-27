@@ -1,6 +1,6 @@
-# Test report, NEXUS 1.5
+# Test report, NEXUS 1.6
 
-Written for 1.5.0. Parts that did not change were checked with earlier versions and are marked so.
+Written for 1.6.0. Parts that did not change were checked with earlier versions and are marked so.
 
 This report says what was checked, how, and what was not. "Live" means the real application against the real service or device. "Mock" means a local stand-in server that speaks the provider's protocol.
 
@@ -10,7 +10,10 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 
 | Area | Result |
 |---|---|
-| Automated tests | 179 core tests, 72 unit tests, 1378 interface checks: all pass |
+| Automated tests | 218 core tests, 83 unit tests, 1543 interface checks: all pass |
+| First minutes of a new user | Verified live on a clean machine, from the first start to the first answer |
+| Private models | The recommended one answers 94% of everyday questions correctly, before fewer than half |
+| Calendars, plugins, languages | Verified live, see below for what needs an account |
 | Small window for talking | Verified live with the real mouse: moved, resized, shrunk, closed, opened again |
 | Natural online voices | Verified live, with the real voices of Edge and a real Gemini model behind them |
 | Dictating and marked text in another program | Verified live with the real shortcuts. A recorded voice stood in for the microphone |
@@ -24,6 +27,24 @@ Test computer: Windows 11 laptop, Intel Core i7-1065G7 (4 cores), integrated gra
 | Voice of a provider | Verified with a stand-in provider and real sound. With the owner's free Gemini key, the program itself showed that its limit of 10 texts a day was used up, and changed to the natural voices |
 | Gemini chat | Verified live through the program with the owner's key |
 | OpenAI, Claude | Protocol verified with mocks |
+
+## New in 1.6.0
+
+Somebody reported that a new user gets no answer and does not know how to get a model or a key ([#2](https://github.com/emmynshuti1/NEXUS/issues/2)). So the first minutes of a new user became a test of their own, in the real program and on a clean machine, and it is part of every release build.
+
+| Check | How | Result |
+|---|---|---|
+| A new user presses one button and gets an answer | Live on a clean machine: download of engine and model from their real addresses, closed in the middle, opened again | The download went on by itself. The model was installed, tried and answered |
+| What is missing is found, a wrong key is refused and not kept | Live, the real service of Google | Pass. A **valid** key was tried only with a stand-in service |
+| Quality of the answers of private models | 28 everyday questions in six languages, three times each, on a machine of GitHub with the real models | With the instructions of 1.5, Qwen 3.5 2B was right in fewer than half and used actions for the rest. Now 94%. The smallest model (0.8B): 86% |
+| Telling a wish from a question | Core test with 68 sentences in eight languages | All |
+| Time to the first word, private model of 0.8B on the laptop | Live, the same questions before and after | 19.3, 2.6, 15.7 and 43.4 s before. 4.2 s for the first, which includes starting the engine, then 0.5, 0.3 and 0.2 s |
+| Power used by the dashboard | Live, processor time of all its processes over several seconds | 0.8 cores before, 0.2 to 0.3 now. 0.07 with a still globe |
+| Calendars: files as Google, Outlook and Apple write them, time zones, repetition, exceptions, a changed and a lost address, reminders, free time | Core tests, and live with a server of the test. Holidays of three countries live | Pass. The secret address is not in the database |
+| Plugins | All services that need no account and 9 MCP servers live, own plugins and local servers in the real program | Pass. Plugins that need an account were tested only up to the request |
+| Languages | Every pack is checked for lost placeholders and foreign letters. Windows looked at in Arabic, Hebrew, Hindi, Thai, Japanese, German and Russian. Every window at four sizes in German, Russian, Tamil and Arabic | Nothing is cut off |
+
+**Not run in 1.6**: Google, Microsoft and Apple accounts themselves, a valid key through the new window with the real service, plugins that need an account, and a check of the translations by people who speak the languages.
 
 ## New in 1.5.0
 
@@ -98,11 +119,11 @@ The owner reported words nobody had said, a microphone that stayed open, and two
 
 | Suite | Command | Result |
 |---|---|---|
-| Core | `cargo test --lib` | 179 passed, 6 left out, because they touch the real desktop, real services, the voices of Edge or the loudspeaker (run by hand, passed) |
+| Core | `cargo test --lib` | 218 passed, 8 left out, because they touch the real desktop, real services, the voices of Edge or the loudspeaker (run by hand, passed) |
 | Static checks | `cargo clippy -- -D warnings`, `eslint`, `tsc` | clean |
-| Interface units | `npm test` | 72 passed |
-| Interface: 346 interactions, accessibility rules on 58 views, 470 layouts, 504 checks with very long texts | `npm run test:ui` | 1378 passed |
-| French coverage | `npm run strings` | 2282 strings, 0 untranslated |
+| Interface units | `npm test` | 83 passed |
+| Interface: interactions, accessibility rules, layouts at all sizes, and checks with very long texts | `npm run test:ui` | 1543 passed |
+| French coverage | `npm run strings` | 3156 strings, 0 untranslated |
 
 The interface suites use fixed demonstration data. They prove the interface, not the services behind it.
 
@@ -152,7 +173,7 @@ Measured with 1.1.0 on the laptop with the release build, all processes of NEXUS
 
 | | |
 |---|---|
-| Dashboard, animated globe | 5% of the processor |
+| Dashboard, animated globe | about 3% of the processor (1.6.0) |
 | Private memory, WebView included | 353 MB on the dashboard |
 | Core process alone | 14 MB |
 | Shortcut helper while NEXUS is closed | 1.8 MB, no processor time |

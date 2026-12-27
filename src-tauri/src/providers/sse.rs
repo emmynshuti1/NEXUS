@@ -53,6 +53,41 @@ impl Lines {
     }
 }
 
+/// The first words of an answer. Small models begin with empty lines, or repeat the date that stands before each
+/// question in square brackets. Both are left out, also when they arrive in pieces.
+#[derive(Default)]
+pub struct Opening {
+    begun: bool,
+    hold: String,
+}
+impl Opening {
+    pub fn push(&mut self, s: &str) -> String {
+        if self.begun {
+            return s.to_string();
+        }
+        self.hold.push_str(s);
+        loop {
+            let t = self.hold.trim_start();
+            if t.is_empty() || (t.starts_with('[') && t.len() <= 60 && !t.contains(']')) {
+                return String::new();
+            }
+            let date = t.strip_prefix('[').and_then(|x| x.split_once(']')).filter(|(d, _)| d.len() <= 60 && d.contains(':') && d.chars().filter(char::is_ascii_digit).count() >= 8);
+            match date {
+                Some((_, rest)) => self.hold = rest.trim_start_matches(']').to_string(),
+                None => {
+                    let out = t.to_string();
+                    (self.begun, self.hold) = (true, String::new());
+                    return out;
+                }
+            }
+        }
+    }
+    pub fn finish(&mut self) -> String {
+        self.begun = true;
+        std::mem::take(&mut self.hold).trim_start().to_string()
+    }
+}
+
 /// Separates `<think>` blocks that some local servers leave inside the visible text, even when a tag is split between chunks.
 #[derive(Default)]
 pub struct ThinkSplitter {
@@ -91,6 +126,16 @@ impl ThinkSplitter {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn an_answer_does_not_begin_with_the_date_of_the_question() {
+        let say = |c: &[&str]| { let mut o = Opening::default(); let mut t: String = c.iter().map(|x| o.push(x)).collect(); t += &o.finish(); t };
+        assert_eq!(say(&["\n", "[Satur", "day, 26 December 2026, 23:", "41]", "\n\nThe sky", " is blue [1]."]), "The sky is blue [1].");
+        assert_eq!(say(&["[[Sat, 26 Dec 2026, 23:41]]", "  Hello"]), "Hello");
+        assert_eq!(say(&["[", "Read", " this](https://a.com) at 12:30"]), "[Read this](https://a.com) at 12:30");
+        assert_eq!(say(&["[1, 2, 3]"]), "[1, 2, 3]");
+        assert_eq!(say(&["[x"]), "[x");
+        assert_eq!(say(&["  ", "Paris", "  \n"]), "Paris  \n");
+    }
     #[test]
     fn think_tags_across_chunks() {
         let mut t = ThinkSplitter::default();

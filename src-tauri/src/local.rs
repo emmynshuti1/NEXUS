@@ -27,20 +27,45 @@ use windows::Win32::{
 
 pub const NO_WINDOW: u32 = 0x0800_0000;
 
-/// A runtime NEXUS started. The job object makes Windows stop it, and its children, when NEXUS ends for any reason.
-pub struct OwnedRuntime {
-    job: HANDLE,
+/// A group of programs that Windows ends together with NEXUS, whatever the reason.
+pub struct Job(HANDLE);
+unsafe impl std::marker::Send for Job {}
+unsafe impl std::marker::Sync for Job {}
+impl Job {
+    pub fn new() -> Result<Self> {
+        unsafe {
+            let job = Self(CreateJobObjectW(None, None)?);
+            let mut info = JOBOBJECT_EXTENDED_LIMIT_INFORMATION::default();
+            info.BasicLimitInformation.LimitFlags = JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE;
+            SetInformationJobObject(job.0, JobObjectExtendedLimitInformation, &info as *const _ as *const _, std::mem::size_of_val(&info) as u32)?;
+            Ok(job)
+        }
+    }
+    pub fn take(&self, process: std::os::windows::io::RawHandle) -> Result<()> {
+        unsafe { AssignProcessToJobObject(self.0, HANDLE(process))? };
+        Ok(())
+    }
 }
-unsafe impl std::marker::Send for OwnedRuntime {}
-impl Drop for OwnedRuntime {
+impl Drop for Job {
     fn drop(&mut self) {
         unsafe {
-            let _ = CloseHandle(self.job);
+            let _ = CloseHandle(self.0);
         }
     }
 }
 
-fn spawn_owned(exe: &Path, args: &[&str], envs: &[(&str, String)]) -> Result<OwnedRuntime> {
+/// A runtime NEXUS started, and its children.
+pub struct OwnedRuntime {
+    _job: Job,
+    child: std::process::Child,
+}
+impl OwnedRuntime {
+    pub fn alive(&mut self) -> bool {
+        matches!(self.child.try_wait(), Ok(None))
+    }
+}
+
+pub fn spawn_owned(exe: &Path, args: &[&str], envs: &[(&str, String)]) -> Result<OwnedRuntime> {
     use std::process::{Command, Stdio};
     let child = Command::new(exe)
         .args(args)
@@ -50,14 +75,9 @@ fn spawn_owned(exe: &Path, args: &[&str], envs: &[(&str, String)]) -> Result<Own
         .stderr(Stdio::null())
         .creation_flags(NO_WINDOW)
         .spawn()?;
-    unsafe {
-        let job = CreateJobObjectW(None, None)?;
-        let mut info = JOBOBJECT_EXTENDED_LIMIT_INFORMATION::default();
-        info.BasicLimitInformation.LimitFlags = JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE;
-        SetInformationJobObject(job, JobObjectExtendedLimitInformation, &info as *const _ as *const _, std::mem::size_of_val(&info) as u32)?;
-        AssignProcessToJobObject(job, HANDLE(child.as_raw_handle()))?;
-        Ok(OwnedRuntime { job })
-    }
+    let job = Job::new()?;
+    job.take(child.as_raw_handle())?;
+    Ok(OwnedRuntime { _job: job, child })
 }
 
 pub fn ollama_exe() -> Option<PathBuf> {
@@ -130,8 +150,20 @@ pub fn known(st: &AppState) {
 pub async fn ensure_running(app: &AppHandle, provider: &str) -> Result<()> {
     let st = app.state::<AppState>();
     let cfg = chat::provider_config(&st, provider)?;
+    if cfg.kind == crate::engine::ID && crate::engine::installed(&st).is_empty() {
+        return Err(Error::provider("runtime_missing", "There is no model on this computer yet. You can install one from Settings, Local Models."));
+    }
     if cfg.kind == "ollama" && cfg.is_local() && st.cfg().auto_start_runtime {
         start_ollama(app, &cfg.base_url).await?;
+    }
+    Ok(())
+}
+
+/// Before a question: the program of the provider runs, and the light engine has loaded this model.
+pub async fn ensure_model(app: &AppHandle, provider: &str, model: &str) -> Result<()> {
+    ensure_running(app, provider).await?;
+    if chat::provider_config(&app.state::<AppState>(), provider)?.kind == crate::engine::ID {
+        crate::engine::start(app, model).await?;
     }
     Ok(())
 }
@@ -348,17 +380,17 @@ fn ollama_config(st: &AppState) -> Result<providers::Config> {
     Ok(c)
 }
 
-struct Meter {
+pub struct Meter {
     last: Instant,
     bytes: u64,
     speed: f64,
 }
 impl Meter {
-    fn new() -> Self {
+    pub fn new() -> Self {
         Self { last: Instant::now(), bytes: 0, speed: 0.0 }
     }
     /// Returns smoothed bytes per second about three times a second, otherwise nothing.
-    fn tick(&mut self, done: u64) -> Option<f64> {
+    pub fn tick(&mut self, done: u64) -> Option<f64> {
         let dt = self.last.elapsed().as_secs_f64();
         if dt < 0.3 {
             return None;
@@ -371,7 +403,7 @@ impl Meter {
     }
 }
 
-fn progress(app: &AppHandle, model: &str, phase: &str, done: u64, total: u64, speed: f64) {
+pub fn progress(app: &AppHandle, model: &str, phase: &str, done: u64, total: u64, speed: f64) {
     let eta = if speed > 1.0 && total > done { Some(((total - done) as f64 / speed) as u64) } else { None };
     let _ = app.emit("install", json!({"model": model, "phase": phase, "done": done, "total": total, "speed": speed, "eta": eta}));
 }
@@ -414,6 +446,9 @@ pub async fn install(app: AppHandle, model: String, activate: bool) -> Result<St
 async fn install_inner(app: &AppHandle, model: &str, activate: bool, cancel: &CancellationToken) -> Result<String> {
     let st = app.state::<AppState>();
     progress(app, model, "preparing", 0, 0, 0.0);
+    if ollama_exe().is_none() {
+        install_runtime(app.clone()).await?;
+    }
     let cfg = ollama_config(&st)?;
     start_ollama(app, &cfg.base_url).await?;
     let size = registry_size(&st.http, model).await.or_else(|| CATALOG.iter().find(|c| c.id == model).map(|c| c.size));

@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useMemo, useState } from 'react'
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import { Gauge, Spark, TimeChart, timeTicks, TONES } from '../components/charts'
 import { Board } from '../components/Board'
 import { Composer } from '../components/Composer'
@@ -23,6 +23,9 @@ import { tint } from '../lib/theme'
 function Hero() {
   const { version, online, ai, go, open, settings } = useApp()
   const [ref, { w, h }] = useSize<HTMLDivElement>()
+  // The line beside the state moves with the pictures of the globe. An animation of its own would redraw the window 60 times a second.
+  const signal = useRef<SVGPathElement>(null)
+  const beat = (time: number) => { const k = (time % 4) / 4, p = signal.current; if (p) { p.style.strokeDashoffset = String(k < 0.45 ? 100 - k / 0.0045 : 0); p.style.opacity = String(k < 0.8 ? 1 : 1 - (k - 0.8) * 3.75) } }
   const ready = ai.state === 'online' || (ai.state === 'unknown' && !ai.local)
   const st = statusOf(online, ai)
   const text = !online ? t('NEXUS is offline and monitoring your system. Local models still work.')
@@ -33,7 +36,7 @@ function Hero() {
   return (
     <section data-card="hero" className="hero panel f-dash dark" aria-labelledby="hero-h">
       <div ref={ref} className="hero-in">
-        <Globe cx={0.634} cy={0.5636} r={0.476} />
+        <Globe cx={0.634} cy={0.5636} r={0.476} onFrame={beat} />
         {w > 0 && (
           <svg className="hero-frame" width={w} height={h} fill="none" aria-hidden="true">
             <path d={`M10 ${h * 0.71}V37L17 27.500H${w - 25}l8 7.500V${h - 23}l-8 8H17l-7-8V${h * 0.71}`} stroke={tint('#154a7c')} strokeWidth="1" opacity=".55" />
@@ -47,7 +50,7 @@ function Hero() {
         </div>
         <button type="button" className={cx('hero-state', !st.ok && 'off')} title={t('Connection')} data-tip={st.tip} onClick={() => open({ kind: 'status' })}>
           <i className="dot" /><span>{!online ? t('SYSTEM OFFLINE') : st.ok ? t('SYSTEM ONLINE') : st.word.toUpperCase()}</span>
-          <svg className="signal" width="82" height="22" viewBox="0 0 82 22" aria-hidden="true"><path pathLength="100" d="M0 12H27L33 4.500 39 12l5-1.500 5 1.500 5 7 5-8.500 6-5 6 6.500H82" /></svg>
+          <svg className="signal" width="82" height="22" viewBox="0 0 82 22" aria-hidden="true"><path ref={signal} pathLength="100" d="M0 12H27L33 4.500 39 12l5-1.500 5 1.500 5 7 5-8.500 6-5 6 6.500H82" /></svg>
         </button>
         <div className="hero-core" aria-hidden="true"><b>NEXUS</b><span>AI CORE</span><small>v{version}</small></div>
       </div>

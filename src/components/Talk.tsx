@@ -1,6 +1,6 @@
 import { getCurrentWindow } from '@tauri-apps/api/window'
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { t } from '../lib/i18n'
+import { englishName, t } from '../lib/i18n'
 import { call, on, toError } from '../lib/ipc'
 import { COMMANDS } from '../lib/commands'
 import { cancelDictation, dictate, dictating, endDictation, ending, interruptTalk, detectLanguage, startTalk, stopTalk, typeTalk, useVoiceServices, useVoiceState, type Talk } from '../lib/voice'
@@ -160,7 +160,7 @@ function Write({ shut }: { shut: () => void }) {
   useEffect(() => { const load = () => { run.current++; setOut(null); setWish(''); setBusy(false); void call<typeof m>('helper_marked').then(setM).catch(fail) }; load(); window.addEventListener('nexus-write', load); return () => window.removeEventListener('nexus-write', load) }, [fail])
   const work = (w: string) => { const mine = ++run.current; setLast(w); setBusy(true); setOut(null); call<string>('helper_work', { wish: w, text: m?.text ?? '' }).then((x) => mine === run.current && setOut(x)).catch((e) => mine === run.current && fail(e)).finally(() => mine === run.current && setBusy(false)) }
   // A text in the language of the user is translated into English, any other one into theirs.
-  const translate = () => { const own = settings.language, lang = detectLanguage(m!.text, own).lang, to = lang === own ? (own === 'en' ? 'French' : 'English') : new Intl.DisplayNames(['en'], { type: 'language' }).of(own); work(`Translate it into ${to}.`) }
+  const translate = () => { const own = settings.language, lang = detectLanguage(m!.text, own).lang, to = lang === own ? (own === 'en' ? 'French' : 'English') : englishName(own); work(`Translate it into ${to}.`) }
   const put = () => void call<string>('helper_put', { text: out, window: m?.window ?? 0 }).then(shut).catch((e) => { void navigator.clipboard?.writeText(out ?? ''); fail({ ...toError(e), message: `${toError(e).message} ${t('The text is on the clipboard.')}` }) })
   if (!m) return <div className="talk-mid" data-grow=""><span className="spinner" /></div>
   return <div className="talk-write" data-grow="">

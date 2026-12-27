@@ -7,6 +7,7 @@ import { startTalk, stopSpeaking, useVoice } from '../lib/voice'
 import type { Attachment, Item } from '../lib/types'
 import { addFiles, botName, onChanged, useApp } from '../store/app'
 import { Icon } from './Icon'
+import { loadCommands, pluginCommands } from './Plugins'
 import { cx, IconButton, Switch } from './ui'
 import { tint } from '../lib/theme'
 
@@ -37,11 +38,11 @@ interface Choice { key: string; hint: string; icon: string; pick: () => void }
 function useSlash(draft: string): Choice[] {
   const [prompts, set] = useState<Item[]>([])
   const active = /^\/\S*$/.test(draft)
-  useEffect(() => { if (!active) return; const load = () => void call<Item[]>('items_list', { kind: 'prompts' }).then((l) => set(l ?? [])).catch(() => {}); load(); return onChanged(['prompts'], load) }, [active])
+  useEffect(() => { if (!active) return; const load = () => void Promise.all([call<Item[]>('items_list', { kind: 'prompts' }), loadCommands()]).then(([l]) => set(l ?? [])).catch(() => {}); load(); return onChanged(['prompts', 'plugins'], load) }, [active])
   if (!active) return []
   const q = draft.toLowerCase(), put = (text: string) => useApp.getState().set({ draft: text })
   const own = prompts.map((p): Choice => ({ key: `/${p.title.toLowerCase().replace(/\s+/g, '-')}`, hint: p.body.slice(0, 70), icon: 'chat', pick: () => put(p.body) }))
-  return [...slash().map((c): Choice => ({ key: c.key, hint: c.hint, icon: c.icon, pick: () => { if (c.insert) put(c.insert); else { put(''); c.run?.() } } })), ...own].filter((c) => c.key.startsWith(q)).slice(0, 9)
+  return [...slash().map((c): Choice => ({ key: c.key, hint: c.hint, icon: c.icon, pick: () => { if (c.insert) put(c.insert); else { put(''); c.run?.() } } })), ...pluginCommands().map((c): Choice => ({ key: c.key, hint: c.title, icon: 'layers', pick: () => put(c.prompt) })), ...own].filter((c) => c.key.startsWith(q)).slice(0, 9)
 }
 
 export function AttachmentList() {

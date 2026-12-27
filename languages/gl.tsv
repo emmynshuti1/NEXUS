@@ -1,0 +1,1901 @@
+0ac8a560	Reiniciar
+6aa63f4e	O micrófono está aberto. Diga “Nexus” e o seu pedido.
+cd03e04b	Desligar
+5f92a369	O micrófono está aberto na ventáila.
+08278a70	Fechar o micrófono
+c7af44e6	Saltar ao contido
+db430c48	Texto copiado
+90d5317c	Nova conversa
+cd86acc3	Pechar
+9a1d0a1f	Pregunte calquera cousa. Pressione Escape para ocultar esta ventáila.
+bd4d0faa	NEXUS non pôde carregar os seus datos
+213e90fa	Intentar de novo
+effc114d	A súa foto foi cambiada.
+197736c1	Coloque a súa foto
+35afca3b	Cancelar
+2b439daa	Usar esta foto
+f4a33e89	Non se pode mostrar esa foto.
+355e5cac	Foto. Arrasguea, ou use as teclas de seta.
+d2d4c574	Tamaño da foto
+5e43ae4a	A foto permanece neste ordenador.
+1df0eb9f	Cambiar imaxe
+7a138429	Axuntar unha imaxe
+3a0663bd	O seu nome
+fdd15019	Opcional
+21a5901d	Quitar
+f0841f5d	O seu nome e imaxe aparecen nas conversas e no topo. O nome tamén se informa ao modelo activo.
+3e8c4150	"{name}" foi movido.
+11364e1c	A columna cambiou de polo.
+828f3e64	Cambie o tamaño de "{name}"
+27769f40	Arrastre para cambiar o tamaño
+0de154bb	Mova a columna a este polo
+8ae464f2	Intercambiar lugares
+954dbe1b	Colóigao aquí
+0872da01	Déixao aquí
+89991387	Déixao en calquera lugar. No centro dunha carta ambos cambian de lugar, nuna orlla se move. Esc cancela.
+0107f1ed	A barra lateral foi movida.
+a2e5d767	Barra lateral
+045aee3c	Á esquerda
+fe723009	Á dereita
+11b4fce4	Unha só vez
+9b1b9086	Cada día
+eb96947d	Cada día laborable
+bcb1a2a0	Cada semana
+30c82d87	Cada dúas semanas
+cb5eaf92	Cada mes
+1a1b3f6d	Cada ano
+5b9462e0	Ninguén recorda
+2d85d9eb	Ao comezo
+760db551	{n} minutos antes
+312a01f9	1 hora antes
+c95666d5	1 día antes
+1a28c026	Todo o día
+9e52653f	Calendario
+c2954bc2	Atrás
+e7c0775e	Hoxe
+dce2da08	Seguinte
+eee8d2fe	Buscar eventos
+5e4baa18	Ver
+a8761ba5	Mes
+55f2e27d	Semana
+8d2937a1	Lista
+798afab1	Novo evento
+87b576a4	Calendarios
+e1eb54ff	Tarefas e recordatorios
+98870012	Añadir calendario
+84c8d19e	Importa o teu calendario de Google, Outlook ou Apple, ou os festivos públicos do teu país.
+81bbcfdf	Non se atopou ningún evento
+c80631f3	Renomear
+0fe07306	Nome
+4d2d5d68	Gardar
+96dccdac	Cor seguinte
+f8bad986	Activar recordatorios
+9e38cee8	Desactivar recordatorios
+e9601784	Actualizar agora
+66b4551e	O calendario está actualizado.
+88fb5f3e	Guardar como ficheiro
+f96d7856	Calendario guardado.
+10e6498b	Eliminar {name}?
+efc4d2b6	Os seus {n} eventos foron deletados de NEXUS.
+e144a41f	Desaparece de NEXUS. O orixinal permanece onde está.
+8b13d930	Actualizado {when}
+426f93d3	O meu calendario
+aacb3c6c	Non alcanzado
+d4d9a89b	Opcións de {name}
+5f86c1c8	Nenhum título
+a7ac0303	{n} elementos
+bde06ffc	{n} máis
+66ea2973	Nenhum evento neste día.
+9b40d67a	Horas da semana
+0fa52ba0	Non hai nada programado
+6aa11692	Os próximos 60 días están libres.
+62fada34	Evento eliminado.
+ccbb4457	Eliminar “{name}”?
+5797ea6a	Eliminar
+45d5f89b	Axúdame a preparar para este evento.
+3d146927	Todas as repeticións están eliminadas.
+a825d3ad	O evento está eliminado.
+646cadcd	Eliminar todo
+939772b4	Só este está eliminado. As outras repeticións permanecen.
+9bf31b38	Eliminar só este
+bf6f2b9c	Copiado ao teu calendario.
+307ea332	Copiar no meu calendario
+86902dbb	Prepara co NEXUS
+29569b13	Cambiar só este
+051e56c2	Cambiar todos
+a1de2fdd	Cambiar
+f6c490db	Repetido
+1ce08471	até {date}
+44a7f051	Mapa
+2829a33f	Xuntar-se á reunión
+8f98dc50	Como antes
+0d15c5a7	Evento cambiado.
+608ff669	Evento añadido.
+252a8825	Cambiar evento
+24d471a9	Título
+c6f86856	Todo o día
+05122297	Comeza
+fe231bbb	Termina
+e69c70bf	O final debe ser despois do inicio.
+06626d4a	Repetir
+ad4f400f	Até (pode estar en branco)
+b367b4af	Recordatorio
+9ad2489c	Lugar
+8e08e589	Enlace
+1440c15d	Nota
+0610f197	En calendar.google.com, abre Configuración, escolle o calendario á esquerda e copia a "Dirección secreta en formato iCal". Para un ficheiro, escolle Configuración, Importar e exportar, Exportar.
+686ed0d0	En outlook.com, abre Configuración, Calendario, Calendarios compartidos. Debaixo de "Publicar un calendario", escolle o calendario e "Pode ver todos os detalles", publícalo e copia o enlace ICS.
+9b5eef00	Na aplicación de Calendario, presiona o icono ao lado do calendario, activa "Calendario público" e copia o enlace.
+1373c598	A partir dun ficheiro
+fd095420	Un ficheiro .ics, ou o .zip de Google. Tamén podes soltaro na ventáila.
+ef68cfc4	A partir dunha dirección
+d1ff2ad7	Actualízase por si mesmo. Só lectura.
+61133895	Feriados públicos
+c0c353bc	Para {n} países.
+ac9fac4c	Calendario en branco
+385eae7c	Para eventos que tú mesmo escribes.
+9dc3aa14	Engadir
+8deab04c	O calendario foi añadido.
+a27884bf	Dirección do calendario
+f69d1cc9	O modo local só está activo.
+57d3b2e8	A dirección está almacenada como unha contrasinal en Windows e lida cada hora.
+2d3b0da7	Onde o atopo en {name}?
+c4c6ba8a	Feriados: {country}
+36007daf	Os feriados han sido añadidos.
+04f4fe71	País
+7fc28d8c	Lida dos calendarios públicos de feriados de Google.
+99fba30d	{a} eventos novos, {b} renovados.
+ee0d2c54	{n} eventos añadidos.
+ff6b7f10	{n} eventos
+22221217	{n} repetidos
+63df30a4	En que calendario
+024a6e61	Calendario novo
+573e0af4	Importar
+5278978b	PRÓXIMOS
+67ef1dc1	Diga “recuérame ás 15:00 para estirarme”, ou añada unha tarefa con hora.
+4de1b42a	NOTAS
+e7c3d42b	Ver todo
+016b95c5	Escreva unha nota e tecle Enter
+788c7123	Nota nova
+a561003e	SAÚDE DO ORDENADOR
+0ec24245	Detalles
+b2bd6b41	Puntúa {n} de 100
+e7516795	Todo parece ben
+42c980e8	MENSAXES GUARDADAS
+193034eb	Nando nada guardado
+65b26725	Abrid o menú dun mensaxe e escoldei "Guardar mensaxe".
+5861c5e6	TIPOS DE EVENTOS
+07cce6a1	Nando actividade
+a7098989	PROGRAMAS PRINCIPAIS
+c4253b6b	Programa
+58f879ce	Memoria
+53af8357	Cargando
+77d7f70c	UNIDADES
+e968ba80	{free} libres de {total}
+d50e04d5	non dispoñible
+5cb9de83	NEXUS esteve cerrado
+b2ce827b	Nando leituras
+0bdc3965	NEXUS esteve cerrado ou o ordenador estaba en modo de espera.
+0ead9bf6	Ficheiros anexados
+c39f2b52	Escribindo o discurso en {name}...
+d9084d19	Mira {name}
+96b9c4d9	Mostra o ficheiro coas súas páxinas, tabelas ou imaxes. Podes buscar e preguntar sobre calquera parte.
+fc29aaec	Só a primeira parte
+feab7316	Eliminar {name}
+70104d76	O micrófono está abríndose.
+0d76b810	Parar de escoitar
+308a798d	Reconecendo a fala
+957f6511	Manteña para falar
+31613029	Falar
+971550f3	Comandos
+06e059f8	Manteña o botón mentres fala e solte para enviar as súas palabras ao campo de mensaxe.
+b4d3cc6b	Pulsar unha vez e falar. As súas palabras aparecen no campo de mensaxe despois dunha curta pausa.
+f45f85eb	Escoito-le...
+0441b098	Escoltando...
+40c7c6ff	Pregúntalle o que queiras a {name}...
+3028f266	Mensaxe para NEXUS
+6583f403	Parar de xerar
+5ec7fe37	Termina a resposta. O que está escrito permanece.
+f28e14cf	Enviar
+98b50419	Enter envía, Shift e Enter inician unha nova liña. Type un barra para os comandos.
+2c04fde6	Configuración de voz
+ab766b3d	Microfón, idioma, voz e velocidade.
+459ab6e8	Configuración do asistente
+873c321a	Proveedores de IA, llaves e como NEXUS responde.
+5ee2b49c	Nova conversa
+1562e49f	Inicia unha conversación en branco. A actual permanece.
+8b242db1	Novo
+e099f4b8	Borrar a conversa
+7228d193	Borra todos os mensaxes da conversación aberta, despois de preguntar.
+04a57fc2	Borrar
+04e932a5	Preguntar sobre a miña pantalla
+b6fb762a	Toma unha foto da pantalla sen NEXUS e anexa á túa pregunta.
+01ac02eb	Anexar ficheiros
+6c79dcd1	Documentos, tabelas, diapositivas, libros, emails, archivos, código, imaxes, escáns e grabacións. Tamén pode soltar ficheiros na ventáila.
+ad13f1e5	Configurar o rexistro de voz
+1dd4ab8a	Escoltando
+aed3746f	Abrir en NEXUS
+64e3a354	Non hai nada que borrar.
+0c38ccf1	Borrar este chat?
+b3a42094	Todos os mensaxes desta conversación serán borrados permanentemente. A conversación en si permanece.
+27d1a499	Voz
+5e995876	Ler as respostas en voz alta
+799cde92	NEXUS fala as súas respostas e as escribe ao mesmo tempo que as fala.
+263ad98a	Chatea con NEXUS
+0467bfb7	Conversación falada: NEXUS escoita, responde en voz alta e escoita de novo.
+36a21839	Sistema operativo
+e045ef67	Procesador
+e789e89f	Núcleos e hilos
+590c76e2	Arquitectura
+b62b9fa8	Gráficos
+34eddf06	Almacenamento
+00182f97	{n} libre
+66f6a78c	Nome do host
+f368a574	Endereza IP
+28a1effd	Non conectado
+42d976f9	Tempo de actividad
+e97fe308	Información do sistema
+8c3cd259	Verificación do sistema completada.
+7282beff	Executar verificación do sistema
+d95d7a9b	Copiado ao portapapeles.
+658f3664	Copiar
+840ae12e	Batería
+ed90e891	Carga
+1deca496	Estado
+238b7be2	Cargando
+3d70e596	Enchégado, non en carga
+2838047d	En batería
+bbed1728	Tempo remanente
+2a6b050c	Enchégado á corrente
+42ef6841	Windows aínda está estimando
+01ea5f73	Nenhuma batería detectada
+4e3c51a0	Este ordenador funciona con corrente da rede.
+6974ad65	Rede
+005ef20f	Estado
+7bf69370	Conectado
+f33919a0	Rede (Descarga)
+5be330ff	Rede (Subida)
+efd604d5	Temperatura
+a8bb3e7b	Zona térmica do sistema
+e449a7dd	Windows reporta a zona térmica ACPI máis quente. Segúe o procesador de perto, pero non é unha lectura directa do núcleo.
+4e7b9c5d	Nenhum sensor de temperatura dispoñible
+c54a16dc	Este ordenador non ofrece leituras de temperatura a aplicacións normais.
+f246563a	Lista de Procesos
+c7c6dc23	Uso do Disco
+71b0d335	Disco local
+4f2e90ce	{a} de {b} utilizado
+4240742e	Removible
+120ba9e3	Tarefa atopada na cronoloxía.
+7f39354a	Iniciar Nova Tarefa
+1812b769	Añadir tarefa
+76ef3d8c	Tarefa
+4d37a6d5	Vence
+5c1fb54d	Recuérame nesa hora
+27419f56	Espacio de traballo
+dcb2c5cf	Nembaras mensaxes guardadas
+f5f493c5	Escolha "Guardar mensaxe" no menú dunha resposta para achala aquí.
+395ad4f0	Eliminar do guardado
+c2c45cd3	Escolher comandos rápidos
+b5eca605	Restaurar valores predeterminados
+f3d04a30	{n} de {max} escolridos. Aparecen no painel de control nesta orde.
+29742e5c	Mostrar
+538b10e9	Abrir
+a7b2cec3	Terminado
+75afe364	Todo
+662057e2	Nova tarefa
+c0de4da0	Marcar {title} como feito
+7d78a70f	Vence {d}
+2617e173	Eliminar {name}
+d56209fe	Nenhuma tarefa aquí
+e1ee016b	Recordar-me para...
+b6813586	Texto do recordatorio
+dfe4e404	Hora
+bd972d69	Nenhum recordatorio
+ed11243b	NEXUS debe estar en funcionamento, ou na bandeja do sistema, para os mostrar.
+c646a2c9	Buscar
+c8145bfc	Nada aquí aínda.
+3e142d5e	Texto
+d80bd052	O texto que queres reutilizar
+e43732b2	Escreve aquí
+ba1c5c94	Usar
+99b59fb3	Seleccionar ou crear unha nota
+50332a11	Seleccionar ou crear unha indicación
+e7c1c62c	{name} finalizado.
+66de7a09	Descrición
+0b402beb	Paso {n}
+7e12f48a	Segundos
+e6379e41	Subir
+2b87faa8	Baixar
+4f981135	Eliminar paso
+7d64a582	Utiliza {{previous}} nun texto para insertar o resultado do paso anterior.
+3a3160ce	Añadir paso
+d5897c1c	Un flujo de traballo executa os teus propios pasos en ordem. Nada en ello foi escrito por un modelo.
+4ac1594a	Novo flujo de traballo
+07f1a115	Paso {a} de {b}
+4193e800	{n} pasos
+3f7f8312	Última execución {d}
+4b7f7705	Deter
+8d57e66a	Executar
+4688b082	Editar {name}
+881646ee	Non hai flujos de traballo aínda
+b83802af	Checaxe matinal
+133575fe	Verifica o ordenador e dille o resultado
+8714c8dd	NEXUS verificou o seu sistema.
+b3281865	Adicionar un exemplo
+2b40c01b	Nenhuma carpeta autorizada
+7e60811f	Escolha quếs carpetas NEXUS pode ler. Están indexadas neste ordenador só.
+45de88b6	Abrir Configuración
+f1826f2c	Buscar dentro dos seus documentos
+a20c0841	Nenhum documento corresponde
+75424172	{n} documentos indexados.
+3dacce70	Verificando lanzamentos do GitHub...
+2424aa8c	A versión {v} está pronta para instalar
+31a2e5cc	A versión {v} está dispoñible.
+8ea472c3	Esta é a versión máis recente.
+4f0e0677	Verificar agora
+f4fff886	Reiniciar e instalar
+1a99173f	Descargar e instalar
+1d044433	Abrir páxina de lanzamento
+8eb6a06d	Esta copia de NEXUS non está instalada, así que non pode substituírse. As novas versións están na páxina de lanzamento.
+eb33e46a	Novas versións
+c796e422	Descargado en segundo plano e instalado cando NEXUS se fecha. Os seus datos permanecen.
+7c7942be	Informamos, e un clic descarga e instala.
+927603f6	Só unha marca no topo. Non se descarga nada.
+ac4097b9	Instalar automáticamente
+9052fefa	Pregúntame primeiro
+738985ac	Só dímelo
+30b9ed9b	Busque novas versións regularmente
+345210c7	Incluir versións de previsualización
+754fdf1d	Cada descarga é comparada co checksum que GitHub publica antes de instalarse.
+9c238977	PREVISUALIZAR
+e8b2eeaf	Ninguén notas.
+eb656aae	Se borrou os datos seleccionados.
+9fc113e6	Borrar Datos
+b283eca6	Si, borrar permanentemente
+97a78547	Borrar seleccionado
+3f80be21	Escolha o que borrar deste ordenador. Isto non se pode deshacer. Fágase unha copia de seguridade se non está seguro.
+2a845604	Pressione o botón de novo para confirmar.
+b89df01a	Axuda
+12f8f721	Documentación
+51325705	Informar un problema
+b71310f9	Fazer a ruta
+e96abc15	Mostra onde está todo.
+f8d22287	Todos os atalhos
+f7b604e7	Novidades
+265898b1	A última versión ao instante.
+47bf133c	Escoltando e falando, en línea ou fora de línea.
+0ae8097f	Comezar
+678a3e96	Escribe na barra na parte inferior de calquera pantalla. Shift+Enter fai unha nova liña. Solta ficheiros en calquera sitio para anexalos.
+753c893a	Escribe / para comandos e os teus *prompts* guardados. A maioría funcionan sen un modelo de IA.
+27d1a714	Teclado
+861f56b2	Abrir NEXUS
+ca291cd4	Asistente rápido
+e2b2a50e	Buscar todo
+304ff7fb	Nenhum
+ebfa87e7	Privacidade
+26bccc3a	Os modelos locais responden neste ordenador e nada sai. Os provedores en línea só son usados despois de añadir un e escoller o seu modelo.
+98e7ee8f	Registos do sistema
+d02b533f	Evento
+61e2a3f8	Fonte
+afb3e591	Categoría
+4155597d	Nivel
+199573cf	Conversas
+2b6b68db	Buscar títulos e mensaxes
+a280d269	{n} mensaxes
+1eb1155e	Opcións para {title}
+79ed1c6f	Nenhuma conversa corresponde
+204fdb6e	Comparar modelos
+d57a0a54	Comparar
+cfbbef5b	Instrución
+8c327ee8	Instale ou añada ao menos dous modelos para compará-los.
+205ccf0a	Modelo {n}
+16ff8b97	{n} tokens
+356b923a	Avisos de terceiros
+9d641a26	Conversa
+9e75940c	Actividade
+84271173	Pregúntale a NEXUS: “{q}”
+ce1a64ad	Buscar ou executar un comando
+9cf82695	Resultados
+8a6979e4	Guardado
+2afe0c37	Carpeta “{name}”
+710ce32b	Eliminar a carpeta?
+ca52871e	As conversas permanecen. O que escribiu para NEXUS sobre esta carpeta é eliminado.
+3458f736	Eliminar a carpeta
+3c72b50c	O que NEXUS debería saber aquí
+615eb418	Por exemplo: Isto é sobre a miña tese sobre erosión do solo. Responda en francés, nomeie as súas fontes e adéptese ao estilo APA.
+ef1f86c6	Isto vai con cada atopada nesta carpeta, así que non é necesario explicalo de novo. Eliminar a carpeta conserva as súas {n} conversas.
+483075a5	Actualizacións
+3dd221a5	Permitir esta acción?
+6a7b5b60	Non permitir
+fc1f469a	Permitir todos os pasos nesta conversa
+30a775e2	Permitir nesta conversa
+1de36893	Permitir unha vez
+9dd51172	O modelo de IA pediu a NEXUS que facese isto. Permítitelo só se corresponda co que desexa.
+b21654fe	Todos os pasos significa: NEXUS pode ler e operar outros programas para esta conversa sen preguntar cada vez. Aínda pregunta antes de enviar, comprar ou eliminar algo. Mova o rato para tomar o control, pressione Esc dúas veces para parar.
+3352afdc	Pendente
+452925ec	En curso
+ec88aab2	Completado
+5579c3d4	Fallido
+a62b09bc	Cancelado
+fdb25855	Información
+37c4fc8f	Advertencia
+f38d9cf1	Erro
+99bf7f3c	Pendente
+f4748112	completado
+3017562e	Boas noites
+e9461a30	Bos días
+183e60ec	Boas tardes
+f1e04bf4	Boas noites
+8c82e9f2	Liberar espazo
+f7fd1517	Configuración de enerxía
+9ecf41c9	Mostrar programas
+d1571f8e	Vaciar
+f75d96fe	Vaciar a papelera de reciclaxe?
+93c5a1d2	Todo no contido é eliminado permanentemente.
+7bbd07a5	A papelera de reciclaxe está vacía.
+9a634e55	Non hai nada que atender.
+f691d28a	días
+dafcf969	Puntaxe de saúde {n} de 100
+3101cf5e	Saúde do ordenador
+5162fccf	Volver a comprobar
+a49cb0af	Este ordenador está en bo estado.
+94ee035e	Algúns elementos axudarían a este ordenador.
+5182ba4b	Este ordenador necesita atención.
+bb725971	Sente como {n}
+4409f606	Datos meteorolóxicos por Open-Meteo.com
+9ec2cf82	En {place} son {n} graos, {sky}.
+fd0fbc18	Para hoxe
+5779b569	Non hai tarefas para hoxe.
+e240f62b	Vencido
+cf7c064d	No teu calendario
+4841b654	Recordatorios
+2a5da106	Ler en voz alta
+63e56357	{a} tarefas abertas, {b} completadas anteiroa.
+05df7b46	O tempo está desativado no modo só local.
+718560a5	Axúdase a túa vila nas configuracións para ver o tempo aquí.
+e3ad061f	Sesión de foco terminada. É hora de unha pausa.
+3bed1d2b	Sesión de foco
+7ed2622a	Sesión de foco, {n} restantes
+71057472	Finalizar sesión
+e4a965ba	Céntrate nunha cousa.
+cc5e1935	Duración
+0a374e03	{n} min
+36d9968e	Minutos
+153f8a8d	En que traballará?
+00f80204	As notificacións agardan ata o final. Os recordatorios aínda chegan.
+2f2dd703	As túas perspecións
+8fd4b30a	Nada para mostrar aínda
+d979e1be	O seu uso de NEXUS aparece aquí despois das primeiras mensaxes.
+0334df12	mensaxes en 12 semanas
+423d554e	días seguidos
+c7cf1ac5	palabras escritas
+2f4acb90	tarefas completadas
+fc58e38e	En foco
+a299e1c8	mensaxes guardadas
+a9e42092	As últimas 12 semanas
+286d8b9d	{n} mensaxes nas últimas 12 semanas
+70a27853	Hora do día
+58bb93b7	Máis activos redor das {h}:00
+01cd0fab	Modelos
+e65fb504	Accións
+47bb036d	Contado neste ordenador ao abrir esta vista. Non se envía nada.
+46db8732	Cambiar atalhos
+880c1535	Encontrar un atalho
+2b1d9b64	Rato
+62399752	Agrandar
+1c324cfc	Rueda
+0d154e48	FLUXO DE ACTIVIDAD EN DIRECTO
+ccb0bed0	ACTIVIDADE RECENTE
+45424caf	EN DIRECTO
+881c63cf	En directo
+35cb555f	ACCIÓNS RÁPIDAS
+0d9de45c	Procesador, memoria, gráficos, armazenamento e versión de Windows.
+908595bd	Guía, tour, atalhos e respostas a atopadas preguntas.
+0c041e6c	Nando registado aínda.
+45570065	Escuro
+fc321421	Meia-noite
+8ad2f8cf	Claro
+94a0f307	Como Windows
+e9dd1fed	Azul
+2429cabf	Verde-azulado
+a953c75c	Verde
+f03bdf12	Violeta
+8bb8038d	Rosa
+15903060	Âmbar
+4eaf7c92	Tema
+ac7ce48d	Cor de acento
+7fa7d2d5	Cor propia
+7ef0ee25	Cor de acento propia
+47889d0f	Benvingido a NEXUS
+780ede26	O seu asistente e centro de control para este ordenador. Permítanos configuralo en un minuto.
+9a73db9b	Idioma
+a9692818	Como debería pensar NEXUS?
+a4c06b27	NEXUS necesita un modelo de IA antes de poder responder. Escolga unha das dúas opcións e NEXUS fará o resto.
+20c07483	Sempre a un toque
+ca8617c0	Estes atalhos funcionan en todas as aplicacións.
+f8b0b94a	Una pequena ventáila para unha pregunta, sobre o que estea facendo.
+512900d7	Fale e escoita, sen escribir. Funciona dentro de NEXUS.
+aec59911	Tamén cando NEXUS está cerrado
+a78ed94a	Una mini-ayudante sen ventáila que arranca con Windows e espera os primeiros dous atalhos. Utiliza uns megabytes e nunca está en liña.
+2d1d4ed0	Fágalo seu
+7f7080de	Todo cambia ao mesmo tempo, así que proba.
+2c041143	Tamaño de texto
+069aeeb1	Fontes, visión de cor, contraste e máis están en Configuración, Accesibilidade.
+0f052b9d	Pronto, {name}
+0bca3294	Listo
+fe925b4a	Un breve tour mostra onde está todo. Podes comezalo de novo en calquera momento a partir da axuda.
+0c42b5af	Configura a IA agora
+48dc7a50	Comeza a usar NEXUS
+c197c7e2	Omitir
+19616170	Terminar tour
+8dd31791	Feito
+83c2c3bb	Novo en NEXUS {v}
+ab43d664	Continuar
+7ab7cde4	{n} linguas
+1f17b169	Encontrar unha lingua
+29814279	Non traducido aínda. Escolhe un e o teu modelo de IA pode traducilo.
+2d107cdd	Ninguha lingua corresponde.
+6a95eda7	O número indica cuánta cousa está traducida. O resto está en inglés ata que o teu modelo de IA o complete, mira en Configuración, Xeral.
+13e38798	{n} textos foron traducidos.
+192b48da	Traducir co teu modelo de IA?
+67f5f7ea	{model} traduce a interface a {name}. Só se envían os textos dos botóns, nada dos teus. Le leva uns minutos e ata {n} solicitudes.
+78e3e875	Traducir
+f3cf0edd	Esta tradución foi feita co cuido de persoas.
+6418c1ef	Esta tradución foi feita por unha máquina e pode conter erros. {n}% está traducido.
+4156cadd	Tens {n} textos.
+45534c10	Melora co meu modelo de IA
+1b638e95	Corrixir textos
+2d1922de	Se leen {n} textos.
+5c395d08	Ler un ficheiro
+ae0ab8fe	Guardado.
+f521bb80	Volver todas as correccións?
+f3e71992	Os teus textos para este idioma son borrados.
+0650c681	Volver
+963b3786	Volver todo
+2e94d725	Encontra un texto que vixeste e escríbelo mellor. As túas palabras van antes das que NEXUS trae. Envía o ficheiro ao proxecto no GitHub se todos deberían teres.
+60b1c400	Encontrar un texto
+f9316cf4	código
+8dc21305	Copiado
+d2477e6f	p. {n}
+b0620e11	A ese ficheiro non está anexado a esta conversa.
+d3cbf8bb	Mostrar esta páxina
+b35135fa	imaxe
+26f38071	feito
+bfbdbd26	non feito
+8e8d7511	NEXUS anota o que se di
+2a407f56	Escrindo as notas da reunión...
+dd8654c5	Das notas da reunión
+d82ed17b	{n} tarefas añadidas.
+5c0043b8	Comezar a anotar
+5c6ea712	Tirar estas notas?
+1f533bc3	O que se anotou ataora é borrado.
+02e429c3	Tirar
+a0d29314	Continuar en segundo plano
+b9a8e44c	Parar e resumir
+7f92cffe	Añadir {n} tarefas
+57687af3	Abrir nas mi notas
+35c6ef1b	Notas da reunión
+d6c8e5c1	NEXUS escoita o teu micrófono e o son deste ordenador, por exemplo unha chamada en Teams, Zoom ou no navegador. Anota quen dixo que cousa, e resume as decisións e tarefas ao final.
+b834558b	A grabación en si nunca se guarda, só as palabras.
+e949fa59	Ninguén se une á túa chamada, e os outros non ven nada.
+5c241ff6	Dixe aos outros que anotas con unha máquina. En moitos países é obli xestión.
+14271e58	As palabras son reconocidas neste ordenador.
+394f0f98	As palabras son reconocidas polo motor seleccionado en Configuración, Voz.
+0583096b	Transcripto
+b5bdd13c	Vós
+69bad712	Outros
+6c2388bd	As primeiras palabras aparecen despois de aproximadamente medio minuto.
+d1d746ab	Imaxes
+ef46255c	Herramientas
+c258fb47	Razóns
+395c1d30	Contexto {n}
+ddc97324	Cambiar modelo
+f605b909	Mostra todos os modelos dos vosos provedores e deste ordenador.
+68704aed	ESCOLRE MODELO
+13a00924	Encontrar un modelo
+ca8edaf5	neste ordenador
+8f73308a	en liña
+d9867a4a	EN LIÑA
+2db52a46	Nenhum provedor está listo aínda.
+702992c4	Gestionar modelos
+530aa88c	Cando ha espazo
+ad4bbd04	Sempre
+b2ff2b29	Nunca
+77fde519	Pode tamén arrastralo pola liña curta no seu topo e cambiar a súa largura na súa orlla.
+1c5c36fb	Libre
+a5f1c79c	Cartas ao lado da conversa
+ecd3f19a	Cartas ao lado da actividade
+2b5e063b	Tome calquera carta polo seu título. Se a soltar en calquera lugar, permanecerá alí e poderá cambiar o seu tamaño. No centro dunha outra carta, ambas intercambian lugares, nunha orlla, se move dentro.
+b8774cd0	Volver todo ao seu lugar
+193f4337	Escolre cartas
+984019e6	Pantallas
+eda043e5	As outras cartas ocupan o espazo dunha oculta. Tamén pode ocultar unha carta coas tres puntos na súa esquina.
+84fc954b	Disposición
+09ea4ff9	Conexión
+cc7373e9	Configurar
+af34335c	Internet
+72e4a209	Este ordenador ten conexión de rede.
+70920613	Os modelos locais e todo neste ordenador aínda funcionan.
+0b610402	Modelo de IA
+93eb4cb3	A palabra no canto superior dereito resume ambos. Dixe "Online" só cando o internet e o modelo de IA están en ordem.
+6403136a	{name} respondeu ao {n}% das solicitudes da semana pasada.
+e094f737	Último contacto: {when}.
+ca01ad2a	Oferece as súas accións a través de {host}.
+d34ead21	Inicia un programa neste ordenador:
+14416cba	Axuntar {name}?
+13b8daf1	Este plugin inicia un programa neste ordenador. É carregado da internet e pode facer todo o que vostede pode facer.
+fc1467ee	Os vostedes plugins
+29ac3006	Os plugins dán a NEXUS máis accións e comandos. Simplemente pídase o que necesita: NEXUS elixe o adecuado por si mesmo.
+d6d19f40	Non hai plugins aínda
+0127af9e	Axúntese algúns da lista abaixo. Cada un pode ser retirado de novo.
+bf9e4949	O modo local só está activado, así que os plugins que usan a internet están en repouso.
+5d2a8a05	Axuntar máis
+a9dbb3b1	Encontrar no directorio
+07479d10	Millóns de plugins que outros crean para programas de IA.
+7589a310	Ficheiro ou dirección
+51f754b4	Un ficheiro de plugin, a dirección dun servidor, ou os parámetros dun outro programa de IA.
+4e2147ee	Crea o seu propio
+a513bfd6	Conecte calquera servizo web con un formulario pequeno.
+335bbe86	Pronto para usar
+cb3f23dc	Encontrar un plugin
+3ff50c63	Tipo
+126913a7	Todos os tipos
+65798ad2	Precisa da súa chave
+239b6c0c	Nenhum plugin corresponde. Probe o directorio superior.
+68935b7c	Xa os hai todos.
+3013116a	Web
+9258e3b8	As súas palabras para estas accións son enviadas a: {hosts}.
+cf53f195	O plugin funciona.
+293cb23b	TEUS
+290bc5a1	ADICIONADOS POR TI
+df1ae590	Aínda necesita: {what}
+846ecd26	Actuar sen preguntar
+a128b402	Outro caso, NEXUS pregunta antes de que un plugin envíe ou cambie algo, e antes de cada acción dun plugin que vostede adicionou.
+05dc6981	Volver a conectar
+d788c7ac	Plugin guardado. Pode dar o ficheiro a outros, as súas chaves non están nel.
+a197a3d8	Menos
+820786aa	Configuración de {name}
+57734021	Usar {name}
+2d66688e	As súas chaves e configuración son eliminadas tamén.
+f7f62b49	Máis tarde
+2e6ade76	pode quedar en branco
+89cee5f4	Guardado, terminando {k}
+f78d2c87	As chaves están gardadas no Gestor de Credenciais de Windows neste ordenador só.
+b428d9b3	{name} foi engadido.
+e2e43eb3	Este plugin arranca un programa neste ordenador. Pódete facer todo o que podes facer, así que engádelo só se confías no seu creador.
+82de6cd1	programa neste ordenador
+6f9a1161	NEXUS entende os seus propios ficheiros de plugin, servidores MCP e as configuracións de Claude Desktop, VS Code e outros programas de IA.
+e714d59a	Colla unha dirección ou o texto dun ficheiro
+69960bb6	Ver
+7ccb86d6	Escolher ficheiro
+44fc4b67	O directorio aberto de MCP, no que calquera pode publicar. NEXUS non xeito estes plugins, así que sempre pregunta antes de usalos.
+0bc4ca1e	Por exemplo, calendario, mapas, base de datos
+3fa341cf	Non se atopou nada
+3e4f6780	Proba unha palabra en inglés.
+adc589d7	Probalo
+ee1cc402	Por exemplo, horarios de autobús
+03b5cc4a	Que fai, e cando debería usaro NEXUS?
+e1031034	Por exemplo: Próximos autobuses nun parón. Úsalo para atopar información sobre autobuses.
+0bb6d984	Dirección do servizo
+66ab24e0	Escreve entre chavetas o que NEXUS debería rellenar, como {example}.
+05b27778	Que é “{name}”?
+f7106c4d	Exemplo para intentar
+2c4dbfa9	Envía ou cambia algo
+c3eea61f	NEXUS pregunta antes de cada uso.
+95708061	O que se envía
+20d85316	Nome do campo clave, se hai un
+cd1ac90c	Chave
+b3aa23a3	Páxina anterior
+e83d9196	Páxina
+91f21316	Escribe un número de páxina
+6f88c1e3	Páxina seguinte
+84504ede	Pregunta calquera cousa sobre este ficheiro. A resposta aparece aquí, con marcas que conducen á páxina.
+ff73f6e6	A parte que marcaste
+8c120710	O que queres saber sobre ela?
+62625b69	Preguntar sobre este ficheiro…
+c34dc255	Guardado nas túas notas.
+fa553fd0	menos dun minuto
+6635cbeb	cerca dun minuto
+227cf047	cerca de {n} minutos
+6ccb18be	Datas
+3e8b91ee	Montos
+b6686383	Direccións
+9202088e	Enlaces
+37234bd1	Números de teléfono
+7decab7f	Páxinas
+871f67c3	Contidos
+793b5d6d	Previsualización de {name}
+a509e61b	{n} páxinas
+856c5927	Encontrar neste ficheiro
+cb88a42b	Lugar anterior
+2f356e6b	Lugar seguinte
+254b864e	Ficheiro anterior
+e3a48d8e	Ficheiro seguinte
+0aadc361	Ventana máis pequena
+d7e1fb19	Enche a ventana
+950196fc	Herramientas
+b4a10f75	Esconder a visión xeral
+ad76b35a	Mostrar a visión xeral
+8570fe3a	Reducir o zoom
+bb2c0f17	Tamaño normal
+a3583899	Aumentar o zoom
+1f337aa5	Páxina completa ou largura total
+13f2879a	Volver
+5c43cbaa	Continuado na páxina {n}.
+97efdde1	Do principio
+dfe703f9	Preguntar sobre unha parte
+c80d2053	Dribe un recuadro arredor dun gráfico, duna fórmula ou calquera outra cousa, e pregúntese a NEXUS sobre ela.
+61cbd5dd	Comeza na páxina que está aberta. A liña que se fala está marcada.
+35ba2d88	Só palabras
+1f0f9d08	Mostra só o texto do ficheiro, na maneira en que o modelo de IA o lee.
+5d15ddfa	Abrir no seu propio programa
+22d11cb5	Preguntar sobre este ficheiro
+7cfd61b2	Preguntar
+2b760ced	De un vistazo
+6a494fba	Resumo
+ee203226	Diapositiva {n}
+e0f82a3c	Non se atopou nada.
+419eed08	Escribe o que estás buscando.
+3cb5f181	Dribe un recuadro arredor do que queres saber máis.
+0274af2a	Palabras
+a7c3f998	Tempo de lectura
+a77b7d32	Non hai palabras neste ficheiro. Podes tamén preguntar o que mostra.
+61c56a94	O ficheiro non está no seu lugar. NEXUS mostra o que leu diso.
+094d0c01	Mostrar onde está
+da85fa8c	Mencionado con frecuencia
+4dd870fb	Texto seleccionado
+56ae3bfc	Preguntar…
+743dd6ef	Para as miñas notas
+de3bfdb0	Non se pôde mostrar esa imaxe.
+1fdaa851	Non se pôde dibujar esta páxina.
+f97ba4f6	Páxina {n}
+12172b60	Imaxe no documento
+0ff01b6a	Notas
+021ceae1	Follas
+ce11bcc5	As primeiras {n} de {m} filas
+3cba657c	{n} filas
+3fd8d248	Suma
+48078dc8	Media
+5d7dbfdb	Mínimo
+9487b22f	Máximo
+5a76e068	{n} valores diferentes
+0806d7b1	Clicai nunha columna para ordenar e ver a súa soma.
+eba70066	Os primeiros {n} de {m} ficheiros. Buscai para ver os outros.
+3677e7d2	{n} ficheiros. Escolai un para examinar.
+d7b18b4b	Windows só reproduce este tipo noutro programa. As palabras abaixo foron tomadas del mesmo.
+0a6b8020	Velocidade
+3866cfe2	Aproximadamente {m} min restantes
+f3da949d	{name} está conectado e responde.
+a6f54640	Non hai chave entre os elementos copiados. Copaios na páxina primeiro.
+32bbbab4	Gratis, a través da internet
+65a22c65	Google Gemini. Cola uns minutos.
+fb79614a	O modo local só está activado, por iso non se utilizan modelos en liña.
+018cf2f8	Desactivar o modo local só
+770d4f3e	Abrí a páxina de Google e iníciate.
+7116ab11	Abrir a páxina
+4e1ed06a	Clicai en "Crear chave API" alí, e despois copiai a chave.
+35bf79f1	Volvai e clicai en Pegar.
+b34a0288	Pegar
+a9af06da	Ou tipeai a chave aquí
+e9efc6ec	Chave API
+db89a899	Conectar
+0720e154	As llaves de OpenAI, Claude, Groq, OpenRouter e outros tamén funcionan aquí. O que escribe se envía ao servizo, e con unha chave gratuita Google pode usalo para mellorar os seus produtos.
+ab3de9f4	Privado, neste ordenador
+58d30561	Funciona sen internet. NEXUS instala todo por si mesmo.
+8a9b2ab6	Pode continuar usando NEXUS. Se esteve cerrado, a descarga continúa no próximo arranque.
+8285e8fa	Modelo
+74fda2ac	Recomendado
+6f6e8bf2	Este ordenador ten poua memoria ou espazo libre para este modelo.
+e055844b	Instálalo por mí ({s})
+cf96dbf3	Un modelo gratuito de Alibaba (licencia Apache 2.0) e o motor llama.cpp, ambos verificados por checksum. Nada do que escribe abandona este ordenador.
+ef67bdec	Non conectado. Os modelos neste ordenador aínda funcionan.
+83a3b800	Reconeixemento de voz
+f1e5ae0f	Instalado e listo.
+2c9fac75	Necesario para falar en vez de escribir. Un modelo en liña trae o seu propio.
+013d6ddd	Descargar ({s})
+c7f41969	Microfone
+0abaed3f	Encontrado
+c131dc4a	Non se atopou microfone. Escribir tamén funciona.
+d75aad01	Espazo libre
+e2e5e671	Só {s} están libres no disco.
+f8a66fd7	NEXUS está listo
+bb8c6c4a	Respostas de {model}, {where}.
+e7e63923	através de {name}
+fc9fd0f9	Enviar a mi atopa
+6df29b97	Tamén comprobado
+9632c2ee	Preparamos NEXUS
+0837a3d6	Configuración
+1a1d17e8	Non mostrar ao inicio
+0c06d73e	Todos os modelos
+ea76624f	NEXUS atopou {m} e utilizao.
+d846cabe	Instalando o modelo de IA: {p}
+6a4b49dc	NEXUS non pode responder aínda, caron non ten modelo de IA.
+98bfff6f	Preparando
+98ea969b	Verificando integridade
+f8f61215	Preguntando unha atopa
+c9b37cc8	Instalando
+dcee83c0	Minimizar
+0ff87f71	Restaurar
+74642b7a	Maximizar
+6e230e94	Actualizar
+a7c14202	Atopa conversacións, tarefas, notas, eventos, documentos e cada comando de NEXUS.
+19e3186d	Buscar...
+2b54531c	Buscar conversas, tarefas, notas, actividade e comandos
+d84134ed	Notificacións, {n} necesitan atención
+381d190f	Notificacións
+6838e4de	Abre a actividade. O número conta advertencias e erros que non has visto aínda.
+4b058728	Configuración
+b01ecacf	Modelos, voz, aspecto, accesibilidade, privacidade, ataljos e actualizacións.
+d5430519	Perfil: {name}
+cd17328e	Perfil
+e53ee0f4	O teu nome e foto, tal como aparecen nas conversas.
+5b0d158c	Todo de un vistazo. Tú escoles quếs cartás están aquí.
+413fe054	As túas conversas con NEXUS, tipeadas ou faladas.
+b082350f	Como está funcionando este ordenador, en tempo real e ao longo do tempo.
+c68d509e	Todo o que NEXUS faco, co tempo e os detalles.
+d08919c3	Navegación
+f7e7b262	Arrastra para mover a barra lateral
+51707928	Principal
+558413c8	Todas as conversas
+0e48355b	Buscar, renomear, fijar, ordenar en carpetas, exportar ou eliminar.
+eaa2bc0f	CONVERSAS
+9b41685b	Nome e instrucións de “{name}”
+2f38cfdb	O que NEXUS debería saber en todas as conversas desta carpeta.
+0ec36021	Nova conversa en “{name}”
+c88fc7cf	As súas conversas aparecerán aquí.
+3972b995	Sobre NEXUS
+a1d697ed	Versión, licenza, privacidade e actualizacións.
+b3cc430f	Estado do modelo de IA
+660ec0f4	listo
+ef402832	Barra lateral ampla
+27058882	Barra lateral estreita
+4220c9fe	Redúce a lista de pantallas e conversas á esquerda a ícones, ou a volve a abrir.
+49815179	Comezando
+a3f8077f	Carregando o teu espazo de traballo
+6ef27cbf	Conectando ao teu IA
+eb9ed0ff	Benvido de volta, {name}
+11827bdc	NEXUS está a comezar
+cf936b69	Un momento…
+468242dd	Pensando
+3c88b4f7	A falar
+740baeaf	Escribindo o que diseste…
+a8883ef0	Interrumpir
+24c5991f	Enviar agora
+856a85a2	Escúcheno. Una pausa curta envíalo.
+8765c458	Fale agora. Una pausa curta envíalo.
+d7611801	Un momento.
+dab7d119	Pressione o círculo para interromper.
+4a5190f5	Terminar conversación
+72ea4baf	As súas palabras están no clipboard.
+650e72a3	Dictar
+cf348563	Escrito ata agora
+9f29d8d6	Fale. Cada pausa escribe unha frase onde está o seu cursor.
+b85da36b	Escribindo…
+aa5b1da8	Sen "um", coa puntuación
+4eafbcaf	O texto está no clipboard.
+1f2a18ec	Non hai nada marcado. Diga o que NEXUS debe escribir, e aparece no seu cursor.
+e43cd098	Traballando nel…
+e4d54f63	Substituir
+0f317948	Insertar
+58fb56ef	De novo
+be773fd6	Ou diga o que cambiar…
+4c9ee9ba	Por exemplo: un correo electrónico polite que solicita un día libre
+c42bdd60	O que NEXUS debe facer
+41d0c56b	Ir
+8e2f9a9d	Mostrar a ventáila
+c8e05453	Arrastáilo onde queira. Clicar para volver a abrir.
+a9e8c7c5	Arrastrar para mover
+50fab492	Axuda á escritura
+4b7aa7f2	Reducir a un botón
+26df2e16	NEXUS permanece na pantalla como un botón redondo e pequeno e come a escoitar e falar.
+5e521e0a	Permitir todos os pasos
+22cc43ca	Prensa o círculo e fala, ou escribe abaixo.
+5858a554	Ou escribe aquí…
+975d46f3	Volver a colocar na súa fila
+1dab72ed	Mover á esquerda
+7537c526	Mover á dereita
+924a317a	Colocar libremente
+d5aae6cc	Columna ao outro lado
+76ba4729	Desdobrar
+85eeaaff	Doblar ao seu título
+64cb88d2	Mas grande
+3dfa3cdb	Máis pequeno
+7c6c4fef	Esconder esta carta
+cfc8f3c3	Escolher cartás...
+f9a6312b	Opcións para a carta “{name}”
+bd5eedc9	“{name}” está escondido.
+71fd4acf	Desfacer
+c63563cd	Conversa privada. É borrada cando NEXUS se fecha.
+5ed1ad94	Agora está na rama.
+0c5667c2	Renomear conversa
+b0b13f81	Desanclar
+d4479a34	Anclar
+0fd3d5fb	Mover a carpeta
+7a8f26cf	Nome da carpeta (vazio para ninguál)
+7f2c2a34	Mover
+69a45d3e	Exportar como Markdown
+d333dd9e	Borrar conversa?
+c4b2d066	“{title}” e os seus {n} mensaxes serán borrados permanentemente.
+ac259973	Abra unha conversa primeiro.
+0f379f4a	Aínda non hai resposta.
+bbbba2e1	Tamaño do icono
+6e2f0950	Velocidade de fala
+145497e5	Eliminado dos teus mensaxes guardados.
+de060bd8	Guardado. Encontralo no espazo de traballo en Guardados.
+a341722a	A última resposta non contén lista.
+b92313e6	Resúmelo en unhas frases.
+9b56b3c2	Explícalo en palabras simples, cun exemplo.
+d8cff534	Dime máis sobre o punto máis importante.
+d81fd118	Que facerías a continuación?
+0694716a	As respostas son lidas a voz.
+39130352	As respostas non son lidas a voz.
+94364923	A comprobación está feita. O resultado está na actividade.
+02637fb2	O asistente e a actividade teñen unha columna dereita.
+a11fb11c	Lecturas ao vivo deste ordenador
+7f97e88c	Axuntar unha tarefa
+f0424499	Guardar unha nota
+0d7ebdd2	Recuérdame, por exemplo 10m Estiramento
+42795d36	Guardar un feito para conversas posteriores
+a22de0a4	O que importa hox
+8140bab8	Comezar unha sesión de foco
+7371ed97	Fala con {name} sen escribir
+a471add7	Anexa unha imaxe da pantalla
+5bac5ef4	Inserta o texto copiado
+b13222ac	Conversación que non se conserva
+66ea4a42	Todos os comandos
+fde2f81f	Non hai texto no portapapeles.
+1c858754	Explica o código
+5549070e	Explica este código paso a paso.
+ab3be7dd	Córtalo
+a9f3eb02	Converte en tarefas
+1e33456a	Explica de forma simple
+94a3b500	Aíllate máis
+1dcca98d	Cando?
+951d0cd3	Axuntar {n} tarefas?
+ff763dee	Axuntar tarefas
+93ae68c7	Onte
+4d56d846	Mañá
+8ef401b7	Todo está no seu lugar.
+acec7179	O tamaño foi cambiado.
+90c84d42	O tamaño normal volveu.
+8f62103e	O modelo respondeu á última solicitude.
+33558c7e	EN ESPERA
+d4ca83ad	O modelo comeza coa súa próxima mensaxe.
+cdda2cd4	LISTO
+f73d8dd4	{name} está configurado. Contactarase coa súa próxima mensaxe.
+06b6a1c0	OCUPADO
+e131889d	{name} non pôde responder hai un momento. É un problema do seu lado e normalmente pasa en minutos. NEXUS volve a comprobar por si mesmo.
+e0819448	SEN CONEXIÓN
+0f49d818	O programa que executa o modelo local non responde.
+1416f5d5	Non hai conexión a internet, e este modelo é alcanzado a través da internet.
+7e4f83d3	BLOQUEADO
+a6f68efb	NENHUM MODELO
+2c2801fb	Aún non se escolleu ningún modelo de IA.
+6b9dd82c	{a} non pode responder no momento, así que {b} axuda. NEXUS volve á súa elección por si mesmo.
+bc3b88aa	En liña
+c47c37c8	Sen conexión
+ed8f55d4	Non hai conexión a internet. O seu modelo local aínda funciona.
+705f79e1	Non hai conexión a internet. Os modelos en línea non poden responder ata que volva.
+fc161038	IA ocupada
+758b31c0	IA fora de línea
+f46384d3	A conexión a internet funciona, pero o modelo local non responde.
+cfbe93bb	AI bloqueado
+d0da6f6d	A conexión coa internet funciona. Aínda non se escolleu ningún modelo de AI.
+f9dfb89d	A conexión coa internet funciona e o modelo de AI está listo.
+7fadd481	O acceso ao micrófono está bloqueado. Permítetelo en Configuración de Windows, Privacidade e seguridade, Micrófono.
+7bcd5d33	Non se atopou micrófono.
+8eb7dab4	O rexistro de voz necesita un provedor en liña con chave, ou unha descarga offline por unha só vez. Abrir Configuración, Voz.
+135e1bcd	Ninguén falou, así que o micrófono se cerrou de novo.
+82949488	O código está mostrado na pantalla.
+adca3024	Hai unha voz disposta para {language}. Podes descargarela en Configuración, Voz.
+af2686d1	Non se pode acceder a ningunha voz en liña no momento. A voz de Windows fala ata que unha volva.
+72a2347a	A voz de {a} alcanzou o límite da súa chave para hoxe. A voz de {b} fala en su lugar.
+aa4654a4	Non se pôde reproducir o áudio.
+381f6ed9	Windows non ten instalada atopía de voz.
+b03407a9	Ninguén neste ordenador fala {language}. Con conexión a internet, NEXUS léelo alto.
+599b0445	Algúna cousa non foi ben na interface
+1a43a2ac	Recargar
+ca2e3400	A comprobación do sistema foi completada con éxito.
+3862087d	Fluxo de eventos
+5454ca6a	Non hai eventos que correspondan
+a29bda24	As comprobacións do sistema, mensaxes, tarefas e advertencias aparecen aquí ás que suceden.
+ee76844f	REGISTOS DO SISTEMA
+99244977	Actividade exportada.
+2f9f1aec	ACTIVIDADE
+b31b1024	FLUENTE DE EVENTOS OPERACIONAIS NEXUS
+2c8a2b36	Buscar e filtrar
+1ec75bec	Encontre eventos por palabras, categoría ou data.
+e86349d3	Exportar
+ff3c008d	Exportar como CSV
+17cb7691	Exportar como JSON
+c788c586	Ocultar a columna dereita
+cd3bcc0d	Mostrar a columna dereita
+eb446100	Novos eventos aparecen aquí no momento en que suceden.
+cfa32b9b	Limpar Actividade
+1697861c	Borra a lista de eventos, despois de preguntar. Conversacións e tarefas permanecen.
+fab7f0f3	Limpar toda a actividade?
+925d1087	Todo evento rexistrado será borrado permanentemente. Conversacións e tarefas non son afectados.
+ff36a250	Todas as categorías
+24f5d5d0	Intervalo de data
+77399ff3	Calquera data
+ba4b8279	7 días
+49d99847	A súa chave non foi aceptada
+a5d24a33	A súa chave non ten cupóns restantes
+e09d3847	Non está máis dispoñible
+5ba69a11	Levou demasiado tempo
+fcde5a01	O límite da súa chave está alcanzado por agora
+4ecd182b	Está sobrecargado
+e6b5db93	Non se pôde contactar
+9a5e00f5	A conversación é demasiado longa para el
+66ec757d	O modo local só está activado
+b17cf7d8	O seu programa non está instalado
+3c564bba	Non aceptou a solicitude
+df54f508	En traballo
+539ee895	Aguardando a súa aprobación
+56d6cf67	Rechizado
+72101bbb	{a} non respondeu: {why}. Pode desactivar isto en Configuración, Proveedores de IA.
+bc142250	{b} responde por {a}
+fea49af5	Parar de ler
+ba7aee6f	Guardar mensaxe
+d5d8a4cf	Regenerar
+066ab176	Regenerar esta resposta?
+be2f7302	Esta resposta e todos os mensaxes posteriores serán substituídos. Utilizai unha ramal para conservalos.
+869d262f	Ramificar dende aquí
+af92a0a4	Guardar como nota
+e0ac523c	{name} a {time}
+b1f9eff7	Accións do mensaxe
+1795b591	Pensando...
+8e2e13e7	Razóns
+3ad2e540	NEXUS está pensando
+75405be0	Preparando a voz...
+ac39ad97	A FALAR
+0d34ae95	GENERANDO
+76984918	NENHUMA RESPOSTA
+d7e8fab4	FALLIDO
+fa51f92e	PARADO
+3306b1a2	GENERADO
+04c83daf	Mostrar todo
+d7dd5338	Para a voz e mostrar a resposta completa ao un só tempo.
+6452aebd	Mostrar máis
+d6e9bfad	Mostrar menos
+276ba7f7	Maneras de continuar
+e13c8d17	Editar e reenviar
+bfeb2eea	Editar mensaxe
+1cdfe80c	As mensaxes posteriores serán substituídas.
+121c8c1e	Reenviar
+e9a3961a	Ola {name}! Eu son {bot}, o seu asistente de IA. Estou aquí para axudarle con atopas, análise, planificación, codificación e máis.
+c3472c71	Ola! Eu son {bot}, o seu asistente de IA. Estou aquí para axudarle con atopas, análise, planificación, codificación e máis.
+45cb6570	Esta conversa comeza na carpeta “{name}”.
+cd22d4fc	Configure un modelo de IA para comezar. Comandos como /help xa funcionan.
+81b4a712	Configurar un modelo
+df23dd6f	En que queriía traballar hoxe?
+cbe7b7ea	Buscar nesta conversa
+ed054c87	Ninguén corresponde
+ca660309	Correspondencia anterior
+2e113a49	Correspondencia seguinte
+1d3e3ff7	Carregar mensaxes anteriores
+fdbcfc86	Deslizar ata a mensaxe máis recente
+f2394270	NENHUM MODELO SELECCIONADO
+3922c5c0	INTERFACE DE INTELIXENCIA LOCAL
+79c6bf2a	INTERFACE DE INTELIXENCIA EN NÓRDICA
+edd1876c	ESTADO DO NÚCLEO AI
+48bea6ce	NON CONFIGURADO
+53a49a10	INTERFACE LLM LOCAL
+80771cfa	MODELO
+439d86d4	O modelo que responde ás súas mensaxes. Cámbio con o botón ao lado do estado.
+43c06abc	Configurar
+90bd9f58	COMPRIMENTO DO CONTEXTO
+d6c4ad71	Canto de texto que o modelo pode manter ao mesmo tempo. Un token é aproximadamente tres cuartos dunha palabra. As mensaxes máis antigas son omitidas cando unha conversa excede este límite.
+d945d814	Non publicado
+fb4932f7	RESPOSTAS
+8f79e623	As respostas que recibiste en todas as conversas.
+9f2cd159	TEMPO DE ACTIVIDAD
+d23e5a32	Con qué frecuencia respondeu este provedor nos últimos sete días. Os teus propios problemas de internet tamén contan.
+d810d104	Non medido aínda
+bd304b41	ESTADÍSTICAS DA CONVERSA
+c7555221	Conversas Totais
+ef6d2a10	Conversas almacenadas neste ordenador.
+c69dc346	Mensaxes Intercambiadas
+9cb953d0	As súas mensaxes e as respostas xuntas.
+429eaf67	Tempo Medio de Resposta
+1cf2e12e	Tempo do envío ata a resposta completa. Os modelos locais en un ordenador lento aumentan este tempo. Non se conta a espera da súa permiso.
+e89ce9d2	Taxa de éxito
+91462981	Proporción de requixes que terminaron con unha resposta.
+5848d53a	ASSISTENTE AI {name}
+6b18eb55	PRIVADO, BORRADO AO CERRAR
+9aff19c9	Nova conversa privada
+cca14405	Conversa que non se conserva. É eliminada cando NEXUS se fecha.
+76ec545e	Barra lateral estreita ou ancha
+e686d5b2	NEXUS está horslín e monitoriza o seu sistema. Os modelos locais aínda funcionan.
+7295751c	NEXUS monitoriza o seu sistema. Configure un modelo AI para comezar a falar.
+fc7c69ca	NEXUS monitoriza o seu sistema. O provedor AI está sobrecargado por un momento e volvérase comprobado.
+13c9974f	NEXUS está en línea e monitoriza o seu sistema. Pronto para axudar, responder e facer as cousas.
+8ea4428e	NEXUS monitoriza o seu sistema. O modelo AI comezará cando pregunte algo.
+3e53ba9a	O TEU CENTRO DE CONTROL DE IA
+b8b71563	SISTEMA HORSLÍN
+843884ef	SISTEMA EN LIÑA
+22cf4ca0	CRONOLOXÍA
+bb627aef	Intervalo da liña temporal
+ed653c72	Nada programado.
+dc102cf9	Comezar unha tarefa
+496159f1	Actividade do disco
+813ebaea	MONITOR DO SISTEMA
+924010f2	Abrir Sistema
+0431087a	Histórico de recursos. CPU agora {cpu}, memoria {mem}, disco {disk}, rede {net}.
+9b6c02ea	COMANDOS RÁPIDOS
+02a0823e	CONVERSAS RECENTES
+fc94ca24	Non hai conversacións aínda
+cb8a64fd	Pregúntalle a NEXUS calquera cousa abaixo para comezar unha.
+740f2048	Uso
+c33e4eae	MEMORIA
+cf150a46	ALMACENAMENTO
+eef6e76e	BATERÍA
+54ddeb72	Enchado
+dd1d5397	Non hai batería
+292f32e3	Todas as cartas están ocultas
+b6f603d9	Cidade para o tempo
+7eef5196	Para o informe diario. O nome é enviado a Open-Meteo cando se mostra o tempo.
+2e4705a5	Por exemplo Lisboa
+508a5841	Idioma e lugar
+00c560ff	Mas de 200 idiomas, de Afar a Zulu.
+bb8d1b9f	Formato de hora
+a9cbac3a	O teu asistente
+2db11ae8	Nome do asistente
+6277ad5a	Mostrado nas conversas. A palabra de activación orál estai "Nexus".
+7fc37623	Estilo das respostas
+c0cc603d	Equilibrado
+63dd1ab9	Curto e directo
+1d9e429e	Amistoso
+f838ade2	Profesional
+931c451c	Profesor paciente
+a9952b88	Creativo
+0a8987c5	Sugerir formas de continuar
+2b11376b	Botóns pequenos debaixo da última resposta.
+ab8e924a	Inicio
+bd01d08f	Primeira pantalla
+11f6d87b	Panel
+da502cc7	Asistente
+8f3184bc	Sistema
+4f5b380d	Animación de inicio
+bf2098b8	Iniciar con Windows
+42ab5b28	Iniciar oculto na bandeja do sistema
+edc84236	Aplicaase cando NEXUS arranca con Windows.
+031cea9e	Manténse en funcionamento cando se fecha a ventáila
+6638e314	NEXUS permanece na bandeja do sistema, así que os recordatorios continúan funcionando.
+f6d019f2	Notificacións de Windows
+ada3127a	Dime cando termina unha resposta en segundo plano
+4ef0ddc5	Sons
+07ca54f5	Tonos silenciosos para mensaxes, escoita e temporizadores.
+478503eb	Guía
+e330a337	Conectado. {n} modelos dispoñibles.
+7d1bdd28	LOCAL
+7ce203fe	PADRÓN
+99de775b	As súas configuracións de conexión e a chave API almacenada son eliminadas. As conversas permanecen.
+6c7ad6ab	Bloqueado polo modo só local.
+27e7d69c	Punto final
+17e29b94	almacenada no Gestor de Credenciais de Windows, terminando en {k}
+967a8349	Introduce unha nova chave para substituíla
+9dfa5840	Pegar a túa chave
+e0f3b6b7	Probar conexión
+8be4effe	Eliminar chave
+0f070a17	Modelo padrão
+a37c3866	Escolher...
+76898de6	Este provedor non publica capacidades. Son estimadas a partir do nome do modelo.
+274f2b7d	Provedores
+c599a550	Os provedores en línea reciben os mensaxes, ficheiros e resultados das ferramentas das conversacións que os utilizan. Os provedores locais mantén todo neste ordenador.
+dff28088	Cando un modelo non pode responder
+34115895	Cambiar para outro modelo de forma automática
+69218e59	Un modelo en línea é seguido por ata cinco outros modelos en línea dos seus provedores, ningun máis caro, e despois polos modelos neste ordenador. Un modelo local é seguido só por outros locais, así que unha conversación privada nunca vai en línea. Cada resposta indica cal modelo a escribiu.
+5afedad7	Generación
+46808f2f	Esfuerzo de raciocinio
+75fba398	Para os modelos que raciocinan. Máis alto é máis lento e máis exhaustivo.
+eca203d3	Modelo por defecto
+b1dd9521	Baixo
+09be5f96	Médio
+be0a061d	Alto
+47e978a9	Menos alto é máis previsible. Ignorado por modelos que non o aceptan, incluídos os modelos Claude actuais.
+68afc509	Resposta máis longa
+8b88de0b	Personalidade e instrucións
+95a14352	Adicionado a cada conversación.
+b2f589a8	Por exemplo: Responde brevemente. Explica o código paso a paso.
+b6e0937b	Motor ligero de NEXUS
+de4b2e45	Un clic instala todo o que un modelo privado necesita. É moito máis pequeno que outros programas para IA local.
+543a0e8c	RECOMENDADO
+315033ef	ACTIVO
+1caf5a04	Pode instalalo de novo en calquera momento.
+6b93c9d0	Instalar ({s})
+b3041acc	Instalar {m}?
+0d692689	Isto descarrega aproximadamente {s} da biblioteca oficial de Ollama.
+37d5b10f	Isto descarrega o modelo da biblioteca oficial de Ollama.
+9b2951ac	NEXUS logo o testa cunha atopa e fáalo o seu modelo activo. Ao instalalo acepta a súa licencia.
+81789fcb	Ollama, o programa que o executa, non está aquí aínda. NEXUS instálalo primeiro (aproximadamente 2 GB máis).
+b50cbd40	Instalar
+d300f7e8	{m} é agora o modelo activo.
+ff796ccb	LIXEIRO
+469a199d	EQUILIBRADO
+ca33a2ac	ALTA CALIDADE
+10605a1a	Apto
+31953d77	Adecuado
+72b219ab	Será lento
+4e6387ed	Memoria insuficiente
+fa0d176a	Este ordenador
+84e9f1ae	memoria
+8b702f7d	{n} libre no disco
+ab211074	Outros programas para IA local
+0ca9419a	En funcionamento, {n} modelos
+8102634d	Instalados, non en funcionamento
+538c8aac	Non instalado
+ee3fbfc3	Instalar Ollama?
+18e5cb12	NEXUS descarrega o instalador oficial do GitHub releases da Ollama (cerca de 2 GB), verifica o seu checksum e firma publicados, e instálalo para a súa conta de usuario.
+8cbb7b03	Inicia o seu servidor local en LM Studio.
+1f01df71	Buscar de novo
+a42aa979	Modelos instalados
+53cda880	CARREGADO
+3039287f	Actualizar {m}
+e4b332b9	Isto libera {s}. Outras aplicacións que utilicen Ollama perderán o modelo tamén.
+2c21b76b	Non hai modelos locais aínda
+51e79839	Escolhe un abaixo. Continúa funcionando sen conexión a internet.
+d63d793b	Os modelos utilizan {s} no disco.
+3cd449ee	Recomendado para este ordenador
+6964bb19	Descargar
+1206391b	Memoria necesaria
+5e828386	Velocidade esperada
+5aea8c26	aproximadamente {n} tokens/s
+540c172d	Capacidads
+bde64e3e	Texto
+58c031d4	Licencia
+68a76241	Instalado
+7f26d281	A velocidade é unha estimación do ancho de banda de memoria típico, non unha medición.
+8bdedc96	Mostrar só recomendacións
+8e4ffdf2	Mostrar todas as suxestións
+5e5fd281	Outro modelo, por exemplo qwen3.5:9b
+e7f0c23f	Nome do outro modelo
+8ad6f041	Ficheiros do modelo
+a4868d0a	Os ficheiros GGUF nestas carpetas poden añadirse a Ollama. A carpeta de LM Studio está incluída automáticamente.
+25cbc9cf	Se añadió {m}.
+de73bb88	Añadir carpeta
+756aa7cb	Tempo de execución
+b4b0971e	Iniciar Ollama automáticamente
+9e9a559e	Só cando un modelo local está activo. NEXUS o detén de novo cando se fecha, a menos que estivese xa en funcionamento.
+3baff198	Comprimento do contexto
+34fd903d	Canto de unha conversación que un modelo local pode ver. Máis necesita máis memoria.
+efbf31af	Manter o modelo na memoria
+af943fd0	Descarregar de un golpe
+acec3801	5 minutos
+80e4b47f	30 minutos
+dbed26fe	2 horas
+c303739d	Atá que se feche
+6a49a9ec	Aceleración gráfica
+dd3fdb18	Automático é o máis adecuado para a maioría dos ordenadores.
+616a6784	Automático
+0dfb88f7	Só o procesador
+0fde0947	Todo na gráfica
+1a29ff2a	Cor
+a6478e7c	Tamaño
+6be1467a	Tamén co Ctrl e a roda do rato, Ctrl+Más e Ctrl-Menos. Ctrl+0 volve ao 100%.
+5a602a59	Só as letras. O dispoñimento fai espazo para elas.
+8f067d51	Só os símbolos, en todo NEXUS.
+cb2d14ec	Ancho dos mensaxes
+b89ead86	Compacto
+77501a0a	Amplo
+f0582e90	Ancho completo
+e3b6de70	Luz e movemento
+fd560de5	Intensidade do brillo
+47318a8a	Animacións
+a8f2bb22	Globo
+45622416	Un globo estático utiliza case ningún enerxía.
+361987ac	Alta calidade
+6dbf9171	Calmo
+0dc6b4aa	Desactivado
+d612af87	Utiliza a gráfica para o delineado
+f628ca7b	Entra en vigor tras un reinicio. Desactívalo só se veas fallos de visualización.
+4bdd75bd	Abrir a barra lateral estreita ao apuntar
+100f224d	Queda sobre a páxina mentres o ponteiro estea en ela. A flecha no seu extremo inferior sempre a fai estreita ou ancha.
+a7193e70	Explicações no ponteiro
+ac082215	O que fai un botón ou unha carta, mostrado despois dun momento.
+e47e61ec	Nome e explicación
+25feaf9f	Só o nome
+7ea7cae3	Esconde o que non necesitas. As outras cartas ocupan o espazo. Tamén podes usar os tres puntos na esquina dunha carta.
+5fc82bb3	Mostrar todas as cartas como están disñadas
+5ee7339b	Lectura
+31025b84	Tipografía
+91e722fb	Atkinson Hyperlegible e OpenDyslexic están feitos para ser máis fáceis de ler.
+18785ad8	O rápido zorro marrón salta sobre o can dogado. 0123456789 Il1 O0
+8ce30f97	Espaciado de liñas nos mensaxes
+a0514ee8	Visión
+dc2a9fd1	Alto contraste
+d08884fc	Texto e bordumes máis fortes.
+8ad9dc33	Visión de cor
+276dc1a9	Cambia os colores que teñen un significado, como finos, advertencia e erro. Un ícone ou palabra sempre di o mesmo.
+0016ab68	Estándar
+7dc4c36b	É difícil distinguir o vermello e o verde
+49708981	É difícil distinguir o azul e o amarelo
+5d8bc8e3	Ninguén cor
+54dd77bd	Superficies lisas
+3ccbf5b1	Sen gradientes, patrones e brillo.
+a2f54b86	Subliñar enlaces
+5bc7ddc7	Corpo de foco forte
+cf069942	Un marco gordo ao redor do control no teclado.
+fea805ef	Mover e pulsar
+aed7ecc7	Reducir movementos
+e040873f	Botóns máis grandes
+d5e1f3fd	Máis fácil de pulsar con unha man tremullante ou un dedo.
+3a94a993	Botón do micrófono
+9fb4a441	Pulsar unha vez, para despois dunha pausa
+e2057a1e	Leitores de pantalla e audición
+58e14769	Anunciar as respostas aos lectores de pantalla
+8785ccf3	Piscar a ventáila para respostas e recordatorios
+2912451c	Un piscar suave en lugar dun son.
+2f317917	Reiniciar esta páxina
+25d74f47	Configuración de accesibilidade de Windows
+8811c2c5	As voces naturais en liña necesitan Microsoft Edge e conexión a internet.
+1bb24262	Carregando as voces naturais…
+71f00434	Voz natural
+8f034ebf	Cada idioma ten a súa propia voz, e NEXUS cambia por si mesmo. As voces "multilinguais" falam moitos idiomas cun só son.
+6803cec6	Escoitar
+a9e29342	Non se ouíu voz. Verifique que este é o micrófono correcto e que non está silenciado.
+4d35eae3	Probar o micrófono
+6dc366e1	Diga algo. Só conta unha voz, o ruído non.
+f3439f53	Mostra o que NEXUS ouve e cales son as palabras que entende. Non se escribe ou envia nada.
+1c03065f	Voces naturais neste ordenador
+089a1e9d	Falan sen internet, e o texto permanece aquí.
+a7a0c357	Ninguén en liña fala este idioma, así que este é o que se utiliza. A súa licencia permite uso privado, non comercial.
+3da845b1	Utilizado cando non se pode acceder a ninguén en liña.
+eff6082b	Descarga única de {s}, verificada por checksum.
+c7d4240e	Pode descargar esta voz de novo en calquera momento.
+3f50f8aa	{name} (en liña)
+92b8d84e	{name}, non conectado
+2ec7f940	Con unha chave Gemini gratuita, Google pode utilizar os grabaxes e textos para mellorar os seus produtos.
+9c17ca94	Conecta Gemini, OpenAI ou un servizo compatible para utilizar voces en liña en moitos idiomas. Gemini ten un nivel gratuito.
+d66582c3	Claude non ten servizo para ouír ou falar. Aínda pode responder: outro provedor ou este ordenador fai a escuta e a lectura.
+db61155b	Motor
+39e9b73e	Agora: {name}.
+7d16e2ca	este ordenador
+7f5bc43b	Automático utiliza o seu provedor en liña cando o seu modelo está en liña, e este ordenador cando o seu modelo é local.
+f3863567	A súa voz é rexistrada neste ordenador e o grabaxe é eliminado inmediatamente.
+9ca2ef35	Os grabaxes son enviados a {name} coa súa chave API.
+1d1df8ac	Neste ordenador (Whisper)
+93cb943f	Idioma falado
+c6b73371	O motor sin conexión non coñece este idioma. Escolre un motor en liña para el.
+5c6bf62e	Una pista para grabaxes difísiles. Automático é normalmente correcto.
+c1ba092b	Detectar automáticamente
+c965fc46	Nomes e palabras que NEXUS debería coñecer
+8ce5b5a4	Nomes de persoas, lugares e firmas, ou termos especiais. O rexistro de voz os escribe correctamente. Sepáralos con vírgulas.
+ea63bb18	Por exemplo: Uwimana, Nyabihu, Irembo
+33770061	Calidade do rexistro
+1609ab70	Rápido (32 MB)
+41159b19	Equilibrado (60 MB)
+aec54bc1	Preciso (190 MB)
+62b3b770	Motor de voz sen conexión
+b73b1bf0	Descarga única de {s} do proxecto whisper.cpp, verificado por checksum.
+380be901	Permitir acceso unha vez para ver os nomes dos dispositivos.
+70dc49e3	Padrón de Windows
+7551c8f2	Permitir micrófono
+9eba82c1	Enviar tan pronto como pare de falar
+fc38d3b2	Outro caso, o texto espera no campo de mensaxe, para que poidas corríxelo.
+e19ef2bb	Escoitar tan pronto como se abra a ventáila de fala
+a43a5a9e	Outro caso, a ventáila se abre silenciosamente, e o botón redondo abre o micrófono.
+33fbe1c9	Organizar o texto ditado
+2d6908d9	Ditado en outros programas: se eliminan as palabras de arranxo e os erros, e se añíde puntuación. As palabras van ao teu modelo de IA para isto.
+a03834a7	Escoitar "Nexus"
+ab9a485b	Desactivado por defecto. Necesita o motor neste ordenador. Ao estar activado, o micrófono permanece aberto sempre que a ventáila é visible, un banner o indica, e a fala é rexistrada só neste ordenador.
+8e562ff4	Manter o micrófono aberto?
+bf38824d	NEXUS escoitará continuamente mentres a súa ventáigase visible e actuará sobre frases que comezan por “Nexus”. O áudio nunca abandona este ordenador.
+65a0c5a7	Activar
+ed85a7d4	Saída de voz
+42ff2852	Escribir ao diño da voz
+bfe248dd	A voz come primeiro e o texto aparece ás que se fala. Desactivado, o texto aparece de un golpe e a voz segue.
+37d2bc37	Voz de
+265ef45c	Vozes naturais en liña
+609adfd1	Máis de 300 voces en máis de 70 idiomas, gratis e sen limites. O texto lido vai a Microsoft.
+1b328b49	As respostas son enviadas a {name} para ser faladas.
+6a929997	As voces que ten descarregadas son as que falam. Para outros idiomas é utilizada unha voz de Windows.
+c5fdb6a6	Voces instaladas en Windows. Funcionan sen conexión.
+ab7fe202	As claves gratis permiten aproximadamente 10 textos falados al día por modelo. Despois, as voces naturais en liña falam.
+4b1642fc	Windows (sen conexión)
+6dbdf7cf	Fala o idioma do texto por si mesmo.
+fd7754d7	Voz de reserva de Windows
+df9f34c2	Automático segue o idioma do texto.
+0923f971	Fala só sen internet, e só textos no seu propio idioma.
+7c24525d	Ola, son NEXUS. Así sono eu.
+60b853ce	Escoitar unha amostra
+4ca14ea5	Preguntar sempre
+546d19d2	Permitir
+ae175fb4	Preguntar primeiro
+24248a89	Encontrar unha acción
+563782a8	{n} accións
+2ed1652c	Todo o grupo
+b9a8ef98	Misto
+11d739d5	Nenhuma acción corresponde.
+872614fd	Onde van os seus datos
+045c0837	As conversas, tarefas, notas e historial permanecen nuna base de datos neste ordenador. NEXUS non ten telemetría e non ten conta. Conecta-se á internet só para actualizacións de GitHub, descargas que solicite, o tempo se nomea unha cidade, páxinas web que aprueba e provedores de IA en liña que añada.
+fd36c85c	Modo só local
+20a4ae31	Bloquea todos os provedores de IA en liña, o discurso en liña, o tempo e a lectura de páxinas web.
+b075ef94	Guardar conversas
+d0fa1eb4	Cando está desativado, as conversas novas son eliminadas tan pronto como NEXUS se fecha.
+25267743	Eliminar conversas e actividade antigas
+badf87cb	As conversas ancladas son conservadas.
+e2a215ff	Despois de 7 días
+1576b3e3	Despois de 30 días
+4360f3d5	Despois de 90 días
+604b3367	Despois dun ano
+5d91b930	Registro local detallado
+17d44ecc	Adiciona eventos técnicos a un ficheiro de registro neste ordenador tras un reinicio. Nunca contén mensaxes ou chaves e nunca se envía en ningún lugar.
+f999f591	Accións que o asistente pode realizar
+1f3fd471	Permitir accións no escritorio
+d88a19dd	Os modelos só poden solicitar as accións listadas aquí. Non poden executar comandos.
+2f3e9195	As accións que leen os seus ficheiros tamén preguntan primeiro cando o modelo activo está en línea, a menos que elija Permitir.
+f276bc66	Carpetas autorizadas
+d5af2699	O asistente só pode atopar e ler documentos nestas carpetas.
+3a50d3b8	Actualizar índice
+a963c300	Usar os meus documentos nas respostas
+668a7527	Adiciona excertos correspondentes ás preguntas para os modelos locais. Os modelos en línea deben preguntar a través da acción de busca.
+f21f8605	Usar os datos memorizados
+4f8bf5e2	Incluído en cada conversación, tamén cos modelos en línea.
+3be22f29	Esquecer {name}
+e7143122	Algo que NEXUS debería lembrar
+d5fd049c	Nova memoria
+0819f3fe	Os seus datos
+6f95eb47	Copia de seguridade creada.
+6ca9123b	Copia de seguridade
+35d26c51	Restaurar unha copia de seguridade?
+ce8ea291	Os datos actuais son substituídos polo *backup*. Una copia dos datos actuais é conservada ao lado da base de datos.
+6862b8cb	*Backup* restaurado.
+f04bbb8e	Datos exportados.
+404fa8ca	As melloress de API nunca forman parte dun *backup* ou dunha exportación.
+40e02810	Medicións
+db4a474f	Actualizar cada
+57f57877	Máis lento mentres a ventáigase está oculta.
+f386ffc0	1 segundo
+2f1f87cc	2 segundos
+1c820e4d	5 segundos
+a339de11	10 segundos
+41d7390f	Conservar o historial durante
+7a572af9	30 días
+2d8a9817	90 días
+4d0a98a5	1 ano
+32a7a3ed	Unidade de temperatura
+18996e5e	Alertas
+0f921e77	Avísame sobre o uso elevado
+3250426a	Despois de que se exceda un límite durante varias medicións, no máis de cada 15 minutos.
+dd19dd97	Batería abaixo de
+69df60e9	{keys} xa está en uso por "{name}".
+8d1cd927	En todo Windows
+8162fd5b	Un axudante moi pequeno sen ventácula que arranca con Windows e espera os atalhos do primeiro grupo. Utiliza uns megabytes e nunca está en liña.
+31eaddb7	Atallos de teclado
+4df217bf	Seleccione un atalho, despois teza as novas teclas. Escape cancela e Backspace o elimina.
+a654c070	{name}: {keys}. Cambiar
+ada7afdb	Nenhum
+43b9018e	Teza as teclas...
+5773f7ab	Versión {v}
+63be0742	Software libre bajo a licencia MIT.
+c1d51dea	Construído con Tauri, Rust, React e SQLite. Tipografías: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible e OpenDyslexic (SIL Open Font License). Datos do Territorio: Natural Earth. Tempo: Open-Meteo. Taxas de cambio: Exchange Rate API.
+611eac08	CONFIGURACIÓN
+307810fe	CONFIGURACIÓN DO SISTEMA
+1f55080b	Procesador e memoria nas últimos minutos
+c5e5225a	Rango de historial
+af91da8c	5 min
+0c43fb4a	1 hora
+27b1b222	6 horas
+42929680	24 horas
+ab3b31c9	ACTIVIDADE DO SISTEMA
+5d18728d	Actividade do sistema. CPU {cpu}, memoria {mem}.
+dcf35875	Non dispoñible
+77562bd0	TELEMETRÍA DE HARDWARE E SISTEMA EN TEMPO REAL
+25d5553a	USO DA CPU
+671654ae	Quán ocupado está o procesador, a súa velocidade actual e o seu número de núcleos.
+3a66edf3	{n} Núcleos
+3dbd7fb5	USO DA MEMORIA
+775a137e	Memoria de traballo en uso. Fechar programas ou pestanas do navegador libéraa.
+f7e18aed	USO DO ARMAZENAMENTO
+02ae0501	Espazo utilizado de todos os discos incorporados xuntos.
+dc1bf35c	Carga da batería. O tempo restante é unha estimación de Windows.
+06bf3609	{t} restantes
+924fa7cf	ESTADÍSTICAS DO SISTEMA EN VIVO
+0f3f0437	Temperatura da CPU
+308481eb	Mochas computadoras non informan ás aplicacións a súa temperatura. Entón aparece "Non dispoñible".
+cecfab27	Carga da GPU
+64d891ac	Quán ocupado está o procesador gráfico.
+888978d3	Datos que este ordenador recibe por segundo.
+bdbd2202	Datos que este ordenador envía por segundo.
+2cf11bb1	Tempo desde que Windows foi iniciado. Con arranque rápido, o apagado non o reinicia, só un reinicio.
+aeba40c4	Disco
+b6bcc402	INFORMACIÓN DO SISTEMA
+8d7865d4	RESUMO DO HARDWARE
+c920690f	Verificación de saúde
+1f67270d	Carga, estado e tempo remanente.
+04479d2d	Dórsal, velocidade e conexión.
+98726176	Todos os programas en curso coa súa utilización de procesador e memoria.
+62318bc5	Cada disco coa súa espazo utilizado.
+0226e9e2	Temperaturas que este ordenador reporta.
+956decfc	VÓS
+fcaf67ee	Un mensaxe pode albergar 10 ficheiros. {n} foron omitidos.
+399e986d	Tarefas
+e23d5661	Fluidos de traballo
+a1ce26bb	Todas as conversas e mensaxes
+81739389	O fluxo de eventos e os registos do sistema
+5d57dc6c	Incluindo tarefas finalizadas
+61638f38	Notas e indicacións
+ad99ce8c	Todo guardado no espazo de traballo
+16819a90	Todos os calendarios e eventos en NEXUS. Os orixinais permanecen.
+810db216	Memoriais
+e566cca0	Fatos que pediu a NEXUS que recordase
+2c1c9b21	Histórico de rendemento
+945327be	Gráficos e rexistros de dispoñibilidade
+c3fb3b97	Fluxos de traballo guardados
+872b8c91	Permisos de carpetas
+32c1fbf8	Carpetas autorizadas e o seu índice. Os seus ficheiros permanecen.
+e375ac4d	Chaves API
+fe543d1f	Chaves dos provedores de IA e plugins no Administrador de Credenciais de Windows
+29c4a44b	Prompts guardados
+5a036285	Documentos
+57c563e8	Mensaxes guardadas
+84e32d8d	Verificar o sistema
+84fa379e	Abrir unha aplicación
+b46d8d1c	Nome da aplicación
+fd63ae2f	Abrir unha páxina web
+afeeaa0e	Mostrar unha notificación
+ae0ed984	Mensaxe
+c1dc4680	Texto da nota
+0bd501c0	Espera
+4a58cb50	Preguntar ao modelo de IA
+0f66d0bc	Configuración xeral
+847d7bcb	Complementos
+97f872ff	Configurar a IA
+5561fd0b	Xeral
+cf366415	Provedores de IA
+efcebd62	Modelos locais
+31018b9f	Aparencia
+2a273ae4	Tarxetas
+84b3d09f	Accesibilidade
+bfb3269c	Privacidade e seguridade
+f0f9fcca	Monitor do sistema
+ba51bd57	Atallos de teclado
+58e096de	Acerca de
+56fc6dd7	Abrir NEXUS e falar
+c26025c3	Preguntar sobre o que está na pantalla
+b5b7e33f	Preguntar sobre o texto copiado
+f6f67a95	Escrever unha nota
+6b49912e	Mostrar o resumo do día
+1656a1fd	Comezar a concentrarte
+b3bce04a	Mostrar o monitor do sistema
+4f4db3c5	Guardar unha captura de pantalla
+3c50939b	Silenciar ou desilenciar o ordenador
+65a889dd	Reproducir ou pausar música
+e76273f8	Manter a ventáila actual no topo
+5465ae9b	Silenciar NEXUS
+33c82551	Dictar nisto calquera programa
+c8419135	Melorar ou traducir o texto marcado
+3e566b14	Ir ao campo de mensaxe
+43caddd2	Parar a resposta
+49da178f	Conversa seguinte
+7b9fb24f	Conversa anterior
+25e35b4a	Inicio da conversa
+47217d0b	Fin da conversa
+cd8d7208	Renomear esta conversa
+139aca38	Fixar ou desfixar esta conversa
+33489075	Mover esta conversa a unha carpeta
+e642f6e8	Exportar esta conversa
+14245dc1	Borrar esta conversa
+fb27c31e	Escolher un modelo
+417855e4	Comparar dous modelos
+bfc5594d	Última resposta
+19c5ce65	Copiar a última resposta
+c5bc5f87	Responde de novo
+624fea78	Editar a mi último mensaxe
+e4d4aba1	Guardar a última resposta
+c25cf78c	Converter a última resposta nuna nota
+db4a7269	Converter a última resposta en tarefas
+7974ac7c	Ramificar da última resposta
+24a77d97	Pedir unha versión máis curta
+5a3b6e42	Pedir unha versión máis simple
+87be5867	Pedir máis detalle
+abf7bb7b	Pedir que se pergunte o que facer a continuación
+f54ca7ea	Traducir a última resposta
+897a42e1	Ler a última resposta, ou parar
+3447d386	Falar máis rápido
+fcdf16f4	Falar máis lento
+3130164c	Pantalla seguinte
+4b3d5e0c	Pantalla anterior
+790a7b52	Configuración dos provedores de IA
+ac9fc4d9	Configuración dos modelos locais
+d448074c	Configuración da voz
+449d1f50	Configuración da aparición
+ae9f643f	Configuración de accesibilidade
+30397bc4	Configuración de privacidade e permisos
+66484de5	Configuración de atalhos
+57e2ad87	Buscar documentos
+f5424f0e	Resumo diario
+f4667182	Executar comprobación do sistema
+c1fd9977	Buscar a actividade
+0acf4d25	Texto máis grande
+3c9ae792	Texto máis pequeno
+58e87445	Texto normal
+eac83670	Iconos máis grandes
+661db54d	Iconos máis pequenos
+a2fb147c	Mostrar ou ocultar a columna dereita
+8c1263ec	Barra lateral ao outro lado
+040f5d20	Deixar a barra lateral libre
+7a636063	Colocar todas as cartas no seu lugar
+4edbbee0	Pantalla chea
+4c3849e8	Claro ou escuro
+5ff61736	Cor de acento seguinte
+34adf28d	Axuda e ventáila
+0cc81925	Ver Actualizacións
+eedb922d	Fechar NEXUS
+ca646d3d	Adíxite unha tarefa á súa cronoloxía, con hora se quísera.
+070a37e9	Abrir Calendario
+2887b6e6	Vista mensual coas súas tarefas e recordatorios.
+cabd73a1	Busca unha versión máis nova de NEXUS e a instala.
+45fd2802	Escolha que datos almacenados quer eliminar. Nada se elimina antes de confirmar.
+14cc38df	Executar Flujo de Traballo
+ae3fdabb	Varios pasos con un só clic, como abrir os programas con os que traballa.
+d224f856	Tarefas, recordatorios, tempo e o estado do ordenador nunha páxina.
+5c8ca8c6	Un contador atrás que retén notificacións mentres traballa.
+74649ced	Escreve o que se di en unha chamada ou lição e resume.
+45bd6108	Como utiliza NEXUS, contado neste ordenador só.
+a65ddba7	Un puntaxe co consello para o armazenamento, memoria e batería.
+4ef446ac	Todas as súas notas.
+bec38742	Todos os seus recordatorios, unha vez ou repetidos.
+00ff0a02	Chat privado
+5048747d	Una conversa que se borra cando NEXUS se fecha.
+c5d04190	Pregunta a dúas modelos a mesma atopa e mostra as respostas lado a lado.
+02f6f529	Busca o texto dos ficheiros nas carpetas que ten permitido.
+3a1f9136	Cada combinación de teclas en unha páxina.
+791615f3	Mostrar ou ocultar as cartas de cada pantalla.
+0f98b6e9	Escrever unha idea en unha liña.
+118cf5ef	Programas en ejecución coa súa utilización de procesador e memoria.
+b7bd08ab	Configuración de Windows
+d6f966e0	Abre a configuración de Windows.
+c6e978e5	As respostas son escritas mentres a voz fala.
+8ac3cc5b	As respostas son escritas ao mesmo tempo, a voz segue.
+842564b8	Escoltando "Nexus" está activado.
+e36084f2	Escoltando "Nexus" está desactivado.
+943157aa	Contraste alto está activado.
+5430565c	Contraste alto está desactivado.
+3f94851b	Benvida e globo
+263b28f3	O saludo, o globo e se NEXUS está listo.
+82025830	Actividade recente
+4dbc1681	As últimas cousas que NEXUS e vostede hai feito. Clicando en unha liña para os seus detalles.
+16b8639d	Que ocupa o procesador agora. A liña abaixo mostra o último minuto. Os picos curtos son normais.
+231ee12a	Canto de memoria de traballo en uso. Acima do 85% o ordenador pode volverse lento.
+60230054	Que cheos están os discos. Windows necesita aproximadamente un 10% de espazo libre para funcionar ben.
+dc33ec2f	Carga da batería e se o ordenador está enchufado.
+98f1f460	Cronoloxía
+2cf07fc4	As súas tarefas co seu tempo e estado. Clicai nunha para abrir a lista de tarefas.
+c311652a	Monitor do sistema
+5ea19b41	Procesador, memoria, disco e rede nas últimas 24 horas. As partes tracadas son os tempos en que NEXUS estaba cerrado.
+77c3ddea	Comandos rápidos
+40c0f799	Botóns para o que fai coa frecuencia. O lápis permite escolcermos queres que estean aquí.
+31e5f07e	Conversas recentes
+064d2405	As conversas que usastes pola última vez. Clicai nunha para continuala.
+19a1e6eb	Próximos
+2bd351f9	Recordatorios e tarefas coa hora, o próximo primeiro.
+97299e21	As súas últimas notas. Escribi unha liña e premai Enter para añadir unha.
+ade796d8	Un puntaxe do armazenamento, memoria, batería e tempo de actividad, co consello cando algo necesita coidados.
+df3544d0	Campo de mensaxe
+1c7d3699	A liña no fondo onde preguntas a NEXUS.
+1a7da36d	Columna dereita
+a235bc87	Todas as cartas ao lado da conversa. Ocultaias para dar a a a conversa a largura completa.
+cb01996c	Estado do núcleo de IA
+2f4fcdb8	O modelo que responde, cuánta mensaxe pode albergar ao mesmo tempo e con que fiabilidade o seu provedor respondeu.
+b01fff81	Estadísticas da conversa
+9d17972b	Contos de todas as súas conversas. As liñas pequenas mostran os últimos días.
+e9ec213f	Accións rápidas
+e336b511	Botóns para os pasos máis comuns.
+146543cd	Mensaxes que marcaste con unha estrela. Clica nunha para abrir a súa conversación.
+e02bf3da	Lecturas en tempo real deste ordenador, renovadas cada dúas segundos.
+8c2b352f	Estadísticas do sistema en tempo real
+4d93869d	Temperatura, gráficos, velocidade da rede e tempo de funcionamento do ordenador.
+38294329	Actividade do sistema
+b17199ff	Procesador e memoria ao longo do tempo. As partes tracadas son tempos en que NEXUS estaba cerrado ou o ordenador estaba en modo de espera.
+589d7e42	Información do sistema
+ca864916	Do que está feito este ordenador.
+ab581834	Resumo do hardware
+3c81ae0d	As catro partes principais de un vistazo.
+3208576f	Logs do sistema
+93dc5ba9	Eventos técnicos de NEXUS e deste ordenador.
+5e4c7441	Vistas detalladas de partes individuais do ordenador.
+e4363a49	Programas principais
+7aeb9145	Os programas que usan máis memoria, renovados cada dez segundos.
+d42b516c	Unidades
+2e9e9c74	Cada unidade coa súa espazo usado e libre.
+096006d6	Todas as cartas ao lado do fluxo de eventos.
+d56e8468	Fluxo de actividad en directo
+6448a045	Os eventos máis recentes en formato conciso.
+51646526	Tipos de eventos
+41eb6082	Como se distribúen os eventos máis recentes nas categorías.
+98107625	Que tan ocupado está o procesador agora.
+90e24aec	Que memoria de traballo está en uso agora.
+88f4a237	Espacio utilizado nos discos. A liña no gráfico mostra que tan ocupado está o disco, que é outra cousa.
+b9880456	Datos enviados e recibidos por segundo. A liña está tracada contra o momento máis ocupado en vista.
+3fbad1dc	SISTEMA
+9a301739	MONITOR
+283352d2	COMANDO
+23d5135f	AI
+0d076a45	INFO
+f9c9b96c	TAREFA
+7927e7a8	FLUJO DE TRABALLO
+1c3385b4	ACTUALIZAR
+ef0255cf	ADVERTENCIA
+df22b531	ERRO
+a3253616	Outros programas
+d76345b8	Ordi
+8baa99d9	Sons e multimedia
+9bd8c631	Pantalla
+f7f55b38	Programas e ventaños
+68f399b1	Corredor
+e71d1b30	Ficheiros
+77b65199	Tarefas e tempo
+df886653	Memoria e historial
+d63c77c9	Números
+c5d671c5	Herramientas de texto
+c03e1a31	Datas e horas
+2f16973d	Disposición do ventáigo
+ff208777	Resume este ficheiro en nokoutos puntos claros.
+414eb5b3	Resumo
+ac2315c4	Quines son os datos, datas e números máis importantes deste ficheiro?
+943e41d3	Datos clave
+a8ef64f0	Que debo facer a continuación debido a este ficheiro? Fai unha lista curta.
+cf2e345d	Que facer
+3b95efe6	Pídeme cinco preguntas que verifiquen se entendi este ficheiro, unha tras outra.
+b0de93b2	Ponme a prueba
+99127ffc	Explica
+c2691d0c	Explica isto en palabras sencillas.
+09e3934f	Resumir
+2057ce30	Resumir isto brevemente.
+a66c7023	Traducir isto. Se está no meu idioma, tradúceilo ao inglés.
+2d3fc191	Corrixir
+420476b5	Máis claro
+397967e6	Máis conciso
+58f93379	Máis amigable
+f70acc6b	Máis formal
+d1ca83c7	Resposta
+68cbafe3	Non se ouve o son do ordenador, só o micrófono.
+653e722f	Non se pode usar o micrófono, só o son do ordenador. Permítelo nas configuracións de privacidade de Windows.
+d20592de	Non se rexistou ningún discurso.
+c2a1ff88	Kinyarwanda
+1b9ae0bb	Inglés
+7cbd6ca5	Francés
+f39adbfe	Swahili
+b819825b	Español
+11100833	Alemán
+e6d67d5c	Portugués
+f039952b	Italiano
+d7e15c29	Árabe
+a2cb55b3	Hindi
+47592386	Russo
+4fbe5a5d	Ucraniano
+b94e7b5b	Türkçe
+aaf50d6c	Polski
+8a4d7e60	Quatro pantallas
+ed3c0f44	Tableau de control, Asistente, Sistema e Actividade. Ctrl+1 a Ctrl+4 para cambiar entre eles.
+ef0c6fa3	Pregunte desde cualquier lugar
+c428afd9	Escriba aquí en cualquier pantalla. Una barra mostra os comandos, e os ficheiros poden ser simplemente depositados.
+6dc624f7	Fale en vez de escribir
+dd638c8f	Pulsar, falar e pausar. A voz pode ser o seu provedor en línea ou funcionar sin conexión.
+047dbc7c	Un clic para cousas frecuentes. O lápis permite que elixas os teus seis.
+3386d051	O teu ordenador de un vistazo
+35faac49	Lecturas ao vivo. Toma calquera carta polo seu título para movera, e déxala onde queiras.
+995ef107	Encontra todo
+11371646	Conversas, notas, tarefas, documentos e cada comando. Ctrl+K ábreo.
+3a83853c	A túa foto, nome e todas as configuracións.
+5f1ae8cb	NEXUS prepara-se
+e47219f5	Busca o que falta en cada inicio e fai o traballo: unha chave online gratuita en tres pasos, ou un modelo privado con un toque.
+1549d386	O teu calendario está aquí
+2f6ae68c	Importe Google, Outlook ou Apple, añada as festas do seu país e pergunte cando está libre. Ctrl+Shift+D ábreo.
+98eb0e13	59 prontos para usar, desde receitas a Telegram. Miláns mas están nun directorio, e un formulario pequeno permite crear o seu.
+d0c150e2	Máis de 200 linguas
+7ff155b4	Escolha a súa en Configuración, Xeral. O seu modelo de IA pode completalo, e pode corregir cada texto.
+0847b779	Modelos privados responden máis rápido e mellor
+ce4663d6	Un modelo pequeno neste ordenador agora só responde. Detecta accións só cando solicita algo.
+1fe4d1ba	Un motor ligero
+3c6acdc9	Un modelo privado agora necesita 28 MB para o seu motor en lugar de 2 GB.
+1a26577d	Ler os detalles do hardware
+26afd92c	Procesador, gráficos, memoria, armazenamento e versión de Windows deste ordenador.
+3adc1895	Ler os detalles da rede
+99b18a64	Dirección IP local, nome do ordenador e velocidade actual da rede.
+721890ce	Listar unidades
+abe3e8f0	Cada unidade con o espazo utilizado e total.
+3126615d	Verificar o ordenador
+75a51f59	Verifica o armazenamento, a memoria, a batería e o tempo de actividad, e ofrece unha puntuación de saúde con consellos.
+9588d32a	Cancelar o apagado
+37c1ad87	Cancela un apagado ou reinicio que está en conta atrás.
+ffe8b876	Bloquear o ordenador
+75cf8285	Bloquea a sesión de Windows.
+ecae7084	Poner o ordenador en modo de suspensión
+fab5fbfc	Pón o ordenador en modo de suspensión despois de tres segundos.
+df22f16b	Apagar o ordenador
+74d86a07	Apaga Windows despois dun minuto. Pódese cancelar durante ese tempo.
+3d38b6c8	Reiniciar o ordenador
+798d0818	Reinicia Windows despois dun minuto. Pódese cancelar durante ese tempo.
+3a8de3f5	Vaciar a Papelera de reciclaxe
+29628081	Elimina permanentemente todo o que está na Papelera de reciclaxe.
+31638c50	Ler o volume
+d3cd04ed	Volume actual en porcentaxe e se o son está silenciado.
+050ce5f8	Cambiar o volume
+286463bd	Define o volume do ordenador.
+70a5dced	Silenciar ou desilenciar
+d35b5832	Desliga ou religa o son.
+3c1a9e5f	Controlar música e vídeo
+09ee5a7c	Reproduce, pausa ou salta no reproductor activo.
+a0b851c5	Ler o brillo
+4d32a568	Brillo da pantalla integrada en porcentaxe.
+3011b0ad	Cambiar o brillo
+d80530c2	Define o brillo da pantalla integrada.
+0ab4a427	Tomar unha captura de pantalla
+df8a1f69	Guarda unha imaxe de toda a pantalla na carpeta Pictures, NEXUS.
+f4919a73	Mostrar o escritorio
+9a44749f	Minimiza ou restaura todas as ventaxilas.
+7056de46	Listar aplicacións instaladas
+e74df927	Nomes das aplicacións instaladas. Dá unha parte do nome para estreitar a lista.
+a3cb9352	Listar ventaxilas abertas
+293881a8	Títulos e programas das ventaxilas abertas.
+332aa3bb	Cambiar a ventaxila
+7200ffc6	Trae unha ventaxila aberta ao diante.
+022d4944	Fechar unha ventaxila
+65962d8b	Pide a unha ventaxila aberta que se feche, como o seu botón de fecho. O programa pode pedir gardar aínda.
+5aa4afad	Abrir configuración de Windows
+deae0a7a	Obre unha páxina de configuración de Windows.
+30c4204c	Buscar na web
+6f68ac60	Obre unha busca na web no navegador padrão.
+5268f163	Ler unha páxina da web
+a8d9fe9c	Descarga unha páxina web pública e retorna o seu texto.
+4a56b758	Obter o tempo
+8d2fd9eb	Tempo actual e previsión de catro días para unha localidade. Sen localidade, utiliza a configurada.
+d044a8c8	Mostrar unha localidade nun mapa
+cd86038f	Obre un mapa dunha localidade ou dirección no navegador.
+61f1ea7b	Escrever un correo electrónico
+742a6f58	Obre un novo mensaxe na aplicación de correo padrão. O usuario revisa e envíalo.
+6a878638	Ler o portapapeles
+ff5a7a05	O texto que está actualmente no portapapeles.
+2cd5a258	Copiar para o portapapeles
+4b349c88	Coloca texto no portapapeles.
+8a38dd0b	Crear unha contrasinal
+af5d428a	Crea unha contrasinal aleatoria e forte e colócala no portapapeles. A contrasinal non se mostra ao modelo.
+ff3bafaa	Listar unha carpeta
+1f0fae33	Ficheiros e carpetas dentro dunha carpeta autorizada. Sen camiño, lista as carpetas autorizadas.
+8cb5fa76	Encontrar ficheiros recentes
+51a0dbfb	Ficheiros nas carpetas autorizadas que cambiaron nos últimos días.
+3cfbc682	Encontrar ficheiros grandes
+df23623e	Os ficheiros máis grandes nas carpetas autorizadas.
+ee1a4322	Abrir unha carpeta
+2d7f02dd	Abre unha carpeta ben coñecida ou autorizada en Explorador.
+ba44cf06	Crear unha carpeta
+1feff17c	Crea unha carpeta dentro dunha carpeta autorizada.
+c70de0d3	Copiar un ficheiro
+1e193dd5	Copia un ficheiro noutra carpeta autorizada. Nada se sobrescreve.
+a298b703	Mover un ficheiro
+8b781a0e	Móve un ficheiro noutra carpeta autorizada. Nada se sobrescreve.
+13a800be	Renomear un ficheiro
+59997894	Renomea un ficheiro dentro dunha carpeta autorizada. O tipo de ficheiro permanece o mesmo.
+18190620	Listar notas
+10673439	Títulos e IDs das notas do usuario. Daa palabras para buscar.
+c91ebcaa	Ler unha nota
+ee4589de	Texto completo dunha nota.
+4e0739fa	Axuntar a unha nota
+872824fd	Axúnta texto ao final dunha nota.
+0bb86a47	Borrar unha nota
+bfc8aa2b	Borra permanentemente unha nota.
+295225e0	Reabrir unha tarefa
+427e33b5	Marca unha tarefa terminada como aberta de novo.
+aa9d1c9e	Borrar unha tarefa
+ab0fe750	Elimina unha tarefa.
+df882556	Listar recordatorios
+c453f430	Recordatorios próximos con os seus IDs.
+ac1b172d	Borrar un recordatorio
+4b6ed0f9	Elimina un recordatorio.
+8dcfbd2d	Iniciar un temporizador
+dc114c77	Recorda ao usuario despois dun número de minutos.
+900cf196	Inicia unha conta atrás de foco en NEXUS e retén as súas notificacións.
+1731e94e	Prepara o resumo diario
+578e9db1	As tarefas de hoxe, recordatorios, tempo e o estado do ordenador nun texto.
+2c04db79	Recordar un feito
+7a8cd392	Guarda un feito sobre o usuario para todas as conversas futuras.
+64118827	Esquecer un feito
+dffec529	Elimina un feito recordado. Dá as palabras que aparecen nel.
+04a7d38f	Buscar conversas pasadas
+f8b04800	Encontra conversas anteriores poloas palabras que contedian.
+d7829b2b	Listar fluxos de traballo
+94a088a9	Nomes dos fluxos de traballo guardados do usuario.
+ec8b9928	sen conexión

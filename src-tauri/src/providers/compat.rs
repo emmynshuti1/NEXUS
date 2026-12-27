@@ -142,6 +142,8 @@ impl Session for Chat {
         let mut split = sse::ThinkSplitter::default();
         let mut parts: Vec<(String, String, String)> = vec![];
         let mut reason = None;
+        // Small models often begin with empty lines, and some send an empty thought.
+        let (mut thought, mut opening) = (false, sse::Opening::default());
         while let Some(d) = s.data().await? {
             let v: Value = serde_json::from_str(&d)?;
             if !v["error"].is_null() {
@@ -154,14 +156,20 @@ impl Session for Chat {
             let c = &v["choices"][0];
             let dl = &c["delta"];
             if let Some(t) = dl["reasoning_content"].as_str().or(dl["reasoning"].as_str()).filter(|t| !t.is_empty()) {
-                let _ = tx.send(Delta::Reasoning(t.into()));
+                thought |= !t.trim().is_empty();
+                if thought {
+                    let _ = tx.send(Delta::Reasoning(t.into()));
+                }
             }
             for (think, t) in split.push(dl["content"].as_str().unwrap_or("")) {
                 if think {
                     let _ = tx.send(Delta::Reasoning(t));
                 } else {
-                    out.text += &t;
-                    let _ = tx.send(Delta::Text(t));
+                    let t = opening.push(&t);
+                    if !t.is_empty() {
+                        out.text += &t;
+                        let _ = tx.send(Delta::Text(t));
+                    }
                 }
             }
             for tc in dl["tool_calls"].as_array().into_iter().flatten() {
@@ -178,9 +186,10 @@ impl Session for Chat {
                 reason = Some(f.to_string());
             }
         }
-        if let Some((false, t)) = split.finish() {
-            out.text += &t;
-            let _ = tx.send(Delta::Text(t));
+        let last = match split.finish() { Some((false, t)) => opening.push(&t), _ => String::new() } + &opening.finish();
+        if !last.is_empty() {
+            out.text += &last;
+            let _ = tx.send(Delta::Text(last));
         }
         if reason.is_none() && out.text.is_empty() && parts.is_empty() {
             return Err(Error::provider("network", "The connection closed before the reply was complete."));

@@ -1,6 +1,6 @@
 [package]
 name = "nexus-command-center"
-version = "1.5.0"
+version = "1.6.0"
 description = "NEXUS - Digital Command Center"
 authors = ["emmynshuti1"]
 edition = "2021"
@@ -17,6 +17,7 @@ path = "src/main.rs"
 
 [build-dependencies]
 tauri-build = { version = "2.8.1", features = [] }
+flate2 = "1.1.11"
 
 [dependencies]
 anthropic = { version = "0.5.0", default-features = false, features = ["rustls"] }
@@ -26,6 +27,8 @@ calamine = { version = "0.40.0", features = ["chrono"] }
 cfb = "0.17.0"
 chrono = { version = "0.4.46", features = ["serde"] }
 chrono-tz = "0.10"
+iana-time-zone = "0.1"
+rrule = { version = "0.14", default-features = false }
 qrcode = { version = "0.14", default-features = false, features = ["svg"] }
 encoding_rs = "0.8.44"
 flate2 = "1.1.11"

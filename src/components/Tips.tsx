@@ -37,8 +37,10 @@ export function Tips() {
       timer = window.setTimeout(() => { if (el?.isConnected) { setPos((p) => ({ ...p, ready: false })); set(found); last = Date.now() } }, Date.now() - last < 600 ? 60 : wait)
     }
     const over = (e: PointerEvent) => { if (e.pointerType !== 'touch' && e.target instanceof HTMLElement || e.target instanceof SVGElement) show((e.target instanceof SVGElement ? e.target.closest<HTMLElement>('button,li,span,div,header')! : e.target as HTMLElement) ?? document.body, 450) }
-    const focus = (e: FocusEvent) => { if (e.target instanceof HTMLElement && e.target.matches(':focus-visible') && !e.target.matches('input,textarea')) show(e.target, 700) }
-    const key = (e: KeyboardEvent) => { if (e.key === 'Escape' || !['Tab', 'Shift', 'Control', 'Alt'].includes(e.key)) hide(true) }
+    // Only for somebody who moves with the keys. A window that opens puts the focus somewhere by itself.
+    let moving = false
+    const focus = (e: FocusEvent) => { if (moving && e.target instanceof HTMLElement && e.target.matches(':focus-visible') && !e.target.matches('input,textarea')) show(e.target, 700) }
+    const key = (e: KeyboardEvent) => { moving = e.key === 'Tab' || e.key.startsWith('Arrow'); if (e.key === 'Escape' || !['Tab', 'Shift', 'Control', 'Alt'].includes(e.key)) hide(true) }
     const now = () => hide(true)
     document.addEventListener('pointerover', over)
     document.addEventListener('focusin', focus)

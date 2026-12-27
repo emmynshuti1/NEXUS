@@ -1,0 +1,3154 @@
+0ac8a560	Nollaa
+6aa63f4e	Mikrofoni on päällä. Sano ”Nexus” ja pyyntösi.
+cd03e04b	Sammuta
+5f92a369	Mikrofoni on päällä pienessä ikkunassa.
+08278a70	Sulje mikrofoni
+c7af44e6	Siirry sisältöön
+db430c48	Teksti kopioitu
+90d5317c	Uusi keskustelu
+cd86acc3	Sulje
+9a1d0a1f	Kysy mitä tahansa. Paina Escape piilottaaksesi tämän ikkunan.
+bd4d0faa	NEXUS ei voinut ladata tietojaan
+213e90fa	Yritä uudelleen
+effc114d	Kuvasi on muutettu.
+197736c1	Aseta kuvasi
+35afca3b	Peruuta
+2b439daa	Käytä tätä kuvaa
+f4a33e89	Tätä kuvaa ei voida näyttää.
+355e5cac	Kuva. Vedä sitä tai käytä nuolinäppäimiä.
+d2d4c574	Kuvan koko
+5e43ae4a	Kuva säilyy tässä tietokoneessa.
+1df0eb9f	Vaihda kuva
+7a138429	Lisää kuva
+3a0663bd	Nimesi
+fdd15019	Valinnainen
+21a5901d	Poista
+f0841f5d	Nimesi ja kuvasi näkyvät keskusteluissa ja yläosassa. Nimeä kerrotaan myös aktiiviselle mallille.
+3e8c4150	"{name}" on siirretty.
+11364e1c	Sarake on vaihtanut puolta.
+828f3e64	Vaihda "{name}" -kuvan kokoa
+27769f40	Vedä koon muuttamiseksi
+0de154bb	Siirrä sarake tälle puolelle
+8ae464f2	Vaihda paikkaa
+954dbe1b	Aseta tähän
+0872da01	Jätä tähän
+89991387	Laske minne tahansa. Kortin keskellä molemmat vaihtavat paikkaa, reunalla se siirtyy sisään. Esc peruuttaa.
+0107f1ed	Sivupalkki on siirretty.
+a2e5d767	Sivupalkki
+045aee3c	Vasemmalla
+fe723009	Oikealla
+11b4fce4	Yksi kerta
+9b1b9086	Joka päivä
+eb96947d	Joka työpäivä
+bcb1a2a0	Joka viikko
+30c82d87	Joka kaksi viikkoa
+cb5eaf92	Joka kuukausi
+1a1b3f6d	Joka vuosi
+5b9462e0	Ei muistutusta
+2d85d9eb	Alussa
+760db551	{n} minuuttia ennen
+312a01f9	1 tunti ennen
+c95666d5	1 päivä ennen
+1a28c026	Koko päivä
+9e52653f	Kalenteri
+c2954bc2	Takaisin
+e7c0775e	Tänään
+dce2da08	Seuraava
+eee8d2fe	Hae tapahtumia
+5e4baa18	Näytä
+a8761ba5	Kuukausi
+55f2e27d	Viikko
+8d2937a1	Luettelo
+798afab1	Uusi tapahtuma
+87b576a4	Kalenterit
+e1eb54ff	Tehtävät ja muistutukset
+98870012	Lisää kalenteri
+84c8d19e	Tuo kalenterisi Googlestä, Outlookista tai Applelta, tai maasi julkiset pykälät.
+81bbcfdf	Tapahtumia ei löytynyt
+c80631f3	Nimeä uudelleen
+0fe07306	Nimi
+4d2d5d68	Tallenna
+96dccdac	Seuraava väri
+f8bad986	Kytke muistutukset päälle
+9e38cee8	Kytke muistutukset pois päältä
+e9601784	Päivitä nyt
+66b4551e	Kalenteri on ajan tasalla.
+88fb5f3e	Tallenna tiedostona
+f96d7856	Kalenteri tallennettu.
+10e6498b	Poistaa {name}?
+efc4d2b6	Sen {n} tapahtumaa on poistettu NEXUSista.
+e144a41f	Se katoaa NEXUSista. Alkuperäinen pysyy paikallaan.
+8b13d930	Päivitetty {when}
+426f93d3	Kalenteri
+aacb3c6c	Ei saavutettu
+d4d9a89b	{name}:n asetukset
+5f86c1c8	Ei otsikkoa
+a7ac0303	{n} kohdetta
+bde06ffc	{n} lisää
+66ea2973	Tänään ei ole mitään.
+9b40d67a	Viikon tunnit
+0fa52ba0	Ei mitään suunniteltu
+6aa11692	Seuraavat 60 päivää ovat vapaat.
+62fada34	Tapahtuma poistettu.
+ccbb4457	Poistetaanko "{name}"?
+5797ea6a	Poista
+45d5f89b	Auta minua valmistautumaan tähän tapahtumaan.
+3d146927	Kaikki toistot poistettu.
+a825d3ad	Tapahtuma poistettu.
+646cadcd	Poista kaikki
+939772b4	Vain tämä poistetaan. Muut toistot säilyvät.
+9bf31b38	Poista vain tämä
+bf6f2b9c	Kopioitu omaan kalenteriisi.
+307ea332	Kopioi omaan kalenteriini
+86902dbb	Valmista NEXUSin avulla
+29569b13	Vaihda vain tämä
+051e56c2	Vaihda kaikki
+a1de2fdd	Muuta
+f6c490db	Toistuva
+1ce08471	neskümpä {date}
+44a7f051	Kartta
+2829a33f	Liity kokoukseen
+8f98dc50	Kuten aiemmin
+0d15c5a7	Tapahtuma muutettu.
+608ff669	Tapahtuma lisätty.
+252a8825	Muuta tapahtumaa
+24d471a9	Otsikko
+c6f86856	Koko päivä
+05122297	Alkaa
+fe231bbb	Päättyy
+e69c70bf	Päättymisen on oltava myöhemmin kuin alkaminen.
+06626d4a	Toista
+ad4f400f	Käytä (voi olla tyhjä)
+b367b4af	Muistutus
+9ad2489c	Paikka
+8e08e589	Linkki
+1440c15d	Muistiinpano
+0610f197	Avaa calendar.google.com, valitse vasemmalta puolelta kalenteri ja kopioi "Secret address in iCal format". Tiedoston kohdalla valitse Settings, Import and export, Export.
+686ed0d0	Avaa outlook.com, Settings, Calendar, Shared calendars. Valitse "Publish a calendar" -kohdasta kalenteri ja "Can view all details", julkaise se ja kopioi ICS-linkki.
+9b5eef00	Kalenteri-sovelluksessa paina kalenterin vieressä olevaa kuvaketta, kytke päälle "Public calendar" ja kopioi linkki.
+1373c598	Tiedostosta
+fd095420	.ics-tiedosto tai Googlen .zip. Voit myös pudottaa sen ikkunaan.
+ef68cfc4	Osoitteesta
+d1ff2ad7	Päivittyy itsestään. Vain katselu.
+61133895	Pyhäpäivät
+c0c353bc	{n} maata varten.
+ac9fac4c	Tyhjä kalenteri
+385eae7c	Omaasi kirjoittamillesi tapahtumille.
+9dc3aa14	Lisää
+8deab04c	Kalenteri on lisätty.
+a27884bf	Kalenterin osoite
+f69d1cc9	Paikallinen tila on päällä.
+57d3b2e8	Osoite tallennetaan salasanana Windowsissa ja luetaan uudelleen joka tunti.
+2d3b0da7	Missä löydän sen {name}:sta?
+c4c6ba8a	Juhlapäivät: {country}
+36007daf	Juhlapäivät on lisätty.
+04f4fe71	Maa
+7fc28d8c	Lue Google-julkinen juhlapäiväkalenteri.
+99fba30d	{a} uutta tapahtumaa, {b} päivitetty.
+ee0d2c54	{n} tapahtumaa lisätty.
+ff6b7f10	{n} tapahtumaa
+22221217	{n} toistuva
+63df30a4	Mihin kalenteriin
+024a6e61	Uusi kalenteri
+573e0af4	Tuo
+5278978b	TULEVAT
+67ef1dc1	Sano "muistuta minua klo 15.00 venyttää", tai lisää tehtävä ajalla.
+4de1b42a	MUISTIINPANOT
+e7c3d42b	Näytä kaikki
+016b95c5	Kirjoita muistiinpano ja paina Enter
+788c7123	Uusi muistiinpano
+a561003e	TIETOKONEEN KUNTO
+0ec24245	Tiedot
+b2bd6b41	Pisteet {n}/100
+e7516795	Kaikki näyttää hyvältä
+42c980e8	TALLENNETUT VIESTIT
+193034eb	Ei tallennettu vielä
+65b26725	Avaa viestin valikko ja valitse "Tallenna viesti".
+5861c5e6	TAPAHTUMATYYPIT
+07cce6a1	Ei aktiivisuutta vielä
+a7098989	SUOSITUIMMAT OHJELMAT
+c4253b6b	Ohjelma
+58f879ce	Muisti
+53af8357	Ladataan
+77d7f70c	LEVYT
+e968ba80	{free} vapaata {total}:sta
+d50e04d5	Ei saatavilla
+5cb9de83	NEXUS suljettiin
+b2ce827b	Ei lukemia
+0bdc3965	NEXUS oli suljettu tai tietokone oli uinut.
+0ead9bf6	Liitetyt tiedostot
+c39f2b52	Kirjoitetaan puhe {name}:ssa...
+d9084d19	Tutki {name}
+96b9c4d9	Näyttää tiedoston sen sivuineen, taulukoineen tai kuvineen. Voit etsiä sitä ja kysyä mistä tahansa osasta.
+fc29aaec	Vain ensimmäinen osa
+feab7316	Poista {name}
+70104d76	Mikrofoni avataan.
+0d76b810	Pysäytä kuuntelu
+308a798d	Tunnistetaan puhetta
+957f6511	Pidä puhuaksesi
+31613029	Puhu
+971550f3	Komennot
+06e059f8	Pidä painiketta painettuna puhuessasi ja vapauta se lähettääksesi sanat viestikenttään.
+b4d3cc6b	Paina kerran ja puhu. Sanasi ilmestyvät viestikenttään lyhyen tauon jälkeen.
+f45f85eb	Kuulen sinut...
+0441b098	Kuuntelee...
+40c7c6ff	Kysy mitä tahansa: {name}...
+3028f266	Viesti NEXUSille
+6583f403	Pysäytä generointi
+5ec7fe37	Lopettaa vastauksen. Kirjoitettu pysyy.
+f28e14cf	Lähetä
+98b50419	Enter lähettää, Shift ja Enter aloittavat uuden rivin. Kirjoita / komentoja varten.
+2c04fde6	Äänen asetukset
+ab766b3d	Mikrofoni, kieli, ääni ja nopeus.
+459ab6e8	Avustajan asetukset
+873c321a	AI-palveluntarjoajat, avaimet ja miten NEXUS vastaa.
+5ee2b49c	Uusi keskustelu
+1562e49f	Aloittaa tyhjän keskustelun. Nykyinen säilyy.
+8b242db1	Uusi
+e099f4b8	Tyhjennä keskustelu
+7228d193	Poistaa kaikki avoimen keskustelun viestit, kysyen ensin.
+04a57fc2	Tyhjennä
+04e932a5	Kysy näytöstäni
+b6fb762a	Ottaa kuvan näytöstä ilman NEXUSia ja liittää sen kysymykseesi.
+01ac02eb	Liitä tiedostoja
+6c79dcd1	Asiakirjat, taulukot, diaesitykset, kirjat, sähköpostit, arkistot, koodi, kuvat, skannaukset ja tallenteet. Voit myös pudottaa tiedostoja ikkunaan.
+ad13f1e5	Aseta puheentunnistus
+1dd4ab8a	Kuuntele
+aed3746f	Avaa NEXUSissa
+64e3a354	Ei mitään tyhjennettävää.
+0c38ccf1	Tyhjennä tämä chat?
+b3a42094	Kaikki tässä keskustelussa olevat viestit poistetaan pysyvästi. Keskustelu säilyy.
+27d1a499	Ääni
+5e995876	Lue vastaukset ääneen
+799cde92	NEXUS puhuu vastauksensa ja kirjoittaa ne ääneen.
+263ad98a	Keskustele NEXUSin kanssa
+0467bfb7	Puhekeskustelu: NEXUS kuuntelee, vastaa ääneen ja kuuntelee uudelleen.
+36a21839	Käyttöjärjestelmä
+e045ef67	Prosessori
+e789e89f	Ytimet ja säikeet
+590c76e2	Arkkitehtuuri
+b62b9fa8	Grafiikka
+34eddf06	Tallennustila
+00182f97	{n} vapaata
+66f6a78c	Isäntänimi
+f368a574	IP-osoite
+28a1effd	Ei yhteydessä
+42d976f9	Käyttöaika
+e97fe308	Järjestelmäinfo
+8c3cd259	Järjestelmäkontrolli suoritettu.
+7282beff	Suorita järjestelmäkontrolli
+d95d7a9b	Kopioitu leikepöydälle.
+658f3664	Kopioi
+840ae12e	Akku
+ed90e891	Lataus
+1deca496	Tila
+238b7be2	Latautuu
+3d70e596	Liitetty virtaan, ei lataudu
+2838047d	Akulla
+bbed1728	Jäljellä oleva aika
+2a6b050c	Liitetty virtaan
+42ef6841	Windows arvioi edelleen
+01ea5f73	Akkuja ei rilevoitu
+4e3c51a0	Tämä tietokone toimii verkkovirralla.
+6974ad65	Verkko
+005ef20f	Tila
+7bf69370	Yhdistetty
+f33919a0	Verkko (Lataus)
+5be330ff	Verkko (Lähetys)
+efd604d5	Lämpötila
+a8bb3e7b	Järjestelmän lämpöalue
+e449a7dd	Windows ilmoittaa kuumimmasta ACPI-lämpöalueesta. Se seuraa prosessoria tarkasti, mutta ei ole suoraa ytimen lukemaa.
+4e7b9c5d	Lämpötilaanturia ei ole saatavilla
+c54a16dc	Tämä tietokone ei tarjoa lämpötilamittauksia normaaleille sovelluksille.
+f246563a	Prosessilista
+c7c6dc23	Levun käyttö
+71b0d335	Paikallinen levy
+4f2e90ce	{a} käytössä {b}:stä
+4240742e	Irrotettava
+120ba9e3	Tehtävä lisätty aikajanalle.
+7f39354a	Aloita uusi tehtävä
+1812b769	Lisää tehtävä
+76ef3d8c	Tehtävä
+4d37a6d5	Määräaika
+5c1fb54d	Muistuta minua tuona aikaan
+27419f56	Työalue
+dcb2c5cf	Ei tallennettuja viestejä
+f5f493c5	Valitse "Tallenna viesti" vastausvalikosta löytääksesi sen täältä.
+395ad4f0	Poista tallennetuista
+c2c45cd3	Valitse pikakomennot
+b5eca605	Palauta oletukset
+f3d04a30	Valittu {n} {max}:stä. Ne näkyvät kojelaudalla tässä järjestyksessä.
+29742e5c	Näytä
+538b10e9	Avaa
+a7b2cec3	Valmis
+75afe364	Kaikki
+662057e2	Uusi tehtävä
+c0de4da0	Merkitse {title} suoritetuksi
+7d78a70f	Määräaika {d}
+2617e173	Poista {name}
+d56209fe	Ei tehtäviä
+e1ee016b	Muistuta minua...
+b6813586	Muistutusteksti
+dfe4e404	Aika
+bd972d69	Ei muistutuksia
+ed11243b	NEXUS:n on käynnissä tai järjestelmäpalkissa näytettäväksi.
+c646a2c9	Hae
+c8145bfc	Ei mitään täällä vielä.
+3e142d5e	Teksti
+d80bd052	Käytettävä kehotteesi
+e43732b2	Kirjoita tähän
+ba1c5c94	Käytä
+99b59fb3	Valitse tai luo muistiinpano
+50332a11	Valitse tai luo kehotteet
+e7c1c62c	{name} valmis.
+66de7a09	Kuvaus
+0b402beb	Vaihe {n}
+7e12f48a	Sekuntia
+e6379e41	Siirrä ylös
+2b87faa8	Siirrä alas
+4f981135	Poista vaihe
+7d64a582	Käytä {{previous}} tekstissä lisätäksesi edellisen vaiheen tuloksen.
+3a3160ce	Lisää vaihe
+d5897c1c	Työnkulku suorittaa omat vaiheesi järjestyksessä. Mikään siinä ei ole kirjoitettu mallin toimesta.
+4ac1594a	Uusi työnkulku
+07f1a115	Vaihe {a} / {b}
+4193e800	{n} vaihetta
+3f7f8312	Viimeisin suoritus {d}
+4b7f7705	Pysäytä
+8d57e66a	Suorita
+4688b082	Muokkaa {name}
+881646ee	Ei työnkulkuja vielä
+b83802af	Aamun tarkistus
+133575fe	Tarkistaa tietokoneen ja ilmoittaa tuloksen
+8714c8dd	NEXUS tarkisti järjestelmäsi.
+b3281865	Lisää esimerkki
+2b40c01b	Ei valtuutettuja kansioita
+7e60811f	Valitse, mitkä kansiot NEXUS voi lukea. Ne indeksoidaan vain tällä tietokoneella.
+45de88b6	Avaa asetukset
+f1826f2c	Hae asiakirjoistasi
+a20c0841	Ei osumia
+75424172	{n} asiakirjaa indeksoitu.
+3dacce70	Tarkistetaan GitHub-julkaisut...
+2424aa8c	Versio {v} on valmis asennukseen
+31a2e5cc	Versio {v} on saatavilla.
+8ea472c3	Tämä on uusin versio.
+4f0e0677	Tarkista nyt
+f4fff886	Käynnistä uudelleen ja asenna
+1a99173f	Lataa ja asenna
+1d044433	Avaa julkaisusivu
+8eb6a06d	Tätä NEXUS-kopiota ei ole asennettu, joten se ei voi korvata itseään. Uudet versiot ovat julkaisusivulla.
+eb33e46a	Uudet versiot
+c796e422	Ladataan taustalla ja asennetaan, kun NEXUS suljetaan. Tiedot säilyvät.
+7c7942be	Kerrotaan, ja yksi napsautus lataa ja asentaa.
+927603f6	Vain merkki ylhäällä. Mitään ei ladata.
+ac4097b9	Asenna automaattisesti
+9052fefa	Kysy minulta ensin
+738985ac	Kerro vain minulle
+30b9ed9b	Tarkista uudet versiot säännöllisesti
+345210c7	Sisällytä esikatselujulkaisut
+754fdf1d	Jokainen lataus verrataan GitHubin julkaisemaan tarkistussummaan ennen asennusta.
+9c238977	ESIKATSELU
+e8b2eeaf	Ei muistiinpanoja.
+eb656aae	Valittu data poistettiin.
+9fc113e6	Tyhjennä tiedot
+b283eca6	Kyllä, poista pysyvästi
+97a78547	Poista valittu
+3f80be21	Valitse, mitä poistaa tästä tietokoneesta. Tätä ei voi peruuttaa. Tee varmuuskopio ensin, jos olet epävarma.
+2a845604	Paina painiketta uudelleen vahvistaaksesi.
+b89df01a	Ohje
+12f8f721	Dokumentaatio
+51325705	Ilmoita ongelmasta
+b71310f9	Aloita opastus
+e96abc15	Näyttää, missä kaikki on.
+f8d22287	Kaikki oikopolut
+f7b604e7	Uutta
+265898b1	Viimeisin versio yhdellä silmäyksellä.
+47bf133c	Kuuntelee ja puhuu, verkossa tai offline-tilassa.
+0ae8097f	Aloita
+678a3e96	Kirjoita palkkiin minkä tahansa näytön alareunassa. Shift+Enter luo uuden rivin. Vedä tiedostot mihin tahansa liittääksesi ne.
+753c893a	Kirjoita / komentoja ja tallennettuja kehotteita varten. Suurin osa toimii ilman tekoälymallia.
+27d1a714	Näppäimistö
+861f56b2	Avaa NEXUS
+ca291cd4	Nopea avustaja
+e2b2a50e	Hae kaikkea
+304ff7fb	Ei mitään
+ebfa87e7	Tietosuoja
+26bccc3a	Paikalliset mallit vastaavat tällä tietokoneella eikä mitään poistu siitä. Verkkopalvelimia käytetään vasta kun lisäät yhden ja valitset sen mallin.
+98e7ee8f	Järjestelmälokit
+d02b533f	Tapahtuma
+61e2a3f8	Lähde
+afb3e591	Kategoria
+4155597d	Taso
+199573cf	Keskustelut
+2b6b68db	Hae otsikoita ja viestejä
+a280d269	{n} viestiä
+1eb1155e	Vaihtoehdot {title}:lle
+79ed1c6f	Ei keskusteluita vastaa
+204fdb6e	Vertaile malleja
+d57a0a54	Vertaile
+cfbbef5b	Kehote
+8c327ee8	Asenna tai lisää vähintään kaksi mallia vertailua varten.
+205ccf0a	Malli {n}
+16ff8b97	{n} tokenia
+356b923a	Kolmannen osapuolen ilmoitukset
+9d641a26	Keskustelu
+9e75940c	Toiminta
+84271173	Kysy NEXUS: "{q}"
+ce1a64ad	Hae tai suorita komento
+9cf82695	Tulokset
+8a6979e4	Tallennettu
+2afe0c37	Kansio "{name}"
+710ce32b	Poista kansio?
+ca52871e	Keskustelut säilyvät. Se, mitä olet kirjoittanut NEXUSille tästä kansiosta, poistetaan.
+3458f736	Poista kansio
+3c72b50c	Mitä NEXUSin pitäisi tietää tästä
+615eb418	Esimerkiksi: Tämä koskee opinnäytetytäni maaperän eroosiosta. Vastaa ranskaksi, mainitse lähteet ja pidä kiinni APA-tyylistä.
+ef1f86c6	Tämä liittyy jokaisen kysymyksen tässä kansiossa, joten sinun ei tarvitse selittää sitä uudelleen. Kansion poistaminen säilyttää sen {n} keskustelua.
+483075a5	Päivitykset
+3dd221a5	Sallitko tämän toiminnon?
+6a7b5b60	Älä salli
+fc1f469a	Salli kaikki vaiheet tässä keskustelussa
+30a775e2	Salli tässä keskustelussa
+1de36893	Salli kerran
+9dd51172	AI-malli pyysi NEXUSia tekemään tämän. Salli se vain, jos se vastaa sitä, mitä haluat.
+b21654fe	Kaikki vaiheet tarkoittaa: NEXUS voi lukea ja käsitellä muita ohjelmia tämän keskustelun aikana ilman, että se kysyy joka kerta. Se kysyy silti ennen kuin lähettää, ostaa tai poistaa jotain. Vie hiiri ottaaksesi haltuun, paina Esc kahdesti pysäyttääksesi.
+3352afdc	Odottaa
+452925ec	Suoritetaan
+ec88aab2	Valmis
+5579c3d4	Epäonnistui
+a62b09bc	Peruutettu
+fdb25855	Tietoa
+37c4fc8f	Varoitus
+f38d9cf1	Virhe
+99bf7f3c	Odottaa
+f4748112	valmis
+3017562e	Hyvää yötä
+e9461a30	Hyvää huomenta
+183e60ec	Hyvää päivää
+f1e04bf4	Hyvää iltaa
+8c82e9f2	Vapaa tilaa
+f7fd1517	Virran asetukset
+9ecf41c9	Näytä ohjelmat
+d1571f8e	Tyhjennä
+f75d96fe	Tyhjätkö roskakori?
+93c5a1d2	Kaikki siellä poistuu pysyvästi.
+7bbd07a5	Roskakori on tyhjä.
+9a634e55	Ei huomiota tarvitse.
+f691d28a	päivää
+dafcf969	Terveyspiste {n}/100
+3101cf5e	Tietokoneen terveys
+5162fccf	Tarkista uudelleen
+a49cb0af	Tämä tietokone on kunnossa.
+94ee035e	Muutamia asioita auttaisi tätä tietokonetta.
+5182ba4b	Tämä tietokone tarvitsee huomiota.
+bb725971	tuntuu {n}
+4409f606	Säädata Open-Meteo.comilta
+9ec2cf82	{place}:ssa on {n} astetta, {sky}.
+fd0fbc18	Tänään määrätty
+5779b569	Tänään ei ole tehtäviä.
+e240f62b	Myöhästynyt
+cf7c064d	Kalenterissasi
+4841b654	Muistutukset
+2a5da106	Lue ääneen
+63e56357	{a} avointa tehtävää, {b} suoritettu eilen.
+05df7b46	Sää on pois päältä paikallisessa tilassa.
+718560a5	Lisää kaupunkisi asetuksiin nähdäksesi sään täällä.
+e3ad061f	Keskittymissessio päättyi. On aika taukoon.
+3bed1d2b	Keskittymissessio
+7ed2622a	Keskittymissessio, {n} jäljellä
+71057472	Lopeta istunto
+e4a965ba	Pysy yhdessä asiassa.
+cc5e1935	Kesto
+0a374e03	{n} min
+36d9968e	Minuuttia
+153f8a8d	Mitä aiot tehdä?
+00f80204	Ilmoitukset odottavat loppuun. Muistutukset tulevat silti.
+2f2dd703	Oivalluksesi
+8fd4b30a	Ei näytettävää vielä
+d979e1be	NEXUSin käytössäsi näkyy tässä ensimmäisten viestien jälkeen.
+0334df12	viestejä 12 viikossa
+423d554e	peräkkäisiä päiviä
+c7cf1ac5	kirjoitettuja sanoja
+2f4acb90	suoritettuja tehtäviä
+fc58e38e	Keskittynyt
+a299e1c8	tallennatut viestit
+a9e42092	Viimeiset 12 viikkoa
+286d8b9d	{n} viestiä viimeisen 12 viikon aikana
+70a27853	Vuorokaudenaika
+58bb93b7	Aktiivisin noin {h}:00
+01cd0fab	Mallit
+e65fb504	Toiminnot
+47bb036d	Laskettu tällä tietokoneella, kun avaat tämän näkymän. Mitään ei lähetetä minnekään.
+46db8732	Muuta oikopolkuja
+880c1535	Etsi oikopolku
+2b1d9b64	Hiiri
+62399752	Zoomaus
+1c324cfc	Rullalla
+0d154e48	REAALIAIKAINEN AKTIVITEETTIVIRTA
+ccb0bed0	TAPAHTUMAT
+45424caf	NYT
+881c63cf	Nyt
+35cb555f	PIKATOIMINNOT
+0d9de45c	Prosessori, muisti, grafiikka, tallennustila ja Windows-versio.
+908595bd	Opas, kierros, oikopolut ja vastaukset yleisiin kysymyksiin.
+0c041e6c	Ei vielä kirjattu.
+45570065	Tumma
+fc321421	Keskiyö
+8ad2f8cf	Vaalea
+94a0f307	Kuten Windows
+e9dd1fed	Sininen
+2429cabf	Turkoosi
+a953c75c	Vihreä
+f03bdf12	Violetti
+8bb8038d	Vaaleanpunainen
+15903060	Amberi
+4eaf7c92	Teema
+ac7ce48d	Korostusväri
+7fa7d2d5	Oma väri
+7ef0ee25	Oma korostusväri
+47889d0f	Tervetuloa NEXUSiin
+780ede26	Asiantuntijasi ja komentokeskuksesi tälle tietokoneelle. Asetetaan se minuutissa.
+9a73db9b	Kieli
+a9692818	Miten NEXUS tulisi ajatella?
+a4c06b27	NEXUS tarvitsee tekoälymallin vastaamiseen. Valitse kaksi tapaa, ja NEXUS hoitaa loput.
+20c07483	Aina yhden näppäyksen päässä
+ca8617c0	Nämä oikotietimet toimivat kaikissa sovelluksissa.
+f8b0b94a	Pieni ikkuna yhteen kysymykseen, riippumatta siitä mitä teet.
+512900d7	Puhu ja kuuntele, ilman kirjoittamista. Toimii NEXUSin sisällä.
+aec59911	Myös kun NEXUS on suljettu
+a78ed94a	Pieni apuohjelma ilman ikkunaa käynnistyy Windowsin kanssa ja odottaa ensimmäisiä kahta oikotietimellä. Se käyttää muutamia megatavuja eikä koskaan ole verkossa.
+2d1d4ed0	Tee se omaksi
+7f7080de	Kaikki muuttuu kerralla, joten kokeile.
+2c041143	Tekstin koko
+069aeeb1	Fontit, värisävyt, kontrasti ja muita asetuksia löytyy Asetukset, Saavutettavuus.
+0f052b9d	Valmis, {name}
+0bca3294	Valmis
+fe925b4a	Lyhyt opastus näyttää, missä kaikki on. Voit aloittaa sen uudelleen milloin tahansa ohjeista.
+0c42b5af	Aseta tekoäly nyt
+48dc7a50	Aloita NEXUSin käyttö
+c197c7e2	Ohita
+19616170	Lopeta opastus
+8dd31791	Valmis
+83c2c3bb	Uutta NEXUSissa {v}
+ab43d664	Jatka
+7ab7cde4	{n} kieltä
+1f17b169	Etsi kieli
+29814279	Ei vielä käännetty. Valitse yksi, ja tekoälymallisi voi kääntää sen.
+2d107cdd	Kieliä ei löydy.
+6a95eda7	Numero kertoo, kuinka paljon on käännetty. Loput ovat englanniksi, kunnes tekoälymallisi on valmis, katso Asetukset, Yleinen.
+13e38798	{n} tekstiä käännetty.
+192b48da	Käännetään tekoälymallilla?
+67f5f7ea	{model} kääntää käyttöliittymän {name}:ksi. Lähetetään vain painikkeiden tekstit, ei mitään omastasi. Se kestää muutaman minuutin ja jopa {n} pyyntöä.
+78e3e875	Käännä
+f3cf0edd	Tämä käännös on tehty huolella ihmisten toimesta.
+6418c1ef	Tämä käännös on tehty koneella ja saattaa sisältää virheitä. {n}% on käännetty.
+4156cadd	Sinulla on {n} tekstiä.
+45534c10	Paranna AI-mallillani
+1b638e95	Korjaa tekstit
+2d1922de	{n} tekstiä luettiin.
+5c395d08	Lue tiedosto
+ae0ab8fe	Tallennettu.
+f521bb80	Hylkää kaikki korjaukset?
+f3e71992	Omatsi tekstit tälle kielelle poistetaan.
+0650c681	Hylkää
+963b3786	Hylkää kaikki
+2e94d725	Etsi teksti, jonka olet nähnyt, ja kirjoita se paremmin. Sinun sanat tulevat ennen NEXUSin tuomia. Lähetä tiedosto GitHub-projektiin, jos kaikkien pitäisi saada ne.
+60b1c400	Etsi teksti
+f9316cf4	koodi
+8dc21305	Kopioitu
+d2477e6f	sivu {n}
+b0620e11	Tämä tiedosto ei ole liitetty tähän keskusteluun.
+d3cbf8bb	Näytä tämä sivu
+b35135fa	kuva
+26f38071	valmis
+bfbdbd26	ei valmis
+8e8d7511	NEXUS kirjaa ylös sanotut asiat
+2a407f56	Kirjoitetaan kokousmuistiinpanoja...
+dd8654c5	Kokousmuistiinpanoista
+d82ed17b	{n} tehtävää lisätty.
+5c0043b8	Aloita muistiinpanojen ottaminen
+5c6ea712	Haluatko heittää nämä muistiinpanot pois?
+1f533bc3	Kaikki siihen asti kirjoitettu poistetaan.
+02e429c3	Hylkää
+a0d29314	Jatkaa taustalla
+b9a8e44c	Pysäytä ja tiivistä
+7f92cffe	Lisää {n} tehtävää
+57687af3	Avaa muistiinpanoissani
+35c6ef1b	Kokousmuistiinpanot
+d6c8e5c1	NEXUS kuuntelee mikrofoniasi ja tietokoneesi ääntä, esimerkiksi Teamsin, Zoomin tai selaimen puhelua. Se kirjaa ylös, kuka sanoi mitä, ja tiivistää päätökset ja tehtävät lopussa.
+b834558b	Itse tallenne ei koskaan tallenneta, vain sanat.
+e949fa59	Kukaan ei liity puheluusi, ja muut eivät näe mitään.
+5c241ff6	Kerro muille, että otat muistiinpanoja koneella. Monissa maissa sinun täytyy.
+14271e58	Sana tunnistaa tällä tietokoneella.
+394f0f98	Sana tunnistaa valitulla moottorilla Asetukset, Ääni.
+0583096b	Transkriptio
+b5bdd13c	Sinä
+69bad712	Muut
+6c2388bd	Ensimmäiset sanat ilmestyvät noin puolen minuutin kuluttua.
+d1d746ab	Kuvat
+ef46255c	Työkalut
+c258fb47	Pohdinta
+395c1d30	{n} konteksti
+ddc97324	Vaihda malli
+f605b909	Näyttää kaikki tarjoajiesi ja tämän tietokoneen mallit.
+68704aed	VALITSE MALLI
+13a00924	Etsi malli
+ca8edaf5	tällä tietokoneella
+8f73308a	verkossa
+d9867a4a	VERKOSSA
+2db52a46	Ei tarjoajaa ole vielä valmis.
+702992c4	Hallinnoi malleja
+530aa88c	Kun on tilaa
+ad4bbd04	Aina
+b2ff2b29	Ei koskaan
+77fde519	Voit myös vetää sen yläreunan lyhyen viivan avulla ja muuttaa sen leveyttä reunalta.
+1c5c36fb	Vapaana
+a5f1c79c	Kortit keskustelun vieressä
+ecd3f19a	Kortit aktiviteetin vieressä
+2b5e063b	Ota mikä tahansa kortti otsikollaan. Jos pudotat sen mihin tahansa, se pysyy siellä ja voit muuttaa sen kokoa. Toisen kortin keskellä ne vaihtavat paikkaa, reunalla se liukuu sisään.
+b8774cd0	Aseta kaikki takaisin paikoilleen
+193f4337	Valitse kortit
+984019e6	Näytöt
+eda043e5	Muut kortit ottavat paikan piilotetulle. Voit myös piilottaa kortin kolmen pisteen avulla sen kulmassa.
+84fc954b	Asettelu
+09ea4ff9	Yhteys
+cc7373e9	Valmista
+af34335c	Internet
+72e4a209	Tietokoneella on verkkoyhteys.
+70920613	Paikalliset mallit ja kaikki tällä tietokoneella toimivat edelleen.
+0b610402	Tekoälymalli
+93eb4cb3	Oikean yläkulman sana tiivistää molemmat. Se sanoo "Online" vain, kun internet ja tekoälymalli toimivat kunnolla.
+6403136a	{name} vastasi {n}% viime viikon pyynnöistä.
+e094f737	Viimeisin kontakti: {when}.
+ca01ad2a	Tarjoaa toimintoja {host}:in kautta.
+d34ead21	Käynnistää ohjelman tällä tietokoneella:
+14416cba	Lisätä {name}?
+13b8daf1	Tämä lisäosa käynnistää ohjelman tällä tietokoneella. Se ladataan internetistä ja voi tehdä kaiken, mitä voit.
+fc1467ee	Lisäosasi
+29ac3006	Lisäosat antavat NEXUSille lisätoimintoja ja komentoja. Kysy vain tarvitsemastasi: NEXUS valitsee oikean itse.
+d6d19f40	Ei lisäosia vielä
+0127af9e	Lisää joitakin alla olevasta listasta. Kaikki voidaan poistaa uudelleen.
+bf9e4949	Paikallinen tila on päällä, joten internetiä käyttävät lisäosat lepäävät.
+5d2a8a05	Lisää lisää
+a9dbb3b1	Etsi hakemistosta
+07479d10	Tuhansia lisäosia, jotka muut ovat tehneet AI-ohjelmille.
+7589a310	Tiedosto tai osoite
+51f754b4	Lisäosatiedosto, palvelimen osoite tai toisen AI-ohjelman asetukset.
+4e2147ee	Luo oma
+a513bfd6	Liitä mikä tahansa verkkopalvelu pienellä lomakkeella.
+335bbe86	Valmis käyttöön
+cb3f23dc	Etsi lisäosa
+3ff50c63	Tyyppi
+126913a7	Kaikki tyypit
+65798ad2	Tarvitsee avaimen
+239b6c0c	Ei vastaavaa lisäosaa. Kokeile yllä olevaa hakemistoa.
+68935b7c	Olette lisänneet ne kaikki.
+3013116a	Verkkosivusto
+9258e3b8	Teidän sanojenne näihin toimintoihin lähetetään: {hosts}.
+cf53f195	Lisäosa toimii.
+293cb23b	OMAT
+290bc5a1	SINUN LISÄÄMÄSI
+df1ae590	Tarvitsee vielä: {what}
+846ecd26	Toimi ilman kysymystä
+a128b402	Muuten NEXUS kysyy ennen kuin lisäosa lähettää tai muuttaa jotain, ja ennen jokaisen lisäosan toimintoa, jonka olette itse lisänneet.
+05dc6981	Yhdistä uudelleen
+d788c7ac	Lisäosa tallennettu. Voitte antaa tiedoston muille, avaimetne eivät ole siinä.
+a197a3d8	Vähemmän
+820786aa	{name}:n asetukset
+57734021	Käytä {name}
+2d66688e	Sen avaimet ja asetukset poistetaan myös.
+f7f62b49	Myöhemmin
+2e6ade76	voi jäädä tyhjäksi
+89cee5f4	Tallentettu, päättyen {k}
+f78d2c87	Avaimet säilytetään vain tämän tietokoneen Windows-tunnistusohjaimessa.
+b428d9b3	{name} lisättiin.
+e2e43eb3	Tämä lisäosa käynnistää ohjelman tällä tietokoneella. Se voi tehdä kaiken, mitä voit, joten lisää se vain, jos luotat sen tekijään.
+82de6cd1	ohjelma tällä tietokoneella
+6f9a1161	NEXUS ymmärtää omat lisäosansa, MCP-palvelimet ja Claude Desktopin, VS Code:n ja muiden AI-ohjelmien asetukset.
+e714d59a	Liitä osoite tai tiedoston teksti
+69960bb6	Katso
+7ccb86d6	Valitse tiedosto
+44fc4b67	MCP:n avattava hakemisto, johon kuka tahansa voi julkaista. NEXUS ei ole tarkistanut näitä lisäosia, joten se kysyy aina ennen niiden käyttöä.
+0bc4ca1e	Esimerkiksi kalenteri, kartat, tietokanta
+3fa341cf	Mitään ei löytynyt
+3e4f6780	Kokeile sanaa englanniksi.
+adc589d7	Kokeile sitä
+ee1cc402	Esimerkiksi bussien aikataulut
+03b5cc4a	Mitä se tekee ja milloin NEXUS pitäisi käyttää sitä?
+e1031034	Esimerkiksi: Seuraavat bussit pysäkillä. Käytä sitä bussiin liittyviin kysymyksiin.
+0bb6d984	Palvelun osoite
+05b27778	Mikä on "{name}"?
+f7106c4d	Esimerkki kokeilua varten
+2c4dbfa9	Lähettää tai muuttaa jotain
+c3eea61f	NEXUS kysyy sinulta ennen jokaista käyttöä.
+95708061	Mitä lähetetään
+20d85316	Avainkentän nimi, jos sellainen on
+cd1ac90c	Avain
+b3aa23a3	Edellinen sivu
+e83d9196	Sivu
+91f21316	Kirjoita sivunumero
+6f88c1e3	Seuraava sivu
+84504ede	Kysy mitä tahansa tästä tiedostosta. Vastaus ilmestyy tähän, sivun merkinnöillä.
+ff73f6e6	Merkitty osa
+8c120710	Mitä haluat tietää siitä?
+62625b69	Kysy tästä tiedostosta…
+c34dc255	Tallennettu muistiinpanoihisi.
+fa553fd0	Alle minuutti
+6635cbeb	Noin minuutti
+227cf047	Noin {n} minuuttia
+6ccb18be	Päivämäärät
+3e8b91ee	Summat
+b6686383	Osoitteet
+9202088e	Linkit
+37234bd1	Puhelinnumerot
+7decab7f	Sivut
+871f67c3	Sisällysluettelo
+793b5d6d	Esikatselu {name}
+a509e61b	{n} sivua
+856c5927	Etsi tästä tiedostosta
+cb88a42b	Edellinen paikka
+2f356e6b	Seuraava paikka
+254b864e	Edellinen tiedosto
+e3a48d8e	Seuraava tiedosto
+0aadc361	Pienempi ikkuna
+d7e1fb19	Täytä ikkuna
+950196fc	Työkalut
+b4a10f75	Piilota yleiskatsaus
+ad76b35a	Näytä yleiskatsaus
+8570fe3a	Zoomaa ulos
+bb2c0f17	Normaali koko
+a3583899	Zoomaa sisään
+1f337aa5	Koko sivu tai täysleveä
+13f2879a	Käännä
+5c43cbaa	Jatkuu sivulla {n}.
+97efdde1	Alusta
+dfe703f9	Kysy osasta
+c80d2053	Piirrä kehys kaavion, kaavan tai muiden asioiden ympärille ja kysy NEXUSilta siitä.
+61cbd5dd	Alkaa avatusta sivusta. Sanuttu rivi on merkitty.
+35ba2d88	Vain sanat
+1f0f9d08	Näyttää vain tiedoston tekstin, kuten tekoälymalli lukee sen.
+5d15ddfa	Avaa omassa ohjelmassa
+22d11cb5	Kysy tästä tiedostosta
+7cfd61b2	Kysy
+2b760ced	Yhtä silmäystä
+6a494fba	Yleiskatsaus
+ee203226	Sivu {n}
+e0f82a3c	Ei löydetty.
+419eed08	Kirjoita, mitä etsit.
+3cb5f181	Piirrä kehys siitä, mistä haluat tietää enemmän.
+0274af2a	Sanat
+a7c3f998	Lukuajan
+a77b7d32	Tässä tiedostossa ei ole sanoja. Voit silti kysyä siitä, mitä se näyttää.
+61c56a94	Tiedosto ei ole enää siellä, missä se oli. NEXUS näyttää, mitä se siitä luki.
+094d0c01	Näytä sijainti
+da85fa8c	Usein mainittu
+4dd870fb	Valittu teksti
+56ae3bfc	Kysy…
+743dd6ef	Muistiinpanoihini
+de3bfdb0	Kuvia ei voitu näyttää.
+1fdaa851	Sivua ei voitu piirtää.
+f97ba4f6	Sivu {n}
+12172b60	Kuva asiakirjassa
+0ff01b6a	Muistiinpanot
+021ceae1	Lehdet
+ce11bcc5	Ensimmäiset {n} riviä {m} rivistä
+3cba657c	{n} riviä
+3fd8d248	Summa
+48078dc8	Keskiarvo
+5d7dbfdb	Alin
+9487b22f	Korkein
+5a76e068	{n} eri arvoa
+0806d7b1	Napsauta saraketta lajitteluun ja nähdäksesi sen summan.
+eba70066	Ensimmäiset {n} / {m} tiedostoa. Hae nähdäksesi muut.
+3677e7d2	{n} tiedostoa. Valitse yksi tarkasteltavaksi.
+d7b18b4b	Windows toistaa tämän tyypin vain toisessa ohjelmassa. Sanat on otettu siitä.
+0a6b8020	Nopeus
+3866cfe2	Arviolta {m} min. jäljellä
+f3da949d	{name} on yhteydessä ja vastaamassa.
+a6f54640	Kopioiduissa kohteissa ei ole avainta. Kopioi se ensin sivulle.
+32bbbab4	Ilmainen, internetin kautta
+65a22c65	Google Gemini. Vie noin minuutin.
+fb79614a	Paikallinen tila on päällä, joten verkkomalleja ei käytetä.
+018cf2f8	Kytke pois paikallinen tila
+770d4f3e	Avaa Google-sivu ja kirjaudu sisään.
+7116ab11	Avaa sivu
+4e1ed06a	Paina siellä "Create API key", ja kopioi avain.
+35bf79f1	Palaa takaisin ja paina Liitä.
+b34a0288	Liitä
+a9af06da	Tai kirjoita avain tähän
+e9efc6ec	API-avain
+db89a899	Yhdistä
+0720e154	OpenAI-, Claude-, Groq-, OpenRouter- ja muiden avaimet toimivat myös täällä. Kirjoittamasi lähetetään palveluun, ja ilmaisella avaimella Google voi käyttää sitä tuotteidensa parantamiseen.
+ab3de9f4	Yksityinen, tällä tietokoneella
+58d30561	Toimii ilman internetiä. NEXUS asentaa kaiken itse.
+8a9b2ab6	Voit jatkaa NEXUSin käyttöä. Jos se on suljettu, lataus jatkuu seuraavalla käynnistyksellä.
+8285e8fa	Malli
+74fda2ac	Suositeltu
+6f6e8bf2	Tällä tietokoneella on liian vähän muistia tai tilaa tälle mallille.
+e055844b	Asenna minulle ({s})
+cf96dbf3	Alibaban ilmainen malli (Apache 2.0 -lisenssi) ja llama.cpp-moottori, molemmat tarkistettu summanvarmentamalla. Mitään kirjoittamiasi ei poistu tältä tietokoneelta.
+ef67bdec	Ei yhteyttä. Tämän tietokoneen mallit toimivat edelleen.
+83a3b800	Puheentunnistus
+f1e5ae0f	Asennettu ja valmis.
+2c9fac75	Tarvitaan puhumiseen sen sijaan kirjoittamiseen. Online-malli tuo oman.
+013d6ddd	Lataa ({s})
+c7f41969	Mikrofoni
+0abaed3f	Löydetty
+c131dc4a	Mikrofonia ei löydy. Kirjoittaminen toimii myös.
+d75aad01	Vapaa tila
+e2e5e671	Vain {s} on vapaana levyltä.
+f8a66fd7	NEXUS on valmis
+bb8c6c4a	{model} vastausta, {where}.
+e7e63923	{name}:n kautta
+fc9fd0f9	Lähetä kysymykseni
+6df29b97	Tarkistettu myös
+9632c2ee	Valmistellaan NEXUS
+0837a3d6	Asetukset
+1a1d17e8	Älä näytä alussa
+0c06d73e	Kaikki mallit
+ea76624f	NEXUS löysi {m} ja käyttää sitä.
+d846cabe	AI-mallin asennus: {p}
+6a4b49dc	NEXUS ei voi vielä vastata, koska sillä ei ole AI-mallia.
+98bfff6f	Valmistelu
+98ea969b	Eheyden tarkistus
+f8f61215	Testikysymyksen esittäminen
+c9b37cc8	Asennus
+dcee83c0	Minimoi
+0ff87f71	Palauta
+74642b7a	Maksimoi
+6e230e94	Päivitys
+a7c14202	Löytää keskustelut, tehtävät, muistiinpanot, tapahtumat, dokumentit ja jokaisen NEXUSin komennon.
+19e3186d	Hae...
+2b54531c	Hae keskusteluja, tehtäviä, muistiinpanoja, aktiviteetteja ja komentoja
+d84134ed	Ilmoitukset, {n} vaativat huomiota
+381d190f	Ilmoitukset
+6838e4de	Avaa aktiviteetin. Numero kertoo näkemättömien varoitusten ja virheiden määrän.
+4b058728	Asetukset
+b01ecacf	Mallit, ääni, ulkoasu, saavutettavuus, yksityisyys, oloon ja päivitykset.
+d5430519	Profiili: {name}
+cd17328e	Profiili
+e53ee0f4	Nimesi ja kuvasi, kuten ne näkyvät keskusteluissa.
+5b0d158c	Kaikki yhdellä silmäyksellä. Valitset, mitkä kortit ovat täällä.
+413fe054	Keskustelusi NEXUSin kanssa, kirjoitettuna tai puhuttuina.
+b082350f	Kuinka tietokone toimii, reaaliajassa ja ajan mittaan.
+c68d509e	Kaikki, mitä NEXUS teki, ajallisesti ja yksityiskohtaisesti.
+d08919c3	Navigointi
+f7e7b262	Vedä sivupalkin siirtämiseksi
+51707928	Pääosa
+558413c8	Kaikki keskustelut
+0e48355b	Hae, nimeä uudelleen, kiinnitä, lajittele kansioihin, vie vientiin tai poista.
+eaa2bc0f	KESKUSTELUT
+9b41685b	"{name}" ja ohjeet
+2f38cfdb	Mitä NEXUS pitäisi tietää kaikissa tämän kansian keskusteluissa.
+0ec36021	Uusi keskustelu "{name}"
+c88fc7cf	Keskustelusi näkyvät täällä.
+3972b995	Tietoja NEXUSista
+a1d697ed	Versio, lisenssi, yksityisyys ja päivitykset.
+b3cc430f	AI-mallin tila
+660ec0f4	valmis
+ef402832	Leveä sivupalkki
+27058882	Kapea sivupalkki
+4220c9fe	Pienentää vasemmanpuoleisen näytöiden ja keskustelujen luettelon ikoneiksi tai avaa sen uudelleen.
+49815179	Käynnistys
+a3f8077f	Työympäristösi lataaminen
+6ef27cbf	Yhteyden muodostaminen tekoälyysi
+eb9ed0ff	Tervetuloa takaisin, {name}
+11827bdc	NEXUS käynnistyy
+cf936b69	Hetken...
+468242dd	Ajattelu
+3c88b4f7	Puhuu
+740baeaf	Kirjoittamassa mitä sanoit...
+a8883ef0	Keskeytä
+24c5991f	Lähetä nyt
+856a85a2	Kuulen sinut. Lyhyt tauko lähettää sen.
+8765c458	Puhu nyt. Lyhyt tauko lähettää sen.
+d7611801	Hetken odota.
+dab7d119	Paina ympyrää keskeyttääksesi.
+4a5190f5	Lopeta keskustelu
+72ea4baf	Sanasi ovat leikepöydällä.
+650e72a3	Diktioi
+cf348563	Kirjoitettu tähän mennessä
+9f29d8d6	Puhu. Jokainen tauko kirjoittaa lauseen kursoriin.
+b85da36b	Kirjoitetaan…
+aa5b1da8	Ilman "öö", oikeinkirjoituksella
+4eafbcaf	Teksti on leikepöydällä.
+1f2a18ec	Ei merkintöjä. Sanoi, mitä NEXUS pitäisi kirjoittaa, ja se ilmestyy kursoriin.
+e43cd098	Työskennellään sen parissa…
+e4d54f63	Korvaa
+0f317948	Lisää
+58fb56ef	En vielä
+be773fd6	Tai sano, mitä muuttaa…
+4c9ee9ba	Esimerkiksi: kohtelias sähköposti lomapäivästä
+c42bdd60	Mitä NEXUS pitäisi tehdä
+41d0c56b	Siirry
+8e2f9a9d	Näytä ikkuna
+c8e05453	Vedä se mihin tahansa. Napsauta avataksesi se uudelleen.
+a9e8c7c5	Vedä siirtääksesi
+50fab492	Kirjoitustehtävä
+4b7aa7f2	Pienennä painikkeeksi
+26df2e16	NEXUS pysyy näytöllä pienempänä pyöreänä painikkeena ja alkaa kuunnella ja puhua.
+5e521e0a	Salli kaikki vaiheet
+22cc43ca	Paina ympyrää ja puhu, tai kirjoita alla.
+5858a554	Tai kirjoita tähän…
+975d46f3	Aseta takaisin riviin
+1dab72ed	Siirry vasemmalle
+7537c526	Siirry oikealle
+924a317a	Aseta vapaasti
+d5aae6cc	Sarake toiselle puolelle
+76ba4729	Avaa uudelleen
+85eeaaff	Taita otsikkoon
+64cb88d2	Suurempi
+3dfa3cdb	Pienempi
+7c6c4fef	Piilota tämä kortti
+cfc8f3c3	Valitse kortit…
+f9a6312b	Asetukset kortille "{name}"
+bd5eedc9	"{name}" on piilotettu.
+71fd4acf	Kumoa
+c63563cd	Yksityinen keskustelu. Se poistuu, kun NEXUS suljetaan.
+5ed1ad94	Olet nyt haarassa.
+0c5667c2	Nimeä keskustelu
+b0b13f81	Irrota
+d4479a34	Kiinnitä
+0fd3d5fb	Siirrä kansioon
+7a8f26cf	Kansion nimi (tyhjä ei mitään)
+7f2c2a34	Siirrä
+69a45d3e	Vie Markdownina
+d333dd9e	Poista keskustelu?
+c4b2d066	"{title}" ja sen {n} viesti poistetaan pysyvästi.
+ac259973	Avaa keskustelu ensin.
+0f379f4a	Vastausta ei ole vielä.
+bbbba2e1	Kuvakkeen koko
+6e2f0950	Puhenopeus
+145497e5	Poistettu tallennetuista viesteistäsi.
+de060bd8	Tallennettu. Löydät sen työpöydällä "Tallennetut" -kohdasta.
+a341722a	Viimeisessä vastauksessa ei ole luetteloa.
+b92313e6	Tiivistä se muutamaan lauseeseen.
+9b56b3c2	Selitä se yksinkertaisesti, esimerkin kera.
+d8cff534	Kerro minulle lisää tärkeimmästä kohdasta.
+d81fd118	Mitä teet seuraavaksi?
+0694716a	Vastaukset luetaan ääneen.
+39130352	Vastaukset eivät enää lueta ääneen.
+94364923	Tarkistus on tehty. Tulos on aktiviteetissa.
+02637fb2	Avustajalla ja aktiviteetilla on oikea sarake.
+a11fb11c	Tämän tietokoneen reaaliaikainen lukeminen
+7f97e88c	Lisää tehtävä
+f0424499	Tallenna muistiinpano
+0d7ebdd2	Muistuta minua, esimerkiksi 10 min venytys
+42795d36	Tallenna tieto myöhempää keskustelua varten
+a22de0a4	Mitä on tärkeää tänään
+8140bab8	Aloita keskittymissessio
+7371ed97	Puhu {name}:n kanssa ilman kirjoittamista
+a471add7	Liitä ruutakaappaus
+5bac5ef4	Liitä kopioitu teksti
+b13222ac	Ei tallennettu keskustelua
+66ea4a42	Kaikki komennot
+fde2f81f	Leikepöydällä ei ole tekstiä.
+1c858754	Selitä koodi
+5549070e	Selitä tämä koodi vaihe vaiheelta.
+ab3be7dd	Lyhennä
+a9f3eb02	Muuta tehtäviksi
+1e33456a	Selitä yksinkertaisesti
+94a3b500	Syvennä
+1dcca98d	Mitä seuraavaksi?
+951d0cd3	Lisätäkö {n} tehtävää?
+ff763dee	Lisää tehtäviä
+93ae68c7	Eilen
+4d56d846	Huomenna
+8ef401b7	Kaikki on takaisin paikoillaan.
+acec7179	Kokoa on muutettu.
+90c84d42	Normaali koko on palannut.
+8f62103e	Malli vastasi viimeisimpään pyyntöön.
+33558c7e	VALMIUSTILA
+d4ca83ad	Malli alkaa seuraavasta viestistäsi.
+cdda2cd4	VALMIS
+f73d8dd4	{name} on asetettu. Se otetaan yhteyteen seuraavalla viestilläsi.
+06b6a1c0	TYÖSKENTELEE
+e131889d	{name} ei voinut vastata hetki sitten. Tämä on sen puolella oleva ongelma ja se yleensä ratkeaa minuuteissa. NEXUS tarkistaa uudelleen itse.
+e0819448	EI YHTEYTTÄ
+0f49d818	Paikallisen mallin ajovaikka ei vastaa.
+1416f5d5	Ei internetyhteyttä, ja tähän malliin päästään internetin kautta.
+7e4f83d3	ESTETTY
+a6f68efb	EI MALLIA
+2c2801fb	AI-malli ei ole vielä valittu.
+6b9dd82c	{a} ei voi vastata tällä hetkellä, joten {b} auttaa. NEXUS palaa valintaasi itse.
+bc3b88aa	Verkossa
+c47c37c8	Ei yhteyttä
+ed8f55d4	Ei internetyhteyttä. Paikallinen mallisi toimii edelleen.
+705f79e1	Ei internetyhteyttä. Verkkomallit eivät voi vastata, kunnes yhteys palaa.
+fc161038	AI kiireinen
+758b31c0	AI poissa verkosta
+f46384d3	Internetyhteys toimii, mutta paikallinen malli ei vastaa.
+cfbe93bb	AI estetty
+d0da6f6d	Internet-yhteys toimii. AI-malli ei ole vielä valittu.
+f9dfb89d	Internet-yhteys toimii ja AI-malli on valmis.
+7fadd481	Mikrofonin käyttö on estetty. Sallikaa se Windowsin asetuksissa, Tietosuoja ja turvallisuus, Mikrofonit.
+7bcd5d33	Mikrofonia ei löytynyt.
+8eb7dab4	Puheentunnistukseen tarvitaan online-palveluntarjoaja avaimella tai kertakertainen offline-lataus. Avaa Asetukset, Ääni.
+135e1bcd	Kukaan ei puhunut, joten mikrofoni suljettiin uudelleen.
+82949488	Koodi näytetään näytöllä.
+adca3024	On ääni, joka on tehty {language}:lle. Voit ladata sen Asetukset, Ääni.
+af2686d1	Tällä hetkellä ei saavuteta online-ääntä. Windowsin ääni puhuu, kunnes toinen on takaisin.
+72a2347a	{a}:n ääni on saavuttanut avaimen rajan tänään. Sen sijaan puhuu {b}:n ääni.
+aa4654a4	Ääntä ei voitu toistaa.
+381f6ed9	Windowsissa ei ole asennettu puheääntä.
+b03407a9	Tämän tietokoneen ääni ei puhu {language}:a. NEXUS lukee sen ääneen internet-yhteydellä.
+599b0445	Jotain meni pieleen käyttöliittymässä
+1a43a2ac	Lataa uudelleen
+ca2e3400	Järjestelmäkontrolli suoritettu onnistuneesti.
+3862087d	Tapahtumavirta
+5454ca6a	Ei tapahtumia vastaa
+a29bda24	Järjestelmäkontrollit, viestit, tehtävät ja varoitukset näkyvät tässä kun ne tapahtuvat.
+ee76844f	JÄRJESTELMÄLOKIT
+99244977	Aktiviteetti viedetty.
+2f9f1aec	TOIMINTA
+b31b1024	NEXUS TOIMINTAJÄRJESTÄ
+2c8a2b36	Hae ja suodata
+1ec75bec	Etsi tapahtumia sanojen, kategorian tai päivämäärän mukaan.
+e86349d3	Vie
+ff3c008d	Vie CSV-muodossa
+17cb7691	Vie JSON-muodossa
+c788c586	Piilota oikea sarake
+cd3bcc0d	Näytä oikea sarake
+eb446100	Uudet tapahtumat ilmestyvät tähän heti kun ne tapahtuvat.
+cfa32b9b	Tyhjennä aktiviteetti
+1697861c	Poistaa tapahtumalistan, kysymällä ensin. Keskustelut ja tehtävät säilyvät.
+fab7f0f3	Tyhjennä kaikki aktiviteetit?
+925d1087	Kaikki tallennetut tapahtumat poistetaan pysyvästi. Keskustelut ja tehtävät eivät ole vaikutuksen alaisena.
+ff36a250	Kaikki kategoriat
+24f5d5d0	Päivämääräalue
+77399ff3	Mikä tahansa päivämäärä
+ba4b8279	7 päivää
+49d99847	Avaimellasi ei hyväksytty
+a5d24a33	Avaimellasi ei ole enää käyttömäärää
+e09d3847	Se ei ole enää tarjolla
+5ba69a11	Se kesti liian kauan
+fcde5a01	Avaimellasi on tällä hetkellä saavutettu raja
+4ecd182b	Se on ylikuormitettu
+e6b5db93	Siihin ei voitu tavoittaa
+9a5e00f5	Keskustelu on liian pitkä sille
+66ec757d	Paikallinen tila on päällä
+b17cf7d8	Ohjelma ei ole asennettu
+3c564bba	Se ei hyväksynyt pyyntöä
+df54f508	Työskentelee
+539ee895	Odottamassa hyväksyntääsi
+56d6cf67	Hylätty
+72101bbb	{a} ei vastannut: {why}. Voit kytkeä tämän pois päältä Asetukset, AI-palveluntarjoajat.
+bc142250	{b} vastaa {a}:n puolesta
+fea49af5	Lopeta lukeminen
+ba7aee6f	Tallenna viesti
+d5d8a4cf	Generoi uudelleen
+066ab176	Generoida tämä vastaus uudelleen?
+be2f7302	Tämä vastaus ja kaikki myöhemmät viestit korvataan. Käytä haarautumista säilyttääksesi ne.
+869d262f	Haara tästä
+af92a0a4	Tallenna muistiinavaukseksi
+e0ac523c	{name} {time}:n aikaan
+b1f9eff7	Viestitoiminnot
+1795b591	Ajattelu...
+8e2e13e7	Pohdinta
+3ad2e540	NEXUS pohtii
+75405be0	Äänen valmistelu...
+ac39ad97	PUHUU
+0d34ae95	GENEROIDAAN
+76984918	EI VASTAUSTA
+d7e8fab4	EPÄONNISTUI
+fa51f92e	PYSÄYTETTY
+3306b1a2	GENEROITU
+04c83daf	Näytä kaikki
+d7dd5338	Pysäyttää äänen ja näyttää koko vastauksen kerralla.
+6452aebd	Näytä lisää
+d6e9bfad	Näytä vähemmän
+276ba7f7	Jatkamistavat
+e13c8d17	Muokkaa ja lähetä uudelleen
+bfeb2eea	Muokkaa viestiä
+1cdfe80c	Myöhemmät viestit korvataan.
+121c8c1e	Lähetä uudelleen
+e9a3961a	Hei {name}! Olen {bot}, tekoälyavustajasi. Olen täällä auttamassa sinua kysymyksissä, analyysissä, suunnittelussa, koodauksessa ja muussa.
+c3472c71	Hei! Olen {bot}, tekoälyavustajasi. Olen täällä auttamassa sinua kysymyksissä, analyysissä, suunnittelussa, koodauksessa ja muussa.
+45cb6570	Tämä keskustelu alkaa kansiossa “{name}”.
+cd22d4fc	Aseta tekoälymalli aloittaaksesi. Komennot kuten /help toimivat jo.
+81b4a712	Malli asetetaan
+df23dd6f	Mitä haluaisitte tehdä tänään?
+cbe7b7ea	Etsi tästä keskustelusta
+ed054c87	Ei osumaa
+ca660309	Edellinen osuma
+2e113a49	Seuraava osuma
+1d3e3ff7	Lataa aikaisemmat viestit
+fdbcfc86	Selaa viimeisimpään viestiin
+f2394270	EI VALITTU MALLIA
+3922c5c0	PAIKALLISEN ÄLYN KÄYTTÖLIITTYMÄ
+79c6bf2a	PILVEN ÄLYN KÄYTTÖLIITTYMÄ
+edd1876c	AI-YDIN TILA
+48bea6ce	EI KONFIGUROITU
+53a49a10	PAIKALLISEN LLM:N KÄYTTÖLIITTYMÄ
+80771cfa	MALLI
+439d86d4	Malli, joka vastaa viesteihisi. Vaihda se painikkeella tilan vieressä.
+43c06abc	Aseta
+90bd9f58	KONTEKSTIPITUUS
+d6c4ad71	Kuinka paljon tekstiä malli voi käsitellä kerrallaan. Token on noin kolme neljäsosaa sanasta. Vanhemmat viestit jätetään pois, kun keskustelu ylittää sen.
+d945d814	Ei julkaistu
+fb4932f7	VASTAUKSET
+8f79e623	Vastaukset, jotka olet saanut kaikissa keskusteluissa.
+9f2cd159	KÄYTETTÄVYYS
+d23e5a32	Kuinka usein tämä palveluntarjoaja vastasi viimeisen seitsemän päivän aikana. Omat internetongelmasi lasketaan mukaan.
+d810d104	Ei vielä mitattu
+bd304b41	KESKUSTELUTILASTOT
+c7555221	Kokonaiskeskustelut
+ef6d2a10	Tietokoneella tallennetut keskustelut.
+c69dc346	Vaihdettuja viestejä
+9cb953d0	Omat viestisi ja vastaukset yhdessä.
+429eaf67	Keskimääräinen vastausaika
+1cf2e12e	Aika lähettämisestä täydelliseen vastaukseen. Hitaammat paikalliset mallit hitaalla tietokoneella nostavat sitä. Odotus lupasi ei lasketa.
+e89ce9d2	Onnistumisprosentti
+91462981	Pyyntöjen osuus, jotka päättyivät vastaukseen.
+5848d53a	{name} TEKOÄLYAVUSTUS
+6b18eb55	YKSITYINEN, POISTUU SULKEMISESSA
+9aff19c9	Uusi yksityinen keskustelu
+cca14405	Keskustelu, jota ei säilytetä. Se poistuu, kun NEXUS suljetaan.
+76ec545e	Kapea tai leveä sivupalkki
+e686d5b2	NEXUS on poissa verkosta ja seuraa järjestelmääsi. Paikalliset mallit toimivat edelleen.
+7295751c	NEXUS seuraa järjestelmääsi. Aseta tekoälymalli aloittaaksesi keskustelun.
+fc7c69ca	NEXUS seuraa järjestelmääsi. Tekoälypalveluntarjoaja on hetkellisesti ylikuormitettu ja tarkistetaan uudelleen automaattisesti.
+13c9974f	NEXUS on verkossa ja seuraa järjestelmääsi. Valmis auttamaan, vastaamaan ja hoitamaan asioita.
+8ea4428e	NEXUS seuraa järjestelmääsi. Tekoälymalli alkaa, kun kysyt jotain.
+3e53ba9a	AI-KOMENTORISI
+b8b71563	JÄRJESTELMÄ POIS PÄÄLTÄ
+843884ef	JÄRJESTELMÄ VERKOSSA
+22cf4ca0	AIKAJANA
+bb627aef	Aikaväli
+ed653c72	Ei suunniteltu mitään.
+dc102cf9	Aloita tehtävä
+496159f1	Levyaktiviteetti
+813ebaea	JÄRJESTELMÄN VALVONTA
+924010f2	Avaa järjestelmä
+0431087a	Resurssihistoria. CPU nyt {cpu}, muisti {mem}, levy {disk}, verkko {net}.
+9b6c02ea	PIKAKOMENNOT
+02a0823e	VIIMEISIMMÄT KESKUSTELUT
+fc94ca24	Ei keskusteluja vielä
+cb8a64fd	Kysy NEXUSilta mitä tahansa alla aloittaaksesi.
+740f2048	Käyttö
+c33e4eae	MUISTI
+cf150a46	TALLENNUSTILA
+eef6e76e	AKKU
+54ddeb72	Liitettynä
+dd1d5397	Ei akkua
+292f32e3	Kaikki kortit on piilotettu
+b6f603d9	Säästä kaupungille
+7eef5196	Päivittäistä yhteenvetoa varten. Nimi lähetetään Open-Meteoon, kun sää näytetään.
+2e4705a5	Esimerkiksi Lissabon
+508a5841	Kieli ja paikka
+00c560ff	Yli 200 kieltä, Afarista Zuluun.
+bb8d1b9f	Aikaleima
+a9cbac3a	Avustajasi
+2db11ae8	Avustajan nimi
+6277ad5a	Näkyy keskusteluissa. Äänikomento pysyy "Nexus".
+7fc37623	Vastauksien tyyli
+c0cc603d	Tasapainoinen
+63dd1ab9	Lyhyt ja ytimekäs
+1d9e429e	Ystävällinen
+f838ade2	Ammatillinen
+931c451c	Pysyvä opettaja
+a9952b88	Luova
+0a8987c5	Ehdottaa jatkureittejä
+2b11376b	Pienet painikkeet viimeisimmän vastauksen alla.
+ab8e924a	Käynnistys
+bd01d08f	Ensimmäinen näyttö
+11f6d87b	Kojelauta
+da502cc7	Avustaja
+8f3184bc	Järjestelmä
+4f5b380d	Avausanimaatio
+bf2098b8	Käynnistys Windowsin kanssa
+42ab5b28	Käynnistys järjestelmäpalkkiin piilotettuna
+edc84236	Soveltuu, kun NEXUS käynnistyy Windowsin kanssa.
+031cea9e	Jatka suorittamista ikkunan sulkemisen jälkeen
+6638e314	NEXUS pysyy järjestelmäpalkissa, jotta muistutukset toimivat.
+f6d019f2	Windows-ilmoitukset
+ada3127a	Kerro minulle, kun vastaus on valmis taustalla
+4ef0ddc5	Äänet
+07ca54f5	Hiljaiset sävelkorkeudet viesteille, kuuntelulle ja ajastimille.
+478503eb	Opas
+e330a337	Yhdistetty. {n} mallia saatavilla.
+7d1bdd28	PAIKALLINEN
+7ce203fe	OLETUS
+99de775b	Sen yhteysasetukset ja tallennettu API-avain poistetaan. Keskustelut säilyvät.
+6c7ad6ab	Estetty paikallomo-tilassa.
+27e7d69c	Päätepiste
+17e29b94	Tallennus Windowsin tunnistetietojen hallinnassa, päättyy {k}
+967a8349	Syötä uusi avain korvaamaan se
+9dfa5840	Liitä avaimesi
+e0f3b6b7	Testaa yhteys
+8be4effe	Poista avain
+0f070a17	Oletusmalli
+a37c3866	Valitse...
+76898de6	Tämä toimittaja ei julkaise kykyjä. Ne on arvioitu mallin nimestä.
+274f2b7d	Toimittajat
+c599a550	Verkkotoimittajat vastaanottavat keskusteluissa käytettyjen viestien, tiedostojen ja työkalutulosten. Paikalliset toimittajat pitävät kaiken tässä tietokoneessa.
+dff28088	Kun malli ei voi vastata
+34115895	Vaihda automaattisesti toiseen malliin
+69218e59	Verkkomalliin seuraavat enintään viisi muuta verkkomallia toimittajaltasi, ei kalliimpi, ja sitten tietokoneesi mallit. Paikalliseen malliin seuraavat vain muut paikalliset, joten yksityinen keskustelu ei koskaan mene verkkoon. Jokainen vastaus kertoo, mikä malli sen kirjoitti.
+5afedad7	Generointi
+46808f2f	Pohdintatyö
+75fba398	Modeleille, jotka pohtivat. Mitä korkeampi, sitä hitaampi ja huolellisempi.
+eca203d3	Mallin oletus
+b1dd9521	Matala
+09be5f96	Keskitasoinen
+be0a061d	Korkea
+47e978a9	Mitä matalampi, sitä ennustettavampi. Ohitetaan malleilla, jotka eivät hyväksy sitä, mukaan lukien nykyiset Claude-mallit.
+68afc509	Pisin vastaus
+8b88de0b	Persoonallisuus ja ohjeet
+95a14352	Lisätty jokaiseen keskusteluun.
+b2f589a8	Esimerkiksi: Vastaa lyhyesti. Selitä koodi vaihe vaiheelta.
+b6e0937b	NEXUSin kevyt moottori
+de4b2e45	Yksi painallus asentaa kaiken, mitä yksityinen malli tarvitsee. Se on huomattavasti pienempi kuin muut paikallisen tekoälyn ohjelmat.
+543a0e8c	SUOSITELTU
+315033ef	AKTIIVINEN
+1caf5a04	Voitte asentaa sen uudelleen milloin tahansa.
+6b93c9d0	Asenna ({s})
+b3041acc	Asenna {m}?
+0d692689	Tämä lataa noin {s} virallisesta Ollama-kirjastosta.
+37d5b10f	Tämä lataa mallin virallisesta Ollama-kirjastosta.
+9b2951ac	NEXUS testaa sen sitten kysymyksellä ja tekee siitä aktiivisen mallin. Asentamalla hyväksytte sen lisenssin.
+81789fcb	Ollama, ohjelma joka sitä ajaa, ei ole vielä tässä. NEXUS asentaa sen ensin (noin 2 GB enemmän).
+b50cbd40	Asenna
+d300f7e8	{m} on nyt aktiivinen malli.
+ff796ccb	KEVYT
+469a199d	TASAPAINOINEN
+ca33a2ac	LAADUKAS
+10605a1a	Erinomainen sopivuus
+31953d77	Hyvä sopivuus
+72b219ab	On hidas
+4e6387ed	Ei riittävästi muistia
+fa0d176a	Tämä tietokone
+84e9f1ae	muisti
+8b702f7d	{n} vapaata levytilaa
+ab211074	Muita paikallisia AI-ohjelmia
+0ca9419a	Käynnissä, {n} mallia
+8102634d	Asennettu, ei käynnissä
+538c8aac	Ei asennettu
+ee3fbfc3	Asenna Ollama?
+18e5cb12	NEXUS lataa virallisen asennusohjelman Ollaman GitHub-julkaisuista (noin 2 GB), tarkistaa julkaistun tarkistussumman ja allekirjoituksen ja asentaa sen käyttäjätilillesi.
+8cbb7b03	Käynnistä paikallinen palvelin LM Studio'ssa.
+1f01df71	Hae uudelleen
+a42aa979	Asennetut mallit
+53cda880	LADATAAN
+3039287f	Päivitä {m}
+e4b332b9	Tämä vapauttaa {s}. Muut Ollamaa käyttävät sovellukset menettävät mallin myös.
+2c21b76b	Ei paikallisia malleja vielä
+51e79839	Valitse yksi alla olevista. Se toimii ilman internet-yhteyttä.
+d63d793b	Mallit käyttävät {s} levytilaa.
+3cd449ee	Suositeltu tälle tietokoneelle
+6964bb19	Lataa
+1206391b	Tarvittava muisti
+5e828386	Odotettu nopeus
+5aea8c26	noin {n} tokenia/s
+540c172d	Kyvyt
+bde64e3e	Teksti
+58c031d4	Lisenssi
+68a76241	Asennettu
+7f26d281	Nopeus on arvio tyypillisestä muistikanavasta, ei mittaus.
+8bdedc96	Näytä vain suositukset
+8e4ffdf2	Näytä kaikki ehdotukset
+5e5fd281	Toinen malli, esim. qwen3.5:9b
+e7f0c23f	Toisen mallin nimi
+8ad6f041	Mallitiedostot
+a4868d0a	GGUF-tiedostot näissä kansioissa voidaan lisätä Ollamaan. LM Studio:n kansio sisältyy automaattisesti.
+25cbc9cf	{m} lisättiin.
+de73bb88	Lisää kansio
+756aa7cb	Suorituskyky
+b4b0971e	Käynnistä Ollama automaattisesti
+9e9a559e	Vain kun paikallinen malli on aktiivinen. NEXUS lopettaa sen uudelleen sulkeutuessaan, ellei se ole jo käynnissä.
+3baff198	Kontekstipituus
+34fd903d	Kuinka paljon keskustelua paikallinen malli voi nähdä. Enemmän vaatii enemmän muistia.
+efbf31af	Säilytä malli muistissa
+af943fd0	Purkaa kerralla
+acec3801	5 minuuttia
+80e4b47f	30 minuuttia
+dbed26fe	2 tuntia
+c303739d	Kunnes suljetaan
+6a49a9ec	Grafiikkakiihdytys
+dd3fdb18	Automaattinen sopii useimpiin tietokoneisiin.
+616a6784	Automaattinen
+0dfb88f7	Prosessori vain
+0fde0947	Kaikki näytönohjaimella
+1a29ff2a	Värit
+a6478e7c	Koko
+6be1467a	Myös Ctrl:llä ja hiiren rullalla, Ctrl+Plus ja Ctrl+Minus. Ctrl+0 palauttaa 100%:iin.
+5a602a59	Vain kirjaimet. Asettelu jättää tilaa niille.
+8f067d51	Vain symbolit, kaikkialla NEXUSissa.
+cb2d14ec	Viestien leveys
+b89ead86	Tiivis
+77501a0a	Laaja
+f0582e90	Koko leveys
+e3b6de70	Valo ja liike
+fd560de5	Hehkun voimakkuus
+47318a8a	Animaatiot
+a8f2bb22	Maapallo
+45622416	Staattinen maapallo kuluttaa lähes vähän energiaa.
+361987ac	Korkea laatu
+6dbf9171	Edelleen
+0dc6b4aa	Pois päältä
+d612af87	Käytä näytönohjainta piirtämiseen
+f628ca7b	Voimaa alkaa vaikuttaa uudelleenkäynnistyksen jälkeen. Sammuta vain, jos näet näytönvirheitä.
+4bdd75bd	Avaa kapea sivupalkki osoitettaessa
+100f224d	Se peittää sivun, kun osoitin on sen päällä. Alareunan nuoli tekee siitä aina kapean tai leveän.
+a7193e70	Selitykset osoittimen kohdalla
+ac082215	Mitä painike tai kortti tekee, näytetään hetken kuluttua.
+e47e61ec	Nimi ja selitys
+25feaf9f	Vain nimi
+7ea7cae3	Piilota tarpeettomat. Muut kortit ottavat tilan. Voit myös käyttää kolmea pistettä kortin kulmassa.
+5fc82bb3	Näytä kaikki kortit suunniteltuna
+5ee7339b	Lukeminen
+31025b84	Kirjasintyyppi
+91e722fb	Atkinson Hyperlegible ja OpenDyslexic on suunniteltu helpottamaan lukemista.
+18785ad8	Nopea ruskea kettu hyppää laiskan koiran yli. 0123456789 Il1 O0
+8ce30f97	Väli viestien rivien välillä
+a0514ee8	Näkeminen
+dc2a9fd1	Korkea kontrasti
+d08884fc	Vahvemmat tekstit ja reunukset.
+8ad9dc33	Värien näkö
+276dc1a9	Muuttaa värit, joilla on merkitys, kuten hienovarainen, varoitus ja virhe. Kuvake tai sana tarkoittaa aina samaa.
+0016ab68	Standardi
+7dc4c36b	Punainen ja vihreä ovat vaikeita erottaa
+49708981	Sininen ja keltainen ovat vaikeita erottaa
+5d8bc8e3	Ei värejä
+54dd77bd	Yksinkertaiset pinnat
+3ccbf5b1	Ilman gradientteja, kuvioita ja hehkua.
+a2f54b86	Alleviivaa linkit
+5bc7ddc7	Vahva fokuskannatin
+cf069942	Paksu kehys näppäimistön ohjaimen ympärillä.
+fea805ef	Liike ja painallus
+aed7ecc7	Vähennä liikettä
+e040873f	Suuremmat painikkeet
+d5e1f3fd	Helpoin osua tärisevällä kädellä tai sormella.
+3a94a993	Mikrofonipainike
+9fb4a441	Paina kerran, pysähtyy tauon jälkeen
+e2057a1e	Kuulokkeet ja ruudunlukijat
+58e14769	Ilmoita vastauksista ruudunlukijoille
+8785ccf3	Vähennä ikkuna vastauksille ja muistutuksille
+2912451c	Yksi pehmeä vilkaisu äänen sijaan.
+2f317917	Nollaa tämä sivu
+25d74f47	Windowsin saavutettavuusasetukset
+8811c2c5	Luonnolliset verkkovoimat vaativat Microsoft Edgeä ja internetyhteyden.
+1bb24262	Ladataan luonnolliset äänet…
+71f00434	Luonnollinen ääni
+8f034ebf	Jokaisella kielellä on oma äänensä, ja NEXUS vaihtaa itse. "Monikieliset" äänet puhuvat monilla kielillä yhdellä äänellä.
+6803cec6	Kuuntele
+a9e29342	Ääntä ei kuultu. Tarkista, että tämä on oikea mikrofoni eikä se ole vaimennettu.
+4d35eae3	Kokeile mikrofonia
+6dc366e1	Sano jotain. Vain ääni lasketaan, melu ei.
+f3439f53	Näyttää, mitä NEXUS kuulee ja mitkä sanat se ymmärtää. Mitään ei kirjoiteta tai lähetetä.
+1c03065f	Luonnolliset äänet tällä tietokoneella
+089a1e9d	Ne puhuvat ilman internetiä, ja teksti pysyy täällä.
+a7a0c357	Ei ole online-ääniä, jotka puhuisivat tätä kieltä, joten tätä käytetään. Sen lisenssi sallii yksityiskäyttöön, ei kaupalliseen käyttöön.
+3da845b1	Käytetään, kun online-ääntä ei saavuteta.
+eff6082b	Yksinkertainen lataus {s}:lle, tarkistettu tarkistussumman avulla.
+c7d4240e	Voit ladata tämän äänen milloin tahansa.
+3f50f8aa	{name} (online)
+92b8d84e	{name}, ei yhteydessä
+2ec7f940	Ilmaisella Gemini-avaimella Google voi käyttää äänityksiä ja tekstejä tuotteidensa parantamiseen.
+9c17ca94	Yhdistä Gemini, OpenAI tai yhteensopiva palvelu käyttääksesi online-ääniä monilla kielillä. Geminillä on ilmainen taso.
+d66582c3	Claudella ei ole palvelua kuunteluun tai puhumiseen. Se voi silti vastata: toinen tarjoaja tai tämä tietokone hoitaa kuuntelun ja lukemisen.
+db61155b	Moottori
+39e9b73e	Nyt: {name}.
+7d16e2ca	tämä tietokone
+7f5bc43b	Automaattisesti käyttää online-palveluntarjoajaa, kun mallisi on online, ja tätä tietokonetta, kun mallisi on paikallinen.
+f3863567	Äänesi tunnistetaan tässä tietokoneessa ja äänitys poistetaan välittömästi.
+9ca2ef35	Äänitykset lähetetään {name}:lle API-avaimellasi.
+1d1df8ac	Tässä tietokoneessa (Whisper)
+93cb943f	Puhuttu kieli
+c6b73371	Offline-moottori ei tunne tätä kieltä. Valitse sille online-moottori.
+5c6bf62e	Vihje vaikeille äänityksille. Automaattinen on yleensä oikein.
+c1ba092b	Tunnista automaattisesti
+c965fc46	NEXUSin tiedoksi pitäminen nimet ja sanat
+8ce5b5a4	Ihmisten, paikkojen ja yritysten nimet tai erikäsitteet. Puheentunnistus kirjoittaa ne oikein. Erota ne pilkuilla.
+ea63bb18	Esimerkiksi: Uwimana, Nyabihu, Irembo
+33770061	Tunnistuslaatu
+1609ab70	Nopea (32 MB)
+41159b19	Tasapainoinen (60 MB)
+aec54bc1	Tarkka (190 MB)
+62b3b770	Offline-puhemoottori
+b73b1bf0	Yksi kertaa lataus {s} whisper.cpp-projektista, tarkistettu tarkistussumman avulla.
+380be901	Salli pääsy kerran nähdäksesi laitteen nimet.
+70dc49e3	Windowsin oletus
+7551c8f2	Salli mikrofonin käyttö
+9eba82c1	Lähetä heti kun lopetan puhumisen
+fc38d3b2	Muuten teksti odottaa viestikentässä, jotta voitte korjata sen.
+e19ef2bb	Kuuntele heti kun puheikkuna aukeaa
+a43a5a9e	Muuten ikkuna aukeaa hiljaa, ja pyöreä painike avaa mikrofonin.
+33fbe1c9	Järjestä diktoitu teksti
+2d6908d9	Diktointi muihin ohjelmiin: täytetekstit ja virheet jätetään pois, välimerkit lisätään. Sanat menevät teidän AI-malliinne tämän vuoksi.
+a03834a7	Kuuntele "Nexus"
+ab9a485b	Oletuksena pois päältä. Tarvitsee moottorin tällä tietokoneella. Kun päällä, mikrofoni pysyy auki kun ikkuna on näkyvissä, banneri ilmoittaa siitä, ja puhe tunnistetaan vain tällä tietokoneella.
+8e562ff4	Pidätkö mikrofonin auki?
+bf38824d	NEXUS kuuntelee jatkuvasti, kun ikkuna on näkyvissä, ja reagoi lauseisiin, jotka alkavat "Nexus". Ääni ei koskaan poistu tästä tietokoneesta.
+65a0c5a7	Päälle
+ed85a7d4	Puheohjaus
+42ff2852	Kirjoita äänen kanssa
+bfe248dd	Ääni alkaa ensin ja teksti ilmestyy samalla kun se puhuu. Kun se on pois päältä, teksti ilmestyy kerralla ja ääni seuraa.
+37d2bc37	Ääni:
+265ef45c	Luonnolliset verkkäänet
+609adfd1	Yli 300 ääntä yli 70 kielellä, ilmaiseksi ja rajattomasti. Luettu teksti lähetetään Microsoftille.
+1b328b49	Vastaukset lähetetään {name}:lle sanottavaksi.
+6a929997	Ladatut äänet puhuvat. Muiden kielten kohdalla käytetään Windowsin ääntä.
+c5fdb6a6	Windowsin asennetut äänet. Ne toimivat offline-tilassa.
+ab7fe202	Ilmaiset avaimet sallivat noin 10 puhetta päivässä per malli. Sen jälkeen luonnolliset verkkäänet puhuvat.
+4b1642fc	Windows (offline)
+6dbdf7cf	Se puhuu tekstin kieltä itsestään.
+fd7754d7	Windowsin varoään
+df9f34c2	Automaattisesti seuraa tekstin kieltä.
+0923f971	Puhuu vain ilman internetiä, ja vain omakielisellä tekstillä.
+7c24525d	Hei, olen NEXUS. Näin minä kuulostan.
+60b853ce	Kuuntele esimerkki
+4ca14ea5	Kysy aina
+546d19d2	Salli
+ae175fb4	Kysy ensin
+24248a89	Etsi toiminto
+563782a8	{n} toimintoa
+2ed1652c	Koko ryhmä
+b9a8ef98	Sekalainen
+11d739d5	Ei toimintoja vastaa.
+872614fd	Missä tietosi säilyvät
+045c0837	Keskustelut, tehtävät, muistiinpanot ja historia säilyvät tietokannassa tällä tietokoneella. NEXUS ei kerää telemetriaa eikä käytä tiliä. Se yhdistyy internetiin vain päivitysten saamiseksi GitHubista, pyytämiesi latausten, sääennusteiden kaupungin nimeäsi, hyväksymiesi verkkosivujen ja lisäämäsi verkkotekoälypalveluiden vuoksi.
+fd36c85c	Vain paikallinen tila
+20a4ae31	Estää kaiken verkkotekoälypalvelun, verkkopuheen, sään ja verkkosivujen lukemisen.
+b075ef94	Tallenna keskustelut
+d0fa1eb4	Kun pois päältä, uudet keskustelut poistetaan heti kun NEXUS suljetaan.
+25267743	Poista vanhat keskustelut ja aktiviteetti
+badf87cb	Kiinnitetyt keskustelut säilyvät.
+e2a215ff	7 päivän kuluttua
+1576b3e3	30 päivän kuluttua
+4360f3d5	90 päivän kuluttua
+604b3367	Vuoden kuluttua
+5d91b930	Tarkempi paikallinen loki
+17d44ecc	Lisää tekniset tapahtumat lokitiedostoon tällä tietokoneella uudelleenkäynnistyksen jälkeen. Se ei koskaan sisällä viestejä tai avaimia eikä sitä lähetetä minnekään.
+f999f591	Avustajan mahdolliset toiminnot
+1f3fd471	Salli työpöytätoiminnot
+d88a19dd	Mallit voivat pyytää vain tässä lueteltuja toimintoja. Ne eivät voi suorittaa komentoja.
+2f3e9195	Toiminnot, jotka lukevat tiedostoja, kysyvät ensin, kun aktiivinen malli on verkossa, ellei valitse Salli.
+f276bc66	Valtuutetut kansiot
+d5af2699	Avustaja voi löytää ja lukea asiakirjoja vain näissä kansioissa.
+3a50d3b8	Päivitä indeksi
+a963c300	Käytä dokumenttejani vastauksissa
+668a7527	Lisää vastaavat oteet kysymyksiin paikallisille malleille. Verkkomallien on kysyttävä hakutoiminnon kautta.
+f21f8605	Käytä muistettuja faktoja
+4f8bf5e2	Sisältyy jokaisen keskustelun, myös verkkomallien kanssa.
+3be22f29	Unohda {name}
+e7143122	Jotain, mitä NEXUS pitäisi muistaa
+d5fd049c	Uusi muistiinpano
+0819f3fe	Tiedot
+6f95eb47	Varmennus luotu.
+6ca9123b	Varmuuskopioi
+35d26c51	Palautetaanko varmuuskopio?
+ce8ea291	Nykyiset tiedot korvataan varmuuskopiolla. Kopio nykyisistä tiedoista säilytetään tietokannan vieressä.
+6862b8cb	Varmuuskopio palautettu.
+f04bbb8e	Tiedot viedyt.
+404fa8ca	API-avaimia ei koskaan sisällytetä varmuuskopioon tai vientiin.
+40e02810	Mittaukset
+db4a474f	Päivitä joka
+57f57877	Hitaampi, kun ikkuna on piilotettu.
+f386ffc0	1 sekunti
+2f1f87cc	2 sekuntia
+1c820e4d	5 sekuntia
+a339de11	10 sekuntia
+41d7390f	Säilytä historia
+7a572af9	30 päivää
+2d8a9817	90 päivää
+4d0a98a5	1 vuosi
+32a7a3ed	Lämpötila-yksikkö
+18996e5e	Varoitukset
+0f921e77	Varoita korkeasta käytöstä
+3250426a	Kun raja on ylitetty useiden lukemien jälkeen, enintään 15 minuutin välein.
+dd19dd97	Akku alle
+69df60e9	{keys} onkin jo käytössä {name}:lle.
+8d1cd927	Kaikissa Windowsissa
+8162fd5b	Pieni apuohjelma ilman ikkunaa käynnistyy Windowsin mukana ja odottaa ensimmäisen ryhmän oikopolkuja. Se käyttää muutamia megatavuja eikä koskaan ole verkossa.
+31eaddb7	Pikanäppäimet
+4df217bf	Valitse oikopolku, sitten paina uudet näppäimet. Escape peruuttaa ja Backspace poistaa sen.
+a654c070	{name}: {keys}. Muokkaa
+ada7afdb	Ei valittu
+43b9018e	Paina näppäimiä...
+5773f7ab	Versio {v}
+63be0742	Ilmainen ohjelmisto MIT-lisenssillä.
+c1d51dea	Rakennettu Tauri, Rust, React ja SQLite -teknologioilla. Fontit: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible ja OpenDyslexic (SIL Open Font License). Maan tiedot: Natural Earth. Sää: Open-Meteo. Vaihtokurssit: Exchange Rate API.
+611eac08	ASETUKSET
+307810fe	JÄRJESTELMÄASETUKSET
+1f55080b	Prosessori ja muisti viimeisten minuuttien aikana
+c5e5225a	Historiallajia
+af91da8c	5 min
+0c43fb4a	1 tunti
+27b1b222	6 tuntia
+42929680	24 tuntia
+ab3b31c9	JÄRJESTELMÄN TOIMINTA
+5d18728d	Järjestelmän toiminta. CPU {cpu}, muisti {mem}.
+dcf35875	Ei saatavilla
+77562bd0	REAALIAIKAINEN LAITE- JA JÄRJESTELMÄTELEMETRIA
+25d5553a	CPU-KÄYTTÖ
+671654ae	Kuinka kiireinen prosessori on, sen nykyinen nopeus ja ydinten määrä.
+3a66edf3	{n} ydintä
+3dbd7fb5	MUISTIN KÄYTTÖ
+775a137e	Käytössä oleva työmuisti. Ohjelmien tai selaimen välilehtien sulkeminen vapauttaa sitä.
+f7e18aed	TALLENNUSTILAN KÄYTTÖ
+02ae0501	Kaikkien sisäänrakennettujen asemien käytetty tila yhteensä.
+dc1bf35c	Akun lataus. Jäljellä oleva aika on Windowsin arvio.
+06bf3609	{t} jäljellä
+924fa7cf	REAALIAIKAISET JÄRJESTELMÄTILASTOT
+0f3f0437	CPU-lämpötila
+308481eb	Monet tietokoneet eivät kerro sovelluksille lämpötilaansa. Silloin näytetään "Ei saatavilla".
+cecfab27	GPU:n kuorma
+64d891ac	Kuinka kiireinen grafiikkaprosessori on.
+888978d3	Tietoa, jonka tämä tietokone vastaanottaa sekunnissa.
+bdbd2202	Tietoa, jonka tämä tietokone lähettää sekunnissa.
+2cf11bb1	Aika Windowsin käynnistämisestä. Nopea käynnistys ei nollaa sitä, vain uudelleenkäynnistys tekee sen.
+aeba40c4	Levy
+b6bcc402	JÄRJESTELMÄINFORMAATIO
+8d7865d4	LAITTEISTOKATSAUS
+c920690f	Terveystarkastus
+1f67270d	Lataus, tila ja jäljellä oleva aika.
+04479d2d	Osoite, nopeus ja yhteys.
+98726176	Kaikki ajossa olevat ohjelmat ja niiden käyttö prosessorissa ja muistissa.
+62318bc5	Jokainen levy ja sen käytetty tila.
+0226e9e2	Tämän tietokoneen raportoimat lämpötilat.
+956decfc	TE
+fcaf67ee	Viesti voi sisältää 10 tiedostoa. {n} jätettiin pois.
+399e986d	Tehtävät
+e23d5661	Työnkulut
+a1ce26bb	Kaikki keskustelut ja viestit
+81739389	Tapahtumavirta ja järjestelmälokit
+5d57dc6c	Mukaan lukien suoritettavat tehtävät
+61638f38	Muistiinpanot ja muistutukset
+ad99ce8c	Kaikki tallennettu työpisteeseen
+16819a90	Kaikki kalenterit ja tapahtumat NEXUSissa. Alkuperäiset säilyvät muualla.
+810db216	Muistot
+e566cca0	Faktat, jotka pyysit NEXUSin muistamaan
+2c1c9b21	Suorituskykohistoria
+945327be	Kaaviot ja saatavuusraportit
+c3fb3b97	Tallennetut työnkulut
+872b8c91	Kansiolupat
+32c1fbf8	Valtuutetut kansiot ja niiden indeksi. Tiedostosi säilyvät.
+e375ac4d	API-avaimet
+fe543d1f	AI-palveluntarjoajien ja lisäosien avaimet Windowsin tunnistetietojen hallinnassa
+29c4a44b	Tallennetut kehotteet
+5a036285	Asiakirjat
+57c563e8	Tallennetut viestit
+84e32d8d	Tarkista järjestelmä
+84fa379e	Avaa sovellus
+b46d8d1c	Sovelluksen nimi
+fd63ae2f	Avaa verkkosivu
+afeeaa0e	Näytä ilmoitus
+ae0ed984	Viesti
+c1dc4680	Muistio
+0bd501c0	Odota
+4a58cb50	Kysy tekoälymallilta
+0f66d0bc	Yleiset asetukset
+847d7bcb	Lisäosat
+97f872ff	Aseta AI
+5561fd0b	Yleiset
+cf366415	Tekoälypalvelut
+efcebd62	Paikalliset mallit
+31018b9f	Ulkoasu
+2a273ae4	Kortit
+84b3d09f	Helppokäyttöisyys
+bfb3269c	Yksityisyys ja turvallisuus
+f0f9fcca	Järjestelmän valvonta
+ba51bd57	Pikanäppäimet
+58e096de	Tietoja
+56fc6dd7	Avaa NEXUS ja puhu
+c26025c3	Kysy siitä, mitä näytöllä on
+b5b7e33f	Kysy kopioidusta tekstistä
+f6f67a95	Kirjoita muistiinpano
+6b49912e	Näytä päivittäinen yhteenveto
+1656a1fd	Aloita keskittyminen
+b3bce04a	Näytä järjestelmävalvonta
+4f4db3c5	Tallenna kuvakaappaus
+3c50939b	Vaimenna tai vaimenna tietokone
+65a889dd	Toista tai keskeytä musiikki
+e76273f8	Pidä nykyinen ikkuna päällä
+5465ae9b	Hiljennä NEXUS
+33c82551	Diktioi mihin tahansa ohjelmaan
+c8419135	Paranna tai käännä merkitty teksti
+3e566b14	Siirry viestikenttään
+43caddd2	Pysäytä vastaus
+49da178f	Seuraava keskustelu
+7b9fb24f	Edellinen keskustelu
+25e35b4a	Keskustelun alku
+47217d0b	Keskustelun loppu
+cd8d7208	Nimeä tämä keskustelu uudelleen
+139aca38	Kiinnitä tai poista kiinnitys tästä keskustelusta
+33489075	Siirrä tämä keskustelu kansioon
+e642f6e8	Vieantaa tämä keskustelu
+14245dc1	Poista tämä keskustelu
+fb27c31e	Valitse malli
+417855e4	Vertaile kahta mallia
+bfc5594d	Viimeisin vastaus
+19c5ce65	Kopioi viimeisin vastaus
+c5bc5f87	Vastaa uudelleen
+624fea78	Muokkaa viimeisintä viestiäni
+e4d4aba1	Tallenna viimeisin vastaus
+c25cf78c	Muuta viimeisin vastaus muistiinpanoksi
+db4a7269	Muuta viimeisin vastaus tehtäviksi
+7974ac7c	Haara viimeisestä vastauksesta
+24a77d97	Pyydä lyhyempi versio
+5a3b6e42	Pyydä yksinkertaisempi versio
+87be5867	Pyydä lisätietoja
+abf7bb7b	Kysy, mitä seuraavaksi pitäisi tehdä
+f54ca7ea	Käännä viimeisin vastaus
+897a42e1	Lue viimeisin vastaus tai lopeta
+3447d386	Puhu nopeammin
+fcdf16f4	Puhu hitaammin
+3130164c	Seuraava näyttö
+4b3d5e0c	Edellinen näyttö
+790a7b52	AI-palveluntarjoajien asetukset
+ac9fc4d9	Paikallisten mallien asetukset
+d448074c	Äänen asetukset
+449d1f50	Ulkoasun asetukset
+ae9f643f	Saavutettavuuden asetukset
+30397bc4	Yksityisyyden ja käyttöoikeuksien asetukset
+66484de5	Oikopolkujen asetukset
+57e2ad87	Hae asiakirjoja
+f5424f0e	Päiväinen yhteenveto
+f4667182	Suorita järjestelmäkontrolli
+c1fd9977	Hae aktiviteetteja
+0acf4d25	Suurempi teksti
+3c9ae792	Pienempi teksti
+58e87445	Normaali teksti
+eac83670	Suuremmat kuvakkeet
+661db54d	Pienemmät kuvakkeet
+a2fb147c	Näytä tai piilota oikea sarake
+8c1263ec	Sivupalkki toiselle puolelle
+040f5d20	Anna sivupalkin olla vapaa
+7a636063	Aseta kaikki kortit takaisin paikoilleen
+4edbbee0	Koko näyttö
+4c3849e8	Vaalea tai tumma
+5ff61736	Seuraava korostusväri
+34adf28d	Ohje ja ikkuna
+0cc81925	Tarkista päivitykset
+eedb922d	Poistu NEXUSista
+ca646d3d	Lisää tehtävä aikajanallesi, ajan kanssa halutessasi.
+070a37e9	Avaa kalenteri
+2887b6e6	Kuukausinäkymä tehtävillesi ja muistutuksillesi.
+cabd73a1	Etsii uudemman NEXUSin ja asentaa sen.
+45fd2802	Valitse, mitä tallennettua dataa haluat poistaa. Mitään ei poisteta ennen vahvistusta.
+14cc38df	Suorita työnkulku
+ae3fdabb	Useita vaiheita yhdellä napsautuksella, kuten työkäyttöohjelmien avaaminen.
+d224f856	Tehtävät, muistutukset, sää ja tietokoneen tila yhdellä sivulla.
+5c8ca8c6	Laskuri, joka estää ilmoitukset työnteon aikana.
+74649ced	Kirjoittaa ylös puhelun tai oppitunnin aikana sanotut ja tiivistää ne.
+45bd6108	Kuinka käytät NEXUSia, vain tällä tietokoneella.
+a65ddba7	Pisteet vinkkejä tallennustilaan, muistiin ja akkuun.
+4ef446ac	Kaikki muistiinpanosi.
+bec38742	Kaikki muistutuksesi, kertaluonteiset tai toistuvat.
+00ff0a02	Yksityinen keskustelu
+5048747d	Keskustelu, joka poistuu NEXUSin sulkemisessa.
+c5d04190	Kysyy kahdelta mallilta saman kysymyksen ja näyttää vastaukset rinnakkain.
+02f6f529	Hakee tiedostoissa olevan tekstin kansioissa, jotka olet sallinut.
+3a1f9136	Kaikki näppäinyhdistelmät yhdellä sivulla.
+791615f3	Näytä tai piilota kunkin näytön kortit.
+0f98b6e9	Kirjoita ajatus yhdellä rivillä.
+118cf5ef	Ajonaikaiset ohjelmat ja niiden prosessori- ja muistinkäyttö.
+b7bd08ab	Windows-asetukset
+d6f966e0	Avaa Windowsin asetukset.
+c6e978e5	Vastaukset kirjoitetaan puheessa.
+8ac3cc5b	Vastaukset kirjoitetaan kerralla, puhe seuraa.
+842564b8	Kuuntelee "Nexus" on päällä.
+e36084f2	Kuuntelee "Nexus" on pois päältä.
+943157aa	Korkea kontrasti on päällä.
+5430565c	Korkea kontrasti on pois päältä.
+3f94851b	Tervetuloa ja maailma
+263b28f3	Tervehdys, maailma ja onko NEXUS valmis.
+82025830	Tapahtumat
+4dbc1681	Viimeisimmät asiat, jotka NEXUS ja sinä olette tehneet. Klikkaa riviä saadaksesi lisätietoja.
+16b8639d	Prosessorin kuormitus tällä hetkellä. Alla oleva viiva näyttää viimeisen minuutin. Lyhyet piikit ovat normaaleja.
+231ee12a	Kuinka paljon työmuistia käytetään. Yli 85 % tietokone voi hidastua.
+60230054	Levyjen täyttöaste. Windows tarvitsee noin 10 % vapaata tilaa toimiakseen hyvin.
+dc33ec2f	Akun lataus ja onko tietokone kytketty virtalähteeseen.
+98f1f460	Aikajana
+2cf07fc4	Tehtäväsi ajallaan ja tilansa mukaan. Napsauta yhtä avataksesi tehtävälistan.
+c311652a	Järjestelmän valvonta
+5ea19b41	Prosessori, muisti, levy ja verkko viimeisen 24 tunnin aikana. Katkoviivat ovat aikoja, jolloin NEXUS oli suljettu.
+77c3ddea	Pikakomennot
+40c0f799	Painikkeet sille, mitä teet usein. Lyijykynä antaa sinun valita, mitkä ovat täällä.
+31e5f07e	Viimeisimmät keskustelut
+064d2405	Viimeksi käyttämäsi keskustelut. Napsauta yhtä jatkaaksesi sitä.
+19a1e6eb	Tuleva
+2bd351f9	Muistutukset ja tehtävät ajallaan, seuraava ensin.
+97299e21	Viimeisimmät muistiinpanosi. Kirjoita rivi ja paina Enter lisätäksesi yhden.
+ade796d8	Pisteet tallennustilasta, muistista, akusta ja käynnistysajasta, sekä vinkkejä, jos jotain tarvitsee huomiota.
+df3544d0	Viestikenttä
+1c7d3699	Alaosa, johon kysyt NEXUSilta.
+1a7da36d	Oikea sarake
+a235bc87	Kaikki kortit keskustelun vieressä. Piilota ne antaaksesi keskustelulle koko leveyden.
+cb01996c	AI-ydin tila
+2f4fcdb8	Malli, joka vastaa, kuinka paljon tekstiä se voi käsitellä kerrallaan ja kuinka luotettavasti sen tarjoaja on vastannut.
+b01fff81	Keskustelutilastot
+9d17972b	Laskee kaikista keskusteluistasi. Pienet viivat näyttävät viimeisimmät päivät.
+e9ec213f	Pikatoiminnot
+e336b511	Painikkeet yleisimpiin vaiheisiin.
+146543cd	Tähtimerkitsemäsi viestit. Napsauta avataksesi keskustelun.
+e02bf3da	Tämän tietokoneen reaaliaikainen lukema, päivittyy joka kaksi sekuntia.
+8c2b352f	Reaaliaikaiset järjestelmästatistiikat
+4d93869d	Lämpötila, grafiikka, verkonopeus ja kuinka kauan tietokone on ollut käynnissä.
+38294329	Järjestelmän toiminta
+b17199ff	Prosessori ja muisti ajan mittaan. Katkoviivat ovat aikoja, jolloin NEXUS oli suljettu tai tietokone nukkui.
+589d7e42	Järjestelmäinformaatio
+ca864916	Mistä tämä tietokone koostuu.
+ab581834	Laitteistokatsaus
+3c81ae0d	Neljä pääosaa yhdellä silmäyksellä.
+3208576f	Järjestelmälokit
+93dc5ba9	NEXUSin ja tämän tietokoneen tekniset tapahtumat.
+5e4c7441	Yksittäisten tietokoneen osien yksityiskohtaiset näkymät.
+e4363a49	Suosituimmat ohjelmat
+7aeb9145	Ohjelmat, jotka käyttävät eniten muistia, päivittyy kymmenen sekunnin välein.
+d42b516c	Levyt
+2e9e9c74	Jokainen levy käytetyn ja vapaan tilan kanssa.
+096006d6	Kaikki kortit tapahtumavirran vieressä.
+d56e8468	Reaaliaikainen aktiviteettivirta
+6448a045	Viimeisimmät tapahtumat lyhyesti.
+51646526	Tapahtumatyypit
+41eb6082	Kuinka viimeisimmät tapahtumat jakautuvat kategorioihin.
+98107625	Kuinka kiireinen prosessori on juuri nyt.
+90e24aec	Kuinka paljon työmuistia käytetään juuri nyt.
+88f4a237	Levyillä käytetty tila. Kaavion viiva näyttää levyn kuormituksen, mikä on jotain muuta.
+b9880456	Lähetetty ja vastaanotettu sekunnissa. Viiva piirretään vilkkaimman hetken mukaan näkymässä.
+3fbad1dc	JÄRJESTELMÄ
+9a301739	VALVONTA
+283352d2	KOMENTO
+23d5135f	AI
+0d076a45	TIEDOT
+f9c9b96c	TEHTÄVÄ
+7927e7a8	TYÖNKULKU
+1c3385b4	PÄIVITYS
+ef0255cf	VAROITUS
+df22b531	VIRHE
+a3253616	Muut ohjelmat
+d76345b8	Tietokone
+8baa99d9	Ääni ja media
+9bd8c631	Näyttö
+f7f55b38	Ohjelmat ja ikkunat
+68f399b1	Leikkuupöytä
+e71d1b30	Tiedostot
+77b65199	Tehtävät ja aika
+df886653	Muisti ja historia
+d63c77c9	Luvut
+c5d671c5	Tekstityökalut
+c03e1a31	Päivämäärät ja ajat
+2f16973d	Ikkunoiden asettelu
+ff208777	Tiivistä tämä tiedosto muutamassa selkeässä kohdassa.
+414eb5b3	Yhteenveto
+ac2315c4	Mitkä ovat tärkeimmät faktat, päivämäärät ja luvut tässä tiedostossa?
+943e41d3	Tärkeimmät tiedot
+a8ef64f0	Mitä minun pitäisi tehdä seuraavaksi tämän tiedoston perusteella? Luo lyhyt lista.
+cf2e345d	Mitä tehdä
+3b95efe6	Kysy minulta viisi kysymystä, jotka testaavat, ymmärsin minä tämän tiedoston, yksi kerrallaan.
+b0de93b2	Testaa minua
+99127ffc	Selitä
+c2691d0c	Selitä tämä yksinkertaisin kielellä.
+09e3934f	Tiivistä
+2057ce30	Tiivistä tämä lyhyesti.
+a66c7023	Käännä tämä. Jos se on minun kielelläni, käännä se englanniksi.
+2d3fc191	Korjaa
+420476b5	Selkeämmin
+397967e6	Lyhyemmin
+58f93379	Ystävällisemmin
+f70acc6b	Virallisemmin
+d1ca83c7	Vastaa
+68cbafe3	Tietokoneen ääntä ei kuullakaan, vain mikrofonia.
+653e722f	Mikrofonia ei voi käyttää, vain tietokoneen ääntä. Salli se Windowsin tietosuoja-asetuksissa.
+d20592de	Puhetta ei tunnistettu.
+c2a1ff88	Kinyarwanda
+1b9ae0bb	Englanti
+7cbd6ca5	Ranska
+f39adbfe	Swahili
+b819825b	Spanish
+11100833	German
+e6d67d5c	Portuguese
+f039952b	Italian
+d7e15c29	Arabic
+a2cb55b3	Hindi
+47592386	Russian
+4fbe5a5d	Ukrainian
+b94e7b5b	Turkish
+aaf50d6c	Polish
+8a4d7e60	Neljä näyttöä
+ed3c0f44	Yleiskatsaus, Avustaja, Järjestelmä ja Aktiviteetti. Ctrl+1–Ctrl+4 vaihtavat niiden välillä.
+ef0c6fa3	Kysy mistä tahansa
+c428afd9	Kirjoita tähän millä tahansa näytöllä. / näyttää komennot, ja tiedostoja voi vain pudottaa.
+6dc624f7	Puhu sen sijaan että kirjoittaisit
+dd638c8f	Paina, puhu ja taukoita. Ääni voi olla verkkopalveluntarjoajasi tai toimia offline-tilassa.
+047dbc7c	Yksi napsautus usein tehtäville. Lyijykynä antaa sinun valita kuusi omaasi.
+3386d051	Tietokoneesi yhdellä silmäyksellä
+35faac49	Live-lukuja. Ota mikä tahansa kortti nimellään siirtääksesi sen ja pudota se minne haluat.
+995ef107	Etsi kaikki
+11371646	Keskustelut, muistiinpanot, tehtävät, dokumentit ja jokainen komento. Ctrl+K avaa sen.
+3a83853c	Kuvasi, nimesi ja kaikki asetukset.
+5f1ae8cb	NEXUS valmistautuu
+e47219f5	Se etsii puuttuvia asioita jokaisella käynnistyksellä ja suorittaa työn: ilmainen verkkiavain kolmessa vaiheessa tai yksityinen malli yhdellä painalluksella.
+1549d386	Kalenterisi on täällä
+2f6ae68c	Tuo Google, Outlook tai Apple, lisää maan juhlapäivät ja kysy, milloin olet vapaa. Ctrl+Shift+D avaa sen.
+98eb0e13	59 on valmiina käytettäväksi, resepteistä Telegramiin. Tuhansia lisää on hakemistossa, ja pieni lomake antaa sinun luoda oman.
+d0c150e2	Yli 200 kieltä
+7ff155b4	Valitse se Asetukset, Yleinen. Tekoälymallisi voi täydentää sen, ja voit korjata jokaisen tekstin.
+0847b779	Yksityiset mallit vastaavat nopeammin ja paremmin
+ce4663d6	Pieni malli tällä tietokoneella vastaa nyt yksinkertaisesti. Se huomaa toimet vasta kun pyydät jotain tehtäväksi.
+1fe4d1ba	Kevyt moottori
+3c6acdc9	Yksityinen malli tarvitsee nyt 28 MB moottorilleen sen sijaan 2 GB.
+1a26577d	Lue laiteohjelmistotiedot
+26afd92c	Prosessori, grafiikka, muisti, tallennustila ja tämän tietokoneen Windows-versio.
+3adc1895	Lue verkkotiedot
+99b18a64	Paikallinen IP-osoite, tietokoneen nimi ja nykyinen verkkonopeus.
+721890ce	Lista asemat
+abe3e8f0	Jokainen ase sen käytetyn ja kokonaistilan kanssa.
+3126615d	Tarkista tietokone
+75a51f59	Tarkistaa tallennustilan, muistin, akun ja käyntiajan ja antaa terveyspisteen suosituksineen.
+9588d32a	Peruuta sammutus
+37c1ad87	Peruuttaa laskevan sammutuksen tai uudelleenkäynnistyksen.
+ffe8b876	Lukitse tietokone
+75cf8285	Lukitsee Windows-istunnon.
+ecae7084	Nuku tietokoneen
+fab5fbfc	Nukuuttaa tietokoneen kolmen sekunnin kuluttua.
+df22f16b	Sammuta tietokone
+74d86a07	Sammuttaa Windows yhden minuutin kuluttua. Voit peruuttaa sen tämän ajan sisällä.
+3d38b6c8	Käynnistä tietokone uudelleen
+798d0818	Käynnistää Windows uudelleen yhden minuutin kuluttua. Voit peruuttaa sen tämän ajan sisällä.
+3a8de3f5	Tyhjennä roskakori
+29628081	Poistaa pysyvästi kaiken roskakorista.
+31638c50	Lue äänenvoimakkuus
+d3cd04ed	Nykyinen äänenvoimakkuus prosentteina ja onko ääni vaimennettu.
+050ce5f8	Muuta äänenvoimakkuutta
+286463bd	Asettaa tietokoneen äänenvoimakkuuden.
+70a5dced	Vaimenna tai poista vaimennus
+d35b5832	Kytkee äänen pois päältä tai päälle uudelleen.
+3c1a9e5f	Ohjaa musiikkia ja videota
+09ee5a7c	Toistaa, keskeyttää tai ohittaa aktiivisessa soittimessa.
+a0b851c5	Lue kirkkaus
+4d32a568	Sisäänrakennetun näytön kirkkaus prosentteina.
+3011b0ad	Vaihda kirkkautta
+d80530c2	Asettaa sisäänrakennetun näytön kirkkauden.
+0ab4a427	Ota kuvakaappaus
+df8a1f69	Tallenna koko näytön kuva kansioon Pictures, NEXUS.
+f4919a73	Näytä työpöytä
+9a44749f	Minimoi tai palauta kaikki ikkunat.
+7056de46	Lista asennetut sovellukset
+e74df927	Asennettujen sovellusten nimet. Anna osa nimestä karsitaksesi listaa.
+a3cb9352	Lista avoimet ikkunat
+293881a8	Ikkunoiden otsikot ja ohjelmat.
+332aa3bb	Vaihda ikkunaan
+7200ffc6	Tuo avoin ikkuna eteen.
+022d4944	Sulje ikkuna
+65962d8b	Pyytää avoimen ikkunan sulkeutumaan, kuten sen sulkemispainike. Ohjelma saattaa silti pyytää tallentamaan.
+5aa4afad	Avaa Windows-asetukset
+deae0a7a	Avaa Windows-asetusten sivu.
+30c4204c	Hae verkosta
+6f68ac60	Avaa verkkohaku oletusselaimessa.
+5268f163	Lue verkkosivu
+a8d9fe9c	Lataa julkinen verkkosivu ja palauttaa sen tekstin.
+4a56b758	Hae sää
+8d2fd9eb	Nykyinen sää ja neljän päivän ennuste kaupungille. Ilman paikkaa käyttää asetuksissa olevaa.
+d044a8c8	Näytä paikka kartalla
+cd86038f	Avaa paikan tai osoitteen kartan selaimessa.
+61f1ea7b	Kirjoita sähköposti
+742a6f58	Avaa uuden viestin oletussähköpostiohjelmassa. Käyttäjä tarkistaa ja lähettää sen.
+6a878638	Lue leikepöytä
+ff5a7a05	Teksti, joka on tällä hetkellä leikepöydällä.
+2cd5a258	Kopioi leikepöydälle
+4b349c88	Asettaa tekstin leikepöydälle.
+8a38dd0b	Luo salasana
+af5d428a	Luo vahva satunnainen salasana ja asettaa se leikepöydälle. Itse salasanaa ei näytetä mallille.
+ff3bafaa	Lista kansio
+1f0fae33	Tiedostot ja kansiot valtuutetussa kansiossa. Ilman polkua listaa valtuutetut kansiot.
+8cb5fa76	Etsi viimeisimmät tiedostot
+51a0dbfb	Tiedostot valtuutetuissa kansioissa, jotka on muokattu viime päivinä.
+3cfbc682	Etsi suuret tiedostot
+df23623e	Suurimmat tiedostot valtuutetuissa kansioissa.
+ee1a4322	Avaa kansio
+2d7f02dd	Avaa tunnetun tai valtuutetun kansion Explorerissa.
+ba44cf06	Luo kansio
+1feff17c	Luo kansio valtuutetun kansion sisään.
+c70de0d3	Kopioi tiedosto
+1e193dd5	Kopioi tiedoston toiseen valtuutettuun kansioon. Mitään ei korvataan.
+a298b703	Siirrä tiedosto
+8b781a0e	Siirrä tiedosto toiseen valtuutettuun kansioon. Mitään ei korvataan.
+13a800be	Nimeä uudelleen tiedosto
+59997894	Nimeää uudelleen tiedoston valtuutetun kansion sisällä. Tiedostotyyppi pysyy samana.
+18190620	Lista muistiinpanot
+10673439	Käyttäjän muistiinpanojen otsikot ja tunnisteet. Anna hakusanoja.
+c91ebcaa	Lue muistiinpano
+ee4589de	Yhden muistiinpanon koko teksti.
+4e0739fa	Lisää muistiinpanoon
+872824fd	Lisää teksti muistiinpanon loppuun.
+0bb86a47	Poista muistiinpano
+bfc8aa2b	Poistaa muistiinpanon pysyvästi.
+295225e0	Avaa tehtävä uudelleen
+427e33b5	Merkitsee suoritetun tehtävän uudelleen avoimeksi.
+aa9d1c9e	Poista tehtävä
+ab0fe750	Poistaa tehtävän.
+df882556	Näytä muistutukset
+c453f430	Tulevat muistutukset ja niiden tunnisteet.
+ac1b172d	Poista muistutus
+4b6ed0f9	Poistaa muistutuksen.
+8dcfbd2d	Aloita ajastin
+dc114c77	Muistuttaa käyttäjää tietyn ajan kuluttua.
+900cf196	Aloittaa fokuslaskurin NEXUSissa ja estää sen ilmoitukset.
+1731e94e	Valmistele päiväyhteenveto
+578e9db1	Tämän päivän tehtävät, muistutukset, sää ja tietokoneen tila yhdessä tekstissä.
+2c04db79	Muista tosiasia
+7a8cd392	Säilyttää tosiasian käyttäjälle kaikissa tulevissa keskusteluissa.
+64118827	Unohda tosiasia
+dffec529	Poistaa muistetun tosiasian. Anna sanat, jotka siinä esiintyvät.
+04a7d38f	Hae aiemmista keskusteluista
+f8b04800	Etsii aikaisempia keskusteluja sanojen perusteella.
+d7829b2b	Näytä työnkulut
+94a088a9	Käyttäjän tallennettujen työnkulkujen nimet.
+7b098b7c	Avaa NEXUS-näkymä
+e70872a3	Näyttää yhden NEXUS-näkymän.
+cbdd2a14	Muuta NEXUSin ulkoasua
+5829892b	Muuttaa NEXUSin teemaa tai korostusväriä.
+35b0f52b	Näyttää Windows-ilmoituksen annetulla tekstillä.
+baab2b9b	Sano jotain ääneen
+af07bef6	Lukee tietyn tekstin ääneen, vain kun käyttäjä pyytää juuri sitä. Vasteet luetaan itsenäisesti, joten älä käytä sitä vastauksia varten.
+ec0dfecf	Laske
+7d3fcc91	Tarkka aritmetiikka + - * / ^ % mod, sulkeet, sqrt, pyöristä, ln, log, sin, cos, tan, pi. Käytä kaikkien laskujen yhteydessä.
+535897bf	Muunna yksiköt
+5585fcf9	Muuntaa pituus-, paino-, lämpötila-, tilavuus-, nopeus-, tiedo- ja aikayksiköt.
+1155482e	Laske päiviä päivämäärien välillä
+79de782c	Päivät kahden päivämäärän välillä ja toisen viikonpäivä. Ilman alkua laskee tänään alkaen.
+4c5ac445	Laske sanat
+599e2220	Laskee sanat, merkit, lauseet ja kappaleet, sekä lukuaikaa.
+e403c057	Vaihda iso ja pieni kirjain
+f971a454	Kirjoittaa tekstin isoilla kirjaimilla, pienillä kirjaimilla, otsikkona, lauseena tai koodin nimellä.
+5aca648e	Järjestä rivit
+db8b3fdd	Järjestää tekstin rivit aakkosjärjestykseen tai arvon mukaan, jos ne ovat numeroita.
+d45672de	Poista toistuvat rivit
+63737d4c	Säilyttää tekstin jokaisen rivin vain kerran.
+943841f0	Etsi ja korvaa tekstissä
+33a06770	Korvaa tekstissä jokainen esiintymä ja laskee ne.
+49f69c5e	Etsi sähköpostiosoitteet
+cba45fa8	Listaa sähköpostiosoitteet tekstissä.
+e04c51ef	Etsi linkit
+4fe1cfde	Listaa verkkosivustot tekstissä.
+1968b5d8	Etsi luvut
+22c4c773	Listaa luvut tekstissä niiden summan kera.
+75ea5300	Järjestele teksti
+01d98f2f	Poistaa ylimääräiset välilyönnit, tyhjät rivit ja näkymättömät merkit.
+74b372ce	Vertaile kahta tekstiä
+701eea95	Näyttää, mitkä rivit lisättiin ja poistettiin kahden tekstin välillä.
+45bdd6f3	Koodaa teksti
+7d7a3480	Kirjoittaa tekstin Base64-, URL-, heksadesimaalina, binäärinä, HTML:nä tai Morse-koodina.
+0811c9db	Purkaa teksti
+4368ca45	Lue Base64-, URL-, heksadesimaalina, binäärinä, HTML:nä tai Morse-koodina.
+d048dc12	Laske tekstin tarkistussumma
+f41e6181	Tekstin SHA-256-tarkistussumma.
+c6800e10	Muotoile JSON
+0584ebd6	Tarkistaa JSON:n ja kirjoittaa sen selkeällä sisennetyksellä.
+4d371e5e	Luo QR-koodi
+fd5f8dad	Tallenna QR-koodi linkille tai tekstille kansioon Pictures, NEXUS ja avaa se.
+6de6e3bc	Laske prosenttiosuus
+b381185c	Peruste: a prosentti b:stä. Jako: a prosentteina b:stä. Muutos: kasvu a:sta b:hen.
+53201bc5	Jaa lasku
+f37e658f	Jakaa summa ihmisten kesken, vinkillä halutessasi.
+ef83affe	Laske laina
+bc6bf8e0	Kuukausierä ja kokonaiskorko kiinteällä korolla.
+e0ba4e18	Laske säästöt
+c8542dc6	Mihin säästöt kasvavat kuukausierillä ja vakioasteella.
+19d72ad1	Tiivistä luvut
+f4b581d9	Summa, keskiarvo, mediaani, pienin, suurin ja hajonta tekstin luvuista.
+8ea3eb2d	Muunna luvujärjestelmä
+d758d670	Muuntaa kokonaisluvut binäärisen, desimaalisen, heksadesimaalisen ja muiden pohjien välillä.
+e146ca57	Valitse satunnaisluku
+ac969f11	Tasainen satunnainen kokonaisluku kahden rajan välillä, esimerkiksi nopanheittoa varten.
+eb7814dd	Valitse listalta
+090f1dbc	Vetää yksi tai useampi merkintä listalta satunnaisesti. Merkinnät on erotettu pilkuilla tai riveillä.
+0f049e29	Muunna väri
+70ecc2ca	Antaa värin hex-, RGB- ja HSL-muodossa.
+6d98d2eb	Lue aika muualla
+3244d0fe	Nykyinen aika ja päivämäärä kaupungissa tai maassa, sekä ero tähän.
+ff2c06f8	Muunna aika paikkojen välillä
+e80e31da	Mitä aika on yhdessä paikassa toisessa. Tyhjä paikka tarkoittaa tässä.
+99cf65b8	Laske päivämäärä
+ceb22382	Päivämäärä ja viikonpäivä muutaman päivän, viikon tai kuukauden ennen tai jälkeen toisen päivämäärän.
+becd7523	Lue viikon numero
+c8d0224f	Päivämäärän kalenteriviikko ja vuosiluku.
+115cb565	Laske ikä
+037d116b	Ikä vuosina ja päivinä, sekä päivät seuraavaan syntymäpäivään.
+d757c06d	Näytä kuukausi
+3dcbf8ff	Kuukausipäivät pienellä kalenterilla.
+133b73fe	Lue kuun vaihe
+84deaea7	Kuun vaihe päivämäärällä, laskettu ilman internetiä.
+f2e4165a	Lue akun tiedot
+b3de4e84	Lataus, tila ja arvioitu jäljellä oleva aika akussa.
+3fea5271	Lue näytön tiedot
+2232e44b	Kaikkien liitettyjen näyttöjen koko ja skaalaus.
+fdb286ba	Lue virranhallintasuunnitelma
+78558037	Virranhallintasuunnitelma, jota Windows käyttää.
+5124bda2	Vaihda virranhallintasuunnitelma
+eefe3ac9	Vaihtaa Windowsin tasapainotilaan, suorituskykyyn ja virransäästöön, jos tietokone tarjoaa ne.
+9cc662be	Sammuta näyttö
+a0af99db	Sammuttaa näytön kahden sekunnin kuluttua. Mikä tahansa näppäin tai liike käynnistää sen uudelleen.
+33e3a9b7	Pidä tietokone hereillä
+42c99b73	Estää tietokoneen nukkumisen NEXUSin ajon aikana tai sallii sen uudelleen.
+a9b93bc0	Lista ohjelmat, jotka käynnistyvät Windowsin kanssa
+e8dc5d2c	Ohjelmien nimet, jotka on rekisteröity käynnistymään Windowsin kanssa.
+07961898	Etsi, mikä käyttää tietokonetta
+aad0b2c8	Ohjelmat, jotka käyttävät eniten prosessori-aikaa tai muistia.
+0ffce36f	Lue tietokoneen aiempi käyttö
+1d1fb8da	Keskimääräinen ja korkein prosessori- ja muistinkäyttö viimeisten tuntien aikana, kuten NEXUS on tallentanut.
+59cdd939	Pysäytä ohjelma
+7fecd7e6	Pysäyttää ohjelman, joka ei enää reagoi. Sen tallenmaton työ katoaa.
+a2c26727	Hibertoi tietokone
+aefaccd7	Tallenna kaikki levyasemalle ja sammuta tietokone kolmen sekunnin kuluttua, jos Windows sallii sen.
+e1e328db	Sammuta myöhemmin
+4d287c7b	Sammuttaa tietokoneen muutaman minuutin kuluttua. Se voidaan peruuttaa siihen asti.
+14af96ea	Lue roskakori
+f7c81f02	Roskakorissa olevien kohteiden lukumäärä ja koko.
+256c347f	Avaa Windows-työkalu
+fae654f5	Avaa yhden Windowsin mukana tulevista työkaluista.
+6b8bdc41	Testaa internetyhteys
+b94961e0	Mittaa, kuinka nopeasti tunnetut sivustot vastaavat.
+c2669503	Tehdä äänekkäämmäksi tai hiljaisemmaksi
+7548a738	Nostaa tai laskee äänen prosentilla.
+7139a1aa	Lue mikrofoni
+810d154f	Mikrofonin taso ja onko se vaimennettu.
+2fc54aa1	Vaimenna mikrofoni
+ca2259aa	Kytkee mikrofonin päälle tai pois kaikille ohjelmille.
+68f4c074	Vaihda mikrofonin tasoa
+f7c99fdd	Asettaa mikrofonin herkkyyden.
+ca3f767b	Tehdä näyttö kirkkaammaksi tai tummemmaksi
+9c30fe33	Nostaa tai laskee sisäänrakennetun näytön kirkkautta prosentilla.
+63c398e6	Vaihda Windows-teema
+0109fe54	Vaihtaa Windowsin ja sen ohjelmat vaaleaksi tai tummaksi.
+bc0716f0	Vaihda työpöytäkuva
+b78063c9	Käyttää kuvan valtuutetusta kansiosta työpöytätaustana.
+225c5979	Pienennä ikkuna
+e1e5564e	Pienentää avoimen ikkunan.
+b37e6cb7	Maksimoi ikkuna
+05d42e02	Antaa avoimen ikkunan täyttää näytön.
+de899c3e	Palauta ikkuna
+1c310e7b	Antaa pienetellylle tai maksimoidulle ikkunalle sen normaalin koon.
+cac5e7c5	Sijoita ikkuna
+8fdfac72	Siirtää ikkunan puolelle, kulmaan tai keskelle näytöstä.
+832481a0	Aseta kaksi ikkunaa vierekkäin
+a0b879ea	Sijoittaa yhden ikkunan vasempaan puoliskoon ja toisen oikeaan puoliskoon.
+2111ad6e	Muuta ikkunan kokoa
+fe1dbdca	Antaa ikkunalle koon pikseleinä ja keskittää sen.
+8cb3f0ed	Siirrä ikkuna toiselle näytölle
+5a9d6f00	Siirtää ikkunan seuraavalle liitetylle näytölle.
+845c866d	Pidä ikkuna päällä
+579a3731	Pitää ikkunan muiden yläpuolella tai lopettaa sen.
+d8170dbe	Pienennä kaikki ikkunat
+1e02cd78	Pienentää kaikki ikkunat.
+1431bb18	Avaa tehtävänäkymä
+93edca5c	Näyttää kaikki ikkunat ja virtuaaliset työpöydät.
+64e46425	Luo virtuaalinen työpöytä
+db2576b5	Luo uuden virtuaalisen työpöydän ja siirtyy siihen.
+8cb2ad09	Vaihda virtuaaliseen työpöytään
+0560e81d	Siirtyy seuraavaan tai edelliseen virtuaaliseen työpöytään.
+234009ba	Avaa nopeaset asetukset
+c45890ad	Avaa Windowsin nopeaset asetukset Wi-Fi:lle, äänelle ja kirkkaudelle.
+2563d866	Avaa Windowsin ilmoitukset
+a68976ba	Näyttää ilmoituskeskuksen ja Windowsin kalenterin.
+76ad5f3c	Avaa leikepöytähistoria
+0bceebce	Näyttää aiemmin kopioidut tekstit ja kuvat, jos Windows säilyttää ne.
+398e45c3	Leikkaa osa näytöstä
+672db62a	Aloittaa Windowsin työkalun, joka kopioi valitun osan näytöstä.
+2f9ff899	Hae kuvia
+66e68596	Avaa kuvahaku selaimessa.
+8373c956	Hae videoita
+37c1f81c	Avaa videohaku YouTubessa selaimessa.
+2bb56e65	Hae uutisia
+07ff70e2	Avaa uutishaku selaimessa.
+6962e4e9	Hae musiikkia
+72dd6c8f	Avaa haun Spotify- tai YouTube Music -palvelussa selaimessa.
+20ccde85	Avaa käännös
+81af8ee7	Avaa Google Kääntäjän selaimessa tekstin kanssa.
+62572e75	Avaa reittiohjeet
+6bba7e9b	Avaa reitti Google Mapsissa selaimessa.
+97b6dede	Lue Wikipedia
+3b729756	Lyhyt esittely Wikipedia-artikkelista. Aihe lähetetään Wikipediaan.
+f63606a4	Hae sana
+f866fc2a	Englannin sanan merkitys ilmaisesta sanakirjasta. Sana lähetetään dictionaryapi.dev:lle.
+bec079fc	Muunna valuutta
+8de7c654	Muuntaa valuuttoja päivän kurssilla exchangerate-api.com:sta.
+c243e51f	Lue auringonnousu ja -lasku
+645a3125	Auringonnousu, -lasku ja päivänvalon tunnit kaupungissa.
+44a6e89b	Lue ilmanlaatu
+4d6408b0	Ilmanlaatuindeksi, hienojakoinen pöly ja UV kaupungissa.
+e39ca6c7	Lista julkiset vapaapäivät
+327efdc2	Maan tulevat vapaapäivät.
+252276f1	Tarkista verkkosivusto
+2268aa9f	Kertoo, vastaako julkinen verkkosivusto ja kuinka nopeasti.
+9e57088f	Lue uutisvirta
+be394e73	Viimeisimmät otsikot RSS- tai Atom-syötteestä.
+5b4d7ea8	Lisää leikepöydälle
+2b7ff015	Lisää tekstiä leikepöydän sisältämän tekstin alle.
+871a8fb3	Tyhjennä leikepöytä
+5ed811e7	Poistaa leikepöydällä olevan sisällön, esimerkiksi salasanan.
+69fdeda6	Järjestä kopioitu teksti
+c6a7a7f7	Poistaa muotoilun, ylimääräiset välilyönnit ja tyhjät rivit leikepöydän tekstistä.
+046aff35	Tallenna kopioitu teksti muistiinpanoksi
+c5bd91e3	Luo muistiinpano leikepöydän tekstistä.
+b6b63293	Lue tiedoston tiedot
+4239f754	Tiedoston tai kansior koon, tyypin ja päivämäärät valtuutetussa kansiossa.
+f973c238	Mittaa kansio
+0f1054cb	Kansion koko, tiedostomäärä ja suurimmat alikansiot.
+be490628	Laske tiedostot tyypin mukaan
+edabee43	Kuinka monta tiedostoa kussakin tyypissä kansiossa on ja niiden koko.
+77909548	Etsi duplikaatit
+d9ceae09	Tiedostot, joilla on täsmälleen sama sisältö valtuutetuissa kansioissa.
+b199a283	Etsi tietyn tyyppisiä tiedostoja
+dca5f63c	Tiedostot, joilla on pääte kuten pdf tai jpg valtuutetuissa kansioissa, uusimmat ensin.
+d4cdabac	Etsi vanhoja tiedostoja
+6b70ea9a	Tiedostot, jotka eivät ole muuttuneet pitkään aikaan, suurimmat ensin.
+4bf43a1e	Etsi tyhjät kansiot
+0577f0d4	Kansiot, joissa ei ole sisältöä valtuutetuissa kansioissa.
+365d3b77	Hae tiedostosta
+062607db	Tekstitiedoston rivit, jotka sisältävät joitakin sanoja.
+255fe0e2	Lue taulukko
+a9992c29	CSV-tiedoston sarakkeet, rivimäärä ja ensimmäiset rivit.
+c1dfc6b5	Vertaile kahta tiedostoa
+15eb4df3	Rivit, jotka eroavat kahden tekst tiedoston välillä.
+7b40c027	Laske tiedoston tarkistussumma
+cbaa35b8	SHA-256-tarkistussumma, latauksen tarkistamiseen.
+0ac9c1c3	Lisää dokumenttiin
+01f48c41	Lisää teksti dokumenttiin kansiossa Documents, NEXUS.
+97d442d4	Kopioi tiedosto varmuuskopiona
+242f3afe	Luo kopio tiedoston viereen päivämäärällä nimessä.
+7fdfaa16	Pakkaa ZIP-muotoon
+5b81a6a6	Pakkaa tiedosto tai kansio ZIP-muotoon sen viereen. Mitään ei korvataan.
+4c9ad327	Purkaa ZIP
+9da33b0d	Purkaa ZIP uuteen kansioon sen viereen. Ohjelmia sisällä ei käynnistetä.
+730cc53a	Järjestä kansio
+794b5fe5	Siirtää kansion tiedostot alikansioihin kuvien, dokumenttien, musiikin jne. mukaan. Mitään ei poisteta tai korvataan.
+6214a55c	Näytä tiedosto kansiossa
+c22bc113	Avaa Selain valitulla tiedostolla.
+0d205d52	Muokkaa muistiinpanoa
+68c55fe1	Anna muistiinpanolle uusi otsikko tai teksti.
+b3eeda93	Luo useita tehtäviä
+75d272ad	Lisää yksi tehtävä jokaiselle tekstin riville.
+c412472d	Nimeä tehtävä uudelleen
+dc8a4c36	Anna tehtävälle uusi otsikko.
+9026cca4	Aseta tehtävälle aika
+18f49823	Aseta tai poista tehtävän aika.
+1a661ebb	Merkitse tehtävä työstettäväksi.
+d23d6f6d	Näytä määräaikaiset tehtävät
+40fc2b76	Avaa myöhäiset tai tänään määräaikaiset tehtävät.
+86e2bf6b	Hae tehtäviä
+081df2bb	Tehtävät, joiden otsikko tai tiedot sisältävät joitakin sanoja.
+da08f6ae	Tiivistä tehtävät
+ad6906af	Kuinka monta tehtävää on avoinna, myöhässä ja suoritettu tällä viikolla.
+585d8332	Poista suoritetut tehtävät
+7a9c0d72	Poistaa pysyvästi kaikki suoritetut ja peruutetut tehtävät.
+d8bc094f	Siirrä muistutus
+5b95bba0	Siirrä muistutusta muutamalla minuutilla eteenpäin.
+8c8262dd	Lopeta keskittymissessio
+ae6fb482	Lopeta käynnissä oleva keskittymissessio aikaisemmin.
+3ac2f201	Näytä tallennetut kehotteet
+87feb509	Käyttäjän tallennettujen kehotteiden otsikot.
+b59e33cf	Tallenna kehotte
+1c9b8e3d	Tallenna kehotte myöhempää käyttöä varten. Se ilmestyy sitten / merkinnän kenttään.
+27aeac66	Näytä muistetut tiedot
+590835c0	Kaikki, mitä NEXUS pyydettiin muistamaan.
+b8400616	Näytä tallennetut viestit
+c9391314	Viestit, jotka käyttäjä on merkinnyt tähdellä.
+3e41fbf9	Lue, miten NEXUSa käytetään
+f0783ab7	Viestit, päivinä peräkkäin, sanat, keskittymisaika ja eniten käytetyt mallit.
+b3280e2d	Näytä keskustelut
+6f07b627	Viimeisimmät keskustelut niiden tunnisteilla.
+b487a6bf	Nimeä keskustelu uudelleen
+49c5d128	Antaa keskustelulle uuden otsikon.
+7670eec6	Kiinnitä keskustelu
+25bad7e8	Pitää keskustelun listan yläosassa tai lopettaa se.
+1ad0e010	Siirrä keskustelu kansioon
+e61d73ea	Järjestää keskustelun kansioon listassa. Tyhjä nimi poistaa sen kansiosta.
+0c7d3c38	Poista keskustelu
+78764321	Poistaa keskustelun ja sen viestit pysyvästi.
+18235bd7	Tallenna keskustelu muistiinpanoksi
+e6b1c575	Kopioi kaikki keskustelun viestit uuteen muistiinpanoon.
+afbc50d2	Avaa NEXUS-asetukset
+05084212	Avaa yksi NEXUS-asetusten sivu.
+93ba7bde	Avaa NEXUS-työkalu
+d6190f2a	Avaa yksi NEXUS-näkymä.
+4278639f	Muuta NEXUSin kokoa
+7a72e62f	Aseta NEXUSin zoomaus, tekstin koko tai kuvakkeen koko prosentteina.
+9cbbf0fe	Näytä tai piilota kortti
+07100c49	Näyttää tai piilottaa yhden NEXUS-näytön kortin.
+3bd1cfde	Kytke äänekäs lukeminen päälle tai pois päältä
+01c915d0	Sallii NEXUSin puhua vastauksensa tai pitää sen hiljaa, ja asettaa nopeuden. Vain kun käyttäjä pyytää äänen kytkemistä päälle/pois päältä tai nopeuden muuttamista, ei kun pyydetään kieltä.
+f5c0554f	Muuta tapa, jolla NEXUS vastaa
+00aef3ab	Valitsee kaikkien seuraavien vastausten tyylin.
+a255680e	Vaihda NEXUSin kieli
+77d974c1	Vaihda ohjelman valikot ja painikkeet toiseen yli 200 kielestä. Vain kun käyttäjä pyytää valikoita tai käyttöliittymää. Ei koskaan kun he haluavat vastauksen tai puheen tietyssä kielessä: vastaa vain siinä.
+fa4f8260	Muuta saavutettavuusasetus
+0fb5af4a	Kytkee NEXUSin saavutettavuusavun päälle tai pois päältä.
+bea3b39e	Kytkee NEXUS-ilmoitukset päälle tai pois päältä
+aca15e09	Määrittää, näyttääkö NEXUS Windows-ilmoituksia ja toittaako hiljaisia ääniä.
+945c2be4	Aseta kaupunki sääennusteeseen
+857424e2	Kaupunki, jota käytetään sääennusteessa. Nimi lähetetään Open-Meteoon.
+b457ff79	Pysäytä puhuminen
+48154e2a	Hiljentää NEXUSin äänen välittömästi.
+b11a2886	Tarkista uusi NEXUS
+500e38df	Kysyy GitHubilta, onko NEXUSin uudempi versio olemassa.
+09985d5b	Lue NEXUSista
+eee6c01e	NEXUSin versio, toimintojen ja oikopolkujen määrä sekä tärkeimmät asetukset.
+c7189025	Lista AI-mallit
+1e736de6	Yhdistetyt palveluntarjoajat ja tällä tietokoneella tunnetut mallit.
+12537912	Lue ikkuna
+a62287fd	Kaikki ohjelman ikkunan sisältö: sen tekstit, kentät, painikkeet ja linkit numeroineen. Lue se ennen kuin painat tai täytät jotain, ja uudelleen sen jälkeen, kun ikkuna on muuttunut.
+e0ddb2e2	Lue näyttö
+aa906473	Kaikki näytöllä näkyvät sanat, tunnistettu kuvasta tällä tietokoneella. Ohjelmille, jotka eivät voi lukea_ikkunaa, ei voi lukea.
+dc2c566c	Etsi jotain näytöltä
+a4be05df	Ilmoittaa, missä painike tai sanat sijaitsevat pikseleinä.
+eaaacd0c	Lue, mikä ikkuna on etualalla
+516fc9ac	Otsikko, ohjelma, koko ja ikkunan sijainti, jossa käyttäjä työskentelee.
+8596c62e	Lue valittu teksti
+79e326e3	Teksti, jonka käyttäjä on merkinnyt toisessa ohjelmassa.
+dd44254b	Lue osoittimen alla oleva
+ae982707	Kohdan nimi ja tyyppi, johon hiiri osoittaa.
+be3c4ad2	Odota, kunnes jokin ilmestyy
+5caba048	Odota, kunnes ikkunassa näkyy painike tai sanat.
+cd70a541	Odota hetki
+94b05e7b	Ei tee mitään muutaman sekunnin ajan, esimerkiksi kun ohjelma käynnistyy.
+febe9c1e	Paina painiketta tai linkkiä
+3a26ffd2	Paina jotakin ikkunassa nimensä tai numeronsa perusteella read_windowista.
+24bd83cb	Paina joitakin sanoja näytöllä
+f2287bdb	Paina paikkaa, jossa sanat näkyvät, ohjelmissa joita read_window ei voi lukea.
+b8e2e8a7	Paina kohtaa näytöllä
+ac5ccbeb	Paina paikkaa pikseleinä, kuten find_on_screen kertoo.
+8d2ca44d	Liikuta hiiren osoitinta
+f837d167	Siirrä osoitin pikselikohtaan, esimerkiksi työkaluvihjeen näyttämiseksi.
+3a5ee0ed	Vedä hiirellä
+9891c011	Pitää hiiren painiketta yhdessä paikassa ja vapauttaa toisessa, siirtääkseen, merkitäkseen tai piirräkseen jotain.
+25dca54c	Selaa
+69922f91	Selaa ikkunassa.
+967c9650	Kirjoita teksti
+5930fb0d	Kirjoittaa tekstiä toisessa ohjelmassa olevassa kursoreissa.
+f8e29cac	Lisää tai korvaa tekstiä
+5d5f2ac2	Sijoittaa tekstin kerralla kursoriin tai merkityn tekstin tilalle. Parempaa kuin kirjoittaminen useampaa lausetta.
+53e7f5c8	Täytä kenttä
+249e5c7a	Kirjoittaa kenttään ikkunassa, joka on määritetty nimen tai numeron perusteella read_windowista.
+f013b212	Täytä lomake
+9517aea6	Täyttää useita kenttiä. Yksi rivi jokaiselle, kuten Nimi: Ann.
+e24fe528	Paina näppäimiä
+0917223f	Paina näppäintä tai yhdistelmää ikkunassa, kuten Enter, Tab, Escape, F5 tai Ctrl+Shift+T.
+aeb9aa08	Käytä tavallista komentoa
+e817700b	Suorittaa komennon, jota lähes jokaisessa ohjelmassa tai selaimessa on: kopioi, liitä, peruuta, tallenna, hae, välilehdet, takaisin, päivitä jne.
+0b664035	Valitse pudotusvalikosta
+5ca2737b	Avaa pudotusvalikon ikkunassa ja valitsee merkinnän.
+bd32aec9	Aseta valintaruutu
+e3edb3c5	Kytkee valintaruudun tai kytkimen ikkunassa päälle tai pois päältä.
+f90bb5da	Käytä valikkoa
+ce6238d9	Kulkee ohjelman valikoita, kuten Tiedosto > Tallenna nimellä.
+c8c8abc9	Näytä missä jokin on
+7420b44d	Piirtää kehikon painikkeen tai sanojen ympärille, näyttää käyttäjälle mihin painaa.
+318659d9	Piirrä ruudulle
+2e4c8f7b	Piirtää kehikon, ympyrän, nuolen, viivan tai lyhyen tekstin kaiken päälle. Se katoaa itsestään ja klikkaukset menevät sen läpi.
+ef5d66b1	Poista piirrokset
+94863504	Poistaa kaiken, mitä NEXUS on piirtanut ruudulle.
+0aa7e3dc	Hae valitusta tekstistä verkossa
+64a61d08	Avaa verkkohaku käyttäjän merkitsemalle tekstille.
+ff93f949	Lue valittu teksti ääneen
+d4eefa80	Sanoe käyttäjän merkitsemalle teksti toisessa ohjelmassa.
+f5f88c1a	Tallenna valittu teksti muistiinpanoksi
+98586920	Tee muistiinpano käyttäjän merkitsemalle tekstille.
+e39c6e9d	Siirrä ikkuna
+713e2a5d	Aseta ikkunan vasen yläkulma pikseleihin.
+62a8a1d9	Järjestele kaikki ikkunat
+24bf7d80	Aseta kaikki avoimet ikkunat vierekkäin ja allekkain.
+d9b07570	Minimoi muut ikkunat
+79e1f551	Jätä auki vain yksi ikkuna ja minimoi loput.
+31f4e669	Sulje ohjelman kaikki ikkunat
+2624d7c7	Pyydä ohjelman jokainen ikkuna sulkumaan.
+423919c2	Tee ikkunasta läpinäkyvä
+fc2dfffb	Anna ikkunan takana oleva loistaa läpi. 0 tekee siitä uudelleen kiinteän.
+6a00788f	Sulje virtuaalinen työpöytä
+6d734726	Sulkee nykyisen virtuaalisen työpöydän. Sen ikkunat siirtyvät seuraavalle.
+6be6cb29	Avaa Start-valikko
+e9443a90	Avaa tai sulkee Start-valikon.
+e9faed76	Avaa emojivalitsin
+f0529ebe	Avaa ikkunan emojien, symbolien ja kuvien kanssa Windowsissa.
+f451552e	Valitse näytöjen käyttö
+87c01d18	Avaa valinta yhden, molempien tai laajennetun näytön välillä.
+711cff04	Ota kuva yhdestä ikkunasta
+2c6c821f	Tallenna kuva yksittäisestä ikkunasta Kuvat-kansioon, NEXUS.
+f33098be	Lista ohjelmien äänenvoimakkuudet
+c8f8333c	Ohjelmat, jotka käyttävät kaiutinta, omalla äänenvoimakkuudellaan.
+f92a864d	Vaihda yhden ohjelman äänenvoimakkuus
+9ea5d6b0	Tekee yhdestä ohjelmasta äänekkäämmän tai hiljaisemman.
+14b5789c	Vaimenna yksi ohjelma
+fee7611d	Hiljentää yhden ohjelman tai antaa sen kuulua uudelleen.
+57e6d1d9	Lue mitä soi
+2b72f118	Soivan musiikin tai videon otsikko, artisti ja sijainti.
+70b58de8	Siirrä tehtäväpalkin painikkeet
+92725ad0	Sijoittaa tehtäväpalkin painikkeet vasemmalle tai keskelle.
+c21ae19f	Näytä tai piilota tiedostopäätteet
+30d4d1ad	Määrittää, näyttääkö Explorer päätteet, kuten .docx.
+97ef5236	Näytä tai piilota piilotetut tiedostot
+33c6ca3b	Määrittää, näyttääkö Explorer piilotetut tiedostot.
+37e5636e	Muuta hiiren nopeutta
+abaaa937	Tekee hiiren osoittimesta nopeamman tai hitaamman.
+4cb332b3	Vaihda hiiren painikkeet
+36399abf	Vaihtaa vasemman ja oikean hiiren painikkeen vasemmanpuoleisille, tai palauttaa ne.
+0309dd77	Laita linkki työpöydälle
+64bb39c0	Luo linkki verkkosivulle työpöydälle.
+e3e88657	Lue päivämäärä ja aika
+a654cdfc	Päivämäärä, aika, aikavyöhyke ja kalenteriviikko.
+9d630e78	Anna käyttäjän valita tiedosto
+7139b7f1	Avaa Windowsin tiedostovalintaikkunan. Valittu tiedosto luetaan ja sitä voidaan käyttää loput istunnon ajan.
+ef6489ee	Anna käyttäjän valita kansio
+1b7e9dfb	Avaa Windowsin kansioikkunan. NEXUS voi sitten käyttää valitun kansion tiedostoja.
+3db45afb	Luo Word-dokumentti
+049fcc92	Kirjoittaa Word-tiedoston Markdownista otsikoilla, listoilla ja taulukoilla Dokumentteihin, NEXUS.
+111cea19	Luo Excel-taulukko
+2b86784b	Luo Excel-tiedosto riveistä, jotka on erotettu riveillä ja puolipisteillä, tai Markdown-taulukosta. Rivi # Nimi aloittaa uuden taulun, ja = aloittaa kaavan.
+52f9dc21	Luo PowerPoint-esitys
+c2e72ab5	Luo diaesityksiä Markdownista. Jokainen otsikko # tai ## aloittaa dian.
+7fb986cc	Luo PDF
+b8dbe64e	Luo PDF Markdownista otsikoilla, listoilla ja taulukoilla tiedostoihin Documents, NEXUS.
+411b5491	Luo tekst tiedosto
+b3d49354	Luo tekst tiedosto minkä tahansa vaarattoman tyyppisenä, kuten json, xml, yaml, svg, tex, ics tai srt. Ohjelmat ja skriptit hylätään.
+0e6f0428	Muunna asiakirja
+0664171e	Luo minkä tahansa luettavan asiakirjan uudelleen Wordina, PDF:nä, HTML:nä, Markdownina, tekstinä, Excelinä tai CSV:nä sen vieressä.
+3c9a29b8	Lue taulukko
+319d38cc	Yksi taulukon rivi Excel- tai OpenDocument-tiedostossa, kaikkien taulujen nimillä.
+4afbf8ee	Tiivistä sarake
+f179ee4f	Laske, keskiarvo, pienin ja suurin luku taulukossa tai CSV-tiedostossa.
+8d615e58	Korvaa sanoja tiedostossa
+13d40b2b	Korvaa sanoja tekst tiedostossa luomalla sen kopion.
+4d3b34b8	Lisää tiedostoon
+d7e939ea	Lisää teksti tekst tiedoston loppuun valtuutetussa kansiossa.
+f556593c	Nimeä useita tiedostoja uudelleen
+91d9ff43	Korvaa osan tiedostojen nimistä kansiossa. Mitään ei korvata.
+8917e50f	Listaa, mitä arkistossa on
+99864fbe	Tiedostojen nimet ja koot ZIP-tiedostossa.
+781bdef8	Lue tiedosto arkistosta
+e42d9f88	Lue yksi tiedosto ZIP-tiedostosta ilman purkamista.
+f9d91b4c	Liitä PDF-tiedostot
+273c2aca	Aseta useat PDF-tiedostot peräkkäin uuteen. Yksi polku riviä kohden.
+d6f9475e	Poista sivuja PDF-tiedostosta
+f89f7b10	Kirjoita PDF-tiedoston sivuja uuteen tiedostoon.
+b8b7fe07	Käännä PDF-tiedoston sivut
+c43042aa	Käännä kaikki PDF-tiedoston sivut ja kirjoita uusi tiedosto.
+57494299	Laske PDF-tiedoston sivut
+1e55141f	PDF-tiedoston sivumäärä.
+ecfac3b0	Lisää kuvia PDF-tiedostoon
+0a4ec024	Luo PDF-tiedosto yhdellä kuvalla jokaisella sivulla. Yksi polku riviä kohden.
+91f9d2e1	Lue teksti kuvasta
+fcc92aa7	Tunnistaa sanat kuvasta, skannauksesta tai kuvakaappauksesta tällä tietokoneella.
+41595e35	Lue kuvan tiedot
+df75fc64	Kuvan leveys, korkeus ja koko.
+a1a1dd45	Muunna kuva
+4033fbbb	Kirjoita kuva uudelleen png-, jpg-, bmp-, tiff- tai gif-muodossa. Lukee myös HEIC-kuvia, jos Windows pystyy.
+c28618c8	Muuta kuvan kokoa
+0ef818cd	Luo pienempi tai suurempi kopio kuvasta.
+037e933f	Käännä kuva
+00540977	Luo käännetty kopio kuvasta.
+5217723f	Leikkaa kuvan osa
+06fd4680	Tallenna kuvan osa uuteen tiedostoon.
+300f9d70	Tallenna äänitys
+be15079e	Muunna puhe äänitiedostosta tai videotiedostosta tekstiin, valitsemalla puheentunnistuksen asetuksista.
+132719bc	Valmistele WhatsApp-viesti
+a9ed144e	Avaa WhatsApp viestillä. Käyttäjä lähettää sen.
+7ea81559	Valmistele tekstiviesti
+6b71db07	Avaa tekstiviestiohjelma viestillä. Käyttäjä lähettää sen.
+878c3ec1	Valmistele puhelu
+52c88f3d	Avaa Windowsin puhelinohjelma numerolla. Käyttäjä aloittaa puhelun.
+766976fb	Siirrä tapahtuma toiseen kalenteriohjelmaan
+bd6919df	Avaa tapahtuma Outlookissa tai toisessa Windowsin kalenteriohjelmassa, johon käyttäjä tallentaa sen. Vain jos käyttäjä nimeää tällaisen ohjelman. Muuten käytä create_event.
+07286c78	Luo yhteystiedot
+24a5d38c	Luo yhteystiedosto ja avaa se, jotta se voidaan tallentaa.
+e34c3db8	Hae verkkosivustolla
+57cb87e0	Avaa tunnetun sivuston haku selaimessa.
+1aeeee5a	Avaa verkkosovellus
+f4ae910e	Avaa tunnetun verkkosovelluksen tai uuden tyhjän dokumentin siinä.
+31b2a9f9	Aloita puhekeskustelu
+44554e2c	Avaa pieni ikkuna, jossa NEXUS kuuntelee ja vastaa ääneen.
+951488ca	Ota kokousmuistiinpanot
+f10a24c4	Kirjoittaa ylös puhelun, kokouksen tai oppitunnin aikana sanotut asiat mikrofonista ja tietokoneen äänestä, ja tiivistää ne lopetettaessa. Käytä lopetusta päättääksesi.
+124aecf2	Säädä NEXUSin ikkuna
+31a9407e	Siirrä sivupalkki vasemmalle, oikealle tai anna sen olla vapaa, tai aseta kaikki kortit takaisin paikoilleen.
+b6ad6719	Vaihda tekoälymalli
+99c37e07	Vaihda vastaamisen malli osan nimensä mukaan.
+1cfecbb7	Kytke automaattinen mallinvaihto päälle tai pois päältä
+9ad2c23e	Päätä, vastaako toinen malli, jos valittu ei voi.
+16a1f6fa	Vaihda sivupalkki
+acc606d8	Tee NEXUSin sivupalkki leveäksi tai kapeaksi.
+7cf2e5ef	Selkeä taivas
+82a4ba39	Pilvinen
+ec159250	Pilvinen
+047e09df	Sumu
+8e2c1e4d	Sadekehä
+09d001f3	Sade
+04b0f712	Lumi
+77b394c8	Sateet
+e135e0f1	Lumisateet
+851893f2	Ukkosmyrsky
+cc200e59	Tuntematon
+9232fda1	Tallennustila lähes täynnä
+327fa1ae	Tallennustila täyttyy
+03228ef9	Muisti lähes täynnä
+6e363a91	Muistin käyttö on korkea
+a4346501	Prosessori on erittäin kiireinen
+fd9aa960	Akku on vähissä
+3fca2efb	Tietokone on kuuma
+da1824f1	Käynnistys uudelleen auttaisi
+190d4dbb	Roskakori voi tyhjentää
+67751f62	Keskittymissessio aloitettu
+884a395f	Keskittymissessio päättynyt
+ccb7e1a4	Lue järjestelmän tila
+d6b70e5f	Lista ajossa olevat ohjelmat
+bbcfff6c	Avaa kalenteri
+cd7294c1	Etsi tiedostoja
+53c0467c	Avaa tiedosto
+dba6ac72	Luo muistiinpano
+ef84df6b	Luo tehtävä
+e55b3b13	Listaa tehtävät
+040ec436	Suorita tehtävä
+18ad97b8	Luo muistutus
+c59f267c	Kirjoita asiakirja
+cfd2091e	Suorita työnkulku
+24453b09	Poista tiedosto
+088d7200	Tämän tietokoneen nykyiset CPU-, muisti-, levy-, akku-, verkko- ja käyntiaikaluettelot. Käytä sitä mihin tahansa kysymykseen tietokoneen toiminnasta.
+b0d3d4b5	Ajossa olevat ohjelmat CPU- ja muistinkulutuksellaan, suurimmasta muistinkulutukseen ensin.
+8e5d9cdf	Avaa asennettu sovellus Käynnistysvalikosta.
+706f11c3	Avaa verkkosivu oletusselaimessa.
+b52a00e7	Näyttää NEXUS-kalenterin tehtävillä ja muistutuksilla.
+d44af8ec	Etsii tiedostoja nimellä kansioissa, jotka oletuksellisesti sallit.
+970338bd	Hakee asiakirjojen tekstiä kansioissa, jotka oletuksellisesti sallit. Palauttaa osumat.
+ef909075	Lukee tekstin, koodin, PDF- tai Word-tiedoston sallitussa kansiossa.
+c2606425	Avaa tiedoston sen oletussovelluksessa. Ohjelmat ja skriptit kieltäydytään.
+c6b41f28	Tallenna muistiinpano NEXUSiin.
+eb638be6	Lisää tehtävä missioaikajanalle.
+7d7d6e57	Listaa käyttäjän tehtävät niiden tunnisteilla ja tiloilla.
+c45a3cea	Merkitsee tehtävän suoritetuksi.
+0903123d	Luo muistutuksen, joka näyttää Windows-ilmoituksen annetussa ajassa.
+0d43e5ee	Luo uuden dokumentin NEXUS-kansioon Dokumentit-kansiossa. Olemassa olevia tiedostoja ei koskaan korvata.
+66dbddf5	Suorittaa yhden käyttäjän tallentamista työnkulkua nimellä.
+0dc54fd8	Siirtää tiedoston Roskakoriin.
+37ff9bf7	Hyvin pieni ja nopea. Sopii lyhyille kysymyksille.
+9c7bc964	Nopea yleisavustaja, joka voi käyttää työpöytätyökaluja.
+f4667ea4	Vahva päättelykyky ja matematiikka koolleen nähden.
+871e1e70	Pieni monikielinen malli, joka lukee kuvia.
+867d7aad	Tiivis avustaja kuvankäsittelyllä ja työkaluilla.
+691b6c44	Tasapainoinen: työkalut, kuvat, koodi ja monet kielet.
+e18d7d5e	Mukava kirjoittaminen ja kuvankäsittely. Ei voi käyttää työpöytätyökaluja.
+9a59e38e	Tehokas uudempi Gemma kuvien ja työkalujen kanssa.
+52f82a3d	Laadukkaammat vastaukset. Vaatii tehokkaan tietokoneen.
+9289729f	Vahva päättelykyky ja koodaus.
+efed2b2c	Laadukas kirjoittaminen ja kuvien ymmärtäminen.
+328e82ae	Suoritetaan kokonaan näytönohjaimella
+d05f0757	Suoritetaan prosessorilla
+7b8865f7	Suoritetaan prosessorilla, käyttää paljon muistia
+027a3f9c	Vaatii enemmän muistia kuin tällä tietokoneella on
+623c7f5d	Tehtävä suoritettu
+9717ae35	Työnkulku aloitettu
+d0504421	Työnkulku valmis
+07bcf239	Uusi keskustelu aloitettu
+81d72bb9	AI-vastaus vastaanotettu
+41dd92ae	Vastaaminen keskeytetty
+1f7b826c	Keskustelun konteksti päivitetty
+4049a6fc	Malli asennettu
+c00ac2bf	Mallin lataus keskeytetty
+2aacceaa	Malli poistettu
+ac15192b	Ääni asennettu
+639d1671	Kieli parannettu
+4e52cadc	Tehtävä luotu
+7a16e1d1	Kansio valtuutettu
+74884fd3	Varmennus luotu
+0f8fcec7	Varmennus palautettu
+228d76f1	Tiedot tyhjennetty
+a6757b5d	Kalenteri tuotu
+0aa1783f	Paikallinen AI-ajonaika käynnistetty
+02e2824a	Mallitiedosto lisätty
+920d5d9c	Paikallinen AI-ajonaikainen asennettu
+f26b1a52	Kokouksen muistiinpanot aloitettu
+cc559192	Kokouksen muistiinpanot valmiit
+3b99e078	Järjestelmävalvonta aktiivinen
+ef93f211	Herätetty unesta
+86a1de51	Järjestelmäinformaatio päivitetty
+ce0bdf74	Lisäosa lisätty
+ed96531b	AI-malli löydetty ja valittu
+40729b73	AI-palveluntarjoaja yhteydessä
+ee802df5	Päivitys ladattu
+676409df	Päivitys saatavilla
+a41be8c3	Offline-puheentunnistus asennettu
+980ac055	Vaurioitunut data erotettu
+3055a4dc	Korkea CPU-käyttö
+16728147	Korkea muistinkäyttö
+55dd3c28	Vähän levytilaa
+e774d890	Akku heikko
+32bc0ad0	Lue kalenteri
+d02f0168	Käyttäjän tapaamiset ja tapahtumat kahden päivämäärän välillä kaikista NEXUS-kalentereista. Käytä sitä jokaisessa kysymyksessä suunnitelmista, kuten tänään, huomenna tai ensi viikolla.
+3e842db9	Etsi tapahtuma
+e40d3916	Hakee käyttäjän kalentereista sanoja otsikossa, paikassa tai muistiinpanossa.
+980487c5	Etsi vapaa aika
+40a9b6c4	Vapaat tunnit päivän tapahtumien välillä kalenterissa.
+f91f77ab	Lisää tapahtuma
+5b98f10a	Kirjoittaa tapahtuman käyttäjän kalenteriin NEXUSissa.
+5d014549	Poista tapahtuma
+df6437cc	Poistaa tapahtuman käyttäjän omasta kalenterista. Toistuvat tapahtumat poistetaan kokonaan.
+d3ad49bd	Erittäin pieni ja usein virheellinen. Vain tietokoneille, joilla on vähän muistia.
+1707daaa	Nopeat vastaukset monilla kielillä tavallisella kannettavalla tietokoneella.
+2d4225e2	Paremmat vastaukset ja parempi toimintojen käyttö. Tietokoneille 16 GB muistia tai näytönohjaimen kanssa.
+7dda733e	Arki
+ab55c08b	Tieto
+cbf40866	Uutiset
+52f50eae	Koti
+d1d11cf8	Vapaa-aika
+dbc51e80	Työ
+b34b4bef	Raha
+7bef93ba	Kehittäjät
+cd0cf113	Palvelimet
+de9c06c8	Ohjelmat
+a1f3dd10	Wikipedia
+ecfe9578	Hakee Wikipediaa millä tahansa kielellä ja kertoo, mitä tapahtui tiettynä päivänä historiassa.
+cebbdd9a	Hae Wikipediaa
+78ecd07d	Etsii artikkeleita englanninkielisestä Wikipediasta lyhyellä tiivistelmällä.
+c379fce1	Mitä tapahtui tänään
+41720ade	Tärkeitä historiallisia tapahtumia vuoden päivämäärällä.
+d9d036b1	Kirjat
+bc4bcc35	Etsii kirjoja, tekijöitä ja vuosia Open Librarysta sekä ilmaisia äänikirjoja LibriVoxista.
+b0147df0	Etsi kirjoja
+b0bffbc6	Etsii kirjoja nimellä, tekijällä tai aiheella.
+3fbb04e0	Etsi ilmaisia äänikirjoja
+d037fa22	Etsii ilmaisia äänikirjoja, jotka vapaaehtoiset ovat lukeneet ääneen.
+bace9260	Tieteelliset artikkelit
+043ba4c8	Etsii tieteellisiä artikkeleita tekijöineen ja linkeineen Crossrefissä ja Europe PMC:ssä.
+e3dd2009	Etsi artikkeleita
+b24d4804	Etsii tieteellisiä artikkeleita mistä tahansa aiheesta.
+8fb818f8	Etsi lääketieteellisiä artikkeleita
+e85e82e1	Etsii artikkeleita lääketieteestä ja biologiasta tiivistelmillään.
+3b0abd79	Sanat ja runot
+c5b738e2	Synonyymit, vastakohtaisuudet, runot ja sanat, jotka sopivat merkitykseen, englanniksi.
+b92b1078	Etsi synonyymejä
+e2bf4f47	Sanoja samalla tai samankaltaisella merkityksellä.
+5062452c	Etsi vastakohtia
+4bd58935	Sanoja vastakkaisella merkityksellä.
+c6914d06	Etsi assonansseja
+c5fd764a	Sanoja, jotka assonanssoivat.
+986cc064	Etsi sana merkitykselle
+4fe22f2f	Sana, jota etsit, kuvauksen perusteella.
+55d54d8f	Kääntäjä
+f8634350	Kääntää lyhyitä tekstejä moniin kieliin MyMemoryn avulla, myös kun tekoälymalli ei tunne kieltä hyvin.
+a412eafc	Käännä MyMemoryn avulla
+ab0a7618	Kääntää lyhyen tekstin, enintään 500 kirjainta.
+55913b33	Eläimet ja kasvit
+bb0a916e	Nimet, suvut ja kuvat eläimistä ja kasveista iNaturalistista.
+243b4f99	Etsi eläin tai kasvi
+57e3c86b	Yleiset ja tieteelliset nimet, havaintojen määrä ja lyhyt teksti.
+3436d982	Maat numeroina
+61b4af45	Väestö, talous, elinajanodote ja enemmän jokaiselle maalle Maailmanpankilta.
+cce100fb	Maan numerot
+5a81df50	Yksi maasta viime vuosina.
+39b6eb2d	Raamattu
+a887b55b	Lukee Raamatun jakeita ja lukuja useilla käännöksillä.
+371c5b8c	Lue Raamatun kohta
+d4a64bf3	Jakeen tai luvun teksti.
+428be4a0	Koraani
+781cdd67	Lukee Koraanin jakeita arabian kielellä ja käännöksellä.
+a9993c80	Lue Koraanin jake
+9bfb7719	Yhden jakeen teksti.
+91fb442a	Taide
+2cb0782a	Taideteoksia taiteilijalla ja vuodella Art Institute of Chicago -museosta.
+ed4dd808	Etsi taideteoksia
+419be4d2	Etsii maalauksia ja muita teoksia taiteilijan, otsikon tai aiheen mukaan.
+eebe77c0	Teknologian uutiset
+bc387346	Mitä teknologiaan liittyvät lukevat: Hacker News ja DEV.
+48bd97e0	Lue Hacker Newsin etusivu
+1c1da77a	Tämän päivän luetuimmat teknologian tarinat.
+9468af8c	Hae teknologian tarinoita
+2f4e6433	Etsii tarinoita ja keskusteluja teknologiasta.
+47076a29	Etsi artikkeleita kehittäjille
+ef2890e6	Uusia artikkeleita DEVissä aiheesta.
+c1c43225	Avaruus
+7aa5823c	Rakettilaukaisut, avaruusuutiset ja avaruusaseman sijainti.
+4445ada2	Lue avaruusuutisia
+3190ad23	Viimeisimmät artikkelit avaruuslennoista.
+a732b7fb	Seuraavat rakettilaukaisut
+39740cf4	Maailman seuraavat rakettilaukaisut.
+e2ad92a9	Missä avaruusasema on
+dec1b995	Kansainvälisen avaruusaseman sijainti, korkeus ja nopeus.
+85232ea9	Maanjäristykset
+d9c1a766	Viimeisimmät maanjäristykset maailmalla, USGS:n raportointi.
+c33ffc5c	Viimeisimmät maanjäristykset
+db160344	Viimeisten päivien maanjäristykset, uusimmat ensin.
+1ea50394	Reseptit
+f1b16994	Reseptit ympäri maailmaa ainesosilla ja ohjeilla.
+d919c9f1	Etsi resepti
+600c29ff	Etsi reseptejä ruokalajin nimellä.
+5131c78e	Ehdotus ruokalajista
+61d53fd5	Satunnainen resepti niille, jotka eivät tiedä mitä valmistaa.
+1e4b5eb5	Valmista ainesosalla
+866ba05b	Ruokalajit, jotka käyttävät ainesosaa.
+b557c263	Ruoka-aineet
+b9e592d9	Ainesosat, ravintoarvot ja Nutri-Score pakatulle ruoalle, viivakoodin avulla, Open Food Factsista.
+942e4bef	Hae ruoka-aine
+a3d1877c	Tuotteen ainesosat ja ravintoarvot viivakoodin avulla.
+7eb9f802	Musiikki ja podcastit
+ad34f4a7	Etsii kappaleita, albumeja ja podcasteja Apple-katalogista.
+62a04824	Etsi kappaleita
+7080a35f	Kappaleet nimellä tai artistilla, albumilla ja vuodella.
+5a879a33	Etsi podcasteja
+0fe713f4	Podcastit aiheesta.
+5675f954	Radio
+770e0f9f	Yli 50 000 radiokanavaa maailmalta, toistuu selaimessasi.
+7bb91dca	Etsi radiokanavia
+b48ad6a9	Etsii radiokanavia nimellä.
+6fe4297b	Maakohtaiset radiokanavat
+56e61833	Maakohtaiset suosituimmat radiokanavat.
+aad6b358	TV-sarjat
+a4d8c71e	Sarjat juonillaan, tilansa ja seuraava jakso, TVmaze-palvelusta.
+ba3d854e	Etsi TV-sarja
+d160ec4d	Mitä sarja käsittelee, milloin se on ja miten se on arvioitu.
+9c1f25de	Seuraava ja viimeinen jakso
+d3733a51	Sarjan viimeinen ja seuraava jakso.
+92f82c07	Videopelit
+1071c3b7	PC-pelien hinnat ja tarjoukset Steamissa ja muissa kaupoissa.
+42a6bcf9	Etsi tarjouksia pelille
+93c08837	PC-pelin halvin hinta.
+cf29479e	Etsi peli Steamista
+7e7c5c88	Etsii pelejä Steam-kaupasta hintoineen.
+fc920d67	Vitsit ja tietokviitit
+53dc11e6	Sopivat vitsit, tietokysymykset, viisaat sanomaleikkeet ja hyödyttömiä faktoja.
+fe662c3c	Kerro vitsi
+c223847e	Sopiva vitsi.
+ea7aee76	Kysy tietokysymyksiä
+27e1c501	Tietokysymyksiä oikeilla ja väärillä vastauksilla. Kysy niitä yksi kerrallaan ja älä paljasta vastausta.
+f26ab581	Lainaa viisaan sanoman
+832c6010	Tunnetun henkilön sanonta.
+e48e33d7	Kerro hyödytön fakta
+d0299af0	Yllättävä fakta.
+15baa96f	Kryptovaluuttojen hinnat
+ef43ba35	Bitcoinin ja tuhansien muiden kolikoiden ajankohtaiset hinnat CoinGeckolta. Tiedoksi.
+03608acc	Lue kryptovaluuttahinnat
+6eeaf09a	Nykyinen hinta ja 24 tunnin muutos.
+b0071a7a	Etsi kryptovaluutta
+bd9ea282	Nimi, jonka CoinGecko tunnistaa kryptovaluutalle.
+aacbb2c9	Etätyöt
+4d9debc9	Avoimet paikat, jotka voi tehdä mistä tahansa, Remotivelta.
+ee00dbac	Etsi etätyöpaikkoja
+8e796455	Etsi etätyöpaikkoja ammattialalle.
+b22dd5f2	GitHub
+e6633d07	Etsii projekteja, julkaisuja ja ongelmia GitHubissa. Tokenilla se voi myös kirjoittaa ongelmia.
+7e4e0506	Pääsyn avain
+df148d49	Tarvitaan vain ongelmien kirjoittamiseen ja yksityisten projektien näkemiseen. GitHub, Asetukset, Kehittäjän asetukset, Henkilökohtaiset pääsyn avaimet.
+fbde25ac	Etsi projekteja GitHubissa
+6bb8c839	Etsii lähdekoodiprojekteja.
+6c0a6166	Projektin viimeisin julkaisu
+bf30f92b	Versio, päivämäärä ja huomautukset viimeisimmästä julkaisusta.
+307a610a	Lue projektin ongelmat
+54a79ba8	Projektin avoimet ongelmat.
+1c9fa384	Kirjoita ongelma GitHubissa
+2d68f728	Luo uusi ongelma projektissa. Vaatii tokenin.
+124f4ba5	Koodipaketit
+3972c86b	Pakettien versiot ja kuvaukset JavaScriptille, Pythonille ja Rustille.
+9d92c002	Etsi JavaScript-paketteja
+012dc306	Etsii paketteja npm:stä.
+2da952d2	Etsi Python-paketti
+2e26b0e5	Paketin versio ja kuvaus PyPI:ssä.
+36ca144d	Etsi Rust-paketteja
+b1825707	Etsii paketteja crates.io:sta.
+f6ac2f83	Stack Overflow
+63858f9a	Ohjelmoijien kysymykset ja vastaukset.
+8f3226ed	Hae Stack Overflowsta
+106a24f7	Etsii kysymyksiä ja niiden vastausmäärät.
+df948dd4	Internet-nimet
+78c37503	Kuka on rekisteröinyt internet-nimen, kuinka kauan ja mihin osoitteeseen se johtaa.
+30e7e1aa	Tarkista internet-nimi
+45a667f7	Domainin rekisteröintipäivämäärät ja tila.
+fb790e2d	Tarkista nimen osoite
+e0de1e64	Domainin DNS-tietueet.
+be79dfb0	Lyhyet linkit
+fc6c4634	Luo lyhyt osoite pitkästä is.gd:llä.
+66ee3d7b	Lyhennä linkki
+c32d5b48	Luo lyhyen osoitteen. Pitkä osoite lähetetään is.gd:hen ja tulee julkiseksi.
+76aec480	Postinumerot
+7f5b3fda	Mikä kaupunki kuuluu postinumeroon.
+99a7a8b8	Hae postinumero
+d7346438	Postinumeron kaupunki ja alue.
+cb87b431	Korkeudet ja joet
+5b02fb1b	Korkeus merenpinnan yläpuolella, aallot ja jokien virtaus kartan minkä tahansa pisteen kohdalla, Open-Meteo-palvelusta.
+2c64be33	Korkeus merenpinnan yläpuolella
+e5fba194	Paikan korkeus metreinä.
+533b541f	Aallot rannikolla
+ba124cd0	Aaltojen korkeus ja suunta nyt.
+bd7b8ef7	Paikat kartalla
+d086e00b	Etsii osoitteita ja paikkoja niiden sijainnilla OpenStreetMapissä.
+47ba9456	Etsi paikka
+cd06fe54	Paikan osoite ja sijainti.
+30f020ac	Viestit puhelimeeni
+640085c9	Lähettää viestejä NEXUSista puhelimeesi ilmaisen sovelluksen ntfy avulla. Tili ei tarvita.
+2b6d6fa5	Sinun salaisesi aiheesi
+f65b4450	Asenna sovellus ntfy puhelimeesi, paina plusia ja syötä pitkä sana, jota kukaan ei voi arvata. Syötä sama sana tähän.
+82436d4e	Lähetä viesti puhelimeeni
+5f114359	Lähettää lyhyen viestin käyttäjän omaan puhelimeen.
+888a3b76	Telegram
+5574b4dd	Lähettää viestejä itsellesi tai ryhmään omalla Telegram-botilla.
+c8306daf	Botin tunniste
+9e2d4838	Kirjoita @BotFather Telegramissa, lähetä /newbot ja kopioi tunniste.
+2d38b5bc	Chatin numero
+68ab4f10	Kirjoita ensin bottiisi. @userinfobot kertoo sinulle oman numerosi.
+2258ed1c	Lähetä Telegram-viesti
+748ed404	Lähettää viestin käyttäjän botin kautta.
+c839636f	Discord
+77f93d68	Julkaisee viestejä Discord-palterisi kanavassa.
+10370e46	Webhookin osoite
+355ebf47	Avaa Discordissa kanavan asetukset, Integraatiot, Webhookit ja kopioi osoite.
+72ebb7d0	Julkaise Discordissa
+0ef36088	Julkaisee viestin käyttäjän kanavassa.
+90582dc7	Slack
+f830da7c	Julkaisee viestejä Slack-työskentelyavaruutesi kanavassa.
+6467ecf4	Mene api.slack.com/apps luodaksesi sovelluksen, kytke päälle Incoming Webhooks ja kopioi osoite.
+c906d840	Julkaise Slackissa
+6ac8f76b	Todoist
+3e9e74b0	Lukee ja lisää tehtäviä Todoistiin.
+b72c4cb2	API-token
+52155fa1	Todoist, Asetukset, Integraatiot, Kehittäjä.
+721ae497	Lue Todoist-tehtäväni
+5fa85de4	Käyttäjän avoimet tehtävät Todoistissa.
+d5f82efd	Lisää tehtävä Todoistiin
+4d4ca234	Lisää tehtävän Todoistiin.
+ffaa2524	Notion
+054b5bec	Hakee sivuja Notionista ja lisää muistiinpanoja.
+42e06673	Integraation salaisuus
+16d43b2d	Luo integraatio osoitteessa notion.so/my-integrations ja kopioi sen salaisuus. Jaa sitten sivusi sen kanssa.
+f31a5da1	Sivun tunniste uusille muistiinpanoille
+2c8bc1be	Sivun osoitteen viimeiset 32 merkkiä.
+63fe69e9	Hae Notionista
+7beb977a	Löytää sivut, jotka käyttäjä on jakanut tälle yhteydelle.
+3592cdde	Lisää sivu Notioniin
+6a04f4ca	Lisää sivun valitun sivun alle tekstillä.
+36a11db6	Home Assistant
+bd0dac70	Kotisi valot, pistokkeet, lämmitys ja anturit.
+700560f3	Osoite
+942cfdec	Esimerkiksi http://homeassistant.local:8123
+765ca26f	Pitkäikäinen pääsytunnus
+8c0a7f72	Avaa Home Assistantissa profiilisi, Turvallisuus, Pitkäikäiset pääsytunnukset.
+dda3e6a4	Lue laite kotona
+c2db76e1	Valon, liittimen tai anturin tila käyttäjän kotona.
+6c6c62b6	Lista laitteet kotona
+2056c922	Kaikki laitteet tiloineen.
+2a9fd088	Kytke laite kotona
+501556ed	Kytkee laitteen päälle tai pois päältä.
+7c15fe1e	Zapier, Make ja IFTTT
+b221856b	Aloita omat automaatiosi Zapierissä, Make:ssa, n8n:ssä tai IFTTT:ssä, jotka ulottuvat tuhansiin muihin palveluihin.
+126c56ce	Luo siellä laukaisin tyyppisesti ”Webhook” ja kopioi sen osoite.
+7d64200e	Aloita automaationi
+1d6d7077	Lähettää tekstin automaatioon, jonka käyttäjä on rakentanut.
+ffa34bf9	DeepL
+5452296a	Hyvät käännökset omalla ilmaisella DeepL-avaimellanne.
+35201ffb	DeepL API Ilmainen avain
+082a9440	Luo ilmainen tili deepl.com/pro-api ja kopioi avain.
+795913e9	Käännä DeepL:llä
+32dc3442	Käännä teksti
+a33cfafb	Wolfram Alpha
+03b09a4b	Tarkat vastaukset matematiikassa, fysiikassa ja faktoissa, omalla ilmaisvapaalla avaimellasi.
+df5f2d89	Sovellus-ID
+c8b1f2d7	Luo sovellus LLM API:lle osoitteessa developer.wolframalpha.com ja kopioi Sovellus-ID.
+c436672e	Kysy Wolfram Alphalta
+a623d7b0	Laskee ja vastaa kysymyksiin faktojen avulla.
+9336685e	Opiskelijaavustaja
+22a8befc	Oppimiskomentoja: testaa minut, muistisivut, selitä kuin opettaja, oppisuunnitelma.
+d5e00d09	Testaa minua aiheesta
+b6410212	Luo muistisivuja
+2d93c7fb	Selitä kuin kärsivällinen opettaja
+48308951	Luo oppisuunnitelma
+de5b772a	Tiivistä kokeeseen
+96ffa6e5	Kirjoitusavustaja
+8ad0583d	Tekstikomentoja: korjaa, tee kohteliaaksi, lyhennä, vastaa sähköpostiin.
+ba2df939	Korjaa teksti
+b40f99f0	Tee tekstistä kohtelias
+4a56b842	Lyhennä teksti
+e6bd7a26	Vastaa sähköpostiin
+22cf2e68	Työnhaku
+b64c57a3	Sovellusten komennot: CV, hakemuskirje, harjoiteluhaastattelu.
+d3d0037c	Paranna CV:täni
+482f1058	Kirjoita hakemuskirje
+d61ce834	Harjoittele haastattelua
+8ec4b7fe	Ohjelmointiavustaja
+8608275f	Koodin komennot: tarkista, selitä, testit, löydä virhe.
+543d196a	Tarkista koodi
+c8b606d9	Kirjoita testit
+04e7f201	Löydä virhe
+5bdac40b	Kirjoita hakumalli
+0aa30322	Työ ja suunnittelu
+eeefc10b	Toimistokomennot: pöytäkirja, päätös, suunnitelma, ideat.
+8649ae75	Kirjoita pöytäkirja
+7b63a7a7	Auta minua päättämään
+cdda302c	Suunnittele projekti
+c6ed8519	Kerää ideoita
+85d7453a	Kielikurssit
+aace47a1	Kielen oppimisen komennot: keskustelu, sanasto, korjaukset.
+f4688822	Harjoittele keskustelua
+155c54a7	Opi sanastoa
+ebde1bb3	DeepWiki
+20b746f8	Vastaa kysymyksiin kaikista julkisista GitHub-projekteista.
+16c0b535	Microsoft Learn
+6cb9a4a4	Windowsin, Officen, Azuren ja .NETin virallinen dokumentaatio.
+ffeb30b1	Context7
+6d8e194d	Tuhansien ohjelmistokirjastojen ajantasainen dokumentaatio.
+b0894345	Hugging Face
+b2109eda	Etsii tekoälymalleja, tietojoukkoja ja tutkimusartikkeleita.
+8bd426bf	Exa web-haku
+92a3810a	Hakee tietoa verkosta ja lukee löytämänsä sivut.
+6ac2bd16	Kiwi lennot
+95c1daf0	Etsii lentoja hinnoilla ja varauslinkeillä.
+bd587d20	Trivago hotellit
+0ff3d4df	Etsii hotelleja hinnoilla valitsemillesi päivämäärille.
+f32ff204	AWS-dokumentaatio
+61ac6c48	Amazon Web Servicesin virallinen dokumentaatio.
+9026dadc	Cloudflare-dokumentaatio
+9e318ba3	Cloudflaren virallinen dokumentaatio.
+c3061116	Playwright-selain
+7d05583a	Antaa avustajalle käyttää omaa selaimista: avaa sivuja, klikkaa ja täytä lomakkeita. Vaatii Node.js:n.
+28fd109e	Tiedostopalvelin
+50fec5a1	Lukee ja kirjoittaa tiedostoja valitsemassasi kansiossa. Vaatii Node.js:n.
+06357afd	Kansio
+f49fd418	Avustaja voi lukea ja muuttaa kaiken siinä.
+4ce8c433	Tietokuvio
+f7add3b5	Muistaa ihmiset, asiat ja miten ne liittyvät toisiinsa. Vaatii Node.js:n.
+d4d78d0c	Vaiheittainen ajattelu
+12d589f6	Auttaa mallia käsittelemään vaikeita ongelmia pienissä vaiheissa. Vaatii Node.js:n.
+0ac47ed5	Tuntematon asetussivu.
+7795d265	Nämä yksiköt mittaavat eri asioita.
+57164945	Kyseistä yksikköä ei tunneta. Käytä symboleja kuten km, mi, kg, lb, c, f, l, gb.
+acd29b7d	Käytä päivämääriä muodossa 2026-01-31.
+beca70a0	Se ei ole kansio.
+d64f21a9	Vain yksittäisiä tiedostoja voi siirtää tai kopioida.
+8c3ee828	Tiedosto tällä nimellä on jo olemassa. Mitään ei muutettu.
+96d3227e	Tätä nimeä ei voi käyttää Windowsissa.
+1340a74a	Keskittymissessio kestää 1–240 minuuttia.
+19bb9aa3	Tuo haku ei ole kelvollinen.
+8e4af69c	Kyseinen paikka ei ole kelvollinen.
+b49016c1	Mikä kaupunki on? Pyydä käyttäjältä kaupunki tai anna heidän asettaa se Asetukset, Yleinen.
+eeb4bbcb	Windows ei ole asettanut sähköpostiohjelmaa.
+99e632bd	Kyseinen kansio ei ole vielä olemassa.
+d77a134e	Kyseinen kansio on jo olemassa.
+983d061f	Anna tiedoston täydellinen polku.
+22882aac	Tiedostotyyppiä ei voi muuttaa.
+a1ac69b7	Kyseinen tehtävä ei ole enää olemassa.
+5203b890	Kyseinen muistutus ei ole enää olemassa.
+a7d07659	Ajastin toimii 1–1440 minuutin välillä.
+854c6549	Millään muistutuksella ei ole näitä sanoja.
+bc92d512	Kyseinen muistiinpano ei ole enää olemassa.
+cce2fc02	Tuo ei ole kelvollinen sähköpostiosoite.
+f562ebca	Tuntematon tehtävän tila.
+0f33e947	Valitse tuleva aika.
+a359f997	Tuntematon lista.
+f9548a58	Työnkulku vaatii 1–30 askelta.
+fbbe2354	Odottaminen voi olla enintään tunnin.
+312fe8a7	Kyseinen työnkulku ei ole enää olemassa.
+d9fae5a6	Kyseinen työnkulku on jo käynnissä.
+8f3deae8	Kyseinen kalenteri ei ole enää olemassa.
+e6b181ab	Anna kalenterille nimi.
+76670775	Tämä kalenteri tulee jostain muualta, joten sen tapahtumat muuttuvat siellä. Voit kopioida tapahtuman omaan kalenteriisi.
+43e74f9e	Kyseinen tapahtuma ei ole enää olemassa.
+0c83fc28	Tapahtumalle tarvitaan otsikko.
+b5f5875d	Toisto ei ole ymmärretty.
+0dd9577d	Tiedostossa ei ole tapahtumia. NEXUS lukee .ics-päätteisiä kalenteritiedostoja ja Google Kalenterin .zip-arkiston.
+6b008053	Valitse tiedosto uudelleen.
+72f9855c	Kyseinen ei ole kelvollinen verkkotunnus.
+9a5c6c5a	Käytä osoitetta, joka alkaa https:// tai webcal://.
+bf607b8b	Tämä on kalenterin sivu, ei sen tietoja. Avaa Google Kalenterissa kalenterin asetukset ja kopioi "Secret address in iCal format".
+bbcd93b7	Kyseinen kalenteri on liian suuri.
+7c409df1	Tässä osoitteessa ei ole kalenteria. Sen on johtanut kalenteritietoihin, yleensä .ics-päätteellä.
+1e627aa3	Kyseisellä maalla ei ole vapaapäiviä.
+6af51231	Nämä vapaapäivät ovat jo kalenterissasi.
+2e494542	Paikallinen tila on päällä, joten NEXUS ei lue internetistä.
+9cd7960b	Tämän kalenterin osoite puuttuu. Lisää se uudelleen.
+20002a15	Käytä päivämäärää, kuten 2026-01-31.
+4cea2fbb	Viimeinen päivä on oltava ensimmäisen jälkeen, vuoden sisällä.
+62a76378	Käytä aikaa, kuten 08:30.
+e6dc9376	Kyseinen tekoälypalveluntarjoaja ei ole konfiguroitu.
+653a0818	Ei AI-mallia ole asetettu. Avaa Asetukset, Paikalliset mallit asentaaksesi yhden tai lisää tarjoajan.
+73c7da7d	Käytä muotoa kuten `/remind 10m Stretch`.
+c3adf12c	Kirjoita viesti ensin.
+092391aa	Kyseinen viesti on liian pitkä. Liitä se tiedostona sen sijaan.
+c483b7bb	Odota nykyisen vastauksen päättymistä tai pysäytä se ensin.
+7301fe81	Vain vastausta voi generoida uudelleen.
+67d699b8	Vain omat viestisi voi muokata, eikä ne saa olla tyhjiä.
+831b8ed0	Palvelin vastasi liian hitaasti.
+ef703d97	Keskustelulla ei ole mallia.
+7ea1d1b3	Malli palautti tyhjän vastauksen. Yritä uudelleen tai valitse toinen malli.
+cd438f70	Malli palautti tyhjän vastauksen.
+9ec63b33	Käyttäjä käyttää hiirtä tai näppäimistöä, joten NEXUS ei puuttunut. Kysy ennen jatkamista.
+13494758	Windows ei salli NEXUS:n lukea muita ohjelmia.
+dfe674b6	Windows ei vastannut.
+571f13ac	Kyseinen ohjelma ei vastaa.
+23da97ba	Ei muita ohjelmia auki.
+675d18f0	NEXUS ei toimi tällä tavalla itsenäisesti.
+f538dc1b	Windows ei hyväksynyt syötettä. Ohjelma saattaa suorittaa ylläpitäjänä.
+425fc107	Käyttäjä otti haltuun hiiren tai näppäimistön, joten NEXUS pysähtyi tähän. Kysy jatkamisesta.
+3db69ef8	NEXUS on kyseisen paikan päällä. Se ei toimi itsenäisesti.
+21449e7b	NEXUS sulkee ja muuttaa ikkunoita omilla toimillaan, ei näillä näppäimillä.
+d5653ea4	Kyseinen ohjelma ei näytä sisältöään muille ohjelmille. Kokeile sen sijaan find_on_screen tai read_screen.
+5576957e	Kyseessä on salasana-kenttä. NEXUS ei kirjoita niihin. Käyttäjän on tehtävä se itse.
+b9cc237c	Kyseessä on komentorivi. NEXUS ei kirjoita komentoja.
+4e79de17	Kirjoita yksi rivi jokaiselle kentälle, esim. Nimi: Ann.
+41944bc2	Tuntematon komento.
+0f90c7d9	Anna polku valikosta, esim. Tiedosto > Tallenna nimellä.
+fafe2ee0	Kyseinen ohjelma on suljettu.
+9512fc70	NEXUS ei vedä mitään sinne.
+2a82134d	Näytöllä ei näy tekstiä.
+24478930	Tietoa kyseisestä paikasta ei ole.
+33581776	Kerro, mitkä sanat pitäisi näkyä.
+4688ff9d	Kyseinen keskustelu ei ole enää olemassa.
+a754334f	Keskustelulle tarvitaan otsikko.
+4abf55ed	Kyseinen viesti ei ole enää olemassa.
+63eecac6	Tämä ei näytä kelpoiselta API-avaimelta.
+625f17bb	Tiedot on luotu uudemmalla NEXUS-versiolla. Päivitä NEXUS avataksesi sen.
+a52864c7	Kyseinen tiedosto ei ole käyttökelpoinen NEXUS-varmennus.
+e5f7b2ad	Windows ei hyväksynyt näppäinpainallusta.
+50665f49	Tuntematon mediatiedon toiminto.
+6bd8c6dc	Tällä näytöllä ei voida muuttaa kirkkautta.
+611192ab	Toinen sovellus käyttää leikepöytää.
+9cca2896	Leikepöytää ei ole käytettävissä.
+81c81910	NEXUS ei sulje itseään tällä tavalla.
+90a6da80	Älä sulje.
+d335ce56	Windows kieltäytyi pyynnöstä.
+1d34c696	Windows ei sallinut ruutikuvan ottamista.
+9b2f29ad	Näyttöä ei voitu lukea.
+92402b28	Windows ei salli tämän ikkunan siirtämistä. Se voi toimia ylläpitäjänä.
+5b877b0a	Tuntematon puoli.
+81a97ff2	Yksi näyttö on kytketty.
+1a260dfd	Windows ei salli tämän ikkunan muuttamista.
+54ab3094	Ei ikkunaa edessä.
+b8e6a300	Tuntematon Windows-osa.
+13ae6850	NEXUS ei lopeta tätä ohjelmaa, koska Windows tarvitsee sen.
+f4b33e43	Windows ei salli tämän ohjelman lopettamista.
+2f4213db	Tuntematon virranhallintasuunnitelma.
+cbe51d0c	Tämä tietokone ei tarjoa kyseistä virranhallintasuunnitelmaa. Monilla kannettavilla on vain "tasapainoinen".
+d00e7ae0	Kuvia-kansiota ei voitu löytää.
+7054a998	Tiedosto on suurempi kuin 100 MB.
+9850a974	Kuvasta ei löytynyt tekstiä.
+cd011eeb	Tiedosto on vioittunut eikä sitä voitu lukea.
+b020dbbd	Arkistoa ei voitu lukea.
+9bd5f86a	Tuo näyttää binääritiedostolta, jota NEXUS ei voi lukea.
+c4f37758	Tiedostosta ei löytynyt tekstiä.
+fa1b4cdd	Vain tiedostoja voi liittää.
+4c49837d	Lataus keskeytyi. Yritä uudelleen jatkaaksesi keskeytyneestä.
+14b366ae	Lataus tiedosto ei täsmännyt julkaistuun tarkistussummaan, joten se hylättiin.
+0f2fd213	Valaistusmoottori ei tunne kyseistä mallia.
+29e8d691	Kyseinen malli ei ole tässä tietokoneessa. Voit asentaa sen Asetukset, Paikalliset mallit -kohdasta.
+a9a54177	Tämän tietokoneen tekoälymoottori ei käynnistynyt. Sulje joitakin ohjelmia vapauttaaksesi muistia ja yritä uudelleen.
+bda0b3cc	Tämän tietokoneen tekoälymoottori ei ole käynnissä.
+3848ebcc	Kyseinen malli on jo asettamassa.
+f85a4ff4	Moottori on epätäydellinen.
+e2a91dec	Kyseinen malli ei ole tässä tietokoneessa.
+772d456c	Windows käyttää edelleen moottorin tiedostoa. Yritä hetken kuluttua uudelleen.
+95d8ee43	Palvelimeen ei voitu yhdistää. Tarkista, että se on käynnissä ja että olet verkossa.
+5cebb2c1	Lista on tyhjä.
+296a5253	Kyseinen teksti on liian pitkä QR-koodille.
+e67c591e	Kyseinen tiedosto on liian suuri lukeakseen.
+78c974da	Kyseistä polkua ei voi käyttää.
+3bf884e5	Liian monta tiedostoa tällä nimellä.
+8d6489a9	Tässä ei voi pakata yli 4 GB.
+96f69f45	Kyse ei ole luettavissa oleva ZIP-tiedosto.
+c4962103	Kyseisessä arkissa on liian monta tiedostoa.
+89ba9f94	Kyseinen arkisto yrittää kirjoittaa kansiostaan ulkopuolelle. Ei purkautunut enempää.
+43e524b7	Kyseinen arkisto purkautuu yli 4 GB:n, joten NEXUS pysäytti.
+a3267337	Tiedosto on tyhjä.
+7e393777	Nämä rajat ovat liian kaukana toisistaan.
+e9830e58	Valitse 1 ja 1440 minuutin väliltä.
+4d1cc005	Valitse JPG-, PNG- tai BMP-kuva.
+562ed8b6	Avoin keskustelu ei voi poistaa itseään.
+a40329b4	NEXUS ei tunne tätä kieltä.
+5fa0b188	Tuntematon vaihtoehto.
+05c38d17	Kirjoita, mitä NEXUS pitäisi tehdä tekstin kanssa.
+af4fbaff	Tietokoneella ei ole ääntä tälle kielelle.
+64984114	Äänen lataaminen epäonnistui.
+0bd088a4	Ääni on epätäydellinen.
+2f6812fc	Tämän kielen ääni ei ole asennettu.
+aa847b08	Ei luettavaa.
+4e21b493	Tietokoneen ääni kesti liian kauan.
+be2f65a0	Tietokoneen ääni ei voinut lukea kyseistä tekstiä.
+bb82d3f5	Oikopolkujen palvelu ei käynnistynyt.
+7dfe9359	Oikopolkujen palvelu ei vastannut.
+9497c965	Valitse kansio.
+7d1db37d	Valitse tietty kansio, älä koko asema tai Windowsin kansio.
+4006678a	Kyseinen tiedosto on ulkopuolella asetuksissa olevia kansioita, Yksityisyys.
+c8009bb4	Kyseistä tiedostoa ei löytynyt.
+07ea76f2	Se ei ole NEXUSin kielitiedosto.
+49189d24	Tätä kieltä käännetään jo.
+e33d7f6f	Tuntematon ikkunan toiminto.
+4edc8be9	Virheelliset asetukset.
+79730d82	Ei mitään syötettävää.
+f3535622	Tiedosto on siirretty tai poistettu. NEXUS muistaa silti tekstin, josta se luki.
+0edf93ba	Odotettiin kuvaa.
+7afd4702	Kirjoita kehotteet enintään 20 000 merkkiä.
+5533ffae	Valitse kuva alle 25 MB.
+77ffaa11	Kyseinen tiedosto ei ole kuva, jonka NEXUS voisi lukea.
+b595624b	Kyynä kuvaa ei voi käyttää.
+d1b3a6fb	Odotettu ääni.
+35ab5b9b	Kyseistä tekstiä ei voi lukea ääneen kerralla.
+441a9224	Tuntematon tiedotyyppi.
+6522c73c	Tiedosto on liian suuri lisäosakkeelle.
+60b950a1	Windowsissa ei ole kalenterisovellusta asennettuna.
+885ef949	Toinen NEXUS-kopio käyttää jo tätä tiedostohakemistoa.
+af2a8dd5	Ollamaa ei ole asennettu. Voit asentaa sen Asetukset, Paikalliset mallit.
+422fe594	Ollama käynnistyi, mutta ei ole valmis.
+4be1b097	Tietokoneella ei ole vielä mallia. Voit asentaa yhden Asetukset, Paikalliset mallit.
+8a42423e	Kyse ei ole kelvollinen mallin nimi.
+59e16387	Lataus keskeytyi. Aloita se uudelleen jatkaaksesi keskeytyksestä.
+68deae7a	Kyseinen tiedosto ei ole mallikansiossa.
+007a090f	Tätä tiedostonimeä ei voi käyttää mallin nimellä.
+99b68853	Ollama-asentaja ei löytynyt uusimmasta julkaisusta.
+31bf2558	Odottamaton latausosoite.
+eab58864	Julkaisu ei julkaise tarkistussummaa, joten se ei ladattu.
+40e42e39	Asentaja ei ole oikein allekirjoitettu, joten se hylättiin.
+9c9a5b25	Ollama-asentaja ei päättynyt.
+746b37c7	Tämä lisäosa vaatii Node.js:n. Asenna se nodejs.orgista ja yritä uudelleen.
+1006812f	Tämä lisäosa vaatii uv:n, joka suorittaa Python-ohjelmia. Asenna se docs.astral.sh/uv:sta ja yritä uudelleen.
+d72b1465	Lisäosastolla tarvitaan vastaus tai sisäänkirjautuminen, jota NEXUS ei voi antaa.
+0a7755c0	Lisäosa kesti liian kauan.
+ca97161a	Lisäosa ei lähettänyt vastausta.
+735e1850	Lisäosa on unohtanut yhteyden.
+ef67562b	Lisäosan vastaus on liian pitkä.
+bc0c5dec	Lisäosalla ei ole ohjelmaa.
+847cdb37	Lisäosan ohjelmaa ei voitu käynnistää.
+15b11d79	Kyseisessä tiedostossa ei ole ääntä, jonka Windows voisi toistaa.
+40ae2789	NEXUS ottaa jo muistiinpanoja.
+bf755e6a	Mikrofoni on käytössä.
+eb4a6203	Se ei ole puhelinnumero.
+82eb621d	Taulukko on tyhjä.
+0ea7f758	Anna 1–100 tiedostoa, yksi rivi per tiedosto.
+8b4df91a	Käyttäjä ei valinnut tiedostoa.
+1b009558	Käyttäjä ei valinnut kansiota.
+64375494	Tämän tyyppiset tiedostot eivät ole kirjoitettu tällä tavalla.
+aebb008a	Kyseisessä sarakkeessa ei ole numeroita.
+e296fb9a	NEXUS ei muuta ohjelmia, skriptejä tai erittäin suuria tiedostoja.
+d3af8e52	Vain tavalliset tekst tiedostot voidaan muokata.
+a70c00c4	Näitä sanoja ei ole tiedostossa. Mitään ei muutettu.
+862cce31	Tiedostoa ei löydy arkistosta.
+10604c55	Tiedostoa ei voitu lukea.
+84b1faac	Sivuja voi kääntää 90, 180 tai 270 astetta.
+f59f8697	Kuvia voi kääntää 90, 180 tai 270 astetta.
+c954157a	Tuntematon sivusto.
+bdbad38f	Tuntematon sovellus.
+7d6bcd62	NEXUS ei tällä hetkellä tee muistiinpanoja.
+21f9813e	Yhdenkään yhdistetyn mallin nimi ei ole tuo.
+1815f140	Luonnollinen online-ääni ei vastaa tällä hetkellä.
+43185eeb	Microsoft Edge ei ole asennettu.
+ab4a94a8	Tälle kielelle ei ole online-ääntä.
+06f52963	Kirjoitettavia rivejä ei ole.
+609ede0c	Diaesitykseen ei ole mitään lisättävää.
+cf5259fd	PDF-tiedostojen kirjoittamiseen tarvitaan Microsoft Edge, jota ei löytynyt.
+48af7ce9	Sivua ei voitu valmistaa.
+5ba8282f	PDF:n kirjoittaminen kesti liian kauan.
+4b3cfaac	Microsoft Edge ei kirjoittanut PDF:ää.
+c3e144c1	Tuo PDF on vaurioitunut.
+83770a1e	Tuo PDF:ää ei voitu lukea. Se voi olla salattu.
+43a7ddc7	Tuo PDF:ää ei voitu lukea. Se voi olla vaurioitunut.
+c10b1970	Kyynäistä ei voitu lukea. Se saattaa olla vaurioitunut tai Windowsilla ei ole lukijaa tälle tyypille.
+74537e27	Kuvia voi tallentaa png-, jpg-, bmp-, tiff- tai gif-muodossa.
+4344b4db	Kuva on liian suuri.
+92871b28	Tämä osa on kuvan ulkopuolella.
+7afeacc4	Windowsilla ei ole tekstin tunnistusta asennettuna. Lisää kieli käsialan ja tekstin tunnistuksen kanssa Windowsin asetuksissa.
+da10332c	Dokumentissa ei ole tällaista sivua.
+3f2415bd	Lisäosalla ei ole nimeä.
+b01b17be	Lisäosassa ei ole toimintoja, komentoja eikä palvelinta.
+c11c1046	Lisäosa on liian suuri.
+eb88c9fd	Lisäosan asetuksella ei ole tunnusta.
+f870adb6	Jokaisella lisäosan toiminnolla on oltava nimi ja kuvaus.
+687cd81a	Palvelimen täytyy olla joko osoite tai ohjelma.
+2df5b803	Osoitteen täytyy alkaa https://.
+5a6feed8	Palvelimen nimi täytyy sisällyttää osoitteeseen eikä se saa olla paikkamerkki.
+6beeb9e4	Tätä lisäosaa ei ole asennettu.
+9e8bdf02	Tällaista lisäosaa ei ole.
+66bf9569	Tällä lisäosalla ei ole palvelinta.
+4f41267f	Käytä osoitetta, joka alkaa https://. Vain omalla verkkosi laitteet saavutetaan ilman sitä.
+b1b2ddf1	Tällä lisäosalla ei ole enää tätä toimintoa.
+753a2612	Tällä toiminnolla ei ole pyyntöä.
+31f4060d	Palvelu ohjaa uudelleen ilman osoitetta.
+af9bac13	Palvelu on saanut liikaa pyyntöjä. Yritä uudelleen hetken kuluttua.
+cad270f9	Palvelu ohjaa uudelleen liian monta kertaa.
+73049f7b	Palvelun vastaus on liian pitkä.
+61fb40de	Lisäosalla ei ole suoritettavaa toimintoa.
+7a469d99	Tämä ei ole lisäosa eikä osoite. Lisäosat ovat JSON-tiedostoja.
+dad08b1e	Näissä asetuksissa ei ole palvelinta.
+c59f528d	Tätä palvelinta ei voi ajaa Windowsissa ilman lisäohjelmistoja.
+5c279e2e	Kyseinen pyyntö ei ole kelvollinen.
+c60adbc1	Kyseinen liite ei ole enää olemassa.
+ccec8e1d	Kyseistä Word-dokumenttia ei voitu lukea. Se saattaa olla vaurioitunut tai suojattu salasanalla.
+0b788dae	Kyseistä esitystä ei voitu lukea. Se saattaa olla vaurioitunut tai suojattu salasanalla.
+ebe25940	Liitä avain ensin.
+d7032fc2	NEXUS ei tunnista tätä avainta. Kopioi se uudelleen kokonaan. Muiden palveluiden avaimet voi lisätä Asetukset, AI-palveluntarjoajat.
+cc686cd0	Äänilaitetta ei löytynyt.
+5e56682b	Kyseinen ohjelma ei toista mitään. Se ilmestyy tähän, kun se on tuottanut ääntä.
+800f978c	Ohjelmassa, joka ilmoittaa Windowsille siitä, ei toistu mitään.
+4c2da662	Paikallinen tila on päällä, joten verkkopuhe on estetty.
+5889867c	Valittu puhepalveluntarjoaja ei ole enää yhteydessä. Valitse toinen Asetukset, Ääni.
+b35db709	Palveluntarjoaja ei palauttanut tekstiä kyseiselle tallennukselle.
+8b6982b2	Tämän äänelle on tällä hetkellä saavutettu käyttörajasi.
+ba4f7d05	Tarjoaja ei palauttanut ääntä.
+569f9d15	Tarjoaja palautti vaurioitunutta ääntä.
+eb1880d6	Tuntematon tyyli.
+107ed526	Nämä tekstit ovat liian pitkiä vertailua varten.
+1886933e	Tuntematon muoto.
+67556042	Tuo teksti ei ole tässä muodossa.
+8de24339	Tätä ei voi laskea nollalla.
+9e50de4a	Tuntematon laskutoimitus.
+81b743f5	Käytä positiivista määrää, 1–1000 henkilöä ja vinkkiä 0–100 prosenttia.
+19307749	Käytä positiivisia määriä, vuosikorkoa 0–200 prosenttia ja 1–1200 kuukautta.
+fac02415	Käytä positiivisia määriä, korkoa enintään 100 prosenttia ja 1–100 vuotta.
+1b9898bf	Tuossa tekstissä ei ole numeroita.
+17f23785	Perusluku on oltava välillä 2–36.
+a7b28f42	Tuo ei ole kokonaisluku tässä perusluvussa.
+f0221663	Anna väri, kuten #1E9DFF tai 30, 157, 255.
+3c5349b5	Käytä aikaa, kuten 15:30 tai 2026-01-31T15:30.
+c188f1f3	Tuo päivämäärä on liian kaukana.
+e52f5a9e	Anna päivämäärä menneisyydestä, kuten 1998-04-23.
+b4e8fefb	Argumentit täytyy olla objekti.
+c2cb5bf5	Vain tavalliset http- ja https-osoitteet voidaan avata.
+8cd88dac	Windows ei voinut avata kyseistä kohdetta.
+655e7235	NEXUS ei avaa ohjelmia tai skriptejä tämän työkalun kautta.
+51c990ea	Windows ei voinut siirtää tiedostoa Roskakoriin.
+5e6c87c0	Kyseistä tiedostonimeä ei voida käyttää Windowsissa.
+d98d0d59	Dokumentit voivat olla .md, .txt, .html tai .csv.
+ba69e459	Käytä päivämäärää ja aikaa muodossa 2026-01-31T09:30.
+2d70d5f3	Kyseinen aika ei ole olemassa aikavyöhykkeessäsi.
+389327af	Tällainen työnkulku ei ole olemassa.
+b008e302	Vain yksittäisiä tiedostoja voi poistaa.
+8e271e14	NEXUS on ajan tasalla.
+be3830f0	Tämä NEXUS-versio ei päivitä itseään. Avaa julkaisusivu sen sijaan.
+d92e4182	Tässä julkaisussa ei ole asennustiedostoa. Avaa julkaisusivu sen sijaan.
+040b2690	Latauspäivitys muuttui levylle, joten sitä ei asennettu.
+f75ecb82	Puhegeneraattori on epätäydellinen.
+a983c761	Puhegeneraattorin arkisto on vioittunut.
+e0261718	Kyseinen tallenne oli liian lyhyt.
+5b5222c0	Tallenteet voivat olla enintään kymmenen minuuttia pitkiä.
+36230ab8	Offline-puheentunnistusta ei ole vielä asennettu.
+7410fddf	Kyseisessä tallenteessa ei tunnistettu puhetta.
+265ccebd	Puheentunnistus kesti liian kauan.
+9265a529	Puhegeneraattori ei voinut käsitellä kyseistä äänitiedostoa.
+196f1493	Kyseistä verkkotunnusta ei löydy.
+c11af08f	Kyseinen osoite kuuluu yksityiseen verkkoon, joten NEXUS ei lue sitä.
+6a1b3755	Sivu ohjautuu uudelleen ilman osoitetta.
+eb4ac28d	Sivu ohjautuu virheelliseen osoitteeseen.
+28f25b49	Kyseinen osoite ei ole luettava sivu.
+709959ad	Kyseisellä sivulla ei ole luettavaa tekstiä.
+55db4cf1	Sivu ohjautuu liian monta kertaa.
+0b79737e	Nimeä kaupunki tai paikkakunta. Käyttäjä voi myös asettaa sen Asetukset, Yleinen.
+889a0295	Palvelu lähetti odottamattoman vastauksen.
+f9a2492a	Käytä kolmikirjaimisia valuuttakoodeja, kuten USD, EUR tai JPY.
+8afd13bd	Käytä kaksi-kirjaimista maakoodia, kuten FR, US tai ZA.
+9f9c7102	Anna yksi sana.
+37cafe66	Anna aihe.
+1b8c33ac	Kyseinen osoite ei ole RSS- tai Atom-syöte.
+e1dd2259	Sääpalvelu lähetti odottamattoman vastauksen.
+ec8b9928	ei yhteyttä
+5a5d6eb3	estetty
+909c7ecf	valmistellaan
+1debb7a7	Ladataan
+5dc9cb34	Vahvistetaan
+eb5f499b	Testataan
+dcbbada8	Asennetaan
+daabef22	Verkko yhteydessä
+23cb2cac	Verkko katkaistu
+616417e4	Käyttäjän komento suoritettu
+02c470a2	Viesti lähetetty
+ad36dd2c	Järjestelmäkontrolli suoritettu varoituksilla
+abeeffcd	Järjestelmäkontrolli suoritettu
+fbe6cdf7	Reaaliaikainen telemetria käynnistynyt.
+0f3845c4	Ollama on valmis.
+2121f4ca	Valvonta jatkuu.
+5fb1d815	NEXUS saattaa lukea asiakirjoja siinä.
+a2da0668	API-avaimia ei sisälly.
+13413319	Verkkoyhteys on käytettävissä.
+d00b3e2f	Verkoyhteys katkesi.

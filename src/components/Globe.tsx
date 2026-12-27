@@ -94,34 +94,42 @@ function stars(g: CanvasRenderingContext2D, cx: number, cy: number, R: number) {
   g.globalAlpha = 1
 }
 
-function overlay(g: CanvasRenderingContext2D, sky: HTMLCanvasElement, w: number, h: number, cx: number, cy: number, R: number, time: number, glow: number) {
-  g.clearRect(0, 0, w, h)
-  g.drawImage(sky, 0, 0, w, h)
-  // The orbits were measured against a slightly larger globe.
-  const G = 1.036, dy = -0.012
+// The orbits were measured against a slightly larger globe.
+const G = 1.036, DY = -0.012
+type Orbit = (typeof ORBITS)[number]
+const on = (o: Orbit, t: number, cx: number, cy: number, R: number): [number, number] => {
+  const ex = o.a * Math.cos(t), ey = o.b * Math.sin(t), c = Math.cos(o.r), s = Math.sin(o.r)
+  return [cx + (o.x + ex * c - ey * s) * R * G, cy + (o.y + DY + ex * s + ey * c) * R * G]
+}
+const hidden = (t: number, [x, y]: [number, number], cx: number, cy: number, R: number) => Math.sin(t) < 0 && Math.hypot(x - cx, y - cy) < R * 0.995
+
+/** The lines of the orbits. They never move, so they are drawn once together with the specks. */
+function orbits(g: CanvasRenderingContext2D, cx: number, cy: number, R: number) {
+  const N = 180
+  g.strokeStyle = '#2b93ea'
+  g.lineWidth = 1
   for (const o of ORBITS) {
-    const at = (t: number): [number, number] => {
-      const ex = o.a * Math.cos(t), ey = o.b * Math.sin(t), c = Math.cos(o.r), s = Math.sin(o.r)
-      return [cx + (o.x + ex * c - ey * s) * R * G, cy + (o.y + dy + ex * s + ey * c) * R * G]
-    }
-    const hidden = (t: number, [x, y]: [number, number]) => Math.sin(t) < 0 && Math.hypot(x - cx, y - cy) < R * 0.995
-    const N = 180
-    let prev = at(0)
+    let prev = on(o, 0, cx, cy, R)
     for (let i = 1; i <= N; i++) {
-      const t = (i / N) * Math.PI * 2, p = at(t)
-      if (!hidden(t, p)) {
+      const t = (i / N) * Math.PI * 2, p = on(o, t, cx, cy, R)
+      if (!hidden(t, p, cx, cy, R)) {
         const inside = Math.hypot(p[0] - cx, p[1] - cy) < R
         const mid = inside ? Math.min(1, Math.abs(p[0] - cx) / (R * 0.75)) : 1
         g.globalAlpha = (inside ? 0.15 + 0.5 * mid : 0.72) * (o.a < 1.2 ? 0.6 : 1)
-        g.strokeStyle = '#2b93ea'
-        g.lineWidth = 1
         g.beginPath(); g.moveTo(...prev); g.lineTo(...p); g.stroke()
       }
       prev = p
     }
+  }
+  g.globalAlpha = 1
+}
+function overlay(g: CanvasRenderingContext2D, sky: HTMLCanvasElement, w: number, h: number, cx: number, cy: number, R: number, time: number, glow: number) {
+  g.clearRect(0, 0, w, h)
+  g.drawImage(sky, 0, 0, w, h)
+  for (const o of ORBITS) {
     for (const [n, big] of o.nodes) {
-      const t = n + time * o.speed, p = at(t)
-      if (hidden(((t % 6.283) + 6.283) % 6.283, p)) continue
+      const t = n + time * o.speed, p = on(o, t, cx, cy, R)
+      if (hidden(((t % 6.283) + 6.283) % 6.283, p, cx, cy, R)) continue
       const r = big ? 9 : 5.5
       const rg = g.createRadialGradient(...p, 0, ...p, r)
       rg.addColorStop(0, '#bff3ff'); rg.addColorStop(0.22, '#3fb8ff'); rg.addColorStop(1, 'rgba(0,110,255,0)')
@@ -151,7 +159,15 @@ function still(g: CanvasRenderingContext2D, cx: number, cy: number, R: number, p
   g.globalAlpha = 1
 }
 
-export function Globe({ cx, cy, r }: { cx: number; cy: number; r: number }) {
+/** Pictures a second. The globe turns once in four minutes, so few are enough, and every one costs power. */
+export function pace(high: boolean, focused: boolean, battery: boolean, thinking: boolean): number {
+  // A model on this computer needs the whole processor.
+  if (thinking) return 3
+  if (!focused) return battery ? 3 : 5
+  return battery ? 8 : high ? 15 : 10
+}
+
+export function Globe({ cx, cy, r, onFrame }: { cx: number; cy: number; r: number; onFrame?: (time: number) => void }) {
   const gl3 = useRef<HTMLCanvasElement>(null)
   const top = useRef<HTMLCanvasElement>(null)
   const quality = useApp((s) => s.settings.globeQuality)
@@ -236,30 +252,39 @@ export function Globe({ cx, cy, r }: { cx: number; cy: number; r: number }) {
       const s = sky.getContext('2d')!, { x, y, R } = place()
       s.setTransform(D, 0, 0, D, 0, 0)
       stars(s, x, y, R)
+      orbits(s, x, y, R)
       paint(time)
     }
     const ro = new ResizeObserver(resize)
     ro.observe(box)
     resize()
-    let raf = 0, last = 0
-    const full = 1000 / (quality === 'high' ? 30 : 20)
+    let raf = 0, wait = 0, last = 0, battery = false, gone = false
+    void (navigator as { getBattery?: () => Promise<{ charging: boolean; onchargingchange: (() => void) | null }> }).getBattery?.().then((b) => { battery = !b.charging; b.onchargingchange = () => { battery = !b.charging } }).catch(() => {})
+    // A timer between the pictures lets the page rest. Asking for every frame of the screen would keep it busy.
+    const next = () => {
+      const { busy, ai } = useApp.getState()
+      wait = window.setTimeout(() => { raf = requestAnimationFrame(loop) }, 1000 / pace(quality === 'high', document.hasFocus(), battery, busy.size > 0 && !!ai.local))
+    }
     const loop = (now: number) => {
-      raf = requestAnimationFrame(loop)
-      // While another window has the focus the globe only needs to look alive.
-      if (now - last < (document.hasFocus() ? full : 100) - 2) return
-      time += last ? Math.min(0.2, (now - last) / 1000) : 0
+      if (gone) return
+      time += last ? Math.min(0.4, (now - last) / 1000) : 0
       last = now
       paint(time)
+      onFrame?.(time)
+      next()
     }
-    if (moving && gl) raf = requestAnimationFrame(loop)
-    const lost = (e: Event) => { e.preventDefault(); cancelAnimationFrame(raf) }
+    const halt = () => { gone = true; clearTimeout(wait); cancelAnimationFrame(raf) }
+    if (moving && gl) next()
+    const lost = (e: Event) => { e.preventDefault(); halt() }
     A.addEventListener('webglcontextlost', lost)
     return () => {
-      cancelAnimationFrame(raf)
+      halt()
       ro.disconnect()
       A.removeEventListener('webglcontextlost', lost)
       free()
     }
+    // Changing what is told about each picture need not start the globe anew.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [quality, glow, anim, rm, visible, cx, cy, r])
 
   if (quality === 'off') return null

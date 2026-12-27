@@ -379,11 +379,11 @@ function Shortcuts() {
 }
 
 function About() {
-  const { version, repo, open } = useApp()
+  const { version, repo, open, store } = useApp()
   const link = (path: string) => () => void call('link_open', { url: repo + path }).catch(useApp.getState().fail)
   return <div className="about"><Emblem size={96} /><div className="wordmark">NEXUS</div><div className="tagline">DIGITAL COMMAND CENTER</div><p>{t('Version {v}', { v: version })}</p>
     <div className="bar-row wrap"><Button icon="external" onClick={link('')}>GitHub</Button><Button icon="book" onClick={link('#readme')}>{t('Documentation')}</Button><Button icon="alert" onClick={link('/issues/new/choose')}>{t('Report an issue')}</Button><Button icon="document" onClick={() => open({ kind: 'licenses' })}>{t('Third-party notices')}</Button></div>
-    <p>{t('Free software under the MIT licence.')}</p>
+    <p>{store ? t('Open source under the MIT licence.') : t('Free software under the MIT licence.')}</p>
     <p className="hint">{t('Built with Tauri, Rust, React and SQLite. Typefaces: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible and OpenDyslexic (SIL Open Font License). Land data: Natural Earth. Weather: Open-Meteo. Exchange rates: Exchange Rate API.')}</p></div>
 }
 

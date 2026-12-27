@@ -328,6 +328,8 @@ Open Settings
 Search inside your documents
 No documents match
 {n} documents indexed.
+The Microsoft Store installs new versions by itself. Your data stays.
+Open the Store
 Checking GitHub releases...
 Version {v} is ready to install
 Version {v} is available.
@@ -1042,6 +1044,7 @@ Regenerate this reply?
 This reply and all later messages will be replaced. Use a branch to keep them.
 Branch from here
 Save as note
+Report this reply
 {name} at {time}
 Message actions
 Thinking...
@@ -1468,6 +1471,7 @@ Select a shortcut, then press the new keys. Escape cancels and Backspace removes
 none
 Press keys...
 Version {v}
+Open source under the MIT licence.
 Free software under the MIT licence.
 Built with Tauri, Rust, React and SQLite. Typefaces: DINish, Iosevka, JetBrains Mono, Atkinson Hyperlegible and OpenDyslexic (SIL Open Font License). Land data: Natural Earth. Weather: Open-Meteo. Exchange rates: Exchange Rate API.
 SETTINGS
@@ -3035,6 +3039,7 @@ The page could not be prepared.
 Writing the PDF took too long.
 Microsoft Edge did not write the PDF.
 That PDF is damaged.
+Starting with Windows is turned off for NEXUS in Windows. You can allow it in Windows Settings, Apps, Startup.
 That PDF could not be read. It may be encrypted.
 That PDF could not be read. It may be damaged.
 That picture could not be read. It may be damaged, or Windows has no reader for this type.

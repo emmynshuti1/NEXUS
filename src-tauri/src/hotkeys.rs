@@ -320,7 +320,14 @@ pub fn sync(keys: &[String], background: bool) -> Result<()> {
         }
         if installed {
             k.set_value(FLAG, &1u32)?;
-            hkcu.create_subkey(RUN)?.0.set_value(RUN_NAME, &format!("\"{}\" --shortcuts", exe.display()))?;
+            if crate::package::from_store() {
+                // Whoever forbade it in Windows still has the shortcuts until the next restart.
+                if let Err(e) = crate::package::set_startup(crate::package::SHORTCUTS, true) {
+                    tracing::warn!("shortcuts: {}", e.code());
+                }
+            } else {
+                hkcu.create_subkey(RUN)?.0.set_value(RUN_NAME, &format!("\"{}\" --shortcuts", exe.display()))?;
+            }
         }
         if window(Role::Listener).is_none() {
             spawn_listener(&exe)?;
@@ -329,7 +336,11 @@ pub fn sync(keys: &[String], background: bool) -> Result<()> {
         close_listener();
         if installed {
             let _ = k.delete_value(FLAG);
-            let _ = hkcu.create_subkey(RUN)?.0.delete_value(RUN_NAME);
+            if crate::package::from_store() {
+                let _ = crate::package::set_startup(crate::package::SHORTCUTS, false);
+            } else {
+                let _ = hkcu.create_subkey(RUN)?.0.delete_value(RUN_NAME);
+            }
         }
         // Its registrations must be gone before this process asks for the same keys.
         for _ in 0..30 {

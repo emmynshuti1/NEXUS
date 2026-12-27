@@ -72,6 +72,8 @@ function Bubble({ m, last }: { m: Message; last: boolean }) {
     { label: t('Regenerate'), icon: 'refresh', run: () => (last ? retry() : open({ kind: 'confirm', title: t('Regenerate this reply?'), body: t('This reply and all later messages will be replaced. Use a branch to keep them.'), action: t('Regenerate'), run: retry })) },
     { label: t('Branch from here'), icon: 'branch', run: () => branch(m) },
     { label: t('Save as note'), icon: 'document', run: () => saveAsNote(m) },
+    // Only opens the form. What the reply said is never sent along.
+    { label: t('Report this reply'), icon: 'alert', run: () => void call('link_open', { url: `${useApp.getState().repo}/issues/new?${new URLSearchParams({ template: 'reply.yml', model: m.model ?? '' })}` }).catch(fail) },
   ]
   const folded = clip && shut && !live
   const secs = m.latencyMs ? `${(m.latencyMs / 1000).toFixed(1)}s` : ''

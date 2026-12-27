@@ -4,13 +4,13 @@ NEXUS has no account, no telemetry and no server of its own.
 
 ## What stays on your computer
 
-Conversations, tasks, reminders, notes, workflows, settings, activity and performance history are stored in one SQLite database in `%LOCALAPPDATA%\com.emmynshuti.nexus.commandcenter`. The portable edition uses the `data` folder beside the program. API keys are in Windows Credential Manager.
+Conversations, tasks, reminders, notes, workflows, settings, activity and performance history are stored in one SQLite database in `%LOCALAPPDATA%\com.emmynshuti.nexus.commandcenter`. The portable edition uses the `data` folder beside the program. The edition from the Microsoft Store uses the folder Windows keeps for it, `%LOCALAPPDATA%\Packages`, under the name of the package. API keys are in Windows Credential Manager.
 
 ## When NEXUS uses the internet
 
 | When | Where | What is sent |
 |---|---|---|
-| At start and every six hours, if update checks are on, or when you check | `api.github.com` | A plain request for the list of releases |
+| At start and every six hours, if update checks are on, or when you check. Not in the edition from the Microsoft Store | `api.github.com` | A plain request for the list of releases |
 | When an update is downloaded | `github.com` | Nothing about you |
 | When you install a model, the light engine or Ollama | `huggingface.co`, `registry.ollama.ai`, `github.com` | The name of the model |
 | When you install offline speech recognition or a voice for this computer | `github.com`, `huggingface.co` | Nothing about you |
@@ -47,9 +47,13 @@ The details of a plugin name every server it talks to. A plugin that is a progra
 
 When you let your AI model improve a language, the texts of the interface are sent to it, and nothing of yours.
 
+## Reporting a reply of an AI model
+
+*Report this reply* in the menu of a reply opens a public form on GitHub. Only the name of the model is filled in. The reply itself is not sent.
+
 ## Your controls
 
-Export everything as JSON, back up and restore, delete any category permanently, set automatic deletion, or stop saving conversations at all. Uninstalling removes the program and keeps your data folder. Delete the folder to remove everything.
+Export everything as JSON, back up and restore, delete any category permanently, set automatic deletion, or stop saving conversations at all. Uninstalling removes the program and keeps your data folder. Delete the folder to remove everything. With the edition from the Microsoft Store, Windows deletes the data folder when you uninstall, so make a backup first if you want to keep something. API keys stay in Windows Credential Manager until you delete them under *Clear Data* or there.
 
 ## Voice
 

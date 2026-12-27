@@ -266,6 +266,11 @@ function Documents() {
 }
 
 export function UpdatesView() {
+  const { store, version, fail } = useApp()
+  if (!store) return <OwnUpdates />
+  return <div className="upd"><Icon name="check" size={26} /><span className="grow"><b>NEXUS {version}</b><small className="hint">{t('The Microsoft Store installs new versions by itself. Your data stays.')}</small></span><Button icon="external" onClick={() => void call('store_updates').catch(fail)}>{t('Open the Store')}</Button></div>
+}
+function OwnUpdates() {
   const { fail, version, settings, save, installs, updateReady, installed } = useApp()
   const [u, set] = useState<Updates | null>(null), [busy, setBusy] = useState(false), [err, setErr] = useState('')
   const check = useCallback(() => { setBusy(true); setErr(''); void call<Updates>('updates_check').then(set).catch((e) => setErr(e.message)).finally(() => setBusy(false)) }, [])

@@ -912,6 +912,7 @@ pub async fn run(app: &AppHandle, name: &str, a: &Value) -> Result<String> {
             app.emit("run-command", "stopVoice")?;
             "The voice has stopped.".into()
         }
+        "check_for_updates" if crate::package::from_store() => "This edition comes from the Microsoft Store, which installs new versions by itself.".into(),
         "check_for_updates" => {
             let u = serde_json::to_value(crate::updates::check(&st).await?)?;
             match u["available"]["version"].as_str() { Some(v) => format!("Version {v} is available. It can be installed in Settings, Updates."), None => format!("Version {} is the newest.", env!("CARGO_PKG_VERSION")) }

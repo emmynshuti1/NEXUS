@@ -1,0 +1,22 @@
+name: Inappropriate AI reply
+description: An AI model wrote something offensive, dangerous or otherwise unacceptable in NEXUS
+title: "Inappropriate AI reply"
+labels: [ai-reply]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Please leave out names, addresses, keys and anything else that is private.
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: The name NEXUS shows below the reply
+    validations:
+      required: false
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What was wrong with the reply?
+      description: Describe it in your own words
+    validations:
+      required: true

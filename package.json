@@ -15,7 +15,8 @@
     "test:ui": "node tests/visual/ui.mjs",
     "strings": "node scripts/strings.mjs",
     "notices": "node scripts/notices.mjs",
-    "package": "node scripts/package.mjs"
+    "package": "node scripts/package.mjs",
+    "package:store": "node scripts/package-store.mjs"
   },
   "dependencies": {
     "@tanstack/react-virtual": "^3.15.4",

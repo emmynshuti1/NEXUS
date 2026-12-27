@@ -26,3 +26,6 @@ package.log
 release/
 tests/visual/out/
 install.log
+# the account at the Microsoft Store the package belongs to
+/store/identity.json
+/release-store/

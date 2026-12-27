@@ -54,6 +54,8 @@ interface State {
   /** How far starting has come, for the opening screen. */
   stage: number
   installed: boolean
+  /** The edition from the Microsoft Store, which gets new versions from there. */
+  store: boolean
   updateReady: string | null
   updateAvailable: string | null
   focus: { until: number; minutes: number; label: string } | null
@@ -167,6 +169,7 @@ export const useApp = create<App>((set, get) => ({
   avatar: null,
   stage: 0,
   installed: false,
+  store: false,
   updateReady: null,
   updateAvailable: null,
   focus: null,
@@ -181,7 +184,7 @@ export const useApp = create<App>((set, get) => ({
 
   set: (p) => set(p),
   async boot(fresh) {
-    const [stored, info] = await Promise.all([call<Settings>('settings_get'), call<{ version: string; repo: string; installed: boolean }>('app_info')])
+    const [stored, info] = await Promise.all([call<Settings>('settings_get'), call<{ version: string; repo: string; installed: boolean; store?: boolean }>('app_info')])
     let settings = stored
     // The first start speaks the language of Windows. It can be changed on the first page.
     if (!settings.firstRunDone && settings.language === 'en' && !localStorage.getItem('nexus-spoken')) {
@@ -193,7 +196,7 @@ export const useApp = create<App>((set, get) => ({
     }
     await learn(settings.language)
     applyAppearance(settings)
-    set({ settings, version: info.version, repo: info.repo, installed: !!info.installed, screen: settings.startScreen, stage: 1 })
+    set({ settings, version: info.version, repo: info.repo, installed: !!info.installed, store: !!info.store, screen: settings.startScreen, stage: 1 })
     void call<string | null>('avatar_get').then((avatar) => set({ avatar })).catch(() => {})
     void call<string | null>('update_ready').then((updateReady) => set({ updateReady })).catch(() => {})
     if (!listening) {

@@ -1,5 +1,6 @@
 // The first minutes of a new user, calendars, plugins and languages, in the real application with real downloads.
 // node scripts/test-setup.mjs <NEXUS.exe> [--model file.gguf --engine file.zip]
+// With --package <family name> the program runs as the installed package of the Microsoft Store.
 // The two files spare a second download on a computer that has them already. Data goes into a folder of its own.
 import { spawn } from 'node:child_process'
 import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
@@ -37,7 +38,11 @@ const web = `http://127.0.0.1:${server.address().port}`
 
 let app
 async function start() {
-  app = spawn(exe, [], { env: { ...process.env, NEXUS_DATA_DIR: data, NEXUS_TEST_PORT: String(port) }, stdio: 'ignore' })
+  const family = opt('package')
+  // Windows starts a package itself and passes no variables on, so a command window inside the package sets them.
+  // Without the usual folders NEXUS does not find an Ollama of this computer, as with a new customer.
+  if (family) app = spawn('powershell', ['-NoProfile', '-Command', `Invoke-CommandInDesktopPackage -PackageFamilyName '${family}' -AppId NEXUS -Command cmd.exe -Args '/c "set PATH=%SystemRoot%\\System32;%SystemRoot%;%SystemRoot%\\System32\\WindowsPowerShell\\v1.0&&set LOCALAPPDATA=${dir}&&set NEXUS_DATA_DIR=${data}&&set NEXUS_TEST_PORT=${port}&&start /b "" "${exe}""'`], { stdio: 'inherit' })
+  else app = spawn(exe, [], { env: { ...process.env, NEXUS_DATA_DIR: data, NEXUS_TEST_PORT: String(port) }, stdio: 'ignore' })
   for (let i = 0; i < 160; i++) {
     try { const b = await chromium.connectOverCDP(`http://127.0.0.1:${port}`), p = b.contexts()[0].pages().find((x) => !/view=/.test(x.url())); if (p) { await p.waitForFunction(() => (document.querySelector('.app main') || document.querySelector('.guide')) && !document.querySelector('.splash'), null, { timeout: 60_000 }); return p } } catch { /* not yet */ }
     await new Promise((r) => setTimeout(r, 750))
@@ -51,6 +56,7 @@ const until = async (f, sec = 60) => { const t = Date.now(); for (;;) { const v 
 const PIC = process.env.PICTURES, pic = async (n) => { if (PIC) await page.screenshot({ path: join(PIC, `setup-${n}.png`) }) }
 
 // ---------- a new user
+if (opt('package')) { const i = await call('app_info'); check('NEXUS knows that it comes from the Store', i.store === true && i.installed === false, i) }
 check('the guide greets a new user', await page.locator('.guide').isVisible())
 const leave = async () => { if (await page.locator('.guide').count()) await page.locator('.guide footer .link').click(); await page.waitForTimeout(300) }
 process.on('uncaughtException', (e) => { console.log('FAIL the test ended early:', String(e.message).slice(0, 400)); app?.kill(); process.exit(1) }); process.on('unhandledRejection', (e) => { throw e })

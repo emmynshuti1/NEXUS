@@ -85,8 +85,11 @@ pub struct Ready {
     sha: String,
 }
 
-/// Only the installed edition can replace itself. The portable edition and development builds point to the download page.
+/// Only the installed edition can replace itself. The Store replaces the edition it delivered. The portable edition and development builds point to the download page.
 pub fn installable() -> bool {
+    if crate::package::from_store() {
+        return false;
+    }
     let dir = winreg::RegKey::predef(winreg::enums::HKEY_CURRENT_USER)
         .open_subkey(r"Software\emmynshuti1\NEXUS Command Center")
         .and_then(|k| k.get_value::<String, _>("InstallDir"));
@@ -165,7 +168,7 @@ pub fn install_on_exit(st: &AppState) {
 /// Looks for a new version and, if the user wants that, downloads it without disturbing anything.
 pub async fn background(app: &AppHandle) {
     let st = app.state::<AppState>();
-    if !st.cfg().update_check || ready(&st).is_some() {
+    if crate::package::from_store() || !st.cfg().update_check || ready(&st).is_some() {
         return;
     }
     let Ok(u) = check(&st).await else { return };

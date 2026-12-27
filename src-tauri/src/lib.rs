@@ -35,6 +35,7 @@ mod more;
 mod natural;
 mod office;
 mod overlay;
+mod package;
 mod pdf_text;
 mod pictures;
 mod plugins;
@@ -114,6 +115,9 @@ pub fn apply_settings(app: &AppHandle, new: Settings) -> Result<Settings> {
 /// A value name of its own, so another application called NEXUS keeps its entry.
 pub const RUN_NAME: &str = "NEXUS Command Center";
 fn set_autostart(on: bool, minimized: bool) -> Result<()> {
+    if package::from_store() {
+        return package::set_startup(package::START, on);
+    }
     let (k, _) = winreg::RegKey::predef(winreg::enums::HKEY_CURRENT_USER).create_subkey(r"Software\Microsoft\Windows\CurrentVersion\Run")?;
     if on {
         let exe = std::env::current_exe()?;
@@ -505,7 +509,7 @@ fn ready(app: AppHandle, window: WebviewWindow) {
     let arg = |x: &str| std::env::args().any(|a| a == x);
     // Only the first load may stay hidden. A reload happens in a window the user is looking at.
     static FIRST: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(true);
-    let hidden = main && FIRST.swap(false, Ordering::Relaxed) && (arg("--minimized") || arg("--quick"));
+    let hidden = main && FIRST.swap(false, Ordering::Relaxed) && (arg("--minimized") || arg("--quick") || arg(package::STARTUP) && app.state::<AppState>().cfg().start_minimized);
     if hidden && arg("--quick") {
         let st = app.state::<AppState>();
         st.quick_only.store(true, Ordering::Relaxed);
@@ -553,7 +557,7 @@ fn window_action(app: AppHandle, window: WebviewWindow, action: String) -> R<()>
 }
 #[tauri::command]
 fn app_info() -> Value {
-    json!({"version": env!("CARGO_PKG_VERSION"), "repo": format!("https://github.com/{}", updates::REPO), "installed": updates::installable()})
+    json!({"version": env!("CARGO_PKG_VERSION"), "repo": format!("https://github.com/{}", updates::REPO), "installed": updates::installable(), "store": package::from_store()})
 }
 #[tauri::command]
 fn settings_get(st: State<AppState>) -> Settings {
@@ -1477,6 +1481,11 @@ fn update_ready(st: State<AppState>) -> Option<String> {
 async fn update_install(app: AppHandle) -> R<()> {
     updates::install(app).await
 }
+/// The page of the Microsoft Store that brings new versions.
+#[tauri::command]
+fn store_updates() -> R<()> {
+    tools::shell_open("ms-windows-store://downloadsandupdates")
+}
 #[tauri::command]
 fn link_open(app: AppHandle, url: String) -> R<()> {
     tools::open_url(&app, &url).map(|_| ())
@@ -1710,7 +1719,10 @@ fn build(app: &mut tauri::App) -> Result<()> {
     let h = app.handle().clone();
     let dir = match separate_dir() {
         Some(d) => d,
-        None => h.path().app_local_data_dir()?,
+        None => match package::data_dir() {
+            Some(d) => d,
+            None => h.path().app_local_data_dir()?,
+        },
     };
     std::fs::create_dir_all(&dir)?;
     app.manage(lock_folder(&dir)?);
@@ -1743,7 +1755,7 @@ fn build(app: &mut tauri::App) -> Result<()> {
     app.manage(Stash::default());
 
     // Started for the small window or for the tray, the hidden main window must not ask for the keyboard.
-    let quiet = std::env::args().any(|a| a == "--quick" || a == "--minimized");
+    let quiet = std::env::args().any(|a| a == "--quick" || a == "--minimized" || a == package::STARTUP && cfg.start_minimized);
     if std::env::args().any(|a| matches!(a.as_str(), "--do=conversationMode" | "--do=dictateAnywhere" | "--do=writeTools")) {
         keep_front();
     }
@@ -1875,7 +1887,7 @@ pub fn run() {
                 outside(app, id);
             } else if args.iter().any(|a| a == "--quick") {
                 toggle_quick(app);
-            } else if !args.iter().any(|a| a == "--minimized") {
+            } else if !args.iter().any(|a| a == "--minimized" || a == package::STARTUP) {
                 show_main(app);
             }
         }));
@@ -1941,7 +1953,7 @@ pub fn run() {
             setup_check, setup_find, setup_connect, engine_install, engine_choose, engine_remove,
             tasks_list, task_add, task_set, reminders_list, reminder_add, items_list, item_save, item_delete, workflows_list, workflow_save,
             workflow_run, apps_list, folders_list, folder_add, folder_remove, index, knowledge_search, document_open, model_dir_add, voice_status,
-            voice_install, mic_open, mic_feed, mic_close, mic_words, mouth_take, mouth_done, data_backup, data_restore, data_export, data_clear, updates_check, update_install, link_open, calendar_open,
+            voice_install, mic_open, mic_feed, mic_close, mic_words, mouth_take, mouth_done, data_backup, data_restore, data_export, data_clear, updates_check, update_install, store_updates, link_open, calendar_open,
             update_prepare, update_ready, speech_options, speech_order, speech_say, speech_slow, voice_packs, voice_pack_install, voice_pack_remove, natural_voices, natural_say, avatar_get, avatar_choose, avatar_set, message_star, starred_list, insights,
             briefing, weather, health, recycle_bin_empty, windows_settings, focus_start, focus_end, screen_attach, clipboard_text, helper_marked, helper_work, helper_put, dictated, meeting_state, meeting_do, preview_open, preview_bytes, preview_entry, preview_page, preview_words, preview_outside, preview_cut
         ])

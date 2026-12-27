@@ -163,7 +163,7 @@ Self-update (`scripts/test-update.ps1`), also on a clean machine: a build number
 
 The published 1.1.1 also updated itself to the published 1.2.0 on a clean machine: downloaded and verified within 15 seconds, installed on closing, started again.
 
-1.2.0 and 1.3.0 updated themselves to 1.3.1 in the same way, within 13 and 9 seconds. The laptop of the owner also updated itself from 1.2.0 to 1.3.1.
+1.5.0 and 1.3.1 updated themselves to the published 1.6.0 on a clean machine: found, downloaded, verified within 11 seconds, installed after closing, and started. 1.2.0 and 1.3.0 updated themselves to 1.3.1 in the same way, within 13 and 9 seconds. The laptop of the owner also updated itself from 1.2.0 to 1.3.1.
 
 On the laptop: 1.0.0 upgraded in place, data kept, both shortcuts active. Removal was tested only on the CI machine, because the laptop holds real user data.
 
